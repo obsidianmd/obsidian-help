@@ -89,8 +89,8 @@ Om handmatig te installeren, kopieer je de mappen in `plugins/obsidian/skills/` 
 | Vaardigheid         | Wat het doet                                                                                                                  |
 | ------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
 | `obsidian-markdown` | [[Obsidian Flavored Markdown]]-notities aanmaken en bewerken.                                                                 |
-| `obsidian-bases`    | [[Bases-syntaxis|Bases]] aanmaken en bewerken met weergaven, filters, formules en samenvattingen.                              |
-| `json-canvas`       | [[Doek|Canvas]]-bestanden aanmaken en bewerken met het [JSON Canvas](https://jsoncanvas.org/)-formaat.                        |
+| `obsidian-bases`    | [[Bases-syntaxis\|Bases]] aanmaken en bewerken met weergaven, filters, formules en samenvattingen.                              |
+| `json-canvas`       | [[Doek\|Canvas]]-bestanden aanmaken en bewerken met het [JSON Canvas](https://jsoncanvas.org/)-formaat.                        |
 | `obsidian-cli`      | Communiceren met je kluis via [[Obsidian CLI]], inclusief plug-in- en thema-ontwikkeling.                                      |
 | `obsidian-headless` | Kluizen synchroniseren en publiceren vanaf de opdrachtregel met [[Obsidian Headless]].                                         |
 | `defuddle`          | Schone Markdown uit webpagina's extraheren met [Defuddle](https://github.com/kepano/defuddle).                                |

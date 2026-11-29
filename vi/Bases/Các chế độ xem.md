@@ -44,7 +44,7 @@ Các chế độ xem có thể được hiển thị với các bố cục khác
 
 | Bố cục                              | Mô tả                                                                                                             | Phiên bản ứng dụng |
 | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------ | ------------------- |
-| [[Chế độ xem bảng\|Bảng]]           | Hiển thị tệp dưới dạng hàng trong bảng. Các cột được điền từ [[Thuộc tính|thuộc tính]] trong ghi chú của bạn.     | 1.9                 |
+| [[Chế độ xem bảng\|Bảng]]           | Hiển thị tệp dưới dạng hàng trong bảng. Các cột được điền từ [[Thuộc tính\|thuộc tính]] trong ghi chú của bạn.     | 1.9                 |
 | [[Chế độ xem thẻ\|Thẻ]]            | Hiển thị tệp dưới dạng lưới thẻ. Cho phép bạn tạo các chế độ xem dạng bộ sưu tập với hình ảnh.                   | 1.9                 |
 | [[Chế độ xem danh sách\|Danh sách]] | Hiển thị tệp dưới dạng [[Cú pháp định dạng cơ bản#Danh sách\|danh sách]] với dấu đầu dòng hoặc đánh số.          | 1.10                |
 | [[Chế độ xem Kanban\|Kanban]]       | Hiển thị tệp dưới dạng thẻ được tổ chức thành các cột dựa trên thuộc tính được nhóm.                             | 1.14                |

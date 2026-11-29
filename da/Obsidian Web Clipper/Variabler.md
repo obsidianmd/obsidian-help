@@ -20,14 +20,14 @@ Den primære indholdsvariabel er `{{content}}`, som indeholder artikelindholdet,
 | Variabel            | Beskrivelse                                                                    |
 | ------------------- | ------------------------------------------------------------------------------ |
 | `{{author}}`        | Sidens forfatter                                                               |
-| `{{content}}`       | Artikelindhold, [[Fremhævning|fremhævninger]] eller markering, i Markdown-format |
-| `{{contentHtml}}`   | Artikelindhold, [[Fremhævning|fremhævninger]] eller markering, i HTML-format   |
+| `{{content}}`       | Artikelindhold, [[Fremhævning\|fremhævninger]] eller markering, i Markdown-format |
+| `{{contentHtml}}`   | Artikelindhold, [[Fremhævning\|fremhævninger]] eller markering, i HTML-format   |
 | `{{date}}`          | Aktuel dato, kan formateres med `date`-filteret                                |
 | `{{description}}`   | Beskrivelse eller uddrag                                                       |
 | `{{domain}}`        | Domæne                                                                         |
 | `{{favicon}}`       | Favicon-URL                                                                    |
 | `{{fullHtml}}`      | Ubehandlet HTML for hele sidens indhold                                        |
-| `{{highlights}}`    | [[Fremhævning|Fremhævninger]] med tekst og tidsstempler                         |
+| `{{highlights}}`    | [[Fremhævning\|Fremhævninger]] med tekst og tidsstempler                         |
 | `{{image}}`         | URL til socialt delingsbillede                                                 |
 | `{{language}}`      | Sidens sprog                                                                   |
 | `{{model}}`         | [[Fortolker]]-modelnavn                                                        |

@@ -63,7 +63,7 @@ ob sync-create-remote --name "Vault Name" [--encryption <standard|e2ee>] [--pass
 | `--name` | 儲存庫名稱（必填） |
 | `--encryption` | `standard` 為託管加密，`e2ee` 為端對端加密 |
 | `--password` | 端對端加密密碼（若省略則會提示輸入） |
-| `--region` | 伺服器[[同步區域|區域]]（若省略則自動選擇） |
+| `--region` | 伺服器[[同步區域\|區域]]（若省略則自動選擇） |
 
 ### `ob sync-setup`
 
@@ -78,8 +78,8 @@ ob sync-setup --vault <id-or-name> [--path <local-path>] [--password <password>]
 | `--vault` | 遠端儲存庫 ID 或名稱（必填） |
 | `--path` | 本機目錄（預設：目前目錄） |
 | `--password` | 端對端加密密碼（若省略則會提示輸入） |
-| `--device-name` | 顯示於[[版本歷史|同步版本歷史]]中的裝置名稱 |
-| `--config-dir` | [[設定資料夾|設定目錄]]名稱（預設：`.obsidian`） |
+| `--device-name` | 顯示於[[版本歷史\|同步版本歷史]]中的裝置名稱 |
+| `--config-dir` | [[設定資料夾\|設定目錄]]名稱（預設：`.obsidian`） |
 
 ### `ob sync`
 

@@ -32,9 +32,9 @@ Variabila principală de conținut este `{{content}}`, care conține conținutul
 | `{{highlights}}`    | [[Evidențiere\|Evidențieri]] cu text și marcaje de timp                           |
 | `{{image}}`         | Adresa URL a imaginii pentru partajare pe rețele sociale                                                                 |
 | `{{language}}`      | Limba paginii                                                                  |
-| `{{model}}`         | Numele modelului [[Interpretor|Interpreter]]                                                     |
-| `{{modelId}}`       | ID-ul modelului [[Interpretor|Interpreter]]                                                       |
-| `{{modelProvider}}` | Furnizorul modelului [[Interpretor|Interpreter]]                                                 |
+| `{{model}}`         | Numele modelului [[Interpretor\|Interpreter]]                                                     |
+| `{{modelId}}`       | ID-ul modelului [[Interpretor\|Interpreter]]                                                       |
+| `{{modelProvider}}` | Furnizorul modelului [[Interpretor\|Interpreter]]                                                 |
 | `{{published}}`     | Data publicării, poate fi formatată folosind filtrul `date`                       |
 | `{{selection}}`     | Selecția în format Markdown                                                   |
 | `{{selectionHtml}}` | Selecția în format HTML                                                       |

@@ -20,14 +20,14 @@ Den huvudsakliga innehållsvariabeln är `{{content}}`, som innehåller artikeli
 | Variabel            | Beskrivning                                                                            |
 | ------------------- | -------------------------------------------------------------------------------------- |
 | `{{author}}`        | Sidans författare                                                                      |
-| `{{content}}`       | Artikelinnehåll, [[Markering|markeringar]] eller markering, i Markdown-format |
-| `{{contentHtml}}`   | Artikelinnehåll, [[Markering|markeringar]] eller markering, i HTML-format     |
+| `{{content}}`       | Artikelinnehåll, [[Markering\|markeringar]] eller markering, i Markdown-format |
+| `{{contentHtml}}`   | Artikelinnehåll, [[Markering\|markeringar]] eller markering, i HTML-format     |
 | `{{date}}`          | Aktuellt datum, kan formateras med filtret `date`                                      |
 | `{{description}}`   | Beskrivning eller utdrag                                                               |
 | `{{domain}}`        | Domän                                                                                  |
 | `{{favicon}}`       | Favicon-URL                                                                            |
 | `{{fullHtml}}`      | Obearbetad HTML för hela sidinnehållet                                                 |
-| `{{highlights}}`    | [[Markering|Markeringar]] med text och tidsstämplar                           |
+| `{{highlights}}`    | [[Markering\|Markeringar]] med text och tidsstämplar                           |
 | `{{image}}`         | URL för social delningsbild                                                            |
 | `{{language}}`      | Sidans språk                                                                           |
 | `{{model}}`         | [[Tolk]]-modellnamn                                                                    |

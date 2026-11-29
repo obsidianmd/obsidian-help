@@ -89,8 +89,8 @@ Aby zainstalować ręcznie, skopiuj foldery z `plugins/obsidian/skills/` do fold
 | Umiejętność         | Co robi                                                                                                                       |
 | ------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
 | `obsidian-markdown` | Tworzenie i edycja notatek w [[Obsidian Flavored Markdown]].                                                                  |
-| `obsidian-bases`    | Tworzenie i edycja [[Składnia baz danych|Baz danych]] z widokami, filtrami, wzorami i podsumowaniami.                         |
-| `json-canvas`       | Tworzenie i edycja plików [[Tablica|Canvas]] w formacie [JSON Canvas](https://jsoncanvas.org/).                               |
+| `obsidian-bases`    | Tworzenie i edycja [[Składnia baz danych\|Baz danych]] z widokami, filtrami, wzorami i podsumowaniami.                         |
+| `json-canvas`       | Tworzenie i edycja plików [[Tablica\|Canvas]] w formacie [JSON Canvas](https://jsoncanvas.org/).                               |
 | `obsidian-cli`      | Interakcja z sejfem przez [[Obsidian CLI]], w tym tworzenie wtyczek i motywów.                                                |
 | `obsidian-headless` | Synchronizacja i publikowanie sejfów z wiersza poleceń za pomocą [[Obsidian Headless]].                                       |
 | `defuddle`          | Wyodrębnianie czystego Markdown ze stron internetowych za pomocą [Defuddle](https://github.com/kepano/defuddle).              |

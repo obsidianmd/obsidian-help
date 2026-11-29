@@ -76,11 +76,11 @@ Stránka je kolekce poznámek hostovaná na Obsidian Publish a dostupná online,
 
 | Možnost                    | Typ      | Popis                                                                                                                                          |
 |----------------------------|----------|------------------------------------------------------------------------------------------------------------------------------------------------|
-| Zobrazovat navigaci        | Přepínač | Zapněte nebo vypněte zobrazení [[Průzkumník souborů|průzkumníka souborů]] na vaší publikované stránce.                                         |
+| Zobrazovat navigaci        | Přepínač | Zapněte nebo vypněte zobrazení [[Průzkumník souborů\|průzkumníka souborů]] na vaší publikované stránce.                                         |
 | Přizpůsobit navigaci       | Tlačítko | [[Přizpůsobení stránky#Přizpůsobit navigaci\|Přizpůsobte]] pořadí, v jakém jsou vaše soubory uvedeny, pokud je zapnuta **Zobrazovat navigaci**. |
 | Zobrazovat vyhledávací pole | Přepínač | Zapněte nebo vypněte vyhledávací pole na vaší stránce.                                                                                         |
 | Zobrazovat graf            | Přepínač | Zapněte nebo vypněte zobrazení grafu v pravém postranním panelu vaší stránky.                                                                  |
-| Zobrazovat tabulku obsahu  | Přepínač | Zapněte nebo vypněte zobrazení [[Přehled|tabulky obsahu]] na vaší stránce.                                                                     |
+| Zobrazovat tabulku obsahu  | Přepínač | Zapněte nebo vypněte zobrazení [[Přehled\|tabulky obsahu]] na vaší stránce.                                                                     |
 | Zobrazovat zpáteční odkazy | Přepínač | Zapněte nebo vypněte [[Zpětné odkazy]] na vaší stránce.                                                                                        |
 
 ### Další nastavení webu

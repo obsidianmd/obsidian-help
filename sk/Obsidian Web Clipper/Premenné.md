@@ -30,9 +30,9 @@ Hlavná obsahová premenná je `{{content}}`, ktorá obsahuje obsah článku, al
 | `{{highlights}}`    | [[Zvýrazňovač\|Zvýraznenia]] s textom a časovými značkami                     |
 | `{{image}}`         | URL obrázka na zdieľanie na sociálnych sieťach                                 |
 | `{{language}}`      | Jazyk stránky                                                                  |
-| `{{model}}`         | Názov modelu [[Tlmočník|Interpreta]]                                          |
-| `{{modelId}}`       | ID modelu [[Tlmočník|Interpreta]]                                             |
-| `{{modelProvider}}` | Poskytovateľ modelu [[Tlmočník|Interpreta]]                                   |
+| `{{model}}`         | Názov modelu [[Tlmočník\|Interpreta]]                                          |
+| `{{modelId}}`       | ID modelu [[Tlmočník\|Interpreta]]                                             |
+| `{{modelProvider}}` | Poskytovateľ modelu [[Tlmočník\|Interpreta]]                                   |
 | `{{published}}`     | Dátum publikovania, možno formátovať pomocou filtra `date`                     |
 | `{{selection}}`     | Výber vo formáte Markdown                                                      |
 | `{{selectionHtml}}` | Výber vo formáte HTML                                                          |

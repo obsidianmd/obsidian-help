@@ -54,7 +54,7 @@ Un site este o colecție de note găzduită de Obsidian Publish și disponibilă
 | Pagina principală                   | Câmp  | Locația fișierului markdown pe care vrei să acționeze ca pagină de start.                                                    |
 | Siglă                            | Câmp  | Imaginea pe care vrei să o folosești ca banner pentru site-ul tău. Imaginea trebuie [[Publică-ți conținutul#Publică note\|să fie publicată]]. |
 | Colaborare pe site              | Buton | Declară alți utilizatori cărora vrei să le acorzi acces pentru a-ți edita notele publicate. Utilizatorii trebuie să aibă un cont Obsidian.             |
-| Domeniu personalizat                   | Buton | [[Domenii personalizate|Domenii personalizate]]                                                                                                         |
+| Domeniu personalizat                   | Buton | [[Domenii personalizate\|Domenii personalizate]]                                                                                                         |
 | Nu permite indexarea de către motoarele de căutare | Comutator | Împiedică motoarele de căutare respectuoase să-ți indexeze site-ul, adăugând un fișier `robots.txt`.                                   |
 
 ### Aparență
@@ -72,18 +72,18 @@ Un site este o colecție de note găzduită de Obsidian Publish și disponibilă
 | Ascunde titlul paginii      | Comutator | Activează sau dezactivează afișarea titlului inline al unei note publicate.                    |
 | Lungimea lizibilă a rândului | Comutator | Activează sau dezactivează lungimea lizibilă a rândului pe site-ul tău.                                   |
 | Întreruperi stricte de rând   | Comutator | Activează sau dezactivează afișarea întreruperilor de rând simple pe site-ul tău.                    |
-| Stivuiește paginile          | Comutator | Activează sau dezactivează [[File#Stivuiește grupurile de file|filele stivuite]] pe site-ul tău.    |
+| Stivuiește paginile          | Comutator | Activează sau dezactivează [[File#Stivuiește grupurile de file\|filele stivuite]] pe site-ul tău.    |
 
 ### Componente
 
 | Opțiune                 | Tip   | Descriere                                                                                                                          |
 |------------------------|--------|--------------------------------------------------------------------------------------------------------------------------------------|
-| Afișează navigarea        | Comutator | Activează sau dezactivează afișajul [[Exploratorul de fișiere|exploratorul de fișiere]] pe site-ul tău Publish.                                                                   |
+| Afișează navigarea        | Comutator | Activează sau dezactivează afișajul [[Exploratorul de fișiere\|exploratorul de fișiere]] pe site-ul tău Publish.                                                                   |
 | Personalizează navigarea   | Buton | [[Personalizează-ți site-ul#Personalizează navigarea\|Personalizează]] ordinea în care sunt listate fișierele tale, dacă **Afișează navigarea** este activat. |
 | Afișează bara de căutare        | Comutator | Activează sau dezactivează o bară de căutare pe site-ul tău.                                                                         |
 | Afișează afișajul grafic        | Comutator | Activează sau dezactivează afișajul grafic din bara laterală dreaptă a site-ului tău.                                                              |
-| Afișează cuprinsul | Comutator | Activează sau dezactivează afișajul [[Sumar|cuprinsului]] pe site-ul tău.                                                              |
-| Afișează referințele         | Comutator | Activează sau dezactivează [[Referințe|referințele]] pe site-ul tău.                                                                        |
+| Afișează cuprinsul | Comutator | Activează sau dezactivează afișajul [[Sumar\|cuprinsului]] pe site-ul tău.                                                              |
+| Afișează referințele         | Comutator | Activează sau dezactivează [[Referințe\|referințele]] pe site-ul tău.                                                                        |
 
 ### Alte setări ale site-ului
 

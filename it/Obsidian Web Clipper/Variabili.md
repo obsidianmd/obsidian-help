@@ -22,19 +22,19 @@ La variabile principale per il contenuto è `{{content}}`, che contiene il conte
 | Variabile            | Descrizione                                                                    |
 | ------------------- | ------------------------------------------------------------------------------ |
 | `{{author}}`        | Autore della pagina                                                             |
-| `{{content}}`       | Contenuto dell'articolo, [[Evidenziatore|evidenziazioni]] o selezione, in formato Markdown |
-| `{{contentHtml}}`   | Contenuto dell'articolo, [[Evidenziatore|evidenziazioni]] o selezione, in formato HTML     |
+| `{{content}}`       | Contenuto dell'articolo, [[Evidenziatore\|evidenziazioni]] o selezione, in formato Markdown |
+| `{{contentHtml}}`   | Contenuto dell'articolo, [[Evidenziatore\|evidenziazioni]] o selezione, in formato HTML     |
 | `{{date}}`          | Data corrente, può essere formattata utilizzando il filtro `date`                         |
 | `{{description}}`   | Descrizione o estratto                                                         |
 | `{{domain}}`        | Dominio                                                                         |
 | `{{favicon}}`       | URL della favicon                                                                    |
 | `{{fullHtml}}`      | HTML non elaborato per il contenuto completo della pagina                                     |
-| `{{highlights}}`    | [[Evidenziatore|Evidenziazioni]] con testo e marcature temporali                           |
+| `{{highlights}}`    | [[Evidenziatore\|Evidenziazioni]] con testo e marcature temporali                           |
 | `{{image}}`         | URL dell'immagine di condivisione social                                                                 |
 | `{{language}}`      | Lingua della pagina                                                                  |
-| `{{model}}`         | Nome del modello dell'[[Interprete|Interprete]]                                                     |
-| `{{modelId}}`       | ID del modello dell'[[Interprete|Interprete]]                                                       |
-| `{{modelProvider}}` | Fornitore del modello dell'[[Interprete|Interprete]]                                                 |
+| `{{model}}`         | Nome del modello dell'[[Interprete\|Interprete]]                                                     |
+| `{{modelId}}`       | ID del modello dell'[[Interprete\|Interprete]]                                                       |
+| `{{modelProvider}}` | Fornitore del modello dell'[[Interprete\|Interprete]]                                                 |
 | `{{published}}`     | Data di pubblicazione, può essere formattata utilizzando il filtro `date`                       |
 | `{{selection}}`     | Selezione in formato Markdown                                                           |
 | `{{selectionHtml}}` | Selezione in formato HTML                                                               |

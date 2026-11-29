@@ -20,19 +20,19 @@ Biến nội dung chính là `{{content}}`, chứa nội dung bài viết, hoặ
 | Biến                | Mô tả                                                                                  |
 | ------------------- | -------------------------------------------------------------------------------------- |
 | `{{author}}`        | Tác giả của trang                                                                      |
-| `{{content}}`       | Nội dung bài viết, [[Đánh dấu|phần tô sáng]], hoặc phần chọn, ở định dạng Markdown |
-| `{{contentHtml}}`   | Nội dung bài viết, [[Đánh dấu|phần tô sáng]], hoặc phần chọn, ở định dạng HTML |
+| `{{content}}`       | Nội dung bài viết, [[Đánh dấu\|phần tô sáng]], hoặc phần chọn, ở định dạng Markdown |
+| `{{contentHtml}}`   | Nội dung bài viết, [[Đánh dấu\|phần tô sáng]], hoặc phần chọn, ở định dạng HTML |
 | `{{date}}`          | Ngày hiện tại, có thể định dạng bằng bộ lọc `date`                                    |
 | `{{description}}`   | Mô tả hoặc trích đoạn                                                                 |
 | `{{domain}}`        | Tên miền                                                                               |
 | `{{favicon}}`       | URL favicon                                                                            |
 | `{{fullHtml}}`      | HTML chưa xử lý của toàn bộ nội dung trang                                            |
-| `{{highlights}}`    | [[Đánh dấu|Phần tô sáng]] với văn bản và dấu thời gian                      |
+| `{{highlights}}`    | [[Đánh dấu\|Phần tô sáng]] với văn bản và dấu thời gian                      |
 | `{{image}}`         | URL hình ảnh chia sẻ mạng xã hội                                                      |
 | `{{language}}`      | Ngôn ngữ trang                                                                         |
-| `{{model}}`         | Tên mô hình [[Thông dịch|Interpreter]]                                                |
-| `{{modelId}}`       | ID mô hình [[Thông dịch|Interpreter]]                                                 |
-| `{{modelProvider}}` | Nhà cung cấp mô hình [[Thông dịch|Interpreter]]                                       |
+| `{{model}}`         | Tên mô hình [[Thông dịch\|Interpreter]]                                                |
+| `{{modelId}}`       | ID mô hình [[Thông dịch\|Interpreter]]                                                 |
+| `{{modelProvider}}` | Nhà cung cấp mô hình [[Thông dịch\|Interpreter]]                                       |
 | `{{published}}`     | Ngày xuất bản, có thể định dạng bằng bộ lọc `date`                                    |
 | `{{selection}}`     | Phần chọn ở định dạng Markdown                                                        |
 | `{{selectionHtml}}` | Phần chọn ở định dạng HTML                                                            |

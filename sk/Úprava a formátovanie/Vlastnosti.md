@@ -272,7 +272,7 @@ Obsidian obsahuje sadu predvolených vlastností:
 | ------------ | ------ | ------------------------------------------------------------ |
 | `tags`       | Zoznam | Pozri [[Úprava a formátovanie/Značky\|Značky]].              |
 | `aliases`    | Zoznam | Pozri [[Aliasy]].                                           |
-| `cssclasses` | Zoznam | Umožňuje štylizovať jednotlivé poznámky pomocou [[CSS snippety|CSS snippetov]]. |
+| `cssclasses` | Zoznam | Umožňuje štylizovať jednotlivé poznámky pomocou [[CSS snippety\|CSS snippetov]]. |
 
 ### Vlastnosti pre Obsidian Publish
 
