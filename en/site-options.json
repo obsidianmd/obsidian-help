@@ -5,6 +5,7 @@
   "defaultTheme": "system",
   "showOutline": true,
   "showBacklinks": true,
+  "showHoverPreview": true,
   "showSearch": true,
   "showThemeToggle": true,
   "navigationOrdering": [
