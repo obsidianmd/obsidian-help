@@ -2,9 +2,9 @@
 permalink: android
 ---
 Obsidianin Android-mobiilisovellus tuo tehokkaat muistiinpano-ominaisuudet Android-laitteellesi. Voit ladata sen [Google Playsta](https://play.google.com/store/apps/details?id=md.obsidian) tai [APK-tiedostona](https://obsidian.md/download).
-Se tukee Android-versioita 5.1 ja uudempia.
+Se tukee Android-versioita 6.0 ja uudempia.
 
-Tämä sivu käsittelee Android-kohtaisia ominaisuuksia, kuten widgetit, Pika-asetukset-integraation ja pikakuvakkeet.
+Tämä sivu käsittelee Android-kohtaisia ominaisuuksia, kuten widgetit, Pika-asetusten ruudut ja pikakuvakkeet.
 
 ## Synkronointi
 
@@ -39,61 +39,99 @@ Tällä vaihtoehdolla voit käyttää [[Johdanto Obsidian Synciin|Obsidian Synci
 
 Obsidian Androidille tarjoaa useita widget-vaihtoehtoja holvien ja muistiinpanojen nopeaan käyttöön aloitusnäytöltäsi. Saatavilla olevat widgetit:
 
-- **Avaa muistiinpano** — Avaa tietty muistiinpano
-- **Uusi muistiinpano** — Luo uusi muistiinpano
-- **Hae** — Käynnistä hakukysely
-- **Päivän muistiinpano** — Avaa päivän muistiinpano
-- **Avaa Obsidian** — Käynnistä sovellus
+- **Näytä muistiinpano** — Näytä muistiinpano ja sen sisältö aloitusnäytölläsi. Widget esittää yleisimmän Markdown-muotoilun, piilottaa alkulehdet ja näyttää enintään 500 riviä. Napauta widgetiä avataksesi valitun muistiinpanon.
+- **Uusi muistiinpano** — Luo uusi muistiinpano holviin.
+- **Päivän muistiinpano** — Avaa tämän päivän muistiinpano.
+- **Hae** — Avaa haku holvissa.
+- **Avaa Obsidian** — Käynnistä Obsidian-sovellus.
+
+### Widgetin lisääminen
+
+1. Pidä pitkään painettuna tyhjää kohtaa aloitusnäytölläsi.
+2. Valitse **Widgetit**.
+3. Etsi Obsidian ja valitse widget, jonka haluat lisätä.
 
 > [!note] Huomautus
-> Nämä widgetit ovat staattisia eivätkä näytä esikatseluja valitusta muistiinpanosta tai holvista.
+> Obsidian-widgetien kokoa voi muuttaa, ja niiden oletuskoko on 2×1. Muuta widgetin kokoa pitämällä sitä pitkään painettuna ja vetämällä sitten koonmuuttokahvoista.
 
-Widgetien lisääminen aloitusnäytölle:
-1. Pidä pitkään painettuna mitä tahansa kohtaa aloitusnäytölläsi
-2. Valitse "Widgetit"
-3. Etsi Obsidian ja valitse haluamasi widget.
+Voit lisätä useita saman tyyppisiä widgetejä eri muistiinpanojen avaamiseen tai eri hakujen suorittamiseen.
+
+### Widgetien mukauttaminen
+
+Määritä widget pitämällä sitä pitkään painettuna aloitusnäytölläsi ja valitsemalla **Muokkaa** tai **Määritä**.
 
 > [!note] Huomautus
-> Obsidian-widgetien kokoa voi muuttaa. Muuta widgetin kokoa pitämällä sitä pitkään painettuna ja vetämällä sitten koonmuuttokahvoista.
+> Kun valitset holvia, valitse holvi luettelosta tai valitse **Tällä hetkellä avoinna oleva holvi** käyttääksesi sitä holvia, joka on avoinna widgetiä käytettäessä.
+>
+> **Tällä hetkellä avoinna oleva holvi** on käytettävissä Uusi muistiinpano-, Päivän muistiinpano- ja Haku-widgeteille.
+>
+> ![[android-currently-open-vault-selection.png|400]]
 
-Voit lisätä useita saman tyyppisiä widgetejä eri tiedostojen avaamiseen tai eri hakukyselyjen käynnistämiseen.
+**Näytä muistiinpano** -widgetin määritysvaihtoehdot:
 
-Määritä widget pitämällä sitä pitkään painettuna aloitusnäytölläsi ja etsimällä "Muokkaa"- tai "Määritä"-vaihtoehto. Tämä mahdollistaa widgetin napautustoiminnon edellyttämien parametrien määrittämisen, kuten tiedoston tai polun, hakukyselyn ja holvin nimen.
+![[android-view-note-configuration.png|400]]
 
-Katso tämä [Googlen tukiartikkeli](https://support.google.com/android/answer/9450271?hl=en) lisätietoja Android-widgeteistä.
+**Uusi muistiinpano** -widgetin määritysvaihtoehdot:
+
+![[android-new-note-configuration.png|400]]
+
+**Päivän muistiinpano** -widgetin määritysvaihtoehdot:
+
+![[android-daily-note-configuration.png|400]]
+
+**Hae**-widgetin määritysvaihtoehdot:
+
+![[android-search-configuration.png|400]]
+
+> [!note] Päivitys aiemmasta versiosta
+> Aiemmassa versiossa luodut widgetit saattavat näyttää **Avaa Obsidian kerran päivittääksesi napauttamalla**. Avaa Obsidian viimeistelläksesi niiden päivityksen.
 
 ## Pika-asetusten ruudut
 
 Vaatii Android 7.0:n tai uudemman.
 
-Lisää Obsidianin Pika-asetusten ruutu nopeaa sovelluksen käyttöä varten ilmoitusalueeltasi. Toimii aloitusnäytöllä ja lukitusnäytöllä.
+Lisää Obsidianin Pika-asetusten ruutu nopeaa sovelluksen käyttöä varten ilmoitusalueeltasi.
+
+- **Avaa muistiinpano** — Avaa tietty muistiinpano.
+- **Uusi muistiinpano** — Luo uusi muistiinpano.
+- **Päivän muistiinpano** — Avaa tämän päivän muistiinpano.
+- **Hae** — Avaa haku.
+- **Avaa Obsidian** — Käynnistä Obsidian-sovellus.
 
 > [!note] Huomautus
-> Toisin kuin sovelluksen widgeteissä, samantyyppisiä Pika-asetusten ruutuja voi lisätä vain yhden.
+> Samantyyppisiä Pika-asetusten ruutuja voi lisätä vain yhden kutakin tyyppiä.
 
-Pika-asetusten ruudun lisääminen ilmoitusalueelle:
+Ruuduissa käytetään samoja vaihtoehtoja kuin vastaavissa widgeteissä. **Avaa muistiinpano** -ruutu sisältää **Holvi**-, **Muistiinpano**- ja **Avaa kohteessa** -vaihtoehdot, mutta ei Näytä muistiinpano -näyttöasetuksia.
 
-1. Avaa ilmoitusalue, yleensä pyyhkäisemällä alas tilarivistä. Huomautus: saatat joutua pyyhkäisemään toisen kerran nähdäksesi lisävaihtoehtoja.
-2. Valitse Pika-asetusten ruuduissa "Muokkaa" – tämä on yleensä samassa osiossa, jossa ovat kytkimet kuten Wi-Fi, Bluetooth ja näytön kiertolukko.
-3. Etsi ja valitse Obsidianin Pika-asetusten ruutu ja järjestä se haluamallasi tavalla.
-4. Määritä Pika-asetusten ruutu pitämällä sitä pitkään painettuna, jolloin määritysnäyttö avautuu.
+### Ruudun lisääminen
 
-Katso tämä [Googlen tukiartikkeli](https://support.google.com/android/answer/9083864?hl=en) lisätietoja Androidin Pika-asetuksista.
+1. Avaa ilmoitusalue, yleensä pyyhkäisemällä alas tilarivistä. Saatat joutua pyyhkäisemään toisen kerran nähdäksesi lisävaihtoehtoja.
+2. Valitse Pika-asetusten ruuduissa **Muokkaa**.
+3. Etsi Obsidianin ruutu ja vedä se haluamaasi paikkaan.
+4. Määritä ruutu pitämällä sitä pitkään painettuna.
 
-## Pikakuvakkeet
+Uusi muistiinpano-, Päivän muistiinpano- ja Haku-ruudut toimivat heti lisäämisen jälkeen. Ruudun napauttaminen suorittaa sen toiminnon sen sijaan, että avaisi määrityksen, käyttäen tällä hetkellä avoinna olevaa holvia, ellei tiettyä holvia ole valittu. Ruudun poistaminen tyhjentää sen asetukset.
+
+![[android-tiles.png|400]]
+
+## Sovelluksen pikakuvakkeet
 
 Vaatii Android 7.1:n tai uudemman.
 
 Obsidian tarjoaa sovelluksen pikakuvakkeita, joihin pääsee useilla tavoilla:
 
-- Paina pitkään Obsidianin sovelluskuvaketta
-- Vedä pikakuvake aloitusnäytölle
-- Käytä käynnistimen hakupalkin kautta (saatavilla useimmilla laitevalmistajilla)
+- Pidä pitkään painettuna Obsidianin sovelluskuvaketta.
+- Vedä pikakuvake aloitusnäytölle.
+- Hae Obsidiania käynnistimen hausta.
 
 Saatavilla olevat pikakuvakkeet:
 
-- **Avaa muistiinpano** — Avaa tietty muistiinpano holvissasi
-- **Päivän muistiinpano** — Siirry suoraan tämän päivän muistiinpanoon
+- **Uusi muistiinpano** — Luo uusi muistiinpano holviisi.
+- **Hallinnoi holveja** — Avaa holvinvalitsin holvien vaihtamiseksi.
+- **Tänään** — Avaa tämän päivän muistiinpano. (Vaatii Päivittäiset muistiinpanot -sisäänrakennetun lisäosan)
+- **Uusi yksilöllinen muistiinpano** — Luo uusi yksilöllinen muistiinpano. (Vaatii Uniikkien muistiinpanojen luonti -sisäänrakennetun lisäosan)
+
+![[android-app-shortcuts.png|400]]
 
 > [!note] Huomautus
 > Obsidian 1.11:n pikakuvakkeet eivät ole määritettävissä, ja ne uudistetaan myöhemmissä versioissa tarjoamaan dynaamisempia vaihtoehtoja, jotka on räätälöity muistiinpanoihisi.

@@ -4,9 +4,9 @@ aliases:
   - Obsidian/Aplicativo Android
 ---
 O aplicativo móvel Obsidian para Android traz poderosas capacidades de anotações para o seu dispositivo Android. Você pode baixá-lo no [Google Play](https://play.google.com/store/apps/details?id=md.obsidian) ou como um [arquivo APK](https://obsidian.md/pt-BR/download).
-Ele suporta versões do Android 5.1 e superiores.
+Ele suporta versões do Android 6.0 e superiores.
 
-Esta página cobre recursos específicos do Android, incluindo widgets, integração com Configurações Rápidas e atalhos.
+Esta página cobre recursos específicos do Android, incluindo widgets, blocos de Configurações Rápidas e atalhos.
 
 ## Sincronização
 
@@ -41,61 +41,99 @@ Com esta opção, você pode usar o [[Introdução ao Obsidian Sync|Obsidian Syn
 
 O Obsidian para Android oferece várias opções de widgets para acessar rapidamente seus cofres e notas a partir da tela inicial. Os widgets disponíveis incluem:
 
-- **Abrir Nota** — Abrir uma nota específica
-- **Nova Nota** — Criar uma nova nota
-- **Pesquisa** — Iniciar uma consulta de pesquisa
-- **Nota Diária** — Abrir sua nota diária
-- **Abrir Obsidian** — Iniciar o aplicativo
+- **Visualizar nota** — Mostra uma nota e seu conteúdo na sua tela inicial. O widget renderiza formatação Markdown comum, oculta o frontmatter e limita a 500 linhas. Toque no widget para abrir a nota selecionada.
+- **Nova nota** — Criar uma nova nota em um cofre.
+- **Nota diária** — Abrir a nota diária de hoje.
+- **Pesquisa** — Abrir a pesquisa em um cofre.
+- **Abrir Obsidian** — Iniciar o aplicativo Obsidian.
+
+### Adicionar um widget
+
+1. Toque e segure em uma área vazia da sua tela inicial.
+2. Selecione **Widgets**.
+3. Encontre o Obsidian e selecione o widget que deseja adicionar.
 
 > [!note] Nota
-> Esses widgets são estáticos e não mostram nenhuma visualização da nota ou cofre selecionado.
+> Os widgets do Obsidian podem ser redimensionados e têm tamanho padrão de 2x1. Para redimensionar um widget, toque e segure-o, depois arraste as alças de redimensionamento.
 
-Para adicionar widgets à sua tela inicial:
-1. Toque e segure em qualquer lugar da sua tela inicial
-2. Selecione "Widgets"
-3. Encontre o Obsidian e selecione o widget que deseja usar.
+Você pode adicionar múltiplos widgets do mesmo tipo para abrir diferentes notas ou executar diferentes pesquisas.
+
+### Personalizando widgets
+
+Para configurar um widget, toque e segure-o na sua tela inicial, depois selecione **Editar** ou **Configurar**.
 
 > [!note] Nota
-> Os widgets do Obsidian podem ser redimensionados. Para redimensionar um widget, toque e segure-o, depois arraste as alças de redimensionamento.
+> Ao selecionar um cofre, escolha um da lista ou selecione **Cofre aberto atualmente** para usar qualquer cofre que esteja aberto quando você usar o widget.
+>
+> **Cofre aberto atualmente** está disponível para os widgets Nova nota, Nota diária e Pesquisa.
+>
+> ![[android-currently-open-vault-selection.png|400]]
 
-Você pode adicionar múltiplos widgets do mesmo tipo para abrir diferentes arquivos ou acionar diferentes consultas de pesquisa.
+Opções de configuração do widget **Visualizar nota**:
 
-Para configurar um widget, pressione e segure-o na sua tela inicial, depois encontre a opção "Editar" ou "Configurar". Isso permitirá que você especifique os parâmetros específicos necessários para a ação de toque desse widget funcionar, como Arquivo ou Caminho, Consulta de Pesquisa e Nome do cofre.
+![[android-view-note-configuration.png|400]]
 
-Veja este [artigo de suporte do Google](https://support.google.com/android/answer/9450271?hl=en) para mais informações sobre Widgets do Android.
+Opções de configuração do widget **Nova nota**:
+
+![[android-new-note-configuration.png|400]]
+
+Opções de configuração do widget **Nota diária**:
+
+![[android-daily-note-configuration.png|400]]
+
+Opções de configuração do widget **Pesquisa**:
+
+![[android-search-configuration.png|400]]
+
+> [!note] Atualizando de uma versão anterior
+> Widgets criados em uma versão anterior podem mostrar **Toque para abrir o Obsidian uma vez para atualizar**. Abra o Obsidian para concluir a atualização deles.
 
 ## Blocos de Configurações Rápidas
 
 Requer Android 7.0 ou superior.
 
-Adicione um bloco de Configurações Rápidas do Obsidian para acesso rápido ao aplicativo a partir da cortina de notificações. Funciona na sua Tela Inicial e na Tela de Bloqueio.
+Adicione um bloco de Configurações Rápidas do Obsidian para acesso rápido ao aplicativo a partir da cortina de notificações.
+
+- **Abrir nota** — Abrir uma nota específica.
+- **Nova nota** — Criar uma nova nota.
+- **Nota diária** — Abrir a nota diária de hoje.
+- **Pesquisa** — Abrir a pesquisa.
+- **Abrir Obsidian** — Iniciar o aplicativo Obsidian.
 
 > [!note] Nota
-> Diferentemente dos widgets de aplicativos, você só pode adicionar um bloco de Configurações Rápidas do mesmo tipo.
+> Você só pode adicionar um bloco de Configurações Rápidas de cada tipo.
 
-Para adicionar um bloco de configurações rápidas à sua cortina de notificações:
+Os blocos usam as mesmas opções dos widgets correspondentes. O bloco **Abrir nota** inclui **Cofre**, **Nota** e **Abrir em**, mas não as opções de exibição de Visualizar nota.
 
-1. Acesse sua cortina de notificações, normalmente deslizando para baixo a partir da barra de status. Nota: pode ser necessário deslizar mais uma vez para ver mais opções.
-2. Nos blocos de Configurações Rápidas, selecione "Editar" — geralmente é a mesma seção onde ficam os botões como Wi-Fi, Bluetooth e Bloqueio de Orientação.
-3. Encontre e selecione um bloco de Configurações Rápidas do Obsidian, depois reorganize-o como preferir.
-4. Para configurar um bloco de Configurações Rápidas, toque e segure-o para abrir a tela de configuração.
+### Adicionar um bloco
 
-Veja este [artigo de suporte do Google](https://support.google.com/android/answer/9083864?hl=en) para mais informações sobre Configurações Rápidas do Android.
+1. Abra sua cortina de notificações, normalmente deslizando para baixo a partir da barra de status. Pode ser necessário deslizar novamente para ver mais opções.
+2. Selecione **Editar** nos blocos de Configurações Rápidas.
+3. Encontre um bloco do Obsidian e arraste-o para onde desejar.
+4. Para configurar um bloco, toque e segure-o.
 
-## Atalhos
+Os blocos Nova nota, Nota diária e Pesquisa funcionam assim que você os adiciona. Tocar em um executa sua ação em vez de abrir sua configuração, usando o cofre aberto atualmente, a menos que você tenha escolhido um cofre específico. Remover um bloco limpa suas configurações.
+
+![[android-tiles.png|400]]
+
+## Atalhos do aplicativo
 
 Requer Android 7.1 ou superior.
 
 O Obsidian fornece atalhos de aplicativo que podem ser acessados de várias maneiras:
 
-- Pressionar e segurar o ícone do aplicativo Obsidian
-- Arrastar o ícone do atalho para sua tela inicial
-- Acessar pela barra de pesquisa do seu launcher (disponível na maioria dos fabricantes de dispositivos)
+- Toque e segure o ícone do aplicativo Obsidian.
+- Arraste um atalho para sua tela inicial.
+- Pesquise por Obsidian no seu launcher.
 
 Atalhos disponíveis:
 
-- **Abrir nota** — Abrir uma nota específica no seu cofre
-- **Nota diária** — Ir diretamente para a nota diária de hoje
+- **Nova nota** — Criar uma nova nota no seu cofre.
+- **Gerenciar cofres** — Abrir o seletor de cofres para trocar de cofre.
+- **Hoje** — Abrir a nota diária de hoje. (Requer o plugin principal Notas Diárias)
+- **Nova nota única** — Criar uma nova nota única. (Requer o plugin principal Criador de Nota Única)
+
+![[android-app-shortcuts.png|400]]
 
 > [!note] Nota
 > Os atalhos no Obsidian 1.11 não são configuráveis e serão reformulados em versões posteriores para oferecer opções mais dinâmicas adaptadas às suas notas específicas.
