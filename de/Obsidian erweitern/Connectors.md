@@ -89,7 +89,7 @@ Um manuell zu installieren, kopiere die Ordner in `plugins/obsidian/skills/` in 
 | Skill               | Was er tut                                                                                                                    |
 | ------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
 | `obsidian-markdown` | [[Obsidian Flavored Markdown]]-Notizen erstellen und bearbeiten.                                                              |
-| `obsidian-bases`    | [[Bases-Syntax|Basen]] mit Ansichten, Filtern, Formeln und Zusammenfassungen erstellen und bearbeiten.                        |
+| `obsidian-bases`    | [[Bases-Syntax\|Basen]] mit Ansichten, Filtern, Formeln und Zusammenfassungen erstellen und bearbeiten.                        |
 | `json-canvas`       | [[Canvas]]-Dateien im [JSON Canvas](https://jsoncanvas.org/)-Format erstellen und bearbeiten.                                 |
 | `obsidian-cli`      | Über [[Obsidian CLI]] mit deinem Vault interagieren, einschließlich Erweiterungs- und Themenentwicklung.                      |
 | `obsidian-headless` | Vaults über die Kommandozeile mit [[Obsidian Headless]] synchronisieren und veröffentlichen.                                  |

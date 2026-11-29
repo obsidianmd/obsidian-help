@@ -89,7 +89,7 @@ Pentru a instala manual, copiază directoarele din `plugins/obsidian/skills/` î
 | Abilitate           | Ce face                                                                                                                       |
 | ------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
 | `obsidian-markdown` | Creează și editează notițe în [[Markdown specific Obsidian]].                                                                 |
-| `obsidian-bases`    | Creează și editează [[Sintaxă Baze|Baze]] cu vizualizări, filtre, formule și sumarizări.                                      |
+| `obsidian-bases`    | Creează și editează [[Sintaxă Baze\|Baze]] cu vizualizări, filtre, formule și sumarizări.                                      |
 | `json-canvas`       | Creează și editează fișiere [[Canvas]] folosind formatul [JSON Canvas](https://jsoncanvas.org/).                               |
 | `obsidian-cli`      | Interacționează cu seiful tău prin [[Obsidian CLI]], inclusiv dezvoltarea de module și teme.                                   |
 | `obsidian-headless` | Sincronizează și publică seifuri din linia de comandă cu [[Obsidian Headless]].                                               |

@@ -89,7 +89,7 @@ Kézi telepítéshez másold a `plugins/obsidian/skills/` mappákat az ágensed 
 | Képesség            | Funkció                                                                                                                       |
 | ------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
 | `obsidian-markdown` | [[Obsidian Flavored Markdown]] jegyzetek létrehozása és szerkesztése.                                                         |
-| `obsidian-bases`    | [[Bázisok szintaxisa|Bázisok]] létrehozása és szerkesztése nézetekkel, szűrőkkel, képletekkel és összegzésekkel.              |
+| `obsidian-bases`    | [[Bázisok szintaxisa\|Bázisok]] létrehozása és szerkesztése nézetekkel, szűrőkkel, képletekkel és összegzésekkel.              |
 | `json-canvas`       | [[Canvas]] fájlok létrehozása és szerkesztése a [JSON Canvas](https://jsoncanvas.org/) formátum használatával.                 |
 | `obsidian-cli`      | Interakció a széfeddel az [[Obsidian CLI]] segítségével, beleértve a bővítmény- és témafejlesztést.                           |
 | `obsidian-headless` | Széfek szinkronizálása és publikálása parancssorból az [[Obsidian Headless]] segítségével.                                     |

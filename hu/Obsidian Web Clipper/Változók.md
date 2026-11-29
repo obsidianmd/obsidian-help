@@ -30,9 +30,9 @@ A fő tartalomváltozó a `{{content}}`, amely a cikk tartalmát, a [[Kiemelő|k
 | `{{highlights}}`    | [[Kiemelő\|Kiemelések]] szöveggel és időbélyegekkel                           |
 | `{{image}}`         | Közösségi megosztási kép URL-je                                                |
 | `{{language}}`      | Az oldal nyelve                                                                |
-| `{{model}}`         | [[Interpreter|Értelmező]] modell neve                                                      |
-| `{{modelId}}`       | [[Interpreter|Értelmező]] modell azonosítója                                               |
-| `{{modelProvider}}` | [[Interpreter|Értelmező]] modell szolgáltatója                                             |
+| `{{model}}`         | [[Interpreter\|Értelmező]] modell neve                                                      |
+| `{{modelId}}`       | [[Interpreter\|Értelmező]] modell azonosítója                                               |
+| `{{modelProvider}}` | [[Interpreter\|Értelmező]] modell szolgáltatója                                             |
 | `{{published}}`     | Publikálás dátuma, formázható a `date` szűrővel                               |
 | `{{selection}}`     | Kijelölés Markdown formátumban                                                 |
 | `{{selectionHtml}}` | Kijelölés HTML formátumban                                                     |

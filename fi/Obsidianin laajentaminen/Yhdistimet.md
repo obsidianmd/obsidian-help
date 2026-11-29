@@ -89,7 +89,7 @@ Manuaalista asennusta varten kopioi kansiot hakemistosta `plugins/obsidian/skill
 | Taito               | Mitä se tekee                                                                                                                 |
 | ------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
 | `obsidian-markdown` | Luo ja muokkaa [[Obsidian Flavored Markdown]] -muistiinpanoja.                                                                |
-| `obsidian-bases`    | Luo ja muokkaa [[Kantojen syntaksi|kantoja]] näkymien, suodattimien, kaavojen ja yhteenvetojen kanssa.                        |
+| `obsidian-bases`    | Luo ja muokkaa [[Kantojen syntaksi\|kantoja]] näkymien, suodattimien, kaavojen ja yhteenvetojen kanssa.                        |
 | `json-canvas`       | Luo ja muokkaa [[Canvas]]-tiedostoja [JSON Canvas](https://jsoncanvas.org/) -muodossa.                                       |
 | `obsidian-cli`      | Vuorovaikuta holvisi kanssa [[Obsidian CLI]]:n kautta, mukaan lukien lisäosien ja teemojen kehitys.                           |
 | `obsidian-headless` | Synkronoi ja julkaise holveja komentoriviltä [[Obsidian Headless]]-työkalulla.                                                |

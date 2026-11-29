@@ -89,7 +89,7 @@ Para instalar manualmente, copie as pastas em `plugins/obsidian/skills/` para a 
 | Habilidade          | O que faz                                                                                                                     |
 | ------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
 | `obsidian-markdown` | Criar e editar notas em [[Obsidian Flavored Markdown]].                                                                       |
-| `obsidian-bases`    | Criar e editar [[Sintaxe de Bases|Bases]] com vistas, filtros, fórmulas e resumos.                                            |
+| `obsidian-bases`    | Criar e editar [[Sintaxe de Bases\|Bases]] com vistas, filtros, fórmulas e resumos.                                            |
 | `json-canvas`       | Criar e editar ficheiros [[Canvas]] usando o formato [JSON Canvas](https://jsoncanvas.org/).                                  |
 | `obsidian-cli`      | Interagir com o seu cofre através do [[Obsidian CLI]], incluindo desenvolvimento de plugins e temas.                          |
 | `obsidian-headless` | Sincronizar e publicar cofres a partir da linha de comandos com o [[Obsidian Headless]].                                      |

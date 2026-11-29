@@ -89,8 +89,8 @@ Per installare manualmente, copia le cartelle in `plugins/obsidian/skills/` nell
 | Skill               | Cosa fa                                                                                                                       |
 | ------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
 | `obsidian-markdown` | Crea e modifica note in [[Markdown stile Obsidian]].                                                                          |
-| `obsidian-bases`    | Crea e modifica [[Sintassi di Base|Base]] con viste, filtri, formule e riepiloghi.                                            |
-| `json-canvas`       | Crea e modifica file [[Lavagna|Canvas]] usando il formato [JSON Canvas](https://jsoncanvas.org/).                             |
+| `obsidian-bases`    | Crea e modifica [[Sintassi di Base\|Base]] con viste, filtri, formule e riepiloghi.                                            |
+| `json-canvas`       | Crea e modifica file [[Lavagna\|Canvas]] usando il formato [JSON Canvas](https://jsoncanvas.org/).                             |
 | `obsidian-cli`      | Interagisci con il tuo vault tramite [[Obsidian CLI]], incluso lo sviluppo di plugin e temi.                                  |
 | `obsidian-headless` | Sincronizza e pubblica vault dalla riga di comando con [[Obsidian Headless]].                                                 |
 | `defuddle`          | Estrai Markdown pulito da pagine web usando [Defuddle](https://github.com/kepano/defuddle).                                   |

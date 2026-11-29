@@ -44,7 +44,7 @@ Visninger kan vises med forskjellige oppsett, inkludert som ![[lucide-table.svg#
 
 | Oppsett                   | Beskrivelse                                                                                                   | App&nbsp;versjon |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------- | ---------------- |
-| [[Tabell-visning\|Tabell]] | Vis filer som rader i en tabell. Kolonner fylles ut fra [[Egenskaper|egenskaper]] i notatene dine.            | 1.9              |
+| [[Tabell-visning\|Tabell]] | Vis filer som rader i en tabell. Kolonner fylles ut fra [[Egenskaper\|egenskaper]] i notatene dine.            | 1.9              |
 | [[Kort-visning\|Kort]]     | Vis filer som et rutenett med kort. Lar deg opprette gallerilignende visninger med bilder.                    | 1.9              |
 | [[Liste-visning\|Liste]]   | Vis filer som en [[Grunnleggende formateringssyntaks#Lister\|liste]] med punktmerking eller nummererte markører. | 1.10             |
 | [[Kanban-visning\|Kanban]] | Vis filer som kort organisert i kolonner basert på en gruppert egenskap.                                      | 1.14             |

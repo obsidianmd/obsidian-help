@@ -30,9 +30,9 @@ Pääsisältömuuttuja on `{{content}}`, joka sisältää artikkelin sisällön,
 | `{{highlights}}`    | [[Korostustyökalu\|Korostukset]] tekstin ja aikaleimojen kanssa                |
 | `{{image}}`         | Sosiaalisen jakamisen kuvan URL                                                |
 | `{{language}}`      | Sivun kieli                                                                    |
-| `{{model}}`         | [[Tulkki|Tulkin]] mallin nimi                                                  |
-| `{{modelId}}`       | [[Tulkki|Tulkin]] mallin tunnus                                                |
-| `{{modelProvider}}` | [[Tulkki|Tulkin]] mallin tarjoaja                                              |
+| `{{model}}`         | [[Tulkki\|Tulkin]] mallin nimi                                                  |
+| `{{modelId}}`       | [[Tulkki\|Tulkin]] mallin tunnus                                                |
+| `{{modelProvider}}` | [[Tulkki\|Tulkin]] mallin tarjoaja                                              |
 | `{{published}}`     | Julkaisupäivä, voidaan muotoilla `date`-suodattimella                          |
 | `{{selection}}`     | Valinta Markdown-muodossa                                                      |
 | `{{selectionHtml}}` | Valinta HTML-muodossa                                                          |

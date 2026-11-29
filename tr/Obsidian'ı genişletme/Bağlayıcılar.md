@@ -90,7 +90,7 @@ Elle yüklemek için `plugins/obsidian/skills/` içindeki klasörleri ajanınız
 | ------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
 | `obsidian-markdown` | [[Obsidian Flavored Markdown]] notları oluşturma ve düzenleme.                                                                |
 | `obsidian-bases`    | Görünümler, filtreler, formüller ve özetlerle [[Tabanlar söz dizimi\|Tabanlar]] oluşturma ve düzenleme.                       |
-| `json-canvas`       | [JSON Canvas](https://jsoncanvas.org/) biçimini kullanarak [[Tuval|Canvas]] dosyaları oluşturma ve düzenleme.                 |
+| `json-canvas`       | [JSON Canvas](https://jsoncanvas.org/) biçimini kullanarak [[Tuval\|Canvas]] dosyaları oluşturma ve düzenleme.                 |
 | `obsidian-cli`      | Eklenti ve tema geliştirme dahil olmak üzere [[Obsidian CLI]] aracılığıyla kasanızla etkileşim kurma.                         |
 | `obsidian-headless` | [[Obsidian Headless]] ile komut satırından kasaları senkronize etme ve yayınlama.                                              |
 | `defuddle`          | [Defuddle](https://github.com/kepano/defuddle) kullanarak web sayfalarından temiz Markdown çıkarma.                           |

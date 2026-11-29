@@ -30,9 +30,9 @@ Hlavní obsahová proměnná je `{{content}}`, která obsahuje obsah článku, n
 | `{{highlights}}`    | [[Zvýrazňovač\|Zvýrazněné části]] s textem a časovými značkami                 |
 | `{{image}}`         | URL obrázku pro sdílení na sociálních sítích                                   |
 | `{{language}}`      | Jazyk stránky                                                                  |
-| `{{model}}`         | Název modelu [[Překladač|Překladače]]                                          |
-| `{{modelId}}`       | ID modelu [[Překladač|Překladače]]                                             |
-| `{{modelProvider}}` | Poskytovatel modelu [[Překladač|Překladače]]                                   |
+| `{{model}}`         | Název modelu [[Překladač\|Překladače]]                                          |
+| `{{modelId}}`       | ID modelu [[Překladač\|Překladače]]                                             |
+| `{{modelProvider}}` | Poskytovatel modelu [[Překladač\|Překladače]]                                   |
 | `{{published}}`     | Datum publikování, lze formátovat pomocí filtru `date`                         |
 | `{{selection}}`     | Výběr ve formátu Markdown                                                      |
 | `{{selectionHtml}}` | Výběr ve formátu HTML                                                          |

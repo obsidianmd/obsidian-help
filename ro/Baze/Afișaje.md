@@ -46,7 +46,7 @@ Vizualizările pot fi afișate cu aspecte diferite, inclusiv ca ![[lucide-table.
 
 | Aspect                | Descriere                                                                                   | Versiune&nbsp;aplicație |
 | --------------------- | --------------------------------------------------------------------------------------------- | ---------------- |
-| [[Afișaj tabel\|Tabel]] | Afișează fișierele ca rânduri într-un tabel. Coloanele sunt populate din [[Proprietăți|proprietăți]] din notele tale.    | 1.9              |
+| [[Afișaj tabel\|Tabel]] | Afișează fișierele ca rânduri într-un tabel. Coloanele sunt populate din [[Proprietăți\|proprietăți]] din notele tale.    | 1.9              |
 | [[Afișaj carduri\|Carduri]] | Afișează fișierele ca o grilă de carduri. Îți permite să creezi vizualizări de tip galerie cu imagini.             | 1.9              |
 | [[Afișaj listă\|Listă]]   | Afișează fișierele ca o [[Sintaxă de bază pentru formatare#Lists\|listă]] cu marcaje sub formă de puncte sau numere. | 1.10             |
 | [[Afișaj Kanban\|Kanban]] | Afișează fișierele ca carduri organizate în coloane pe baza unei proprietăți grupate.                   | 1.14             |

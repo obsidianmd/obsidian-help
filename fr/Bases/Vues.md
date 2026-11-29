@@ -45,7 +45,7 @@ Les vues peuvent être affichées avec différentes dispositions, notamment en !
 
 | Disposition                        | Description                                                                                                                    | Version&nbsp;app |
 | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ | ---------------- |
-| [[Tableau]]           | Affiche les fichiers sous forme de lignes dans un tableau. Les colonnes sont remplies à partir des [[Propriétés|propriétés]] de vos notes. | 1.9              |
+| [[Tableau]]           | Affiche les fichiers sous forme de lignes dans un tableau. Les colonnes sont remplies à partir des [[Propriétés\|propriétés]] de vos notes. | 1.9              |
 | [[Galerie]]                        | Affiche les fichiers sous forme de grille. Permet de créer des vues de type galerie avec des images.                          | 1.9              |
 | [[Liste]]               | Affiche les fichiers sous forme de [[Syntaxe de mise en forme de base#Listes\|liste]] avec des puces ou des numéros.          | 1.10             |
 | [[Kanban]]              | Affiche les fichiers sous forme de cartes organisées en colonnes basées sur une propriété groupée.                             | 1.14             |
