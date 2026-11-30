@@ -38,7 +38,7 @@ Alternately, you can
 - [[Sync your notes across devices|Sync]] any changes with your syncing service.
 - Use a community plugin to create a snippet from within Obsidian. 
 
-Once enabled, Obsidian will automatically detect changes to CSS snippets and apply them when you save the file. 
+After you enable a CSS snippet, Obsidian automatically applies changes whenever you save the file. 
 
 > [!tip] You don’t need to restart Obsidian for changes to take effect. However, you might need to use the [[Command palette]] command to Reload Obsidian without saving to see changes in the current theme or note.
 
