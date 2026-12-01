@@ -132,8 +132,8 @@ Available shortcuts:
 
 - **New note** — Create a new note in your vault.
 - **Manage vaults** — Open the vault chooser to switch vaults.
-- **Today** — Open today's daily note. (Requires Daily Notes core plugin)
-- **New unique note** — Create a new unique note. (Requires Unique Note Creator core plugin)
+- **Today** — Open today's daily note. (Requires Daily notes core plugin)
+- **New unique note** — Create a new unique note. (Requires Unique note creator core plugin)
 
 ![[android-app-shortcuts.png|400]]
 

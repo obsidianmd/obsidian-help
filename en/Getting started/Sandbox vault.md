@@ -16,10 +16,10 @@ You can open the sandbox vault in multiple ways. In all cases, it opens separate
 2. Next to the **vault switcher**, press the **Help** icon ![[obsidian-icon-help.svg#icon]].
 3. Select **Open** next to the **Sandbox vault** option.
 
-**Command Palette**
+**Command palette**
 
-1. Enable the **command palette** core plugin.
-2. Open the **command palette**.
+1. Enable the **Command palette** core plugin.
+2. Open the **Command palette**.
 3. Search for **Open sandbox vault**.
 4. Press **Enter** or select the item to open the sandbox vault.
 ## Close the sandbox vault

@@ -229,7 +229,7 @@ Auto-generate Wikilinks for `[[links]]` and `![[images]]` instead of Markdown li
 
 #### Show all file types
 
-Show files with any extension even if Obsidian can't open them natively, so you can link to them and see them in File Explorer and Quick Switcher.
+Show files with any extension even if Obsidian can't open them natively, so you can link to them and see them in File explorer and Quick switcher.
 
 ### Trash
 
@@ -249,7 +249,7 @@ What happens to a file after you delete it. Options include:
 
 #### Excluded files
 
-Excluded files will be hidden in [[Search]], [[Graph View]], and Unlinked Mentions ([[Backlinks]] and [[Outgoing links]]), and less noticeable in [[Quick Switcher ]] and link suggestions. Select **Manage** to configure excluded files.
+Excluded files will be hidden in [[Search]], [[Graph view]], and Unlinked Mentions ([[Backlinks]] and [[Outgoing links]]), and less noticeable in [[Quick switcher]] and link suggestions. Select **Manage** to configure excluded files.
 
 #### Override config folder
 

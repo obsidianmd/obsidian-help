@@ -6,7 +6,7 @@ Quick switcher is a [[Core plugins|core plugin]] that lets you search and open n
 
 ## Open Quick switcher
 
-There are several ways to open Quick Switcher, when it's enabled:
+There are several ways to open Quick switcher, when it's enabled:
 - Press `Ctrl+O` (or `Cmd+O` on macOS) to open the Quick switcher;
 - On desktop, select **File** → **Open Quickly...** in the app menu;
 - On mobile, when you're not editing a note, tap the plus icon at bottom center of the app.

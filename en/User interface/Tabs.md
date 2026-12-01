@@ -71,7 +71,7 @@ You can resize sidebars similarly to make more space for the tab groups in the m
 
 **Command palette:**
 
-- Open the Command Palette, and select **Move current tab to new window**.
+- Open the Command palette, and select **Move current tab to new window**.
 
 ### Move a tab to a different window
 
