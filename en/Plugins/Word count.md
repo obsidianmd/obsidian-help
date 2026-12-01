@@ -1,5 +1,5 @@
 ---
-description: Learn about the Word Count core plugin.
+description: Learn about the Word count core plugin.
 permalink: plugins/word-count
 ---
 Word count is a [[Core plugins|core plugin]] that displays the number of words and characters of the active note.
