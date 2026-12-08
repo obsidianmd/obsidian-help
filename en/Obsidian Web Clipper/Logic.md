@@ -242,6 +242,6 @@ Conditionals and loops can be combined:
 Template logic is processed in the following order:
 
 1. **Template logic** — `{% if %}`, `{% for %}`, `{% set %}`, and `{{variables}}` are evaluated first
-2. **Prompt variables** — [[Variables#Prompt variables|Prompt variables]] like `{{"summarize this"|prompt}}` are sent to the Interpreter after template logic is complete
+2. **Prompt variables** — [[Variables#Prompt variables|Prompt variables]] like `{{"summarize this"}}` are sent to the Interpreter after template logic is complete
 
 This means you can use template logic to construct prompts dynamically, but prompt results are not available for use in conditionals or loops.
