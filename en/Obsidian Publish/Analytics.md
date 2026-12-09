@@ -37,7 +37,7 @@ document.head.appendChild(analyticsScript);
  The same approach can be used for [Fathom Analytics](https://usefathom.com/). Note the change from `data-domain` to `data-site` — different analytics providers may have a different format for how the script should be inserted.
 
 ```javascript
-var fathom = analyticsScript.createElement('script');
+var analyticsScript = document.createElement('script');
 analyticsScript.defer = true;
 analyticsScript.setAttribute('data-site', 'yourdomain.com');
 analyticsScript.src = 'https://cdn.usefathom.com/script.js';
