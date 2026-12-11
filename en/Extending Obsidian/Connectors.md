@@ -9,7 +9,7 @@ aliases:
   - /skills
 cssclasses:
 ---
-Connectors let you easily give agents access to Obsidian, while keeping total ownership of your data. Obsidian Connectors are available for apps including Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes, Kiro, Muse, OpenCode, and [many more](https://agentskills.io/clients).
+Connectors let you easily give agents access to Obsidian, while keeping total ownership of your data. Obsidian Connectors are available for apps including Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes, Kiro, Muse, OpenClaw, OpenCode, and [many more](https://agentskills.io/clients).
 
 That means your agents can learn how to:
 
@@ -75,6 +75,14 @@ hermes plugins install obsidian
 
 ```shell
 kiro-cli powers install obsidian
+```
+
+### OpenClaw
+
+Install [Obsidian](https://clawhub.ai/obsidian/plugins/obsidian) from ClawHub with the OpenClaw CLI:
+
+```shell
+openclaw plugins install @obsidian/obsidian
 ```
 
 ### GitHub Copilot, OpenCode, and other agents
