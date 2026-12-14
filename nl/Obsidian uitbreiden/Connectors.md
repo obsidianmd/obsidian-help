@@ -40,10 +40,10 @@ Voeg [Obsidian](https://chatgpt.com/plugins/plugins_6aee4fde227881919d61b034b1c3
 
 ### Antigravity
 
-Voer in de Antigravity CLI het volgende uit:
+Installeer [Obsidian](https://antigravity.google/docs/marketplace/?plugin=obsidian#browse-marketplace-plugins) vanuit de Antigravity Marketplace, of voer het volgende uit:
 
 ```shell
-agy plugin install https://github.com/obsidianmd/obsidian-skills
+agy plugin install obsidian@antigravity-plugins-partners
 ```
 
 ### Grok Bot

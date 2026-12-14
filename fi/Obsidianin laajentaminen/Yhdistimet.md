@@ -40,10 +40,10 @@ Lisää [Obsidian](https://chatgpt.com/plugins/plugins_6aee4fde227881919d61b034b
 
 ### Antigravity
 
-Suorita Antigravity-komentorivikäyttöliittymässä:
+Asenna [Obsidian](https://antigravity.google/docs/marketplace/?plugin=obsidian#browse-marketplace-plugins) Antigravity Marketplacesta tai suorita:
 
 ```shell
-agy plugin install https://github.com/obsidianmd/obsidian-skills
+agy plugin install obsidian@antigravity-plugins-partners
 ```
 
 ### Grok Bot

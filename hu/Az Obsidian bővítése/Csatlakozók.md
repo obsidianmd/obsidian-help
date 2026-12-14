@@ -40,10 +40,10 @@ Add hozzá az [Obsidiant](https://chatgpt.com/plugins/plugins_6aee4fde227881919d
 
 ### Antigravity
 
-Az Antigravity CLI-ben futtasd:
+Telepítsd az [Obsidiant](https://antigravity.google/docs/marketplace/?plugin=obsidian#browse-marketplace-plugins) az Antigravity Marketplace-ből, vagy futtasd:
 
 ```shell
-agy plugin install https://github.com/obsidianmd/obsidian-skills
+agy plugin install obsidian@antigravity-plugins-partners
 ```
 
 ### Grok Bot

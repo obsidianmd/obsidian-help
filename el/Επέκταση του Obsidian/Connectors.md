@@ -40,10 +40,10 @@ claude plugin install obsidian@obsidian-skills
 
 ### Antigravity
 
-Στο CLI του Antigravity, εκτελέστε:
+Εγκαταστήστε το [Obsidian](https://antigravity.google/docs/marketplace/?plugin=obsidian#browse-marketplace-plugins) από το Antigravity Marketplace, ή εκτελέστε:
 
 ```shell
-agy plugin install https://github.com/obsidianmd/obsidian-skills
+agy plugin install obsidian@antigravity-plugins-partners
 ```
 
 ### Grok Bot
