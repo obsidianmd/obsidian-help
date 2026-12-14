@@ -6,7 +6,7 @@ cover: Attachments/Connectors cover.jpg
 cssclasses: null
 description: Hubungkan Obsidian ke agen AI agar mereka dapat bekerja dengan vault Anda dan format file Obsidian.
 ---
-Konektor memungkinkan Anda dengan mudah memberikan akses agen ke Obsidian, sambil tetap memiliki kepemilikan penuh atas data Anda. Konektor Obsidian tersedia untuk aplikasi termasuk Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes, Kiro, Muse, OpenCode, dan [banyak lagi](https://agentskills.io/clients).
+Konektor memungkinkan Anda dengan mudah memberikan akses agen ke Obsidian, sambil tetap memiliki kepemilikan penuh atas data Anda. Konektor Obsidian tersedia untuk aplikasi termasuk Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes, Kiro, Muse, OpenClaw, OpenCode, dan [banyak lagi](https://agentskills.io/clients).
 
 Ini berarti agen Anda dapat mempelajari cara:
 
@@ -72,6 +72,14 @@ hermes plugins install obsidian
 
 ```shell
 kiro-cli powers install obsidian
+```
+
+### OpenClaw
+
+Pasang [Obsidian](https://clawhub.ai/obsidian/plugins/obsidian) dari ClawHub, atau jalankan:
+
+```shell
+openclaw plugins install @obsidian/obsidian
 ```
 
 ### GitHub Copilot, OpenCode, dan agen lainnya

@@ -6,7 +6,7 @@ cover: Attachments/Connectors cover.jpg
 cssclasses: null
 description: 'Kapcsold össze az Obsidiant AI-ügynökökkel, hogy dolgozhassanak a tárolóddal és az Obsidian fájlformátumaival.'
 ---
-A csatlakozók lehetővé teszik, hogy egyszerűen hozzáférést adj az ágenseknek az Obsidianhoz, miközben teljes mértékben megtartod az adataid feletti tulajdonjogot. Az Obsidian csatlakozók elérhetők olyan alkalmazásokhoz, mint a Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes, Kiro, Muse, OpenCode és [sok más](https://agentskills.io/clients).
+A csatlakozók lehetővé teszik, hogy egyszerűen hozzáférést adj az ágenseknek az Obsidianhoz, miközben teljes mértékben megtartod az adataid feletti tulajdonjogot. Az Obsidian csatlakozók elérhetők olyan alkalmazásokhoz, mint a Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes, Kiro, Muse, OpenClaw, OpenCode és [sok más](https://agentskills.io/clients).
 
 Ez azt jelenti, hogy az ágenseid megtanulhatják, hogyan:
 
@@ -72,6 +72,14 @@ hermes plugins install obsidian
 
 ```shell
 kiro-cli powers install obsidian
+```
+
+### OpenClaw
+
+Telepítsd az [Obsidiant](https://clawhub.ai/obsidian/plugins/obsidian) a ClawHub-ról, vagy futtasd:
+
+```shell
+openclaw plugins install @obsidian/obsidian
 ```
 
 ### GitHub Copilot, OpenCode és más ágensek

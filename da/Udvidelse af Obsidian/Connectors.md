@@ -6,7 +6,7 @@ cover: Attachments/Connectors cover.jpg
 cssclasses: null
 description: 'Forbind Obsidian med AI-agenter, så de kan arbejde med din vault og Obsidians filformater.'
 ---
-Connectors lader dig nemt give agenter adgang til Obsidian, samtidig med at du bevarer fuldt ejerskab over dine data. Obsidian Connectors er tilgængelige til applikationer som Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes, Kiro, Muse, OpenCode og [mange flere](https://agentskills.io/clients).
+Connectors lader dig nemt give agenter adgang til Obsidian, samtidig med at du bevarer fuldt ejerskab over dine data. Obsidian Connectors er tilgængelige til applikationer som Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes, Kiro, Muse, OpenClaw, OpenCode og [mange flere](https://agentskills.io/clients).
 
 Det betyder, at dine agenter kan lære at:
 
@@ -72,6 +72,14 @@ hermes plugins install obsidian
 
 ```shell
 kiro-cli powers install obsidian
+```
+
+### OpenClaw
+
+Installer [Obsidian](https://clawhub.ai/obsidian/plugins/obsidian) fra ClawHub, eller kør:
+
+```shell
+openclaw plugins install @obsidian/obsidian
 ```
 
 ### GitHub Copilot, OpenCode og andre agenter

@@ -6,7 +6,7 @@ cover: Attachments/Connectors cover.jpg
 cssclasses: null
 description: 'Conectează Obsidian la agenți AI, ca să poată lucra cu seiful tău și cu formatele de fișiere Obsidian.'
 ---
-Conectorii îți permit să oferi cu ușurință agenților acces la Obsidian, păstrând în același timp controlul total asupra datelor tale. Conectorii Obsidian sunt disponibili pentru aplicații precum Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes, Kiro, Muse, OpenCode și [mulți alții](https://agentskills.io/clients).
+Conectorii îți permit să oferi cu ușurință agenților acces la Obsidian, păstrând în același timp controlul total asupra datelor tale. Conectorii Obsidian sunt disponibili pentru aplicații precum Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes, Kiro, Muse, OpenClaw, OpenCode și [mulți alții](https://agentskills.io/clients).
 
 Aceasta înseamnă că agenții tăi pot învăța cum să:
 
@@ -72,6 +72,14 @@ hermes plugins install obsidian
 
 ```shell
 kiro-cli powers install obsidian
+```
+
+### OpenClaw
+
+Instalează [Obsidian](https://clawhub.ai/obsidian/plugins/obsidian) din ClawHub, sau rulează:
+
+```shell
+openclaw plugins install @obsidian/obsidian
 ```
 
 ### GitHub Copilot, OpenCode și alți agenți

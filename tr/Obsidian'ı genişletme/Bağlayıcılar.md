@@ -6,7 +6,7 @@ cover: Attachments/Connectors cover.jpg
 cssclasses: null
 description: 'Obsidian''ı yapay zeka ajanlarına bağlayın, böylece kasanızla ve Obsidian dosya biçimleriyle çalışabilirler.'
 ---
-Bağlayıcılar, verilerinizin tam sahipliğini korurken ajanlara Obsidian'a kolayca erişim vermenizi sağlar. Obsidian Bağlayıcıları; Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes, Kiro, Muse, OpenCode ve [daha birçoğu](https://agentskills.io/clients) dahil olmak üzere çeşitli uygulamalar için kullanılabilir.
+Bağlayıcılar, verilerinizin tam sahipliğini korurken ajanlara Obsidian'a kolayca erişim vermenizi sağlar. Obsidian Bağlayıcıları; Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes, Kiro, Muse, OpenClaw, OpenCode ve [daha birçoğu](https://agentskills.io/clients) dahil olmak üzere çeşitli uygulamalar için kullanılabilir.
 
 Bu, ajanlarınızın şunları öğrenebileceği anlamına gelir:
 
@@ -72,6 +72,14 @@ hermes plugins install obsidian
 
 ```shell
 kiro-cli powers install obsidian
+```
+
+### OpenClaw
+
+ClawHub'dan [Obsidian](https://clawhub.ai/obsidian/plugins/obsidian) yükleyin veya şunu çalıştırın:
+
+```shell
+openclaw plugins install @obsidian/obsidian
 ```
 
 ### GitHub Copilot, OpenCode ve diğer ajanlar

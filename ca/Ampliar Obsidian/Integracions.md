@@ -6,7 +6,7 @@ cover: Attachments/Connectors cover.jpg
 cssclasses: null
 description: Connecta Obsidian amb agents d'IA perquè puguin treballar amb la teva cambra forta i els formats de fitxer d'Obsidian.
 ---
-Les integracions et permeten donar accés fàcilment als agents a Obsidian, mantenint la propietat total de les teves dades. Les integracions d'Obsidian estan disponibles per a aplicacions com Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes, Kiro, Muse, OpenCode i [moltes més](https://agentskills.io/clients).
+Les integracions et permeten donar accés fàcilment als agents a Obsidian, mantenint la propietat total de les teves dades. Les integracions d'Obsidian estan disponibles per a aplicacions com Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes, Kiro, Muse, OpenClaw, OpenCode i [moltes més](https://agentskills.io/clients).
 
 Això vol dir que els teus agents poden aprendre a:
 
@@ -72,6 +72,14 @@ hermes plugins install obsidian
 
 ```shell
 kiro-cli powers install obsidian
+```
+
+### OpenClaw
+
+Instal·la [Obsidian](https://clawhub.ai/obsidian/plugins/obsidian) des de ClawHub, o executa:
+
+```shell
+openclaw plugins install @obsidian/obsidian
 ```
 
 ### GitHub Copilot, OpenCode i altres agents
