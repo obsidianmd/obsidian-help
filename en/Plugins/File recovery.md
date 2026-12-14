@@ -1,6 +1,6 @@
 ---
 aliases:
-description: File Recovery helps protect your work from unintentional data loss by automatically saving snapshots of your notes at regular intervals. 
+description: File recovery helps protect your work from unintentional data loss by automatically saving snapshots of your notes at regular intervals. 
 mobile: true 
 permalink: plugins/file-recovery
 publish: true 

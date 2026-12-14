@@ -297,7 +297,7 @@ To change the zoom level back to the default, select **Reset zoom** in the zoom 
 
 ### Jump to a group
 
-To move straight to a group in a large canvas, open the command palette and select **Canvas: Jump to group**. A list of the groups in your canvas appears. Select the group you want to go to, and the canvas moves to center on it.
+To move straight to a group in a large canvas, open the Command palette and select **Canvas: Jump to group**. A list of the groups in your canvas appears. Select the group you want to go to, and the canvas moves to center on it.
 
 ## Canvas settings
 
@@ -312,7 +312,7 @@ Select **Canvas settings** ![[lucide-settings.svg#icon]] above the canvas contro
 You can export a canvas as a PNG image on desktop. Exporting an image is not available in the Obsidian app on mobile.
 
 1. Open the canvas you want to export.
-2. Open the command palette and select **Canvas: Export as image**.
+2. Open the Command palette and select **Canvas: Export as image**.
 3. Choose your settings.
     - **Viewport** sets what to export. Select **Full canvas** for the whole canvas, or **Viewport only** for the part you can see now.
     - **Zoom** sets the image quality. A higher zoom makes a larger, sharper image. The dialog shows the estimated image size.

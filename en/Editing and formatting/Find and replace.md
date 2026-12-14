@@ -15,7 +15,7 @@ Use find and replace to search inside the active note. To search across your vau
 ## Open find and replace
 
 - To find text in the active note, open the [[Command palette]] and select **Search current file**.
-- To find and replace text in the active note, select **Search & replace in current file** from the command palette.
+- To find and replace text in the active note, select **Search & replace in current file** from the Command palette.
 - You can also select **More options** ![[lucide-more-horizontal.svg#icon]] in the note, and then select **Find...** or **Replace...**. See [[More options menu]].
 
 > [!tip]- Keyboard shortcuts

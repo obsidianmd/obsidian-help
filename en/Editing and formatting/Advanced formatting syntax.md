@@ -25,7 +25,7 @@ While the vertical bars on either side of the table are optional, including them
 
 > [!tip] In _Live Preview_, you can right-click a table to add or delete columns and rows. You can also sort and move them using the context menu.
 
-You can insert a table using the **Insert Table** command from the [[Command palette|Command Palette]] or by right-clicking and selecting _Insert → Table_. This will give you a basic, editable table:
+You can insert a table using the **Insert Table** command from the [[Command palette]] or by right-clicking and selecting _Insert → Table_. This will give you a basic, editable table:
 
 ```md
 |     |     |

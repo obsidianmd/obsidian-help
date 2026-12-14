@@ -25,7 +25,7 @@ On phones, **Results**, **Sort**, ![[lucide-stretch-horizontal.svg#icon]] **Grou
 There are two ways to add a view to a base:
 
 - Click the view name in the top left and select ![[lucide-plus.svg#icon]] **Add view**.
-- Use the [[command palette]] and select **Bases: Add view**.
+- Use the [[Command palette]] and select **Bases: Add view**.
 
 The first view in your list of views will load by default. Drag views by their icon to change their order.
 

@@ -27,7 +27,7 @@ In this guide, you'll enable [[Introduction to Obsidian Publish|Obsidian Publish
 
 ### Open Publish
 
-You can open Publish from the command palette or with a hotkey. On mobile, you can also use the ribbon menu.
+You can open Publish from the Command palette or with a hotkey. On mobile, you can also use the ribbon menu.
 
 #### Open via Command palette
 
