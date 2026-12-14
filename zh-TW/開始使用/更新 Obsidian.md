@@ -32,7 +32,7 @@ Obsidian 在行動裝置和桌面裝置上的更新流程有所不同。
 
 要更新 Obsidian 的安裝程式版本：
 
-1. 前往 https://obsidian.md/download。
+1. 前往 [https://obsidian.md/download](https://obsidian.md/download)。
 2. 選擇**下載**按鈕。
 3. 如果 Obsidian 已開啟，請先關閉。
 4. 按照[[下載並安裝 Obsidian]]中的說明繼續操作。
