@@ -38,6 +38,13 @@ Each view has its own configuration options. To edit view settings:
 
 Alternatively *right-click* the view name in the base's toolbar to quickly access the view settings.
 
+## Show and reorder properties
+
+In the ![[lucide-list.svg#icon]] **Properties** menu, choose which properties the view shows and in what order.
+
+- Check a property to show it, or uncheck it to hide it.
+- Drag a shown property by its icon to change its position. You can also select it with the arrow keys and press `Alt+↑` or `Alt+↓` (Windows and Linux) or `Option+↑` or `Option+↓` (macOS).
+
 ## Layout
 
 Views can be displayed with different layouts including as ![[lucide-table.svg#icon]] **table**, ![[lucide-list.svg#icon]] **list**, ![[lucide-layout-grid.svg#icon]] **cards**, ![[lucide-kanban-square.svg#icon]] **Kanban**, and ![[lucide-map.svg#icon]] **map**. Additional layouts can be added by [[Community plugins]].
