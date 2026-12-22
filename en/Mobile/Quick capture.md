@@ -24,6 +24,12 @@ To capture text:
 
 ![[ios-quick-capture-live-activity.png|400]]
 
+### Widgets
+
+To configure a Quick capture widget for a specific capture location, use the steps in [[Widgets#iOS#Customizing widgets|Customizing widgets]]. Home Screen widgets can display multiple capture locations.
+
+![[ios-quick-capture-widget.png|400]]
+
 ### Voice Capture
 
 Voice Capture lets you record a voice note with Quick capture. Obsidian transcribes what you say as you speak, and can save the recording to your vault alongside the transcript.
@@ -81,49 +87,6 @@ Voice Capture can transcribe speech in the following languages. Some devices sup
 - Telugu
 - Urdu
 
-### Capture locations
-
-Capture locations determine where Quick capture saves your text. A capture location can:
-
-- Create a new note in a selected folder, with an optional template and custom note name.
-- Append or prepend the text to your daily note.
-- Append or prepend the text to a bookmarked note.
-- Append or prepend the text to another note you select.
-
-To create a capture location:
-1. Open Quick capture.
-2. Tap the capture location at the top of the screen.
-3. Tap the plus (+) button.
-4. Select a behavior and configure any optional settings.
-5. Tap **Save**.
-
-You can also use **Open Note after Capture** to choose whether Obsidian opens the destination note after saving the capture.
-
-![[ios-quick-capture-locations.png|400]]
-
-![[ios-quick-capture-config.png|400]]
-
-### Quick capture templates
-
-You can apply a template to format the captured text. Quick capture templates support the following placeholders:
-
-| Placeholder | Description |
-| --- | --- |
-| `{{content}}` | Captured text |
-| `{{date}}` | Current date |
-| `{{time}}` | Current time |
-| `{{latitude}}` | Current latitude |
-| `{{longitude}}` | Current longitude |
-| `{{shortAddress}}` | Short form of the current address |
-| `{{fullAddress}}` | Full current address |
-| `{{googleMapsLink}}` | Google Maps link to the current location |
-| `{{appleMapsLink}}` | Apple Maps link to the current location |
-| `{{openStreetMapLink}}` | OpenStreetMap link to the current location |
-
-To configure a Quick capture widget for a specific capture location, use the steps in [[Widgets#iOS#Customizing widgets|Customizing widgets]]. Home Screen widgets can display multiple capture locations.
-
-![[ios-quick-capture-widget.png|400]]
-
 ## Android
 
 > [!note] Note
@@ -140,6 +103,14 @@ To capture text:
 5. Tap the checkmark to save the text.
 
 To minimize Quick capture without losing your draft, tap the down arrow in the top-left corner or press Back. Your draft is restored the next time you open Quick capture. Tap the close (**×**) button to discard it.
+
+### Widgets and Quick Settings tiles
+
+The **Quick capture** home screen widget can display multiple capture locations as well as standalone **Text Capture** and **Voice Capture** buttons. When configuring the widget (see [[Widgets#Android#Customizing widgets|Customizing widgets]]), you can add, reorder, or remove items and toggle **Show Obsidian tile**.
+
+![[android-quick-capture-widget.png|400]]
+
+You can also add up to four configurable **Quick capture** Quick Settings tiles (**Quick capture 1** through **Quick capture 4**) to your notification shade. Touch and hold a tile to choose a capture location or capture type.
 
 ### Voice Capture
 
@@ -168,14 +139,14 @@ To change Voice Capture settings, tap the gear icon at the top of the screen whi
 - **Save audio file** *(Android 13 and later)*: Whether to save the recording to your vault alongside the transcript.
 - **Audio from other apps**: What happens to music or other audio that's playing when you record: **Keep playing**, **Lower volume**, or **Pause**. Changes apply from your next recording.
 
-### Capture locations
+## Capture locations
 
 Capture locations determine where Quick capture saves your text. A capture location can:
 
-- **New note**: Create a new note in a selected folder, with an optional template and an automatic or custom note title (with an optional date prefix).
-- **Add to daily note**: Insert the text into today's daily note at the top, at the bottom, or under a specific heading.
-- **Bookmarked note**: Insert the text into a bookmarked note at the top, at the bottom, or under a specific heading.
-- **Add to note**: Insert the text into another note you select at the top, at the bottom, or under a specific heading.
+- Create a new note in a selected folder, with an optional template and an automatic or custom note title (with an optional date prefix).
+- Insert the text into your daily note at the top, at the bottom, or under a specific heading.
+- Insert the text into a bookmarked note at the top, at the bottom, or under a specific heading.
+- Insert the text into another note you select at the top, at the bottom, or under a specific heading.
 
 To create a capture location:
 
@@ -185,15 +156,15 @@ To create a capture location:
 4. Enter a name, choose a vault, select a behavior, and configure any optional settings.
 5. Tap **Save**.
 
-You can also toggle **Open note after capture** to choose whether Obsidian opens the destination note after saving the capture.
+You can also toggle **Open Note after Capture** (**Open note after capture** on Android) to choose whether Obsidian opens the destination note after saving the capture.
 
-![[android-quick-capture-locations.png|400]]
+![[ios-quick-capture-locations.png|400]]
 
-![[android-quick-capture-config.png|400]]
+![[ios-quick-capture-config.png|400]]
 
-### Quick capture templates
+## Quick capture templates
 
-You can apply a template to format the captured text. Quick capture templates on Android support the following placeholders:
+You can apply a template to format the captured text. Quick capture templates support the following placeholders:
 
 | Placeholder | Description |
 | --- | --- |
@@ -202,16 +173,10 @@ You can apply a template to format the captured text. Quick capture templates on
 | `{{time}}` | Current time (or `{{time:FORMAT}}` for a custom format) |
 | `{{latitude}}` | Current latitude |
 | `{{longitude}}` | Current longitude |
+| `{{shortAddress}}` | Short form of the current address *(iOS only)* |
+| `{{fullAddress}}` | Full current address *(iOS only)* |
 | `{{googleMapsLink}}` | Google Maps link to the current location |
 | `{{appleMapsLink}}` | Apple Maps link to the current location |
 | `{{openStreetMapLink}}` | OpenStreetMap link to the current location |
 
 Templates that use location placeholders require location permission.
-
-### Quick capture widgets and tiles
-
-The **Quick capture** home screen widget can display multiple capture locations as well as standalone **Text Capture** and **Voice Capture** buttons. When configuring the widget (see [[Widgets#Android#Customizing widgets|Customizing widgets]]), you can add, reorder, or remove items and toggle **Show Obsidian tile**.
-
-![[android-quick-capture-widget.png|400]]
-
-You can also add up to four configurable **Quick capture** Quick Settings tiles (**Quick capture 1** through **Quick capture 4**) to your notification shade. Touch and hold a tile to choose a capture location or capture type.
