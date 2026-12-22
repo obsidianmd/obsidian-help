@@ -15,8 +15,8 @@ original=Aliases
 translation=Aliakset
 
 [file.android]
-original=Obsidian for Android
-translation=Obsidian Androidille
+original=Android
+translation=Android
 
 [file.appearance]
 original=Appearance
@@ -271,8 +271,8 @@ original=Download and install Obsidian
 translation=Lataa ja asenna Obsidian
 
 [file.ios]
-original=Obsidian for iOS and iPadOS
-translation=Obsidian iOS ja iPadOS
+original=iOS and iPadOS
+translation=iOS ja iPadOS
 
 [file.language]
 original=Language settings
@@ -518,6 +518,10 @@ translation=Sosiaalisen median linkkien esikatselut
 original=Troubleshoot Obsidian Publish
 translation=Obsidian Publishin vianmääritys
 
+[file.quick-capture]
+original=Quick capture
+translation=Pikatallenna
+
 [file.refunds]
 original=Refund policy
 translation=Palautuskäytäntö
@@ -541,6 +545,10 @@ translation=Leikkiholvi
 [file.settings]
 original=Settings
 translation=Asetukset
+
+[file.share-sheet]
+original=Share sheet
+translation=Jakomenu
 
 [file.sidebar]
 original=Sidebar
@@ -726,6 +734,10 @@ translation=Web Clipperin vianmääritys
 original=Variables
 translation=Muuttujat
 
+[file.widgets]
+original=Widgets
+translation=Widgetit
+
 [file.workspace]
 original=Workspace
 translation=Työtila
@@ -777,6 +789,10 @@ translation=Lisenssit ja maksaminen
 [folder.Linking notes and files]
 original=Linking notes and files
 translation=Muistiinpanojen ja tiedostojen linkittäminen
+
+[folder.Mobile]
+original=Mobile
+translation=Mobiili
 
 [folder.Obsidian]
 original=Obsidian

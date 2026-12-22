@@ -1581,3 +1581,55 @@ translation=Inbegrepen vaardigheden
 [heading.connectors/Requirements]
 original=Requirements
 translation=Vereisten
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=Locaties
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=Locaties aanpassen
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=Een sjabloon gebruiken bij het delen
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=Spraakopname
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=Spraakopname-instellingen
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=Ondersteunde talen
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=Widgets en Quick Settings-tegels
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=Vastleglocaties
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=Sjablonen voor snel vastleggen
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=Vergrendelscherm- en Bedieningspaneel-widgets
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=Beginscherm-widgets
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=Widgets aanpassen
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=Een widget toevoegen

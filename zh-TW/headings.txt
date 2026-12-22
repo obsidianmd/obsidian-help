@@ -4353,3 +4353,59 @@ translation=需求
 [heading.connectors/Privacy]
 original=Privacy
 translation=隱私
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=位置
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=自訂位置
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=在分享時使用範本
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=鎖定螢幕和控制中心小工具
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=主畫面小工具
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=自訂小工具
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=新增小工具
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=小工具
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=語音擷取
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=語音擷取設定
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=支援的語言
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=小工具與快速設定磁貼
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=擷取位置
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=快速擷取範本

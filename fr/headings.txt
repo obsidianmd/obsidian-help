@@ -4225,3 +4225,55 @@ translation=Prérequis
 [heading.connectors/Privacy]
 original=Privacy
 translation=Confidentialité
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=Capture vocale
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=Paramètres de la Capture vocale
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=Langues prises en charge
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=Widgets et tuiles Paramètres rapides
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=Emplacements de capture
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=Modèles de capture rapide
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=Emplacements
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=Personnaliser les emplacements
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=Utiliser un modèle lors du partage
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=Widgets de l'écran de verrouillage et du Centre de contrôle
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=Widgets de l'écran d'accueil
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=Personnaliser les widgets
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=Ajouter un widget

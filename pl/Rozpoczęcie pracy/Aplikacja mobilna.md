@@ -6,16 +6,19 @@ publish: true
 mobile: true
 description: 'Poznaj funkcje Obsidian przeznaczone dla urządzeń mobilnych, w tym pasek narzędzi mobilnych, szybkie akcje i pasek nawigacji.'
 ---
-Aplikacje mobilne Obsidian są dostępne na [[Obsidian na iOS i iPadOS|iOS i iPadOS]] oraz [[Obsidian na Androida|Androida]]. Możesz je pobrać z [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) oraz [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
+Aplikacje mobilne Obsidian są dostępne na [[iOS i iPadOS]] oraz [[Android|Androida]]. Możesz je pobrać z [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) oraz [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
 Obsidian działa na urządzeniach mobilnych podobnie jak na komputerze, ale posiada kilka unikalnych funkcji, takich jak widżety, pasek narzędzi i szybka czynność.
 
 ## Widżety, skróty i Siri
 
-Informacje o funkcjach specyficznych dla systemu operacyjnego znajdziesz na następujących stronach:
+Informacje o funkcjach mobilnych i specyficznych dla systemu operacyjnego znajdziesz na następujących stronach:
 
-- [[Obsidian na iOS i iPadOS|iOS i iPadOS]]
-- [[Obsidian na Androida|Android]]
+- [[iOS i iPadOS]]
+- [[Android]]
+- [[Widżety]]
+- [[Szybki zapis]]
+- [[Arkusz udostępniania]]
 
 
 ## Mobilny pasek narzędzi

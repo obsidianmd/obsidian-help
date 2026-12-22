@@ -8,16 +8,19 @@ description: 'Aflați despre funcțiile specifice dispozitivelor mobile din Obsi
 aliases:
   - Mobile app
 ---
-Aplicațiile mobile Obsidian sunt disponibile pentru [[Obsidian pentru iOS și iPadOS|iOS și iPadOS]] și [[Obsidian pentru Android|Android]]. Le puteți descărca din [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) și [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
+Aplicațiile mobile Obsidian sunt disponibile pentru [[iOS și iPadOS]] și [[Android]]. Le puteți descărca din [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) și [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
 Obsidian funcționează similar pe mobil ca pe desktop, dar are câteva funcții unice, precum widget-uri, bara de instrumente și acțiunea rapidă.
 
 ## Widget-uri, comenzi rapide și Siri
 
-Pentru funcții specifice sistemului de operare, consultați următoarele pagini:
+Pentru funcții specifice mobilului și sistemului de operare, consultați următoarele pagini:
 
-- [[Obsidian pentru iOS și iPadOS|iOS și iPadOS]]
-- [[Obsidian pentru Android|Android]]
+- [[iOS și iPadOS]]
+- [[Android]]
+- [[Widgeturi]]
+- [[Captură rapidă]]
+- [[Foaie de partajare]]
 
 
 ## Bara de instrumente mobilă

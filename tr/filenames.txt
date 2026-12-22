@@ -15,8 +15,8 @@ original=Aliases
 translation=Takma adlar
 
 [file.android]
-original=Obsidian for Android
-translation=Android için Obsidian
+original=Android
+translation=Android
 
 [file.appearance]
 original=Appearance
@@ -271,8 +271,8 @@ original=Download and install Obsidian
 translation=Obsidian'ı indirin ve kurun
 
 [file.ios]
-original=Obsidian for iOS and iPadOS
-translation=iOS ve iPadOS için Obsidian
+original=iOS and iPadOS
+translation=iOS ve iPadOS
 
 [file.language]
 original=Language settings
@@ -518,6 +518,10 @@ translation=Sosyal medya bağlantı önizlemeleri
 original=Troubleshoot Obsidian Publish
 translation=Obsidian Publish sorun giderme
 
+[file.quick-capture]
+original=Quick capture
+translation=Hızlı yakala
+
 [file.refunds]
 original=Refund policy
 translation=İade politikası
@@ -541,6 +545,10 @@ translation=Sandbox kasası
 [file.settings]
 original=Settings
 translation=Ayarlar
+
+[file.share-sheet]
+original=Share sheet
+translation=Paylaş sayfası
 
 [file.sidebar]
 original=Sidebar
@@ -726,6 +734,10 @@ translation=Web Kırpıcı sorun giderme
 original=Variables
 translation=Değişkenler
 
+[file.widgets]
+original=Widgets
+translation=Widget'lar
+
 [file.workspace]
 original=Workspace
 translation=Çalışma alanı
@@ -777,6 +789,10 @@ translation=Lisanslar ve ödeme
 [folder.Linking notes and files]
 original=Linking notes and files
 translation=Notları ve dosyaları bağlama
+
+[folder.Mobile]
+original=Mobile
+translation=Mobil
 
 [folder.Obsidian]
 original=Obsidian

@@ -15,8 +15,8 @@ original=Aliases
 translation=Ψευδώνυμα
 
 [file.android]
-original=Obsidian for Android
-translation=Obsidian για Android
+original=Android
+translation=Android
 
 [file.appearance]
 original=Appearance
@@ -271,8 +271,8 @@ original=Download and install Obsidian
 translation=Λήψη και εγκατάσταση του Obsidian
 
 [file.ios]
-original=Obsidian for iOS and iPadOS
-translation=Obsidian για iOS και iPadOS
+original=iOS and iPadOS
+translation=iOS και iPadOS
 
 [file.language]
 original=Language settings
@@ -518,6 +518,10 @@ translation=Προεπισκοπήσεις συνδέσμων κοινωνικώ
 original=Troubleshoot Obsidian Publish
 translation=Αντιμετώπιση προβλημάτων Obsidian Publish
 
+[file.quick-capture]
+original=Quick capture
+translation=Γρήγορη καταγραφή
+
 [file.refunds]
 original=Refund policy
 translation=Πολιτική επιστροφής χρημάτων
@@ -541,6 +545,10 @@ translation=Φυλάκιο δοκιμών
 [file.settings]
 original=Settings
 translation=Ρυθμίσεις
+
+[file.share-sheet]
+original=Share sheet
+translation=Φύλλο κοινής χρήσης
 
 [file.sidebar]
 original=Sidebar
@@ -726,6 +734,10 @@ translation=Αντιμετώπιση προβλημάτων Web Clipper
 original=Variables
 translation=Μεταβλητές
 
+[file.widgets]
+original=Widgets
+translation=Widgets
+
 [file.workspace]
 original=Workspace
 translation=Χώρος εργασίας
@@ -777,6 +789,10 @@ translation=Άδειες και πληρωμή
 [folder.Linking notes and files]
 original=Linking notes and files
 translation=Σύνδεση σημειώσεων και αρχείων
+
+[folder.Mobile]
+original=Mobile
+translation=Κινητό
 
 [folder.Obsidian]
 original=Obsidian

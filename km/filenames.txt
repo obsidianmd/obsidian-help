@@ -15,8 +15,8 @@ original=Aliases
 translation=ឈ្មោះក្លែងក្លាយ
 
 [file.android]
-original=Obsidian for Android
-translation=Obsidian សម្រាប់ Android
+original=Android
+translation=Android
 
 [file.appearance]
 original=Appearance
@@ -271,8 +271,8 @@ original=Download and install Obsidian
 translation=ទាញយក និងដំឡើង Obsidian
 
 [file.ios]
-original=Obsidian for iOS and iPadOS
-translation=Obsidian សម្រាប់ iOS និង iPadOS
+original=iOS and iPadOS
+translation=iOS និង iPadOS
 
 [file.language]
 original=Language settings
@@ -518,6 +518,10 @@ translation=ការមើលជាមុនតំណភ្ជាប់បណ�
 original=Troubleshoot Obsidian Publish
 translation=ដោះស្រាយបញ្ហា Obsidian Publish
 
+[file.quick-capture]
+original=Quick capture
+translation=ការចាប់យករហ័ស
+
 [file.refunds]
 original=Refund policy
 translation=គោលការណ៍សងប្រាក់វិញ
@@ -541,6 +545,10 @@ translation=vault sandbox
 [file.settings]
 original=Settings
 translation=ការកំណត់
+
+[file.share-sheet]
+original=Share sheet
+translation=សន្លឹកចែករំលែក
 
 [file.sidebar]
 original=Sidebar
@@ -726,6 +734,10 @@ translation=ដោះស្រាយបញ្ហា Web Clipper
 original=Variables
 translation=អថេរ
 
+[file.widgets]
+original=Widgets
+translation=វិដជែត
+
 [file.workspace]
 original=Workspace
 translation=កន្លែងធ្វើការ
@@ -777,6 +789,10 @@ translation=អាជ្ញាប័ណ្ណ និង ការទូទាត
 [folder.Linking notes and files]
 original=Linking notes and files
 translation=តំណភ្ជាប់កំណត់ត្រា និង ឯកសារ
+
+[folder.Mobile]
+original=Mobile
+translation=ទូរស័ព្ទ
 
 [folder.Obsidian]
 original=Obsidian

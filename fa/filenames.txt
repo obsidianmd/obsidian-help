@@ -15,8 +15,8 @@ original=Aliases
 translation=دگرنام
 
 [file.android]
-original=Obsidian for Android
-translation=Obsidian برای Android
+original=Android
+translation=اندروید
 
 [file.appearance]
 original=Appearance
@@ -271,8 +271,8 @@ original=Download and install Obsidian
 translation=بارگیری و نصب Obsidian
 
 [file.ios]
-original=Obsidian for iOS and iPadOS
-translation=Obsidian برای iOS و iPadOS
+original=iOS and iPadOS
+translation=iOS و iPadOS
 
 [file.language]
 original=Language settings
@@ -518,6 +518,10 @@ translation=پیش‌نمایش پیوند در شبکه‌های اجتماعی
 original=Troubleshoot Obsidian Publish
 translation=عیب‌یابی Obsidian Publish
 
+[file.quick-capture]
+original=Quick capture
+translation=ثبت سریع
+
 [file.refunds]
 original=Refund policy
 translation=سیاست بازپرداخت
@@ -541,6 +545,10 @@ translation=خزانه سندباکس
 [file.settings]
 original=Settings
 translation=تنظیمات
+
+[file.share-sheet]
+original=Share sheet
+translation=صفحه هم‌رسانی
 
 [file.sidebar]
 original=Sidebar
@@ -726,6 +734,10 @@ translation=عیب‌یابی Web Clipper
 original=Variables
 translation=متغیرها
 
+[file.widgets]
+original=Widgets
+translation=ویجت‌ها
+
 [file.workspace]
 original=Workspace
 translation=فضای کاری
@@ -777,6 +789,10 @@ translation=پروانه و پرداخت
 [folder.Linking notes and files]
 original=Linking notes and files
 translation=پیوند یادداشت‌ها و فایل‌ها
+
+[folder.Mobile]
+original=Mobile
+translation=موبایل
 
 [folder.Obsidian]
 original=Obsidian

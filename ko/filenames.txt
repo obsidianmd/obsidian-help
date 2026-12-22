@@ -15,8 +15,8 @@ original=Aliases
 translation=별칭
 
 [file.android]
-original=Obsidian for Android
-translation=Android용 Obsidian
+original=Android
+translation=Android
 
 [file.appearance]
 original=Appearance
@@ -271,8 +271,8 @@ original=Download and install Obsidian
 translation=Obsidian 다운로드 및 설치
 
 [file.ios]
-original=Obsidian for iOS and iPadOS
-translation=iOS 및 iPadOS용 Obsidian
+original=iOS and iPadOS
+translation=iOS 및 iPadOS
 
 [file.language]
 original=Language settings
@@ -518,6 +518,10 @@ translation=소셜 미디어 링크 미리보기
 original=Troubleshoot Obsidian Publish
 translation=Obsidian Publish 문제 해결
 
+[file.quick-capture]
+original=Quick capture
+translation=빠른 캡처
+
 [file.refunds]
 original=Refund policy
 translation=환불 정책
@@ -541,6 +545,10 @@ translation=샌드박스 보관함
 [file.settings]
 original=Settings
 translation=설정
+
+[file.share-sheet]
+original=Share sheet
+translation=공유 시트
 
 [file.sidebar]
 original=Sidebar
@@ -726,6 +734,10 @@ translation=Web Clipper 문제 해결
 original=Variables
 translation=변수
 
+[file.widgets]
+original=Widgets
+translation=위젯
+
 [file.workspace]
 original=Workspace
 translation=작업 공간
@@ -777,6 +789,10 @@ translation=라이선스 및 결제
 [folder.Linking notes and files]
 original=Linking notes and files
 translation=노트 및 파일 링크
+
+[folder.Mobile]
+original=Mobile
+translation=모바일
 
 [folder.Obsidian]
 original=Obsidian

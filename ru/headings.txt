@@ -4317,3 +4317,59 @@ translation=Требования
 [heading.connectors/Privacy]
 original=Privacy
 translation=Конфиденциальность
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=Виджеты
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=Голосовой захват
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=Настройки голосового захвата
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=Поддерживаемые языки
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=Виджеты и плитки быстрых настроек
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=Расположения захвата
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=Шаблоны быстрого захвата
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=Виджеты экрана блокировки и Пункта управления
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=Виджеты главного экрана
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=Настройка виджетов
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=Добавление виджета
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=Расположения
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=Настройка расположений
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=Использование шаблона при отправке

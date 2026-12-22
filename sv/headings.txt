@@ -1121,3 +1121,59 @@ translation=Krav
 [heading.connectors/Privacy]
 original=Privacy
 translation=Integritet
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=Platser
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=Anpassa platser
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=Använda en mall vid delning
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=Widgetar
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=Röstfångst
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=Inställningar för Röstfångst
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=Språk som stöds
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=Widgetar och snabbinställningspaneler
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=Fångstplatser
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=Mallar för snabbfångst
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=Låsskärms- och Kontrollcenter-widgetar
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=Hemskärms-widgetar
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=Anpassa widgetar
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=Lägga till en widget

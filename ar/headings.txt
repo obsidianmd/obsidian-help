@@ -1693,3 +1693,59 @@ translation=المتطلبات
 [heading.connectors/Privacy]
 original=Privacy
 translation=الخصوصية
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=أدوات شاشة القفل ومركز التحكم
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=أدوات الشاشة الرئيسية
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=تخصيص الأدوات المصغّرة
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=إضافة أداة مصغّرة
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=الأدوات المصغّرة
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=الالتقاط الصوتي
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=إعدادات الالتقاط الصوتي
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=اللغات المدعومة
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=الأدوات المصغّرة ومربعات الإعدادات السريعة
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=مواقع الالتقاط
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=قوالب الالتقاط السريع
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=المواقع
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=تخصيص المواقع
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=استخدام قالب عند المشاركة

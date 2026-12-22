@@ -1429,3 +1429,55 @@ translation=Krav
 [heading.connectors/Privacy]
 original=Privacy
 translation=Privatliv
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=Placeringer
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=Tilpasning af placeringer
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=Brug af en skabelon ved deling
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=Stemmeindfangning
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=Indstillinger for Stemmeindfangning
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=Understøttede sprog
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=Widgets og Hurtige indstillinger-felter
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=Indfangningsplaceringer
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=Skabeloner til hurtig indfangning
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=Låseskærm- og Kontrolcenter-widgets
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=Startskærm-widgets
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=Tilpasning af widgets
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=Tilføj en widget

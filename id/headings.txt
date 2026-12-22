@@ -4257,3 +4257,59 @@ translation=Persyaratan
 [heading.connectors/Privacy]
 original=Privacy
 translation=Privasi
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=Lokasi
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=Menyesuaikan lokasi
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=Menggunakan templat saat berbagi
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=Widget
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=Tangkap Suara
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=Pengaturan Tangkap Suara
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=Bahasa yang didukung
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=Widget dan ubin Pengaturan Cepat
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=Lokasi tangkapan
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=Templat tangkap cepat
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=Widget Layar Kunci dan Pusat Kontrol
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=Widget Layar Beranda
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=Menyesuaikan widget
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=Menambahkan widget

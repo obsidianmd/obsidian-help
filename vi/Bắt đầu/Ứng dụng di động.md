@@ -9,16 +9,19 @@ aliases:
   - Obsidian/Obsidian Mobile
   - Obsidian/Mobile app beta
 ---
-Ứng dụng di động Obsidian có sẵn cho [[Obsidian cho iOS và iPadOS|iOS và iPadOS]] và [[Obsidian cho Android|Android]]. Bạn có thể tải chúng từ [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) và [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
+Ứng dụng di động Obsidian có sẵn cho [[iOS và iPadOS]] và [[Android]]. Bạn có thể tải chúng từ [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) và [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
 Obsidian hoạt động tương tự trên di động như trên máy tính, nhưng có một số tính năng riêng biệt như widget, thanh công cụ và hành động nhanh.
 
 ## Widget, phím tắt và Siri
 
-Để biết các tính năng dành riêng cho hệ điều hành, xem các trang sau:
+Để biết các tính năng dành riêng cho di động và hệ điều hành, xem các trang sau:
 
-- [[Obsidian cho iOS và iPadOS|iOS và iPadOS]]
-- [[Obsidian cho Android|Android]]
+- [[iOS và iPadOS]]
+- [[Android]]
+- [[Widget]]
+- [[Ghi lại nhanh]]
+- [[Bảng chia sẻ]]
 
 
 ## Thanh công cụ di động

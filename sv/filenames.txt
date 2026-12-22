@@ -15,8 +15,8 @@ original=Aliases
 translation=Aliaser
 
 [file.android]
-original=Obsidian for Android
-translation=Obsidian för Android
+original=Android
+translation=Android
 
 [file.appearance]
 original=Appearance
@@ -271,8 +271,8 @@ original=Download and install Obsidian
 translation=Ladda ner och installera Obsidian
 
 [file.ios]
-original=Obsidian for iOS and iPadOS
-translation=Obsidian för iOS och iPadOS
+original=iOS and iPadOS
+translation=iOS och iPadOS
 
 [file.language]
 original=Language settings
@@ -518,6 +518,10 @@ translation=Förhandsvisning av länkar på sociala medier
 original=Troubleshoot Obsidian Publish
 translation=Felsök Obsidian Publish
 
+[file.quick-capture]
+original=Quick capture
+translation=Snabbfångst
+
 [file.refunds]
 original=Refund policy
 translation=Återbetalningspolicy
@@ -541,6 +545,10 @@ translation=Sandlådevvalv
 [file.settings]
 original=Settings
 translation=Inställningar
+
+[file.share-sheet]
+original=Share sheet
+translation=Delningsblad
 
 [file.sidebar]
 original=Sidebar
@@ -726,6 +734,10 @@ translation=Felsök Web Clipper
 original=Variables
 translation=Variabler
 
+[file.widgets]
+original=Widgets
+translation=Widgetar
+
 [file.workspace]
 original=Workspace
 translation=Arbetsyta
@@ -777,6 +789,10 @@ translation=Licenser och betalning
 [folder.Linking notes and files]
 original=Linking notes and files
 translation=Länka anteckningar och filer
+
+[folder.Mobile]
+original=Mobile
+translation=Mobil
 
 [folder.Obsidian]
 original=Obsidian

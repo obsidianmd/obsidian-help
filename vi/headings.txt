@@ -4357,3 +4357,59 @@ translation=Yêu cầu
 [heading.connectors/Privacy]
 original=Privacy
 translation=Quyền riêng tư
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=Vị trí
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=Tùy chỉnh vị trí
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=Sử dụng mẫu khi chia sẻ
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=Widget
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=Ghi âm giọng nói
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=Cài đặt ghi âm giọng nói
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=Ngôn ngữ được hỗ trợ
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=Widget và ô Cài đặt nhanh
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=Vị trí ghi lại
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=Mẫu ghi lại nhanh
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=Widget Màn hình khóa và Trung tâm điều khiển
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=Widget Màn hình chính
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=Tùy chỉnh widget
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=Thêm widget

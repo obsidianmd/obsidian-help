@@ -901,3 +901,59 @@ translation=Vaatimukset
 [heading.connectors/Privacy]
 original=Privacy
 translation=Yksityisyys
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=Sijainnit
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=Sijaintien mukauttaminen
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=Pohjatiedoston käyttäminen jaettaessa
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=Widgetit
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=Äänikaappaus
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=Äänikaappauksen asetukset
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=Tuetut kielet
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=Widgetit ja pika-asetusruudut
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=Tallennuskohteet
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=Pikatallenteen mallineet
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=Lukitusnäytön ja Ohjauskeskuksen widgetit
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=Aloitusnäytön widgetit
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=Widgettien mukauttaminen
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=Widgetin lisääminen

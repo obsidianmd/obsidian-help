@@ -15,8 +15,8 @@ original=Aliases
 translation=Aliasser
 
 [file.android]
-original=Obsidian for Android
-translation=Obsidian til Android
+original=Android
+translation=Android
 
 [file.appearance]
 original=Appearance
@@ -271,8 +271,8 @@ original=Download and install Obsidian
 translation=Hent og installér Obsidian
 
 [file.ios]
-original=Obsidian for iOS and iPadOS
-translation=Obsidian til iOS og iPadOS
+original=iOS and iPadOS
+translation=iOS og iPadOS
 
 [file.language]
 original=Language settings
@@ -518,6 +518,10 @@ translation=Forhåndsvisning af links på sociale medier
 original=Troubleshoot Obsidian Publish
 translation=Fejlfinding af Obsidian Publish
 
+[file.quick-capture]
+original=Quick capture
+translation=Hurtig indfangning
+
 [file.refunds]
 original=Refund policy
 translation=Refusionspolitik
@@ -541,6 +545,10 @@ translation=Sandkasseboks
 [file.settings]
 original=Settings
 translation=Indstillinger
+
+[file.share-sheet]
+original=Share sheet
+translation=Deleark
 
 [file.sidebar]
 original=Sidebar
@@ -726,6 +734,10 @@ translation=Fejlfinding af Web Clipper
 original=Variables
 translation=Variabler
 
+[file.widgets]
+original=Widgets
+translation=Widgets
+
 [file.workspace]
 original=Workspace
 translation=Arbejdsområde
@@ -781,6 +793,10 @@ translation=Licenser og betaling
 [folder.Linking notes and files]
 original=Linking notes and files
 translation=Links til noter og filer
+
+[folder.Mobile]
+original=Mobile
+translation=Mobil
 
 [folder.Obsidian]
 original=Obsidian

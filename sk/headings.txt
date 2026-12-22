@@ -2017,3 +2017,59 @@ translation=Požiadavky
 [heading.connectors/Privacy]
 original=Privacy
 translation=Súkromie
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=Widgety
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=Hlasové zachytenie
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=Nastavenia hlasového zachytenia
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=Podporované jazyky
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=Widgety a dlaždice rýchlych nastavení
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=Miesta zachytenia
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=Šablóny rýchleho zachytenia
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=Widgety na uzamknutej obrazovke a v Ovládacom centre
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=Widgety na domovskej obrazovke
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=Prispôsobenie widgetov
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=Pridanie widgetu
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=Umiestnenia
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=Prispôsobenie umiestnení
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=Použitie šablóny pri zdieľaní

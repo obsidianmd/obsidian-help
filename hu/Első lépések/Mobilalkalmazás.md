@@ -6,16 +6,19 @@ publish: true
 mobile: true
 description: 'Ismerd meg az Obsidian mobilspecifikus funkcióit, beleértve a mobil eszköztárat, a gyors műveleteket és a navigációs sávot.'
 ---
-Az Obsidian mobilalkalmazások elérhetők [[Obsidian iOS-re és iPadOS-re|iOS-re és iPadOS-re]] valamint [[Obsidian Androidra|Androidra]]. Letölthetők az [Apple App Store-ból](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) és a [Google Playről](https://play.google.com/store/apps/details?id=md.obsidian).
+Az Obsidian mobilalkalmazások elérhetők [[iOS és iPadOS|iOS-re és iPadOS-re]] valamint [[Android|Androidra]]. Letölthetők az [Apple App Store-ból](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) és a [Google Playről](https://play.google.com/store/apps/details?id=md.obsidian).
 
 Az Obsidian mobilon hasonlóan működik, mint asztali gépen, de néhány egyedi funkcióval rendelkezik, mint például a widgetek, az eszköztár és a gyorsművelet.
 
 ## Widgetek, parancsikonok és Siri
 
-Az operációs rendszer-specifikus funkciókhoz lásd az alábbi oldalakat:
+A mobil és operációs rendszer-specifikus funkciókhoz lásd az alábbi oldalakat:
 
-- [[Obsidian iOS-re és iPadOS-re|iOS és iPadOS]]
-- [[Obsidian Androidra|Android]]
+- [[iOS és iPadOS]]
+- [[Android]]
+- [[Widgetek]]
+- [[Gyors rögzítés]]
+- [[Megosztási lap]]
 
 
 ## Mobil eszköztár

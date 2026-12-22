@@ -6,16 +6,19 @@ publish: true
 mobile: true
 description: 'Pelajari tentang fitur-fitur khusus perangkat seluler di Obsidian, termasuk bilah alat seluler, tindakan cepat, dan bilah navigasi.'
 ---
-Aplikasi seluler Obsidian tersedia untuk [[Obsidian untuk iOS dan iPadOS|iOS dan iPadOS]] dan [[Obsidian untuk Android|Android]]. Anda dapat mengunduhnya dari [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) dan [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
+Aplikasi seluler Obsidian tersedia untuk [[iOS dan iPadOS]] dan [[Android]]. Anda dapat mengunduhnya dari [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) dan [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
 Obsidian bekerja serupa di seluler seperti di desktop, tetapi memiliki beberapa fitur unik seperti widget, bilah alat, dan aksi cepat.
 
 ## Widget, pintasan, dan Siri
 
-Untuk fitur khusus sistem operasi, lihat halaman berikut:
+Untuk fitur seluler dan khusus sistem operasi, lihat halaman berikut:
 
-- [[Obsidian untuk iOS dan iPadOS|iOS dan iPadOS]]
-- [[Obsidian untuk Android|Android]]
+- [[iOS dan iPadOS]]
+- [[Android]]
+- [[Widget]]
+- [[Tangkapan cepat]]
+- [[Lembar berbagi]]
 
 
 ## Bilah alat seluler

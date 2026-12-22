@@ -4309,3 +4309,59 @@ translation=ข้อกำหนด
 [heading.connectors/Privacy]
 original=Privacy
 translation=ความเป็นส่วนตัว
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=วิดเจ็ต
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=บันทึกเสียง
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=การตั้งค่าบันทึกเสียง
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=ภาษาที่รองรับ
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=วิดเจ็ตและไทล์ Quick Settings
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=ตำแหน่งบันทึก
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=เทมเพลตบันทึกด่วน
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=วิดเจ็ตหน้าจอล็อกและศูนย์ควบคุม
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=วิดเจ็ตหน้าจอหลัก
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=การปรับแต่งวิดเจ็ต
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=เพิ่มวิดเจ็ต
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=ตำแหน่ง
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=การปรับแต่งตำแหน่ง
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=การใช้เทมเพลตเมื่อแชร์

@@ -15,8 +15,8 @@ original=Aliases
 translation=Aliasy
 
 [file.android]
-original=Obsidian for Android
-translation=Obsidian pro Android
+original=Android
+translation=Android
 
 [file.appearance]
 original=Appearance
@@ -271,8 +271,8 @@ original=Download and install Obsidian
 translation=Stažení a instalace Obsidian
 
 [file.ios]
-original=Obsidian for iOS and iPadOS
-translation=Obsidian pro iOS a iPadOS
+original=iOS and iPadOS
+translation=iOS a iPadOS
 
 [file.language]
 original=Language settings
@@ -518,6 +518,10 @@ translation=Náhledy odkazů na sociálních sítích
 original=Troubleshoot Obsidian Publish
 translation=Řešení problémů s Obsidian Publish
 
+[file.quick-capture]
+original=Quick capture
+translation=Rychlé zachycení
+
 [file.refunds]
 original=Refund policy
 translation=Zásady vracení peněz
@@ -541,6 +545,10 @@ translation=Trezor pískoviště
 [file.settings]
 original=Settings
 translation=Nastavení
+
+[file.share-sheet]
+original=Share sheet
+translation=Panel sdílení
 
 [file.sidebar]
 original=Sidebar
@@ -726,6 +734,10 @@ translation=Řešení problémů s Web Clipper
 original=Variables
 translation=Proměnné
 
+[file.widgets]
+original=Widgets
+translation=Widgety
+
 [file.workspace]
 original=Workspace
 translation=Pracovní prostor
@@ -777,6 +789,10 @@ translation=Licence a platby
 [folder.Linking notes and files]
 original=Linking notes and files
 translation=Propojování poznámek a souborů
+
+[folder.Mobile]
+original=Mobile
+translation=Mobilní zařízení
 
 [folder.Obsidian]
 original=Obsidian

@@ -6,16 +6,19 @@ publish: true
 mobile: true
 description: 'Obsidian''daki mobil araç çubuğu, hızlı eylemler ve gezinme çubuğu dahil olmak üzere mobil cihazlara özgü özellikler hakkında bilgi edinin.'
 ---
-Obsidian mobil uygulamaları [[iOS ve iPadOS için Obsidian|iOS ve iPadOS]] ve [[Android için Obsidian|Android]] için mevcuttur. [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) ve [Google Play](https://play.google.com/store/apps/details?id=md.obsidian) üzerinden indirebilirsiniz.
+Obsidian mobil uygulamaları [[iOS ve iPadOS]] ve [[Android]] için mevcuttur. [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) ve [Google Play](https://play.google.com/store/apps/details?id=md.obsidian) üzerinden indirebilirsiniz.
 
 Obsidian mobilde masaüstüne benzer şekilde çalışır, ancak widget'lar, araç çubuğu ve hızlı eylem gibi birkaç kendine özgü özelliğe sahiptir.
 
 ## Widget'lar, kısayollar ve Siri
 
-İşletim sistemine özel özellikler için aşağıdaki sayfalara bakın:
+Mobil ve işletim sistemine özel özellikler için aşağıdaki sayfalara bakın:
 
-- [[iOS ve iPadOS için Obsidian|iOS ve iPadOS]]
-- [[Android için Obsidian|Android]]
+- [[iOS ve iPadOS]]
+- [[Android]]
+- [[Widget'lar]]
+- [[Hızlı yakala]]
+- [[Paylaş sayfası]]
 
 
 ## Mobil araç çubuğu

@@ -4353,3 +4353,59 @@ translation=Wymagania
 [heading.connectors/Privacy]
 original=Privacy
 translation=Prywatność
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=Lokalizacje
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=Dostosowywanie lokalizacji
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=Używanie szablonu podczas udostępniania
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=Widżety
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=Zapis głosowy
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=Ustawienia zapisu głosowego
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=Obsługiwane języki
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=Widżety i kafelki Szybkich ustawień
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=Lokalizacje zapisu
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=Szablony szybkiego zapisu
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=Widżety na ekranie blokady i w Centrum sterowania
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=Widżety na ekranie głównym
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=Dostosowywanie widżetów
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=Dodawanie widżetu

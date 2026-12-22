@@ -6,16 +6,19 @@ publish: true
 mobile: true
 description: 'Aprèn sobre les funcionalitats específiques per a mòbil a Obsidian, incloent-hi la barra d''eines mòbil, les accions ràpides i la barra de navegació.'
 ---
-Les aplicacions mòbils d'Obsidian estan disponibles per a [[Obsidian per a iOS i iPadOS|iOS i iPadOS]] i [[Obsidian per a Android|Android]]. Podeu descarregar-les des de l'[Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) i [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
+Les aplicacions mòbils d'Obsidian estan disponibles per a [[iOS i iPadOS]] i [[Android]]. Podeu descarregar-les des de l'[Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) i [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
 Obsidian funciona de manera similar al mòbil i a l'escriptori, però té algunes funcionalitats úniques com ara widgets, barra d'eines i acció ràpida.
 
 ## Widgets, dreceres i Siri
 
-Per a funcionalitats específiques del sistema operatiu, consulteu les pàgines següents:
+Per a funcionalitats específiques del mòbil i del sistema operatiu, consulteu les pàgines següents:
 
-- [[Obsidian per a iOS i iPadOS|iOS i iPadOS]]
-- [[Obsidian per a Android|Android]]
+- [[iOS i iPadOS]]
+- [[Android]]
+- [[Widgets]]
+- [[Captura ràpida]]
+- [[Full de compartició]]
 
 
 ## Barra d'eines mòbil

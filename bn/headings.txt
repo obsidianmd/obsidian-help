@@ -269,3 +269,59 @@ translation=প্রয়োজনীয়তা
 [heading.connectors/Privacy]
 original=Privacy
 translation=গোপনীয়তা
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=লক স্ক্রিন এবং কন্ট্রোল সেন্টার উইজেট
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=হোম স্ক্রিন উইজেট
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=উইজেট কাস্টমাইজ করা
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=একটি উইজেট যোগ করুন
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=উইজেট
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=ভয়েস ক্যাপচার
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=ভয়েস ক্যাপচার সেটিংস
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=সমর্থিত ভাষাসমূহ
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=উইজেট এবং Quick Settings টাইলস
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=ক্যাপচার অবস্থানসমূহ
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=দ্রুত ক্যাপচার টেমপ্লেট
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=অবস্থানসমূহ
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=অবস্থান কাস্টমাইজ করা
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=শেয়ার করার সময় টেমপ্লেট ব্যবহার

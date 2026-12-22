@@ -4061,3 +4061,59 @@ translation=Вимоги
 [heading.connectors/Privacy]
 original=Privacy
 translation=Конфіденційність
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=Віджети екрана блокування та Центру керування
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=Віджети домашнього екрана
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=Налаштування віджетів
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=Додавання віджета
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=Розташування
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=Налаштування розташувань
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=Використання шаблону при поширенні
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=Віджети
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=Голосове захоплення
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=Налаштування голосового захоплення
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=Підтримувані мови
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=Віджети та плитки швидких налаштувань
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=Місця захоплення
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=Шаблони швидкого захоплення

@@ -4349,3 +4349,59 @@ translation=Gereksinimler
 [heading.connectors/Privacy]
 original=Privacy
 translation=Gizlilik
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=Widget'lar
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=Sesli Yakalama
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=Sesli Yakalama ayarları
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=Desteklenen diller
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=Widget'lar ve Hızlı Ayarlar kutucukları
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=Yakalama konumları
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=Hızlı yakalama şablonları
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=Konumlar
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=Konumları özelleştirme
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=Paylaşırken şablon kullanma
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=Kilit Ekranı ve Denetim Merkezi widget'ları
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=Ana Ekran widget'ları
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=Widget'ları özelleştirme
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=Widget ekleme

@@ -8,16 +8,19 @@ description: 'Aprende sobre las funciones específicas para móvil en Obsidian, 
 aliases:
   - Obsidian/Obsidian Movil
 ---
-Las aplicaciones móviles de Obsidian están disponibles para [[Obsidian para iOS e iPadOS|iOS e iPadOS]] y [[Obsidian para Android|Android]]. Puedes descargarlas desde la [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) y [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
+Las aplicaciones móviles de Obsidian están disponibles para [[iOS e iPadOS]] y [[Android]]. Puedes descargarlas desde la [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) y [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
 Obsidian funciona de manera similar en móvil que en escritorio, pero tiene algunas funciones únicas como widgets, barra de herramientas y acción rápida.
 
 ## Widgets, atajos y Siri
 
-Para funciones específicas del sistema operativo, consulta las siguientes páginas:
+Para funciones específicas del móvil y del sistema operativo, consulta las siguientes páginas:
 
-- [[Obsidian para iOS e iPadOS|iOS e iPadOS]]
-- [[Obsidian para Android|Android]]
+- [[iOS e iPadOS]]
+- [[Android]]
+- [[Widgets]]
+- [[Captura rápida]]
+- [[Hoja de compartir]]
 
 
 ## Barra de herramientas móvil

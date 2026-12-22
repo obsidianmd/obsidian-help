@@ -1193,3 +1193,59 @@ translation=דרישות
 [heading.connectors/Privacy]
 original=Privacy
 translation=פרטיות
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=מיקומים
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=התאמה אישית של מיקומים
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=שימוש בתבנית בעת שיתוף
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=ווידג'טים למסך נעילה ומרכז בקרה
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=ווידג'טים למסך הבית
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=התאמה אישית של ווידג'טים
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=הוספת ווידג'ט
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=ווידג׳טים
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=לכידה קולית
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=הגדרות לכידה קולית
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=שפות נתמכות
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=ווידג׳טים ואריחי הגדרות מהירות
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=מיקומי לכידה
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=תבניות לכידה מהירה

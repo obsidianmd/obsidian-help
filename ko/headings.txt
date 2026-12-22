@@ -4245,3 +4245,59 @@ translation=요구 사항
 [heading.connectors/Privacy]
 original=Privacy
 translation=개인정보 보호
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=위치
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=위치 사용자 지정
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=공유 시 템플릿 사용
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=위젯
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=음성 캡처
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=음성 캡처 설정
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=지원 언어
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=위젯 및 빠른 설정 타일
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=캡처 위치
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=빠른 캡처 템플릿
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=잠금 화면 및 제어 센터 위젯
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=홈 화면 위젯
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=위젯 사용자 지정
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=위젯 추가

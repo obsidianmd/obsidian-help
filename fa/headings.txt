@@ -4393,3 +4393,67 @@ translation=پیش‌نیازها
 [heading.connectors/Privacy]
 original=Privacy
 translation=حریم خصوصی
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=ویجت‌ها
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=ثبت صوتی
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=تنظیمات ثبت صوتی
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=زبان‌های پشتیبانی‌شده
+
+[heading.quick-capture/Android]
+original=Android
+translation=اندروید
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=ویجت‌ها و کاشی‌های تنظیمات سریع
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=جایگاه‌های ثبت
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=قالب‌های ثبت سریع
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=جایگاه‌ها
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=سفارشی‌سازی جایگاه‌ها
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=استفاده از قالب هنگام اشتراک‌گذاری
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=ویجت‌های صفحه قفل و مرکز کنترل
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=ویجت‌های صفحه اصلی
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=سفارشی‌سازی ویجت‌ها
+
+[heading.widgets/Android]
+original=Android
+translation=اندروید
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=افزودن ویجت

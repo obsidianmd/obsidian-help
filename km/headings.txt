@@ -2837,3 +2837,59 @@ translation=តម្រូវការ
 [heading.connectors/Privacy]
 original=Privacy
 translation=ឯកជនភាព
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=វិដជែត
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=ការចាប់យកសំឡេង
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=ការកំណត់ការចាប់យកសំឡេង
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=ភាសាដែលគាំទ្រ
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=វិដជែត និងប្រអប់ Quick Settings
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=ទីតាំងចាប់យក
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=ពុម្ពចាប់យករហ័ស
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=វិដជែតអេក្រង់ចាក់សោ និង Control Center
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=វិដជែតអេក្រង់ដើម
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=ការប្ដូរវិដជែតតាមតម្រូវការ
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=បន្ថែមវិដជែត
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=ទីតាំង
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=ការប្ដូរទីតាំងតាមតម្រូវការ
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=ការប្រើពុម្ពនៅពេលចែករំលែក

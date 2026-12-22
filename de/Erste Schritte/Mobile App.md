@@ -6,16 +6,19 @@ publish: true
 mobile: true
 description: 'Erfahre mehr über die mobil-spezifischen Funktionen in Obsidian, einschließlich der mobilen Symbolleiste, Schnell-Aktionen und Navigationsleiste.'
 ---
-Die mobilen Obsidian-Apps sind für [[Obsidian für iOS und iPadOS|iOS und iPadOS]] und [[Obsidian für Android|Android]] verfügbar. Du kannst sie im [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) und bei [Google Play](https://play.google.com/store/apps/details?id=md.obsidian) herunterladen.
+Die mobilen Obsidian-Apps sind für [[iOS und iPadOS]] und [[Android]] verfügbar. Du kannst sie im [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) und bei [Google Play](https://play.google.com/store/apps/details?id=md.obsidian) herunterladen.
 
 Obsidian funktioniert auf Mobilgeräten ähnlich wie auf dem Desktop, verfügt aber über einige einzigartige Funktionen wie Widgets, Symbolleiste und Schnell-Aktion.
 
 ## Widgets, Kurzbefehle und Siri
 
-Für betriebssystemspezifische Funktionen siehe die folgenden Seiten:
+Für mobile und betriebssystemspezifische Funktionen siehe die folgenden Seiten:
 
-- [[Obsidian für iOS und iPadOS|iOS und iPadOS]]
-- [[Obsidian für Android|Android]]
+- [[iOS und iPadOS]]
+- [[Android]]
+- [[Widgets]]
+- [[Schnellerfassung]]
+- [[Teilen-Menü]]
 
 
 ## Mobile Symbolleiste

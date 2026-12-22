@@ -15,8 +15,8 @@ original=Aliases
 translation=Bí danh
 
 [file.android]
-original=Obsidian for Android
-translation=Obsidian cho Android
+original=Android
+translation=Android
 
 [file.appearance]
 original=Appearance
@@ -271,8 +271,8 @@ original=Download and install Obsidian
 translation=Tải xuống và cài đặt Obsidian
 
 [file.ios]
-original=Obsidian for iOS and iPadOS
-translation=Obsidian cho iOS và iPadOS
+original=iOS and iPadOS
+translation=iOS và iPadOS
 
 [file.language]
 original=Language settings
@@ -518,6 +518,10 @@ translation=Xem trước liên kết mạng xã hội
 original=Troubleshoot Obsidian Publish
 translation=Khắc phục sự cố Obsidian Publish
 
+[file.quick-capture]
+original=Quick capture
+translation=Ghi lại nhanh
+
 [file.refunds]
 original=Refund policy
 translation=Chính sách hoàn tiền
@@ -541,6 +545,10 @@ translation=Khối lưu trữ sandbox
 [file.settings]
 original=Settings
 translation=Cài đặt
+
+[file.share-sheet]
+original=Share sheet
+translation=Bảng chia sẻ
 
 [file.sidebar]
 original=Sidebar
@@ -726,6 +734,10 @@ translation=Khắc phục sự cố Web Clipper
 original=Variables
 translation=Biến
 
+[file.widgets]
+original=Widgets
+translation=Widget
+
 [file.workspace]
 original=Workspace
 translation=Không gian làm việc
@@ -777,6 +789,10 @@ translation=Bản quyền và thanh toán
 [folder.Linking notes and files]
 original=Linking notes and files
 translation=Liên kết ghi chú và tệp
+
+[folder.Mobile]
+original=Mobile
+translation=Di động
 
 [folder.Obsidian]
 original=Obsidian

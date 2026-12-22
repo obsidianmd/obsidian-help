@@ -15,8 +15,8 @@ original=Aliases
 translation=Alternatív nevek
 
 [file.android]
-original=Obsidian for Android
-translation=Obsidian Androidra
+original=Android
+translation=Android
 
 [file.appearance]
 original=Appearance
@@ -271,8 +271,8 @@ original=Download and install Obsidian
 translation=Obsidian letöltése és telepítése
 
 [file.ios]
-original=Obsidian for iOS and iPadOS
-translation=Obsidian iOS-re és iPadOS-re
+original=iOS and iPadOS
+translation=iOS és iPadOS
 
 [file.language]
 original=Language settings
@@ -518,6 +518,10 @@ translation=Közösségi média hivatkozás-előnézetek
 original=Troubleshoot Obsidian Publish
 translation=Obsidian Publish hibaelhárítás
 
+[file.quick-capture]
+original=Quick capture
+translation=Gyors rögzítés
+
 [file.refunds]
 original=Refund policy
 translation=Visszatérítési szabályzat
@@ -541,6 +545,10 @@ translation=Homokozó széf
 [file.settings]
 original=Settings
 translation=Beállítások
+
+[file.share-sheet]
+original=Share sheet
+translation=Megosztás lap
 
 [file.sidebar]
 original=Sidebar
@@ -726,6 +734,10 @@ translation=Web Clipper hibaelhárítás
 original=Variables
 translation=Változók
 
+[file.widgets]
+original=Widgets
+translation=Widgetek
+
 [file.workspace]
 original=Workspace
 translation=Munkaterület
@@ -777,6 +789,10 @@ translation=Licencek és fizetés
 [folder.Linking notes and files]
 original=Linking notes and files
 translation=Jegyzetek és fájlok hivatkozása
+
+[folder.Mobile]
+original=Mobile
+translation=Mobil
 
 [folder.Obsidian]
 original=Obsidian

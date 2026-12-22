@@ -8,16 +8,19 @@ description: 'Scopri le funzionalità specifiche per dispositivi mobile in Obsid
 aliases:
   - Mobile app
 ---
-Le app mobile di Obsidian sono disponibili per [[Obsidian per iOS e iPadOS|iOS e iPadOS]] e [[Obsidian per Android|Android]]. È possibile scaricarle dall'[Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) e da [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
+Le app mobile di Obsidian sono disponibili per [[iOS e iPadOS]] e [[Android]]. È possibile scaricarle dall'[Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) e da [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
 Obsidian funziona su mobile in modo simile a come funziona su desktop, ma ha alcune funzionalità uniche come widget, barra degli strumenti e azione rapida.
 
 ## Widget, scorciatoie e Siri
 
-Per le funzionalità specifiche del sistema operativo, consultare le seguenti pagine:
+Per le funzionalità specifiche del mobile e del sistema operativo, consultare le seguenti pagine:
 
-- [[Obsidian per iOS e iPadOS|iOS e iPadOS]]
-- [[Obsidian per Android|Android]]
+- [[iOS e iPadOS]]
+- [[Android]]
+- [[Widget]]
+- [[Acquisizione rapida]]
+- [[Foglio di condivisione]]
 
 
 ## Barra degli strumenti mobile

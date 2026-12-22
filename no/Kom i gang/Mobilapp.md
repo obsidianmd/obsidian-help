@@ -6,16 +6,19 @@ publish: true
 mobile: true
 description: 'Lær om mobilspesifikke funksjoner i Obsidian, inkludert mobilverktøylinjen, hurtighandlinger og navigasjonslinjen.'
 ---
-Obsidian mobilapper er tilgjengelige for [[Obsidian for iOS og iPadOS|iOS og iPadOS]] og [[Obsidian for Android|Android]]. Du kan laste dem ned fra [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) og [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
+Obsidian mobilapper er tilgjengelige for [[iOS og iPadOS]] og [[Android]]. Du kan laste dem ned fra [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) og [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
 Obsidian fungerer på lignende måte på mobil som på skrivebord, men har noen unike funksjoner som widgeter, verktøylinje og hurtighandling.
 
 ## Widgeter, snarveier og Siri
 
-For OS-spesifikke funksjoner, se følgende sider:
+For mobil- og OS-spesifikke funksjoner, se følgende sider:
 
-- [[Obsidian for iOS og iPadOS|iOS og iPadOS]]
-- [[Obsidian for Android|Android]]
+- [[iOS og iPadOS]]
+- [[Android]]
+- [[Widgeter]]
+- [[Hurtignotat]]
+- [[Del-ark]]
 
 
 ## Mobil verktøylinje

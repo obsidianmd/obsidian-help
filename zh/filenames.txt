@@ -15,8 +15,8 @@ original=Aliases
 translation=别名
 
 [file.android]
-original=Obsidian for Android
-translation=安卓端应用
+original=Android
+translation=Android
 
 [file.appearance]
 original=Appearance
@@ -279,8 +279,8 @@ original=Download and install Obsidian
 translation=下载与安装
 
 [file.ios]
-original=Obsidian for iOS and iPadOS
-translation=iOS 应用
+original=iOS and iPadOS
+translation=iOS 与 iPadOS
 
 [file.language]
 original=Language settings
@@ -526,6 +526,10 @@ translation=自定义分享链接
 original=Troubleshoot Obsidian Publish
 translation=Obsidian Publish 故障排除
 
+[file.quick-capture]
+original=Quick capture
+translation=快速记录
+
 [file.refunds]
 original=Refund policy
 translation=退款政策
@@ -549,6 +553,10 @@ translation=沙盒仓库
 [file.settings]
 original=Settings
 translation=设置
+
+[file.share-sheet]
+original=Share sheet
+translation=共享面板
 
 [file.sidebar]
 original=Sidebar
@@ -734,6 +742,10 @@ translation=Web Clipper 故障排除
 original=Variables
 translation=变量
 
+[file.widgets]
+original=Widgets
+translation=小组件
+
 [file.workspace]
 original=Workspace
 translation=工作区
@@ -785,6 +797,10 @@ translation=许可证与支付
 [folder.Linking notes and files]
 original=Linking notes and files
 translation=链接笔记与文件
+
+[folder.Mobile]
+original=Mobile
+translation=移动端
 
 [folder.Obsidian]
 original=Obsidian

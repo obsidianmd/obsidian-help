@@ -6,16 +6,19 @@ publish: true
 mobile: true
 description: 'Zistite viac o funkciách špecifických pre mobilné zariadenia v Obsidiane, vrátane mobilného panela nástrojov, rýchlych akcií a navigačnej lišty.'
 ---
-Mobilné aplikácie Obsidian sú dostupné pre [[Obsidian pre iOS a iPadOS|iOS a iPadOS]] a [[Obsidian pre Android|Android]]. Môžete si ich stiahnuť z [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) a [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
+Mobilné aplikácie Obsidian sú dostupné pre [[iOS a iPadOS]] a [[Android]]. Môžete si ich stiahnuť z [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) a [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
 Obsidian funguje na mobile podobne ako na desktope, ale má niekoľko jedinečných funkcií, ako sú widgety, panel nástrojov a rýchla akcia.
 
 ## Widgety, skratky a Siri
 
-Funkcie špecifické pre operačný systém nájdete na nasledujúcich stránkach:
+Funkcie špecifické pre mobilné zariadenia a operačný systém nájdete na nasledujúcich stránkach:
 
-- [[Obsidian pre iOS a iPadOS|iOS a iPadOS]]
-- [[Obsidian pre Android|Android]]
+- [[iOS a iPadOS]]
+- [[Android]]
+- [[Widgety]]
+- [[Rýchle zachytenie]]
+- [[Zdieľací hárok]]
 
 
 ## Mobilný panel nástrojov

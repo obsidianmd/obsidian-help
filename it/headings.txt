@@ -4265,3 +4265,59 @@ translation=Skill incluse
 [heading.connectors/Requirements]
 original=Requirements
 translation=Requisiti
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=Widget
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=Acquisizione vocale
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=Impostazioni dell'acquisizione vocale
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=Lingue supportate
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=Widget e riquadri Impostazioni rapide
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=Posizioni di acquisizione
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=Modelli di acquisizione rapida
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=Posizioni
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=Personalizzare le posizioni
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=Utilizzare un modello durante la condivisione
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=Widget per schermata di blocco e Centro di Controllo
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=Widget per la schermata Home
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=Personalizzare i widget
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=Aggiungere un widget

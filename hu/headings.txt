@@ -1093,3 +1093,59 @@ translation=Követelmények
 [heading.connectors/Privacy]
 original=Privacy
 translation=Adatvédelem
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=Widgetek
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=Hangfelvétel
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=Hangfelvétel beállítások
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=Támogatott nyelvek
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=Widgetek és Gyorsbeállítás csempék
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=Rögzítési helyek
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=Gyors rögzítés sablonok
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=Helyek
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=Helyek testreszabása
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=Sablon használata megosztáskor
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=Zárképernyő és Vezérlőközpont widgetek
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=Kezdőképernyő widgetek
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=Widgetek testreszabása
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=Widget hozzáadása

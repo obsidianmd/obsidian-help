@@ -1237,3 +1237,59 @@ translation=Krav
 [heading.connectors/Privacy]
 original=Privacy
 translation=Personvern
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=Plasseringer
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=Tilpasse plasseringer
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=Bruke en mal ved deling
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=Widgeter
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=Stemmeopptak
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=Innstillinger for stemmeopptak
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=Støttede språk
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=Widgeter og hurtiginnstillingsfliser
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=Lagringsplasseringer
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=Hurtignotat-maler
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=Låseskjerm- og Kontrollsenter-widgeter
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=Hjemskjerm-widgeter
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=Tilpasse widgeter
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=Legge til en widget

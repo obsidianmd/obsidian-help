@@ -15,8 +15,8 @@ original=Aliases
 translation=Àlies
 
 [file.android]
-original=Obsidian for Android
-translation=Obsidian per a Android
+original=Android
+translation=Android
 
 [file.appearance]
 original=Appearance
@@ -271,8 +271,8 @@ original=Download and install Obsidian
 translation=Baixa i instal·la Obsidian
 
 [file.ios]
-original=Obsidian for iOS and iPadOS
-translation=Obsidian per a iOS i iPadOS
+original=iOS and iPadOS
+translation=iOS i iPadOS
 
 [file.language]
 original=Language settings
@@ -518,6 +518,10 @@ translation=Previsualitzacions d'enllaços a xarxes socials
 original=Troubleshoot Obsidian Publish
 translation=Resolució de problemes d'Obsidian Publish
 
+[file.quick-capture]
+original=Quick capture
+translation=Captura ràpida
+
 [file.refunds]
 original=Refund policy
 translation=Política de reemborsament
@@ -541,6 +545,10 @@ translation=Arca d'experimentació
 [file.settings]
 original=Settings
 translation=Configuració
+
+[file.share-sheet]
+original=Share sheet
+translation=Full de compartició
 
 [file.sidebar]
 original=Sidebar
@@ -726,6 +734,10 @@ translation=Resolució de problemes del Web Clipper
 original=Variables
 translation=Variables
 
+[file.widgets]
+original=Widgets
+translation=Widgets
+
 [file.workspace]
 original=Workspace
 translation=Espai de treball
@@ -777,6 +789,10 @@ translation=Llicències i pagament
 [folder.Linking notes and files]
 original=Linking notes and files
 translation=Enllaçar notes i fitxers
+
+[folder.Mobile]
+original=Mobile
+translation=Mòbil
 
 [folder.Obsidian]
 original=Obsidian

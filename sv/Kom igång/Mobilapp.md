@@ -6,16 +6,19 @@ publish: true
 mobile: true
 description: 'Lär dig om mobilspecifika funktioner i Obsidian, inklusive mobilverktygsfältet, snabbåtgärder och navigeringsfältet.'
 ---
-Obsidians mobilappar finns tillgängliga för [[Obsidian för iOS och iPadOS|iOS och iPadOS]] och [[Obsidian för Android|Android]]. Du kan ladda ner dem från [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) och [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
+Obsidians mobilappar finns tillgängliga för [[iOS och iPadOS]] och [[Android]]. Du kan ladda ner dem från [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) och [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
 Obsidian fungerar på liknande sätt på mobil som på dator, men har några unika funktioner som widgetar, verktygsfält och snabbåtgärd.
 
 ## Widgetar, genvägar och Siri
 
-För OS-specifika funktioner, se följande sidor:
+För mobil- och OS-specifika funktioner, se följande sidor:
 
-- [[Obsidian för iOS och iPadOS|iOS och iPadOS]]
-- [[Obsidian för Android|Android]]
+- [[iOS och iPadOS]]
+- [[Android]]
+- [[Widgetar]]
+- [[Snabbfångst]]
+- [[Delningsblad]]
 
 
 ## Mobilt verktygsfält

@@ -6,16 +6,19 @@ publish: true
 mobile: true
 description: 'Leer over mobielspecifieke functies in Obsidian, waaronder de mobiele werkbalk, snelle acties en navigatiebalk.'
 ---
-Obsidian mobiele apps zijn beschikbaar voor [[Obsidian voor iOS en iPadOS|iOS en iPadOS]] en [[Obsidian voor Android|Android]]. Je kunt ze downloaden uit de [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) en [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
+Obsidian mobiele apps zijn beschikbaar voor [[iOS en iPadOS]] en [[Android]]. Je kunt ze downloaden uit de [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) en [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
 Obsidian werkt op mobiel vergelijkbaar als op desktop, maar heeft een paar unieke functies zoals widgets, werkbalk en snelle actie.
 
 ## Widgets, snelkoppelingen en Siri
 
-Zie de volgende pagina's voor OS-specifieke functies:
+Zie de volgende pagina's voor mobiele en OS-specifieke functies:
 
-- [[Obsidian voor iOS en iPadOS|iOS en iPadOS]]
-- [[Obsidian voor Android|Android]]
+- [[iOS en iPadOS]]
+- [[Android]]
+- [[Widgets]]
+- [[Snel vastleggen]]
+- [[Deelvenster]]
 
 
 ## Mobiele werkbalk

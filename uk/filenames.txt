@@ -15,8 +15,8 @@ original=Aliases
 translation=Псевдоніми
 
 [file.android]
-original=Obsidian for Android
-translation=Obsidian для Android
+original=Android
+translation=Android
 
 [file.appearance]
 original=Appearance
@@ -271,8 +271,8 @@ original=Download and install Obsidian
 translation=Завантажити та встановити Obsidian
 
 [file.ios]
-original=Obsidian for iOS and iPadOS
-translation=Obsidian для iOS та iPadOS
+original=iOS and iPadOS
+translation=iOS та iPadOS
 
 [file.language]
 original=Language settings
@@ -518,6 +518,10 @@ translation=Попередній перегляд посилань у соціа
 original=Troubleshoot Obsidian Publish
 translation=Вирішення проблем Obsidian Publish
 
+[file.quick-capture]
+original=Quick capture
+translation=Швидке захоплення
+
 [file.refunds]
 original=Refund policy
 translation=Політика повернення коштів
@@ -541,6 +545,10 @@ translation=Сховище-пісочниця
 [file.settings]
 original=Settings
 translation=Налаштування
+
+[file.share-sheet]
+original=Share sheet
+translation=Меню поширення
 
 [file.sidebar]
 original=Sidebar
@@ -726,6 +734,10 @@ translation=Вирішення проблем Web Clipper
 original=Variables
 translation=Змінні
 
+[file.widgets]
+original=Widgets
+translation=Віджети
+
 [file.workspace]
 original=Workspace
 translation=Робочий простір
@@ -777,6 +789,10 @@ translation=Ліцензії та оплата
 [folder.Linking notes and files]
 original=Linking notes and files
 translation=Зв'язування нотаток і файлів
+
+[folder.Mobile]
+original=Mobile
+translation=Мобільний застосунок
 
 [folder.Obsidian]
 original=Obsidian

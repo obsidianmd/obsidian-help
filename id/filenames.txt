@@ -15,8 +15,8 @@ original=Aliases
 translation=Alias
 
 [file.android]
-original=Obsidian for Android
-translation=Obsidian untuk Android
+original=Android
+translation=Android
 
 [file.appearance]
 original=Appearance
@@ -271,8 +271,8 @@ original=Download and install Obsidian
 translation=Unduh dan pasang Obsidian
 
 [file.ios]
-original=Obsidian for iOS and iPadOS
-translation=Obsidian untuk iOS dan iPadOS
+original=iOS and iPadOS
+translation=iOS dan iPadOS
 
 [file.language]
 original=Language settings
@@ -518,6 +518,10 @@ translation=Pratinjau tautan media sosial
 original=Troubleshoot Obsidian Publish
 translation=Pemecahan masalah Obsidian Publish
 
+[file.quick-capture]
+original=Quick capture
+translation=Tangkap cepat
+
 [file.refunds]
 original=Refund policy
 translation=Kebijakan pengembalian dana
@@ -541,6 +545,10 @@ translation=Vault sandbox
 [file.settings]
 original=Settings
 translation=Pengaturan
+
+[file.share-sheet]
+original=Share sheet
+translation=Lembar bagikan
 
 [file.sidebar]
 original=Sidebar
@@ -726,6 +734,10 @@ translation=Pemecahan masalah Web Clipper
 original=Variables
 translation=Variabel
 
+[file.widgets]
+original=Widgets
+translation=Widget
+
 [file.workspace]
 original=Workspace
 translation=Ruang kerja
@@ -777,6 +789,10 @@ translation=Lisensi dan pembayaran
 [folder.Linking notes and files]
 original=Linking notes and files
 translation=Menghubungkan catatan dan file
+
+[folder.Mobile]
+original=Mobile
+translation=Seluler
 
 [folder.Obsidian]
 original=Obsidian

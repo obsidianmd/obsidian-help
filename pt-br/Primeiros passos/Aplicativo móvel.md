@@ -6,16 +6,19 @@ publish: true
 mobile: true
 description: 'Aprenda sobre os recursos específicos para dispositivos móveis no Obsidian, incluindo a barra de ferramentas móvel, ações rápidas e barra de navegação.'
 ---
-Os aplicativos móveis do Obsidian estão disponíveis para [[Obsidian para iOS e iPadOS|iOS e iPadOS]] e [[Obsidian para Android|Android]]. Você pode baixá-los na [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) e no [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
+Os aplicativos móveis do Obsidian estão disponíveis para [[iOS e iPadOS]] e [[Android]]. Você pode baixá-los na [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) e no [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
 O Obsidian funciona de forma semelhante no celular e no desktop, mas possui alguns recursos únicos como widgets, barra de ferramentas e ação rápida.
 
 ## Widgets, atalhos e Siri
 
-Para recursos específicos do sistema operacional, consulte as seguintes páginas:
+Para recursos móveis e específicos do sistema operacional, consulte as seguintes páginas:
 
-- [[Obsidian para iOS e iPadOS|iOS e iPadOS]]
-- [[Obsidian para Android|Android]]
+- [[iOS e iPadOS]]
+- [[Android]]
+- [[Widgets]]
+- [[Captura rápida]]
+- [[Folha de compartilhamento]]
 
 
 ## Barra de ferramentas móvel

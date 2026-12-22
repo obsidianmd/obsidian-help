@@ -4413,3 +4413,59 @@ translation=要件
 [heading.connectors/Privacy]
 original=Privacy
 translation=プライバシー
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=ロック画面とコントロールセンターのウィジェット
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=ホーム画面のウィジェット
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=ウィジェットのカスタマイズ
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=ウィジェットの追加
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=ウィジェット
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=音声キャプチャ
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=音声キャプチャの設定
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=対応言語
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=ウィジェットとクイック設定タイル
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=キャプチャロケーション
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=クイックキャプチャテンプレート
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=ロケーション
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=ロケーションのカスタマイズ
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=共有時にテンプレートを使用する

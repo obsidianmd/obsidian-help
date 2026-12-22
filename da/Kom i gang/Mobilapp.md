@@ -9,16 +9,19 @@ cssclasses:
 publish: true
 mobile: true
 ---
-Obsidian mobilapps er tilgængelige til [[Obsidian til iOS og iPadOS|iOS og iPadOS]] og [[Obsidian til Android|Android]]. Du kan downloade dem fra [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) og [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
+Obsidian mobilapps er tilgængelige til [[iOS og iPadOS]] og [[Android]]. Du kan downloade dem fra [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) og [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
 Obsidian fungerer på samme måde på mobil som på desktop, men har et par unikke funktioner som widgets, værktøjslinje og hurtig funktion.
 
 ## Widgets, genveje og Siri
 
-For OS-specifikke funktioner, se følgende sider:
+For mobil- og OS-specifikke funktioner, se følgende sider:
 
-- [[Obsidian til iOS og iPadOS|iOS og iPadOS]]
-- [[Obsidian til Android|Android]]
+- [[iOS og iPadOS]]
+- [[Android]]
+- [[Widgets]]
+- [[Hurtig indfangning]]
+- [[Delingsark]]
 
 
 ## Mobil værktøjslinjen

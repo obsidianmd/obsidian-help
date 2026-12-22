@@ -1145,3 +1145,55 @@ translation=Requisits
 [heading.connectors/Privacy]
 original=Privacy
 translation=Privacitat
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=Captura de veu
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=Configuració de la captura de veu
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=Idiomes compatibles
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=Widgets i fitxes de configuració ràpida
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=Ubicacions de captura
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=Plantilles de captura ràpida
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=Ubicacions
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=Personalització d'ubicacions
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=Utilitzar una plantilla en compartir
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=Ginys de pantalla de bloqueig i Centre de control
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=Ginys de la pantalla d'inici
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=Personalitzar ginys
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=Afegir un giny
