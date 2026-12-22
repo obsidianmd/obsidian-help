@@ -8,7 +8,7 @@ aliases:
 The Obsidian mobile app for Android brings powerful note-taking capabilities to your Android device. You can download it from [Google Play](https://play.google.com/store/apps/details?id=md.obsidian) or as an [APK file](https://obsidian.md/download).
 It supports Android versions 6.0 and above.
 
-This page covers Android-specific features including widgets, Quick Settings tiles, and shortcuts.
+This page covers Android-specific features including vault storage options, Quick Settings tiles, and app shortcuts. See also [[Widgets]] and [[Quick capture]].
 
 ## Sync
 
@@ -39,63 +39,13 @@ With this option you can use [[Introduction to Obsidian Sync|Obsidian Sync]] and
 > [!warning] Uninstalling Obsidian will delete your local notes if you are using app storage
 > If you use the **App storage** option your local vault data will be deleted if you uninstall the app. Your Obsidian vault data on other devices will not be deleted.
 
-## Widgets
-
-Obsidian for Android offers several widget options to quickly access your vaults and notes from your home screen. Available widgets include:
-
-- **View note** — Show a note and its contents on your home screen. The widget renders common Markdown formatting, hides frontmatter and caps at 500 lines. Tap the widget to open the selected note.
-- **New note** — Create a new note in a vault.
-- **Daily note** — Open today's daily note.
-- **Search** — Open search in a vault.
-- **Open Obsidian** — Launch the Obsidian app.
-
-### Add a widget
-
-1. Touch and hold an empty area on your home screen.
-2. Select **Widgets**.
-3. Find Obsidian, then select the widget you want to add.
-
-> [!note] Note
-> Obsidian widgets can be resized and they default to 2x1. To resize a widget, touch and hold it, then drag the resizing handles.
-
-You can add multiple widgets of the same type to open different notes or run different searches.
-
-### Customizing widgets
-
-To configure a widget, touch and hold it on your home screen, then select **Edit** or **Configure**.
-
-> [!note] Note
-> When selecting a vault, choose one from the list, or select **Currently open vault** to use whichever vault is open when you use the widget.
->
-> **Currently open vault** is available for the New note, Daily note, and Search widgets.
->
-> ![[android-currently-open-vault-selection.png|400]]
-
-**View note** widget configuration options:
-
-![[android-view-note-configuration.png|400]]
-
-**New note** widget configuration options:
-
-![[android-new-note-configuration.png|400]]
-
-**Daily note** widget configuration options:
-
-![[android-daily-note-configuration.png|400]]
-
-**Search** widget configuration options:
-
-![[android-search-configuration.png|400]]
-
-> [!note] Upgrading from an earlier version
-> Widgets created in an earlier version may show **Tap to open Obsidian once to update**. Open Obsidian to finish updating them.
-
 ## Quick Settings tiles
 
 Requires Android 7.0 or higher.
 
 Add an Obsidian Quick Settings tile for fast access to the app from your notification shade.
 
+- **Quick capture 1–4** — Open [[Quick capture]] using a configured capture location or capture type.
 - **Open note** — Open a specific note.
 - **New note** — Create a new note.
 - **Daily note** — Open today's daily note.

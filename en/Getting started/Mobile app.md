@@ -7,16 +7,19 @@ cssclasses:
   - list-cards
 ---
 
-Obsidian mobile apps are available for [[Obsidian for iOS and iPadOS|iOS and iPadOS]] and [[Obsidian for Android|Android]]. You can download them from the [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) and [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
+Obsidian mobile apps are available for [[iOS and iPadOS]] and [[Android]]. You can download them from the [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) and [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
 Obsidian works similarly on mobile as it does on desktop, but has a few unique features such as widgets, toolbar, and quick action.
 
 ## Widgets, shortcuts, and Siri
 
-For OS-specific features, see the following pages:
+For mobile and OS-specific features, see the following pages:
 
-- [[Obsidian for iOS and iPadOS|iOS and iPadOS]]
-- [[Obsidian for Android|Android]]
+- [[iOS and iPadOS]]
+- [[Android]]
+- [[Widgets]]
+- [[Quick capture]]
+- [[Share sheet]]
 
 
 ## Mobile toolbar
