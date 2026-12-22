@@ -44,7 +44,7 @@ A Apple armazena digitalizações em uma variedade de formatos dependendo de com
 
 Use [[Modelos do Importador|Modelos do Importador]] para configurar completamente como seus dados do Apple Notes são importados.
 
-![[Modelos do importador#Variables]]
+![[Modelos do importador#Variáveis]]
 
 Adicionalmente, o Apple Notes fornece a seguinte variável.
 

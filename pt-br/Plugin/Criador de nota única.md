@@ -25,4 +25,4 @@ Por padrão, novas notas únicas estão vazias. Para usar outro arquivo como mod
 - Na barra lateral, clique em **Plugins nativos → Criador de nota única**.
 - Em **Localização do arquivo de modelo**, insira o arquivo que você deseja usar como modelo.
 
-Para mais informações sobre como escrever modelos, consulte [[Plugins/Modelos]].
+Para mais informações sobre como escrever modelos, consulte [[Plugin/Modelos]].

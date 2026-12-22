@@ -139,4 +139,4 @@ Se você vir este erro, pode descompactar o arquivo do Notion e então importar 
 
 Use [[Modelos do importador|Templates do Importador]] para configurar completamente como seus dados do Notion são importados.
 
-![[Modelos do importador#Variables]]
+![[Modelos do importador#Variáveis]]

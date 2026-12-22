@@ -30,9 +30,9 @@ A principal variável de conteúdo é `{{content}}`, que contém o conteúdo do 
 | `{{highlights}}`    | [[Marcador\|Destaques]] com texto e marcações de tempo                         |
 | `{{image}}`         | URL da imagem de compartilhamento social                                       |
 | `{{language}}`      | Idioma da página                                                               |
-| `{{model}}`         | Nome do modelo do [[Interpretador]]                                            |
-| `{{modelId}}`       | ID do modelo do [[Interpretador]]                                              |
-| `{{modelProvider}}` | Provedor do modelo do [[Interpretador]]                                        |
+| `{{model}}`         | Nome do modelo do [[Intérprete]]                                            |
+| `{{modelId}}`       | ID do modelo do [[Intérprete]]                                              |
+| `{{modelProvider}}` | Provedor do modelo do [[Intérprete]]                                        |
 | `{{published}}`     | Data de publicação, pode ser formatada usando o filtro `date`                  |
 | `{{selection}}`     | Seleção em formato Markdown                                                    |
 | `{{selectionHtml}}` | Seleção em formato HTML                                                        |
@@ -44,15 +44,15 @@ A principal variável de conteúdo é `{{content}}`, que contém o conteúdo do 
 
 ## Variáveis de prompt
 
-As variáveis de prompt utilizam modelos de linguagem para extrair e modificar dados usando linguagem natural. As variáveis de prompt requerem que o [[Interpretador|Interpretador]] esteja ativado e configurado.
+As variáveis de prompt utilizam modelos de linguagem para extrair e modificar dados usando linguagem natural. As variáveis de prompt requerem que o [[Intérprete|Interpretador]] esteja ativado e configurado.
 
 As variáveis de prompt usam a sintaxe `{{"um resumo da página"}}`. As aspas duplas ao redor do prompt são importantes e distinguem prompts de variáveis predefinidas. As respostas dos prompts podem ser pós-processadas com [[Filtros|filtros]], por exemplo, `{{"um resumo da página"|blockquote}}`.
 
 ### Quando usar variáveis de prompt
 
-As variáveis de prompt têm a vantagem de serem extremamente flexíveis e fáceis de escrever, porém apresentam algumas desvantagens: são mais lentas para executar e podem ter considerações de custo e privacidade dependendo do [[Interpretador#Modelos|provedor]] que você escolher.
+As variáveis de prompt têm a vantagem de serem extremamente flexíveis e fáceis de escrever, porém apresentam algumas desvantagens: são mais lentas para executar e podem ter considerações de custo e privacidade dependendo do [[Intérprete#Modelos|provedor]] que você escolher.
 
-Diferente de outros tipos de variáveis, as variáveis de prompt precisam ser processadas por um modelo de linguagem externo, então são substituídas somente após o [[Interpretador|Interpretador]] ter sido executado.
+Diferente de outros tipos de variáveis, as variáveis de prompt precisam ser processadas por um modelo de linguagem externo, então são substituídas somente após o [[Intérprete|Interpretador]] ter sido executado.
 
 É melhor *não* usar variáveis de prompt se os dados que você deseja extrair estão em um formato consistente que poderia ser extraído com outros tipos de variáveis.
 
@@ -89,11 +89,11 @@ A sintaxe é `{{selector:seletorCss?atributo}}`, onde `?atributo` é opcional. S
 - `{{selector:.author}}` retorna o conteúdo de texto de quaisquer elementos `.author` na página.
 - `{{selector:img.hero?src}}` retorna o atributo `src` da imagem com a classe `hero`.
 - `{{selector:a.main-link?href}}` retorna o atributo `href` da tag âncora com a classe `main-link`.
-- `{{selectorHtml:body|markdown}}` retorna o HTML inteiro do elemento `body`, convertido para Markdown usando o [[Filtros#Processamento HTML|filtro]] `markdown`.
+- `{{selectorHtml:body|markdown}}` retorna o HTML inteiro do elemento `body`, convertido para Markdown usando o [[Filtros#Processamento de HTML|filtro]] `markdown`.
 - Seletores CSS aninhados e combinadores são suportados se você precisar de mais especificidade.
 - Se múltiplos elementos corresponderem ao seletor, um array é retornado, que você pode processar com [[Filtros#Arrays e objetos|filtros de arrays e objetos]] como `join` ou `map`.
 
-As variáveis de seletor também podem ser usadas diretamente na [[Modelos#Lógica de modelo|lógica de modelo]]:
+As variáveis de seletor também podem ser usadas diretamente na [[Lógica|lógica de modelo]]:
 
 - Em loops: `{% for comment in selector:.comment %}...{% endfor %}`
 - Em condicionais: `{% if selector:.premium-badge %}...{% endif %}`
@@ -101,7 +101,7 @@ As variáveis de seletor também podem ser usadas diretamente na [[Modelos#Lógi
 
 ## Variáveis Schema.org
 
-As variáveis schema permitem extrair dados de [schema.org](https://schema.org/) JSON-LD na página. Dados schema.org também podem ser usados para [[Obsidian Web Clipper/Modelos#Correspondência Schema.org|acionar automaticamente um modelo]].
+As variáveis schema permitem extrair dados de [schema.org](https://schema.org/) JSON-LD na página. Dados schema.org também podem ser usados para [[Obsidian Web Clipper/Modelos#Correspondência por Schema.org|acionar automaticamente um modelo]].
 
 - `{{schema:@Tipo:chave}}` retorna o valor da chave do schema.
 - `{{schema:@Tipo:pai.filho}}` retorna o valor de uma propriedade aninhada.

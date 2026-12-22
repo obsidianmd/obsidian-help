@@ -56,7 +56,7 @@ Para usar um dos temas da comunidade no seu site:
 **Observações:**
 
 - Se o estilo não atualizar em alguns minutos, tente limpar o cache do seu navegador.
-- Você pode alternar entre modo claro e escuro nas [[Gerenciar sites#Visualizar opções do site|opções do site]].
+- Você pode alternar entre modo claro e escuro nas [[Gerenciar sites#Ver opções do site|opções do site]].
 - Muitos temas da comunidade usam **Style Settings** para estilização personalizada, mas essas configurações não funcionam no Obsidian Publish.
 
 > [!tip] Desenvolvendo temas
@@ -66,7 +66,7 @@ Para usar um dos temas da comunidade no seu site:
 
 Você pode alternar vários recursos de interface no seu site, como a visualização em gráfico ou um índice.
 
-Navegue pelos recursos de interface disponíveis nas seções **Experiência de leitura** e **Componentes** nas [[Gerenciar sites#Visualizar opções do site|opções do site]]
+Navegue pelos recursos de interface disponíveis nas seções **Experiência de leitura** e **Componentes** nas [[Gerenciar sites#Ver opções do site|opções do site]]
 
 ### Customizar a navegação
 

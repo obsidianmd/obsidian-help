@@ -40,4 +40,4 @@ Use a notação de colchetes para que espaços e pontuação sejam tratados com 
 {{source["Price ($)"]|yaml}}
 ```
 
-![[Modelos do importador#Variables]]
+![[Modelos do importador#Variáveis]]

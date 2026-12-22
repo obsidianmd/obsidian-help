@@ -28,7 +28,7 @@ No desktop, você também pode clicar com o botão direito na aba da nota. Esse 
 
 - **Renomear...** altera o nome da nota. Veja [[Gerenciar notas#Renomear uma nota|Renomear uma nota]].
 - **Mover arquivo para...** move a nota para outra pasta. Veja [[Explorador de arquivos]].
-- **Favoritar...** adiciona a nota aos seus favoritos. Requer o plugin Favoritos. Veja [[Favoritos#Adicionar um favorito|Adicionar um favorito]].
+- **Favoritar...** adiciona a nota aos seus favoritos. Requer o plugin Favoritos. Veja [[Favoritos#Adicionar um marcador|Adicionar um favorito]].
 - **Mesclar arquivo inteiro com...** combina a nota com outra. Requer o plugin Compositor de notas. Veja [[Compositor de notas#Mesclar notas|Mesclar notas]].
 - **Publicar arquivo atual** publica a nota no seu site. Requer o Obsidian Publish.
 - **Copiar URL de publicação** copia o endereço da nota publicada. Requer o Obsidian Publish.

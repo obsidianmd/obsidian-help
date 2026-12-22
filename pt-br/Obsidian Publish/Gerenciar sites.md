@@ -89,5 +89,5 @@ Um site é uma coleção de notas hospedada pelo Obsidian Publish e disponível 
 
 | Opção                                          | Tipo   | Descrição                                                                                                          |
 | ---------------------------------------------- | ------ | ------------------------------------------------------------------------------------------------------------------ |
-| Senhas                                         | Botão  | [[Obsidian Publish/Segurança e privacidade#Adicionar uma senha do site\|Defina uma senha]] para restringir o acesso a todo o seu site. |
+| Senhas                                         | Botão  | [[Obsidian Publish/Segurança e privacidade#Adicionar uma senha ao site\|Defina uma senha]] para restringir o acesso a todo o seu site. |
 | Código de rastreamento do Google Analytics      | Texto  | **Somente para URL de domínio personalizado**. Insira aqui o código de rastreamento do Google Analytics do seu site.               |

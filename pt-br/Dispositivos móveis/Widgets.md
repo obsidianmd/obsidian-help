@@ -17,7 +17,7 @@ O Obsidian para iOS oferece vários widgets para realizar ações rápidas no se
 Os widgets da Tela de Bloqueio e Central de Controle permitem:
 
 - Abrir a [[Captura rápida]]
-- Iniciar uma captura de voz com [[Captura rápida#iOS#Voice Capture|Captura de Voz]]
+- Iniciar uma captura de voz com [[Captura rápida#iOS#Captura de Voz|Captura de Voz]]
 - Criar uma nova nota
 - Abrir uma nota específica
 - Abrir nota diária

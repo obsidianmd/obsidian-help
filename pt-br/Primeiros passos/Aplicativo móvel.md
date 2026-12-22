@@ -90,4 +90,4 @@ O aplicativo móvel não possui [[Faixa de opções|Menu lateral]]. Em vez disso
 
 ### Barras laterais
 
-Para informações detalhadas sobre como as barras laterais funcionam no celular, consulte [[Barra lateral#Abrir barras laterais escondidas#Celular e tablets menores|Abrindo barras laterais no celular]].
+Para informações detalhadas sobre como as barras laterais funcionam no celular, consulte [[Barra lateral#Abrir barras laterais escondidas#Dispositivos móveis e tablets menores|Abrindo barras laterais no celular]].

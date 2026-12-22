@@ -89,8 +89,8 @@ Seja você vítima ou testemunha de uma violação do nosso [[Código de conduta
 
 Reporte o incidente em um dos seguintes canais da comunidade:
 
-- [[Código de conduta da comunidade#Reportar no Discord|Reportar no Discord]]
-- [[Código de conduta da comunidade#Reportar no fórum|Reportar no fórum]]
+- [[Código de conduta da comunidade#Relatar no Discord|Reportar no Discord]]
+- [[Código de conduta da comunidade#Relatar no fórum|Reportar no fórum]]
 
 ## Contribuindo para o Obsidian
 

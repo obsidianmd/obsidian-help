@@ -42,7 +42,7 @@ Para mudar a região do seu cofre remoto, você precisará recriar seu cofre em 
 
 ![[Configurar o Obsidian Sync#Desconectar de um cofre remoto]]
 
-Se você está no [[Planos e limites de armazenamento|Plano Standard]], você também precisará [[#Excluir um cofre remoto|excluir seu cofre remoto]] antes de continuar.
+Se você está no [[Planos e limites de armazenamento|Plano Standard]], você também precisará [[Configurar o Obsidian Sync#Excluir um cofre remoto|excluir seu cofre remoto]] antes de continuar.
 
 ![[Configurar o Obsidian Sync#Criar um novo cofre remoto]]
 
@@ -56,4 +56,4 @@ Depois que o novo cofre remoto terminar de sincronizar no seu primeiro dispositi
 4. Reinicie o Obsidian. No celular ou tablet, pode ser necessário forçar o fechamento do aplicativo.
 5. Selecione **Iniciar sincronização** ou **Retomar**, e aguarde até que o Sync termine antes de passar para o próximo dispositivo.
 
-Além disso, você pode [[#Excluir um cofre remoto|excluir seu cofre remoto antigo]] depois de confirmar a transição para seu novo cofre remoto e sua região.
+Além disso, você pode [[Configurar o Obsidian Sync#Excluir um cofre remoto|excluir seu cofre remoto antigo]] depois de confirmar a transição para seu novo cofre remoto e sua região.

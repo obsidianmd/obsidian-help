@@ -143,4 +143,4 @@ O Obsidian Sync também acompanha as alterações feitas nas configurações do 
 4. Selecione o botão **Visualizar** ao lado de **Histórico de versões das [[Configurações]]**.
 5. No pop-up de **Arquivo de [[Configurações]]**, escolha o arquivo de configurações que deseja visualizar.
 6. Na janela de alterações, selecione o botão **Restaurar essa versão**.
-7. Recarregue ou reinicie o Obsidian para que a configuração entre em vigor. Para mais detalhes, consulte as instruções em [[Configurar o Obsidian Sync#Ajustar as configurações do Obsidian Sync|Ajustar as configurações do Obsidian Sync]].
+7. Recarregue ou reinicie o Obsidian para que a configuração entre em vigor. Para mais detalhes, consulte as instruções em [[Configurar o Obsidian Sync#Ajustar configurações do Obsidian Sync|Ajustar as configurações do Obsidian Sync]].

@@ -41,7 +41,7 @@ Você precisará do plugin oficial [[Importador]] do Obsidian, que pode ser [ins
 
 Use [[Modelos do importador|modelos do Importador]] para configurar completamente como seus dados do Apple Journal são importados.
 
-![[Modelos do importador#Variables]]
+![[Modelos do importador#Variáveis]]
 
 Quando **Adicionar metadados como frontmatter** está ativado, os metadados do Apple Journal são convertidos em [[Propriedades|propriedades]]. Dependendo da entrada, estes podem incluir `state-of-mind`, `contact`, `location`, `motion-activity`, `third-party-media` e `workout-route`.
 

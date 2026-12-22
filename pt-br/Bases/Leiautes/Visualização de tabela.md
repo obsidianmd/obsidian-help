@@ -11,7 +11,7 @@ Selecione ![[lucide-table.svg#icon]]  **Tabela** no menu de visualizações para
 
 ## Configurações
 
-As configurações da visualização de tabela podem ser configuradas em [[Visualizações#Configurações de visualização|Configurações de visualização]].
+As configurações da visualização de tabela podem ser configuradas em [[Visualizações#Configurações da visualização|Configurações de visualização]].
 
 ### Altura da linha
 

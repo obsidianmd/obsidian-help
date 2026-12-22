@@ -46,7 +46,7 @@ Você também pode abrir estes [arquivos de exemplo](https://github.com/obsidian
 
 ## Configurações
 
-As configurações da visualização de mapa podem ser configuradas nas [[Visualizações#Configurações de visualização|Configurações de visualização]].
+As configurações da visualização de mapa podem ser configuradas nas [[Visualizações#Configurações da visualização|Configurações de visualização]].
 
 - Altura incorporada
 - Coordenadas centrais
@@ -58,7 +58,7 @@ As configurações da visualização de mapa podem ser configuradas nas [[Visual
 
 #### Coordenadas
 
-Para exibir pins no mapa, vá até as [[Visualizações#Configurações de visualização|configurações de visualização]] e selecione uma propriedade de **coordenadas do marcador**. A propriedade deve conter coordenadas de latitude e longitude. Os seguintes formatos são aceitos:
+Para exibir pins no mapa, vá até as [[Visualizações#Configurações da visualização|configurações de visualização]] e selecione uma propriedade de **coordenadas do marcador**. A propriedade deve conter coordenadas de latitude e longitude. Os seguintes formatos são aceitos:
 
 ```yaml
 # Propriedade de texto

@@ -8,7 +8,7 @@ A faixa de opções funciona como um espaço para comandos comuns dentro do Obsi
 
 No desktop, ela está localizada na [[Barra lateral#Abrir barras laterais escondidas|barra lateral esquerda]] e permanece visível mesmo quando a barra lateral esquerda está fechada.
 
-No celular, você pode acessar as [[Aplicativo móvel#Ações da faixa de opções|Ações da faixa de opções]] tocando na **opção Menu** ![[lucide-menu.svg#icon]] no canto inferior direito do aplicativo quando você não está editando uma nota.
+No celular, você pode acessar as [[Aplicativo móvel#Ações do menu lateral|Ações da faixa de opções]] tocando na **opção Menu** ![[lucide-menu.svg#icon]] no canto inferior direito do aplicativo quando você não está editando uma nota.
 
 ## Ações
 
