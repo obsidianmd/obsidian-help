@@ -8,7 +8,7 @@ aliases:
 The Obsidian mobile app for Android brings powerful note-taking capabilities to your Android device. You can download it from [Google Play](https://play.google.com/store/apps/details?id=md.obsidian) or as an [APK file](https://obsidian.md/download).
 It supports Android versions 6.0 and above.
 
-This page covers Android-specific features including vault storage options, Quick Settings tiles, and app shortcuts. See also [[Widgets]].
+This page covers Android-specific features including vault storage options, Quick Settings tiles, and app shortcuts. See also [[Widgets]] and [[Quick capture]].
 
 ## Sync
 
@@ -45,6 +45,7 @@ Requires Android 7.0 or higher.
 
 Add an Obsidian Quick Settings tile for fast access to the app from your notification shade.
 
+- **Quick capture 1–4** — Open [[Quick capture]] using a configured capture location or capture type.
 - **Open note** — Open a specific note.
 - **New note** — Create a new note.
 - **Daily note** — Open today's daily note.

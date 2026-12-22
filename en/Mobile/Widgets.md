@@ -53,6 +53,7 @@ You can customize widgets to suit your workflow, such as choosing which vault to
 
 Obsidian for Android offers several widget options to quickly access your vaults and notes from your home screen. Available widgets include:
 
+- **Quick capture** — Open [[Quick capture]] for configured capture locations, Text Capture, or Voice Capture.
 - **View note** — Show a note and its contents on your home screen. The widget renders common Markdown formatting, hides frontmatter and caps at 500 lines. Tap the widget to open the selected note.
 - **New note** — Create a new note in a vault.
 - **Daily note** — Open today's daily note.
