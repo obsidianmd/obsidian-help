@@ -19,7 +19,7 @@ Use the Share Sheet to quickly send content from another app to Obsidian:
 4. Review or edit the captured content.
 5. Tap **Save**.
 
-![[ios-share-sheet-extension.png|400]]
+![[ios-share-sheet-extension.png#phone|300]]
 
 ### Locations
 
@@ -33,7 +33,7 @@ Locations can capture to:
 - **Note** — Choose an existing note in your vault.
 - **New bookmark** — Save a shared URL to Obsidian bookmarks.
 
-![[ios-share-sheet-locations.png|400]]
+![[ios-share-sheet-locations.png#phone|300]]
 
 ### Customizing locations
 
@@ -54,7 +54,7 @@ Depending on the `Behavior` type, you can configure options such as:
 - Append or prepend position
 - Whether shared links capture **Full Text** or only the **URL**
 
-![[ios-share-sheet-add-location.png|400]]
+![[ios-share-sheet-add-location.png#phone|300]]
 
 ### Using a template when sharing
 
@@ -72,7 +72,7 @@ To set up a Location with a template:
 8. Select a note from your vault to use as the template.
 9. Tap **Save** to save the Location.
 
-![[ios-share-sheet-set-template.png|400]]
+![[ios-share-sheet-set-template.png#phone|300]]
 
 When you share a link using this Location, Obsidian applies the template first, then adds the shared content.
 

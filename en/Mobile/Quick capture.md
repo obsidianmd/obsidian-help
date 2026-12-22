@@ -10,7 +10,7 @@ Quick capture lets you save notes to your vault from your phone's Lock Screen or
 > [!note] Note
 > Quick capture requires Obsidian 1.14 or later and iOS or iPadOS 26 or later.
 
-![[ios-quick-capture-view.png|400]]
+![[ios-quick-capture-view.png#phone|300]]
 
 To capture text:
 
@@ -22,13 +22,13 @@ To capture text:
 
 **Note**: If Live Activities are enabled, the quick capture note also appears on the Lock Screen and, on supported iPhone models, in the Dynamic Island. Tap the bar or Live Activity to continue editing.
 
-![[ios-quick-capture-live-activity.png|400]]
+![[ios-quick-capture-live-activity.png#phone|300]]
 
 ### Widgets
 
 To configure a Quick capture widget for a specific capture location, use the steps in [[Widgets#iOS#Customizing widgets|Customizing widgets]]. Home Screen widgets can display multiple capture locations.
 
-![[ios-quick-capture-widget.png|400]]
+![[ios-quick-capture-widget.png#phone|300]]
 
 ### Voice Capture
 
@@ -41,13 +41,13 @@ To capture a voice note:
 3. Tap the recording button at the bottom of the screen to pause, and tap it again to resume.
 4. Tap the checkmark to save the transcript and recording to the selected capture location.
 
-![[ios-voice-capture.png|400]]
+![[ios-voice-capture.png#phone|300]]
 
 You can also start recording from a Quick capture widget by choosing an action from the **Voice Capture** section when customizing it, or from the **Voice Capture** Lock Screen widget, the **Start Voice Capture** Control Center control, or the **Start Voice Capture** shortcut.
 
 Recording continues if you minimize Quick capture or lock your device. While recording, the Lock Screen and Dynamic Island show the live transcript and a timer. Tap the timer to pause or resume recording. The Live Activity also has buttons to save the capture to its location or discard the recording without opening the app.
 
-![[ios-voice-capture-live-activity.png|400]]
+![[ios-voice-capture-live-activity.png#phone|300]]
 
 #### Voice Capture settings
 
@@ -114,7 +114,7 @@ Voice Capture can transcribe speech in the following languages. Some devices sup
 > [!note] Note
 > Quick capture requires Obsidian 1.16 or later and Android 8.0 or later. Live transcription in Voice Capture requires Android 13 or later.
 
-![[android-quick-capture-view.png|400]]
+![[android-quick-capture-view.png#phone|300]]
 
 To capture text:
 
@@ -130,7 +130,7 @@ To minimize Quick capture without losing your draft, tap the down arrow in the t
 
 The **Quick capture** home screen widget can display multiple capture locations as well as standalone **Text Capture** and **Voice Capture** buttons. When configuring the widget (see [[Widgets#Android#Customizing widgets|Customizing widgets]]), you can add, reorder, or remove items and toggle **Show Obsidian tile**.
 
-![[android-quick-capture-widget.png|400]]
+![[android-quick-capture-widget.png#phone|300]]
 
 You can also add up to four configurable **Quick capture** Quick Settings tiles (**Quick capture 1** through **Quick capture 4**) to your notification shade. Touch and hold a tile to choose a capture location or capture type.
 
@@ -145,7 +145,7 @@ To capture a voice note:
 3. Tap the recording timer at the bottom of the screen to pause, and tap it again to resume.
 4. Tap the checkmark to save the transcript and recording to the selected capture location.
 
-![[android-voice-capture.png|400]]
+![[android-voice-capture.png#phone|300]]
 
 You can also start recording directly from a widget or Quick Settings tile by selecting **Voice Capture** when configuring a capture location or standalone capture action.
 
@@ -182,9 +182,9 @@ To create a capture location:
 
 You can also toggle **Open Note after Capture** (**Open note after capture** on Android) to choose whether Obsidian opens the destination note after saving the capture.
 
-![[ios-quick-capture-locations.png|400]]
+![[ios-quick-capture-locations.png#phone|300]]
 
-![[ios-quick-capture-config.png|400]]
+![[ios-quick-capture-config.png#phone|300]]
 
 ## Quick capture templates
 
