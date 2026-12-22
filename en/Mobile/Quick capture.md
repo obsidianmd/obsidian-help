@@ -62,52 +62,53 @@ To change Voice Capture settings, tap the gear icon at the top of the screen whi
 
 Voice Capture can transcribe speech in the following languages. Some devices support fewer languages, and available languages may change with iOS updates. If your language isn't available, you can still record audio without a transcript.
 
-- Arabic
-- Bangla
-- Cantonese
-- Catalan
-- Chinese
-- Croatian
-- Czech
-- Danish
-- Dutch
-- English
-- Finnish
-- French
-- German
-- Greek
-- Gujarati
-- Hebrew
-- Hindi
-- Hungarian
-- Indonesian
-- Italian
-- Japanese
-- Kannada
-- Kashmiri
-- Korean
-- Maithili
-- Malay
-- Malayalam
-- Marathi
-- Nepali
-- Norwegian Bokmål
-- Odia
-- Polish
-- Portuguese
-- Punjabi
-- Romanian
-- Russian
-- Slovak
-- Spanish
-- Swedish
-- Tamil
-- Telugu
-- Thai
-- Turkish
-- Ukrainian
-- Urdu
-- Vietnamese
+> [!info]- Languages
+> - Arabic
+> - Bangla
+> - Cantonese
+> - Catalan
+> - Chinese
+> - Croatian
+> - Czech
+> - Danish
+> - Dutch
+> - English
+> - Finnish
+> - French
+> - German
+> - Greek
+> - Gujarati
+> - Hebrew
+> - Hindi
+> - Hungarian
+> - Indonesian
+> - Italian
+> - Japanese
+> - Kannada
+> - Kashmiri
+> - Korean
+> - Maithili
+> - Malay
+> - Malayalam
+> - Marathi
+> - Nepali
+> - Norwegian Bokmål
+> - Odia
+> - Polish
+> - Portuguese
+> - Punjabi
+> - Romanian
+> - Russian
+> - Slovak
+> - Spanish
+> - Swedish
+> - Tamil
+> - Telugu
+> - Thai
+> - Turkish
+> - Ukrainian
+> - Urdu
+> - Vietnamese
 
 ## Android
 
