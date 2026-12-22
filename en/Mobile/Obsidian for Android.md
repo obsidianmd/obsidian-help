@@ -8,7 +8,7 @@ aliases:
 The Obsidian mobile app for Android brings powerful note-taking capabilities to your Android device. You can download it from [Google Play](https://play.google.com/store/apps/details?id=md.obsidian) or as an [APK file](https://obsidian.md/download).
 It supports Android versions 5.1 and above.
 
-This page covers Android-specific features including widgets, Quick Settings integration, and shortcuts.
+This page covers Android-specific features including vault storage options, Quick Settings integration, and shortcuts. See also [[Widgets]].
 
 ## Sync
 
@@ -38,33 +38,6 @@ With this option you can use [[Introduction to Obsidian Sync|Obsidian Sync]] and
 
 > [!warning] Uninstalling Obsidian will delete your local notes if you are using app storage
 > If you use the **App storage** option your local vault data will be deleted if you uninstall the app. Your Obsidian vault data on other devices will not be deleted.
-
-## Widgets
-
-Obsidian for Android offers several widget options to quickly access your vaults and notes from your home screen. Available widgets include:
-
-- **Open Note** — Open a specific note
-- **New Note** — Create a new note
-- **Search** — Launch a search query
-- **Daily Note** — Open your daily note
-- **Open Obsidian** — Launch the app
-
-> [!note] Note
-> These widgets are static, and do not show any previews of the selected note or vault.
-
-To add widgets to your home screen:
-1. Tap and hold anywhere on your home screen
-2. Select "Widgets"
-3. Find Obsidian, then select a widget that you want to use.
-
-> [!note] Note
-> Obsidian widgets can be resized. To resize a widget, tap and hold it, then drag the resizing handles.
-
-You can add multiple widgets of the same type to open different files or trigger different search queries. 
-
-To configure a widget, long-press it on your home screen, then find an "Edit" or "Configure" option. This will allow you to specify the specific parameters required for that widget's on-tap action to work, like File or Path, Search Query, and Vault Name.
-
-See this [Google Support article](https://support.google.com/android/answer/9450271?hl=en) for more information on Android Widgets.
 
 ## Quick Settings tiles
 

@@ -13,10 +13,13 @@ Obsidian works similarly on mobile as it does on desktop, but has a few unique f
 
 ## Widgets, shortcuts, and Siri
 
-For OS-specific features, see the following pages:
+For mobile and OS-specific features, see the following pages:
 
 - [[Obsidian for iOS and iPadOS|iOS and iPadOS]]
 - [[Obsidian for Android|Android]]
+- [[Widgets]]
+- [[Quick capture]]
+- [[Share sheet]]
 
 
 ## Mobile toolbar
