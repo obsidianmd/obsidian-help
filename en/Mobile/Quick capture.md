@@ -118,7 +118,7 @@ Voice Capture can transcribe speech in the following languages. Some devices sup
 
 To capture text:
 
-1. Add the **Quick capture** widget to your home screen, or add one of the **Quick capture** [[Obsidian for Android#Quick Settings tiles|Quick Settings tiles]] (**Quick capture 1** through **Quick capture 4**) to your notification shade.
+1. Add the **Quick capture** widget to your home screen, or add one of the **Quick capture** [[Android#Quick Settings tiles|Quick Settings tiles]] (**Quick capture 1** through **Quick capture 4**) to your notification shade.
 2. Tap the widget or Quick Settings tile to open Quick capture.
 3. Enter your text.
 4. To change where the text will be saved, tap the capture location at the top of the screen and select another location.
