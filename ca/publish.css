@@ -168,6 +168,13 @@ img[src$="#outline"] {
   border: 1px solid var(--background-modifier-border);
 }
 
+span[src$="#phone"] img,
+img[src$="#phone"] {
+  border-radius: 52px;
+  corner-shape: superellipse(1.3333);
+  border: 3px solid var(--background-modifier-border-hover);
+}
+
 .mobile-navbar-tabs-action {
   /* Mobile Tab Switcher*/
   align-items: center;

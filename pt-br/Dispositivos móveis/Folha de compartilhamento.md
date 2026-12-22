@@ -18,7 +18,7 @@ Use a Folha de Compartilhamento para enviar rapidamente conteúdo de outro aplic
 4. Revise ou edite o conteúdo capturado.
 5. Toque em **Salvar**.
 
-![[ios-share-sheet-extension.png|400]]
+![[ios-share-sheet-extension.png#phone|300]]
 
 ### Locais
 
@@ -32,7 +32,7 @@ Os Locais podem capturar para:
 - **Nota** — Escolher uma nota existente no seu cofre.
 - **Novo favorito** — Salvar uma URL compartilhada nos favoritos do Obsidian.
 
-![[ios-share-sheet-locations.png|400]]
+![[ios-share-sheet-locations.png#phone|300]]
 
 ### Personalizando locais
 
@@ -53,7 +53,7 @@ Dependendo do tipo de `Comportamento`, você pode configurar opções como:
 - Posição de anexar ou preceder
 - Se os links compartilhados capturam o **Texto completo** ou apenas a **URL**
 
-![[ios-share-sheet-add-location.png|400]]
+![[ios-share-sheet-add-location.png#phone|300]]
 
 ### Usando um modelo ao compartilhar
 
@@ -71,7 +71,7 @@ Para configurar um Local com um modelo:
 8. Selecione uma nota do seu cofre para usar como modelo.
 9. Toque em **Salvar** para salvar o Local.
 
-![[ios-share-sheet-set-template.png|400]]
+![[ios-share-sheet-set-template.png#phone|300]]
 
 Quando você compartilha um link usando este Local, o Obsidian aplica o modelo primeiro e depois adiciona o conteúdo compartilhado.
 

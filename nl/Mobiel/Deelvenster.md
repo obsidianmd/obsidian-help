@@ -18,7 +18,7 @@ Gebruik het Deelvenster om snel inhoud vanuit een andere app naar Obsidian te st
 4. Bekijk of bewerk de vastgelegde inhoud.
 5. Tik op **Opslaan**.
 
-![[ios-share-sheet-extension.png|400]]
+![[ios-share-sheet-extension.png#phone|300]]
 
 ### Locaties
 
@@ -32,7 +32,7 @@ Locaties kunnen vastleggen naar:
 - **Notitie** — Kies een bestaande notitie in je kluis.
 - **Nieuwe bladwijzer** — Sla een gedeelde URL op als Obsidian-bladwijzer.
 
-![[ios-share-sheet-locations.png|400]]
+![[ios-share-sheet-locations.png#phone|300]]
 
 ### Locaties aanpassen
 
@@ -53,7 +53,7 @@ Afhankelijk van het type `Gedrag` kun je opties configureren zoals:
 - Positie toevoegen aan begin of einde
 - Of gedeelde koppelingen **Volledige tekst** of alleen de **URL** vastleggen
 
-![[ios-share-sheet-add-location.png|400]]
+![[ios-share-sheet-add-location.png#phone|300]]
 
 ### Een sjabloon gebruiken bij het delen
 
@@ -71,7 +71,7 @@ Om een Locatie met een sjabloon in te stellen:
 8. Selecteer een notitie uit je kluis om als sjabloon te gebruiken.
 9. Tik op **Opslaan** om de Locatie op te slaan.
 
-![[ios-share-sheet-set-template.png|400]]
+![[ios-share-sheet-set-template.png#phone|300]]
 
 Wanneer je een koppeling deelt met deze Locatie, past Obsidian eerst het sjabloon toe en voegt daarna de gedeelde inhoud toe.
 

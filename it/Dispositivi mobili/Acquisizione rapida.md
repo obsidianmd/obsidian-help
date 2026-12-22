@@ -9,7 +9,7 @@ L'acquisizione rapida consente di salvare note nel proprio vault dalla schermata
 > [!note] Nota
 > L'acquisizione rapida richiede Obsidian 1.14 o versioni successive e iOS o iPadOS 26 o versioni successive.
 
-![[ios-quick-capture-view.png|400]]
+![[ios-quick-capture-view.png#phone|300]]
 
 Per acquisire del testo:
 
@@ -21,13 +21,13 @@ Per acquisire del testo:
 
 **Nota**: Se le Attività Live sono abilitate, la nota di acquisizione rapida appare anche nella schermata di blocco e, sui modelli di iPhone supportati, nella Dynamic Island. Toccare la barra o l'Attività Live per continuare la modifica.
 
-![[ios-quick-capture-live-activity.png|400]]
+![[ios-quick-capture-live-activity.png#phone|300]]
 
 ### Widget
 
 Per configurare un widget di acquisizione rapida per una posizione di acquisizione specifica, seguire i passaggi in [[Widget#iOS#Personalizzare i widget|Personalizzare i widget]]. I widget della schermata Home possono visualizzare più posizioni di acquisizione.
 
-![[ios-quick-capture-widget.png|400]]
+![[ios-quick-capture-widget.png#phone|300]]
 
 ### Acquisizione vocale
 
@@ -40,13 +40,13 @@ Per acquisire una nota vocale:
 3. Toccare il pulsante di registrazione nella parte inferiore dello schermo per mettere in pausa, e toccarlo di nuovo per riprendere.
 4. Toccare il segno di spunta per salvare la trascrizione e la registrazione nella posizione di acquisizione selezionata.
 
-![[ios-voice-capture.png|400]]
+![[ios-voice-capture.png#phone|300]]
 
 È inoltre possibile avviare la registrazione da un widget di acquisizione rapida scegliendo un'azione dalla sezione **Acquisizione vocale** durante la personalizzazione, oppure dal widget **Acquisizione vocale** della schermata di blocco, dal controllo **Avvia acquisizione vocale** del Centro di Controllo o dal comando rapido **Avvia acquisizione vocale**.
 
 La registrazione continua se si riduce a icona l'acquisizione rapida o si blocca il dispositivo. Durante la registrazione, la schermata di blocco e la Dynamic Island mostrano la trascrizione in tempo reale e un timer. Toccare il timer per mettere in pausa o riprendere la registrazione. L'Attività Live dispone anche di pulsanti per salvare l'acquisizione nella posizione selezionata o scartare la registrazione senza aprire l'app.
 
-![[ios-voice-capture-live-activity.png|400]]
+![[ios-voice-capture-live-activity.png#phone|300]]
 
 #### Impostazioni dell'acquisizione vocale
 
@@ -61,59 +61,60 @@ Per modificare le impostazioni dell'acquisizione vocale, toccare l'icona dell'in
 
 L'acquisizione vocale può trascrivere il parlato nelle seguenti lingue. Alcuni dispositivi supportano meno lingue e le lingue disponibili possono cambiare con gli aggiornamenti di iOS. Se la propria lingua non è disponibile, è comunque possibile registrare l'audio senza trascrizione.
 
-- Arabo
-- Bangla
-- Cantonese
-- Catalano
-- Cinese
-- Croato
-- Ceco
-- Danese
-- Olandese
-- Inglese
-- Finlandese
-- Francese
-- Tedesco
-- Greco
-- Gujarati
-- Ebraico
-- Hindi
-- Ungherese
-- Indonesiano
-- Italiano
-- Giapponese
-- Kannada
-- Kashmiri
-- Coreano
-- Maithili
-- Malese
-- Malayalam
-- Marathi
-- Nepalese
-- Norvegese Bokmål
-- Odia
-- Polacco
-- Portoghese
-- Punjabi
-- Rumeno
-- Russo
-- Slovacco
-- Spagnolo
-- Svedese
-- Tamil
-- Telugu
-- Thailandese
-- Turco
-- Ucraino
-- Urdu
-- Vietnamita
+> [!info]- Lingue
+> - Arabo
+> - Bangla
+> - Cantonese
+> - Catalano
+> - Cinese
+> - Croato
+> - Ceco
+> - Danese
+> - Olandese
+> - Inglese
+> - Finlandese
+> - Francese
+> - Tedesco
+> - Greco
+> - Gujarati
+> - Ebraico
+> - Hindi
+> - Ungherese
+> - Indonesiano
+> - Italiano
+> - Giapponese
+> - Kannada
+> - Kashmiri
+> - Coreano
+> - Maithili
+> - Malese
+> - Malayalam
+> - Marathi
+> - Nepalese
+> - Norvegese Bokmål
+> - Odia
+> - Polacco
+> - Portoghese
+> - Punjabi
+> - Rumeno
+> - Russo
+> - Slovacco
+> - Spagnolo
+> - Svedese
+> - Tamil
+> - Telugu
+> - Thailandese
+> - Turco
+> - Ucraino
+> - Urdu
+> - Vietnamita
 
 ## Android
 
 > [!note] Nota
 > L'acquisizione rapida richiede Obsidian 1.16 o versioni successive e Android 8.0 o versioni successive. La trascrizione in tempo reale nell'acquisizione vocale richiede Android 13 o versioni successive.
 
-![[android-quick-capture-view.png|400]]
+![[android-quick-capture-view.png#phone|300]]
 
 Per acquisire del testo:
 
@@ -129,7 +130,7 @@ Per ridurre a icona l'acquisizione rapida senza perdere la bozza, toccare la fre
 
 Il widget della schermata Home **Acquisizione rapida** può visualizzare più posizioni di acquisizione oltre a pulsanti autonomi **Acquisizione testo** e **Acquisizione vocale**. Durante la configurazione del widget (vedere [[Widget#Android#Personalizzare i widget|Personalizzare i widget]]), è possibile aggiungere, riordinare o rimuovere elementi e attivare/disattivare **Mostra riquadro Obsidian**.
 
-![[android-quick-capture-widget.png|400]]
+![[android-quick-capture-widget.png#phone|300]]
 
 È inoltre possibile aggiungere fino a quattro riquadri **Acquisizione rapida** configurabili nelle Impostazioni rapide (da **Acquisizione rapida 1** a **Acquisizione rapida 4**) nel pannello delle notifiche. Toccare e tenere premuto un riquadro per scegliere una posizione di acquisizione o un tipo di acquisizione.
 
@@ -144,7 +145,7 @@ Per acquisire una nota vocale:
 3. Toccare il timer di registrazione nella parte inferiore dello schermo per mettere in pausa, e toccarlo di nuovo per riprendere.
 4. Toccare il segno di spunta per salvare la trascrizione e la registrazione nella posizione di acquisizione selezionata.
 
-![[android-voice-capture.png|400]]
+![[android-voice-capture.png#phone|300]]
 
 È inoltre possibile avviare la registrazione direttamente da un widget o un riquadro delle Impostazioni rapide selezionando **Acquisizione vocale** durante la configurazione di una posizione di acquisizione o di un'azione di acquisizione autonoma.
 
@@ -181,9 +182,9 @@ Per creare una posizione di acquisizione:
 
 È inoltre possibile attivare/disattivare **Apri nota dopo l'acquisizione** (**Open note after capture** su Android) per scegliere se Obsidian apre la nota di destinazione dopo aver salvato l'acquisizione.
 
-![[ios-quick-capture-locations.png|400]]
+![[ios-quick-capture-locations.png#phone|300]]
 
-![[ios-quick-capture-config.png|400]]
+![[ios-quick-capture-config.png#phone|300]]
 
 ## Modelli di acquisizione rapida
 

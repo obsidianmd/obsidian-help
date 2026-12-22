@@ -9,7 +9,7 @@ Captura rapidă îți permite să salvezi notițe în seiful tău de pe ecranul 
 > [!note] Notă
 > Captura rapidă necesită Obsidian 1.14 sau o versiune ulterioară și iOS sau iPadOS 26 sau o versiune ulterioară.
 
-![[ios-quick-capture-view.png|400]]
+![[ios-quick-capture-view.png#phone|300]]
 
 Pentru a captura text:
 
@@ -21,13 +21,13 @@ Pentru a captura text:
 
 **Notă**: Dacă Activitățile live sunt activate, nota de captură rapidă apare și pe ecranul de blocare și, pe modelele de iPhone compatibile, în Dynamic Island. Atinge bara sau Activitatea live pentru a continua editarea.
 
-![[ios-quick-capture-live-activity.png|400]]
+![[ios-quick-capture-live-activity.png#phone|300]]
 
 ### Widgeturi
 
 Pentru a configura un widget de Captură rapidă pentru o destinație de captură specifică, folosește pașii din [[Widgeturi#iOS#Personalizarea widgeturilor|Personalizarea widgeturilor]]. Widgeturile de pe ecranul principal pot afișa mai multe destinații de captură.
 
-![[ios-quick-capture-widget.png|400]]
+![[ios-quick-capture-widget.png#phone|300]]
 
 ### Captură vocală
 
@@ -40,13 +40,13 @@ Pentru a captura o notă vocală:
 3. Atinge butonul de înregistrare din partea de jos a ecranului pentru a pune pe pauză, și atinge-l din nou pentru a relua.
 4. Atinge bifa pentru a salva transcrierea și înregistrarea în destinația de captură selectată.
 
-![[ios-voice-capture.png|400]]
+![[ios-voice-capture.png#phone|300]]
 
 Poți de asemenea să începi înregistrarea dintr-un widget de Captură rapidă alegând o acțiune din secțiunea **Captură vocală** la personalizare, sau din widgetul **Captură vocală** de pe ecranul de blocare, din controlul **Începe captură vocală** din Centrul de control, sau din comanda rapidă **Începe captură vocală**.
 
 Înregistrarea continuă dacă minimizezi Captura rapidă sau blochezi dispozitivul. În timpul înregistrării, ecranul de blocare și Dynamic Island afișează transcrierea live și un cronometru. Atinge cronometrul pentru a pune pe pauză sau a relua înregistrarea. Activitatea live are de asemenea butoane pentru a salva captura în destinația sa sau pentru a renunța la înregistrare fără a deschide aplicația.
 
-![[ios-voice-capture-live-activity.png|400]]
+![[ios-voice-capture-live-activity.png#phone|300]]
 
 #### Setări Captură vocală
 
@@ -61,59 +61,60 @@ Pentru a modifica setările Capturii vocale, atinge pictograma cu rotiță din p
 
 Captura vocală poate transcrie vorbirea în următoarele limbi. Unele dispozitive acceptă mai puține limbi, iar limbile disponibile se pot schimba odată cu actualizările iOS. Dacă limba ta nu este disponibilă, poți totuși să înregistrezi audio fără transcriere.
 
-- Arabă
-- Bangla
-- Cantoneză
-- Catalană
-- Chineză
-- Croată
-- Cehă
-- Daneză
-- Olandeză
-- Engleză
-- Finlandeză
-- Franceză
-- Germană
-- Greacă
-- Gujarati
-- Ebraică
-- Hindi
-- Maghiară
-- Indoneziană
-- Italiană
-- Japoneză
-- Kannada
-- Kashmiri
-- Coreeană
-- Maithili
-- Malaeză
-- Malayalam
-- Marathi
-- Nepaleză
-- Norvegiană Bokmål
-- Odia
-- Poloneză
-- Portugheză
-- Punjabi
-- Română
-- Rusă
-- Slovacă
-- Spaniolă
-- Suedeză
-- Tamil
-- Telugu
-- Thailandeză
-- Turcă
-- Ucraineană
-- Urdu
-- Vietnameză
+> [!info]- Limbi
+> - Arabă
+> - Bangla
+> - Cantoneză
+> - Catalană
+> - Chineză
+> - Croată
+> - Cehă
+> - Daneză
+> - Olandeză
+> - Engleză
+> - Finlandeză
+> - Franceză
+> - Germană
+> - Greacă
+> - Gujarati
+> - Ebraică
+> - Hindi
+> - Maghiară
+> - Indoneziană
+> - Italiană
+> - Japoneză
+> - Kannada
+> - Kashmiri
+> - Coreeană
+> - Maithili
+> - Malaeză
+> - Malayalam
+> - Marathi
+> - Nepaleză
+> - Norvegiană Bokmål
+> - Odia
+> - Poloneză
+> - Portugheză
+> - Punjabi
+> - Română
+> - Rusă
+> - Slovacă
+> - Spaniolă
+> - Suedeză
+> - Tamil
+> - Telugu
+> - Thailandeză
+> - Turcă
+> - Ucraineană
+> - Urdu
+> - Vietnameză
 
 ## Android
 
 > [!note] Notă
 > Captura rapidă necesită Obsidian 1.16 sau o versiune ulterioară și Android 8.0 sau o versiune ulterioară. Transcrierea live în Captura vocală necesită Android 13 sau o versiune ulterioară.
 
-![[android-quick-capture-view.png|400]]
+![[android-quick-capture-view.png#phone|300]]
 
 Pentru a captura text:
 
@@ -129,7 +130,7 @@ Pentru a minimiza Captura rapidă fără a pierde ciorna, atinge săgeata în jo
 
 Widgetul **Captură rapidă** de pe ecranul principal poate afișa mai multe destinații de captură, precum și butoane independente pentru **Captură text** și **Captură vocală**. La configurarea widgetului (vezi [[Widgeturi#Android#Personalizarea widgeturilor|Personalizarea widgeturilor]]), poți adăuga, reordona sau elimina elemente și comuta **Afișează plăcuța Obsidian**.
 
-![[android-quick-capture-widget.png|400]]
+![[android-quick-capture-widget.png#phone|300]]
 
 Poți de asemenea adăuga până la patru plăcuțe **Captură rapidă** configurabile (**Captură rapidă 1** până la **Captură rapidă 4**) în panoul de notificări. Ține apăsat pe o plăcuță pentru a alege o destinație de captură sau un tip de captură.
 
@@ -144,7 +145,7 @@ Pentru a captura o notă vocală:
 3. Atinge cronometrul de înregistrare din partea de jos a ecranului pentru a pune pe pauză, și atinge-l din nou pentru a relua.
 4. Atinge bifa pentru a salva transcrierea și înregistrarea în destinația de captură selectată.
 
-![[android-voice-capture.png|400]]
+![[android-voice-capture.png#phone|300]]
 
 Poți de asemenea să începi înregistrarea direct dintr-un widget sau o plăcuță Setări rapide selectând **Captură vocală** la configurarea unei destinații de captură sau acțiuni de captură independente.
 
@@ -181,9 +182,9 @@ Pentru a crea o destinație de captură:
 
 Poți de asemenea comuta **Deschide nota după captură** (**Deschide nota după captură** pe Android) pentru a alege dacă Obsidian deschide nota de destinație după salvarea capturii.
 
-![[ios-quick-capture-locations.png|400]]
+![[ios-quick-capture-locations.png#phone|300]]
 
-![[ios-quick-capture-config.png|400]]
+![[ios-quick-capture-config.png#phone|300]]
 
 ## Șabloane pentru captură rapidă
 

@@ -9,7 +9,7 @@ Tangkap cepat memungkinkan Anda menyimpan catatan ke brankas dari Layar Kunci at
 > [!note] Catatan
 > Tangkap cepat memerlukan Obsidian 1.14 atau lebih baru dan iOS atau iPadOS 26 atau lebih baru.
 
-![[ios-quick-capture-view.png|400]]
+![[ios-quick-capture-view.png#phone|300]]
 
 Untuk menangkap teks:
 
@@ -21,13 +21,13 @@ Untuk menangkap teks:
 
 **Catatan**: Jika Live Activities diaktifkan, catatan tangkap cepat juga muncul di Layar Kunci dan, pada model iPhone yang didukung, di Dynamic Island. Ketuk bilah atau Live Activity untuk melanjutkan pengeditan.
 
-![[ios-quick-capture-live-activity.png|400]]
+![[ios-quick-capture-live-activity.png#phone|300]]
 
 ### Widget
 
 Untuk mengonfigurasi widget Tangkap cepat untuk lokasi tangkapan tertentu, gunakan langkah-langkah di [[Widget#iOS#Menyesuaikan widget|Menyesuaikan widget]]. Widget Layar Utama dapat menampilkan beberapa lokasi tangkapan.
 
-![[ios-quick-capture-widget.png|400]]
+![[ios-quick-capture-widget.png#phone|300]]
 
 ### Tangkap Suara
 
@@ -40,13 +40,13 @@ Untuk menangkap catatan suara:
 3. Ketuk tombol perekaman di bagian bawah layar untuk menjeda, dan ketuk lagi untuk melanjutkan.
 4. Ketuk tanda centang untuk menyimpan transkrip dan rekaman ke lokasi tangkapan yang dipilih.
 
-![[ios-voice-capture.png|400]]
+![[ios-voice-capture.png#phone|300]]
 
 Anda juga dapat mulai merekam dari widget Tangkap cepat dengan memilih tindakan dari bagian **Tangkap Suara** saat menyesuaikannya, atau dari widget Layar Kunci **Tangkap Suara**, kontrol Pusat Kontrol **Mulai Tangkap Suara**, atau pintasan **Mulai Tangkap Suara**.
 
 Perekaman berlanjut jika Anda meminimalkan Tangkap cepat atau mengunci perangkat Anda. Saat merekam, Layar Kunci dan Dynamic Island menampilkan transkrip langsung dan pengatur waktu. Ketuk pengatur waktu untuk menjeda atau melanjutkan perekaman. Live Activity juga memiliki tombol untuk menyimpan tangkapan ke lokasinya atau membuang rekaman tanpa membuka aplikasi.
 
-![[ios-voice-capture-live-activity.png|400]]
+![[ios-voice-capture-live-activity.png#phone|300]]
 
 #### Pengaturan Tangkap Suara
 
@@ -61,59 +61,60 @@ Untuk mengubah pengaturan Tangkap Suara, ketuk ikon roda gigi di bagian atas lay
 
 Tangkap Suara dapat mentranskripsi ucapan dalam bahasa-bahasa berikut. Beberapa perangkat mendukung lebih sedikit bahasa, dan bahasa yang tersedia dapat berubah dengan pembaruan iOS. Jika bahasa Anda tidak tersedia, Anda tetap dapat merekam audio tanpa transkrip.
 
-- Arab
-- Bangla
-- Kanton
-- Katalan
-- Tionghoa
-- Kroasia
-- Ceko
-- Denmark
-- Belanda
-- Inggris
-- Finlandia
-- Prancis
-- Jerman
-- Yunani
-- Gujarat
-- Ibrani
-- Hindi
-- Hungaria
-- Indonesia
-- Italia
-- Jepang
-- Kannada
-- Kashmir
-- Korea
-- Maithili
-- Melayu
-- Malayalam
-- Marathi
-- Nepal
-- Bokmål Norwegia
-- Odia
-- Polandia
-- Portugis
-- Punjab
-- Rumania
-- Rusia
-- Slovakia
-- Spanyol
-- Swedia
-- Tamil
-- Telugu
-- Thai
-- Turki
-- Ukraina
-- Urdu
-- Vietnam
+> [!info]- Bahasa
+> - Arab
+> - Bangla
+> - Kanton
+> - Katalan
+> - Tionghoa
+> - Kroasia
+> - Ceko
+> - Denmark
+> - Belanda
+> - Inggris
+> - Finlandia
+> - Prancis
+> - Jerman
+> - Yunani
+> - Gujarat
+> - Ibrani
+> - Hindi
+> - Hungaria
+> - Indonesia
+> - Italia
+> - Jepang
+> - Kannada
+> - Kashmir
+> - Korea
+> - Maithili
+> - Melayu
+> - Malayalam
+> - Marathi
+> - Nepal
+> - Bokmål Norwegia
+> - Odia
+> - Polandia
+> - Portugis
+> - Punjab
+> - Rumania
+> - Rusia
+> - Slovakia
+> - Spanyol
+> - Swedia
+> - Tamil
+> - Telugu
+> - Thai
+> - Turki
+> - Ukraina
+> - Urdu
+> - Vietnam
 
 ## Android
 
 > [!note] Catatan
 > Tangkap cepat memerlukan Obsidian 1.16 atau lebih baru dan Android 8.0 atau lebih baru. Transkripsi langsung di Tangkap Suara memerlukan Android 13 atau lebih baru.
 
-![[android-quick-capture-view.png|400]]
+![[android-quick-capture-view.png#phone|300]]
 
 Untuk menangkap teks:
 
@@ -129,7 +130,7 @@ Untuk meminimalkan Tangkap cepat tanpa kehilangan draf Anda, ketuk panah bawah d
 
 Widget layar utama **Tangkap cepat** dapat menampilkan beberapa lokasi tangkapan serta tombol **Tangkap Teks** dan **Tangkap Suara** mandiri. Saat mengonfigurasi widget (lihat [[Widget#Android#Menyesuaikan widget|Menyesuaikan widget]]), Anda dapat menambah, mengurutkan ulang, atau menghapus item dan mengaktifkan/menonaktifkan **Tampilkan ubin Obsidian**.
 
-![[android-quick-capture-widget.png|400]]
+![[android-quick-capture-widget.png#phone|300]]
 
 Anda juga dapat menambahkan hingga empat ubin Pengaturan Cepat **Tangkap cepat** yang dapat dikonfigurasi (**Tangkap cepat 1** hingga **Tangkap cepat 4**) ke panel notifikasi Anda. Sentuh dan tahan ubin untuk memilih lokasi tangkapan atau jenis tangkapan.
 
@@ -144,7 +145,7 @@ Untuk menangkap catatan suara:
 3. Ketuk pengatur waktu perekaman di bagian bawah layar untuk menjeda, dan ketuk lagi untuk melanjutkan.
 4. Ketuk tanda centang untuk menyimpan transkrip dan rekaman ke lokasi tangkapan yang dipilih.
 
-![[android-voice-capture.png|400]]
+![[android-voice-capture.png#phone|300]]
 
 Anda juga dapat mulai merekam langsung dari widget atau ubin Pengaturan Cepat dengan memilih **Tangkap Suara** saat mengonfigurasi lokasi tangkapan atau tindakan tangkapan mandiri.
 
@@ -181,9 +182,9 @@ Untuk membuat lokasi tangkapan:
 
 Anda juga dapat mengaktifkan/menonaktifkan **Buka Catatan setelah Tangkapan** (**Buka catatan setelah tangkapan** di Android) untuk memilih apakah Obsidian membuka catatan tujuan setelah menyimpan tangkapan.
 
-![[ios-quick-capture-locations.png|400]]
+![[ios-quick-capture-locations.png#phone|300]]
 
-![[ios-quick-capture-config.png|400]]
+![[ios-quick-capture-config.png#phone|300]]
 
 ## Templat tangkap cepat
 

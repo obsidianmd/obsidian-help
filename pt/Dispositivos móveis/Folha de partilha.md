@@ -18,7 +18,7 @@ Utilize a Folha de Partilha para enviar rapidamente conteúdo de outra aplicaç�
 4. Reveja ou edite o conteúdo capturado.
 5. Toque em **Guardar**.
 
-![[ios-share-sheet-extension.png|400]]
+![[ios-share-sheet-extension.png#phone|300]]
 
 ### Localizações
 
@@ -32,7 +32,7 @@ As Localizações podem capturar para:
 - **Nota** — Escolher uma nota existente no seu cofre.
 - **Novo marcador** — Guardar um URL partilhado nos marcadores do Obsidian.
 
-![[ios-share-sheet-locations.png|400]]
+![[ios-share-sheet-locations.png#phone|300]]
 
 ### Personalizar localizações
 
@@ -53,7 +53,7 @@ Dependendo do tipo de `Comportamento`, pode configurar opções como:
 - Posição de anexar ou antepor
 - Se as ligações partilhadas capturam o **Texto Completo** ou apenas o **URL**
 
-![[ios-share-sheet-add-location.png|400]]
+![[ios-share-sheet-add-location.png#phone|300]]
 
 ### Utilizar um modelo ao partilhar
 
@@ -71,7 +71,7 @@ Para configurar uma Localização com um modelo:
 8. Selecione uma nota do seu cofre para utilizar como modelo.
 9. Toque em **Guardar** para guardar a Localização.
 
-![[ios-share-sheet-set-template.png|400]]
+![[ios-share-sheet-set-template.png#phone|300]]
 
 Quando partilha uma ligação utilizando esta Localização, o Obsidian aplica primeiro o modelo e depois adiciona o conteúdo partilhado.
 

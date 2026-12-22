@@ -18,7 +18,7 @@ Pomocí Panelu sdílení můžete rychle odeslat obsah z jiné aplikace do Obsid
 4. Zkontrolujte nebo upravte zachycený obsah.
 5. Klepněte na **Uložit**.
 
-![[ios-share-sheet-extension.png|400]]
+![[ios-share-sheet-extension.png#phone|300]]
 
 ### Umístění
 
@@ -32,7 +32,7 @@ Umístění mohou zachytit do:
 - **Poznámka** — Vyberte existující poznámku ve vašem trezoru.
 - **Nová záložka** — Uloží sdílenou URL do záložek Obsidian.
 
-![[ios-share-sheet-locations.png|400]]
+![[ios-share-sheet-locations.png#phone|300]]
 
 ### Přizpůsobení umístění
 
@@ -53,7 +53,7 @@ V závislosti na typu `Chování` můžete nastavit možnosti jako:
 - Pozice připojení na konec nebo na začátek
 - Zda sdílené odkazy zachytí **Celý text** nebo pouze **URL**
 
-![[ios-share-sheet-add-location.png|400]]
+![[ios-share-sheet-add-location.png#phone|300]]
 
 ### Použití šablony při sdílení
 
@@ -71,7 +71,7 @@ Pro nastavení Umístění se šablonou:
 8. Vyberte poznámku z vašeho trezoru, kterou chcete použít jako šablonu.
 9. Klepněte na **Uložit** pro uložení Umístění.
 
-![[ios-share-sheet-set-template.png|400]]
+![[ios-share-sheet-set-template.png#phone|300]]
 
 Když sdílíte odkaz pomocí tohoto Umístění, Obsidian nejprve aplikuje šablonu a poté přidá sdílený obsah.
 

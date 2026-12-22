@@ -9,7 +9,7 @@ description: 'Gem noter i din vault fra din telefons låseskærm eller startskæ
 > [!note] Note
 > Hurtig indfangning kræver Obsidian 1.14 eller nyere og iOS eller iPadOS 26 eller nyere.
 
-![[ios-quick-capture-view.png|400]]
+![[ios-quick-capture-view.png#phone|300]]
 
 For at indfange tekst:
 
@@ -21,13 +21,13 @@ For at indfange tekst:
 
 **Note**: Hvis Live-aktiviteter er aktiveret, vises den hurtige indfangningsnote også på låseskærmen og, på understøttede iPhone-modeller, i Dynamic Island. Tryk på bjælken eller Live-aktiviteten for at fortsætte redigeringen.
 
-![[ios-quick-capture-live-activity.png|400]]
+![[ios-quick-capture-live-activity.png#phone|300]]
 
 ### Widgets
 
 For at konfigurere en Hurtig indfangning-widget til en bestemt indfangningsplacering, brug trinnene i [[Widgets#iOS#Customizing widgets|Tilpasning af widgets]]. Startskærms-widgets kan vise flere indfangningsplaceringer.
 
-![[ios-quick-capture-widget.png|400]]
+![[ios-quick-capture-widget.png#phone|300]]
 
 ### Stemmeindfangning
 
@@ -40,13 +40,13 @@ For at indfange en stemmenote:
 3. Tryk på optageknappen nederst på skærmen for at sætte på pause, og tryk igen for at fortsætte.
 4. Tryk på fluebenet for at gemme transskriptionen og optagelsen til den valgte indfangningsplacering.
 
-![[ios-voice-capture.png|400]]
+![[ios-voice-capture.png#phone|300]]
 
 Du kan også starte optagelse fra en Hurtig indfangning-widget ved at vælge en handling fra sektionen **Stemmeindfangning**, når du tilpasser den, eller fra **Stemmeindfangning**-låseskærms-widgetten, **Start stemmeindfangning**-kontrollen i Kontrolcenter eller **Start stemmeindfangning**-genvejen.
 
 Optagelsen fortsætter, hvis du minimerer Hurtig indfangning eller låser din enhed. Under optagelsen viser låseskærmen og Dynamic Island den aktive transskription og en timer. Tryk på timeren for at sætte på pause eller fortsætte optagelsen. Live-aktiviteten har også knapper til at gemme indfangningen til dens placering eller kassere optagelsen uden at åbne applikationen.
 
-![[ios-voice-capture-live-activity.png|400]]
+![[ios-voice-capture-live-activity.png#phone|300]]
 
 #### Indstillinger for Stemmeindfangning
 
@@ -61,59 +61,60 @@ For at ændre indstillinger for Stemmeindfangning, tryk på tandhjulsikonet øve
 
 Stemmeindfangning kan transskribere tale på følgende sprog. Nogle enheder understøtter færre sprog, og tilgængelige sprog kan ændre sig med iOS-opdateringer. Hvis dit sprog ikke er tilgængeligt, kan du stadig optage lyd uden transskription.
 
-- Arabisk
-- Bangla
-- Kantonesisk
-- Catalansk
-- Kinesisk
-- Kroatisk
-- Tjekkisk
-- Dansk
-- Hollandsk
-- Engelsk
-- Finsk
-- Fransk
-- Tysk
-- Græsk
-- Gujarati
-- Hebraisk
-- Hindi
-- Ungarsk
-- Indonesisk
-- Italiensk
-- Japansk
-- Kannada
-- Kashmiri
-- Koreansk
-- Maithili
-- Malajisk
-- Malayalam
-- Marathi
-- Nepalesisk
-- Norsk bokmål
-- Odia
-- Polsk
-- Portugisisk
-- Punjabi
-- Rumænsk
-- Russisk
-- Slovakisk
-- Spansk
-- Svensk
-- Tamil
-- Telugu
-- Thai
-- Tyrkisk
-- Ukrainsk
-- Urdu
-- Vietnamesisk
+> [!info]- Sprog
+> - Arabisk
+> - Bangla
+> - Kantonesisk
+> - Catalansk
+> - Kinesisk
+> - Kroatisk
+> - Tjekkisk
+> - Dansk
+> - Hollandsk
+> - Engelsk
+> - Finsk
+> - Fransk
+> - Tysk
+> - Græsk
+> - Gujarati
+> - Hebraisk
+> - Hindi
+> - Ungarsk
+> - Indonesisk
+> - Italiensk
+> - Japansk
+> - Kannada
+> - Kashmiri
+> - Koreansk
+> - Maithili
+> - Malajisk
+> - Malayalam
+> - Marathi
+> - Nepalesisk
+> - Norsk bokmål
+> - Odia
+> - Polsk
+> - Portugisisk
+> - Punjabi
+> - Rumænsk
+> - Russisk
+> - Slovakisk
+> - Spansk
+> - Svensk
+> - Tamil
+> - Telugu
+> - Thai
+> - Tyrkisk
+> - Ukrainsk
+> - Urdu
+> - Vietnamesisk
 
 ## Android
 
 > [!note] Note
 > Hurtig indfangning kræver Obsidian 1.16 eller nyere og Android 8.0 eller nyere. Live-transskription i Stemmeindfangning kræver Android 13 eller nyere.
 
-![[android-quick-capture-view.png|400]]
+![[android-quick-capture-view.png#phone|300]]
 
 For at indfange tekst:
 
@@ -129,7 +130,7 @@ For at minimere Hurtig indfangning uden at miste din kladde, tryk på nedpilen i
 
 **Hurtig indfangning**-startskærms-widgetten kan vise flere indfangningsplaceringer samt selvstændige **Tekstindfangning**- og **Stemmeindfangning**-knapper. Når du konfigurerer widgetten (se [[Widgets#Android#Customizing widgets|Tilpasning af widgets]]), kan du tilføje, ændre rækkefølge eller fjerne elementer og skifte **Vis Obsidian-felt**.
 
-![[android-quick-capture-widget.png|400]]
+![[android-quick-capture-widget.png#phone|300]]
 
 Du kan også tilføje op til fire konfigurerbare **Hurtig indfangning** Hurtige indstillinger-felter (**Hurtig indfangning 1** til **Hurtig indfangning 4**) til dit notifikationspanel. Tryk og hold på et felt for at vælge en indfangningsplacering eller indfangningstype.
 
@@ -144,7 +145,7 @@ For at indfange en stemmenote:
 3. Tryk på optagetimeren nederst på skærmen for at sætte på pause, og tryk igen for at fortsætte.
 4. Tryk på fluebenet for at gemme transskriptionen og optagelsen til den valgte indfangningsplacering.
 
-![[android-voice-capture.png|400]]
+![[android-voice-capture.png#phone|300]]
 
 Du kan også starte optagelse direkte fra en widget eller Hurtige indstillinger-felt ved at vælge **Stemmeindfangning**, når du konfigurerer en indfangningsplacering eller selvstændig indfangningshandling.
 
@@ -181,9 +182,9 @@ For at oprette en indfangningsplacering:
 
 Du kan også skifte **Åbn note efter indfangning** (**Open note after capture** på Android) for at vælge, om Obsidian åbner destinationsnoten efter gemning af indfangningen.
 
-![[ios-quick-capture-locations.png|400]]
+![[ios-quick-capture-locations.png#phone|300]]
 
-![[ios-quick-capture-config.png|400]]
+![[ios-quick-capture-config.png#phone|300]]
 
 ## Skabeloner til hurtig indfangning
 

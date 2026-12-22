@@ -18,7 +18,7 @@ Bruk Del-arket for å raskt sende innhold fra en annen app til Obsidian:
 4. Gjennomgå eller rediger det fangede innholdet.
 5. Trykk **Lagre**.
 
-![[ios-share-sheet-extension.png|400]]
+![[ios-share-sheet-extension.png#phone|300]]
 
 ### Plasseringer
 
@@ -32,7 +32,7 @@ Plasseringer kan fange til:
 - **Notat** — Velg et eksisterende notat i hvelvet ditt.
 - **Nytt bokmerke** — Lagre en delt URL til Obsidian-bokmerker.
 
-![[ios-share-sheet-locations.png|400]]
+![[ios-share-sheet-locations.png#phone|300]]
 
 ### Tilpasse plasseringer
 
@@ -53,7 +53,7 @@ Avhengig av `Atferd`-typen kan du konfigurere alternativer som:
 - Legg til i begynnelsen eller slutten
 - Om delte lenker fanger **Full tekst** eller bare **URL**
 
-![[ios-share-sheet-add-location.png|400]]
+![[ios-share-sheet-add-location.png#phone|300]]
 
 ### Bruke en mal ved deling
 
@@ -71,7 +71,7 @@ For å sette opp en Plassering med en mal:
 8. Velg et notat fra hvelvet ditt som skal brukes som mal.
 9. Trykk **Lagre** for å lagre Plasseringen.
 
-![[ios-share-sheet-set-template.png|400]]
+![[ios-share-sheet-set-template.png#phone|300]]
 
 Når du deler en lenke med denne Plasseringen, bruker Obsidian malen først, og legger deretter til det delte innholdet.
 

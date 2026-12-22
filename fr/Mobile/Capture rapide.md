@@ -9,7 +9,7 @@ La [[Capture rapide]] vous permet d'enregistrer des notes dans votre coffre depu
 > [!note] Note
 > La capture rapide nécessite Obsidian 1.14 ou ultérieur et iOS ou iPadOS 26 ou ultérieur.
 
-![[ios-quick-capture-view.png|400]]
+![[ios-quick-capture-view.png#phone|300]]
 
 Pour capturer du texte :
 
@@ -21,13 +21,13 @@ Pour capturer du texte :
 
 **Note** : Si les Live Activities sont activées, la note de capture rapide apparaît également sur l'écran de verrouillage et, sur les modèles d'iPhone compatibles, dans la Dynamic Island. Appuyez sur la barre ou la Live Activity pour continuer l'édition.
 
-![[ios-quick-capture-live-activity.png|400]]
+![[ios-quick-capture-live-activity.png#phone|300]]
 
 ### Widgets
 
 Pour configurer un widget de Capture rapide pour un emplacement de capture spécifique, suivez les étapes dans [[Widgets#iOS#Personnaliser les widgets|Personnaliser les widgets]]. Les widgets de l'écran d'accueil peuvent afficher plusieurs emplacements de capture.
 
-![[ios-quick-capture-widget.png|400]]
+![[ios-quick-capture-widget.png#phone|300]]
 
 ### Capture vocale
 
@@ -40,13 +40,13 @@ Pour capturer une note vocale :
 3. Appuyez sur le bouton d'enregistrement en bas de l'écran pour mettre en pause, et appuyez à nouveau pour reprendre.
 4. Appuyez sur la coche pour sauvegarder la transcription et l'enregistrement à l'emplacement de capture sélectionné.
 
-![[ios-voice-capture.png|400]]
+![[ios-voice-capture.png#phone|300]]
 
 Vous pouvez également démarrer un enregistrement depuis un widget de Capture rapide en choisissant une action dans la section **Capture vocale** lors de sa personnalisation, ou depuis le widget d'écran de verrouillage **Capture vocale**, le contrôle du Centre de contrôle **Démarrer la capture vocale**, ou le raccourci **Démarrer la capture vocale**.
 
 L'enregistrement continue si vous minimisez la Capture rapide ou verrouillez votre appareil. Pendant l'enregistrement, l'écran de verrouillage et la Dynamic Island affichent la transcription en direct et un minuteur. Appuyez sur le minuteur pour mettre en pause ou reprendre l'enregistrement. La Live Activity dispose également de boutons pour sauvegarder la capture à son emplacement ou abandonner l'enregistrement sans ouvrir l'application.
 
-![[ios-voice-capture-live-activity.png|400]]
+![[ios-voice-capture-live-activity.png#phone|300]]
 
 #### Paramètres de la Capture vocale
 
@@ -61,59 +61,60 @@ Pour modifier les paramètres de la Capture vocale, appuyez sur l'icône d'engre
 
 La Capture vocale peut transcrire la parole dans les langues suivantes. Certains appareils prennent en charge moins de langues, et les langues disponibles peuvent changer avec les mises à jour iOS. Si votre langue n'est pas disponible, vous pouvez tout de même enregistrer de l'audio sans transcription.
 
-- Allemand
-- Anglais
-- Arabe
-- Bengali
-- Cantonais
-- Catalan
-- Chinois
-- Coréen
-- Croate
-- Danois
-- Espagnol
-- Finnois
-- Français
-- Grec
-- Gujarati
-- Hébreu
-- Hindi
-- Hongrois
-- Indonésien
-- Italien
-- Japonais
-- Kannada
-- Kashmiri
-- Maithili
-- Malais
-- Malayalam
-- Marathi
-- Népalais
-- Néerlandais
-- Norvégien Bokmål
-- Odia
-- Ourdou
-- Pendjabi
-- Polonais
-- Portugais
-- Roumain
-- Russe
-- Slovaque
-- Suédois
-- Tamoul
-- Tchèque
-- Télougou
-- Thaï
-- Turc
-- Ukrainien
-- Vietnamien
+> [!info]- Langues
+> - Allemand
+> - Anglais
+> - Arabe
+> - Bengali
+> - Cantonais
+> - Catalan
+> - Chinois
+> - Coréen
+> - Croate
+> - Danois
+> - Espagnol
+> - Finnois
+> - Français
+> - Grec
+> - Gujarati
+> - Hébreu
+> - Hindi
+> - Hongrois
+> - Indonésien
+> - Italien
+> - Japonais
+> - Kannada
+> - Kashmiri
+> - Maithili
+> - Malais
+> - Malayalam
+> - Marathi
+> - Népalais
+> - Néerlandais
+> - Norvégien Bokmål
+> - Odia
+> - Ourdou
+> - Pendjabi
+> - Polonais
+> - Portugais
+> - Roumain
+> - Russe
+> - Slovaque
+> - Suédois
+> - Tamoul
+> - Tchèque
+> - Télougou
+> - Thaï
+> - Turc
+> - Ukrainien
+> - Vietnamien
 
 ## Android
 
 > [!note] Note
 > La capture rapide nécessite Obsidian 1.16 ou ultérieur et Android 8.0 ou ultérieur. La transcription en direct dans la Capture vocale nécessite Android 13 ou ultérieur.
 
-![[android-quick-capture-view.png|400]]
+![[android-quick-capture-view.png#phone|300]]
 
 Pour capturer du texte :
 
@@ -129,7 +130,7 @@ Pour minimiser la Capture rapide sans perdre votre brouillon, appuyez sur la fl�
 
 Le widget d'écran d'accueil **Capture rapide** peut afficher plusieurs emplacements de capture ainsi que des boutons autonomes **Capture de texte** et **Capture vocale**. Lors de la configuration du widget (voir [[Widgets#Android#Personnaliser les widgets|Personnaliser les widgets]]), vous pouvez ajouter, réordonner ou supprimer des éléments et activer/désactiver **Afficher la tuile Obsidian**.
 
-![[android-quick-capture-widget.png|400]]
+![[android-quick-capture-widget.png#phone|300]]
 
 Vous pouvez également ajouter jusqu'à quatre tuiles Paramètres rapides **Capture rapide** configurables (**Capture rapide 1** à **Capture rapide 4**) à votre panneau de notifications. Appuyez longuement sur une tuile pour choisir un emplacement de capture ou un type de capture.
 
@@ -144,7 +145,7 @@ Pour capturer une note vocale :
 3. Appuyez sur le minuteur d'enregistrement en bas de l'écran pour mettre en pause, et appuyez à nouveau pour reprendre.
 4. Appuyez sur la coche pour sauvegarder la transcription et l'enregistrement à l'emplacement de capture sélectionné.
 
-![[android-voice-capture.png|400]]
+![[android-voice-capture.png#phone|300]]
 
 Vous pouvez également démarrer un enregistrement directement depuis un widget ou une tuile Paramètres rapides en sélectionnant **Capture vocale** lors de la configuration d'un emplacement de capture ou d'une action de capture autonome.
 
@@ -181,9 +182,9 @@ Pour créer un emplacement de capture :
 
 Vous pouvez également activer **Ouvrir la note après la capture** pour choisir si Obsidian ouvre la note de destination après avoir sauvegardé la capture.
 
-![[ios-quick-capture-locations.png|400]]
+![[ios-quick-capture-locations.png#phone|300]]
 
-![[ios-quick-capture-config.png|400]]
+![[ios-quick-capture-config.png#phone|300]]
 
 ## Modèles de capture rapide
 

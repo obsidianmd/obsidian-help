@@ -18,7 +18,7 @@ Använd delningsbladet för att snabbt skicka innehåll från en annan app till 
 4. Granska eller redigera det fångade innehållet.
 5. Tryck på **Spara**.
 
-![[ios-share-sheet-extension.png|400]]
+![[ios-share-sheet-extension.png#phone|300]]
 
 ### Platser
 
@@ -32,7 +32,7 @@ Platser kan fånga till:
 - **Anteckning** — Välj en befintlig anteckning i ditt valv.
 - **Nytt bokmärke** — Spara en delad URL till Obsidian-bokmärken.
 
-![[ios-share-sheet-locations.png|400]]
+![[ios-share-sheet-locations.png#phone|300]]
 
 ### Anpassa platser
 
@@ -53,7 +53,7 @@ Beroende på typ av `Beteende` kan du konfigurera alternativ som:
 - Position för att lägga till i början eller slutet
 - Om delade länkar fångar **Fullständig text** eller bara **URL**
 
-![[ios-share-sheet-add-location.png|400]]
+![[ios-share-sheet-add-location.png#phone|300]]
 
 ### Använda en mall vid delning
 
@@ -71,7 +71,7 @@ För att konfigurera en plats med en mall:
 8. Välj en anteckning från ditt valv att använda som mall.
 9. Tryck på **Spara** för att spara platsen.
 
-![[ios-share-sheet-set-template.png|400]]
+![[ios-share-sheet-set-template.png#phone|300]]
 
 När du delar en länk med denna plats tillämpar Obsidian mallen först och lägger sedan till det delade innehållet.
 

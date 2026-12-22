@@ -9,7 +9,7 @@ Ghi lại nhanh cho phép bạn lưu ghi chú vào kho từ điện thoại củ
 > [!note] Ghi chú
 > Ghi lại nhanh yêu cầu Obsidian 1.14 trở lên và iOS hoặc iPadOS 26 trở lên.
 
-![[ios-quick-capture-view.png|400]]
+![[ios-quick-capture-view.png#phone|300]]
 
 Để ghi lại văn bản:
 
@@ -21,13 +21,13 @@ Ghi lại nhanh cho phép bạn lưu ghi chú vào kho từ điện thoại củ
 
 **Ghi chú**: Nếu Live Activities được bật, ghi chú ghi lại nhanh cũng xuất hiện trên Màn hình khóa và trên các mẫu iPhone được hỗ trợ, trong Dynamic Island. Nhấn vào thanh hoặc Live Activity để tiếp tục chỉnh sửa.
 
-![[ios-quick-capture-live-activity.png|400]]
+![[ios-quick-capture-live-activity.png#phone|300]]
 
 ### Widget
 
 Để cấu hình widget Ghi lại nhanh cho một vị trí ghi lại cụ thể, sử dụng các bước trong [[Widget#iOS#Tùy chỉnh widget|Tùy chỉnh widget]]. Widget Màn hình chính có thể hiển thị nhiều vị trí ghi lại.
 
-![[ios-quick-capture-widget.png|400]]
+![[ios-quick-capture-widget.png#phone|300]]
 
 ### Ghi âm giọng nói
 
@@ -40,13 +40,13 @@ Ghi âm giọng nói cho phép bạn ghi lại một ghi chú bằng giọng nó
 3. Nhấn vào nút ghi âm ở cuối màn hình để tạm dừng, và nhấn lại để tiếp tục.
 4. Nhấn vào dấu kiểm để lưu bản phiên âm và bản ghi âm vào vị trí ghi lại đã chọn.
 
-![[ios-voice-capture.png|400]]
+![[ios-voice-capture.png#phone|300]]
 
 Bạn cũng có thể bắt đầu ghi âm từ widget Ghi lại nhanh bằng cách chọn một hành động từ phần **Ghi âm giọng nói** khi tùy chỉnh nó, hoặc từ widget **Ghi âm giọng nói** trên Màn hình khóa, điều khiển **Bắt đầu ghi âm giọng nói** trong Trung tâm điều khiển, hoặc phím tắt **Bắt đầu ghi âm giọng nói**.
 
 Việc ghi âm tiếp tục nếu bạn thu nhỏ Ghi lại nhanh hoặc khóa thiết bị. Trong khi ghi âm, Màn hình khóa và Dynamic Island hiển thị bản phiên âm trực tiếp và bộ đếm thời gian. Nhấn vào bộ đếm thời gian để tạm dừng hoặc tiếp tục ghi âm. Live Activity cũng có các nút để lưu bản ghi lại vào vị trí của nó hoặc bỏ bản ghi âm mà không cần mở ứng dụng.
 
-![[ios-voice-capture-live-activity.png|400]]
+![[ios-voice-capture-live-activity.png#phone|300]]
 
 #### Cài đặt ghi âm giọng nói
 
@@ -61,59 +61,60 @@ Việc ghi âm tiếp tục nếu bạn thu nhỏ Ghi lại nhanh hoặc khóa t
 
 Ghi âm giọng nói có thể phiên âm giọng nói bằng các ngôn ngữ sau. Một số thiết bị hỗ trợ ít ngôn ngữ hơn, và các ngôn ngữ khả dụng có thể thay đổi theo bản cập nhật iOS. Nếu ngôn ngữ của bạn không khả dụng, bạn vẫn có thể ghi âm mà không có bản phiên âm.
 
-- Tiếng Ả Rập
-- Tiếng Bangla
-- Tiếng Quảng Đông
-- Tiếng Catalan
-- Tiếng Trung Quốc
-- Tiếng Croatia
-- Tiếng Séc
-- Tiếng Đan Mạch
-- Tiếng Hà Lan
-- Tiếng Anh
-- Tiếng Phần Lan
-- Tiếng Pháp
-- Tiếng Đức
-- Tiếng Hy Lạp
-- Tiếng Gujarat
-- Tiếng Do Thái
-- Tiếng Hindi
-- Tiếng Hungary
-- Tiếng Indonesia
-- Tiếng Ý
-- Tiếng Nhật
-- Tiếng Kannada
-- Tiếng Kashmir
-- Tiếng Hàn
-- Tiếng Maithili
-- Tiếng Mã Lai
-- Tiếng Malayalam
-- Tiếng Marathi
-- Tiếng Nepal
-- Tiếng Na Uy Bokmål
-- Tiếng Odia
-- Tiếng Ba Lan
-- Tiếng Bồ Đào Nha
-- Tiếng Punjab
-- Tiếng Romania
-- Tiếng Nga
-- Tiếng Slovakia
-- Tiếng Tây Ban Nha
-- Tiếng Thụy Điển
-- Tiếng Tamil
-- Tiếng Telugu
-- Tiếng Thái
-- Tiếng Thổ Nhĩ Kỳ
-- Tiếng Ukraina
-- Tiếng Urdu
-- Tiếng Việt
+> [!info]- Ngôn ngữ
+> - Tiếng Ả Rập
+> - Tiếng Bangla
+> - Tiếng Quảng Đông
+> - Tiếng Catalan
+> - Tiếng Trung Quốc
+> - Tiếng Croatia
+> - Tiếng Séc
+> - Tiếng Đan Mạch
+> - Tiếng Hà Lan
+> - Tiếng Anh
+> - Tiếng Phần Lan
+> - Tiếng Pháp
+> - Tiếng Đức
+> - Tiếng Hy Lạp
+> - Tiếng Gujarat
+> - Tiếng Do Thái
+> - Tiếng Hindi
+> - Tiếng Hungary
+> - Tiếng Indonesia
+> - Tiếng Ý
+> - Tiếng Nhật
+> - Tiếng Kannada
+> - Tiếng Kashmir
+> - Tiếng Hàn
+> - Tiếng Maithili
+> - Tiếng Mã Lai
+> - Tiếng Malayalam
+> - Tiếng Marathi
+> - Tiếng Nepal
+> - Tiếng Na Uy Bokmål
+> - Tiếng Odia
+> - Tiếng Ba Lan
+> - Tiếng Bồ Đào Nha
+> - Tiếng Punjab
+> - Tiếng Romania
+> - Tiếng Nga
+> - Tiếng Slovakia
+> - Tiếng Tây Ban Nha
+> - Tiếng Thụy Điển
+> - Tiếng Tamil
+> - Tiếng Telugu
+> - Tiếng Thái
+> - Tiếng Thổ Nhĩ Kỳ
+> - Tiếng Ukraina
+> - Tiếng Urdu
+> - Tiếng Việt
 
 ## Android
 
 > [!note] Ghi chú
 > Ghi lại nhanh yêu cầu Obsidian 1.16 trở lên và Android 8.0 trở lên. Phiên âm trực tiếp trong Ghi âm giọng nói yêu cầu Android 13 trở lên.
 
-![[android-quick-capture-view.png|400]]
+![[android-quick-capture-view.png#phone|300]]
 
 Để ghi lại văn bản:
 
@@ -129,7 +130,7 @@ Ghi âm giọng nói có thể phiên âm giọng nói bằng các ngôn ngữ s
 
 Widget **Ghi lại nhanh** trên màn hình chính có thể hiển thị nhiều vị trí ghi lại cũng như các nút **Ghi lại văn bản** và **Ghi âm giọng nói** độc lập. Khi cấu hình widget (xem [[Widget#Android#Tùy chỉnh widget|Tùy chỉnh widget]]), bạn có thể thêm, sắp xếp lại hoặc xóa các mục và bật/tắt **Hiển thị ô Obsidian**.
 
-![[android-quick-capture-widget.png|400]]
+![[android-quick-capture-widget.png#phone|300]]
 
 Bạn cũng có thể thêm tối đa bốn ô Cài đặt nhanh **Ghi lại nhanh** có thể cấu hình (**Ghi lại nhanh 1** đến **Ghi lại nhanh 4**) vào ngăn thông báo. Chạm và giữ một ô để chọn vị trí ghi lại hoặc loại ghi lại.
 
@@ -144,7 +145,7 @@ Ghi âm giọng nói cho phép bạn ghi lại một ghi chú bằng giọng nó
 3. Nhấn vào bộ đếm thời gian ghi âm ở cuối màn hình để tạm dừng, và nhấn lại để tiếp tục.
 4. Nhấn vào dấu kiểm để lưu bản phiên âm và bản ghi âm vào vị trí ghi lại đã chọn.
 
-![[android-voice-capture.png|400]]
+![[android-voice-capture.png#phone|300]]
 
 Bạn cũng có thể bắt đầu ghi âm trực tiếp từ widget hoặc ô Cài đặt nhanh bằng cách chọn **Ghi âm giọng nói** khi cấu hình vị trí ghi lại hoặc hành động ghi lại độc lập.
 
@@ -181,9 +182,9 @@ Trong cài đặt **Tiêu đề ghi chú** của một vị trí, **Tạo tiêu 
 
 Bạn cũng có thể bật/tắt **Mở ghi chú sau khi ghi lại** (**Open note after capture** trên Android) để chọn liệu Obsidian có mở ghi chú đích sau khi lưu bản ghi lại hay không.
 
-![[ios-quick-capture-locations.png|400]]
+![[ios-quick-capture-locations.png#phone|300]]
 
-![[ios-quick-capture-config.png|400]]
+![[ios-quick-capture-config.png#phone|300]]
 
 ## Mẫu ghi lại nhanh
 

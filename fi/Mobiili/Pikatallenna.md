@@ -9,7 +9,7 @@ Pikatallenna mahdollistaa muistiinpanojen tallentamisen holviisi puhelimen lukit
 > [!note] Huomautus
 > Pikatallenna vaatii Obsidianin version 1.14 tai uudemman sekä iOS:n tai iPadOS:n version 26 tai uudemman.
 
-![[ios-quick-capture-view.png|400]]
+![[ios-quick-capture-view.png#phone|300]]
 
 Tekstin tallentaminen:
 
@@ -21,13 +21,13 @@ Tekstin tallentaminen:
 
 **Huomautus**: Jos Live Activities on käytössä, pikatallennettu muistiinpano näkyy myös lukitusnäytöllä ja tuetuissa iPhone-malleissa Dynamic Islandissa. Jatka muokkausta napauttamalla palkkia tai Live Activityä.
 
-![[ios-quick-capture-live-activity.png|400]]
+![[ios-quick-capture-live-activity.png#phone|300]]
 
 ### Widgetit
 
 Voit määrittää pikatallennus-widgetin tiettyä tallennuskohdetta varten noudattamalla ohjeita kohdassa [[Widgetit#iOS#Widgetien mukauttaminen|Widgetien mukauttaminen]]. Aloitusnäytön widgetit voivat näyttää useita tallennuskohteita.
 
-![[ios-quick-capture-widget.png|400]]
+![[ios-quick-capture-widget.png#phone|300]]
 
 ### Äänikaappaus
 
@@ -40,13 +40,13 @@ Voit määrittää pikatallennus-widgetin tiettyä tallennuskohdetta varten noud
 3. Keskeytä nauhoitus napauttamalla nauhoituspainiketta näytön alareunassa, ja jatka napauttamalla uudelleen.
 4. Tallenna litterointi ja äänite valittuun tallennuskohteeseen napauttamalla valintamerkkiä.
 
-![[ios-voice-capture.png|400]]
+![[ios-voice-capture.png#phone|300]]
 
 Voit myös aloittaa nauhoituksen pikatallennus-widgetistä valitsemalla toiminnon **Äänikaappaus**-osiosta widgetin mukauttamisen yhteydessä, tai **Äänikaappaus**-lukitusnäyttöwidgetistä, **Aloita äänikaappaus** -ohjauskeskuksen ohjauksesta tai **Aloita äänikaappaus** -pikatoiminnosta.
 
 Nauhoitus jatkuu, jos pienennät pikatallenteen tai lukitset laitteesi. Nauhoituksen aikana lukitusnäytöllä ja Dynamic Islandissa näkyvät reaaliaikainen litterointi ja ajastin. Keskeytä tai jatka nauhoitusta napauttamalla ajastinta. Live Activityssa on myös painikkeet tallenteen tallentamiseen kohteeseen tai nauhoituksen hylkäämiseen avaamatta sovellusta.
 
-![[ios-voice-capture-live-activity.png|400]]
+![[ios-voice-capture-live-activity.png#phone|300]]
 
 #### Äänikaappauksen asetukset
 
@@ -61,59 +61,60 @@ Voit muuttaa äänikaappauksen asetuksia napauttamalla rataskuvaketta näytön y
 
 Äänikaappaus voi litteroida puhetta seuraavilla kielillä. Jotkin laitteet tukevat vähemmän kieliä, ja käytettävissä olevat kielet voivat muuttua iOS-päivitysten myötä. Jos kieltäsi ei ole saatavilla, voit silti tallentaa ääntä ilman litterointia.
 
-- arabia
-- bangla
-- kantoninkiina
-- katalaani
-- kiina
-- kroatia
-- tšekki
-- tanska
-- hollanti
-- englanti
-- suomi
-- ranska
-- saksa
-- kreikka
-- gudžarati
-- heprea
-- hindi
-- unkari
-- indonesia
-- italia
-- japani
-- kannada
-- kašmiri
-- korea
-- maithili
-- malaiji
-- malajalam
-- marathi
-- nepali
-- norjan bokmål
-- odia
-- puola
-- portugali
-- pandžabi
-- romania
-- venäjä
-- slovakki
-- espanja
-- ruotsi
-- tamili
-- telugu
-- thai
-- turkki
-- ukraina
-- urdu
-- vietnam
+> [!info]- Kielet
+> - arabia
+> - bangla
+> - kantoninkiina
+> - katalaani
+> - kiina
+> - kroatia
+> - tšekki
+> - tanska
+> - hollanti
+> - englanti
+> - suomi
+> - ranska
+> - saksa
+> - kreikka
+> - gudžarati
+> - heprea
+> - hindi
+> - unkari
+> - indonesia
+> - italia
+> - japani
+> - kannada
+> - kašmiri
+> - korea
+> - maithili
+> - malaiji
+> - malajalam
+> - marathi
+> - nepali
+> - norjan bokmål
+> - odia
+> - puola
+> - portugali
+> - pandžabi
+> - romania
+> - venäjä
+> - slovakki
+> - espanja
+> - ruotsi
+> - tamili
+> - telugu
+> - thai
+> - turkki
+> - ukraina
+> - urdu
+> - vietnam
 
 ## Android
 
 > [!note] Huomautus
 > Pikatallenna vaatii Obsidianin version 1.16 tai uudemman sekä Android 8.0:n tai uudemman. Reaaliaikainen litterointi äänikaappauksessa vaatii Android 13:n tai uudemman.
 
-![[android-quick-capture-view.png|400]]
+![[android-quick-capture-view.png#phone|300]]
 
 Tekstin tallentaminen:
 
@@ -129,7 +130,7 @@ Voit pienentää pikatallenteen menettämättä luonnostasi napauttamalla alanuo
 
 **Pikatallenna**-aloitusnäyttöwidget voi näyttää useita tallennuskohteita sekä erilliset **Tekstin kaappaus**- ja **Äänikaappaus**-painikkeet. Widgetiä määrittäessäsi (katso [[Widgetit#Android#Widgetien mukauttaminen|Widgetien mukauttaminen]]) voit lisätä, järjestää uudelleen tai poistaa kohteita sekä vaihtaa **Näytä Obsidian-ruutu** -asetusta.
 
-![[android-quick-capture-widget.png|400]]
+![[android-quick-capture-widget.png#phone|300]]
 
 Voit myös lisätä enintään neljä määritettävää **Pikatallenna**-pika-asetusruutua (**Pikatallenna 1** – **Pikatallenna 4**) ilmoitusalueelle. Pidä ruutua painettuna valitaksesi tallennuskohteen tai kaappaustyypin.
 
@@ -144,7 +145,7 @@ Voit myös lisätä enintään neljä määritettävää **Pikatallenna**-pika-a
 3. Keskeytä nauhoitus napauttamalla nauhoitusajastinta näytön alareunassa, ja jatka napauttamalla uudelleen.
 4. Tallenna litterointi ja äänite valittuun tallennuskohteeseen napauttamalla valintamerkkiä.
 
-![[android-voice-capture.png|400]]
+![[android-voice-capture.png#phone|300]]
 
 Voit myös aloittaa nauhoituksen suoraan widgetistä tai pika-asetusruudusta valitsemalla **Äänikaappaus** tallennuskohteen tai erillisen kaappaustoiminnon määrittämisen yhteydessä.
 
@@ -181,9 +182,9 @@ Tallennuskohteen luominen:
 
 Voit myös vaihtaa **Avaa muistiinpano tallennuksen jälkeen** -asetusta (Androidilla **Avaa muistiinpano tallennuksen jälkeen**) valitaksesi, avaako Obsidian kohdemuistiinpanon tallennuksen jälkeen.
 
-![[ios-quick-capture-locations.png|400]]
+![[ios-quick-capture-locations.png#phone|300]]
 
-![[ios-quick-capture-config.png|400]]
+![[ios-quick-capture-config.png#phone|300]]
 
 ## Pikatallenteen mallineet
 

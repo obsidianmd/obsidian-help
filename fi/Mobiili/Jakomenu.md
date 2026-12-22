@@ -18,7 +18,7 @@ Käytä jakomenua lähettääksesi nopeasti sisältöä toisesta sovelluksesta O
 4. Tarkista tai muokkaa tallennettua sisältöä.
 5. Napauta **Tallenna**.
 
-![[ios-share-sheet-extension.png|400]]
+![[ios-share-sheet-extension.png#phone|300]]
 
 ### Sijainnit
 
@@ -32,7 +32,7 @@ Sijainnit voivat tallentaa:
 - **Muistiinpano** — Valitse olemassa oleva muistiinpano holvistasi.
 - **Uusi kirjanmerkki** — Tallenna jaettu URL-osoite Obsidianin kirjanmerkkeihin.
 
-![[ios-share-sheet-locations.png|400]]
+![[ios-share-sheet-locations.png#phone|300]]
 
 ### Sijaintien mukauttaminen
 
@@ -53,7 +53,7 @@ Sijaintien mukauttaminen:
 - Lisäys alkuun tai loppuun
 - Tallennetaanko jaetuista linkeistä **Koko teksti** vai pelkkä **URL**
 
-![[ios-share-sheet-add-location.png|400]]
+![[ios-share-sheet-add-location.png#phone|300]]
 
 ### Pohjatiedoston käyttäminen jaettaessa
 
@@ -71,7 +71,7 @@ Sijainnin määrittäminen pohjatiedostolla:
 8. Valitse muistiinpano holvistasi käytettäväksi pohjatiedostona.
 9. Napauta **Tallenna** tallentaaksesi sijainnin.
 
-![[ios-share-sheet-set-template.png|400]]
+![[ios-share-sheet-set-template.png#phone|300]]
 
 Kun jaat linkin tätä sijaintia käyttäen, Obsidian soveltaa ensin pohjatiedoston ja lisää sitten jaetun sisällön.
 

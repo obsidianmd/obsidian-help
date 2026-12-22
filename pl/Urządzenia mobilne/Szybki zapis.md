@@ -9,7 +9,7 @@ Szybki zapis pozwala zapisywać notatki do sejfu z ekranu blokady lub ekranu gł
 > [!note] Uwaga
 > Szybki zapis wymaga Obsidian 1.14 lub nowszego oraz iOS lub iPadOS 26 lub nowszego.
 
-![[ios-quick-capture-view.png|400]]
+![[ios-quick-capture-view.png#phone|300]]
 
 Aby zapisać tekst:
 
@@ -21,13 +21,13 @@ Aby zapisać tekst:
 
 **Uwaga**: Jeśli Aktywności na żywo są włączone, notatka szybkiego zapisu pojawia się również na ekranie blokady, a na obsługiwanych modelach iPhone — w Dynamic Island. Stuknij pasek lub Aktywność na żywo, aby kontynuować edycję.
 
-![[ios-quick-capture-live-activity.png|400]]
+![[ios-quick-capture-live-activity.png#phone|300]]
 
 ### Widżety
 
 Aby skonfigurować widżet Szybkiego zapisu dla konkretnej lokalizacji zapisu, skorzystaj z instrukcji w [[Widżety#iOS#Dostosowywanie widżetów|Dostosowywanie widżetów]]. Widżety na ekranie głównym mogą wyświetlać wiele lokalizacji zapisu.
 
-![[ios-quick-capture-widget.png|400]]
+![[ios-quick-capture-widget.png#phone|300]]
 
 ### Zapis głosowy
 
@@ -40,13 +40,13 @@ Aby zapisać notatkę głosową:
 3. Stuknij przycisk nagrywania na dole ekranu, aby wstrzymać, i stuknij ponownie, aby wznowić.
 4. Stuknij znacznik wyboru, aby zapisać transkrypcję i nagranie w wybranej lokalizacji zapisu.
 
-![[ios-voice-capture.png|400]]
+![[ios-voice-capture.png#phone|300]]
 
 Możesz również rozpocząć nagrywanie z widżetu Szybkiego zapisu, wybierając akcję z sekcji **Zapis głosowy** podczas jego dostosowywania, lub z widżetu **Zapis głosowy** na ekranie blokady, elementu sterowania **Rozpocznij zapis głosowy** w Centrum sterowania albo skrótu **Rozpocznij zapis głosowy**.
 
 Nagrywanie kontynuuje się po zminimalizowaniu Szybkiego zapisu lub zablokowaniu urządzenia. Podczas nagrywania na ekranie blokady i w Dynamic Island wyświetlana jest transkrypcja na żywo oraz licznik czasu. Stuknij licznik czasu, aby wstrzymać lub wznowić nagrywanie. Aktywność na żywo zawiera również przyciski do zapisania zapisu w wybranej lokalizacji lub odrzucenia nagrania bez otwierania aplikacji.
 
-![[ios-voice-capture-live-activity.png|400]]
+![[ios-voice-capture-live-activity.png#phone|300]]
 
 #### Ustawienia zapisu głosowego
 
@@ -61,59 +61,60 @@ Aby zmienić ustawienia zapisu głosowego, stuknij ikonę koła zębatego u gór
 
 Zapis głosowy może transkrybować mowę w następujących językach. Niektóre urządzenia obsługują mniej języków, a dostępne języki mogą się zmieniać wraz z aktualizacjami iOS. Jeśli Twój język nie jest dostępny, nadal możesz nagrywać dźwięk bez transkrypcji.
 
-- Arabski
-- Bengalski
-- Kantoński
-- Kataloński
-- Chiński
-- Chorwacki
-- Czeski
-- Duński
-- Holenderski
-- Angielski
-- Fiński
-- Francuski
-- Niemiecki
-- Grecki
-- Gudźarati
-- Hebrajski
-- Hindi
-- Węgierski
-- Indonezyjski
-- Włoski
-- Japoński
-- Kannada
-- Kaszmirski
-- Koreański
-- Maithili
-- Malajski
-- Malajalam
-- Marathi
-- Nepalski
-- Norweski Bokmål
-- Orija
-- Polski
-- Portugalski
-- Pendżabski
-- Rumuński
-- Rosyjski
-- Słowacki
-- Hiszpański
-- Szwedzki
-- Tamilski
-- Telugu
-- Tajski
-- Turecki
-- Ukraiński
-- Urdu
-- Wietnamski
+> [!info]- Języki
+> - Arabski
+> - Bengalski
+> - Kantoński
+> - Kataloński
+> - Chiński
+> - Chorwacki
+> - Czeski
+> - Duński
+> - Holenderski
+> - Angielski
+> - Fiński
+> - Francuski
+> - Niemiecki
+> - Grecki
+> - Gudźarati
+> - Hebrajski
+> - Hindi
+> - Węgierski
+> - Indonezyjski
+> - Włoski
+> - Japoński
+> - Kannada
+> - Kaszmirski
+> - Koreański
+> - Maithili
+> - Malajski
+> - Malajalam
+> - Marathi
+> - Nepalski
+> - Norweski Bokmål
+> - Orija
+> - Polski
+> - Portugalski
+> - Pendżabski
+> - Rumuński
+> - Rosyjski
+> - Słowacki
+> - Hiszpański
+> - Szwedzki
+> - Tamilski
+> - Telugu
+> - Tajski
+> - Turecki
+> - Ukraiński
+> - Urdu
+> - Wietnamski
 
 ## Android
 
 > [!note] Uwaga
 > Szybki zapis wymaga Obsidian 1.16 lub nowszego oraz Androida 8.0 lub nowszego. Transkrypcja na żywo w zapisie głosowym wymaga Androida 13 lub nowszego.
 
-![[android-quick-capture-view.png|400]]
+![[android-quick-capture-view.png#phone|300]]
 
 Aby zapisać tekst:
 
@@ -129,7 +130,7 @@ Aby zminimalizować Szybki zapis bez utraty szkicu, stuknij strzałkę w dół w
 
 Widżet **Szybki zapis** na ekranie głównym może wyświetlać wiele lokalizacji zapisu, a także samodzielne przyciski **Zapis tekstowy** i **Zapis głosowy**. Podczas konfigurowania widżetu (zobacz [[Widżety#Android#Dostosowywanie widżetów|Dostosowywanie widżetów]]) możesz dodawać, zmieniać kolejność lub usuwać elementy oraz przełączać opcję **Pokaż kafelek Obsidian**.
 
-![[android-quick-capture-widget.png|400]]
+![[android-quick-capture-widget.png#phone|300]]
 
 Możesz również dodać do czterech konfigurowalnych kafelków **Szybki zapis** w Szybkich ustawieniach (**Szybki zapis 1** do **Szybki zapis 4**) do panelu powiadomień. Dotknij i przytrzymaj kafelek, aby wybrać lokalizację zapisu lub typ zapisu.
 
@@ -144,7 +145,7 @@ Aby zapisać notatkę głosową:
 3. Stuknij licznik czasu nagrywania na dole ekranu, aby wstrzymać, i stuknij ponownie, aby wznowić.
 4. Stuknij znacznik wyboru, aby zapisać transkrypcję i nagranie w wybranej lokalizacji zapisu.
 
-![[android-voice-capture.png|400]]
+![[android-voice-capture.png#phone|300]]
 
 Możesz również rozpocząć nagrywanie bezpośrednio z widżetu lub kafelka Szybkich ustawień, wybierając **Zapis głosowy** podczas konfigurowania lokalizacji zapisu lub samodzielnej akcji zapisu.
 
@@ -181,9 +182,9 @@ Aby utworzyć lokalizację zapisu:
 
 Możesz również przełączyć opcję **Otwórz notatkę po zapisie** (**Open note after capture** na Androidzie), aby wybrać, czy Obsidian otwiera docelową notatkę po zapisaniu.
 
-![[ios-quick-capture-locations.png|400]]
+![[ios-quick-capture-locations.png#phone|300]]
 
-![[ios-quick-capture-config.png|400]]
+![[ios-quick-capture-config.png#phone|300]]
 
 ## Szablony szybkiego zapisu
 

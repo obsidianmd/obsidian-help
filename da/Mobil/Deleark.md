@@ -18,7 +18,7 @@ Brug delearket til hurtigt at sende indhold fra en anden applikation til Obsidia
 4. Gennemgå eller rediger det indfangede indhold.
 5. Tryk på **Gem**.
 
-![[ios-share-sheet-extension.png|400]]
+![[ios-share-sheet-extension.png#phone|300]]
 
 ### Placeringer
 
@@ -32,7 +32,7 @@ Placeringer kan indfange til:
 - **Note** — Vælg en eksisterende note i din boks.
 - **Nyt bogmærke** — Gem en delt URL til Obsidian-bogmærker.
 
-![[ios-share-sheet-locations.png|400]]
+![[ios-share-sheet-locations.png#phone|300]]
 
 ### Tilpasning af placeringer
 
@@ -53,7 +53,7 @@ Afhængigt af typen af `Adfærd` kan du konfigurere indstillinger som:
 - Tilføj i begyndelsen eller slutningen
 - Om delte links indfanger **Fuld tekst** eller kun **URL'en**
 
-![[ios-share-sheet-add-location.png|400]]
+![[ios-share-sheet-add-location.png#phone|300]]
 
 ### Brug af en skabelon ved deling
 
@@ -71,7 +71,7 @@ Sådan opsætter du en placering med en skabelon:
 8. Vælg en note fra din boks, der skal bruges som skabelon.
 9. Tryk på **Gem** for at gemme placeringen.
 
-![[ios-share-sheet-set-template.png|400]]
+![[ios-share-sheet-set-template.png#phone|300]]
 
 Når du deler et link med denne placering, anvender Obsidian først skabelonen og tilføjer derefter det delte indhold.
 

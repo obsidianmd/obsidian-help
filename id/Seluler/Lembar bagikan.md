@@ -18,7 +18,7 @@ Gunakan Lembar Bagikan untuk mengirim konten dengan cepat dari aplikasi lain ke 
 4. Tinjau atau edit konten yang ditangkap.
 5. Ketuk **Simpan**.
 
-![[ios-share-sheet-extension.png|400]]
+![[ios-share-sheet-extension.png#phone|300]]
 
 ### Lokasi
 
@@ -32,7 +32,7 @@ Lokasi dapat menangkap ke:
 - **Catatan** — Pilih catatan yang sudah ada di brankas Anda.
 - **Bookmark baru** — Simpan URL yang dibagikan ke bookmark Obsidian.
 
-![[ios-share-sheet-locations.png|400]]
+![[ios-share-sheet-locations.png#phone|300]]
 
 ### Menyesuaikan lokasi
 
@@ -53,7 +53,7 @@ Tergantung pada tipe `Perilaku`, Anda dapat mengonfigurasi opsi seperti:
 - Posisi tambah di akhir atau awal
 - Apakah tautan yang dibagikan menangkap **Teks Lengkap** atau hanya **URL**
 
-![[ios-share-sheet-add-location.png|400]]
+![[ios-share-sheet-add-location.png#phone|300]]
 
 ### Menggunakan templat saat berbagi
 
@@ -71,7 +71,7 @@ Untuk menyiapkan Lokasi dengan templat:
 8. Pilih catatan dari brankas Anda untuk digunakan sebagai templat.
 9. Ketuk **Simpan** untuk menyimpan Lokasi.
 
-![[ios-share-sheet-set-template.png|400]]
+![[ios-share-sheet-set-template.png#phone|300]]
 
 Saat Anda berbagi tautan menggunakan Lokasi ini, Obsidian menerapkan templat terlebih dahulu, kemudian menambahkan konten yang dibagikan.
 

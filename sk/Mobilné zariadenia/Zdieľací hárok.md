@@ -18,7 +18,7 @@ Použite zdieľací hárok na rýchle odoslanie obsahu z inej aplikácie do Obsi
 4. Skontrolujte alebo upravte zachytený obsah.
 5. Klepnite na **Uložiť**.
 
-![[ios-share-sheet-extension.png|400]]
+![[ios-share-sheet-extension.png#phone|300]]
 
 ### Umiestnenia
 
@@ -32,7 +32,7 @@ Umiestnenia môžu zachytávať do:
 - **Poznámka** — Vyberie existujúcu poznámku vo vašom trezore.
 - **Nová záložka** — Uloží zdieľanú URL do záložiek Obsidian.
 
-![[ios-share-sheet-locations.png|400]]
+![[ios-share-sheet-locations.png#phone|300]]
 
 ### Prispôsobenie umiestnení
 
@@ -53,7 +53,7 @@ V závislosti od typu `Správanie` môžete konfigurovať možnosti ako:
 - Pozícia pripojenia na koniec alebo na začiatok
 - Či zdieľané odkazy zachytia **Celý text** alebo iba **URL**
 
-![[ios-share-sheet-add-location.png|400]]
+![[ios-share-sheet-add-location.png#phone|300]]
 
 ### Použitie šablóny pri zdieľaní
 
@@ -71,7 +71,7 @@ Nastavenie Umiestnenia so šablónou:
 8. Vyberte poznámku z vášho trezoru, ktorá sa použije ako šablóna.
 9. Klepnite na **Uložiť** pre uloženie Umiestnenia.
 
-![[ios-share-sheet-set-template.png|400]]
+![[ios-share-sheet-set-template.png#phone|300]]
 
 Keď zdieľate odkaz pomocou tohto Umiestnenia, Obsidian najprv aplikuje šablónu a potom pridá zdieľaný obsah.
 

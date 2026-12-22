@@ -18,7 +18,7 @@ Utilisez la feuille de partage pour envoyer rapidement du contenu depuis une aut
 4. Vérifiez ou modifiez le contenu capturé.
 5. Appuyez sur **Sauvegarder**.
 
-![[ios-share-sheet-extension.png|400]]
+![[ios-share-sheet-extension.png#phone|300]]
 
 ### Emplacements
 
@@ -32,7 +32,7 @@ Les emplacements peuvent capturer vers :
 - **Note** — Choisir une note existante dans votre coffre.
 - **Nouveau signet** — Sauvegarder une URL partagée dans les signets d'Obsidian.
 
-![[ios-share-sheet-locations.png|400]]
+![[ios-share-sheet-locations.png#phone|300]]
 
 ### Personnaliser les emplacements
 
@@ -53,7 +53,7 @@ Selon le type de `Comportement`, vous pouvez configurer des options telles que :
 - Position d'ajout en fin ou en début
 - Si les liens partagés capturent le **Texte complet** ou uniquement l'**URL**
 
-![[ios-share-sheet-add-location.png|400]]
+![[ios-share-sheet-add-location.png#phone|300]]
 
 ### Utiliser un modèle lors du partage
 
@@ -71,7 +71,7 @@ Pour configurer un emplacement avec un modèle :
 8. Sélectionnez une note de votre coffre à utiliser comme modèle.
 9. Appuyez sur **Sauvegarder** pour sauvegarder l'emplacement.
 
-![[ios-share-sheet-set-template.png|400]]
+![[ios-share-sheet-set-template.png#phone|300]]
 
 Lorsque vous partagez un lien en utilisant cet emplacement, Obsidian applique d'abord le modèle, puis ajoute le contenu partagé.
 

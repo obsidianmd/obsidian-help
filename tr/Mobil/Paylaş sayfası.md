@@ -18,7 +18,7 @@ Başka bir uygulamadan Obsidian'a hızlıca içerik göndermek için Paylaş Say
 4. Yakalanan içeriği gözden geçirin veya düzenleyin.
 5. **Kaydet**'e dokunun.
 
-![[ios-share-sheet-extension.png|400]]
+![[ios-share-sheet-extension.png#phone|300]]
 
 ### Konumlar
 
@@ -32,7 +32,7 @@ Konumlar şunlara yakalama yapabilir:
 - **Not** — Kasanızdaki mevcut bir notu seçin.
 - **Yeni yer imi** — Paylaşılan bir URL'yi Obsidian yer imlerine kaydedin.
 
-![[ios-share-sheet-locations.png|400]]
+![[ios-share-sheet-locations.png#phone|300]]
 
 ### Konumları özelleştirme
 
@@ -53,7 +53,7 @@ Konumları özelleştirmek için:
 - Başa veya sona ekleme konumu
 - Paylaşılan bağlantıların **Tam Metin** mi yoksa yalnızca **URL** mi yakalayacağı
 
-![[ios-share-sheet-add-location.png|400]]
+![[ios-share-sheet-add-location.png#phone|300]]
 
 ### Paylaşırken şablon kullanma
 
@@ -71,7 +71,7 @@ Paylaş Sayfasından içerik paylaşırken bir şablon kullanabilirsiniz. Şablo
 8. Şablon olarak kullanmak üzere kasanızdan bir not seçin.
 9. Konumu kaydetmek için **Kaydet**'e dokunun.
 
-![[ios-share-sheet-set-template.png|400]]
+![[ios-share-sheet-set-template.png#phone|300]]
 
 Bu Konumu kullanarak bir bağlantı paylaştığınızda, Obsidian önce şablonu uygular, ardından paylaşılan içeriği ekler.
 

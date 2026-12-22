@@ -9,7 +9,7 @@ Hızlı yakalama, kasanıza telefonunuzun Kilit Ekranından veya Ana Ekranından
 > [!note] Not
 > Hızlı yakalama, Obsidian 1.14 veya üzeri ve iOS ya da iPadOS 26 veya üzeri gerektirir.
 
-![[ios-quick-capture-view.png|400]]
+![[ios-quick-capture-view.png#phone|300]]
 
 Metin yakalamak için:
 
@@ -21,13 +21,13 @@ Metin yakalamak için:
 
 **Not**: Canlı Etkinlikler etkinleştirilmişse, hızlı yakalama notu Kilit Ekranında ve desteklenen iPhone modellerinde Dinamik Ada'da da görünür. Düzenlemeye devam etmek için çubuğa veya Canlı Etkinliğe dokunun.
 
-![[ios-quick-capture-live-activity.png|400]]
+![[ios-quick-capture-live-activity.png#phone|300]]
 
 ### Widget'lar
 
 Belirli bir yakalama konumu için Hızlı yakalama widget'ı yapılandırmak üzere [[Widget'lar#iOS#Widget'ları özelleştirme|Widget'ları özelleştirme]] adımlarını kullanın. Ana Ekran widget'ları birden fazla yakalama konumu görüntüleyebilir.
 
-![[ios-quick-capture-widget.png|400]]
+![[ios-quick-capture-widget.png#phone|300]]
 
 ### Sesli Yakalama
 
@@ -40,13 +40,13 @@ Sesli not yakalamak için:
 3. Duraklatmak için ekranın alt kısmındaki kayıt düğmesine dokunun ve devam etmek için tekrar dokunun.
 4. Transkripti ve kaydı seçili yakalama konumuna kaydetmek için onay işaretine dokunun.
 
-![[ios-voice-capture.png|400]]
+![[ios-voice-capture.png#phone|300]]
 
 Widget'ı özelleştirirken **Sesli Yakalama** bölümünden bir eylem seçerek, **Sesli Yakalama** Kilit Ekranı widget'ından, **Sesli Yakalamayı Başlat** Denetim Merkezi kontrolünden veya **Sesli Yakalamayı Başlat** kısayolundan da kayda başlayabilirsiniz.
 
 Hızlı yakalamayı küçültseniz veya cihazınızı kilitleseniz bile kayıt devam eder. Kayıt sırasında Kilit Ekranı ve Dinamik Ada canlı transkripti ve bir zamanlayıcı gösterir. Kaydı duraklatmak veya devam ettirmek için zamanlayıcıya dokunun. Canlı Etkinlik ayrıca yakalamayı konumuna kaydetmek veya uygulamayı açmadan kaydı silmek için düğmeler içerir.
 
-![[ios-voice-capture-live-activity.png|400]]
+![[ios-voice-capture-live-activity.png#phone|300]]
 
 #### Sesli Yakalama ayarları
 
@@ -61,59 +61,60 @@ Sesli Yakalama ayarlarını değiştirmek için Sesli Yakalama ekranındayken ek
 
 Sesli Yakalama aşağıdaki dillerde konuşmayı yazıya dökebilir. Bazı cihazlar daha az dili destekler ve kullanılabilir diller iOS güncellemeleriyle değişebilir. Diliniz mevcut değilse, transkript olmadan yine ses kaydedebilirsiniz.
 
-- Arapça
-- Bengalce
-- Kantonca
-- Katalanca
-- Çince
-- Hırvatça
-- Çekçe
-- Danca
-- Felemenkçe
-- İngilizce
-- Fince
-- Fransızca
-- Almanca
-- Yunanca
-- Güceratça
-- İbranice
-- Hintçe
-- Macarca
-- Endonezce
-- İtalyanca
-- Japonca
-- Kannada dili
-- Keşmirce
-- Korece
-- Maithili
-- Malayca
-- Malayalam dili
-- Marathice
-- Nepalce
-- Norveççe Bokmål
-- Odia dili
-- Lehçe
-- Portekizce
-- Pencapça
-- Rumence
-- Rusça
-- Slovakça
-- İspanyolca
-- İsveççe
-- Tamilce
-- Telugu dili
-- Tayca
-- Türkçe
-- Ukraynaca
-- Urduca
-- Vietnamca
+> [!info]- Diller
+> - Arapça
+> - Bengalce
+> - Kantonca
+> - Katalanca
+> - Çince
+> - Hırvatça
+> - Çekçe
+> - Danca
+> - Felemenkçe
+> - İngilizce
+> - Fince
+> - Fransızca
+> - Almanca
+> - Yunanca
+> - Güceratça
+> - İbranice
+> - Hintçe
+> - Macarca
+> - Endonezce
+> - İtalyanca
+> - Japonca
+> - Kannada dili
+> - Keşmirce
+> - Korece
+> - Maithili
+> - Malayca
+> - Malayalam dili
+> - Marathice
+> - Nepalce
+> - Norveççe Bokmål
+> - Odia dili
+> - Lehçe
+> - Portekizce
+> - Pencapça
+> - Rumence
+> - Rusça
+> - Slovakça
+> - İspanyolca
+> - İsveççe
+> - Tamilce
+> - Telugu dili
+> - Tayca
+> - Türkçe
+> - Ukraynaca
+> - Urduca
+> - Vietnamca
 
 ## Android
 
 > [!note] Not
 > Hızlı yakalama, Obsidian 1.16 veya üzeri ve Android 8.0 veya üzeri gerektirir. Sesli Yakalama'da canlı transkripsiyon Android 13 veya üzeri gerektirir.
 
-![[android-quick-capture-view.png|400]]
+![[android-quick-capture-view.png#phone|300]]
 
 Metin yakalamak için:
 
@@ -129,7 +130,7 @@ Taslağınızı kaybetmeden Hızlı yakalamayı küçültmek için sol üst kö�
 
 **Hızlı yakalama** ana ekran widget'ı birden fazla yakalama konumunun yanı sıra bağımsız **Metin Yakalama** ve **Sesli Yakalama** düğmeleri görüntüleyebilir. Widget'ı yapılandırırken ([[Widget'lar#Android#Widget'ları özelleştirme|Widget'ları özelleştirme]] bölümüne bakın) öğe ekleyebilir, yeniden sıralayabilir veya kaldırabilir ve **Obsidian kutucuğunu göster** seçeneğini açıp kapatabilirsiniz.
 
-![[android-quick-capture-widget.png|400]]
+![[android-quick-capture-widget.png#phone|300]]
 
 Ayrıca bildirim gölgenize en fazla dört yapılandırılabilir **Hızlı yakalama** Hızlı Ayarlar kutucuğu (**Hızlı yakalama 1** ile **Hızlı yakalama 4** arası) ekleyebilirsiniz. Bir yakalama konumu veya yakalama türü seçmek için kutucuğa dokunup basılı tutun.
 
@@ -144,7 +145,7 @@ Sesli not yakalamak için:
 3. Duraklatmak için ekranın alt kısmındaki kayıt zamanlayıcısına dokunun ve devam etmek için tekrar dokunun.
 4. Transkripti ve kaydı seçili yakalama konumuna kaydetmek için onay işaretine dokunun.
 
-![[android-voice-capture.png|400]]
+![[android-voice-capture.png#phone|300]]
 
 Bir yakalama konumu veya bağımsız yakalama eylemi yapılandırırken **Sesli Yakalama** seçerek doğrudan widget'tan veya Hızlı Ayarlar kutucuğundan kayda başlayabilirsiniz.
 
@@ -181,9 +182,9 @@ Bir yakalama konumu oluşturmak için:
 
 Yakalama kaydedildikten sonra Obsidian'ın hedef notu açıp açmayacağını seçmek için **Yakalamadan Sonra Notu Aç** (Android'de **Yakalamadan sonra notu aç**) seçeneğini de açıp kapatabilirsiniz.
 
-![[ios-quick-capture-locations.png|400]]
+![[ios-quick-capture-locations.png#phone|300]]
 
-![[ios-quick-capture-config.png|400]]
+![[ios-quick-capture-config.png#phone|300]]
 
 ## Hızlı yakalama şablonları
 

@@ -9,7 +9,7 @@ Snabbfångst låter dig spara anteckningar till ditt valv från din telefons lå
 > [!note] Notera
 > Snabbfångst kräver Obsidian 1.14 eller senare och iOS eller iPadOS 26 eller senare.
 
-![[ios-quick-capture-view.png|400]]
+![[ios-quick-capture-view.png#phone|300]]
 
 För att fånga text:
 
@@ -21,13 +21,13 @@ För att fånga text:
 
 **Notera**: Om Live-aktiviteter är aktiverade visas snabbfångstanteckningen även på låsskärmen och, på iPhone-modeller som stöds, i Dynamic Island. Tryck på fältet eller Live-aktiviteten för att fortsätta redigera.
 
-![[ios-quick-capture-live-activity.png|400]]
+![[ios-quick-capture-live-activity.png#phone|300]]
 
 ### Widgetar
 
 För att konfigurera en Snabbfångst-widget för en specifik fångstplats, använd stegen i [[Widgetar#iOS#Anpassa widgetar|Anpassa widgetar]]. Hemskärmswidgetar kan visa flera fångstplatser.
 
-![[ios-quick-capture-widget.png|400]]
+![[ios-quick-capture-widget.png#phone|300]]
 
 ### Röstfångst
 
@@ -40,13 +40,13 @@ För att fånga en röstanteckning:
 3. Tryck på inspelningsknappen längst ner på skärmen för att pausa, och tryck igen för att återuppta.
 4. Tryck på bockmarkeringen för att spara transkriptet och inspelningen till den valda fångstplatsen.
 
-![[ios-voice-capture.png|400]]
+![[ios-voice-capture.png#phone|300]]
 
 Du kan också börja spela in från en Snabbfångst-widget genom att välja en åtgärd från avsnittet **Röstfångst** när du anpassar den, eller från **Röstfångst**-låsskärmswidgeten, **Starta röstfångst**-kontrollen i kontrollcentret, eller genvägen **Starta röstfångst**.
 
 Inspelningen fortsätter om du minimerar Snabbfångst eller låser din enhet. Under inspelning visar låsskärmen och Dynamic Island det levande transkriptet och en timer. Tryck på timern för att pausa eller återuppta inspelningen. Live-aktiviteten har också knappar för att spara fångsten till dess plats eller kassera inspelningen utan att öppna appen.
 
-![[ios-voice-capture-live-activity.png|400]]
+![[ios-voice-capture-live-activity.png#phone|300]]
 
 #### Inställningar för Röstfångst
 
@@ -61,59 +61,60 @@ För att ändra inställningar för Röstfångst, tryck på kugghjulsikonen län
 
 Röstfångst kan transkribera tal på följande språk. Vissa enheter stöder färre språk, och tillgängliga språk kan ändras med iOS-uppdateringar. Om ditt språk inte är tillgängligt kan du fortfarande spela in ljud utan transkript.
 
-- Arabiska
-- Bengaliska
-- Kantonesiska
-- Katalanska
-- Kinesiska
-- Kroatiska
-- Tjeckiska
-- Danska
-- Nederländska
-- Engelska
-- Finska
-- Franska
-- Tyska
-- Grekiska
-- Gujarati
-- Hebreiska
-- Hindi
-- Ungerska
-- Indonesiska
-- Italienska
-- Japanska
-- Kannada
-- Kashmiriska
-- Koreanska
-- Maithili
-- Malajiska
-- Malayalam
-- Marathi
-- Nepalesiska
-- Norska bokmål
-- Odia
-- Polska
-- Portugisiska
-- Punjabi
-- Rumänska
-- Ryska
-- Slovakiska
-- Spanska
-- Svenska
-- Tamilska
-- Telugu
-- Thailändska
-- Turkiska
-- Ukrainska
-- Urdu
-- Vietnamesiska
+> [!info]- Språk
+> - Arabiska
+> - Bengaliska
+> - Kantonesiska
+> - Katalanska
+> - Kinesiska
+> - Kroatiska
+> - Tjeckiska
+> - Danska
+> - Nederländska
+> - Engelska
+> - Finska
+> - Franska
+> - Tyska
+> - Grekiska
+> - Gujarati
+> - Hebreiska
+> - Hindi
+> - Ungerska
+> - Indonesiska
+> - Italienska
+> - Japanska
+> - Kannada
+> - Kashmiriska
+> - Koreanska
+> - Maithili
+> - Malajiska
+> - Malayalam
+> - Marathi
+> - Nepalesiska
+> - Norska bokmål
+> - Odia
+> - Polska
+> - Portugisiska
+> - Punjabi
+> - Rumänska
+> - Ryska
+> - Slovakiska
+> - Spanska
+> - Svenska
+> - Tamilska
+> - Telugu
+> - Thailändska
+> - Turkiska
+> - Ukrainska
+> - Urdu
+> - Vietnamesiska
 
 ## Android
 
 > [!note] Notera
 > Snabbfångst kräver Obsidian 1.16 eller senare och Android 8.0 eller senare. Livetranskription i Röstfångst kräver Android 13 eller senare.
 
-![[android-quick-capture-view.png|400]]
+![[android-quick-capture-view.png#phone|300]]
 
 För att fånga text:
 
@@ -129,7 +130,7 @@ För att minimera Snabbfångst utan att förlora ditt utkast, tryck på nedåtpi
 
 Hemskärmswidgeten **Snabbfångst** kan visa flera fångstplatser samt fristående knappar för **Textfångst** och **Röstfångst**. När du konfigurerar widgeten (se [[Widgetar#Android#Anpassa widgetar|Anpassa widgetar]]) kan du lägga till, ordna om eller ta bort objekt och växla **Visa Obsidian-panel**.
 
-![[android-quick-capture-widget.png|400]]
+![[android-quick-capture-widget.png#phone|300]]
 
 Du kan också lägga till upp till fyra konfigurerbara **Snabbfångst**-snabbinställningspaneler (**Snabbfångst 1** till **Snabbfångst 4**) i din aviseringsrullgardin. Tryck och håll på en panel för att välja en fångstplats eller fångsttyp.
 
@@ -144,7 +145,7 @@ För att fånga en röstanteckning:
 3. Tryck på inspelningstimern längst ner på skärmen för att pausa, och tryck igen för att återuppta.
 4. Tryck på bockmarkeringen för att spara transkriptet och inspelningen till den valda fångstplatsen.
 
-![[android-voice-capture.png|400]]
+![[android-voice-capture.png#phone|300]]
 
 Du kan också börja spela in direkt från en widget eller snabbinställningspanel genom att välja **Röstfångst** när du konfigurerar en fångstplats eller fristående fångståtgärd.
 
@@ -181,9 +182,9 @@ För att skapa en fångstplats:
 
 Du kan också växla **Öppna anteckning efter fångst** (**Open note after capture** på Android) för att välja om Obsidian öppnar destinationsanteckningen efter att fångsten sparats.
 
-![[ios-quick-capture-locations.png|400]]
+![[ios-quick-capture-locations.png#phone|300]]
 
-![[ios-quick-capture-config.png|400]]
+![[ios-quick-capture-config.png#phone|300]]
 
 ## Mallar för snabbfångst
 

@@ -18,7 +18,7 @@ Folosește Foaia de partajare pentru a trimite rapid conținut dintr-o altă apl
 4. Verifică sau editează conținutul capturat.
 5. Apasă **Salvează**.
 
-![[ios-share-sheet-extension.png|400]]
+![[ios-share-sheet-extension.png#phone|300]]
 
 ### Destinații
 
@@ -32,7 +32,7 @@ Destinațiile pot captura către:
 - **Notă** — Alege o notă existentă din seiful tău.
 - **Marcaj nou** — Salvează un URL partajat în marcajele Obsidian.
 
-![[ios-share-sheet-locations.png|400]]
+![[ios-share-sheet-locations.png#phone|300]]
 
 ### Personalizarea destinațiilor
 
@@ -53,7 +53,7 @@ Pentru a personaliza Destinațiile:
 - Poziția de adăugare la sfârșit sau la început
 - Dacă legăturile partajate capturează **Text complet** sau doar **URL-ul**
 
-![[ios-share-sheet-add-location.png|400]]
+![[ios-share-sheet-add-location.png#phone|300]]
 
 ### Utilizarea unui șablon la partajare
 
@@ -71,7 +71,7 @@ Pentru a configura o Destinație cu un șablon:
 8. Selectează o notă din seiful tău pentru a o folosi ca șablon.
 9. Apasă **Salvează** pentru a salva Destinația.
 
-![[ios-share-sheet-set-template.png|400]]
+![[ios-share-sheet-set-template.png#phone|300]]
 
 Când partajezi o legătură folosind această Destinație, Obsidian aplică mai întâi șablonul, apoi adaugă conținutul partajat.
 

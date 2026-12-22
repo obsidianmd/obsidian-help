@@ -9,7 +9,7 @@ description: 'Speichere Notizen in deinem Vault vom Sperrbildschirm oder Startbi
 > [!note] Hinweis
 > Die Schnellerfassung erfordert Obsidian 1.14 oder neuer und iOS oder iPadOS 26 oder neuer.
 
-![[ios-quick-capture-view.png|400]]
+![[ios-quick-capture-view.png#phone|300]]
 
 Um Text zu erfassen:
 
@@ -21,13 +21,13 @@ Um Text zu erfassen:
 
 **Hinweis**: Wenn Live-Aktivitäten aktiviert sind, erscheint die Schnellerfassungs-Notiz auch auf dem Sperrbildschirm und bei unterstützten iPhone-Modellen in der Dynamic Island. Tippe auf die Leiste oder Live-Aktivität, um die Bearbeitung fortzusetzen.
 
-![[ios-quick-capture-live-activity.png|400]]
+![[ios-quick-capture-live-activity.png#phone|300]]
 
 ### Widgets
 
 Um ein Schnellerfassungs-Widget für einen bestimmten Erfassungsort zu konfigurieren, verwende die Schritte in [[Widgets#iOS#Widgets anpassen|Widgets anpassen]]. Startbildschirm-Widgets können mehrere Erfassungsorte anzeigen.
 
-![[ios-quick-capture-widget.png|400]]
+![[ios-quick-capture-widget.png#phone|300]]
 
 ### Sprachaufnahme
 
@@ -40,13 +40,13 @@ Um eine Sprachnotiz aufzunehmen:
 3. Tippe auf die Aufnahme-Schaltfläche am unteren Bildschirmrand, um die Aufnahme anzuhalten, und tippe erneut darauf, um fortzufahren.
 4. Tippe auf das Häkchen, um das Transkript und die Aufnahme am ausgewählten Erfassungsort zu speichern.
 
-![[ios-voice-capture.png|400]]
+![[ios-voice-capture.png#phone|300]]
 
 Du kannst die Aufnahme auch von einem Schnellerfassungs-Widget aus starten, indem du beim Anpassen eine Aktion aus dem Abschnitt **Sprachaufnahme** auswählst, oder über das **Sprachaufnahme**-Sperrbildschirm-Widget, das **Sprachaufnahme starten**-Kontrollzentrum-Steuerelement oder die **Sprachaufnahme starten**-Kurzbefehlaktion.
 
 Die Aufnahme läuft weiter, wenn du die Schnellerfassung minimierst oder dein Gerät sperrst. Während der Aufnahme zeigen der Sperrbildschirm und die Dynamic Island das Live-Transkript und einen Timer an. Tippe auf den Timer, um die Aufnahme anzuhalten oder fortzusetzen. Die Live-Aktivität bietet außerdem Schaltflächen, um die Erfassung am eingestellten Ort zu speichern oder die Aufnahme zu verwerfen, ohne die App zu öffnen.
 
-![[ios-voice-capture-live-activity.png|400]]
+![[ios-voice-capture-live-activity.png#phone|300]]
 
 #### Sprachaufnahme-Einstellungen
 
@@ -61,59 +61,60 @@ Um die Sprachaufnahme-Einstellungen zu ändern, tippe auf das Zahnrad-Symbol obe
 
 Die Sprachaufnahme kann Sprache in den folgenden Sprachen transkribieren. Einige Geräte unterstützen weniger Sprachen, und die verfügbaren Sprachen können sich mit iOS-Updates ändern. Wenn deine Sprache nicht verfügbar ist, kannst du trotzdem Audio ohne Transkript aufnehmen.
 
-- Arabisch
-- Bengalisch
-- Kantonesisch
-- Katalanisch
-- Chinesisch
-- Kroatisch
-- Tschechisch
-- Dänisch
-- Niederländisch
-- Englisch
-- Finnisch
-- Französisch
-- Deutsch
-- Griechisch
-- Gujarati
-- Hebräisch
-- Hindi
-- Ungarisch
-- Indonesisch
-- Italienisch
-- Japanisch
-- Kannada
-- Kaschmirisch
-- Koreanisch
-- Maithili
-- Malaiisch
-- Malayalam
-- Marathi
-- Nepalesisch
-- Norwegisch Bokmål
-- Odia
-- Polnisch
-- Portugiesisch
-- Punjabi
-- Rumänisch
-- Russisch
-- Slowakisch
-- Spanisch
-- Schwedisch
-- Tamil
-- Telugu
-- Thailändisch
-- Türkisch
-- Ukrainisch
-- Urdu
-- Vietnamesisch
+> [!info]- Sprachen
+> - Arabisch
+> - Bengalisch
+> - Kantonesisch
+> - Katalanisch
+> - Chinesisch
+> - Kroatisch
+> - Tschechisch
+> - Dänisch
+> - Niederländisch
+> - Englisch
+> - Finnisch
+> - Französisch
+> - Deutsch
+> - Griechisch
+> - Gujarati
+> - Hebräisch
+> - Hindi
+> - Ungarisch
+> - Indonesisch
+> - Italienisch
+> - Japanisch
+> - Kannada
+> - Kaschmirisch
+> - Koreanisch
+> - Maithili
+> - Malaiisch
+> - Malayalam
+> - Marathi
+> - Nepalesisch
+> - Norwegisch Bokmål
+> - Odia
+> - Polnisch
+> - Portugiesisch
+> - Punjabi
+> - Rumänisch
+> - Russisch
+> - Slowakisch
+> - Spanisch
+> - Schwedisch
+> - Tamil
+> - Telugu
+> - Thailändisch
+> - Türkisch
+> - Ukrainisch
+> - Urdu
+> - Vietnamesisch
 
 ## Android
 
 > [!note] Hinweis
 > Die Schnellerfassung erfordert Obsidian 1.16 oder neuer und Android 8.0 oder neuer. Live-Transkription in der Sprachaufnahme erfordert Android 13 oder neuer.
 
-![[android-quick-capture-view.png|400]]
+![[android-quick-capture-view.png#phone|300]]
 
 Um Text zu erfassen:
 
@@ -129,7 +130,7 @@ Um die Schnellerfassung zu minimieren, ohne deinen Entwurf zu verlieren, tippe a
 
 Das **Schnellerfassung**-Startbildschirm-Widget kann mehrere Erfassungsorte sowie eigenständige **Texterfassung**- und **Sprachaufnahme**-Schaltflächen anzeigen. Beim Konfigurieren des Widgets (siehe [[Widgets#Android#Widgets anpassen|Widgets anpassen]]) kannst du Einträge hinzufügen, neu anordnen oder entfernen und **Obsidian-Kachel anzeigen** umschalten.
 
-![[android-quick-capture-widget.png|400]]
+![[android-quick-capture-widget.png#phone|300]]
 
 Du kannst außerdem bis zu vier konfigurierbare **Schnellerfassung**-Schnelleinstellungskacheln (**Schnellerfassung 1** bis **Schnellerfassung 4**) zu deiner Benachrichtigungsleiste hinzufügen. Halte eine Kachel gedrückt, um einen Erfassungsort oder Erfassungstyp auszuwählen.
 
@@ -144,7 +145,7 @@ Um eine Sprachnotiz aufzunehmen:
 3. Tippe auf den Aufnahme-Timer am unteren Bildschirmrand, um die Aufnahme anzuhalten, und tippe erneut darauf, um fortzufahren.
 4. Tippe auf das Häkchen, um das Transkript und die Aufnahme am ausgewählten Erfassungsort zu speichern.
 
-![[android-voice-capture.png|400]]
+![[android-voice-capture.png#phone|300]]
 
 Du kannst die Aufnahme auch direkt von einem Widget oder einer Schnelleinstellungskachel aus starten, indem du beim Konfigurieren eines Erfassungsorts oder einer eigenständigen Erfassungsaktion **Sprachaufnahme** auswählst.
 
@@ -181,9 +182,9 @@ Um einen Erfassungsort zu erstellen:
 
 Du kannst auch **Notiz nach Erfassung öffnen** (**Notiz nach Erfassung öffnen** auf Android) umschalten, um zu wählen, ob Obsidian die Zielnotiz nach dem Speichern der Erfassung öffnet.
 
-![[ios-quick-capture-locations.png|400]]
+![[ios-quick-capture-locations.png#phone|300]]
 
-![[ios-quick-capture-config.png|400]]
+![[ios-quick-capture-config.png#phone|300]]
 
 ## Schnellerfassungs-Vorlagen
 

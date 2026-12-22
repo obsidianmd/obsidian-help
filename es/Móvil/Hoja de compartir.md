@@ -18,7 +18,7 @@ Usa la hoja de compartir para enviar rápidamente contenido desde otra aplicaci�
 4. Revisa o edita el contenido capturado.
 5. Toca **Guardar**.
 
-![[ios-share-sheet-extension.png|400]]
+![[ios-share-sheet-extension.png#phone|300]]
 
 ### Ubicaciones
 
@@ -32,7 +32,7 @@ Las ubicaciones pueden capturar en:
 - **Nota** — Elegir una nota existente en tu bóveda.
 - **Nuevo marcador** — Guardar una URL compartida en los marcadores de Obsidian.
 
-![[ios-share-sheet-locations.png|400]]
+![[ios-share-sheet-locations.png#phone|300]]
 
 ### Personalizar ubicaciones
 
@@ -53,7 +53,7 @@ Dependiendo del tipo de `Comportamiento`, puedes configurar opciones como:
 - Posición de añadir al principio o al final
 - Si los enlaces compartidos capturan el **Texto completo** o solo la **URL**
 
-![[ios-share-sheet-add-location.png|400]]
+![[ios-share-sheet-add-location.png#phone|300]]
 
 ### Usar una plantilla al compartir
 
@@ -71,7 +71,7 @@ Para configurar una ubicación con una plantilla:
 8. Selecciona una nota de tu bóveda para usarla como plantilla.
 9. Toca **Guardar** para guardar la ubicación.
 
-![[ios-share-sheet-set-template.png|400]]
+![[ios-share-sheet-set-template.png#phone|300]]
 
 Cuando compartes un enlace usando esta ubicación, Obsidian aplica primero la plantilla y luego añade el contenido compartido.
 

@@ -18,7 +18,7 @@ Használd a Megosztás lapot, hogy gyorsan küldj tartalmat egy másik alkalmaz�
 4. Tekintsd át vagy szerkeszd a rögzített tartalmat.
 5. Koppints a **Mentés** gombra.
 
-![[ios-share-sheet-extension.png|400]]
+![[ios-share-sheet-extension.png#phone|300]]
 
 ### Helyek
 
@@ -32,7 +32,7 @@ A Helyek a következőkbe rögzíthetnek:
 - **Jegyzet** — Meglévő jegyzet kiválasztása a széfedből.
 - **Új könyvjelző** — Megosztott URL mentése az Obsidian könyvjelzőkbe.
 
-![[ios-share-sheet-locations.png|400]]
+![[ios-share-sheet-locations.png#phone|300]]
 
 ### Helyek testreszabása
 
@@ -53,7 +53,7 @@ A `Viselkedés` típusától függően olyan beállításokat konfigurálhatsz, 
 - Hozzáfűzés vagy elébe illesztés pozíciója
 - A megosztott hivatkozások **Teljes szöveget** vagy csak az **URL-t** rögzítik-e
 
-![[ios-share-sheet-add-location.png|400]]
+![[ios-share-sheet-add-location.png#phone|300]]
 
 ### Sablon használata megosztáskor
 
@@ -71,7 +71,7 @@ Hely beállítása sablonnal:
 8. Válassz egy jegyzetet a széfedből sablonként való használathoz.
 9. Koppints a **Mentés** gombra a Hely mentéséhez.
 
-![[ios-share-sheet-set-template.png|400]]
+![[ios-share-sheet-set-template.png#phone|300]]
 
 Amikor ezzel a Hellyel osztasz meg egy hivatkozást, az Obsidian először alkalmazza a sablont, majd hozzáadja a megosztott tartalmat.
 

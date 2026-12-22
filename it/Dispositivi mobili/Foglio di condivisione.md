@@ -18,7 +18,7 @@ Utilizza il foglio di condivisione per inviare rapidamente contenuti da un'altra
 4. Rivedi o modifica il contenuto acquisito.
 5. Tocca **Salva**.
 
-![[ios-share-sheet-extension.png|400]]
+![[ios-share-sheet-extension.png#phone|300]]
 
 ### Posizioni
 
@@ -32,7 +32,7 @@ Le posizioni possono acquisire verso:
 - **Nota** — Scegli una nota esistente nel vault.
 - **Nuovo segnalibro** — Salva un URL condiviso nei segnalibri di Obsidian.
 
-![[ios-share-sheet-locations.png|400]]
+![[ios-share-sheet-locations.png#phone|300]]
 
 ### Personalizzare le posizioni
 
@@ -53,7 +53,7 @@ A seconda del tipo di `Comportamento`, è possibile configurare opzioni come:
 - Posizione di aggiunta in coda o in testa
 - Se i collegamenti condivisi acquisiscono il **Testo completo** o solo l'**URL**
 
-![[ios-share-sheet-add-location.png|400]]
+![[ios-share-sheet-add-location.png#phone|300]]
 
 ### Utilizzare un modello durante la condivisione
 
@@ -71,7 +71,7 @@ Per configurare una posizione con un modello:
 8. Seleziona una nota dal vault da utilizzare come modello.
 9. Tocca **Salva** per salvare la posizione.
 
-![[ios-share-sheet-set-template.png|400]]
+![[ios-share-sheet-set-template.png#phone|300]]
 
 Quando condividi un collegamento utilizzando questa posizione, Obsidian applica prima il modello, quindi aggiunge il contenuto condiviso.
 

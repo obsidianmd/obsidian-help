@@ -9,7 +9,7 @@ A captura rápida permite guardar notas no seu cofre a partir do ecrã de bloque
 > [!note] Nota
 > A captura rápida requer o Obsidian 1.14 ou posterior e iOS ou iPadOS 26 ou posterior.
 
-![[ios-quick-capture-view.png|400]]
+![[ios-quick-capture-view.png#phone|300]]
 
 Para capturar texto:
 
@@ -21,13 +21,13 @@ Para capturar texto:
 
 **Nota**: Se as Atividades em Direto estiverem ativadas, a nota de captura rápida também aparece no ecrã de bloqueio e, nos modelos de iPhone suportados, na Dynamic Island. Toque na barra ou Atividade em Direto para continuar a editar.
 
-![[ios-quick-capture-live-activity.png|400]]
+![[ios-quick-capture-live-activity.png#phone|300]]
 
 ### Widgets
 
 Para configurar um widget de captura rápida para uma localização de captura específica, utilize os passos em [[Widgets#iOS#Personalizar widgets|Personalizar widgets]]. Os widgets do ecrã inicial podem apresentar múltiplas localizações de captura.
 
-![[ios-quick-capture-widget.png|400]]
+![[ios-quick-capture-widget.png#phone|300]]
 
 ### Captura de Voz
 
@@ -40,13 +40,13 @@ Para capturar uma nota de voz:
 3. Toque no botão de gravação na parte inferior do ecrã para pausar e toque novamente para retomar.
 4. Toque na marca de verificação para guardar a transcrição e gravação na localização de captura selecionada.
 
-![[ios-voice-capture.png|400]]
+![[ios-voice-capture.png#phone|300]]
 
 Também pode iniciar a gravação a partir de um widget de captura rápida escolhendo uma ação da secção **Captura de Voz** ao personalizá-lo, ou a partir do widget de ecrã de bloqueio **Captura de Voz**, do controlo do Centro de Controlo **Iniciar Captura de Voz**, ou do atalho **Iniciar Captura de Voz**.
 
 A gravação continua se minimizar a captura rápida ou bloquear o dispositivo. Durante a gravação, o ecrã de bloqueio e a Dynamic Island mostram a transcrição em direto e um temporizador. Toque no temporizador para pausar ou retomar a gravação. A Atividade em Direto também tem botões para guardar a captura na sua localização ou descartar a gravação sem abrir a aplicação.
 
-![[ios-voice-capture-live-activity.png|400]]
+![[ios-voice-capture-live-activity.png#phone|300]]
 
 #### Definições da Captura de Voz
 
@@ -61,59 +61,60 @@ Para alterar as definições da Captura de Voz, toque no ícone de engrenagem no
 
 A Captura de Voz pode transcrever voz nos seguintes idiomas. Alguns dispositivos suportam menos idiomas e os idiomas disponíveis podem mudar com atualizações do iOS. Se o seu idioma não estiver disponível, pode ainda assim gravar áudio sem transcrição.
 
-- Alemão
-- Árabe
-- Bengali
-- Cantonês
-- Castelhano
-- Catalão
-- Chinês
-- Coreano
-- Croata
-- Checo
-- Dinamarquês
-- Eslovaco
-- Finlandês
-- Francês
-- Grego
-- Gujarati
-- Hebraico
-- Hindi
-- Holandês
-- Húngaro
-- Indonésio
-- Inglês
-- Italiano
-- Japonês
-- Kannada
-- Caxemiri
-- Maithili
-- Malaio
-- Malaiala
-- Marata
-- Nepalês
-- Norueguês Bokmål
-- Odia
-- Polaco
-- Português
-- Punjabi
-- Romeno
-- Russo
-- Sueco
-- Tâmil
-- Telugu
-- Tailandês
-- Turco
-- Ucraniano
-- Urdu
-- Vietnamita
+> [!info]- Idiomas
+> - Alemão
+> - Árabe
+> - Bengali
+> - Cantonês
+> - Castelhano
+> - Catalão
+> - Chinês
+> - Coreano
+> - Croata
+> - Checo
+> - Dinamarquês
+> - Eslovaco
+> - Finlandês
+> - Francês
+> - Grego
+> - Gujarati
+> - Hebraico
+> - Hindi
+> - Holandês
+> - Húngaro
+> - Indonésio
+> - Inglês
+> - Italiano
+> - Japonês
+> - Kannada
+> - Caxemiri
+> - Maithili
+> - Malaio
+> - Malaiala
+> - Marata
+> - Nepalês
+> - Norueguês Bokmål
+> - Odia
+> - Polaco
+> - Português
+> - Punjabi
+> - Romeno
+> - Russo
+> - Sueco
+> - Tâmil
+> - Telugu
+> - Tailandês
+> - Turco
+> - Ucraniano
+> - Urdu
+> - Vietnamita
 
 ## Android
 
 > [!note] Nota
 > A captura rápida requer o Obsidian 1.16 ou posterior e Android 8.0 ou posterior. A transcrição em direto na Captura de Voz requer Android 13 ou posterior.
 
-![[android-quick-capture-view.png|400]]
+![[android-quick-capture-view.png#phone|300]]
 
 Para capturar texto:
 
@@ -129,7 +130,7 @@ Para minimizar a captura rápida sem perder o seu rascunho, toque na seta para b
 
 O widget de ecrã inicial **Captura rápida** pode apresentar múltiplas localizações de captura, bem como botões independentes de **Captura de Texto** e **Captura de Voz**. Ao configurar o widget (consulte [[Widgets#Android#Personalizar widgets|Personalizar widgets]]), pode adicionar, reordenar ou remover itens e alternar **Mostrar mosaico Obsidian**.
 
-![[android-quick-capture-widget.png|400]]
+![[android-quick-capture-widget.png#phone|300]]
 
 Também pode adicionar até quatro mosaicos configuráveis de **Captura rápida** nas Definições Rápidas (**Captura rápida 1** a **Captura rápida 4**) à sua cortina de notificações. Toque e mantenha premido um mosaico para escolher uma localização de captura ou tipo de captura.
 
@@ -144,7 +145,7 @@ Para capturar uma nota de voz:
 3. Toque no temporizador de gravação na parte inferior do ecrã para pausar e toque novamente para retomar.
 4. Toque na marca de verificação para guardar a transcrição e gravação na localização de captura selecionada.
 
-![[android-voice-capture.png|400]]
+![[android-voice-capture.png#phone|300]]
 
 Também pode iniciar a gravação diretamente a partir de um widget ou mosaico de Definições Rápidas selecionando **Captura de Voz** ao configurar uma localização de captura ou ação de captura independente.
 
@@ -181,9 +182,9 @@ Para criar uma localização de captura:
 
 Também pode alternar **Abrir Nota após Captura** (**Abrir nota após captura** no Android) para escolher se o Obsidian abre a nota de destino após guardar a captura.
 
-![[ios-quick-capture-locations.png|400]]
+![[ios-quick-capture-locations.png#phone|300]]
 
-![[ios-quick-capture-config.png|400]]
+![[ios-quick-capture-config.png#phone|300]]
 
 ## Modelos de captura rápida
 

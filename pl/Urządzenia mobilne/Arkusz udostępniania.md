@@ -18,7 +18,7 @@ Użyj Arkusza udostępniania, aby szybko wysłać treść z innej aplikacji do O
 4. Przejrzyj lub edytuj przechwycone treści.
 5. Naciśnij **Zapisz**.
 
-![[ios-share-sheet-extension.png|400]]
+![[ios-share-sheet-extension.png#phone|300]]
 
 ### Lokalizacje
 
@@ -32,7 +32,7 @@ Lokalizacje mogą przechwytywać do:
 - **Notatka** — Wybierz istniejącą notatkę w sejfie.
 - **Nowe ulubione** — Zapisz udostępniony URL w ulubionych Obsidian.
 
-![[ios-share-sheet-locations.png|400]]
+![[ios-share-sheet-locations.png#phone|300]]
 
 ### Dostosowywanie lokalizacji
 
@@ -53,7 +53,7 @@ W zależności od typu `Zachowanie` możesz skonfigurować opcje takie jak:
 - Pozycja dołączania lub wstawiania na początku
 - Czy udostępnione łącza przechwytują **Pełny tekst** czy tylko **URL**
 
-![[ios-share-sheet-add-location.png|400]]
+![[ios-share-sheet-add-location.png#phone|300]]
 
 ### Używanie szablonu podczas udostępniania
 
@@ -71,7 +71,7 @@ Aby skonfigurować Lokalizację z szablonem:
 8. Wybierz notatkę z sejfu, która posłuży jako szablon.
 9. Naciśnij **Zapisz**, aby zapisać Lokalizację.
 
-![[ios-share-sheet-set-template.png|400]]
+![[ios-share-sheet-set-template.png#phone|300]]
 
 Gdy udostępnisz łącze za pomocą tej Lokalizacji, Obsidian najpierw zastosuje szablon, a następnie doda udostępnioną treść.
 

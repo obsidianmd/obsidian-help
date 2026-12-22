@@ -9,7 +9,7 @@ Rychlé zachycení umožňuje ukládat poznámky do vašeho trezoru z uzamčené
 > [!note] Poznámka
 > Rychlé zachycení vyžaduje Obsidian 1.14 nebo novější a iOS nebo iPadOS 26 nebo novější.
 
-![[ios-quick-capture-view.png|400]]
+![[ios-quick-capture-view.png#phone|300]]
 
 Zachycení textu:
 
@@ -21,13 +21,13 @@ Zachycení textu:
 
 **Poznámka**: Pokud jsou povoleny Živé aktivity, poznámka rychlého zachycení se také zobrazuje na uzamčené obrazovce a na podporovaných modelech iPhone v Dynamic Islandu. Klepněte na lištu nebo Živou aktivitu pro pokračování v úpravách.
 
-![[ios-quick-capture-live-activity.png|400]]
+![[ios-quick-capture-live-activity.png#phone|300]]
 
 ### Widgety
 
 Pro konfiguraci widgetu Rychlého zachycení pro konkrétní umístění zachycení použijte kroky v [[Widgety#iOS#Přizpůsobení widgetů|Přizpůsobení widgetů]]. Widgety na domovské obrazovce mohou zobrazovat více umístění zachycení.
 
-![[ios-quick-capture-widget.png|400]]
+![[ios-quick-capture-widget.png#phone|300]]
 
 ### Hlasové zachycení
 
@@ -40,13 +40,13 @@ Zachycení hlasové poznámky:
 3. Klepněte na tlačítko nahrávání ve spodní části obrazovky pro pozastavení a klepněte znovu pro obnovení.
 4. Klepněte na zaškrtávací značku pro uložení přepisu a nahrávky do vybraného umístění zachycení.
 
-![[ios-voice-capture.png|400]]
+![[ios-voice-capture.png#phone|300]]
 
 Nahrávání můžete také spustit z widgetu Rychlého zachycení výběrem akce ze sekce **Hlasové zachycení** při jeho přizpůsobení, nebo z widgetu **Hlasové zachycení** na uzamčené obrazovce, ovládacího prvku **Spustit hlasové zachycení** v Ovládacím centru nebo zkratky **Spustit hlasové zachycení**.
 
 Nahrávání pokračuje, pokud minimalizujete Rychlé zachycení nebo zamknete zařízení. Během nahrávání uzamčená obrazovka a Dynamic Island zobrazují živý přepis a časovač. Klepněte na časovač pro pozastavení nebo obnovení nahrávání. Živá aktivita má také tlačítka pro uložení zachycení do jeho umístění nebo zahození nahrávky bez otevření aplikace.
 
-![[ios-voice-capture-live-activity.png|400]]
+![[ios-voice-capture-live-activity.png#phone|300]]
 
 #### Nastavení hlasového zachycení
 
@@ -61,59 +61,60 @@ Pro změnu nastavení hlasového zachycení klepněte na ikonu ozubeného kola v
 
 Hlasové zachycení může přepisovat řeč v následujících jazycích. Některá zařízení podporují méně jazyků a dostupné jazyky se mohou měnit s aktualizacemi iOS. Pokud váš jazyk není dostupný, stále můžete nahrávat zvuk bez přepisu.
 
-- Arabština
-- Bengálština
-- Kantonština
-- Katalánština
-- Čínština
-- Chorvatština
-- Čeština
-- Dánština
-- Nizozemština
-- Angličtina
-- Finština
-- Francouzština
-- Němčina
-- Řečtina
-- Gudžarátština
-- Hebrejština
-- Hindština
-- Maďarština
-- Indonéština
-- Italština
-- Japonština
-- Kannadština
-- Kašmírština
-- Korejština
-- Maithilština
-- Malajština
-- Malajálamština
-- Maráthština
-- Nepálština
-- Norština (bokmål)
-- Urijština
-- Polština
-- Portugalština
-- Paňdžábština
-- Rumunština
-- Ruština
-- Slovenština
-- Španělština
-- Švédština
-- Tamilština
-- Telugština
-- Thajština
-- Turečtina
-- Ukrajinština
-- Urdština
-- Vietnamština
+> [!info]- Jazyky
+> - Arabština
+> - Bengálština
+> - Kantonština
+> - Katalánština
+> - Čínština
+> - Chorvatština
+> - Čeština
+> - Dánština
+> - Nizozemština
+> - Angličtina
+> - Finština
+> - Francouzština
+> - Němčina
+> - Řečtina
+> - Gudžarátština
+> - Hebrejština
+> - Hindština
+> - Maďarština
+> - Indonéština
+> - Italština
+> - Japonština
+> - Kannadština
+> - Kašmírština
+> - Korejština
+> - Maithilština
+> - Malajština
+> - Malajálamština
+> - Maráthština
+> - Nepálština
+> - Norština (bokmål)
+> - Urijština
+> - Polština
+> - Portugalština
+> - Paňdžábština
+> - Rumunština
+> - Ruština
+> - Slovenština
+> - Španělština
+> - Švédština
+> - Tamilština
+> - Telugština
+> - Thajština
+> - Turečtina
+> - Ukrajinština
+> - Urdština
+> - Vietnamština
 
 ## Android
 
 > [!note] Poznámka
 > Rychlé zachycení vyžaduje Obsidian 1.16 nebo novější a Android 8.0 nebo novější. Živý přepis v Hlasovém zachycení vyžaduje Android 13 nebo novější.
 
-![[android-quick-capture-view.png|400]]
+![[android-quick-capture-view.png#phone|300]]
 
 Zachycení textu:
 
@@ -129,7 +130,7 @@ Pro minimalizování Rychlého zachycení bez ztráty konceptu klepněte na šip
 
 Widget **Rychlé zachycení** na domovské obrazovce může zobrazovat více umístění zachycení a také samostatná tlačítka **Zachycení textu** a **Hlasové zachycení**. Při konfiguraci widgetu (viz [[Widgety#Android#Přizpůsobení widgetů|Přizpůsobení widgetů]]) můžete přidávat, měnit pořadí nebo odebírat položky a přepínat **Zobrazit dlaždici Obsidian**.
 
-![[android-quick-capture-widget.png|400]]
+![[android-quick-capture-widget.png#phone|300]]
 
 Do oznamovací lišty můžete také přidat až čtyři konfigurovatelné dlaždice **Rychlé zachycení** Rychlého nastavení (**Rychlé zachycení 1** až **Rychlé zachycení 4**). Podržte dlaždici pro výběr umístění zachycení nebo typu zachycení.
 
@@ -144,7 +145,7 @@ Zachycení hlasové poznámky:
 3. Klepněte na časovač nahrávání ve spodní části obrazovky pro pozastavení a klepněte znovu pro obnovení.
 4. Klepněte na zaškrtávací značku pro uložení přepisu a nahrávky do vybraného umístění zachycení.
 
-![[android-voice-capture.png|400]]
+![[android-voice-capture.png#phone|300]]
 
 Nahrávání můžete také spustit přímo z widgetu nebo dlaždice Rychlého nastavení výběrem **Hlasové zachycení** při konfiguraci umístění zachycení nebo samostatné akce zachycení.
 
@@ -181,9 +182,9 @@ Vytvoření umístění zachycení:
 
 Můžete také přepnout **Otevřít poznámku po zachycení** (**Open note after capture** na Androidu) pro výběr, zda Obsidian otevře cílovou poznámku po uložení zachycení.
 
-![[ios-quick-capture-locations.png|400]]
+![[ios-quick-capture-locations.png#phone|300]]
 
-![[ios-quick-capture-config.png|400]]
+![[ios-quick-capture-config.png#phone|300]]
 
 ## Šablony rychlého zachycení
 

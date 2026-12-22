@@ -9,7 +9,7 @@ Hurtignotat lar deg lagre notater til hvelvet ditt fra telefonens låseskjerm el
 > [!note] Merknad
 > Hurtignotat krever Obsidian 1.14 eller nyere og iOS eller iPadOS 26 eller nyere.
 
-![[ios-quick-capture-view.png|400]]
+![[ios-quick-capture-view.png#phone|300]]
 
 For å fange tekst:
 
@@ -21,13 +21,13 @@ For å fange tekst:
 
 **Merknad**: Hvis Live-aktiviteter er aktivert, vises hurtignotatet også på låseskjermen og, på støttede iPhone-modeller, i Dynamic Island. Trykk på linjen eller Live-aktiviteten for å fortsette redigeringen.
 
-![[ios-quick-capture-live-activity.png|400]]
+![[ios-quick-capture-live-activity.png#phone|300]]
 
 ### Widgeter
 
 For å konfigurere en Hurtignotat-widget for en bestemt lagringsplassering, bruk stegene i [[Widgeter#iOS#Tilpasse widgeter|Tilpasse widgeter]]. Startskjerm-widgeter kan vise flere lagringsplasseringer.
 
-![[ios-quick-capture-widget.png|400]]
+![[ios-quick-capture-widget.png#phone|300]]
 
 ### Stemmeopptak
 
@@ -40,13 +40,13 @@ For å ta opp et talenotat:
 3. Trykk på opptaksknappen nederst på skjermen for å sette på pause, og trykk igjen for å fortsette.
 4. Trykk på hakemerket for å lagre transkripsjonen og opptaket til den valgte lagringsplasseringen.
 
-![[ios-voice-capture.png|400]]
+![[ios-voice-capture.png#phone|300]]
 
 Du kan også starte opptak fra en Hurtignotat-widget ved å velge en handling fra **Stemmeopptak**-delen når du tilpasser den, eller fra **Stemmeopptak**-widgeten på låseskjermen, **Start stemmeopptak**-kontrollen i kontrollsenteret, eller **Start stemmeopptak**-snarveien.
 
 Opptaket fortsetter hvis du minimerer Hurtignotat eller låser enheten. Under opptak viser låseskjermen og Dynamic Island den direkte transkripsjonen og en tidtaker. Trykk på tidtakeren for å sette på pause eller gjenoppta opptaket. Live-aktiviteten har også knapper for å lagre notatet til plasseringen eller forkaste opptaket uten å åpne appen.
 
-![[ios-voice-capture-live-activity.png|400]]
+![[ios-voice-capture-live-activity.png#phone|300]]
 
 #### Innstillinger for stemmeopptak
 
@@ -61,59 +61,60 @@ For å endre innstillinger for stemmeopptak, trykk på tannhjulikonet øverst p�
 
 Stemmeopptak kan transkribere tale på følgende språk. Noen enheter støtter færre språk, og tilgjengelige språk kan endres med iOS-oppdateringer. Hvis språket ditt ikke er tilgjengelig, kan du fortsatt ta opp lyd uten transkripsjon.
 
-- Arabisk
-- Bangla
-- Kantonesisk
-- Katalansk
-- Kinesisk
-- Kroatisk
-- Tsjekkisk
-- Dansk
-- Nederlandsk
-- Engelsk
-- Finsk
-- Fransk
-- Tysk
-- Gresk
-- Gujarati
-- Hebraisk
-- Hindi
-- Ungarsk
-- Indonesisk
-- Italiensk
-- Japansk
-- Kannada
-- Kashmiri
-- Koreansk
-- Maithili
-- Malayisk
-- Malayalam
-- Marathi
-- Nepali
-- Norsk bokmål
-- Odia
-- Polsk
-- Portugisisk
-- Punjabi
-- Rumensk
-- Russisk
-- Slovakisk
-- Spansk
-- Svensk
-- Tamil
-- Telugu
-- Thai
-- Tyrkisk
-- Ukrainsk
-- Urdu
-- Vietnamesisk
+> [!info]- Språk
+> - Arabisk
+> - Bangla
+> - Kantonesisk
+> - Katalansk
+> - Kinesisk
+> - Kroatisk
+> - Tsjekkisk
+> - Dansk
+> - Nederlandsk
+> - Engelsk
+> - Finsk
+> - Fransk
+> - Tysk
+> - Gresk
+> - Gujarati
+> - Hebraisk
+> - Hindi
+> - Ungarsk
+> - Indonesisk
+> - Italiensk
+> - Japansk
+> - Kannada
+> - Kashmiri
+> - Koreansk
+> - Maithili
+> - Malayisk
+> - Malayalam
+> - Marathi
+> - Nepali
+> - Norsk bokmål
+> - Odia
+> - Polsk
+> - Portugisisk
+> - Punjabi
+> - Rumensk
+> - Russisk
+> - Slovakisk
+> - Spansk
+> - Svensk
+> - Tamil
+> - Telugu
+> - Thai
+> - Tyrkisk
+> - Ukrainsk
+> - Urdu
+> - Vietnamesisk
 
 ## Android
 
 > [!note] Merknad
 > Hurtignotat krever Obsidian 1.16 eller nyere og Android 8.0 eller nyere. Direkte transkripsjon i Stemmeopptak krever Android 13 eller nyere.
 
-![[android-quick-capture-view.png|400]]
+![[android-quick-capture-view.png#phone|300]]
 
 For å fange tekst:
 
@@ -129,7 +130,7 @@ For å minimere Hurtignotat uten å miste utkastet, trykk på nedoverpilen i øv
 
 **Hurtignotat**-widgeten på startskjermen kan vise flere lagringsplasseringer samt frittstående **Tekstopptak**- og **Stemmeopptak**-knapper. Når du konfigurerer widgeten (se [[Widgeter#Android#Tilpasse widgeter|Tilpasse widgeter]]), kan du legge til, omorganisere eller fjerne elementer og veksle **Vis Obsidian-flis**.
 
-![[android-quick-capture-widget.png|400]]
+![[android-quick-capture-widget.png#phone|300]]
 
 Du kan også legge til opptil fire konfigurerbare **Hurtignotat**-hurtiginnstillingsfliser (**Hurtignotat 1** til **Hurtignotat 4**) i varselpanelet. Trykk og hold på en flis for å velge en lagringsplassering eller opptakstype.
 
@@ -144,7 +145,7 @@ For å ta opp et talenotat:
 3. Trykk på opptakstidtakeren nederst på skjermen for å sette på pause, og trykk igjen for å fortsette.
 4. Trykk på hakemerket for å lagre transkripsjonen og opptaket til den valgte lagringsplasseringen.
 
-![[android-voice-capture.png|400]]
+![[android-voice-capture.png#phone|300]]
 
 Du kan også starte opptak direkte fra en widget eller hurtiginnstillingsflis ved å velge **Stemmeopptak** når du konfigurerer en lagringsplassering eller frittstående opptakshandling.
 
@@ -181,9 +182,9 @@ For å opprette en lagringsplassering:
 
 Du kan også veksle **Åpne notat etter opptak** (**Open note after capture** på Android) for å velge om Obsidian åpner målnotatet etter lagring av notatet.
 
-![[ios-quick-capture-locations.png|400]]
+![[ios-quick-capture-locations.png#phone|300]]
 
-![[ios-quick-capture-config.png|400]]
+![[ios-quick-capture-config.png#phone|300]]
 
 ## Hurtignotat-maler
 

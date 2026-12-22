@@ -18,7 +18,7 @@ Verwende das Teilen-Menü, um schnell Inhalte aus einer anderen App an Obsidian 
 4. Überprüfe oder bearbeite den erfassten Inhalt.
 5. Tippe auf **Speichern**.
 
-![[ios-share-sheet-extension.png|400]]
+![[ios-share-sheet-extension.png#phone|300]]
 
 ### Speicherorte
 
@@ -32,7 +32,7 @@ Speicherorte können erfassen in:
 - **Notiz** — Wähle eine bestehende Notiz in deinem Vault aus.
 - **Neues Lesezeichen** — Speichere eine geteilte URL als Obsidian-Lesezeichen.
 
-![[ios-share-sheet-locations.png|400]]
+![[ios-share-sheet-locations.png#phone|300]]
 
 ### Speicherorte anpassen
 
@@ -53,7 +53,7 @@ Je nach `Verhalten`-Typ kannst du Optionen konfigurieren wie:
 - Anhängen- oder Voranstellen-Position
 - Ob geteilte Links **Volltext** oder nur die **URL** erfassen
 
-![[ios-share-sheet-add-location.png|400]]
+![[ios-share-sheet-add-location.png#phone|300]]
 
 ### Eine Vorlage beim Teilen verwenden
 
@@ -71,7 +71,7 @@ So richtest du einen Speicherort mit einer Vorlage ein:
 8. Wähle eine Notiz aus deinem Vault als Vorlage aus.
 9. Tippe auf **Speichern**, um den Speicherort zu speichern.
 
-![[ios-share-sheet-set-template.png|400]]
+![[ios-share-sheet-set-template.png#phone|300]]
 
 Wenn du einen Link über diesen Speicherort teilst, wendet Obsidian zuerst die Vorlage an und fügt dann den geteilten Inhalt hinzu.
 

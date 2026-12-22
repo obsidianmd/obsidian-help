@@ -9,7 +9,7 @@ A Gyors rögzítés lehetővé teszi, hogy jegyzeteket mentsen a széfjébe tele
 > [!note] Megjegyzés
 > A Gyors rögzítéshez Obsidian 1.14 vagy újabb, valamint iOS vagy iPadOS 26 vagy újabb szükséges.
 
-![[ios-quick-capture-view.png|400]]
+![[ios-quick-capture-view.png#phone|300]]
 
 Szöveg rögzítéséhez:
 
@@ -21,13 +21,13 @@ Szöveg rögzítéséhez:
 
 **Megjegyzés**: Ha az Élő tevékenységek engedélyezve vannak, a gyors rögzítési jegyzet megjelenik a zárolási képernyőn is, és a támogatott iPhone modelleken a Dynamic Islandon. Koppintson a sávra vagy az Élő tevékenységre a szerkesztés folytatásához.
 
-![[ios-quick-capture-live-activity.png|400]]
+![[ios-quick-capture-live-activity.png#phone|300]]
 
 ### Widgetek
 
 Ha egy Gyors rögzítés widgetet egy adott rögzítési helyhez szeretne konfigurálni, kövesse a [[Widgetek#iOS#Widgetek testreszabása|Widgetek testreszabása]] részben leírt lépéseket. A kezdőképernyő widgetek több rögzítési helyet is megjeleníthetnek.
 
-![[ios-quick-capture-widget.png|400]]
+![[ios-quick-capture-widget.png#phone|300]]
 
 ### Hangfelvétel
 
@@ -40,13 +40,13 @@ Hangjegyzet rögzítéséhez:
 3. Koppintson a felvétel gombra a képernyő alján a szüneteltetéshez, majd koppintson újra a folytatáshoz.
 4. Koppintson a pipára az átírás és a felvétel mentéséhez a kiválasztott rögzítési helyre.
 
-![[ios-voice-capture.png|400]]
+![[ios-voice-capture.png#phone|300]]
 
 A felvételt közvetlenül egy Gyors rögzítés widgetből is elindíthatja, ha a testreszabáskor a **Hangfelvétel** szakaszból választ műveletet, illetve a **Hangfelvétel** zárolási képernyő widgetből, a **Hangfelvétel indítása** Vezérlőközpont vezérlőből, vagy a **Hangfelvétel indítása** parancsikon segítségével.
 
 A felvétel folytatódik, ha kis méretűre állítja a Gyors rögzítést vagy zárolja az eszközt. Felvétel közben a zárolási képernyőn és a Dynamic Islandon megjelenik az élő átírás és egy időzítő. Koppintson az időzítőre a felvétel szüneteltetéséhez vagy folytatásához. Az Élő tevékenység gombokkal is rendelkezik, amelyekkel a rögzítést a helyére mentheti, vagy elvetheti a felvételt az alkalmazás megnyitása nélkül.
 
-![[ios-voice-capture-live-activity.png|400]]
+![[ios-voice-capture-live-activity.png#phone|300]]
 
 #### Hangfelvétel beállítások
 
@@ -61,59 +61,60 @@ A Hangfelvétel beállításainak módosításához koppintson a fogaskerék iko
 
 A Hangfelvétel a következő nyelveken képes átírni a beszédet. Egyes eszközök kevesebb nyelvet támogatnak, és az elérhető nyelvek változhatnak az iOS frissítésekkel. Ha az Ön nyelve nem érhető el, továbbra is rögzíthet hangot átírás nélkül.
 
-- Arab
-- Bangla
-- Kantoni
-- Katalán
-- Kínai
-- Horvát
-- Cseh
-- Dán
-- Holland
-- Angol
-- Finn
-- Francia
-- Német
-- Görög
-- Gudzsaráti
-- Héber
-- Hindi
-- Magyar
-- Indonéz
-- Olasz
-- Japán
-- Kannada
-- Kasmíri
-- Koreai
-- Maithili
-- Maláj
-- Malajálam
-- Maráthi
-- Nepáli
-- Norvég bokmål
-- Odia
-- Lengyel
-- Portugál
-- Pandzsábi
-- Román
-- Orosz
-- Szlovák
-- Spanyol
-- Svéd
-- Tamil
-- Telugu
-- Thai
-- Török
-- Ukrán
-- Urdu
-- Vietnámi
+> [!info]- Nyelvek
+> - Arab
+> - Bangla
+> - Kantoni
+> - Katalán
+> - Kínai
+> - Horvát
+> - Cseh
+> - Dán
+> - Holland
+> - Angol
+> - Finn
+> - Francia
+> - Német
+> - Görög
+> - Gudzsaráti
+> - Héber
+> - Hindi
+> - Magyar
+> - Indonéz
+> - Olasz
+> - Japán
+> - Kannada
+> - Kasmíri
+> - Koreai
+> - Maithili
+> - Maláj
+> - Malajálam
+> - Maráthi
+> - Nepáli
+> - Norvég bokmål
+> - Odia
+> - Lengyel
+> - Portugál
+> - Pandzsábi
+> - Román
+> - Orosz
+> - Szlovák
+> - Spanyol
+> - Svéd
+> - Tamil
+> - Telugu
+> - Thai
+> - Török
+> - Ukrán
+> - Urdu
+> - Vietnámi
 
 ## Android
 
 > [!note] Megjegyzés
 > A Gyors rögzítéshez Obsidian 1.16 vagy újabb és Android 8.0 vagy újabb szükséges. A Hangfelvétel élő átírásához Android 13 vagy újabb szükséges.
 
-![[android-quick-capture-view.png|400]]
+![[android-quick-capture-view.png#phone|300]]
 
 Szöveg rögzítéséhez:
 
@@ -129,7 +130,7 @@ A Gyors rögzítés kis méretűre állításához a piszkozat elvesztése nélk
 
 A **Gyors rögzítés** kezdőképernyő widget több rögzítési helyet, valamint önálló **Szöveg rögzítés** és **Hangfelvétel** gombokat is megjeleníthet. A widget konfigurálásakor (lásd: [[Widgetek#Android#Widgetek testreszabása|Widgetek testreszabása]]) elemeket adhat hozzá, rendezhet át vagy távolíthat el, valamint ki-/bekapcsolhatja az **Obsidian csempe megjelenítése** opciót.
 
-![[android-quick-capture-widget.png|400]]
+![[android-quick-capture-widget.png#phone|300]]
 
 Legfeljebb négy konfigurálható **Gyors rögzítés** Gyorsbeállítás csempét (**Gyors rögzítés 1**-től **Gyors rögzítés 4**-ig) is hozzáadhat az értesítési panelhez. Érintse meg és tartsa lenyomva a csempét a rögzítési hely vagy a rögzítés típusának kiválasztásához.
 
@@ -144,7 +145,7 @@ Hangjegyzet rögzítéséhez:
 3. Koppintson a felvételi időzítőre a képernyő alján a szüneteltetéshez, majd koppintson újra a folytatáshoz.
 4. Koppintson a pipára az átírás és a felvétel mentéséhez a kiválasztott rögzítési helyre.
 
-![[android-voice-capture.png|400]]
+![[android-voice-capture.png#phone|300]]
 
 A felvételt közvetlenül egy widgetből vagy Gyorsbeállítás csempéből is elindíthatja, ha a rögzítési hely vagy az önálló rögzítési művelet konfigurálásakor a **Hangfelvétel** opciót választja.
 
@@ -181,9 +182,9 @@ Rögzítési hely létrehozásához:
 
 A **Jegyzet megnyitása rögzítés után** (**Jegyzet megnyitása rögzítés után** Androidon) opcióval azt is beállíthatja, hogy az Obsidian megnyissa-e a célul szolgáló jegyzetet a rögzítés mentése után.
 
-![[ios-quick-capture-locations.png|400]]
+![[ios-quick-capture-locations.png#phone|300]]
 
-![[ios-quick-capture-config.png|400]]
+![[ios-quick-capture-config.png#phone|300]]
 
 ## Gyors rögzítés sablonok
 

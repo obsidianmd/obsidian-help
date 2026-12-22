@@ -18,7 +18,7 @@ Sử dụng Bảng chia sẻ để nhanh chóng gửi nội dung từ ứng dụ
 4. Xem lại hoặc chỉnh sửa nội dung đã ghi lại.
 5. Nhấn **Lưu**.
 
-![[ios-share-sheet-extension.png|400]]
+![[ios-share-sheet-extension.png#phone|300]]
 
 ### Vị trí
 
@@ -32,7 +32,7 @@ Vị trí có thể ghi lại vào:
 - **Ghi chú** — Chọn một ghi chú hiện có trong kho của bạn.
 - **Dấu trang mới** — Lưu URL được chia sẻ vào dấu trang Obsidian.
 
-![[ios-share-sheet-locations.png|400]]
+![[ios-share-sheet-locations.png#phone|300]]
 
 ### Tùy chỉnh vị trí
 
@@ -53,7 +53,7 @@ Tùy thuộc vào loại `Hành vi`, bạn có thể cấu hình các tùy chọ
 - Vị trí thêm vào cuối hoặc đầu
 - Liệu liên kết được chia sẻ có ghi lại **Toàn bộ văn bản** hay chỉ **URL**
 
-![[ios-share-sheet-add-location.png|400]]
+![[ios-share-sheet-add-location.png#phone|300]]
 
 ### Sử dụng mẫu khi chia sẻ
 
@@ -71,7 +71,7 @@ Bạn có thể sử dụng mẫu khi chia sẻ nội dung từ Bảng chia sẻ
 8. Chọn một ghi chú từ kho của bạn để sử dụng làm mẫu.
 9. Nhấn **Lưu** để lưu Vị trí.
 
-![[ios-share-sheet-set-template.png|400]]
+![[ios-share-sheet-set-template.png#phone|300]]
 
 Khi bạn chia sẻ liên kết bằng Vị trí này, Obsidian áp dụng mẫu trước, sau đó thêm nội dung được chia sẻ.
 

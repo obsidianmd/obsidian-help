@@ -18,7 +18,7 @@ Utilitza el full de compartició per enviar ràpidament contingut d'una altra ap
 4. Revisa o edita el contingut capturat.
 5. Toca **Desa**.
 
-![[ios-share-sheet-extension.png|400]]
+![[ios-share-sheet-extension.png#phone|300]]
 
 ### Ubicacions
 
@@ -32,7 +32,7 @@ Les ubicacions poden capturar a:
 - **Nota** — Escollir una nota existent a la teva cambra forta.
 - **Marcador nou** — Desar un URL compartit als marcadors d'Obsidian.
 
-![[ios-share-sheet-locations.png|400]]
+![[ios-share-sheet-locations.png#phone|300]]
 
 ### Personalització d'ubicacions
 
@@ -53,7 +53,7 @@ Depenent del tipus de `Comportament`, pots configurar opcions com:
 - Posició d'afegir o anteposar
 - Si els enllaços compartits capturen el **Text complet** o només l'**URL**
 
-![[ios-share-sheet-add-location.png|400]]
+![[ios-share-sheet-add-location.png#phone|300]]
 
 ### Utilitzar una plantilla en compartir
 
@@ -71,7 +71,7 @@ Per configurar una ubicació amb una plantilla:
 8. Selecciona una nota de la teva cambra forta per utilitzar-la com a plantilla.
 9. Toca **Desa** per desar la ubicació.
 
-![[ios-share-sheet-set-template.png|400]]
+![[ios-share-sheet-set-template.png#phone|300]]
 
 Quan comparteixis un enllaç utilitzant aquesta ubicació, Obsidian aplica primer la plantilla i després afegeix el contingut compartit.
 
