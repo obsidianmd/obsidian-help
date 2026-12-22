@@ -98,6 +98,10 @@ translation=Közösségi bővítmények
 original=Configuration folder
 translation=Konfigurációs mappa
 
+[file.connectors]
+original=Connectors
+translation=Csatlakozók
+
 [file.create-note]
 original=Create your first note
 translation=Első jegyzet létrehozása
@@ -241,6 +245,10 @@ translation=Importálás a Microsoft OneNote-ból
 [file.import/roam]
 original=Import from Roam Research
 translation=Importálás a Roam Research-ből
+
+[file.import/samsung-notes]
+original=Import from Samsung Notes
+translation=Importálás Samsung Notes-ból
 
 [file.import/templates]
 original=Importer templates
@@ -537,6 +545,10 @@ translation=Beállítások
 [file.sidebar]
 original=Sidebar
 translation=Oldalsáv
+
+[file.skills]
+original=Skills
+translation=Készségek
 
 [file.snippets]
 original=CSS snippets

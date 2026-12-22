@@ -102,6 +102,10 @@ translation=Modules complémentaires
 original=Configuration folder
 translation=Dossier de configuration
 
+[file.connectors]
+original=Connectors
+translation=Connecteurs
+
 [file.create-note]
 original=Create your first note
 translation=Créer votre première note
@@ -249,6 +253,10 @@ translation=Importer depuis Microsoft OneNote
 [file.import/roam]
 original=Import from Roam Research
 translation=Importer depuis Roam Research
+
+[file.import/samsung-notes]
+original=Import from Samsung Notes
+translation=Importer depuis Samsung Notes
 
 [file.import/templates]
 original=Importer templates
@@ -545,6 +553,10 @@ translation=Paramètres
 [file.sidebar]
 original=Sidebar
 translation=Barre latérale
+
+[file.skills]
+original=Skills
+translation=Compétences
 
 [file.snippets]
 original=CSS snippets

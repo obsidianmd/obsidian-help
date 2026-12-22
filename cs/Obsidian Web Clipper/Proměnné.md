@@ -30,9 +30,9 @@ Hlavní obsahová proměnná je `{{content}}`, která obsahuje obsah článku, n
 | `{{highlights}}`    | [[Zvýrazňovač\|Zvýrazněné části]] s textem a časovými značkami                 |
 | `{{image}}`         | URL obrázku pro sdílení na sociálních sítích                                   |
 | `{{language}}`      | Jazyk stránky                                                                  |
-| `{{model}}`         | Název modelu [[Překladač|Překladače]]                                          |
-| `{{modelId}}`       | ID modelu [[Překladač|Překladače]]                                             |
-| `{{modelProvider}}` | Poskytovatel modelu [[Překladač|Překladače]]                                   |
+| `{{model}}`         | Název modelu [[Překladač\|Překladače]]                                          |
+| `{{modelId}}`       | ID modelu [[Překladač\|Překladače]]                                             |
+| `{{modelProvider}}` | Poskytovatel modelu [[Překladač\|Překladače]]                                   |
 | `{{published}}`     | Datum publikování, lze formátovat pomocí filtru `date`                         |
 | `{{selection}}`     | Výběr ve formátu Markdown                                                      |
 | `{{selectionHtml}}` | Výběr ve formátu HTML                                                          |
@@ -105,7 +105,7 @@ Schema proměnné umožňují extrahovat data z [schema.org](https://schema.org/
 
 - `{{schema:@Type:key}}` vrací hodnotu klíče ze schématu.
 - `{{schema:@Type:parent.child}}` vrací hodnotu vnořené vlastnosti.
-- `{{schema:@Type:arrayKey}}` vrací první položku v poli.
+- `{{schema:@Type:arrayKey}}` vrací celé pole. Použijte `{{schema:@Type:arrayKey[0]}}` pro vrácení jeho první položky.
 - `{{schema:@Type:arrayKey[index].property}}` vrací položku na zadaném indexu v poli.
 - `{{schema:@Type:arrayKey[*].property}}` vrací konkrétní vlastnost ze všech položek v poli.
 

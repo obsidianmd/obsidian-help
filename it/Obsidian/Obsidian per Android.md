@@ -4,9 +4,9 @@ aliases:
   - Obsidian for Android
 ---
 L'app mobile Obsidian per Android porta potenti funzionalità di presa appunti sul tuo dispositivo Android. Puoi scaricarla da [Google Play](https://play.google.com/store/apps/details?id=md.obsidian) o come [file APK](https://obsidian.md/it/download).
-Supporta le versioni Android 5.1 e successive.
+Supporta le versioni Android 6.0 e successive.
 
-Questa pagina tratta le funzionalità specifiche di Android, inclusi widget, integrazione con le Impostazioni rapide e scorciatoie.
+Questa pagina tratta le funzionalità specifiche di Android, inclusi widget, riquadri Impostazioni rapide e scorciatoie.
 
 ## Sync
 
@@ -41,61 +41,99 @@ Con questa opzione puoi utilizzare [[Introduzione a Obsidian Sync|Obsidian Sync]
 
 Obsidian per Android offre diverse opzioni di widget per accedere rapidamente alle tue cassaforti e note dalla schermata iniziale. I widget disponibili includono:
 
-- **Apri nota** — Apri una nota specifica
-- **Nuova nota** — Crea una nuova nota
-- **Cerca** — Avvia una query di ricerca
-- **Nota quotidiana** — Apri la tua nota quotidiana
-- **Apri Obsidian** — Avvia l'app
+- **Visualizza nota** — Mostra una nota e il suo contenuto sulla schermata iniziale. Il widget renderizza la formattazione Markdown comune, nasconde il frontmatter e si limita a 500 righe. Tocca il widget per aprire la nota selezionata.
+- **Nuova nota** — Crea una nuova nota in un vault.
+- **Nota giornaliera** — Apri la nota giornaliera di oggi.
+- **Cerca** — Apri la ricerca in un vault.
+- **Apri Obsidian** — Avvia l'app Obsidian.
+
+### Aggiungere un widget
+
+1. Tocca e tieni premuto un'area vuota sulla schermata iniziale.
+2. Seleziona **Widget**.
+3. Trova Obsidian, quindi seleziona il widget che vuoi aggiungere.
 
 > [!note] Nota
-> Questi widget sono statici e non mostrano anteprime della nota o della cassaforte selezionata.
+> I widget di Obsidian possono essere ridimensionati e hanno dimensione predefinita 2x1. Per ridimensionare un widget, toccalo e tienilo premuto, quindi trascina le maniglie di ridimensionamento.
 
-Per aggiungere widget alla schermata iniziale:
-1. Tocca e tieni premuto in qualsiasi punto della schermata iniziale
-2. Seleziona "Widget"
-3. Trova Obsidian, quindi seleziona un widget che vuoi utilizzare.
+Puoi aggiungere più widget dello stesso tipo per aprire note diverse o eseguire ricerche diverse.
+
+### Personalizzare i widget
+
+Per configurare un widget, toccalo e tienilo premuto sulla schermata iniziale, quindi seleziona **Modifica** o **Configura**.
 
 > [!note] Nota
-> I widget di Obsidian possono essere ridimensionati. Per ridimensionare un widget, toccalo e tienilo premuto, quindi trascina le maniglie di ridimensionamento.
+> Quando selezioni un vault, scegline uno dall'elenco, oppure seleziona **Vault attualmente aperto** per utilizzare qualsiasi vault sia aperto quando usi il widget.
+>
+> **Vault attualmente aperto** è disponibile per i widget Nuova nota, Nota giornaliera e Cerca.
+>
+> ![[android-currently-open-vault-selection.png|400]]
 
-Puoi aggiungere più widget dello stesso tipo per aprire file diversi o attivare query di ricerca diverse.
+Opzioni di configurazione del widget **Visualizza nota**:
 
-Per configurare un widget, tieni premuto a lungo sulla schermata iniziale, quindi trova un'opzione "Modifica" o "Configura". Questo ti permetterà di specificare i parametri specifici richiesti per il funzionamento dell'azione al tocco di quel widget, come File o Percorso, Query di ricerca e Nome vault.
+![[android-view-note-configuration.png|400]]
 
-Consulta questo [articolo del supporto Google](https://support.google.com/android/answer/9450271?hl=en) per maggiori informazioni sui widget Android.
+Opzioni di configurazione del widget **Nuova nota**:
+
+![[android-new-note-configuration.png|400]]
+
+Opzioni di configurazione del widget **Nota giornaliera**:
+
+![[android-daily-note-configuration.png|400]]
+
+Opzioni di configurazione del widget **Cerca**:
+
+![[android-search-configuration.png|400]]
+
+> [!note] Aggiornamento da una versione precedente
+> I widget creati in una versione precedente potrebbero mostrare **Tocca per aprire Obsidian una volta per aggiornare**. Apri Obsidian per completare il loro aggiornamento.
 
 ## Riquadri Impostazioni rapide
 
 Richiede Android 7.0 o successivo.
 
-Aggiungi un riquadro Impostazioni rapide di Obsidian per un accesso veloce all'app dal pannello delle notifiche. Funziona sulla schermata iniziale e sulla schermata di blocco.
+Aggiungi un riquadro Impostazioni rapide di Obsidian per un accesso veloce all'app dal pannello delle notifiche.
+
+- **Apri nota** — Apri una nota specifica.
+- **Nuova nota** — Crea una nuova nota.
+- **Nota giornaliera** — Apri la nota giornaliera di oggi.
+- **Cerca** — Apri la ricerca.
+- **Apri Obsidian** — Avvia l'app Obsidian.
 
 > [!note] Nota
-> A differenza dei widget dell'app, puoi aggiungere solo un riquadro Impostazioni rapide dello stesso tipo.
+> Puoi aggiungere solo un riquadro Impostazioni rapide per ogni tipo.
 
-Per aggiungere un riquadro Impostazioni rapide al pannello delle notifiche:
+I riquadri utilizzano le stesse opzioni dei widget corrispondenti. Il riquadro **Apri nota** include **Vault**, **Nota** e **Apri in**, ma non le opzioni di visualizzazione di Visualizza nota.
 
-1. Accedi al pannello delle notifiche, tipicamente scorrendo verso il basso dalla barra di stato. Nota: potrebbe essere necessario scorrere un'altra volta per vedere più opzioni.
-2. Nei riquadri Impostazioni rapide, seleziona "Modifica" - questa è solitamente la stessa sezione dove si trovano i toggle come Wi-Fi, Bluetooth e Blocco orientamento.
-3. Trova e seleziona un riquadro Impostazioni rapide di Obsidian, quindi riorganizzalo a tuo piacimento.
-4. Per configurare un riquadro Impostazioni rapide, toccalo e tienilo premuto per aprire la schermata di configurazione.
+### Aggiungere un riquadro
 
-Consulta questo [articolo del supporto Google](https://support.google.com/android/answer/9083864?hl=en) per maggiori informazioni sulle Impostazioni rapide di Android.
+1. Apri il pannello delle notifiche, tipicamente scorrendo verso il basso dalla barra di stato. Potrebbe essere necessario scorrere un'altra volta per vedere più opzioni.
+2. Seleziona **Modifica** nei riquadri Impostazioni rapide.
+3. Trova un riquadro Obsidian, quindi trascinalo dove preferisci.
+4. Per configurare un riquadro, toccalo e tienilo premuto.
 
-## Scorciatoie
+I riquadri Nuova nota, Nota giornaliera e Cerca funzionano non appena li aggiungi. Toccandone uno si esegue la sua azione invece di aprire la configurazione, utilizzando il vault attualmente aperto a meno che tu non abbia scelto un vault specifico. Rimuovere un riquadro cancella le sue impostazioni.
+
+![[android-tiles.png|400]]
+
+## Scorciatoie dell'app
 
 Richiede Android 7.1 o successivo.
 
-Obsidian fornisce scorciatoie dell'app che possono essere accessibili in diversi modi:
+Obsidian fornisce scorciatoie dell'app che puoi accedere in diversi modi:
 
-- Premi a lungo l'icona dell'app Obsidian
-- Trascina l'icona della scorciatoia sulla schermata iniziale
-- Accedi tramite la barra di ricerca del tuo launcher (disponibile sulla maggior parte dei produttori di dispositivi)
+- Tocca e tieni premuta l'icona dell'app Obsidian.
+- Trascina una scorciatoia sulla schermata iniziale.
+- Cerca Obsidian nel tuo launcher.
 
 Scorciatoie disponibili:
 
-- **Apri nota** — Apri una nota specifica nella tua cassaforte
-- **Nota quotidiana** — Vai direttamente alla nota quotidiana di oggi
+- **Nuova nota** — Crea una nuova nota nel tuo vault.
+- **Gestisci vault** — Apri il selettore vault per cambiare vault.
+- **Oggi** — Apri la nota giornaliera di oggi. (Richiede il plugin principale Note giornaliere)
+- **Nuova nota univoca** — Crea una nuova nota univoca. (Richiede il plugin principale Note univoche)
+
+![[android-app-shortcuts.png|400]]
 
 > [!note] Nota
 > Le scorciatoie in Obsidian 1.11 non sono configurabili e verranno rinnovate nelle versioni successive per offrire opzioni più dinamiche personalizzate per le tue note specifiche.

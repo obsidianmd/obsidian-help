@@ -98,6 +98,10 @@ translation=Phần mở rộng từ cộng đồng
 original=Configuration folder
 translation=Thư mục cấu hình
 
+[file.connectors]
+original=Connectors
+translation=Trình kết nối
+
 [file.create-note]
 original=Create your first note
 translation=Tạo ghi chú đầu tiên của bạn
@@ -241,6 +245,10 @@ translation=Nhập từ Microsoft OneNote
 [file.import/roam]
 original=Import from Roam Research
 translation=Nhập từ Roam Research
+
+[file.import/samsung-notes]
+original=Import from Samsung Notes
+translation=Nhập từ Samsung Notes
 
 [file.import/templates]
 original=Importer templates
@@ -537,6 +545,10 @@ translation=Cài đặt
 [file.sidebar]
 original=Sidebar
 translation=Thanh bên
+
+[file.skills]
+original=Skills
+translation=Kỹ năng
 
 [file.snippets]
 original=CSS snippets

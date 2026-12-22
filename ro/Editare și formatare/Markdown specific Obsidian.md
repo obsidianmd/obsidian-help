@@ -25,8 +25,8 @@ Obsidian acceptă [CommonMark](https://commonmark.org/), [GitHub Flavored Markdo
 
 | Sintaxă          | Descriere                                                           |
 | --------------- | --------------------------------------------------------------------- |
-| `[[Link]]`      | [[Legături interne|Legături interne]]                                                    |
-| `![[Link]]`     | [[Încorporează fișiere|Încorporarea fișierelor]]                                                       |
+| `[[Link]]`      | [[Legături interne\|Legături interne]]                                                    |
+| `![[Link]]`     | [[Încorporează fișiere\|Încorporarea fișierelor]]                                                       |
 | `![[Link#^id]]` | [[Legături interne#Link to a block in a note\|Referințe la blocuri]]        |
 | `^id`           | [[Legături interne#Link to a block in a note\|Definirea unui bloc]]        |
 | `[^id]`         | [[Sintaxă de bază pentru formatare#Footnotes\|Note de subsol]]                      |
@@ -36,7 +36,7 @@ Obsidian acceptă [CommonMark](https://commonmark.org/), [GitHub Flavored Markdo
 | `` ``` ``       | [[Sintaxă de bază pentru formatare#Code blocks\|Blocuri de cod]]                  |
 | `- [ ]`         | [[Sintaxă de bază pentru formatare#Task lists\|Sarcină nefinalizată]]               |
 | `- [x]`         | [[Sintaxă de bază pentru formatare#Task lists\|Sarcină finalizată]]                |
-| `> [!note]`     | [[Explicații|Explicații]]                                                          |
+| `> [!note]`     | [[Explicații\|Explicații]]                                                          |
 | (vezi legătura)      | [[Sintaxă avansată de formatare#Tables\|Tabele]]                         |
 
 Unele dintre acestea, precum legăturile interne, comentariile și evidențierile, sunt specifice Obsidian. Alte aplicații Markdown le pot afișa ca text simplu.

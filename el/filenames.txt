@@ -98,6 +98,10 @@ translation=Πρόσθετα κοινότητας
 original=Configuration folder
 translation=Φάκελος ρυθμίσεων
 
+[file.connectors]
+original=Connectors
+translation=Connectors
+
 [file.create-note]
 original=Create your first note
 translation=Δημιουργήστε την πρώτη σας σημείωση
@@ -241,6 +245,10 @@ translation=Εισαγωγή από Microsoft OneNote
 [file.import/roam]
 original=Import from Roam Research
 translation=Εισαγωγή από Roam Research
+
+[file.import/samsung-notes]
+original=Import from Samsung Notes
+translation=Εισαγωγή από Samsung Notes
 
 [file.import/templates]
 original=Importer templates
@@ -537,6 +545,10 @@ translation=Ρυθμίσεις
 [file.sidebar]
 original=Sidebar
 translation=Πλαϊνή μπάρα
+
+[file.skills]
+original=Skills
+translation=Δεξιότητες
 
 [file.snippets]
 original=CSS snippets

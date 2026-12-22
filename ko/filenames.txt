@@ -98,6 +98,10 @@ translation=커뮤니티 플러그인
 original=Configuration folder
 translation=설정 폴더
 
+[file.connectors]
+original=Connectors
+translation=커넥터
+
 [file.create-note]
 original=Create your first note
 translation=첫 번째 노트 만들기
@@ -241,6 +245,10 @@ translation=Microsoft OneNote에서 들여오기
 [file.import/roam]
 original=Import from Roam Research
 translation=Roam Research에서 들여오기
+
+[file.import/samsung-notes]
+original=Import from Samsung Notes
+translation=Samsung Notes에서 가져오기
 
 [file.import/templates]
 original=Importer templates
@@ -537,6 +545,10 @@ translation=설정
 [file.sidebar]
 original=Sidebar
 translation=사이드바
+
+[file.skills]
+original=Skills
+translation=스킬
 
 [file.snippets]
 original=CSS snippets

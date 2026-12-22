@@ -272,7 +272,7 @@ Obsidianissa on joukko oletusmääreitä:
 | ------------ | ------ | ------------------------------------------------------------ |
 | `tags`       | Luettelo | Katso [[Muokkaus ja muotoilu/Tunnisteet\|Tunnisteet]].          |
 | `aliases`    | Luettelo | Katso [[Aliakset]].                                         |
-| `cssclasses` | Luettelo | Mahdollistaa yksittäisten muistiinpanojen tyylittelyn [[CSS-pätkät|CSS-pätkillä]]. |
+| `cssclasses` | Luettelo | Mahdollistaa yksittäisten muistiinpanojen tyylittelyn [[CSS-pätkät\|CSS-pätkillä]]. |
 
 ### Obsidian Publishin määreet
 

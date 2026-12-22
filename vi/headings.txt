@@ -758,6 +758,14 @@ translation=Xác định vị trí tệp ghi chú của bạn
 original=Import your Tomboy or Gnote notes
 translation=Nhập ghi chú Tomboy hoặc Gnote của bạn
 
+[heading.import/Export your notes from Samsung Notes]
+original=Export your notes from Samsung Notes
+translation=Xuất ghi chú từ Samsung Notes
+
+[heading.import/Import your Samsung Notes data into Obsidian]
+original=Import your Samsung Notes data into Obsidian
+translation=Nhập dữ liệu Samsung Notes vào Obsidian
+
 [heading.backup/Syncing is not a backup]
 original=Syncing is not a backup
 translation=Đồng bộ hóa không phải là sao lưu
@@ -4305,3 +4313,47 @@ translation=Nhúng PDF
 [heading.pdf/Export a note to PDF]
 original=Export a note to PDF
 translation=Xuất ghi chú sang PDF
+
+[heading.skills/Install]
+original=Install
+translation=Cài đặt
+
+[heading.skills/ChatGPT and Codex]
+original=ChatGPT and Codex
+translation=ChatGPT và Codex
+
+[heading.skills/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode, và các tác nhân khác
+
+[heading.skills/Included skills]
+original=Included skills
+translation=Các skills đi kèm
+
+[heading.skills/Requirements]
+original=Requirements
+translation=Yêu cầu
+
+[heading.skills/Privacy]
+original=Privacy
+translation=Quyền riêng tư
+
+[heading.connectors/Install]
+original=Install
+translation=Cài đặt
+
+[heading.connectors/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode, và các tác nhân khác
+
+[heading.connectors/Included skills]
+original=Included skills
+translation=Các kỹ năng bao gồm
+
+[heading.connectors/Requirements]
+original=Requirements
+translation=Yêu cầu
+
+[heading.connectors/Privacy]
+original=Privacy
+translation=Quyền riêng tư

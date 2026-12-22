@@ -20,14 +20,14 @@ Den primære indholdsvariabel er `{{content}}`, som indeholder artikelindholdet,
 | Variabel            | Beskrivelse                                                                    |
 | ------------------- | ------------------------------------------------------------------------------ |
 | `{{author}}`        | Sidens forfatter                                                               |
-| `{{content}}`       | Artikelindhold, [[Fremhævning|fremhævninger]] eller markering, i Markdown-format |
-| `{{contentHtml}}`   | Artikelindhold, [[Fremhævning|fremhævninger]] eller markering, i HTML-format   |
+| `{{content}}`       | Artikelindhold, [[Fremhævning\|fremhævninger]] eller markering, i Markdown-format |
+| `{{contentHtml}}`   | Artikelindhold, [[Fremhævning\|fremhævninger]] eller markering, i HTML-format   |
 | `{{date}}`          | Aktuel dato, kan formateres med `date`-filteret                                |
 | `{{description}}`   | Beskrivelse eller uddrag                                                       |
 | `{{domain}}`        | Domæne                                                                         |
 | `{{favicon}}`       | Favicon-URL                                                                    |
 | `{{fullHtml}}`      | Ubehandlet HTML for hele sidens indhold                                        |
-| `{{highlights}}`    | [[Fremhævning|Fremhævninger]] med tekst og tidsstempler                         |
+| `{{highlights}}`    | [[Fremhævning\|Fremhævninger]] med tekst og tidsstempler                         |
 | `{{image}}`         | URL til socialt delingsbillede                                                 |
 | `{{language}}`      | Sidens sprog                                                                   |
 | `{{model}}`         | [[Fortolker]]-modelnavn                                                        |
@@ -105,7 +105,7 @@ Schema-variabler giver dig mulighed for at udtrække data fra [schema.org](https
 
 - `{{schema:@Type:key}}` returnerer værdien af nøglen fra skemaet.
 - `{{schema:@Type:parent.child}}` returnerer værdien af en indlejret egenskab.
-- `{{schema:@Type:arrayKey}}` returnerer det første element i et array.
+- `{{schema:@Type:arrayKey}}` returnerer hele arrayet. Brug `{{schema:@Type:arrayKey[0]}}` for at returnere dets første element.
 - `{{schema:@Type:arrayKey[index].property}}` returnerer elementet ved det angivne indeks i et array.
 - `{{schema:@Type:arrayKey[*].property}}` returnerer en specifik egenskab fra alle elementer i et array.
 

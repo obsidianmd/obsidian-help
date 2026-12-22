@@ -1086,6 +1086,14 @@ translation=Kildeverdier for egenskaper
 original=Example template
 translation=Eksempelmal
 
+[heading.import/Export your notes from Samsung Notes]
+original=Export your notes from Samsung Notes
+translation=Eksporter notatene dine fra Samsung Notes
+
+[heading.import/Import your Samsung Notes data into Obsidian]
+original=Import your Samsung Notes data into Obsidian
+translation=Importer Samsung Notes-dataene dine til Obsidian
+
 [heading.community-directory/Header]
 original=Header
 translation=Topptekst
@@ -1185,3 +1193,47 @@ translation=Bygge inn en PDF
 [heading.pdf/Export a note to PDF]
 original=Export a note to PDF
 translation=Eksportere et notat til PDF
+
+[heading.skills/Install]
+original=Install
+translation=Installer
+
+[heading.skills/ChatGPT and Codex]
+original=ChatGPT and Codex
+translation=ChatGPT og Codex
+
+[heading.skills/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode og andre agenter
+
+[heading.skills/Included skills]
+original=Included skills
+translation=Inkluderte ferdigheter
+
+[heading.skills/Requirements]
+original=Requirements
+translation=Krav
+
+[heading.skills/Privacy]
+original=Privacy
+translation=Personvern
+
+[heading.connectors/Install]
+original=Install
+translation=Installer
+
+[heading.connectors/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode og andre agenter
+
+[heading.connectors/Included skills]
+original=Included skills
+translation=Inkluderte ferdigheter
+
+[heading.connectors/Requirements]
+original=Requirements
+translation=Krav
+
+[heading.connectors/Privacy]
+original=Privacy
+translation=Personvern

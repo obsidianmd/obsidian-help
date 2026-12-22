@@ -20,14 +20,14 @@ De belangrijkste inhoudsvariabele is `{{content}}`, die de artikelinhoud bevat, 
 | Variabele           | Beschrijving                                                                   |
 | ------------------- | ------------------------------------------------------------------------------ |
 | `{{author}}`        | Auteur van de pagina                                                           |
-| `{{content}}`       | Artikelinhoud, [[Markeerder|markeringen]], of selectie, in Markdown-formaat |
-| `{{contentHtml}}`   | Artikelinhoud, [[Markeerder|markeringen]], of selectie, in HTML-formaat     |
+| `{{content}}`       | Artikelinhoud, [[Markeerder\|markeringen]], of selectie, in Markdown-formaat |
+| `{{contentHtml}}`   | Artikelinhoud, [[Markeerder\|markeringen]], of selectie, in HTML-formaat     |
 | `{{date}}`          | Huidige datum, kan worden opgemaakt met het `date`-filter                      |
 | `{{description}}`   | Beschrijving of fragment                                                       |
 | `{{domain}}`        | Domein                                                                         |
 | `{{favicon}}`       | Favicon-URL                                                                    |
 | `{{fullHtml}}`      | Onverwerkte HTML voor de volledige pagina-inhoud                               |
-| `{{highlights}}`    | [[Markeerder|Markeringen]] met tekst en tijdstempels                        |
+| `{{highlights}}`    | [[Markeerder\|Markeringen]] met tekst en tijdstempels                        |
 | `{{image}}`         | URL van social share-afbeelding                                                |
 | `{{language}}`      | Paginataal                                                                     |
 | `{{model}}`         | [[Webpagina's interpreteren\|Interpreter]]-modelnaam                           |
@@ -105,7 +105,7 @@ Schemavariabelen stellen je in staat om gegevens te extraheren uit [schema.org](
 
 - `{{schema:@Type:key}}` retourneert de waarde van de sleutel uit het schema.
 - `{{schema:@Type:parent.child}}` retourneert de waarde van een geneste eigenschap.
-- `{{schema:@Type:arrayKey}}` retourneert het eerste item in een array.
+- `{{schema:@Type:arrayKey}}` retourneert de volledige array. Gebruik `{{schema:@Type:arrayKey[0]}}` om het eerste item te retourneren.
 - `{{schema:@Type:arrayKey[index].property}}` retourneert het item op de opgegeven index in een array.
 - `{{schema:@Type:arrayKey[*].property}}` retourneert een specifieke eigenschap van alle items in een array.
 

@@ -79,7 +79,7 @@ ob sync-setup --vault <id-or-name> [--path <local-path>] [--password <password>]
 | `--path` | Lokales Verzeichnis (Standard: aktuelles Verzeichnis) |
 | `--password` | E2E-Verschlüsselungspasswort (wird abgefragt, wenn nicht angegeben) |
 | `--device-name` | Gerätename, der im [[Versionsgeschichte\|Sync-Versionsverlauf]] angezeigt wird |
-| `--config-dir` | Name des [[Konfigurationsordner|Konfigurationsordners]] (Standard: `.obsidian`) |
+| `--config-dir` | Name des [[Konfigurationsordner\|Konfigurationsordners]] (Standard: `.obsidian`) |
 
 ### `ob sync`
 

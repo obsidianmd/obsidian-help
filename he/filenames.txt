@@ -98,6 +98,10 @@ translation=תוספים קהילתיים
 original=Configuration folder
 translation=תיקיית תצורה
 
+[file.connectors]
+original=Connectors
+translation=מחברים
+
 [file.create-note]
 original=Create your first note
 translation=צור את ההערה הראשונה שלך
@@ -241,6 +245,10 @@ translation=ייבא מ-Microsoft OneNote
 [file.import/roam]
 original=Import from Roam Research
 translation=ייבא מ-Roam Research
+
+[file.import/samsung-notes]
+original=Import from Samsung Notes
+translation=ייבוא מ-Samsung Notes
 
 [file.import/templates]
 original=Importer templates
@@ -537,6 +545,10 @@ translation=הגדרות
 [file.sidebar]
 original=Sidebar
 translation=סרגל צד
+
+[file.skills]
+original=Skills
+translation=מיומנויות
 
 [file.snippets]
 original=CSS snippets

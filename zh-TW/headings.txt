@@ -2894,6 +2894,14 @@ translation=尋找你的筆記檔案
 original=Import your Tomboy or Gnote notes
 translation=匯入你的 Tomboy 或 Gnote 筆記
 
+[heading.import/Export your notes from Samsung Notes]
+original=Export your notes from Samsung Notes
+translation=從 Samsung Notes 匯出筆記
+
+[heading.import/Import your Samsung Notes data into Obsidian]
+original=Import your Samsung Notes data into Obsidian
+translation=將 Samsung Notes 資料匯入 Obsidian
+
 [heading.catalyst/Catalyst tiers]
 original=Catalyst tiers
 translation=Catalyst 等級
@@ -4301,3 +4309,47 @@ translation=嵌入 PDF
 [heading.pdf/Export a note to PDF]
 original=Export a note to PDF
 translation=將筆記匯出為 PDF
+
+[heading.skills/Install]
+original=Install
+translation=安裝
+
+[heading.skills/ChatGPT and Codex]
+original=ChatGPT and Codex
+translation=ChatGPT 和 Codex
+
+[heading.skills/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot、OpenCode 及其他代理
+
+[heading.skills/Included skills]
+original=Included skills
+translation=包含的技能
+
+[heading.skills/Requirements]
+original=Requirements
+translation=需求
+
+[heading.skills/Privacy]
+original=Privacy
+translation=隱私
+
+[heading.connectors/Install]
+original=Install
+translation=安裝
+
+[heading.connectors/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot、OpenCode 及其他代理
+
+[heading.connectors/Included skills]
+original=Included skills
+translation=包含的技能
+
+[heading.connectors/Requirements]
+original=Requirements
+translation=需求
+
+[heading.connectors/Privacy]
+original=Privacy
+translation=隱私

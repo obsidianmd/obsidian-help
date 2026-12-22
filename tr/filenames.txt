@@ -98,6 +98,10 @@ translation=Topluluk Eklentileri
 original=Configuration folder
 translation=Yapılandırma klasörü
 
+[file.connectors]
+original=Connectors
+translation=Bağlayıcılar
+
 [file.create-note]
 original=Create your first note
 translation=İlk notunuzu oluşturun
@@ -241,6 +245,10 @@ translation=Microsoft OneNote'tan içe aktar
 [file.import/roam]
 original=Import from Roam Research
 translation=Roam Research'ten içe aktar
+
+[file.import/samsung-notes]
+original=Import from Samsung Notes
+translation=Samsung Notes'tan içe aktarma
 
 [file.import/templates]
 original=Importer templates
@@ -537,6 +545,10 @@ translation=Ayarlar
 [file.sidebar]
 original=Sidebar
 translation=Kenar çubuğu
+
+[file.skills]
+original=Skills
+translation=Beceriler
 
 [file.snippets]
 original=CSS snippets

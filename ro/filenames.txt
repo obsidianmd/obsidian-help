@@ -98,6 +98,10 @@ translation=Module comunitare
 original=Configuration folder
 translation=Directorul de configurare
 
+[file.connectors]
+original=Connectors
+translation=Conectori
+
 [file.create-note]
 original=Create your first note
 translation=Creează prima ta notiță
@@ -241,6 +245,10 @@ translation=Importă din Microsoft OneNote
 [file.import/roam]
 original=Import from Roam Research
 translation=Importă din Roam Research
+
+[file.import/samsung-notes]
+original=Import from Samsung Notes
+translation=Importă din Samsung Notes
 
 [file.import/templates]
 original=Importer templates
@@ -537,6 +545,10 @@ translation=Setări
 [file.sidebar]
 original=Sidebar
 translation=Bara laterală
+
+[file.skills]
+original=Skills
+translation=Abilități
 
 [file.snippets]
 original=CSS snippets

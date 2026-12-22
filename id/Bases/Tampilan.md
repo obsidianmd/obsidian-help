@@ -44,7 +44,7 @@ Tampilan dapat ditampilkan dengan tata letak berbeda termasuk ![[lucide-table.sv
 
 | Tata letak                     | Deskripsi                                                                                                                   | Versi&nbsp;aplikasi |
 | ------------------------------- | --------------------------------------------------------------------------------------------------------------------------- | ------------------- |
-| [[Tampilan tabel\|Tabel]]      | Menampilkan file sebagai baris dalam tabel. Kolom diisi dari [[Properti|properti]] dalam catatan Anda.                      | 1.9                 |
+| [[Tampilan tabel\|Tabel]]      | Menampilkan file sebagai baris dalam tabel. Kolom diisi dari [[Properti\|properti]] dalam catatan Anda.                      | 1.9                 |
 | [[Tampilan kartu\|Kartu]]      | Menampilkan file sebagai kotak kartu. Memungkinkan Anda membuat tampilan seperti galeri dengan gambar.                       | 1.9                 |
 | [[Tampilan daftar\|Daftar]]    | Menampilkan file sebagai [[Sintaksis format dasar#Daftar\|daftar]] dengan penanda berpoin atau bernomor.                    | 1.10                |
 | [[Tampilan Kanban\|Kanban]]    | Menampilkan file sebagai kartu yang diorganisir ke dalam kolom berdasarkan properti yang dikelompokkan.                      | 1.14                |

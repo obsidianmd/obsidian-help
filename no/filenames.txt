@@ -98,6 +98,10 @@ translation=Community-utvidelser
 original=Configuration folder
 translation=Konfigurasjonsmappe
 
+[file.connectors]
+original=Connectors
+translation=Connectors
+
 [file.create-note]
 original=Create your first note
 translation=Lag ditt første notat
@@ -241,6 +245,10 @@ translation=Importer fra Microsoft OneNote
 [file.import/roam]
 original=Import from Roam Research
 translation=Importer fra Roam Research
+
+[file.import/samsung-notes]
+original=Import from Samsung Notes
+translation=Importer fra Samsung Notes
 
 [file.import/templates]
 original=Importer templates
@@ -537,6 +545,10 @@ translation=Innstillinger
 [file.sidebar]
 original=Sidebar
 translation=Sidefelt
+
+[file.skills]
+original=Skills
+translation=Ferdigheter
 
 [file.snippets]
 original=CSS snippets

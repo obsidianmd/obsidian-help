@@ -80,7 +80,7 @@ Một trang web là một tập hợp các ghi chú được lưu trữ bởi Ob
 | Tùy chỉnh điều hướng          | Nút     | [[Tùy chỉnh trang web của bạn#Customize navigation\|Tùy chỉnh]] thứ tự hiển thị các tệp nếu **Hiển thị điều hướng** được bật.                         |
 | Hiển thị thanh tìm kiếm       | Bật/Tắt | Bật hoặc tắt thanh tìm kiếm trên trang web của bạn.                                                                                                    |
 | Hiển thị chế độ xem biểu đồ   | Bật/Tắt | Bật hoặc tắt chế độ xem đồ thị trong thanh bên phải của trang web.                                                                                     |
-| Hiển thị mục lục               | Bật/Tắt | Bật hoặc tắt chế độ xem [[Đề cương|Mục lục]] trên trang web của bạn.                                                                                  |
+| Hiển thị mục lục               | Bật/Tắt | Bật hoặc tắt chế độ xem [[Đề cương\|Mục lục]] trên trang web của bạn.                                                                                  |
 | Hiển thị các liên kết trả về   | Bật/Tắt | Bật hoặc tắt [[Liên kết đến]] trên trang web của bạn.                                                                                                  |
 
 ### Các cài đặt khác của trang web

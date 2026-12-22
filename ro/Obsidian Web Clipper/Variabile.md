@@ -32,9 +32,9 @@ Variabila principală de conținut este `{{content}}`, care conține conținutul
 | `{{highlights}}`    | [[Evidențiere\|Evidențieri]] cu text și marcaje de timp                           |
 | `{{image}}`         | Adresa URL a imaginii pentru partajare pe rețele sociale                                                                 |
 | `{{language}}`      | Limba paginii                                                                  |
-| `{{model}}`         | Numele modelului [[Interpretor|Interpreter]]                                                     |
-| `{{modelId}}`       | ID-ul modelului [[Interpretor|Interpreter]]                                                       |
-| `{{modelProvider}}` | Furnizorul modelului [[Interpretor|Interpreter]]                                                 |
+| `{{model}}`         | Numele modelului [[Interpretor\|Interpreter]]                                                     |
+| `{{modelId}}`       | ID-ul modelului [[Interpretor\|Interpreter]]                                                       |
+| `{{modelProvider}}` | Furnizorul modelului [[Interpretor\|Interpreter]]                                                 |
 | `{{published}}`     | Data publicării, poate fi formatată folosind filtrul `date`                       |
 | `{{selection}}`     | Selecția în format Markdown                                                   |
 | `{{selectionHtml}}` | Selecția în format HTML                                                       |
@@ -107,7 +107,7 @@ Variabilele schema îți permit să extragi date din JSON-LD [schema.org](https:
 
 - `{{schema:@Type:key}}` returnează valoarea cheii din schemă.
 - `{{schema:@Type:parent.child}}` returnează valoarea unei proprietăți imbricate.
-- `{{schema:@Type:arrayKey}}` returnează primul element dintr-un array.
+- `{{schema:@Type:arrayKey}}` returnează întregul array. Folosește `{{schema:@Type:arrayKey[0]}}` pentru a returna primul element al acestuia.
 - `{{schema:@Type:arrayKey[index].property}}` returnează elementul de la indexul specificat dintr-un array.
 - `{{schema:@Type:arrayKey[*].property}}` returnează o proprietate specifică din toate elementele unui array.
 

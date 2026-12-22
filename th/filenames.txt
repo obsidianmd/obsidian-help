@@ -98,6 +98,10 @@ translation=ปลั๊กอินโดยชุมชน
 original=Configuration folder
 translation=โฟลเดอร์การตั้งค่า
 
+[file.connectors]
+original=Connectors
+translation=ตัวเชื่อมต่อ
+
 [file.create-note]
 original=Create your first note
 translation=สร้างโน้ตแรกของคุณ
@@ -241,6 +245,10 @@ translation=นำเข้าจาก Microsoft OneNote
 [file.import/roam]
 original=Import from Roam Research
 translation=นำเข้าจาก Roam Research
+
+[file.import/samsung-notes]
+original=Import from Samsung Notes
+translation=นำเข้าจาก Samsung Notes
 
 [file.import/templates]
 original=Importer templates
@@ -537,6 +545,10 @@ translation=การตั้งค่า
 [file.sidebar]
 original=Sidebar
 translation=แถบด้านข้าง
+
+[file.skills]
+original=Skills
+translation=ทักษะ
 
 [file.snippets]
 original=CSS snippets

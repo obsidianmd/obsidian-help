@@ -98,6 +98,10 @@ translation=Plugin komunitas
 original=Configuration folder
 translation=Folder konfigurasi
 
+[file.connectors]
+original=Connectors
+translation=Konektor
+
 [file.create-note]
 original=Create your first note
 translation=Buat catatan pertama Anda
@@ -241,6 +245,10 @@ translation=Impor dari Microsoft OneNote
 [file.import/roam]
 original=Import from Roam Research
 translation=Impor dari Roam Research
+
+[file.import/samsung-notes]
+original=Import from Samsung Notes
+translation=Impor dari Samsung Notes
 
 [file.import/templates]
 original=Importer templates
@@ -537,6 +545,10 @@ translation=Pengaturan
 [file.sidebar]
 original=Sidebar
 translation=Bilah samping
+
+[file.skills]
+original=Skills
+translation=Keterampilan
 
 [file.snippets]
 original=CSS snippets

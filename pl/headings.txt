@@ -1394,6 +1394,14 @@ translation=Wartości źródłowe dla właściwości
 original=Example template
 translation=Przykładowy szablon
 
+[heading.import/Export your notes from Samsung Notes]
+original=Export your notes from Samsung Notes
+translation=Eksportowanie notatek z Samsung Notes
+
+[heading.import/Import your Samsung Notes data into Obsidian]
+original=Import your Samsung Notes data into Obsidian
+translation=Importowanie danych Samsung Notes do Obsidian
+
 [heading.tabs/Open a new tab]
 original=Open a new tab
 translation=Otwieranie nowej karty
@@ -4301,3 +4309,47 @@ translation=Osadzanie PDF
 [heading.pdf/Export a note to PDF]
 original=Export a note to PDF
 translation=Eksport notatki do PDF
+
+[heading.skills/Install]
+original=Install
+translation=Instalacja
+
+[heading.skills/ChatGPT and Codex]
+original=ChatGPT and Codex
+translation=ChatGPT i Codex
+
+[heading.skills/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode i inne agenty
+
+[heading.skills/Included skills]
+original=Included skills
+translation=Dołączone umiejętności
+
+[heading.skills/Requirements]
+original=Requirements
+translation=Wymagania
+
+[heading.skills/Privacy]
+original=Privacy
+translation=Prywatność
+
+[heading.connectors/Install]
+original=Install
+translation=Instalacja
+
+[heading.connectors/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode i inni agenci
+
+[heading.connectors/Included skills]
+original=Included skills
+translation=Dołączone umiejętności
+
+[heading.connectors/Requirements]
+original=Requirements
+translation=Wymagania
+
+[heading.connectors/Privacy]
+original=Privacy
+translation=Prywatność

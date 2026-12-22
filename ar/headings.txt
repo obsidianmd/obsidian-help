@@ -862,6 +862,14 @@ translation=القيم المصدرية للخصائص
 original=Example template
 translation=مثال على قالب
 
+[heading.import/Export your notes from Samsung Notes]
+original=Export your notes from Samsung Notes
+translation=تصدير ملاحظاتك من Samsung Notes
+
+[heading.import/Import your Samsung Notes data into Obsidian]
+original=Import your Samsung Notes data into Obsidian
+translation=استيراد بيانات Samsung Notes إلى Obsidian
+
 [heading.publish/Prerequisites]
 original=Prerequisites
 translation=المتطلبات الأساسية
@@ -1641,3 +1649,47 @@ translation=تضمين ملف PDF
 [heading.pdf/Export a note to PDF]
 original=Export a note to PDF
 translation=تصدير ملاحظة إلى PDF
+
+[heading.skills/Install]
+original=Install
+translation=التثبيت
+
+[heading.skills/ChatGPT and Codex]
+original=ChatGPT and Codex
+translation=ChatGPT و Codex
+
+[heading.skills/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot وOpenCode ووكلاء آخرون
+
+[heading.skills/Included skills]
+original=Included skills
+translation=المهارات المضمّنة
+
+[heading.skills/Requirements]
+original=Requirements
+translation=المتطلبات
+
+[heading.skills/Privacy]
+original=Privacy
+translation=الخصوصية
+
+[heading.connectors/Install]
+original=Install
+translation=التثبيت
+
+[heading.connectors/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot وOpenCode ووكلاء آخرون
+
+[heading.connectors/Included skills]
+original=Included skills
+translation=المهارات المُضمّنة
+
+[heading.connectors/Requirements]
+original=Requirements
+translation=المتطلبات
+
+[heading.connectors/Privacy]
+original=Privacy
+translation=الخصوصية

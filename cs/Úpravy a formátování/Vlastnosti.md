@@ -272,7 +272,7 @@ Obsidian obsahuje sadu výchozích vlastností:
 | ------------ | ------ | ------------------------------------------------------------ |
 | `tags`       | Seznam | Viz [[Úpravy a formátování/Tagy\|Tagy]].                   |
 | `aliases`    | Seznam | Viz [[Aliasy]].                                              |
-| `cssclasses` | Seznam | Umožňuje stylovat jednotlivé poznámky pomocí [[CSS úryvky|CSS úryvků]]. |
+| `cssclasses` | Seznam | Umožňuje stylovat jednotlivé poznámky pomocí [[CSS úryvky\|CSS úryvků]]. |
 
 ### Vlastnosti pro Obsidian Publish
 

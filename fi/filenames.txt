@@ -98,6 +98,10 @@ translation=Yhteisön lisäosat
 original=Configuration folder
 translation=Asetuskansio
 
+[file.connectors]
+original=Connectors
+translation=Yhdistimet
+
 [file.create-note]
 original=Create your first note
 translation=Luo ensimmäinen muistiinpanosi
@@ -241,6 +245,10 @@ translation=Tuo Microsoft OneNotesta
 [file.import/roam]
 original=Import from Roam Research
 translation=Tuo Roam Researchista
+
+[file.import/samsung-notes]
+original=Import from Samsung Notes
+translation=Tuo Samsung Notesista
 
 [file.import/templates]
 original=Importer templates
@@ -537,6 +545,10 @@ translation=Asetukset
 [file.sidebar]
 original=Sidebar
 translation=Sivupalkki
+
+[file.skills]
+original=Skills
+translation=Taidot
 
 [file.snippets]
 original=CSS snippets

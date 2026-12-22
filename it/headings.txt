@@ -1662,6 +1662,14 @@ translation=Valori sorgente per le proprietà
 original=Example template
 translation=Modello di esempio
 
+[heading.import/Export your notes from Samsung Notes]
+original=Export your notes from Samsung Notes
+translation=Esportare le note da Samsung Notes
+
+[heading.import/Import your Samsung Notes data into Obsidian]
+original=Import your Samsung Notes data into Obsidian
+translation=Importare i dati di Samsung Notes in Obsidian
+
 [heading.link-notes/Create a link]
 original=Create a link
 translation=Creare un collegamento
@@ -4221,3 +4229,39 @@ translation=Incorporare un PDF
 [heading.pdf/Export a note to PDF]
 original=Export a note to PDF
 translation=Esportare una nota in PDF
+
+[heading.skills/Install]
+original=Install
+translation=Installa
+
+[heading.skills/ChatGPT and Codex]
+original=ChatGPT and Codex
+translation=ChatGPT e Codex
+
+[heading.skills/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode e altri agenti
+
+[heading.skills/Included skills]
+original=Included skills
+translation=Competenze incluse
+
+[heading.skills/Requirements]
+original=Requirements
+translation=Requisiti
+
+[heading.connectors/Install]
+original=Install
+translation=Installa
+
+[heading.connectors/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode e altri agenti
+
+[heading.connectors/Included skills]
+original=Included skills
+translation=Skill incluse
+
+[heading.connectors/Requirements]
+original=Requirements
+translation=Requisiti

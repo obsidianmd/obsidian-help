@@ -98,6 +98,10 @@ translation=Komunitní pluginy
 original=Configuration folder
 translation=Konfigurační složka
 
+[file.connectors]
+original=Connectors
+translation=Konektory
+
 [file.create-note]
 original=Create your first note
 translation=Vytvoření první poznámky
@@ -241,6 +245,10 @@ translation=Importovat z Microsoft OneNote
 [file.import/roam]
 original=Import from Roam Research
 translation=Importovat z Roam Research
+
+[file.import/samsung-notes]
+original=Import from Samsung Notes
+translation=Import ze Samsung Notes
 
 [file.import/templates]
 original=Importer templates
@@ -537,6 +545,10 @@ translation=Nastavení
 [file.sidebar]
 original=Sidebar
 translation=Postranní panel
+
+[file.skills]
+original=Skills
+translation=Dovednosti
 
 [file.snippets]
 original=CSS snippets

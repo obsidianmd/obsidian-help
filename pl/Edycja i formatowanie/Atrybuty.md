@@ -272,7 +272,7 @@ Obsidian zawiera zestaw domyślnych atrybutów:
 | ------------ | ------ | ------------------------------------------------------------ |
 | `tags`       | Lista  | Zobacz [[Edycja i formatowanie/Tagi\|Tagi]].                |
 | `aliases`    | Lista  | Zobacz [[Aliasy]].                                           |
-| `cssclasses` | Lista  | Pozwala stylizować poszczególne notatki za pomocą [[Snippety CSS|snippetów CSS]]. |
+| `cssclasses` | Lista  | Pozwala stylizować poszczególne notatki za pomocą [[Snippety CSS\|snippetów CSS]]. |
 
 ### Atrybuty dla Obsidian Publish
 

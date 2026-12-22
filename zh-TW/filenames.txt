@@ -98,6 +98,10 @@ translation=社群外掛程式
 original=Configuration folder
 translation=設定資料夾
 
+[file.connectors]
+original=Connectors
+translation=連接器
+
 [file.create-note]
 original=Create your first note
 translation=建立你的第一則筆記
@@ -241,6 +245,10 @@ translation=從 Microsoft OneNote 匯入
 [file.import/roam]
 original=Import from Roam Research
 translation=從 Roam Research 匯入
+
+[file.import/samsung-notes]
+original=Import from Samsung Notes
+translation=從 Samsung Notes 匯入
 
 [file.import/templates]
 original=Importer templates
@@ -537,6 +545,10 @@ translation=設定
 [file.sidebar]
 original=Sidebar
 translation=側邊欄
+
+[file.skills]
+original=Skills
+translation=技能
 
 [file.snippets]
 original=CSS snippets

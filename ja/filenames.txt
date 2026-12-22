@@ -98,6 +98,10 @@ translation=コミュニティプラグイン
 original=Configuration folder
 translation=設定フォルダ
 
+[file.connectors]
+original=Connectors
+translation=コネクタ
+
 [file.create-note]
 original=Create your first note
 translation=最初のノートを作成する
@@ -241,6 +245,10 @@ translation=OneNote
 [file.import/roam]
 original=Import from Roam Research
 translation=Roam Research
+
+[file.import/samsung-notes]
+original=Import from Samsung Notes
+translation=Samsung Notesからのインポート
 
 [file.import/templates]
 original=Importer templates
@@ -537,6 +545,10 @@ translation=設定
 [file.sidebar]
 original=Sidebar
 translation=サイドバー
+
+[file.skills]
+original=Skills
+translation=スキル
 
 [file.snippets]
 original=CSS snippets

@@ -30,9 +30,9 @@ Pääsisältömuuttuja on `{{content}}`, joka sisältää artikkelin sisällön,
 | `{{highlights}}`    | [[Korostustyökalu\|Korostukset]] tekstin ja aikaleimojen kanssa                |
 | `{{image}}`         | Sosiaalisen jakamisen kuvan URL                                                |
 | `{{language}}`      | Sivun kieli                                                                    |
-| `{{model}}`         | [[Tulkki|Tulkin]] mallin nimi                                                  |
-| `{{modelId}}`       | [[Tulkki|Tulkin]] mallin tunnus                                                |
-| `{{modelProvider}}` | [[Tulkki|Tulkin]] mallin tarjoaja                                              |
+| `{{model}}`         | [[Tulkki\|Tulkin]] mallin nimi                                                  |
+| `{{modelId}}`       | [[Tulkki\|Tulkin]] mallin tunnus                                                |
+| `{{modelProvider}}` | [[Tulkki\|Tulkin]] mallin tarjoaja                                              |
 | `{{published}}`     | Julkaisupäivä, voidaan muotoilla `date`-suodattimella                          |
 | `{{selection}}`     | Valinta Markdown-muodossa                                                      |
 | `{{selectionHtml}}` | Valinta HTML-muodossa                                                          |
@@ -105,7 +105,7 @@ Schema-muuttujilla voidaan poimia tietoja sivun [schema.org](https://schema.org/
 
 - `{{schema:@Tyyppi:avain}}` palauttaa avaimen arvon skeemasta.
 - `{{schema:@Tyyppi:vanhempi.lapsi}}` palauttaa sisäkkäisen ominaisuuden arvon.
-- `{{schema:@Tyyppi:taulukkoAvain}}` palauttaa taulukon ensimmäisen alkion.
+- `{{schema:@Tyyppi:taulukkoAvain}}` palauttaa koko taulukon. Käytä `{{schema:@Tyyppi:taulukkoAvain[0]}}` palauttaaksesi sen ensimmäisen alkion.
 - `{{schema:@Tyyppi:taulukkoAvain[indeksi].ominaisuus}}` palauttaa taulukon tietyssä indeksissä olevan alkion.
 - `{{schema:@Tyyppi:taulukkoAvain[*].ominaisuus}}` palauttaa tietyn ominaisuuden kaikista taulukon alkioista.
 

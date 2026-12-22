@@ -44,7 +44,7 @@ Podglądy mogą być wyświetlane z różnymi układami, w tym jako ![[lucide-ta
 
 | Układ                           | Opis                                                                                                                       | Wersja&nbsp;aplikacji |
 | ------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | --------------------- |
-| [[Podgląd Tabela\|Tabela]]     | Wyświetla pliki jako wiersze w tabeli. Kolumny są wypełniane z [[Atrybuty|atrybutów]] w notatkach.                         | 1.9                   |
+| [[Podgląd Tabela\|Tabela]]     | Wyświetla pliki jako wiersze w tabeli. Kolumny są wypełniane z [[Atrybuty\|atrybutów]] w notatkach.                         | 1.9                   |
 | [[Podgląd Karty\|Karty]]       | Wyświetla pliki jako siatkę kart. Pozwala tworzyć podglądy typu galeria z obrazami.                                       | 1.9                   |
 | [[Podgląd Lista\|Lista]]       | Wyświetla pliki jako [[Podstawowa składnia formatowania#Listy\|listę]] z wypunktowanymi lub numerowanymi znacznikami.       | 1.10                  |
 | [[Podgląd Kanban\|Kanban]]     | Wyświetla pliki jako karty zorganizowane w kolumny na podstawie zgrupowanego atrybutu.                                     | 1.14                  |

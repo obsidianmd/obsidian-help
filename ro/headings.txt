@@ -86,6 +86,14 @@ translation=Valorile sursei pentru proprietăți
 original=Example template
 translation=Exemplu de șablon
 
+[heading.import/Export your notes from Samsung Notes]
+original=Export your notes from Samsung Notes
+translation=Exportă notițele din Samsung Notes
+
+[heading.import/Import your Samsung Notes data into Obsidian]
+original=Import your Samsung Notes data into Obsidian
+translation=Importă datele din Samsung Notes în Obsidian
+
 [heading.community-directory/Header]
 original=Header
 translation=Antet
@@ -213,3 +221,47 @@ translation=Încorporează un PDF
 [heading.pdf/Export a note to PDF]
 original=Export a note to PDF
 translation=Exportă o notiță ca PDF
+
+[heading.skills/Install]
+original=Install
+translation=Instalare
+
+[heading.skills/ChatGPT and Codex]
+original=ChatGPT and Codex
+translation=ChatGPT și Codex
+
+[heading.skills/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode și alți agenți
+
+[heading.skills/Included skills]
+original=Included skills
+translation=Abilități incluse
+
+[heading.skills/Requirements]
+original=Requirements
+translation=Cerințe
+
+[heading.skills/Privacy]
+original=Privacy
+translation=Confidențialitate
+
+[heading.connectors/Install]
+original=Install
+translation=Instalare
+
+[heading.connectors/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode și alți agenți
+
+[heading.connectors/Included skills]
+original=Included skills
+translation=Abilități incluse
+
+[heading.connectors/Requirements]
+original=Requirements
+translation=Cerințe
+
+[heading.connectors/Privacy]
+original=Privacy
+translation=Confidențialitate

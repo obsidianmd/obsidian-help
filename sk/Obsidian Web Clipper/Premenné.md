@@ -30,9 +30,9 @@ Hlavná obsahová premenná je `{{content}}`, ktorá obsahuje obsah článku, al
 | `{{highlights}}`    | [[Zvýrazňovač\|Zvýraznenia]] s textom a časovými značkami                     |
 | `{{image}}`         | URL obrázka na zdieľanie na sociálnych sieťach                                 |
 | `{{language}}`      | Jazyk stránky                                                                  |
-| `{{model}}`         | Názov modelu [[Tlmočník|Interpreta]]                                          |
-| `{{modelId}}`       | ID modelu [[Tlmočník|Interpreta]]                                             |
-| `{{modelProvider}}` | Poskytovateľ modelu [[Tlmočník|Interpreta]]                                   |
+| `{{model}}`         | Názov modelu [[Tlmočník\|Interpreta]]                                          |
+| `{{modelId}}`       | ID modelu [[Tlmočník\|Interpreta]]                                             |
+| `{{modelProvider}}` | Poskytovateľ modelu [[Tlmočník\|Interpreta]]                                   |
 | `{{published}}`     | Dátum publikovania, možno formátovať pomocou filtra `date`                     |
 | `{{selection}}`     | Výber vo formáte Markdown                                                      |
 | `{{selectionHtml}}` | Výber vo formáte HTML                                                          |
@@ -105,7 +105,7 @@ Premenné Schema umožňujú extrahovať údaje zo [schema.org](https://schema.o
 
 - `{{schema:@Type:key}}` vráti hodnotu kľúča zo schémy.
 - `{{schema:@Type:parent.child}}` vráti hodnotu vnorenej vlastnosti.
-- `{{schema:@Type:arrayKey}}` vráti prvú položku v poli.
+- `{{schema:@Type:arrayKey}}` vráti celé pole. Použite `{{schema:@Type:arrayKey[0]}}` na vrátenie jeho prvej položky.
 - `{{schema:@Type:arrayKey[index].property}}` vráti položku na zadanom indexe v poli.
 - `{{schema:@Type:arrayKey[*].property}}` vráti konkrétnu vlastnosť zo všetkých položiek v poli.
 

@@ -98,6 +98,10 @@ translation=Wtyczki społeczności
 original=Configuration folder
 translation=Folder konfiguracji
 
+[file.connectors]
+original=Connectors
+translation=Konektory
+
 [file.create-note]
 original=Create your first note
 translation=Stwórz swoją pierwszą notatkę
@@ -241,6 +245,10 @@ translation=Importuj z Microsoft OneNote
 [file.import/roam]
 original=Import from Roam Research
 translation=Importuj z Roam Research
+
+[file.import/samsung-notes]
+original=Import from Samsung Notes
+translation=Import z Samsung Notes
 
 [file.import/templates]
 original=Importer templates
@@ -538,6 +546,10 @@ translation=Ustawienia
 original=Sidebar
 translation=Panel boczny
 
+[file.skills]
+original=Skills
+translation=Umiejętności
+
 [file.snippets]
 original=CSS snippets
 translation=Snippety CSS
@@ -720,7 +732,7 @@ translation=Przestrzeń robocza
 
 [folder.Attachments]
 original=Attachments
-translation=Załączniki
+translation=Attachments
 
 [folder.audio]
 original=audio

@@ -2,9 +2,9 @@
 permalink: android
 ---
 Android için Obsidian mobil uygulaması, Android cihazınıza güçlü not alma yetenekleri sunar. [Google Play](https://play.google.com/store/apps/details?id=md.obsidian) üzerinden veya [APK dosyası](https://obsidian.md/download) olarak indirebilirsiniz.
-Android 5.1 ve üzeri sürümleri destekler.
+Android 6.0 ve üzeri sürümleri destekler.
 
-Bu sayfa, widget'lar, Hızlı Ayarlar entegrasyonu ve kısayollar dahil olmak üzere Android'e özgü özellikleri kapsar.
+Bu sayfa, widget'lar, Hızlı Ayarlar kutucukları ve kısayollar dahil olmak üzere Android'e özgü özellikleri kapsar.
 
 ## Senkronizasyon
 
@@ -39,61 +39,99 @@ Bu seçenekle [[Obsidian Sync'e giriş|Obsidian Sync]] ve [[Topluluk Eklentileri
 
 Android için Obsidian, ana ekranınızdan kasalarınıza ve notlarınıza hızlı erişim sağlamak için çeşitli widget seçenekleri sunar. Mevcut widget'lar şunlardır:
 
-- **Not Aç** — Belirli bir notu açar
-- **Yeni Not** — Yeni bir not oluşturur
-- **Ara** — Bir arama sorgusu başlatır
-- **Günlük Not** — Günlük notunuzu açar
-- **Obsidian'ı Aç** — Uygulamayı başlatır
+- **Notu görüntüle** — Ana ekranınızda bir notu ve içeriğini gösterir. Widget yaygın Markdown biçimlendirmesini işler, ön tanımlı meta verileri gizler ve 500 satırla sınırlar. Seçilen notu açmak için widget'a dokunun.
+- **Yeni not** — Bir kasada yeni bir not oluşturur.
+- **Günlük not** — Bugünün günlük notunu açar.
+- **Ara** — Bir kasada aramayı açar.
+- **Obsidian'ı Aç** — Obsidian uygulamasını başlatır.
+
+### Widget ekleme
+
+1. Ana ekranınızda boş bir alana dokunup basılı tutun.
+2. **Widget'lar** seçeneğini seçin.
+3. Obsidian'ı bulun, ardından eklemek istediğiniz widget'ı seçin.
 
 > [!note] Not
-> Bu widget'lar statiktir ve seçilen not veya kasanın önizlemelerini göstermez.
+> Obsidian widget'ları yeniden boyutlandırılabilir ve varsayılan olarak 2x1 boyutundadır. Bir widget'ı yeniden boyutlandırmak için dokunup basılı tutun, ardından yeniden boyutlandırma tutamaçlarını sürükleyin.
 
-Ana ekranınıza widget eklemek için:
-1. Ana ekranınızda herhangi bir yere dokunup basılı tutun
-2. "Widget'lar" seçeneğini seçin
-3. Obsidian'ı bulun, ardından kullanmak istediğiniz bir widget'ı seçin.
+Farklı notları açmak veya farklı aramalar yapmak için aynı türde birden fazla widget ekleyebilirsiniz.
+
+### Widget'ları özelleştirme
+
+Bir widget'ı yapılandırmak için ana ekranınızda widget'a dokunup basılı tutun, ardından **Düzenle** veya **Yapılandır** seçeneğini seçin.
 
 > [!note] Not
-> Obsidian widget'ları yeniden boyutlandırılabilir. Bir widget'ı yeniden boyutlandırmak için dokunup basılı tutun, ardından yeniden boyutlandırma tutamaçlarını sürükleyin.
+> Bir kasa seçerken listeden birini seçin veya widget'ı kullanırken hangi kasa açıksa onu kullanmak için **Şu anda açık olan kasa** seçeneğini seçin.
+>
+> **Şu anda açık olan kasa** seçeneği Yeni not, Günlük not ve Ara widget'ları için kullanılabilir.
+>
+> ![[android-currently-open-vault-selection.png|400]]
 
-Farklı dosyaları açmak veya farklı arama sorgularını tetiklemek için aynı türde birden fazla widget ekleyebilirsiniz.
+**Notu görüntüle** widget yapılandırma seçenekleri:
 
-Bir widget'ı yapılandırmak için ana ekranınızda widget'a uzun basın, ardından "Düzenle" veya "Yapılandır" seçeneğini bulun. Bu, o widget'ın dokunma eylemi için gereken belirli parametreleri (Dosya veya Yol, Arama Sorgusu ve Kasa Adı gibi) belirlemenizi sağlayacaktır.
+![[android-view-note-configuration.png|400]]
 
-Android Widget'ları hakkında daha fazla bilgi için bu [Google Destek makalesine](https://support.google.com/android/answer/9450271?hl=en) bakın.
+**Yeni not** widget yapılandırma seçenekleri:
+
+![[android-new-note-configuration.png|400]]
+
+**Günlük not** widget yapılandırma seçenekleri:
+
+![[android-daily-note-configuration.png|400]]
+
+**Ara** widget yapılandırma seçenekleri:
+
+![[android-search-configuration.png|400]]
+
+> [!note] Daha eski bir sürümden yükseltme
+> Daha eski bir sürümde oluşturulan widget'lar **Güncellemek için Obsidian'ı bir kez açmak üzere dokunun** mesajı gösterebilir. Güncellemeyi tamamlamak için Obsidian'ı açın.
 
 ## Hızlı Ayarlar kutucukları
 
 Android 7.0 veya üzeri gerektirir.
 
-Bildirim gölgesinden uygulamaya hızlı erişim için bir Obsidian Hızlı Ayarlar kutucuğu ekleyin. Ana Ekranınızda ve Kilit Ekranınızda çalışır.
+Bildirim gölgesinden uygulamaya hızlı erişim için bir Obsidian Hızlı Ayarlar kutucuğu ekleyin.
+
+- **Not aç** — Belirli bir notu açar.
+- **Yeni not** — Yeni bir not oluşturur.
+- **Günlük not** — Bugünün günlük notunu açar.
+- **Ara** — Aramayı açar.
+- **Obsidian'ı Aç** — Obsidian uygulamasını başlatır.
 
 > [!note] Not
-> Uygulama widget'larından farklı olarak, aynı türde yalnızca bir Hızlı Ayarlar kutucuğu ekleyebilirsiniz.
+> Her türden yalnızca bir Hızlı Ayarlar kutucuğu ekleyebilirsiniz.
 
-Bildirim gölgenize bir hızlı ayarlar kutucuğu eklemek için:
+Kutucuklar, eşleşen widget'larla aynı seçenekleri kullanır. **Not aç** kutucuğu **Kasa**, **Not** ve **Şurada aç** seçeneklerini içerir, ancak Notu görüntüle görüntüleme seçeneklerini içermez.
 
-1. Bildirim gölgenize erişin, genellikle durum çubuğunuzdan aşağı kaydırarak. Not: daha fazla seçenek görmek için bir kez daha kaydırmanız gerekebilir.
-2. Hızlı Ayarlar kutucuklarında "Düzenle" seçeneğini seçin - bu genellikle Wi-Fi, Bluetooth ve Yön Kilidi gibi geçiş düğmelerinin bulunduğu bölümün aynısıdır.
-3. Bir Obsidian Hızlı Ayarlar kutucuğu bulup seçin, ardından istediğiniz şekilde yeniden düzenleyin.
-4. Bir Hızlı Ayarlar kutucuğunu yapılandırmak için yapılandırma ekranını açmak üzere dokunup basılı tutun.
+### Kutucuk ekleme
 
-Android Hızlı Ayarlar hakkında daha fazla bilgi için bu [Google Destek makalesine](https://support.google.com/android/answer/9083864?hl=en) bakın.
+1. Bildirim gölgenizi açın, genellikle durum çubuğunuzdan aşağı kaydırarak. Daha fazla seçenek görmek için tekrar kaydırmanız gerekebilir.
+2. Hızlı Ayarlar kutucuklarında **Düzenle** seçeneğini seçin.
+3. Bir Obsidian kutucuğu bulun, ardından istediğiniz yere sürükleyin.
+4. Bir kutucuğu yapılandırmak için dokunup basılı tutun.
 
-## Kısayollar
+Yeni not, Günlük not ve Ara kutucukları, ekler eklemez çalışır. Birine dokunmak yapılandırmasını açmak yerine eylemini çalıştırır ve siz belirli bir kasa seçmediyseniz şu anda açık olan kasayı kullanır. Bir kutucuğu kaldırmak ayarlarını temizler.
+
+![[android-tiles.png|400]]
+
+## Uygulama kısayolları
 
 Android 7.1 veya üzeri gerektirir.
 
 Obsidian, çeşitli yollarla erişilebilen uygulama kısayolları sağlar:
 
-- Obsidian uygulama simgesine uzun basın
-- Kısayol simgesini ana ekranınıza sürükleyin
-- Başlatıcınızdaki arama çubuğu aracılığıyla erişin (çoğu cihaz üreticisinde mevcuttur)
+- Obsidian uygulama simgesine dokunup basılı tutun.
+- Bir kısayolu ana ekranınıza sürükleyin.
+- Başlatıcınızda Obsidian'ı arayın.
 
 Mevcut kısayollar:
 
-- **Not aç** — Kasanızdaki belirli bir notu açar
-- **Günlük not** — Doğrudan bugünün günlük notuna atlar
+- **Yeni not** — Kasanızda yeni bir not oluşturur.
+- **Kasaları yönet** — Kasalar arasında geçiş yapmak için kasa seçiciyi açar.
+- **Bugün** — Bugünün günlük notunu açar. (Günlük Notlar çekirdek eklentisi gerektirir)
+- **Yeni benzersiz not** — Yeni bir benzersiz not oluşturur. (Benzersiz Not Oluşturucu çekirdek eklentisi gerektirir)
+
+![[android-app-shortcuts.png|400]]
 
 > [!note] Not
 > Obsidian 1.11'deki kısayollar yapılandırılabilir değildir ve sonraki sürümlerde notlarınıza özel daha dinamik seçenekler sunmak üzere yeniden tasarlanacaktır.

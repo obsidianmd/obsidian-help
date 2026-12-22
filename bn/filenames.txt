@@ -98,6 +98,10 @@ translation=কমিউনিটি প্লাগইন
 original=Configuration folder
 translation=কনফিগারেশন ফোল্ডার
 
+[file.connectors]
+original=Connectors
+translation=সংযোগকারী
+
 [file.create-note]
 original=Create your first note
 translation=আপনার প্রথম নোট তৈরি করুন
@@ -241,6 +245,10 @@ translation=Microsoft OneNote থেকে ইম্পোর্ট করুন
 [file.import/roam]
 original=Import from Roam Research
 translation=Roam Research থেকে ইম্পোর্ট করুন
+
+[file.import/samsung-notes]
+original=Import from Samsung Notes
+translation=Samsung Notes থেকে ইমপোর্ট
 
 [file.import/templates]
 original=Importer templates
@@ -537,6 +545,10 @@ translation=সেটিংস
 [file.sidebar]
 original=Sidebar
 translation=সাইডবার
+
+[file.skills]
+original=Skills
+translation=দক্ষতা
 
 [file.snippets]
 original=CSS snippets

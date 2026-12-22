@@ -2,9 +2,9 @@
 permalink: android
 ---
 Obsidian-mobilappen for Android gir kraftige notatfunksjoner til Android-enheten din. Du kan laste den ned fra [Google Play](https://play.google.com/store/apps/details?id=md.obsidian) eller som en [APK-fil](https://obsidian.md/download).
-Den støtter Android versjon 5.1 og nyere.
+Den støtter Android versjon 6.0 og nyere.
 
-Denne siden dekker Android-spesifikke funksjoner, inkludert widgeter, hurtiginnstillinger og snarveier.
+Denne siden dekker Android-spesifikke funksjoner, inkludert widgeter, hurtiginnstillingsfliser og snarveier.
 
 ## Sync
 
@@ -39,61 +39,99 @@ Med dette alternativet kan du bruke [[Introduksjon til Obsidian Sync|Obsidian Sy
 
 Obsidian for Android tilbyr flere widget-alternativer for rask tilgang til hvelvene og notatene dine fra startskjermen. Tilgjengelige widgeter inkluderer:
 
-- **Åpne notat** — Åpne et bestemt notat
-- **Nytt notat** — Opprett et nytt notat
-- **Søk** — Start en søkespørring
-- **Daglig notat** — Åpne det daglige notatet ditt
-- **Åpne Obsidian** — Start appen
+- **Vis notat** — Vis et notat og innholdet på startskjermen. Widgeten gjengir vanlig Markdown-formatering, skjuler startmetadata og begrenses til 500 linjer. Trykk på widgeten for å åpne det valgte notatet.
+- **Nytt notat** — Opprett et nytt notat i et hvelv.
+- **Daglig notat** — Åpne dagens daglige notat.
+- **Søk** — Åpne søk i et hvelv.
+- **Åpne Obsidian** — Start Obsidian-appen.
+
+### Legge til en widget
+
+1. Trykk og hold på et tomt område på startskjermen.
+2. Velg **Widgeter**.
+3. Finn Obsidian, og velg deretter widgeten du vil legge til.
 
 > [!note] Merk
-> Disse widgetene er statiske og viser ingen forhåndsvisninger av det valgte notatet eller hvelvet.
+> Obsidian-widgeter kan endres i størrelse og har en standardstørrelse på 2x1. For å endre størrelsen på en widget, trykk og hold den, og dra deretter i håndtakene for størrelseendring.
 
-For å legge til widgeter på startskjermen:
-1. Trykk og hold hvor som helst på startskjermen
-2. Velg «Widgeter»
-3. Finn Obsidian, og velg deretter en widget du vil bruke.
+Du kan legge til flere widgeter av samme type for å åpne forskjellige notater eller kjøre forskjellige søk.
+
+### Tilpasse widgeter
+
+For å konfigurere en widget, trykk og hold den på startskjermen, og velg deretter **Rediger** eller **Konfigurer**.
 
 > [!note] Merk
-> Obsidian-widgeter kan endres i størrelse. For å endre størrelsen på en widget, trykk og hold den, og dra deretter i håndtakene for størrelseendring.
+> Når du velger et hvelv, velg ett fra listen, eller velg **Gjeldende åpent hvelv** for å bruke det hvelvet som er åpent når du bruker widgeten.
+>
+> **Gjeldende åpent hvelv** er tilgjengelig for widgetene Nytt notat, Daglig notat og Søk.
+>
+> ![[android-currently-open-vault-selection.png|400]]
 
-Du kan legge til flere widgeter av samme type for å åpne forskjellige filer eller utløse forskjellige søkespørringer.
+Konfigurasjonsalternativer for **Vis notat**-widgeten:
 
-For å konfigurere en widget, trykk lenge på den på startskjermen, og finn deretter et «Rediger»- eller «Konfigurer»-alternativ. Dette lar deg spesifisere de spesifikke parameterne som kreves for at widgetens trykk-handling skal fungere, som fil eller bane, søkespørring og hvelvnavn.
+![[android-view-note-configuration.png|400]]
 
-Se denne [Google Support-artikkelen](https://support.google.com/android/answer/9450271?hl=en) for mer informasjon om Android-widgeter.
+Konfigurasjonsalternativer for **Nytt notat**-widgeten:
 
-## Hurtiginnstillinger
+![[android-new-note-configuration.png|400]]
+
+Konfigurasjonsalternativer for **Daglig notat**-widgeten:
+
+![[android-daily-note-configuration.png|400]]
+
+Konfigurasjonsalternativer for **Søk**-widgeten:
+
+![[android-search-configuration.png|400]]
+
+> [!note] Oppgradering fra en tidligere versjon
+> Widgeter opprettet i en tidligere versjon kan vise **Trykk for å åpne Obsidian én gang for å oppdatere**. Åpne Obsidian for å fullføre oppdateringen av dem.
+
+## Hurtiginnstillingsfliser
 
 Krever Android 7.0 eller nyere.
 
-Legg til en Obsidian-hurtiginnstillingsflis for rask tilgang til appen fra varslingspanelet. Fungerer på startskjermen og låseskjermen.
+Legg til en Obsidian-hurtiginnstillingsflis for rask tilgang til appen fra varslingspanelet.
+
+- **Åpne notat** — Åpne et bestemt notat.
+- **Nytt notat** — Opprett et nytt notat.
+- **Daglig notat** — Åpne dagens daglige notat.
+- **Søk** — Åpne søk.
+- **Åpne Obsidian** — Start Obsidian-appen.
 
 > [!note] Merk
-> I motsetning til app-widgeter kan du bare legge til én hurtiginnstillingsflis av samme type.
+> Du kan bare legge til én hurtiginnstillingsflis av hver type.
 
-For å legge til en hurtiginnstillingsflis i varslingspanelet:
+Flisene bruker de samme alternativene som de tilsvarende widgetene. **Åpne notat**-flisen inkluderer **Hvelv**, **Notat** og **Åpne i**, men ikke visningsalternativene for Vis notat.
 
-1. Åpne varslingspanelet, vanligvis ved å sveipe ned fra statuslinjen. Merk: du må kanskje sveipe en gang til for å se flere alternativer.
-2. I hurtiginnstillingsflisene velger du «Rediger» – dette er vanligvis den samme seksjonen der vekslere som Wi-Fi, Bluetooth og rotasjonslås befinner seg.
-3. Finn og velg en Obsidian-hurtiginnstillingsflis, og ordne den etter ønske.
-4. For å konfigurere en hurtiginnstillingsflis, trykk og hold den for å åpne konfigurasjonsskjermen.
+### Legge til en flis
 
-Se denne [Google Support-artikkelen](https://support.google.com/android/answer/9083864?hl=en) for mer informasjon om Android hurtiginnstillinger.
+1. Åpne varslingspanelet, vanligvis ved å sveipe ned fra statuslinjen. Du må kanskje sveipe en gang til for å se flere alternativer.
+2. Velg **Rediger** i hurtiginnstillingsflisene.
+3. Finn en Obsidian-flis, og dra den dit du vil ha den.
+4. For å konfigurere en flis, trykk og hold den.
 
-## Snarveier
+Flisene Nytt notat, Daglig notat og Søk fungerer så snart du legger dem til. Å trykke på en kjører handlingen i stedet for å åpne konfigurasjonen, og bruker det gjeldende åpne hvelvet med mindre du har valgt et bestemt hvelv. Å fjerne en flis sletter innstillingene for den.
+
+![[android-tiles.png|400]]
+
+## App-snarveier
 
 Krever Android 7.1 eller nyere.
 
-Obsidian tilbyr app-snarveier som kan nås på flere måter:
+Obsidian tilbyr app-snarveier som du kan nå på flere måter:
 
-- Trykk lenge på Obsidian-app-ikonet
-- Dra snarvei-ikonet til startskjermen
-- Tilgang via søkefeltet i startprogrammet (tilgjengelig hos de fleste enhetsprodusenter)
+- Trykk og hold på Obsidian-app-ikonet.
+- Dra en snarvei til startskjermen.
+- Søk etter Obsidian i startprogrammet.
 
 Tilgjengelige snarveier:
 
-- **Åpne notat** — Åpne et bestemt notat i hvelvet ditt
-- **Daglig notat** — Gå direkte til dagens daglige notat
+- **Nytt notat** — Opprett et nytt notat i hvelvet ditt.
+- **Administrer hvelv** — Åpne hvelvvelgeren for å bytte hvelv.
+- **I dag** — Åpne dagens daglige notat. (Krever kjerneutvidelsen Daglige notater)
+- **Nytt unikt notat** — Opprett et nytt unikt notat. (Krever kjerneutvidelsen Unik notatoppretter)
+
+![[android-app-shortcuts.png|400]]
 
 > [!note] Merk
 > Snarveier i Obsidian 1.11 er ikke konfigurerbare og vil bli overhalt i senere versjoner for å tilby mer dynamiske alternativer tilpasset dine spesifikke notater.

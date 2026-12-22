@@ -98,6 +98,10 @@ translation=إضافات المجتمع
 original=Configuration folder
 translation=مجلد الإعدادات
 
+[file.connectors]
+original=Connectors
+translation=موصّلات
+
 [file.create-note]
 original=Create your first note
 translation=أنشئ ملاحظتك الأولى
@@ -241,6 +245,10 @@ translation=استيراد من Microsoft OneNote
 [file.import/roam]
 original=Import from Roam Research
 translation=استيراد من Roam Research
+
+[file.import/samsung-notes]
+original=Import from Samsung Notes
+translation=الاستيراد من Samsung Notes
 
 [file.import/templates]
 original=Importer templates
@@ -537,6 +545,10 @@ translation=الإعدادات
 [file.sidebar]
 original=Sidebar
 translation=الشريط الجانبي
+
+[file.skills]
+original=Skills
+translation=المهارات
 
 [file.snippets]
 original=CSS snippets

@@ -78,8 +78,8 @@ ob sync-setup --vault <id-or-name> [--path <local-path>] [--password <password>]
 | `--vault` | ID nebo název vzdáleného trezoru (povinné) |
 | `--path` | Lokální adresář (výchozí: aktuální adresář) |
 | `--password` | Heslo pro E2E šifrování (bude vyžádáno, pokud není zadáno) |
-| `--device-name` | Název zařízení zobrazený v [[Historie verzí|historii verzí synchronizace]] |
-| `--config-dir` | Název [[Konfigurační složka|konfiguračního adresáře]] (výchozí: `.obsidian`) |
+| `--device-name` | Název zařízení zobrazený v [[Historie verzí\|historii verzí synchronizace]] |
+| `--config-dir` | Název [[Konfigurační složka\|konfiguračního adresáře]] (výchozí: `.obsidian`) |
 
 ### `ob sync`
 

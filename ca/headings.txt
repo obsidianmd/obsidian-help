@@ -994,6 +994,14 @@ translation=Valors de la font per a propietats
 original=Example template
 translation=Plantilla d'exemple
 
+[heading.import/Export your notes from Samsung Notes]
+original=Export your notes from Samsung Notes
+translation=Exporta les teves notes de Samsung Notes
+
+[heading.import/Import your Samsung Notes data into Obsidian]
+original=Import your Samsung Notes data into Obsidian
+translation=Importa les teves dades de Samsung Notes a Obsidian
+
 [heading.community-directory/Header]
 original=Header
 translation=Capçalera
@@ -1093,3 +1101,47 @@ translation=Incrustar un PDF
 [heading.pdf/Export a note to PDF]
 original=Export a note to PDF
 translation=Exportar una nota a PDF
+
+[heading.skills/Install]
+original=Install
+translation=Instal·lació
+
+[heading.skills/ChatGPT and Codex]
+original=ChatGPT and Codex
+translation=ChatGPT i Codex
+
+[heading.skills/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode i altres agents
+
+[heading.skills/Included skills]
+original=Included skills
+translation=Habilitats incloses
+
+[heading.skills/Requirements]
+original=Requirements
+translation=Requisits
+
+[heading.skills/Privacy]
+original=Privacy
+translation=Privacitat
+
+[heading.connectors/Install]
+original=Install
+translation=Instal·lar
+
+[heading.connectors/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode i altres agents
+
+[heading.connectors/Included skills]
+original=Included skills
+translation=Habilitats incloses
+
+[heading.connectors/Requirements]
+original=Requirements
+translation=Requisits
+
+[heading.connectors/Privacy]
+original=Privacy
+translation=Privacitat

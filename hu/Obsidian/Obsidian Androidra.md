@@ -2,9 +2,9 @@
 permalink: android
 ---
 Az Android Obsidian mobilalkalmazás hatékony jegyzetelési képességeket kínál Android eszközödön. Letöltheted a [Google Play](https://play.google.com/store/apps/details?id=md.obsidian) áruházból vagy [APK fájlként](https://obsidian.md/download).
-Android 5.1 és újabb verziókat támogat.
+Android 6.0 és újabb verziókat támogat.
 
-Ez az oldal az Android-specifikus funkciókat ismerteti, beleértve a widgeteket, a Gyorsbeállítások integrációt és a parancsikonokat.
+Ez az oldal az Android-specifikus funkciókat ismerteti, beleértve a widgeteket, a Gyorsbeállítások csempéket és a parancsikonokat.
 
 ## Szinkronizálás
 
@@ -39,61 +39,99 @@ Ezzel a lehetőséggel használhatod az [[Bevezetés az Obsidian Sync használat
 
 Az Android Obsidian számos widget-lehetőséget kínál a széfek és jegyzetek gyors eléréséhez a kezdőképernyőről. Az elérhető widgetek:
 
-- **Jegyzet megnyitása** — Egy adott jegyzet megnyitása
-- **Új jegyzet** — Új jegyzet létrehozása
-- **Keresés** — Keresési lekérdezés indítása
-- **Napi jegyzet** — A napi jegyzet megnyitása
-- **Obsidian megnyitása** — Az alkalmazás indítása
+- **Jegyzet megtekintése** — Egy jegyzet és tartalma megjelenítése a kezdőképernyőn. A widget megjeleníti a gyakori Markdown formázást, elrejti a metaadatokat, és maximum 500 sort mutat. Érintsd meg a widgetet a kiválasztott jegyzet megnyitásához.
+- **Új jegyzet** — Új jegyzet létrehozása egy széfben.
+- **Napi jegyzet** — A mai napi jegyzet megnyitása.
+- **Keresés** — Keresés megnyitása egy széfben.
+- **Obsidian megnyitása** — Az Obsidian alkalmazás indítása.
+
+### Widget hozzáadása
+
+1. Érintsd meg hosszan a kezdőképernyő egy üres területét.
+2. Válaszd a **Widgetek** lehetőséget.
+3. Keresd meg az Obsidiant, majd válaszd ki a hozzáadni kívánt widgetet.
 
 > [!note] Megjegyzés
-> Ezek a widgetek statikusak, és nem mutatnak előnézetet a kiválasztott jegyzetről vagy széfről.
+> Az Obsidian widgetek átméretezhetők, alapértelmezett méretük 2x1. Widget átméretezéséhez érintsd meg hosszan, majd húzd az átméretező fogantyúkat.
 
-Widgetek hozzáadása a kezdőképernyőhöz:
-1. Érintsd meg hosszan a kezdőképernyő bármely pontját
-2. Válaszd a „Widgetek" lehetőséget
-3. Keresd meg az Obsidiant, majd válaszd ki a használni kívánt widgetet.
+Több azonos típusú widgetet is hozzáadhatsz különböző jegyzetek megnyitásához vagy különböző keresések futtatásához.
+
+### Widgetek testreszabása
+
+Egy widget konfigurálásához érintsd meg hosszan a kezdőképernyőn, majd válaszd a **Szerkesztés** vagy **Konfigurálás** lehetőséget.
 
 > [!note] Megjegyzés
-> Az Obsidian widgetek átméretezhetők. Widget átméretezéséhez érintsd meg hosszan, majd húzd az átméretező fogantyúkat.
+> Széf kiválasztásakor válassz egyet a listából, vagy válaszd a **Jelenleg megnyitott széf** lehetőséget, hogy azt a széfet használja, amelyik épp nyitva van a widget használatakor.
+>
+> A **Jelenleg megnyitott széf** lehetőség az Új jegyzet, Napi jegyzet és Keresés widgetekhez érhető el.
+>
+> ![[android-currently-open-vault-selection.png|400]]
 
-Több azonos típusú widgetet is hozzáadhatsz különböző fájlok megnyitásához vagy különböző keresési lekérdezések indításához.
+**Jegyzet megtekintése** widget konfigurációs lehetőségei:
 
-Egy widget konfigurálásához érintsd meg hosszan a kezdőképernyőn, majd keresd a „Szerkesztés" vagy „Konfigurálás" lehetőséget. Itt megadhatod az adott widget érintéskori műveletéhez szükséges paramétereket, például a fájlt vagy útvonalat, a keresési lekérdezést és a széf nevét.
+![[android-view-note-configuration.png|400]]
 
-További információkért az Android widgetekről lásd ezt a [Google támogatási cikket](https://support.google.com/android/answer/9450271?hl=en).
+**Új jegyzet** widget konfigurációs lehetőségei:
+
+![[android-new-note-configuration.png|400]]
+
+**Napi jegyzet** widget konfigurációs lehetőségei:
+
+![[android-daily-note-configuration.png|400]]
+
+**Keresés** widget konfigurációs lehetőségei:
+
+![[android-search-configuration.png|400]]
+
+> [!note] Frissítés korábbi verzióról
+> A korábbi verzióban létrehozott widgetek a **Koppints az Obsidian megnyitásához a frissítéshez** üzenetet jeleníthetik meg. Nyisd meg az Obsidiant a frissítés befejezéséhez.
 
 ## Gyorsbeállítások csempék
 
 Android 7.0 vagy újabb szükséges.
 
-Adj hozzá Obsidian Gyorsbeállítások csempét az alkalmazás gyors eléréséhez az értesítési sávból. A kezdőképernyőn és a zárolási képernyőn is működik.
+Adj hozzá Obsidian Gyorsbeállítások csempét az alkalmazás gyors eléréséhez az értesítési sávból.
+
+- **Jegyzet megnyitása** — Egy adott jegyzet megnyitása.
+- **Új jegyzet** — Új jegyzet létrehozása.
+- **Napi jegyzet** — A mai napi jegyzet megnyitása.
+- **Keresés** — Keresés megnyitása.
+- **Obsidian megnyitása** — Az Obsidian alkalmazás indítása.
 
 > [!note] Megjegyzés
-> Az alkalmazás widgetekkel ellentétben azonos típusú Gyorsbeállítások csempéből csak egyet adhatsz hozzá.
+> Azonos típusú Gyorsbeállítások csempéből csak egyet adhatsz hozzá.
 
-Gyorsbeállítások csempe hozzáadása az értesítési sávhoz:
+A csempék ugyanazokat a beállításokat használják, mint a megfelelő widgetek. A **Jegyzet megnyitása** csempe tartalmazza a **Széf**, **Jegyzet** és **Megnyitás itt** beállításokat, de nem tartalmazza a Jegyzet megtekintése megjelenítési lehetőségeit.
 
-1. Nyisd meg az értesítési sávot, általában az állapotsorról lefelé húzással. Megjegyzés: előfordulhat, hogy még egyszer le kell húznod a további lehetőségek megtekintéséhez.
-2. A Gyorsbeállítások csempéknél válaszd a „Szerkesztés" lehetőséget – ez általában ugyanabban a szekcióban található, ahol a Wi-Fi, Bluetooth és Tájolászár kapcsolók vannak.
-3. Keresd meg és válaszd ki az Obsidian Gyorsbeállítások csempét, majd rendezd el tetszés szerint.
-4. Egy Gyorsbeállítások csempe konfigurálásához érintsd meg hosszan a konfigurációs képernyő megjelenítéséhez.
+### Csempe hozzáadása
 
-További információkért az Android Gyorsbeállításokról lásd ezt a [Google támogatási cikket](https://support.google.com/android/answer/9083864?hl=en).
+1. Nyisd meg az értesítési sávot, általában az állapotsorról lefelé húzással. Előfordulhat, hogy még egyszer le kell húznod a további lehetőségek megtekintéséhez.
+2. Válaszd a **Szerkesztés** lehetőséget a Gyorsbeállítások csempéknél.
+3. Keresd meg az Obsidian csempét, majd húzd a kívánt helyre.
+4. Egy csempe konfigurálásához érintsd meg hosszan.
 
-## Parancsikonok
+Az Új jegyzet, Napi jegyzet és Keresés csempék a hozzáadásuk után azonnal működnek. Az érintésükkor a műveletüket hajtják végre a konfigurációs képernyő megnyitása helyett, a jelenleg megnyitott széfet használva, hacsak nem választottál konkrét széfet. Egy csempe eltávolítása törli annak beállításait.
+
+![[android-tiles.png|400]]
+
+## Alkalmazás-parancsikonok
 
 Android 7.1 vagy újabb szükséges.
 
 Az Obsidian alkalmazás-parancsikonokat biztosít, amelyek többféleképpen elérhetők:
 
-- Az Obsidian alkalmazásikon hosszú megérintésével
-- A parancsikon ikonjának a kezdőképernyőre húzásával
-- A keresősávon keresztül az indítóban (a legtöbb eszközgyártónál elérhető)
+- Az Obsidian alkalmazásikon hosszú megérintésével.
+- Egy parancsikon kezdőképernyőre húzásával.
+- Az Obsidian keresésével az indítóban.
 
 Elérhető parancsikonok:
 
-- **Jegyzet megnyitása** — Egy adott jegyzet megnyitása a széfben
-- **Napi jegyzet** — Ugrás közvetlenül a mai napi jegyzetre
+- **Új jegyzet** — Új jegyzet létrehozása a széfben.
+- **Széfek kezelése** — A széfválasztó megnyitása a széfek közötti váltáshoz.
+- **Ma** — A mai napi jegyzet megnyitása. (A Napi jegyzetek alap bővítmény szükséges)
+- **Új egyedi jegyzet** — Új egyedi jegyzet létrehozása. (Az Egyedi jegyzet készítő alap bővítmény szükséges)
+
+![[android-app-shortcuts.png|400]]
 
 > [!note] Megjegyzés
 > Az Obsidian 1.11 parancsikonjai nem konfigurálhatók, és a későbbi verziókban átdolgozásra kerülnek, hogy dinamikusabb, a jegyzeteidre szabott lehetőségeket kínáljanak.

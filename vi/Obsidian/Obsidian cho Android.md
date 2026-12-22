@@ -2,9 +2,9 @@
 permalink: android
 ---
 Ứng dụng di động Obsidian cho Android mang khả năng ghi chú mạnh mẽ đến thiết bị Android của bạn. Bạn có thể tải xuống từ [Google Play](https://play.google.com/store/apps/details?id=md.obsidian) hoặc dưới dạng [tệp APK](https://obsidian.md/download).
-Ứng dụng hỗ trợ Android phiên bản 5.1 trở lên.
+Ứng dụng hỗ trợ Android phiên bản 6.0 trở lên.
 
-Trang này đề cập đến các tính năng dành riêng cho Android bao gồm widget, tích hợp Cài đặt nhanh và lối tắt.
+Trang này đề cập đến các tính năng dành riêng cho Android bao gồm widget, ô Cài đặt nhanh và lối tắt.
 
 ## Đồng bộ hóa
 
@@ -39,61 +39,99 @@ Với tùy chọn này, bạn có thể sử dụng [[Giới thiệu về Obsidi
 
 Obsidian cho Android cung cấp nhiều tùy chọn widget để truy cập nhanh kho và ghi chú của bạn từ màn hình chính. Các widget có sẵn bao gồm:
 
-- **Mở ghi chú** — Mở một ghi chú cụ thể
-- **Ghi chú mới** — Tạo ghi chú mới
-- **Tìm kiếm** — Khởi chạy truy vấn tìm kiếm
-- **Ghi chú hằng ngày** — Mở ghi chú hằng ngày của bạn
-- **Mở Obsidian** — Khởi chạy ứng dụng
+- **Xem ghi chú** — Hiển thị ghi chú và nội dung của nó trên màn hình chính. Widget hiển thị định dạng Markdown thông dụng, ẩn siêu dữ liệu đầu tệp và giới hạn ở 500 dòng. Nhấn vào widget để mở ghi chú đã chọn.
+- **Ghi chú mới** — Tạo ghi chú mới trong kho.
+- **Ghi chú hằng ngày** — Mở ghi chú hằng ngày hôm nay.
+- **Tìm kiếm** — Mở tìm kiếm trong kho.
+- **Mở Obsidian** — Khởi chạy ứng dụng Obsidian.
+
+### Thêm widget
+
+1. Chạm và giữ vùng trống trên màn hình chính.
+2. Chọn **Widget**.
+3. Tìm Obsidian, sau đó chọn widget bạn muốn thêm.
 
 > [!note] Ghi chú
-> Các widget này là tĩnh và không hiển thị bất kỳ bản xem trước nào của ghi chú hoặc kho đã chọn.
+> Widget của Obsidian có thể thay đổi kích thước và mặc định là 2x1. Để thay đổi kích thước widget, chạm và giữ nó, sau đó kéo các tay cầm thay đổi kích thước.
 
-Để thêm widget vào màn hình chính:
-1. Nhấn và giữ bất kỳ đâu trên màn hình chính
-2. Chọn "Widget"
-3. Tìm Obsidian, sau đó chọn widget mà bạn muốn sử dụng.
+Bạn có thể thêm nhiều widget cùng loại để mở các ghi chú khác nhau hoặc chạy các tìm kiếm khác nhau.
+
+### Tùy chỉnh widget
+
+Để cấu hình widget, chạm và giữ nó trên màn hình chính, sau đó chọn **Chỉnh sửa** hoặc **Cấu hình**.
 
 > [!note] Ghi chú
-> Widget của Obsidian có thể thay đổi kích thước. Để thay đổi kích thước widget, nhấn và giữ nó, sau đó kéo các tay cầm thay đổi kích thước.
+> Khi chọn kho, hãy chọn một kho từ danh sách, hoặc chọn **Kho đang mở hiện tại** để sử dụng bất kỳ kho nào đang mở khi bạn sử dụng widget.
+>
+> **Kho đang mở hiện tại** có sẵn cho các widget Ghi chú mới, Ghi chú hằng ngày và Tìm kiếm.
+>
+> ![[android-currently-open-vault-selection.png|400]]
 
-Bạn có thể thêm nhiều widget cùng loại để mở các tệp khác nhau hoặc kích hoạt các truy vấn tìm kiếm khác nhau.
+Tùy chọn cấu hình widget **Xem ghi chú**:
 
-Để cấu hình widget, nhấn giữ nó trên màn hình chính, sau đó tìm tùy chọn "Chỉnh sửa" hoặc "Cấu hình". Điều này sẽ cho phép bạn chỉ định các tham số cụ thể cần thiết để hành động nhấn của widget hoạt động, như Tệp hoặc Đường dẫn, Truy vấn tìm kiếm và Tên hòm lưu trữ.
+![[android-view-note-configuration.png|400]]
 
-Xem [bài viết Hỗ trợ Google](https://support.google.com/android/answer/9450271?hl=en) này để biết thêm thông tin về Widget Android.
+Tùy chọn cấu hình widget **Ghi chú mới**:
+
+![[android-new-note-configuration.png|400]]
+
+Tùy chọn cấu hình widget **Ghi chú hằng ngày**:
+
+![[android-daily-note-configuration.png|400]]
+
+Tùy chọn cấu hình widget **Tìm kiếm**:
+
+![[android-search-configuration.png|400]]
+
+> [!note] Nâng cấp từ phiên bản trước
+> Các widget được tạo trong phiên bản trước có thể hiển thị **Nhấn để mở Obsidian một lần để cập nhật**. Mở Obsidian để hoàn tất việc cập nhật chúng.
 
 ## Ô Cài đặt nhanh
 
 Yêu cầu Android 7.0 trở lên.
 
-Thêm ô Cài đặt nhanh Obsidian để truy cập nhanh ứng dụng từ thanh thông báo. Hoạt động trên Màn hình chính và Màn hình khóa.
+Thêm ô Cài đặt nhanh Obsidian để truy cập nhanh ứng dụng từ thanh thông báo.
+
+- **Mở ghi chú** — Mở một ghi chú cụ thể.
+- **Ghi chú mới** — Tạo ghi chú mới.
+- **Ghi chú hằng ngày** — Mở ghi chú hằng ngày hôm nay.
+- **Tìm kiếm** — Mở tìm kiếm.
+- **Mở Obsidian** — Khởi chạy ứng dụng Obsidian.
 
 > [!note] Ghi chú
-> Không giống như widget ứng dụng, bạn chỉ có thể thêm một ô Cài đặt nhanh cùng loại.
+> Bạn chỉ có thể thêm một ô Cài đặt nhanh cho mỗi loại.
 
-Để thêm ô cài đặt nhanh vào thanh thông báo:
+Các ô sử dụng cùng tùy chọn với widget tương ứng. Ô **Mở ghi chú** bao gồm **Kho**, **Ghi chú** và **Mở trong**, nhưng không có các tùy chọn hiển thị Xem ghi chú.
 
-1. Truy cập thanh thông báo, thường bằng cách vuốt xuống từ thanh trạng thái. Lưu ý: bạn có thể cần vuốt thêm một lần nữa để xem thêm tùy chọn.
-2. Trong các ô Cài đặt nhanh, chọn "Chỉnh sửa" - đây thường là cùng phần với các nút chuyển đổi như Wi-Fi, Bluetooth và Khóa xoay.
-3. Tìm và chọn ô Cài đặt nhanh Obsidian, sau đó sắp xếp lại theo ý thích.
-4. Để cấu hình ô Cài đặt nhanh, nhấn và giữ nó để hiển thị màn hình cấu hình.
+### Thêm ô
 
-Xem [bài viết Hỗ trợ Google](https://support.google.com/android/answer/9083864?hl=en) này để biết thêm thông tin về Cài đặt nhanh Android.
+1. Mở thanh thông báo, thường bằng cách vuốt xuống từ thanh trạng thái. Bạn có thể cần vuốt thêm một lần nữa để xem thêm tùy chọn.
+2. Chọn **Chỉnh sửa** trong các ô Cài đặt nhanh.
+3. Tìm ô Obsidian, sau đó kéo nó đến vị trí bạn muốn.
+4. Để cấu hình ô, chạm và giữ nó.
 
-## Lối tắt
+Các ô Ghi chú mới, Ghi chú hằng ngày và Tìm kiếm hoạt động ngay khi bạn thêm chúng. Nhấn vào một ô sẽ chạy hành động thay vì mở cấu hình, sử dụng kho đang mở trừ khi bạn đã chọn một kho cụ thể. Xóa ô sẽ xóa cài đặt của nó.
+
+![[android-tiles.png|400]]
+
+## Lối tắt ứng dụng
 
 Yêu cầu Android 7.1 trở lên.
 
-Obsidian cung cấp các lối tắt ứng dụng có thể truy cập theo nhiều cách:
+Obsidian cung cấp các lối tắt ứng dụng mà bạn có thể truy cập theo nhiều cách:
 
-- Nhấn giữ biểu tượng ứng dụng Obsidian
-- Kéo biểu tượng lối tắt ra màn hình chính
-- Truy cập qua thanh tìm kiếm trên launcher (có sẵn trên hầu hết các nhà sản xuất thiết bị)
+- Chạm và giữ biểu tượng ứng dụng Obsidian.
+- Kéo lối tắt ra màn hình chính.
+- Tìm kiếm Obsidian trong launcher.
 
 Các lối tắt có sẵn:
 
-- **Mở ghi chú** — Mở một ghi chú cụ thể trong kho của bạn
-- **Ghi chú hằng ngày** — Chuyển trực tiếp đến ghi chú hằng ngày hôm nay
+- **Ghi chú mới** — Tạo ghi chú mới trong kho của bạn.
+- **Quản lý kho** — Mở trình chọn kho để chuyển đổi kho.
+- **Hôm nay** — Mở ghi chú hằng ngày hôm nay. (Yêu cầu plugin cốt lõi Ghi chú hằng ngày)
+- **Ghi chú duy nhất mới** — Tạo ghi chú duy nhất mới. (Yêu cầu plugin cốt lõi Tạo ghi chú duy nhất)
+
+![[android-app-shortcuts.png|400]]
 
 > [!note] Ghi chú
 > Các lối tắt trong Obsidian 1.11 không thể cấu hình và sẽ được cải tiến trong các phiên bản sau để cung cấp nhiều tùy chọn linh hoạt hơn phù hợp với ghi chú cụ thể của bạn.

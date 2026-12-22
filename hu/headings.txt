@@ -942,6 +942,14 @@ translation=Forrásértékek tulajdonságokhoz
 original=Example template
 translation=Példa sablon
 
+[heading.import/Export your notes from Samsung Notes]
+original=Export your notes from Samsung Notes
+translation=Jegyzetek exportálása a Samsung Notes-ból
+
+[heading.import/Import your Samsung Notes data into Obsidian]
+original=Import your Samsung Notes data into Obsidian
+translation=Samsung Notes adatok importálása az Obsidianba
+
 [heading.community-directory/Header]
 original=Header
 translation=Fejléc
@@ -1041,3 +1049,47 @@ translation=PDF beágyazása
 [heading.pdf/Export a note to PDF]
 original=Export a note to PDF
 translation=Jegyzet exportálása PDF-be
+
+[heading.skills/Install]
+original=Install
+translation=Telepítés
+
+[heading.skills/ChatGPT and Codex]
+original=ChatGPT and Codex
+translation=ChatGPT és Codex
+
+[heading.skills/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode és más ügynökök
+
+[heading.skills/Included skills]
+original=Included skills
+translation=Tartalmazott készségek
+
+[heading.skills/Requirements]
+original=Requirements
+translation=Követelmények
+
+[heading.skills/Privacy]
+original=Privacy
+translation=Adatvédelem
+
+[heading.connectors/Install]
+original=Install
+translation=Telepítés
+
+[heading.connectors/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode és más ágensek
+
+[heading.connectors/Included skills]
+original=Included skills
+translation=Tartalmazott képességek
+
+[heading.connectors/Requirements]
+original=Requirements
+translation=Követelmények
+
+[heading.connectors/Privacy]
+original=Privacy
+translation=Adatvédelem

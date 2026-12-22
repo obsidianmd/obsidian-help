@@ -98,6 +98,10 @@ translation=Communityplug-ins
 original=Configuration folder
 translation=Configuratiemap
 
+[file.connectors]
+original=Connectors
+translation=Connectors
+
 [file.create-note]
 original=Create your first note
 translation=Je eerste notitie aanmaken
@@ -241,6 +245,10 @@ translation=Importeren vanuit Microsoft OneNote
 [file.import/roam]
 original=Import from Roam Research
 translation=Importeren vanuit Roam Research
+
+[file.import/samsung-notes]
+original=Import from Samsung Notes
+translation=Importeren uit Samsung Notes
 
 [file.import/templates]
 original=Importer templates
@@ -537,6 +545,10 @@ translation=Instellingen
 [file.sidebar]
 original=Sidebar
 translation=Zijbalk
+
+[file.skills]
+original=Skills
+translation=Vaardigheden
 
 [file.snippets]
 original=CSS snippets

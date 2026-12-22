@@ -98,6 +98,10 @@ translation=Connectors de la comunitat
 original=Configuration folder
 translation=Carpeta de configuració
 
+[file.connectors]
+original=Connectors
+translation=Integracions
+
 [file.create-note]
 original=Create your first note
 translation=Crea la teva primera nota
@@ -241,6 +245,10 @@ translation=Importar des de Microsoft OneNote
 [file.import/roam]
 original=Import from Roam Research
 translation=Importar des de Roam Research
+
+[file.import/samsung-notes]
+original=Import from Samsung Notes
+translation=Importar des de Samsung Notes
 
 [file.import/templates]
 original=Importer templates
@@ -537,6 +545,10 @@ translation=Configuració
 [file.sidebar]
 original=Sidebar
 translation=Barra lateral
+
+[file.skills]
+original=Skills
+translation=Habilitats
 
 [file.snippets]
 original=CSS snippets

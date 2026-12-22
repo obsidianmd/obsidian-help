@@ -63,7 +63,7 @@ ob sync-create-remote --name "Vault Name" [--encryption <standard|e2ee>] [--pass
 | `--name` | 保管庫の名称（必須） |
 | `--encryption` | `standard`はマネージド暗号化、`e2ee`はエンドツーエンド暗号化 |
 | `--password` | エンドツーエンド暗号化のパスワード（省略時はプロンプトで入力） |
-| `--region` | サーバーの[[Syncリージョン|リージョン]]（省略時は自動） |
+| `--region` | サーバーの[[Syncリージョン\|リージョン]]（省略時は自動） |
 
 ### `ob sync-setup`
 
@@ -78,8 +78,8 @@ ob sync-setup --vault <id-or-name> [--path <local-path>] [--password <password>]
 | `--vault` | リモート保管庫のIDまたは名前（必須） |
 | `--path` | ローカルディレクトリ（デフォルト：カレントディレクトリ） |
 | `--password` | E2E暗号化のパスワード（省略時はプロンプトで入力） |
-| `--device-name` | [[バージョン履歴|同期バージョン履歴]]に表示されるデバイス名 |
-| `--config-dir` | [[設定フォルダ|設定ディレクトリ]]名（デフォルト：`.obsidian`） |
+| `--device-name` | [[バージョン履歴\|同期バージョン履歴]]に表示されるデバイス名 |
+| `--config-dir` | [[設定フォルダ\|設定ディレクトリ]]名（デフォルト：`.obsidian`） |
 
 ### `ob sync`
 

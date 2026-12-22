@@ -722,6 +722,14 @@ translation=Zdrojové hodnoty pro vlastnosti
 original=Example template
 translation=Příklad šablony
 
+[heading.import/Export your notes from Samsung Notes]
+original=Export your notes from Samsung Notes
+translation=Export poznámek ze Samsung Notes
+
+[heading.import/Import your Samsung Notes data into Obsidian]
+original=Import your Samsung Notes data into Obsidian
+translation=Import dat Samsung Notes do Obsidian
+
 [heading.community-directory/Header]
 original=Header
 translation=Záhlaví
@@ -849,3 +857,47 @@ translation=Vložení PDF
 [heading.pdf/Export a note to PDF]
 original=Export a note to PDF
 translation=Export poznámky do PDF
+
+[heading.skills/Install]
+original=Install
+translation=Instalace
+
+[heading.skills/ChatGPT and Codex]
+original=ChatGPT and Codex
+translation=ChatGPT a Codex
+
+[heading.skills/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode a další agenti
+
+[heading.skills/Included skills]
+original=Included skills
+translation=Zahrnuté dovednosti
+
+[heading.skills/Requirements]
+original=Requirements
+translation=Požadavky
+
+[heading.skills/Privacy]
+original=Privacy
+translation=Soukromí
+
+[heading.connectors/Install]
+original=Install
+translation=Instalace
+
+[heading.connectors/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode a další agenti
+
+[heading.connectors/Included skills]
+original=Included skills
+translation=Zahrnuté dovednosti
+
+[heading.connectors/Requirements]
+original=Requirements
+translation=Požadavky
+
+[heading.connectors/Privacy]
+original=Privacy
+translation=Soukromí

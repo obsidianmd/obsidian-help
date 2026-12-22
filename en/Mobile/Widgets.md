@@ -53,26 +53,49 @@ You can customize widgets to suit your workflow, such as choosing which vault to
 
 Obsidian for Android offers several widget options to quickly access your vaults and notes from your home screen. Available widgets include:
 
-- **Open Note** — Open a specific note
-- **New Note** — Create a new note
-- **Search** — Launch a search query
-- **Daily Note** — Open your daily note
-- **Open Obsidian** — Launch the app
+- **View note** — Show a note and its contents on your home screen. The widget renders common Markdown formatting, hides frontmatter and caps at 500 lines. Tap the widget to open the selected note.
+- **New note** — Create a new note in a vault.
+- **Daily note** — Open today's daily note.
+- **Search** — Open search in a vault.
+- **Open Obsidian** — Launch the Obsidian app.
+
+### Add a widget
+
+1. Touch and hold an empty area on your home screen.
+2. Select **Widgets**.
+3. Find Obsidian, then select the widget you want to add.
 
 > [!note] Note
-> These widgets are static, and do not show any previews of the selected note or vault.
+> Obsidian widgets can be resized and they default to 2x1. To resize a widget, touch and hold it, then drag the resizing handles.
 
-To add widgets to your home screen:
+You can add multiple widgets of the same type to open different notes or run different searches.
 
-1. Tap and hold anywhere on your home screen
-2. Select "Widgets"
-3. Find Obsidian, then select a widget that you want to use.
+### Customizing widgets
+
+To configure a widget, touch and hold it on your home screen, then select **Edit** or **Configure**.
 
 > [!note] Note
-> Obsidian widgets can be resized. To resize a widget, tap and hold it, then drag the resizing handles.
+> When selecting a vault, choose one from the list, or select **Currently open vault** to use whichever vault is open when you use the widget.
+>
+> **Currently open vault** is available for the New note, Daily note, and Search widgets.
+>
+> ![[android-currently-open-vault-selection.png|400]]
 
-You can add multiple widgets of the same type to open different files or trigger different search queries.
+**View note** widget configuration options:
 
-To configure a widget, long-press it on your home screen, then find an "Edit" or "Configure" option. This will allow you to specify the specific parameters required for that widget's on-tap action to work, like File or Path, Search Query, and Vault Name.
+![[android-view-note-configuration.png|400]]
 
-See this [Google Support article](https://support.google.com/android/answer/9450271?hl=en) for more information on Android Widgets.
+**New note** widget configuration options:
+
+![[android-new-note-configuration.png|400]]
+
+**Daily note** widget configuration options:
+
+![[android-daily-note-configuration.png|400]]
+
+**Search** widget configuration options:
+
+![[android-search-configuration.png|400]]
+
+> [!note] Upgrading from an earlier version
+> Widgets created in an earlier version may show **Tap to open Obsidian once to update**. Open Obsidian to finish updating them.

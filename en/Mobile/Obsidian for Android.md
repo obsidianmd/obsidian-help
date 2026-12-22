@@ -6,9 +6,9 @@ aliases:
 ---
 
 The Obsidian mobile app for Android brings powerful note-taking capabilities to your Android device. You can download it from [Google Play](https://play.google.com/store/apps/details?id=md.obsidian) or as an [APK file](https://obsidian.md/download).
-It supports Android versions 5.1 and above.
+It supports Android versions 6.0 and above.
 
-This page covers Android-specific features including vault storage options, Quick Settings integration, and shortcuts. See also [[Widgets]].
+This page covers Android-specific features including vault storage options, Quick Settings tiles, and app shortcuts. See also [[Widgets]].
 
 ## Sync
 
@@ -43,34 +43,48 @@ With this option you can use [[Introduction to Obsidian Sync|Obsidian Sync]] and
 
 Requires Android 7.0 or higher.
 
-Add an Obsidian Quick Settings tile for fast access to the app from your notification shade. Works on your Home Screen and Lock Screen.
+Add an Obsidian Quick Settings tile for fast access to the app from your notification shade.
+
+- **Open note** — Open a specific note.
+- **New note** — Create a new note.
+- **Daily note** — Open today's daily note.
+- **Search** — Open search.
+- **Open Obsidian** — Launch the Obsidian app.
 
 > [!note] Note
-> Unlike app widgets, you can only add one Quick Settings tile of the same type.
+> You can add only one Quick Settings tile of each type.
 
-To add a quick settings tile to your notification shade:
+Tiles use the same options as the matching widgets. The **Open note** tile includes **Vault**, **Note**, and **Open in**, but not the View note display options.
 
-1. Access your notification shade, typically by swiping down from your status bar. Note: you may need to swipe one more time in order to see more options.
-2. In the Quick Settings tiles, select "Edit" - this is usually the same section where toggles like Wi-Fi, Bluetooth, and Orientation Lock are located.
-3. Find and select an Obsidian Quick Settings tile, then rearrange it to your liking.
-4. To configure a Quick Settings tile, tap and hold it to bring up the configuration screen.
+### Add a tile
 
-See this  [Google Support article](https://support.google.com/android/answer/9083864?hl=en) for more information on Android Quick Settings.
+1. Open your notification shade, typically by swiping down from your status bar. You may need to swipe again to see more options.
+2. Select **Edit** in the Quick Settings tiles.
+3. Find an Obsidian tile, then drag it to where you want it.
+4. To configure a tile, touch and hold it.
 
-## Shortcuts
+The New note, Daily note, and Search tiles work as soon as you add them. Tapping one runs its action instead of opening its configuration, using the currently open vault unless you chose a specific vault. Removing a tile clears its settings.
+
+![[android-tiles.png|400]]
+
+## App shortcuts
 
 Requires Android 7.1 or higher.
 
-Obsidian provides app shortcuts that can be accessed in several ways:
+Obsidian provides app shortcuts that you can access in several ways:
 
-- Long-press the Obsidian app icon
-- Drag the shortcut icon to your home screen
-- Access via the search bar on your launcher (available on most device vendors)
+- Touch and hold the Obsidian app icon.
+- Drag a shortcut to your home screen.
+- Search for Obsidian in your launcher.
 
 Available shortcuts:
 
-- **Open note** — Open a specific note in your vault
-- **Daily note** — Jump directly to today's daily note
+- **New note** — Create a new note in your vault.
+- **Manage vaults** — Open the vault chooser to switch vaults.
+- **Today** — Open today's daily note. (Requires Daily Notes core plugin)
+- **New unique note** — Create a new unique note. (Requires Unique Note Creator core plugin)
+
+![[android-app-shortcuts.png|400]]
 
 > [!note] Note
 > Shortcuts in Obsidian 1.11 are not configurable and will be overhauled in later versions to offer more dynamic options tailored to your specific notes.

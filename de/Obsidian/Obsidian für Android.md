@@ -2,9 +2,9 @@
 permalink: android
 ---
 Die mobile Obsidian-App für Android bringt leistungsstarke Notizfunktionen auf dein Android-Gerät. Du kannst sie von [Google Play](https://play.google.com/store/apps/details?id=md.obsidian) oder als [APK-Datei](https://obsidian.md/download) herunterladen.
-Sie unterstützt Android-Versionen ab 5.1.
+Sie unterstützt Android-Versionen ab 6.0.
 
-Diese Seite behandelt Android-spezifische Funktionen, darunter Widgets, Quick-Settings-Integration und Shortcuts.
+Diese Seite behandelt Android-spezifische Funktionen, darunter Widgets, Quick-Settings-Kacheln und Shortcuts.
 
 ## Sync
 
@@ -39,61 +39,99 @@ Mit dieser Option kannst du [[Einführung in Obsidian Sync|Obsidian Sync]] und D
 
 Obsidian für Android bietet mehrere Widget-Optionen, um schnell von deinem Startbildschirm auf deine Vaults und Notizen zuzugreifen. Verfügbare Widgets sind:
 
-- **Notiz öffnen** — Eine bestimmte Notiz öffnen
-- **Neue Notiz** — Eine neue Notiz erstellen
-- **Suche** — Eine Suchanfrage starten
-- **Tägliche Notiz** — Deine Tägliche Notiz öffnen
-- **Obsidian öffnen** — Die App starten
+- **Notiz anzeigen** — Zeigt eine Notiz und ihren Inhalt auf deinem Startbildschirm an. Das Widget rendert gängige Markdown-Formatierungen, blendet Frontmatter aus und begrenzt auf 500 Zeilen. Tippe auf das Widget, um die ausgewählte Notiz zu öffnen.
+- **Neue Notiz** — Eine neue Notiz in einem Vault erstellen.
+- **Tägliche Notiz** — Die heutige Tägliche Notiz öffnen.
+- **Suche** — Die Suche in einem Vault öffnen.
+- **Obsidian öffnen** — Die Obsidian-App starten.
+
+### Widget hinzufügen
+
+1. Berühre und halte eine freie Stelle auf deinem Startbildschirm.
+2. Wähle **Widgets**.
+3. Suche Obsidian und wähle das Widget aus, das du hinzufügen möchtest.
 
 > [!note] Hinweis
-> Diese Widgets sind statisch und zeigen keine Vorschau der ausgewählten Notiz oder des Vaults an.
+> Obsidian-Widgets können in der Größe verändert werden und haben standardmäßig die Größe 2x1. Um ein Widget zu skalieren, berühre und halte es und ziehe dann die Größenänderungsgriffe.
 
-Um Widgets zu deinem Startbildschirm hinzuzufügen:
-1. Tippe und halte eine beliebige Stelle auf deinem Startbildschirm
-2. Wähle „Widgets"
-3. Suche Obsidian und wähle ein Widget aus, das du verwenden möchtest.
+Du kannst mehrere Widgets desselben Typs hinzufügen, um verschiedene Notizen zu öffnen oder verschiedene Suchanfragen auszuführen.
+
+### Widgets anpassen
+
+Um ein Widget zu konfigurieren, berühre und halte es auf deinem Startbildschirm und wähle dann **Bearbeiten** oder **Konfigurieren**.
 
 > [!note] Hinweis
-> Obsidian-Widgets können in der Größe verändert werden. Um ein Widget zu skalieren, tippe und halte es und ziehe dann die Größenänderungsgriffe.
+> Wenn du einen Vault auswählst, wähle einen aus der Liste oder wähle **Aktuell geöffneter Vault**, um den Vault zu verwenden, der gerade geöffnet ist, wenn du das Widget nutzt.
+>
+> **Aktuell geöffneter Vault** ist für die Widgets „Neue Notiz", „Tägliche Notiz" und „Suche" verfügbar.
+>
+> ![[android-currently-open-vault-selection.png|400]]
 
-Du kannst mehrere Widgets desselben Typs hinzufügen, um verschiedene Dateien zu öffnen oder verschiedene Suchanfragen auszulösen.
+Konfigurationsoptionen für das Widget **Notiz anzeigen**:
 
-Um ein Widget zu konfigurieren, drücke lange darauf auf deinem Startbildschirm und suche dann eine Option „Bearbeiten" oder „Konfigurieren". Dies ermöglicht dir, die spezifischen Parameter anzugeben, die für die Tipp-Aktion dieses Widgets erforderlich sind, wie Datei oder Pfad, Suchanfrage und Vault-Name.
+![[android-view-note-configuration.png|400]]
 
-Weitere Informationen zu Android-Widgets findest du in diesem [Google-Support-Artikel](https://support.google.com/android/answer/9450271?hl=en).
+Konfigurationsoptionen für das Widget **Neue Notiz**:
+
+![[android-new-note-configuration.png|400]]
+
+Konfigurationsoptionen für das Widget **Tägliche Notiz**:
+
+![[android-daily-note-configuration.png|400]]
+
+Konfigurationsoptionen für das Widget **Suche**:
+
+![[android-search-configuration.png|400]]
+
+> [!note] Upgrade von einer früheren Version
+> Widgets, die in einer früheren Version erstellt wurden, zeigen möglicherweise **Tippe, um Obsidian einmal zu öffnen, um zu aktualisieren** an. Öffne Obsidian, um die Aktualisierung abzuschließen.
 
 ## Quick-Settings-Kacheln
 
 Erfordert Android 7.0 oder höher.
 
-Füge eine Obsidian-Quick-Settings-Kachel hinzu, um schnell über deine Benachrichtigungsleiste auf die App zuzugreifen. Funktioniert auf dem Startbildschirm und dem Sperrbildschirm.
+Füge eine Obsidian-Quick-Settings-Kachel hinzu, um schnell über deine Benachrichtigungsleiste auf die App zuzugreifen.
+
+- **Notiz öffnen** — Eine bestimmte Notiz öffnen.
+- **Neue Notiz** — Eine neue Notiz erstellen.
+- **Tägliche Notiz** — Die heutige Tägliche Notiz öffnen.
+- **Suche** — Die Suche öffnen.
+- **Obsidian öffnen** — Die Obsidian-App starten.
 
 > [!note] Hinweis
-> Im Gegensatz zu App-Widgets kannst du nur eine Quick-Settings-Kachel desselben Typs hinzufügen.
+> Du kannst nur eine Quick-Settings-Kachel jedes Typs hinzufügen.
 
-Um eine Quick-Settings-Kachel zu deiner Benachrichtigungsleiste hinzuzufügen:
+Kacheln verwenden dieselben Optionen wie die entsprechenden Widgets. Die Kachel **Notiz öffnen** enthält **Vault**, **Notiz** und **Öffnen in**, aber nicht die Anzeigeoptionen des Widgets „Notiz anzeigen".
 
-1. Öffne deine Benachrichtigungsleiste, typischerweise durch Wischen von der Statusleiste nach unten. Hinweis: Möglicherweise musst du ein weiteres Mal wischen, um weitere Optionen zu sehen.
-2. Wähle bei den Quick-Settings-Kacheln „Bearbeiten" – dies befindet sich normalerweise im selben Bereich wie die Schalter für WLAN, Bluetooth und Bildschirmsperre.
-3. Suche und wähle eine Obsidian-Quick-Settings-Kachel aus und ordne sie nach deinen Wünschen an.
-4. Um eine Quick-Settings-Kachel zu konfigurieren, tippe und halte sie, um den Konfigurationsbildschirm aufzurufen.
+### Kachel hinzufügen
 
-Weitere Informationen zu Android Quick Settings findest du in diesem [Google-Support-Artikel](https://support.google.com/android/answer/9083864?hl=en).
+1. Öffne deine Benachrichtigungsleiste, typischerweise durch Wischen von der Statusleiste nach unten. Möglicherweise musst du ein weiteres Mal wischen, um weitere Optionen zu sehen.
+2. Wähle **Bearbeiten** bei den Quick-Settings-Kacheln.
+3. Suche eine Obsidian-Kachel und ziehe sie an die gewünschte Position.
+4. Um eine Kachel zu konfigurieren, berühre und halte sie.
 
-## Shortcuts
+Die Kacheln „Neue Notiz", „Tägliche Notiz" und „Suche" funktionieren sofort nach dem Hinzufügen. Beim Antippen wird die Aktion ausgeführt, anstatt die Konfiguration zu öffnen – dabei wird der aktuell geöffnete Vault verwendet, sofern du keinen bestimmten Vault ausgewählt hast. Beim Entfernen einer Kachel werden ihre Einstellungen zurückgesetzt.
+
+![[android-tiles.png|400]]
+
+## App-Shortcuts
 
 Erfordert Android 7.1 oder höher.
 
 Obsidian bietet App-Shortcuts, die auf verschiedene Weisen aufgerufen werden können:
 
-- Langes Drücken auf das Obsidian-App-Symbol
-- Ziehen des Shortcut-Symbols auf deinen Startbildschirm
-- Zugriff über die Suchleiste deines Launchers (bei den meisten Geräteherstellern verfügbar)
+- Berühre und halte das Obsidian-App-Symbol.
+- Ziehe einen Shortcut auf deinen Startbildschirm.
+- Suche in deinem Launcher nach Obsidian.
 
 Verfügbare Shortcuts:
 
-- **Notiz öffnen** — Eine bestimmte Notiz in deinem Vault öffnen
-- **Tägliche Notiz** — Direkt zur heutigen Täglichen Notiz springen
+- **Neue Notiz** — Eine neue Notiz in deinem Vault erstellen.
+- **Vaults verwalten** — Die Vault-Auswahl öffnen, um zwischen Vaults zu wechseln.
+- **Heute** — Die heutige Tägliche Notiz öffnen. (Erfordert die integrierte Erweiterung „Tägliche Notizen")
+- **Neue eindeutige Notiz** — Eine neue eindeutige Notiz erstellen. (Erfordert die integrierte Erweiterung „Eindeutige Notizen")
+
+![[android-app-shortcuts.png|400]]
 
 > [!note] Hinweis
 > Shortcuts in Obsidian 1.11 sind nicht konfigurierbar und werden in späteren Versionen überarbeitet, um dynamischere Optionen anzubieten, die auf deine spezifischen Notizen zugeschnitten sind.

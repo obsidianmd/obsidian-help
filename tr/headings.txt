@@ -694,6 +694,14 @@ translation=Özellikler için kaynak değerleri
 original=Example template
 translation=Örnek şablon
 
+[heading.import/Export your notes from Samsung Notes]
+original=Export your notes from Samsung Notes
+translation=Notlarınızı Samsung Notes'tan dışa aktarın
+
+[heading.import/Import your Samsung Notes data into Obsidian]
+original=Import your Samsung Notes data into Obsidian
+translation=Samsung Notes verilerinizi Obsidian'a içe aktarın
+
 [heading.sync-notes/Syncing methods]
 original=Syncing methods
 translation=Senkronizasyon yöntemleri
@@ -4297,3 +4305,47 @@ translation=PDF gömme
 [heading.pdf/Export a note to PDF]
 original=Export a note to PDF
 translation=Bir notu PDF olarak dışa aktarma
+
+[heading.skills/Install]
+original=Install
+translation=Kurulum
+
+[heading.skills/ChatGPT and Codex]
+original=ChatGPT and Codex
+translation=ChatGPT ve Codex
+
+[heading.skills/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode ve diğer ajanlar
+
+[heading.skills/Included skills]
+original=Included skills
+translation=Dahil edilen beceriler
+
+[heading.skills/Requirements]
+original=Requirements
+translation=Gereksinimler
+
+[heading.skills/Privacy]
+original=Privacy
+translation=Gizlilik
+
+[heading.connectors/Install]
+original=Install
+translation=Kurulum
+
+[heading.connectors/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode ve diğer ajanlar
+
+[heading.connectors/Included skills]
+original=Included skills
+translation=Dahil edilen beceriler
+
+[heading.connectors/Requirements]
+original=Requirements
+translation=Gereksinimler
+
+[heading.connectors/Privacy]
+original=Privacy
+translation=Gizlilik

@@ -274,7 +274,7 @@ Obsidian vine cu un set de proprietăți implicite:
 | ------------ | ---- | ------------------------------------------------------------ |
 | `tags`       | Listă | Consultați [[Editare și formatare/Etichete\|Etichete]].                   |
 | `aliases`    | Listă | Consultați [[Pseudonime]].                                             |
-| `cssclasses` | Listă | Vă permite să stilizați note individuale folosind [[Fragmente CSS|fragmente CSS]]. |
+| `cssclasses` | Listă | Vă permite să stilizați note individuale folosind [[Fragmente CSS\|fragmente CSS]]. |
 
 ### Proprietăți pentru Obsidian Publish
 

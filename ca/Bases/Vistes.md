@@ -44,7 +44,7 @@ Les vistes es poden mostrar amb diferents disposicions, incloent ![[lucide-table
 
 | Disposició                    | Descripció                                                                                                                           | Versió de l'aplicació |
 | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ | --------------------- |
-| [[Vista de taula\|Taula]]     | Mostra els fitxers com a files en una taula. Les columnes es poblen a partir de les [[Propietats|propietats]] de les vostres notes.  | 1.9                   |
+| [[Vista de taula\|Taula]]     | Mostra els fitxers com a files en una taula. Les columnes es poblen a partir de les [[Propietats\|propietats]] de les vostres notes.  | 1.9                   |
 | [[Vista de targetes\|Targetes]] | Mostra els fitxers com una graella de targetes. Us permet crear vistes tipus galeria amb imatges.                                   | 1.9                   |
 | [[Vista de llista\|Llista]]   | Mostra els fitxers com una [[Sintaxi de format bàsic#Llistes\|llista]] amb vinyetes o números.                                      | 1.10                  |
 | [[Vista Kanban\|Kanban]]      | Mostra els fitxers com a targetes organitzades en columnes basades en una propietat agrupada.                                        | 1.14                  |

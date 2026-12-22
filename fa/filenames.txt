@@ -98,6 +98,10 @@ translation=افزونه‌های انجمن
 original=Configuration folder
 translation=پوشه پیکربندی
 
+[file.connectors]
+original=Connectors
+translation=وصل‌کننده‌ها
+
 [file.create-note]
 original=Create your first note
 translation=ساختن اولین یادداشت
@@ -241,6 +245,10 @@ translation=درج از Microsoft OneNote
 [file.import/roam]
 original=Import from Roam Research
 translation=درج از Roam Research
+
+[file.import/samsung-notes]
+original=Import from Samsung Notes
+translation=وارد کردن از Samsung Notes
 
 [file.import/templates]
 original=Importer templates
@@ -537,6 +545,10 @@ translation=تنظیمات
 [file.sidebar]
 original=Sidebar
 translation=نوار کناری
+
+[file.skills]
+original=Skills
+translation=مهارت‌ها
 
 [file.snippets]
 original=CSS snippets

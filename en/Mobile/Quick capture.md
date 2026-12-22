@@ -120,6 +120,6 @@ You can apply a template to format the captured text. Quick capture templates su
 | `{{appleMapsLink}}` | Apple Maps link to the current location |
 | `{{openStreetMapLink}}` | OpenStreetMap link to the current location |
 
-To configure a Quick capture widget for a specific capture location, use the steps in [[Widgets#Customizing widgets]]. Home Screen widgets can display multiple capture locations.
+To configure a Quick capture widget for a specific capture location, use the steps in [[Widgets#iOS#Customizing widgets|Customizing widgets]]. Home Screen widgets can display multiple capture locations.
 
 ![[ios-quick-capture-widget.png|400]]

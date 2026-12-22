@@ -76,11 +76,11 @@ Stránka je kolekcia poznámok, ktorá je hostovaná službou Obsidian Publish a
 
 | Možnosť                  | Typ      | Popis                                                                                                                                        |
 |--------------------------|----------|----------------------------------------------------------------------------------------------------------------------------------------------|
-| Zobraziť navigáciu       | Prepínač | Zapnúť alebo vypnúť zobrazenie [[Prieskumník súborov|prieskumníka súborov]] na vašej publish stránke.                                       |
+| Zobraziť navigáciu       | Prepínač | Zapnúť alebo vypnúť zobrazenie [[Prieskumník súborov\|prieskumníka súborov]] na vašej publish stránke.                                       |
 | Prispôsobiť navigáciu    | Tlačidlo | [[Prispôsobenie stránky#Prispôsobenie navigácie\|Prispôsobte]] poradie zobrazenia súborov, ak je zapnutá možnosť **Zobraziť navigáciu**.    |
 | Zobraziť vyhľadávacie pole | Prepínač | Zapnúť alebo vypnúť vyhľadávacie pole na vašej stránke.                                                                                   |
 | Zobraziť graf            | Prepínač | Zapnúť alebo vypnúť zobrazenie grafu v pravom bočnom paneli vašej stránky.                                                                  |
-| Zobraziť tabuľku obsahu  | Prepínač | Zapnúť alebo vypnúť zobrazenie [[Prehľad|tabuľky obsahu]] na vašej stránke.                                                                |
+| Zobraziť tabuľku obsahu  | Prepínač | Zapnúť alebo vypnúť zobrazenie [[Prehľad\|tabuľky obsahu]] na vašej stránke.                                                                |
 | Zobraziť spätné odkazy   | Prepínač | Zapnúť alebo vypnúť [[Spätné odkazy]] na vašej stránke.                                                                                    |
 
 ### Iné nastavenia stránky

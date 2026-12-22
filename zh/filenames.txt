@@ -102,6 +102,10 @@ translation=第三方插件
 original=Configuration folder
 translation=设置文件夹
 
+[file.connectors]
+original=Connectors
+translation=连接器
+
 [file.create-note]
 original=Create your first note
 translation=创建第一篇笔记
@@ -249,6 +253,10 @@ translation=OneNote
 [file.import/roam]
 original=Import from Roam Research
 translation=Roam Research
+
+[file.import/samsung-notes]
+original=Import from Samsung Notes
+translation=从三星笔记导入
 
 [file.import/templates]
 original=Importer templates
@@ -545,6 +553,10 @@ translation=设置
 [file.sidebar]
 original=Sidebar
 translation=侧边栏
+
+[file.skills]
+original=Skills
+translation=技能
 
 [file.snippets]
 original=CSS snippets

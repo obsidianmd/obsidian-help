@@ -98,6 +98,10 @@ translation=Сторонние плагины
 original=Configuration folder
 translation=Папка конфигурации
 
+[file.connectors]
+original=Connectors
+translation=Коннекторы
+
 [file.create-note]
 original=Create your first note
 translation=Создание первой заметки
@@ -241,6 +245,10 @@ translation=OneNote
 [file.import/roam]
 original=Import from Roam Research
 translation=Roam Research
+
+[file.import/samsung-notes]
+original=Import from Samsung Notes
+translation=Импорт из Samsung Notes
 
 [file.import/templates]
 original=Importer templates
@@ -537,6 +545,10 @@ translation=Настройки
 [file.sidebar]
 original=Sidebar
 translation=Боковая панель
+
+[file.skills]
+original=Skills
+translation=Навыки
 
 [file.snippets]
 original=CSS snippets

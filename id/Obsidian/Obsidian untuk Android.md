@@ -4,9 +4,9 @@ aliases:
   - Obsidian/Aplikasi Android
 ---
 Aplikasi seluler Obsidian untuk Android menghadirkan kemampuan pencatatan yang powerful ke perangkat Android Anda. Anda dapat mengunduhnya dari [Google Play](https://play.google.com/store/apps/details?id=md.obsidian) atau sebagai [file APK](https://obsidian.md/download).
-Aplikasi ini mendukung Android versi 5.1 ke atas.
+Aplikasi ini mendukung Android versi 6.0 ke atas.
 
-Halaman ini mencakup fitur-fitur khusus Android termasuk widget, integrasi Quick Settings, dan pintasan.
+Halaman ini mencakup fitur-fitur khusus Android termasuk widget, ubin Quick Settings, dan pintasan.
 
 ## Sinkronisasi
 
@@ -41,61 +41,99 @@ Dengan opsi ini Anda dapat menggunakan [[Pengantar Obsidian Sync|Obsidian Sync]]
 
 Obsidian untuk Android menawarkan beberapa opsi widget untuk mengakses brankas dan catatan Anda dengan cepat dari layar beranda. Widget yang tersedia meliputi:
 
-- **Open Note** — Buka catatan tertentu
-- **New Note** — Buat catatan baru
-- **Search** — Jalankan kueri pencarian
-- **Daily Note** — Buka catatan harian Anda
-- **Open Obsidian** — Luncurkan aplikasi
+- **View note** — Tampilkan catatan dan isinya di layar beranda Anda. Widget merender format Markdown umum, menyembunyikan frontmatter, dan dibatasi hingga 500 baris. Ketuk widget untuk membuka catatan yang dipilih.
+- **New note** — Buat catatan baru di brankas.
+- **Daily note** — Buka catatan harian hari ini.
+- **Search** — Buka pencarian di brankas.
+- **Open Obsidian** — Luncurkan aplikasi Obsidian.
+
+### Menambahkan widget
+
+1. Sentuh dan tahan area kosong di layar beranda Anda.
+2. Pilih **Widget**.
+3. Temukan Obsidian, lalu pilih widget yang ingin Anda tambahkan.
 
 > [!note] Catatan
-> Widget ini bersifat statis, dan tidak menampilkan pratinjau catatan atau brankas yang dipilih.
+> Widget Obsidian dapat diubah ukurannya dan ukuran bawaannya adalah 2x1. Untuk mengubah ukuran widget, sentuh dan tahan widget tersebut, lalu seret gagang pengubah ukuran.
 
-Untuk menambahkan widget ke layar beranda Anda:
-1. Ketuk dan tahan di mana saja pada layar beranda Anda
-2. Pilih "Widget"
-3. Temukan Obsidian, lalu pilih widget yang ingin Anda gunakan.
+Anda dapat menambahkan beberapa widget dengan tipe yang sama untuk membuka catatan berbeda atau menjalankan pencarian yang berbeda.
+
+### Menyesuaikan widget
+
+Untuk mengonfigurasi widget, sentuh dan tahan widget tersebut di layar beranda Anda, lalu pilih **Ubah** atau **Konfigurasi**.
 
 > [!note] Catatan
-> Widget Obsidian dapat diubah ukurannya. Untuk mengubah ukuran widget, ketuk dan tahan widget tersebut, lalu seret gagang pengubah ukuran.
+> Saat memilih brankas, pilih satu dari daftar, atau pilih **Currently open vault** untuk menggunakan brankas mana pun yang sedang terbuka saat Anda menggunakan widget.
+>
+> **Currently open vault** tersedia untuk widget New note, Daily note, dan Search.
+>
+> ![[android-currently-open-vault-selection.png|400]]
 
-Anda dapat menambahkan beberapa widget dengan tipe yang sama untuk membuka file berbeda atau memicu kueri pencarian yang berbeda.
+Opsi konfigurasi widget **View note**:
 
-Untuk mengonfigurasi widget, tekan lama widget tersebut di layar beranda Anda, lalu temukan opsi "Ubah" atau "Konfigurasi". Ini memungkinkan Anda menentukan parameter spesifik yang diperlukan agar aksi ketuk widget tersebut berfungsi, seperti File atau Alur, Kueri Pencarian, dan Nama Vault.
+![[android-view-note-configuration.png|400]]
 
-Lihat [artikel Dukungan Google](https://support.google.com/android/answer/9450271?hl=en) ini untuk informasi lebih lanjut tentang Widget Android.
+Opsi konfigurasi widget **New note**:
+
+![[android-new-note-configuration.png|400]]
+
+Opsi konfigurasi widget **Daily note**:
+
+![[android-daily-note-configuration.png|400]]
+
+Opsi konfigurasi widget **Search**:
+
+![[android-search-configuration.png|400]]
+
+> [!note] Memperbarui dari versi sebelumnya
+> Widget yang dibuat di versi sebelumnya mungkin menampilkan **Tap to open Obsidian once to update**. Buka Obsidian untuk menyelesaikan pembaruannya.
 
 ## Ubin Quick Settings
 
 Memerlukan Android 7.0 atau lebih tinggi.
 
-Tambahkan ubin Quick Settings Obsidian untuk akses cepat ke aplikasi dari panel notifikasi Anda. Berfungsi di Layar Beranda dan Layar Kunci.
+Tambahkan ubin Quick Settings Obsidian untuk akses cepat ke aplikasi dari panel notifikasi Anda.
+
+- **Open note** — Buka catatan tertentu.
+- **New note** — Buat catatan baru.
+- **Daily note** — Buka catatan harian hari ini.
+- **Search** — Buka pencarian.
+- **Open Obsidian** — Luncurkan aplikasi Obsidian.
 
 > [!note] Catatan
-> Berbeda dengan widget aplikasi, Anda hanya dapat menambahkan satu ubin Quick Settings dengan tipe yang sama.
+> Anda hanya dapat menambahkan satu ubin Quick Settings dari setiap tipe.
 
-Untuk menambahkan ubin Quick Settings ke panel notifikasi Anda:
+Ubin menggunakan opsi yang sama dengan widget yang sesuai. Ubin **Open note** mencakup **Vault**, **Note**, dan **Open in**, tetapi tidak mencakup opsi tampilan View note.
 
-1. Akses panel notifikasi Anda, biasanya dengan mengusap ke bawah dari bilah status. Catatan: Anda mungkin perlu mengusap sekali lagi untuk melihat opsi lebih banyak.
-2. Di ubin Quick Settings, pilih "Ubah" - ini biasanya di bagian yang sama di mana tombol seperti Wi-Fi, Bluetooth, dan Kunci Orientasi berada.
-3. Temukan dan pilih ubin Quick Settings Obsidian, lalu atur ulang sesuai keinginan Anda.
-4. Untuk mengonfigurasi ubin Quick Settings, ketuk dan tahan untuk memunculkan layar konfigurasi.
+### Menambahkan ubin
 
-Lihat [artikel Dukungan Google](https://support.google.com/android/answer/9083864?hl=en) ini untuk informasi lebih lanjut tentang Quick Settings Android.
+1. Buka panel notifikasi Anda, biasanya dengan mengusap ke bawah dari bilah status. Anda mungkin perlu mengusap sekali lagi untuk melihat opsi lebih banyak.
+2. Pilih **Ubah** di ubin Quick Settings.
+3. Temukan ubin Obsidian, lalu seret ke posisi yang Anda inginkan.
+4. Untuk mengonfigurasi ubin, sentuh dan tahan ubin tersebut.
 
-## Pintasan
+Ubin New note, Daily note, dan Search langsung berfungsi setelah Anda menambahkannya. Mengetuk salah satu akan menjalankan aksinya alih-alih membuka konfigurasinya, menggunakan brankas yang sedang terbuka kecuali Anda memilih brankas tertentu. Menghapus ubin akan menghapus pengaturannya.
+
+![[android-tiles.png|400]]
+
+## Pintasan aplikasi
 
 Memerlukan Android 7.1 atau lebih tinggi.
 
-Obsidian menyediakan pintasan aplikasi yang dapat diakses dengan beberapa cara:
+Obsidian menyediakan pintasan aplikasi yang dapat Anda akses dengan beberapa cara:
 
-- Tekan lama ikon aplikasi Obsidian
-- Seret ikon pintasan ke layar beranda Anda
-- Akses melalui bilah pencarian di launcher Anda (tersedia di sebagian besar vendor perangkat)
+- Sentuh dan tahan ikon aplikasi Obsidian.
+- Seret pintasan ke layar beranda Anda.
+- Cari Obsidian di launcher Anda.
 
 Pintasan yang tersedia:
 
-- **Buka catatan** — Buka catatan tertentu di brankas Anda
-- **Catatan harian** — Langsung menuju catatan harian hari ini
+- **New note** — Buat catatan baru di brankas Anda.
+- **Manage vaults** — Buka pemilih brankas untuk beralih brankas.
+- **Today** — Buka catatan harian hari ini. (Memerlukan plugin inti Daily Notes)
+- **New unique note** — Buat catatan unik baru. (Memerlukan plugin inti Unique Note Creator)
+
+![[android-app-shortcuts.png|400]]
 
 > [!note] Catatan
 > Pintasan di Obsidian 1.11 tidak dapat dikonfigurasi dan akan diperbarui di versi mendatang untuk menawarkan opsi yang lebih dinamis yang disesuaikan dengan catatan spesifik Anda.
