@@ -1,5 +1,5 @@
 ---
-permalink: mobile/share-sheet
+permalink: share-sheet
 description: Capture content from web pages and other apps into your Obsidian vault using the Share Sheet.
 ---
 

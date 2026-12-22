@@ -1,5 +1,5 @@
 ---
-permalink: mobile/quick-capture
+permalink: quick-capture
 description: Save notes to your vault from your phone's Lock Screen or Home Screen without waiting for your vault to load.
 ---
 

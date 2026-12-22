@@ -1,5 +1,5 @@
 ---
-permalink: mobile/widgets
+permalink: widgets
 description: Use widgets on iOS, iPadOS, and Android to quickly access your vaults, open notes, create new notes, or search from your device.
 ---
 
