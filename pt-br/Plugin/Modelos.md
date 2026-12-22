@@ -75,7 +75,7 @@ tags:
 > [!warning]+ Edite modelos no modo Código-fonte
 > No [[Visualizações e modo de edição#Visualização ao vivo|Live Preview]], o painel **Propriedades no documento** pode sobrescrever variáveis de modelo que não possuem aspas.
 >
-> Para evitar isso, edite modelos no [[Visualizações e modo de edição#Modo código-fonte|modo Código-fonte]], ou defina **[[Configurações]] → Editor → [[Configurações#Propriedades no documento|Propriedades no documento]]** para **Código-fonte**.
+> Para evitar isso, edite modelos no [[Visualizações e modo de edição#Modo de origem|modo Código-fonte]], ou defina **[[Configurações]] → Editor → [[Configurações#Propriedades nos documentos|Propriedades no documento]]** para **Código-fonte**.
 
 ## Inserir um modelo na nota ativa
 
@@ -84,7 +84,7 @@ tags:
 1. No menu lateral, selecione **Inserir modelo**.
 2. Selecione o modelo para inserir na posição do cursor na nota ativa.
 
-Para inserir um modelo usando a [[Paleta de comandos]] ou [[Teclas de atalho#Definir um atalho|um atalho de teclado personalizado]], use o comando `Modelos: Inserir modelo`.
+Para inserir um modelo usando a [[Paleta de comandos]] ou [[Teclas de atalho#Definir uma tecla de atalho|um atalho de teclado personalizado]], use o comando `Modelos: Inserir modelo`.
 
 O conteúdo do modelo é inserido na posição atual do cursor. Se o cursor não estiver no corpo da nota, o conteúdo é inserido na última posição do cursor.
 

@@ -37,6 +37,6 @@ Antes de continuar, crie um [[Fazer backup dos seus arquivos do Obsidian|backup]
 3. Clique em **Atualizar cofre**. Esta opção só será visível se uma atualização estiver disponível para o seu cofre remoto.
 4. Verifique novamente seus backups e clique em **Continuar**.
 5. Em **Nome do cofre**, insira o nome do cofre remoto.
-6. Em **Região**, escolha a [[#Servidores regionais de sincronização|região]] do servidor para o seu cofre remoto.
+6. Em **Região**, escolha a [[Configurar o Obsidian Sync#Servidores de sincronização regionais|região]] do servidor para o seu cofre remoto.
 7. Em **Senha de criptografia**, escolha uma senha para o seu cofre. Isso cria um cofre com criptografia de ponta a ponta. A senha do cofre é separada da sua conta Obsidian e pode ser diferente para cada um dos seus cofres. Para mais informações, consulte [[Segurança e privacidade]].
 8. Depois de reenviar seus dados com a nova criptografia, reconecte-se ao novo cofre Sync nos seus outros dispositivos.

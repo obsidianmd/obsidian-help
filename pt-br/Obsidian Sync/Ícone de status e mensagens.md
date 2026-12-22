@@ -19,7 +19,7 @@ Clicar ou tocar no ícone abre um menu de contexto com as seguintes opções:
 - ![[obsidian-icon-sync-paused.svg#icon]] Pausar (ou ![[lucide-circle-play.svg#icon]] Retomar se pausado)
 - ![[lucide-history.svg#icon]] [[Histórico de versões]] (Esmaecido se não estiver visualizando uma nota)
 - ![[lucide-align-left.svg#icon]] Abrir [[#Registro de atividades do Sync|Log de sincronização]]
-- ![[lucide-trash-2.svg#icon]] [[Histórico de versões#Restaurar um arquivo deletado|Arquivos deletados]]
+- ![[lucide-trash-2.svg#icon]] [[Histórico de versões#Restaurar um arquivo excluído|Arquivos deletados]]
 - ![[lucide-cog.svg#icon]] [[Configurações do Sync e sincronização seletiva|Configurações de sincronização]]
 
 ## Registro de atividades do Sync
@@ -97,7 +97,7 @@ Em caso de dúvida, use letras, números, espaços regulares dentro do nome, hif
 Estas são mensagens relacionadas a uma mudança na sua assinatura ou conta.
 
 **Vault limit exceeded**
-Sua conta excedeu o [[Perguntas frequentes#How large can each remote vault be|tamanho máximo de armazenamento]]. Anexos e histórico de versões contribuem para esse tamanho. Mesmo que seu cofre pareça menor que o limite, versões mais antigas e arquivos podem ultrapassá-lo.
+Sua conta excedeu o [[Perguntas frequentes#Qual o tamanho máximo de cada cofre remoto?|tamanho máximo de armazenamento]]. Anexos e histórico de versões contribuem para esse tamanho. Mesmo que seu cofre pareça menor que o limite, versões mais antigas e arquivos podem ultrapassá-lo.
 
 Para reduzir o tamanho do cofre:
 1. Abra **[[Configurações]] → Sync**.

@@ -9,7 +9,7 @@ Selecione ![[lucide-list.svg#icon]]  **Lista** no menu de visualização para ex
 
 ## Configurações
 
-As configurações da visualização de lista podem ser configuradas em [[Visualizações#Configurações de visualização|Configurações de visualização]].
+As configurações da visualização de lista podem ser configuradas em [[Visualizações#Configurações da visualização|Configurações de visualização]].
 
 - Marcadores: marcador, número ou nenhum
 - Indentar propriedades

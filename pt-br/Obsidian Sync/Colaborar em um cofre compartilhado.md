@@ -8,7 +8,7 @@ aliases:
 ---
 Com o [[Introdução ao Obsidian Sync|Obsidian Sync]] você pode colaborar em um cofre compartilhado com sua equipe.
 
-Todos os colaboradores devem ter uma assinatura ativa do Sync para acessar um cofre compartilhado. Fazer parte de um cofre compartilhado não conta para o seu [[Perguntas frequentes#Quantos cofres remotos posso ter?|limite de cofres]].
+Todos os colaboradores devem ter uma assinatura ativa do Sync para acessar um cofre compartilhado. Fazer parte de um cofre compartilhado não conta para o seu [[Perguntas frequentes#Quantos cofres remotos eu posso ter?|limite de cofres]].
 
 Se o cofre remoto for [[Obsidian Sync/Segurança e privacidade|criptografado de ponta a ponta]], os colaboradores devem inserir a senha de criptografia ao configurar o cofre.
 

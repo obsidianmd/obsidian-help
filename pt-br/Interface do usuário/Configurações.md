@@ -10,7 +10,7 @@ As Configurações permitem que você personalize sua experiência com o Obsidia
 
 ### Desktop
 
-Na [[Barra lateral#Abrir barras laterais ocultas|barra lateral]], selecione **[[Configurações]]** ![[lucide-cog.svg#icon]]. Você também pode abrir as Configurações com a [[Paleta de comandos]].
+Na [[Barra lateral#Abrir barras laterais escondidas|barra lateral]], selecione **[[Configurações]]** ![[lucide-cog.svg#icon]]. Você também pode abrir as Configurações com a [[Paleta de comandos]].
 
 ### Dispositivo móvel
 
@@ -71,7 +71,7 @@ Se você apoia o [Obsidian para trabalho](<https://obsidian.md/pt-BR/blog/free-f
 
 #### Notifique se a inicialização demorar mais do que o esperado
 
-Quando ativado, o Obsidian exibe uma notificação se a inicialização estiver incomumente lenta. A notificação inclui informações de diagnóstico sobre o que está causando o atraso. Selecione o ícone de cronômetro ![[lucide-timer.svg#icon]] ao lado desta configuração para [[Ajuda e suporte#Verificar tempo de inicialização|verificar seu tempo de inicialização]].
+Quando ativado, o Obsidian exibe uma notificação se a inicialização estiver incomumente lenta. A notificação inclui informações de diagnóstico sobre o que está causando o atraso. Selecione o ícone de cronômetro ![[lucide-timer.svg#icon]] ao lado desta configuração para [[Ajuda e suporte#Verificar o tempo de inicialização|verificar seu tempo de inicialização]].
 
 ## Editor
 
@@ -83,7 +83,7 @@ Ao abrir um link em uma nova aba, mudar para ela imediatamente.
 
 ### Visualização padrão para novas abas
 
-A visualização padrão na qual uma nova aba de arquivo Markdown é aberta. Escolha entre [[Visualizações e modo de edição#Modo de leitura|Visualizar]] ou [[Visualizações e modo de edição#Modo de edição|Editor]].
+A visualização padrão na qual uma nova aba de arquivo Markdown é aberta. Escolha entre [[Visualizações e modo de edição#Modo de visualização|Visualizar]] ou [[Visualizações e modo de edição#Editor|Editor]].
 
 ### Modo de edição padrão
 
@@ -341,7 +341,7 @@ Determina o estilo da barra de título das janelas do Obsidian. Requer uma reini
 
 #### Ícone customizado
 
-Define um ícone customizado para o app. Selecione **Escolher** para selecionar um arquivo de ícone (`.icns`, `.ico`, `.png` ou `.svg`). Saiba mais sobre [[Aparência#Ícone customizado do app|ícones customizados do app]].
+Define um ícone customizado para o app. Selecione **Escolher** para selecionar um arquivo de ícone (`.icns`, `.ico`, `.png` ou `.svg`). Saiba mais sobre [[Aparência#Ícone customizado|ícones customizados do app]].
 
 #### Janela translúcida
 

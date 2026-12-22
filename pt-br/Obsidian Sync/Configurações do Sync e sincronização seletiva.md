@@ -18,7 +18,7 @@ Esta seção mostra seu cofre remoto atualmente conectado. Ela inclui um botão 
 Exibe o status atual da sincronização do cofre remoto. Esta seção inclui um botão **Pausar** ou **Retomar**, dependendo do status.
 
 **Nome do dispositivo**
-Atribua um nome único ao dispositivo que está sincronizando no momento. Isso ajuda a rastrear a atividade no [[Ícone de status e mensagens#Log de atividade do Sync|log de sincronização]]. Esta configuração é específica do dispositivo, assim como a [[#Sincronização seletiva]].
+Atribua um nome único ao dispositivo que está sincronizando no momento. Isso ajuda a rastrear a atividade no [[Ícone de status e mensagens#Registro de atividades do Sync|log de sincronização]]. Esta configuração é específica do dispositivo, assim como a [[#Sincronização seletiva]].
 
 **[[#Resolução de conflitos]]**
 Escolha como resolver conflitos quando você modifica um arquivo em vários dispositivos. Esta configuração é específica do dispositivo, assim como a [[#Sincronização seletiva]].

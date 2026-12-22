@@ -7,7 +7,7 @@ Para abrir a nota diária de hoje, faça uma das seguintes opções:
 
 - Clique em **Abrir a nota de hoje** ![[lucide-calendar.svg#icon]] no [[Faixa de opções|menu lateral]].
 - Execute **Abrir a nota de hoje** a partir da [[Paleta de comandos]].
-- [[Teclas de atalho#Definir teclas de atalho|Use uma tecla de atalho]] para o comando **Abrir a nota de hoje**.
+- [[Teclas de atalho#Definir uma tecla de atalho|Use uma tecla de atalho]] para o comando **Abrir a nota de hoje**.
 
 Por padrão, o Obsidian cria uma nova nota vazia com o nome da data de hoje no formato AAAA-MM-DD.
 
@@ -22,7 +22,7 @@ Por padrão, o Obsidian cria uma nova nota vazia com o nome da data de hoje no f
 
 ## Criar uma nota diária a partir de modelo
 
-Se suas notas diárias possuem a mesma estrutura, você pode usar um [[Plugins/Modelos|modelo]] para adicionar conteúdo pré-definido às suas notas diárias ao criá-las.
+Se suas notas diárias possuem a mesma estrutura, você pode usar um [[Plugin/Modelos|modelo]] para adicionar conteúdo pré-definido às suas notas diárias ao criá-las.
 
 1. Crie uma nova nota chamada "Modelo diário" com o seguinte texto (ou o que fizer sentido para você!):
 

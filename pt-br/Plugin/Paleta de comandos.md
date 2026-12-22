@@ -22,7 +22,7 @@ A partir da **versão 1.8.3**, os comandos usados recentemente aparecem no topo 
 Você pode fixar comandos usados frequentemente no topo da Paleta de comandos para acessá-los rapidamente sem precisar digitar seus nomes.
 
 > [!tip] Dica
-> Se você deseja executar rapidamente comandos usados com frequência, também pode [[Teclas de atalho#Definir teclas de atalho|definir teclas de atalho]] para eles.
+> Se você deseja executar rapidamente comandos usados com frequência, também pode [[Teclas de atalho#Definir uma tecla de atalho|definir teclas de atalho]] para eles.
 
 ### Fixar um comando
 

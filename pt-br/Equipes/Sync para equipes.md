@@ -20,7 +20,7 @@ Todos os colaboradores **devem ter uma assinatura ativa do Sync** para acessar u
 Se o cofre remoto for [[Segurança e privacidade#Criptografia|criptografado de ponta a ponta]], os colaboradores devem inserir a senha de criptografia quando acessarem o cofre remoto compartilhado pela primeira vez.
 
 
-![[Colaborar em um cofre compartilhado#Administrar usuários|Collaboration]]
+![[Colaborar em um cofre compartilhado#Gerenciar usuários|Collaboration]]
 
 ![[Colaborar em um cofre compartilhado#Colaborar com sua equipe|Collaboration]]
 
@@ -29,8 +29,8 @@ Se o cofre remoto for [[Segurança e privacidade#Criptografia|criptografado de p
 ## Segurança
 
 ![[Segurança e privacidade#Hospedagem|Security and privacy]]
-![[Segurança e privacidade#Que criptografia vocês usam?|Security and privacy]]
-![[Segurança e privacidade#O Obsidian passou por uma auditoria de segurança de terceiros?|Security and privacy]]
+![[Obsidian Sync/Segurança e privacidade#Qual criptografia vocês usam?|Security and privacy]]
+![[Obsidian Sync/Segurança e privacidade#A Obsidian completou uma auditoria de segurança de terceiros?|Security and privacy]]
 
 ## Perguntas frequentes
 
