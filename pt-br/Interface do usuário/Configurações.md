@@ -105,7 +105,7 @@ As especificações do Markdown ignoram [[Sintaxe de formatação básica#Quebra
 
 #### Propriedades nos documentos
 
-Escolha como as [[Propriedades|propriedades]] são exibidas no topo das notas. Selecione **Original** para mostrar as propriedades como YAML bruto.
+Escolha como as [[Propriedades|propriedades]] são exibidas no topo das notas. Selecione **Código-fonte** para mostrar as propriedades como YAML bruto.
 
 #### Esconder seção
 
