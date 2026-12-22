@@ -43,9 +43,9 @@ To capture a voice note:
 
 ![[ios-voice-capture.png|400]]
 
-You can also start recording directly from a widget. When customizing a Quick capture widget, choose an action from the **Voice Capture** section.
+You can also start recording from a Quick capture widget by choosing an action from the **Voice Capture** section when customizing it, or from the **Voice Capture** Lock Screen widget, the **Start Voice Capture** Control Center control, or the **Start Voice Capture** shortcut.
 
-Recording continues if you minimize Quick capture or lock your device. While recording, the Lock Screen and Dynamic Island show the live transcript and a timer. Tap the timer to pause or resume recording.
+Recording continues if you minimize Quick capture or lock your device. While recording, the Lock Screen and Dynamic Island show the live transcript and a timer. Tap the timer to pause or resume recording. The Live Activity also has buttons to save the capture to its location or discard the recording without opening the app.
 
 ![[ios-voice-capture-live-activity.png|400]]
 
@@ -62,30 +62,52 @@ To change Voice Capture settings, tap the gear icon at the top of the screen whi
 
 Voice Capture can transcribe speech in the following languages. Some devices support fewer languages, and available languages may change with iOS updates. If your language isn't available, you can still record audio without a transcript.
 
+- Arabic
 - Bangla
 - Cantonese
+- Catalan
 - Chinese
+- Croatian
+- Czech
+- Danish
+- Dutch
 - English
+- Finnish
 - French
 - German
+- Greek
 - Gujarati
+- Hebrew
 - Hindi
+- Hungarian
+- Indonesian
 - Italian
 - Japanese
 - Kannada
 - Kashmiri
 - Korean
 - Maithili
+- Malay
 - Malayalam
 - Marathi
 - Nepali
+- Norwegian Bokmål
 - Odia
+- Polish
 - Portuguese
 - Punjabi
+- Romanian
+- Russian
+- Slovak
 - Spanish
+- Swedish
 - Tamil
 - Telugu
+- Thai
+- Turkish
+- Ukrainian
 - Urdu
+- Vietnamese
 
 ## Android
 
@@ -147,6 +169,8 @@ Capture locations determine where Quick capture saves your text. A capture locat
 - Insert the text into your daily note at the top, at the bottom, or under a specific heading.
 - Insert the text into a bookmarked note at the top, at the bottom, or under a specific heading.
 - Insert the text into another note you select at the top, at the bottom, or under a specific heading.
+
+In a location's **Note Title** settings, **Generate Title** *(iOS only)* uses on-device Apple Intelligence to create a short title from your note when the location uses automatic titles. It's on by default and requires Apple Intelligence.
 
 To create a capture location:
 

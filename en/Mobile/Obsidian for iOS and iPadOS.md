@@ -18,11 +18,12 @@ For information on syncing notes between devices, please see [[Sync your notes a
 Obsidian integrates with Apple's Shortcuts app, allowing you to create powerful automations. Available shortcuts include:
 
 - **Quick Capture** — Open [[Quick capture]] using a configured capture location
-- **Open Bookmark** - Open a bookmarked note from your vault
+- **Start Voice Capture** — Start recording a voice capture to a capture location without opening Obsidian
+- **Open Bookmark** — Open a bookmarked note from your vault
 - **Open New Note** — Create a new note in your vault
 - **Open Daily Note** — Jump directly to today's daily note
 - **Capture to Daily Note** — Append or prepend text to the daily note without opening the Obsidian app
-- **Capture to Bookmark** — Append or prepend text to a bookmarked note without opening the Obsidian app
+- **Capture to Note** — Append or prepend text to a bookmarked note without opening the Obsidian app
 - **Get Bookmarked Note** — Gets text from a bookmarked note
 - **Get Daily Note** — Gets text from a daily note
 - **Search Vault** — Search your vault for a keyword

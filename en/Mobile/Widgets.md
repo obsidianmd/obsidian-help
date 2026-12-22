@@ -18,6 +18,7 @@ Obsidian for iOS offers several widgets to take quick actions on your vault.
 Lock Screen and Control Center widgets allow you to:
 
 - Open [[Quick capture]]
+- Start a voice capture with [[Quick capture#iOS#Voice Capture|Voice Capture]]
 - Create a new note
 - Open a specific note
 - Open daily note
