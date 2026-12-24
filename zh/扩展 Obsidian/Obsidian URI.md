@@ -22,6 +22,7 @@ obsidian://action?param1=value&param2=value
 - `unique` 创建新的唯一笔记。
 - `search` 打开搜索。
 - `choose-vault` 打开仓库管理器。
+- `capture` 打开快速记录（仅移动端）。
 
 > [!warning] 编码
 > 请确保你的值已正确进行 URI 编码。例如，正斜杠字符 `/` 必须编码为 `%2F`，空格字符必须编码为 `%20`。
@@ -161,6 +162,29 @@ Obsidian 可以为当前活动笔记生成一个 `open` URI，这样你就不必
 ### 示例
 
 - `obsidian://choose-vault`
+
+## 快速记录
+
+`capture` 操作在移动端打开[[快速记录]]。需要 iOS 或 iPadOS 26 及以上版本，或 Android 8.0 及以上版本。
+
+### 示例
+
+- `obsidian://capture`
+  这将打开快速记录，使用你上次使用的记录位置进行文本记录。
+- `obsidian://capture?type=text&location=Inbox`
+  这将打开快速记录，向名为 `Inbox` 的记录位置进行文本记录。
+- `obsidian://capture?type=voice&location=Daily%20Notes`
+  这将打开快速记录，并开始向名为 `Daily Notes` 的记录位置进行语音记录。
+- `obsidian://capture?type=showNewLocation`
+  这将打开快速记录，直接显示新建记录位置的表单。
+
+### 参数
+
+- `type`（可选）决定记录模式。
+  - `type=text`（默认）打开文本记录。
+  - `type=voice` 打开语音记录并开始录音。
+  - `type=showNewLocation` 打开新建记录位置的表单。
+- `location`（可选）已保存的记录位置的名称。当 `type=showNewLocation` 时忽略此参数。
 
 ## 与 Hook 集成
 

@@ -19,6 +19,7 @@ obsidian://action?param1=value&param2=value
 - `unique` uuden yksilöllisen muistiinpanon luomiseen.
 - `search` haun avaamiseen.
 - `choose-vault` holvien hallinnan avaamiseen.
+- `capture` pikakaappauksen avaamiseen (vain mobiili).
 
 > [!warning] Koodaus
 > Varmista, että arvosi on koodattu oikein URI-muotoon. Esimerkiksi kauttaviivat `/` on koodattava muotoon `%2F` ja välilyönnit muotoon `%20`.
@@ -158,6 +159,29 @@ Voit kopioida Obsidian-osoitteen millä tahansa seuraavista tavoista:
 ### Esimerkkejä
 
 - `obsidian://choose-vault`
+
+## Pikakaappaus
+
+`capture`-toiminto avaa [[Pikakaappaus|pikakaappauksen]] mobiilissa. Vaatii iOS- tai iPadOS 26:n tai uudemman, tai Android 8.0:n tai uudemman.
+
+### Esimerkkejä
+
+- `obsidian://capture`
+  Tämä avaa pikakaappauksen tekstin tallentamiseen viimeksi käytetyllä kaappaussijainnilla.
+- `obsidian://capture?type=text&location=Inbox`
+  Tämä avaa pikakaappauksen tekstin tallentamiseen kaappaussijaintiin nimeltä `Inbox`.
+- `obsidian://capture?type=voice&location=Daily%20Notes`
+  Tämä avaa pikakaappauksen ja aloittaa äänikaappauksen kaappaussijaintiin nimeltä `Daily Notes`.
+- `obsidian://capture?type=showNewLocation`
+  Tämä avaa pikakaappauksen suoraan uuden kaappaussijainnin luontilomakkeelle.
+
+### Parametrit
+
+- `type` (valinnainen) määrittää kaappaustilan.
+  - `type=text` (oletus) avaa tekstikaappauksen.
+  - `type=voice` avaa äänikaappauksen ja aloittaa äänityksen.
+  - `type=showNewLocation` avaa uuden kaappaussijainnin luontilomakkeen.
+- `location` (valinnainen) tallennetun kaappaussijainnin nimi. Ohitetaan, kun `type=showNewLocation`.
 
 ## Integraatio Hookin kanssa
 

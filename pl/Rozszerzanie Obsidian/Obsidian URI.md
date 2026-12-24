@@ -19,6 +19,7 @@ Parametr `action` to akcja, którą chcesz wykonać. Dostępne akcje obejmują:
 - `unique` aby stworzyć nową unikatową notatkę.
 - `search` aby otworzyć wyszukiwanie.
 - `choose-vault` aby otworzyć menedżer sejfów.
+- `capture` aby otworzyć Szybki zapis (tylko na urządzeniach mobilnych).
 
 > [!warning] Kodowanie
 > Upewnij się, że wartości są prawidłowo zakodowane w formacie URI. Na przykład znaki ukośnika `/` muszą być zakodowane jako `%2F`, a znaki spacji muszą być zakodowane jako `%20`.
@@ -158,6 +159,29 @@ Akcja `choose-vault` otwiera [[Zarządzaj sejfami|menedżer sejfów]].
 ### Przykłady
 
 - `obsidian://choose-vault`
+
+## Szybki zapis
+
+Akcja `capture` otwiera [[Szybki zapis]] na urządzeniach mobilnych. Wymaga systemu iOS lub iPadOS 26 lub nowszego albo Android 8.0 lub nowszego.
+
+### Przykłady
+
+- `obsidian://capture`
+  Otwiera Szybki zapis do przechwytywania tekstu, używając ostatnio używanej lokalizacji zapisu.
+- `obsidian://capture?type=text&location=Inbox`
+  Otwiera Szybki zapis do przechwytywania tekstu do lokalizacji zapisu o nazwie `Inbox`.
+- `obsidian://capture?type=voice&location=Daily%20Notes`
+  Otwiera Szybki zapis i rozpoczyna przechwytywanie głosu do lokalizacji zapisu o nazwie `Daily Notes`.
+- `obsidian://capture?type=showNewLocation`
+  Otwiera Szybki zapis bezpośrednio z formularzem nowej lokalizacji zapisu.
+
+### Parametry
+
+- `type` (opcjonalne) określa tryb przechwytywania.
+  - `type=text` (domyślnie) otwiera przechwytywanie tekstu.
+  - `type=voice` otwiera przechwytywanie głosu i rozpoczyna nagrywanie.
+  - `type=showNewLocation` otwiera formularz nowej lokalizacji zapisu.
+- `location` (opcjonalne) nazwa zapisanej lokalizacji zapisu. Ignorowane, gdy `type=showNewLocation`.
 
 ## Integracja z Hook
 

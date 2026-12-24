@@ -23,6 +23,7 @@ Parameteren `action` er den kommando, som du have udført. De tilgængelige komm
 - `unique` for at oprette en ny unik note
 - `search` for at åbne søgefunktionen
 - `choose-vault` for at åbne boksadministratoren
+- `capture` for at åbne Hurtig optagelse (kun mobil).
 
 
 > [!warning] Kodning
@@ -163,6 +164,29 @@ Kommandoen `choose-vault` åbner [[Administrer bokse|boksadministratoren]].
 ### Eksempler
 
 - `obsidian://choose-vault`
+
+## Hurtig optagelse
+
+Kommandoen `capture` åbner [[Hurtig optagelse]] på mobil. Kræver iOS eller iPadOS 26 eller nyere, eller Android 8.0 eller nyere.
+
+### Eksempler
+
+- `obsidian://capture`
+  Dette åbner Hurtig optagelse til tekstindfangning med din senest brugte optagelsesplacering.
+- `obsidian://capture?type=text&location=Inbox`
+  Dette åbner Hurtig optagelse til tekstindfangning til optagelsesplaceringen med navnet `Inbox`.
+- `obsidian://capture?type=voice&location=Daglige%20noter`
+  Dette åbner Hurtig optagelse og starter stemmeoptagelse til optagelsesplaceringen med navnet `Daglige noter`.
+- `obsidian://capture?type=showNewLocation`
+  Dette åbner Hurtig optagelse direkte med formularen til ny optagelsesplacering.
+
+### Parametre
+
+- `type` (valgfri) bestemmer optagelsestilstanden.
+  - `type=text` (standard) åbner tekstindfangning.
+  - `type=voice` åbner stemmeoptagelse og starter optagelse.
+  - `type=showNewLocation` åbner formularen til ny optagelsesplacering.
+- `location` (valgfri) navnet på en gemt optagelsesplacering. Ignoreres, når `type=showNewLocation`.
 
 ## Integration med Hook
 

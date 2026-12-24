@@ -19,6 +19,7 @@ Der Parameter `action` ist die Aktion, die ausgeführt werden soll. Verfügbare 
 - `unique` zum Erstellen einer neuen eindeutigen Notiz.
 - `search` zum Öffnen einer Suche.
 - `choose-vault` zum Öffnen der Vault-Verwaltung.
+- `capture` zum Öffnen der Schnellerfassung (nur mobil).
 
 > [!warning] Kodierung
 > Stelle sicher, dass deine Werte korrekt URI-kodiert sind. Zum Beispiel müssen Schrägstriche `/` als `%2F` und Leerzeichen als `%20` kodiert werden.
@@ -158,6 +159,29 @@ Die Aktion `choose-vault` öffnet die [[Vaults verwalten|Vault-Verwaltung]].
 ### Beispiele
 
 - `obsidian://choose-vault`
+
+## Schnellerfassung
+
+Die Aktion `capture` öffnet die [[Schnellerfassung]] auf Mobilgeräten. Erfordert iOS oder iPadOS 26 oder höher, oder Android 8.0 oder höher.
+
+### Beispiele
+
+- `obsidian://capture`
+  Dies öffnet die Schnellerfassung für die Texterfassung mit dem zuletzt verwendeten Erfassungsort.
+- `obsidian://capture?type=text&location=Inbox`
+  Dies öffnet die Schnellerfassung für die Texterfassung am Erfassungsort namens `Inbox`.
+- `obsidian://capture?type=voice&location=Daily%20Notes`
+  Dies öffnet die Schnellerfassung und startet die Spracherfassung am Erfassungsort namens `Daily Notes`.
+- `obsidian://capture?type=showNewLocation`
+  Dies öffnet die Schnellerfassung direkt mit dem Formular für einen neuen Erfassungsort.
+
+### Parameter
+
+- `type` (optional) bestimmt den Erfassungsmodus.
+  - `type=text` (Standard) öffnet die Texterfassung.
+  - `type=voice` öffnet die Spracherfassung und startet die Aufnahme.
+  - `type=showNewLocation` öffnet das Formular für einen neuen Erfassungsort.
+- `location` (optional) der Name eines gespeicherten Erfassungsorts. Wird ignoriert, wenn `type=showNewLocation`.
 
 ## Integration mit Hook
 

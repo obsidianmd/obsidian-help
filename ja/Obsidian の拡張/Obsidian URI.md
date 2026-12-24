@@ -21,6 +21,7 @@ obsidian://action?param1=value&param2=value
 - `unique` 新しい一意なノートを作成する。
 - `search` 検索を開く。
 - `choose-vault` 保管庫マネージャーを開く。
+- `capture` クイックキャプチャを開く（モバイルのみ）。
 
 > [!warning] エンコーディング
 > 値が適切にURIエンコードされていることを確認してください。例えば、スラッシュ文字`/`は`%2F`に、スペース文字は`%20`にエンコードする必要があります。
@@ -160,6 +161,29 @@ Obsidian URLは以下のいずれかの方法でコピーできます。
 ### 例
 
 - `obsidian://choose-vault`
+
+## クイックキャプチャ
+
+`capture`アクションはモバイルで[[クイックキャプチャ]]を開きます。iOS または iPadOS 26以降、またはAndroid 8.0以降が必要です。
+
+### 例
+
+- `obsidian://capture`
+  最後に使用したキャプチャ場所を使用して、テキストキャプチャ用のクイックキャプチャを開きます。
+- `obsidian://capture?type=text&location=Inbox`
+  `Inbox`という名前のキャプチャ場所にテキストキャプチャ用のクイックキャプチャを開きます。
+- `obsidian://capture?type=voice&location=Daily%20Notes`
+  クイックキャプチャを開き、`Daily Notes`という名前のキャプチャ場所への音声キャプチャを開始します。
+- `obsidian://capture?type=showNewLocation`
+  新しいキャプチャ場所フォームに直接クイックキャプチャを開きます。
+
+### パラメータ
+
+- `type`（オプション）キャプチャモードを決定します。
+  - `type=text`（デフォルト）テキストキャプチャを開きます。
+  - `type=voice` 音声キャプチャを開き、録音を開始します。
+  - `type=showNewLocation` 新しいキャプチャ場所フォームを開きます。
+- `location`（オプション）保存されたキャプチャ場所の名前。`type=showNewLocation`の場合は無視されます。
 
 ## Hookとの連携
 

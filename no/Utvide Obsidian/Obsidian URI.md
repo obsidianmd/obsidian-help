@@ -19,6 +19,7 @@ Parameteren `action` er handlingen du ønsker å utføre. Tilgjengelige handling
 - `unique` for å opprette et nytt unikt notat.
 - `search` for å åpne et søk.
 - `choose-vault` for å åpne hvelvadministratoren.
+- `capture` for å åpne Hurtignotat (kun mobil).
 
 > [!warning] Koding
 > Sørg for at verdiene dine er riktig URI-kodet. For eksempel må skråstrek-tegn `/` kodes som `%2F` og mellomrom må kodes som `%20`.
@@ -158,6 +159,29 @@ Handlingen `choose-vault` åpner [[Administrer hvelv|hvelvadministratoren]].
 ### Eksempler
 
 - `obsidian://choose-vault`
+
+## Hurtignotat
+
+Handlingen `capture` åpner [[Hurtignotat]] på mobil. Krever iOS eller iPadOS 26 eller nyere, eller Android 8.0 eller nyere.
+
+### Eksempler
+
+- `obsidian://capture`
+  Dette åpner Hurtignotat for tekstfangst med din sist brukte fangstplassering.
+- `obsidian://capture?type=text&location=Inbox`
+  Dette åpner Hurtignotat for tekstfangst til fangstplasseringen kalt `Inbox`.
+- `obsidian://capture?type=voice&location=Daily%20Notes`
+  Dette åpner Hurtignotat og starter stemmefangst til fangstplasseringen kalt `Daily Notes`.
+- `obsidian://capture?type=showNewLocation`
+  Dette åpner Hurtignotat direkte til skjemaet for ny fangstplassering.
+
+### Parametere
+
+- `type` (valgfritt) bestemmer fangstmodus.
+  - `type=text` (standard) åpner tekstfangst.
+  - `type=voice` åpner stemmefangst og starter opptak.
+  - `type=showNewLocation` åpner skjemaet for ny fangstplassering.
+- `location` (valgfritt) navnet på en lagret fangstplassering. Ignoreres når `type=showNewLocation`.
 
 ## Integrer med Hook
 

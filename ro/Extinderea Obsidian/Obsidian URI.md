@@ -21,6 +21,7 @@ Parametrul `action` este acțiunea pe care doriți să o efectuați. Acțiunile 
 - `unique` pentru a crea o notă unică nouă.
 - `search` pentru a deschide o căutare.
 - `choose-vault` pentru a deschide administratorul de seifuri.
+- `capture` pentru a deschide Captura rapidă (doar pe mobil).
 
 > [!warning] Codificare
 > Asigurați-vă că valorile sunt codificate corect ca URI. De exemplu, caracterele de bară oblică `/` trebuie codificate ca `%2F`, iar caracterele spațiu trebuie codificate ca `%20`.
@@ -160,6 +161,29 @@ Acțiunea `choose-vault` deschide [[Gestionează seifurile|administratorul de se
 ### Exemple
 
 - `obsidian://choose-vault`
+
+## Captură rapidă
+
+Acțiunea `capture` deschide [[Captură rapidă]] pe mobil. Necesită iOS sau iPadOS 26 sau mai recent, sau Android 8.0 sau mai recent.
+
+### Exemple
+
+- `obsidian://capture`
+  Aceasta deschide Captura rapidă pentru captură de text folosind ultima locație de captură utilizată.
+- `obsidian://capture?type=text&location=Inbox`
+  Aceasta deschide Captura rapidă pentru captură de text în locația de captură numită `Inbox`.
+- `obsidian://capture?type=voice&location=Daily%20Notes`
+  Aceasta deschide Captura rapidă și pornește captura vocală în locația de captură numită `Daily Notes`.
+- `obsidian://capture?type=showNewLocation`
+  Aceasta deschide Captura rapidă direct la formularul de creare a unei noi locații de captură.
+
+### Parametri
+
+- `type` (opțional) determină modul de captură.
+  - `type=text` (implicit) deschide captura de text.
+  - `type=voice` deschide captura vocală și pornește înregistrarea.
+  - `type=showNewLocation` deschide formularul de creare a unei noi locații de captură.
+- `location` (opțional) numele unei locații de captură salvate. Ignorat când `type=showNewLocation`.
 
 ## Integrare cu Hook
 

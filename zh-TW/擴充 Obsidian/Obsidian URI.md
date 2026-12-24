@@ -19,6 +19,7 @@ obsidian://action?param1=value&param2=value
 - `unique`：建立新的唯一筆記。
 - `search`：開啟搜尋。
 - `choose-vault`：開啟保管庫管理器。
+- `capture`：開啟快速擷取（僅限行動裝置）。
 
 > [!warning] 編碼
 > 請確保你的值已正確進行 URI 編碼。例如，斜線字元 `/` 必須編碼為 `%2F`，空格字元必須編碼為 `%20`。
@@ -158,6 +159,29 @@ Obsidian 可以為目前的筆記建立 `open` URI，這樣你就不需要自己
 ### 範例
 
 - `obsidian://choose-vault`
+
+## 快速擷取
+
+`capture` 動作會在行動裝置上開啟[[快速擷取]]。需要 iOS 或 iPadOS 26 以上版本，或 Android 8.0 以上版本。
+
+### 範例
+
+- `obsidian://capture`
+  這會開啟快速擷取，使用你上次使用的擷取位置進行文字擷取。
+- `obsidian://capture?type=text&location=Inbox`
+  這會開啟快速擷取，將文字擷取至名為 `Inbox` 的擷取位置。
+- `obsidian://capture?type=voice&location=Daily%20Notes`
+  這會開啟快速擷取，並開始將語音擷取至名為 `Daily Notes` 的擷取位置。
+- `obsidian://capture?type=showNewLocation`
+  這會開啟快速擷取，直接顯示新增擷取位置的表單。
+
+### 參數
+
+- `type`（選用）決定擷取模式。
+  - `type=text`（預設）開啟文字擷取。
+  - `type=voice` 開啟語音擷取並開始錄音。
+  - `type=showNewLocation` 開啟新增擷取位置的表單。
+- `location`（選用）已儲存的擷取位置名稱。當 `type=showNewLocation` 時會被忽略。
 
 ## 與 Hook 整合
 

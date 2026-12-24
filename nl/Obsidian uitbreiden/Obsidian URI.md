@@ -19,6 +19,7 @@ De parameter `action` is de actie die je wilt uitvoeren. Beschikbare acties zijn
 - `unique` om een nieuwe unieke notitie aan te maken.
 - `search` om een zoekopdracht te openen.
 - `choose-vault` om het kluisbeheer te openen.
+- `capture` om Snel vastleggen te openen (alleen mobiel).
 
 > [!warning] Codering
 > Zorg ervoor dat je waarden correct URI-gecodeerd zijn. Zo moeten schuine strepen `/` worden gecodeerd als `%2F` en spaties als `%20`.
@@ -158,6 +159,29 @@ De actie `choose-vault` opent het [[Kluizen beheren|kluisbeheer]].
 ### Voorbeelden
 
 - `obsidian://choose-vault`
+
+## Snel vastleggen
+
+De actie `capture` opent [[Snel vastleggen]] op mobiel. Vereist iOS of iPadOS 26 of later, of Android 8.0 of later.
+
+### Voorbeelden
+
+- `obsidian://capture`
+  Dit opent Snel vastleggen voor tekstvastlegging met je laatst gebruikte vastleglocatie.
+- `obsidian://capture?type=text&location=Inbox`
+  Dit opent Snel vastleggen voor tekstvastlegging naar de vastleglocatie genaamd `Inbox`.
+- `obsidian://capture?type=voice&location=Daily%20Notes`
+  Dit opent Snel vastleggen en start stemvastlegging naar de vastleglocatie genaamd `Daily Notes`.
+- `obsidian://capture?type=showNewLocation`
+  Dit opent Snel vastleggen direct bij het formulier voor een nieuwe vastleglocatie.
+
+### Parameters
+
+- `type` (optioneel) bepaalt de vastlegmodus.
+  - `type=text` (standaard) opent tekstvastlegging.
+  - `type=voice` opent stemvastlegging en start de opname.
+  - `type=showNewLocation` opent het formulier voor een nieuwe vastleglocatie.
+- `location` (optioneel) de naam van een opgeslagen vastleglocatie. Wordt genegeerd wanneer `type=showNewLocation`.
 
 ## Integratie met Hook
 

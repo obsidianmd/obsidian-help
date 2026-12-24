@@ -19,6 +19,7 @@ obsidian://action?param1=value&param2=value
 - `unique` yeni bir benzersiz not oluşturmak için.
 - `search` bir arama açmak için.
 - `choose-vault` kasa yöneticisini açmak için.
+- `capture` Hızlı Yakalama'yı açmak için (yalnızca Mobil).
 
 > [!warning] Kodlama
 > Değerlerinizin doğru şekilde URI kodlanmış olduğundan emin olun. Örneğin, eğik çizgi karakterleri `/` `%2F` olarak ve boşluk karakterleri `%20` olarak kodlanmalıdır.
@@ -158,6 +159,29 @@ Obsidian URL'sini aşağıdaki yollardan herhangi biriyle kopyalayabilirsiniz.
 ### Örnekler
 
 - `obsidian://choose-vault`
+
+## Hızlı Yakalama
+
+`capture` eylemi mobilde [[Hızlı Yakalama]]'yı açar. iOS veya iPadOS 26 ya da üstü veya Android 8.0 ya da üstü gerektirir.
+
+### Örnekler
+
+- `obsidian://capture`
+  Bu, son kullandığınız yakalama konumunu kullanarak metin yakalama için Hızlı Yakalama'yı açar.
+- `obsidian://capture?type=text&location=Inbox`
+  Bu, `Inbox` adlı yakalama konumuna metin yakalama için Hızlı Yakalama'yı açar.
+- `obsidian://capture?type=voice&location=Daily%20Notes`
+  Bu, `Daily Notes` adlı yakalama konumuna sesli yakalama için Hızlı Yakalama'yı açar ve kayda başlar.
+- `obsidian://capture?type=showNewLocation`
+  Bu, Hızlı Yakalama'yı doğrudan yeni yakalama konumu formuna açar.
+
+### Parametreler
+
+- `type` (isteğe bağlı) yakalama modunu belirler.
+  - `type=text` (varsayılan) metin yakalamayı açar.
+  - `type=voice` sesli yakalamayı açar ve kayda başlar.
+  - `type=showNewLocation` yeni yakalama konumu formunu açar.
+- `location` (isteğe bağlı) kayıtlı bir yakalama konumunun adı. `type=showNewLocation` olduğunda yok sayılır.
 
 ## Hook ile Entegrasyon
 

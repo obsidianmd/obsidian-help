@@ -19,6 +19,7 @@ Parameter `action` je akcia, ktorú chcete vykonať. Dostupné akcie zahŕňajú
 - `unique` na vytvorenie novej jedinečnej poznámky.
 - `search` na otvorenie vyhľadávania.
 - `choose-vault` na otvorenie správcu trezorov.
+- `capture` na otvorenie Rýchleho zachytenia (iba mobil).
 
 > [!warning] Kódovanie
 > Uistite sa, že vaše hodnoty sú správne URI kódované. Napríklad lomky `/` musia byť kódované ako `%2F` a medzery musia byť kódované ako `%20`.
@@ -158,6 +159,29 @@ Akcia `choose-vault` otvorí [[Spravovať trezory|správcu trezorov]].
 ### Príklady
 
 - `obsidian://choose-vault`
+
+## Rýchle zachytenie
+
+Akcia `capture` otvorí [[Rýchle zachytenie]] na mobilnom zariadení. Vyžaduje iOS alebo iPadOS 26 alebo novší, alebo Android 8.0 alebo novší.
+
+### Príklady
+
+- `obsidian://capture`
+  Toto otvorí Rýchle zachytenie pre textové zachytenie s použitím naposledy použitého umiestnenia zachytenia.
+- `obsidian://capture?type=text&location=Inbox`
+  Toto otvorí Rýchle zachytenie pre textové zachytenie do umiestnenia zachytenia s názvom `Inbox`.
+- `obsidian://capture?type=voice&location=Daily%20Notes`
+  Toto otvorí Rýchle zachytenie a spustí hlasové zachytenie do umiestnenia zachytenia s názvom `Daily Notes`.
+- `obsidian://capture?type=showNewLocation`
+  Toto otvorí Rýchle zachytenie priamo na formulár nového umiestnenia zachytenia.
+
+### Parametre
+
+- `type` (voliteľné) určuje režim zachytenia.
+  - `type=text` (predvolené) otvorí textové zachytenie.
+  - `type=voice` otvorí hlasové zachytenie a spustí nahrávanie.
+  - `type=showNewLocation` otvorí formulár nového umiestnenia zachytenia.
+- `location` (voliteľné) názov uloženého umiestnenia zachytenia. Ignoruje sa pri `type=showNewLocation`.
 
 ## Integrácia s Hook
 

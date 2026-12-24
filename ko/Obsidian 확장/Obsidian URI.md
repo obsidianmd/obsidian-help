@@ -19,6 +19,7 @@ obsidian://action?param1=value&param2=value
 - `unique` 새 고유 노트를 생성해요.
 - `search` 검색을 열어요.
 - `choose-vault` 보관함 관리자를 열어요.
+- `capture` 빠른 캡처를 열어요(모바일 전용).
 
 > [!warning] 인코딩
 > 값이 올바르게 URI 인코딩되었는지 확인하세요. 예를 들어, 슬래시 문자 `/`는 `%2F`로, 공백 문자는 `%20`으로 인코딩해야 해요.
@@ -158,6 +159,29 @@ Obsidian은 활성 노트에 대한 `open` URI를 자동으로 생성할 수 있
 ### 예시
 
 - `obsidian://choose-vault`
+
+## 빠른 캡처
+
+`capture` 작업은 모바일에서 [[빠른 캡처]]를 열어요. iOS 또는 iPadOS 26 이상, 또는 Android 8.0 이상이 필요해요.
+
+### 예시
+
+- `obsidian://capture`
+  마지막으로 사용한 캡처 위치를 사용하여 텍스트 캡처를 위한 빠른 캡처를 열어요.
+- `obsidian://capture?type=text&location=Inbox`
+  `Inbox`라는 이름의 캡처 위치로 텍스트 캡처를 위한 빠른 캡처를 열어요.
+- `obsidian://capture?type=voice&location=Daily%20Notes`
+  `Daily Notes`라는 이름의 캡처 위치로 빠른 캡처를 열고 음성 캡처를 시작해요.
+- `obsidian://capture?type=showNewLocation`
+  새 캡처 위치 양식으로 직접 빠른 캡처를 열어요.
+
+### 매개변수
+
+- `type` (선택사항)은 캡처 모드를 결정해요.
+  - `type=text` (기본값)은 텍스트 캡처를 열어요.
+  - `type=voice`는 음성 캡처를 열고 녹음을 시작해요.
+  - `type=showNewLocation`은 새 캡처 위치 양식을 열어요.
+- `location` (선택사항)은 저장된 캡처 위치의 이름이에요. `type=showNewLocation`일 때는 무시돼요.
 
 ## Hook과 통합
 
