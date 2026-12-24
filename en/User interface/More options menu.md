@@ -95,4 +95,4 @@ The mobile menu also has these items.
 - **Copy as Markdown** copies the whole note, including its properties.
 - **Share** shares the note using your device's share sheet.
 
-To close or pin a tab on a phone, use the tab switcher. See [[Mobile app#Navigation bar|Navigation bar]].
+To close or pin a tab on a phone, use the tab switcher. See [[Navigation#Navigation bar|Navigation bar]].

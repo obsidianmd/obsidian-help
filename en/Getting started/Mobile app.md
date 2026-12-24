@@ -20,57 +20,20 @@ For mobile and OS-specific features, see the following pages:
 - [[Widgets]]
 - [[Quick capture]]
 - [[Share sheet]]
+- [[Navigation]]
 - [[Keyboard]]
 
 ## Native interface
 
-On phones, Obsidian can use your system's own interface. The native interface is on by default and needs one of these:
+On phones, Obsidian can use your system's own interface. It's on by default on iPhones with iOS 26 or later, and on Android phones with Android 12 or later.
 
-- **iPhone** — iOS 26 or later. Uses iOS buttons, menus, dialogs, and search fields.
-- **Android phones** — Android 12 or later. Uses Android's bars, menus, and dialogs in your theme's colors.
-
-On iPhone, your [[Themes|theme]] doesn't change the native buttons and menus.
+On iPhone, the native interface uses iOS buttons, menus, dialogs, and search fields. Your [[Themes|theme]] doesn't change them. On Android, it uses Android's bars, menus, and dialogs in your theme's colors.
 
 To use Obsidian's own interface on either system, open **[[Settings]] → Interface** and turn off **Native interface**.
 
-## Navigation bar
+## Navigation
 
-The navigation bar is at the bottom of the screen on phones. It shows when you're not editing.
-
-With the native interface, the navigation bar has these buttons by default:
-
-- **Tabs** shows your open tabs. Press and hold it to open a new tab or close tabs.
-- ![[lucide-search.svg#icon]] **Quick switcher** finds or creates a note. See [[Quick switcher]].
-- ![[lucide-chevron-left.svg#icon]] **Back** and ![[lucide-chevron-right.svg#icon]] **Forward** move through the tab's history. They only appear when there's somewhere to go. Press and hold either one to see the history.
-- ![[lucide-plus.svg#icon]] **New** creates a note, [[Introduction to Bases|base]], or [[Canvas|canvas]], or opens [[Quick capture]].
-
-### Switch tabs
-
-Swipe left or right on the navigation bar to move to the next or previous tab. This works with the native interface on or off.
-
-To see all your tabs, select the tabs button. For more about tabs, see [[Tabs]].
-
-### Customize the navigation bar
-
-You can choose which buttons appear in the navigation bar, and add any command. This setting needs the native interface, and isn't available on iPhone Duo.
-
-1. Open **[[Settings]] → Interface → Navigation**.
-2. Drag a button to move it, or remove the ones you don't use.
-3. Select **Add a command...** to add a button for a command.
-
-Buttons that don't fit go in a **More options** ![[lucide-more-horizontal.svg#icon]] menu next to the **New** button, which always stays on the bar.
-
-To bring back a default button, select it under **Defaults**. To undo all your changes, select **Restore default**.
-
-### Ribbon actions
-
-With the native interface on, phones don't have a ribbon menu. Run those actions from the [[Command palette]], or add them to the navigation bar.
-
-With the native interface off, select **Open menu** ![[lucide-menu.svg#icon]] at the end of the navigation bar. See [[Ribbon#Mobile|Customize the ribbon on mobile]].
-
-### Sidebars
-
-For detailed information about how sidebars work on mobile, see [[Sidebar#Open hidden sidebars#Mobile and smaller tablets|Opening sidebars on mobile]].
+On phones, open the sidebars from the top of the screen, and use the navigation bar at the bottom to switch tabs, find notes, and create new ones. See [[Navigation]].
 
 ## iPhone Duo
 
