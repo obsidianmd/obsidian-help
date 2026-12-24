@@ -11,14 +11,13 @@ When you select the note to merge into, you can choose between the following met
 
 - `Enter`: Adds the source note at the _end_ to the destination note.
 - `Shift+Enter`: Adds the source note at the _start_ of the destination note.
-- `Ctrl+Enter` (or `Cmd+Enter` on macOS): Creates a new note with the content of the source note.
 
 To merge the active note with another note in your vault:
 
 **File explorer**
 
 1. In the File explorer, right-click the note you want to merge.
-2. Click **Merge entire file with...**.
+2. Click **Merge file with...**.
 3. Select the note you want to merge into.
 4. Click **Merge** to confirm.
 
@@ -29,8 +28,16 @@ To merge the active note with another note in your vault:
 3. Select the note you want to merge into.
 4. Click **Merge** to confirm.
 
+Before merging, Note composer asks you to confirm and tells you what happens to the source note. To keep both notes and put their combined contents in a separate note, select **Into new note** instead of **Merge**.
+
 > [!tip] Tip
-> By default, Note composer asks you to confirm when merging notes. If you disable the confirmation, and you merge a note by mistake, you can still recover it with the [[File recovery]] plugin.
+> If you merge a note by mistake, you can recover it with the [[File recovery]] plugin.
+
+### Merge several notes
+
+1. In the File explorer, select two or more notes. Hold `Alt` (or `Option` on macOS) to select them one by one, or `Shift` to select a range.
+2. Right-click the selection, and then select **Merge N notes**, where N is the number of notes.
+3. Select **Merge** to combine them into the first note you selected, or **Into new note** to combine them in a new note and keep the originals.
 
 ## Extract note
 

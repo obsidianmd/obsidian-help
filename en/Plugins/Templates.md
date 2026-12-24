@@ -79,7 +79,7 @@ tags:
 
 ## Insert a template into the active note
 
-> [!todo] [[#Set your template folder]] before inserting a template.
+> [!todo] [[#Set your template folder]] before inserting a template. The **Insert template** command only appears once the folder is set and you're editing a note.
 
 1. Open the [[Command palette]] and run **Templates: Insert template**.
 2. Select the template to insert at the cursor position in the active note.
@@ -87,6 +87,8 @@ tags:
 To insert templates with a keyboard shortcut, [[Hotkeys#Set a hotkey|set a hotkey]] for `Templates: Insert template`.
 
 The content of the template is inserted at your current cursor position. If your cursor is not in the note body, the content is inserted at your last cursor position.
+
+To start every new note from the same template, set a [[Settings#Default template for new notes|default template for new notes]].
 
 ### Template properties
 

@@ -57,8 +57,8 @@ To filter results using the less than (`<`) and greater than (`>`) operators, su
 - `meeting [duration:<5]` returns files where meeting is present, and duration is less than 5.
 - `meeting [duration:>5]` returns files where meeting is present, and duration is greater than 5.
 
-> [!tip]- Explain search term
-> If you need to troubleshoot a complex search term, you can click **Explain search term** in Search for an explanation of your search term.
+> [!tip]- Explain search terms
+> To troubleshoot a complex search, select **More options** ![[lucide-more-horizontal.svg#icon]] next to the search box, and then select **Explain search terms**. On mobile, the menu is next to the sidebar's view switcher.
 
 ## Search operators
 
@@ -106,7 +106,7 @@ Both property and value allow sub-queries, such as parentheses for grouping, the
 
 ## Change case sensitivity
 
-By default, search terms are not case sensitive. If you want to search for the exact case of your search term, select **Match case** ![[obsidian-icon-upper-lowercase.svg#icon]] inside the search bar.
+By default, search terms are not case sensitive. If you want to search for the exact case of your search term, select **Match case** ![[obsidian-icon-upper-lowercase.svg#icon]] inside the search box. You can also find it under **More options** ![[lucide-more-horizontal.svg#icon]].
 
 This setting can be toggled. If **Match case** icon is highlighted, that means you’re currently doing a case sensitive search.
 
@@ -114,10 +114,11 @@ This setting can be toggled. If **Match case** icon is highlighted, that means y
 
 1. Enter a [[#Search terms|search term]].
 2. Under the search field, select the dropdown on the right.
-3. Select the sort order you want. Default is "File name (A to Z)".
+3. Select the sort order you want. Default is "Relevance".
 
 The following options are available:
 
+- Relevance
 - File name (A to Z)
 - File name (Z to A)
 - Modified time (new to old)
@@ -148,13 +149,15 @@ For more information on how to write regular expressions, refer to FreeCodeCamp'
 
 ## Configure search settings
 
-To configure Search, select **Search settings** ![[lucide-sliders-horizontal.svg#icon]] on the right side of the search bar to see the toggles.
+To configure Search, select **More options** ![[lucide-more-horizontal.svg#icon]] next to the search box. On mobile, the menu is next to the sidebar's view switcher.
 
-| Setting                 | Description                                                                 |
-|-------------------------|-----------------------------------------------------------------------------|
-| **Explain search term** | Breaks down the search terms and explains it in plain text.                 |
-| **Collapse results**    | Toggles whether to show the search context.                                 |
-| **Show more context**   | Expands the search result to show more text around the match.               |
+| Setting                  | Description                                                   |
+|--------------------------|---------------------------------------------------------------|
+| **Match case**           | Only finds text with the same capitalization.                 |
+| **Collapse results**     | Hides the matching text under each file name.                 |
+| **Show more context**    | Shows more text around each match.                            |
+| **Explain search terms** | Explains your search term in plain text.                      |
+| **Sort**                 | Changes the [[#Change result sort order\|order of the results]]. |
 
 ## Embed search results in a note
 
