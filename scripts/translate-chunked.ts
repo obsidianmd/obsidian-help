@@ -17,9 +17,9 @@
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
+import { loadLLMConfig, callLLM } from "./llm.ts";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
-const SCRIPTS_DIR = import.meta.dirname;
 
 // ─── Args ────────────────────────────────────────────────────────────────────
 
@@ -32,30 +32,6 @@ const chunkSize = chunkSizeIdx !== -1 ? parseInt(args[chunkSizeIdx + 1]) : 120;
 if (!locale || !enRelPath) {
   console.error("Usage: npx tsx scripts/translate-chunked.ts <locale> <en-relative-path> [--chunk-size N]");
   console.error('Example: npx tsx scripts/translate-chunked.ts km "Bases/Bases syntax.md"');
-  process.exit(1);
-}
-
-// ─── Config ──────────────────────────────────────────────────────────────────
-
-// Load .env
-const envPath = path.resolve(ROOT, ".env");
-if (fs.existsSync(envPath)) {
-  for (const line of fs.readFileSync(envPath, "utf8").split("\n")) {
-    const m = line.match(/^([^#=]+)=(.*)$/);
-    if (m) process.env[m[1].trim()] = m[2].trim();
-  }
-}
-
-const configPath = path.join(SCRIPTS_DIR, "llm-config.json");
-const configFile: Record<string, string> = fs.existsSync(configPath)
-  ? JSON.parse(fs.readFileSync(configPath, "utf8"))
-  : {};
-const apiKey = process.env.ANTHROPIC_API_KEY ?? configFile.apiKey ?? "";
-const model = process.env.LLM_MODEL ?? configFile.model ?? "claude-opus-4-6";
-const apiEndpoint = process.env.LLM_API_ENDPOINT ?? configFile.apiEndpoint ?? "https://api.anthropic.com/v1/messages";
-
-if (!apiKey) {
-  console.error("No API key found. Set ANTHROPIC_API_KEY or add apiKey to scripts/llm-config.json");
   process.exit(1);
 }
 
@@ -73,27 +49,7 @@ const LANGUAGE_NOTES: Record<string, string> = {
   ko: "Use 해요체 (endings: -아요/어요/해요/이에요/예요). Do NOT use 합니다체.",
 };
 
-// ─── LLM ─────────────────────────────────────────────────────────────────────
-
-async function callLLM(system: string, user: string): Promise<string> {
-  const res = await fetch(apiEndpoint, {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-      "x-api-key": apiKey,
-      "anthropic-version": "2023-06-01",
-    },
-    body: JSON.stringify({
-      model,
-      max_tokens: 8192,
-      system,
-      messages: [{ role: "user", content: user }],
-    }),
-  });
-  if (!res.ok) throw new Error(`API error ${res.status}: ${await res.text()}`);
-  const json = await res.json() as { content: Array<{ text: string }> };
-  return json.content[0].text;
-}
+// ─── Prompt ─────────────────────────────────────────────────────────────────────
 
 function buildSystemPrompt(langCode: string): string {
   const langName = LANGUAGE_NAMES[langCode] ?? langCode;
@@ -170,6 +126,12 @@ function findLocaleFile(enFile: string, localeDir: string): string | null {
 // ─── Main ─────────────────────────────────────────────────────────────────────
 
 async function main() {
+  const config = loadLLMConfig();
+  if (!config) {
+    console.error("No LLM configured. Set OPENAI_API_KEY, ANTHROPIC_API_KEY, LLM_PROVIDER=codex, or add apiKey to scripts/llm-config.json.");
+    process.exit(1);
+  }
+
   const enFile = path.join(ROOT, "en", enRelPath);
   if (!fs.existsSync(enFile)) {
     console.error(`EN file not found: ${enFile}`);
@@ -193,7 +155,7 @@ async function main() {
   const chunks = splitIntoChunks(enContent, chunkSize);
 
   console.log(`Translating ${path.relative(ROOT, localeFile)}`);
-  console.log(`  Language: ${langName} | Model: ${model} | Chunks: ${chunks.length} (max ${chunkSize} lines each)`);
+  console.log(`  Language: ${langName} | Model: ${config.model} | Chunks: ${chunks.length} (max ${chunkSize} lines each)`);
 
   const system = buildSystemPrompt(locale);
   let translated = "";
@@ -201,7 +163,7 @@ async function main() {
   for (let i = 0; i < chunks.length; i++) {
     const lineCount = chunks[i].split("\n").length;
     process.stdout.write(`  Chunk ${i + 1}/${chunks.length} (${lineCount} lines)... `);
-    const result = await callLLM(system, chunks[i]);
+    const result = await callLLM(config, system, chunks[i]);
     translated += (i > 0 ? "\n" : "") + result;
     console.log("✓");
     if (i < chunks.length - 1) await new Promise(r => setTimeout(r, 1000));

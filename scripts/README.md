@@ -9,7 +9,7 @@ Localization and publishing toolchain for the obsidian-help repo. All scripts ar
 | [translate-filenames.ts](#translate-filenamests) | Translate EN file/folder names and save to `filenames.txt` |
 | [sync-locale.ts](#sync-localets) | Sync locale structure and frontmatter from EN |
 | [migrate-locale.ts](#migrate-localets) | Add redirect aliases for old paths after restructuring |
-| [translate-locale.ts](#translate-localets) | Translate EN content to a locale via Claude API |
+| [translate-locale.ts](#translate-localets) | Translate EN content to a locale via LLM |
 | [rewrite-urls.ts](#rewrite-urlsts) | Rewrite obsidian.md links to locale-specific URLs |
 | [build-publish-js.ts](#build-publish-jsts) | Generate locale `publish.js` from base and locale strings |
 | [publish-all.ts](#publish-allts) | Publish all locales to Obsidian Publish |
@@ -20,7 +20,7 @@ Localization and publishing toolchain for the obsidian-help repo. All scripts ar
 | --- | --- |
 | [sync-locale.ts](#sync-localets) | Sync locale structure and frontmatter from EN |
 | [apply-diff-locale.ts](#apply-diff-localets) | Propagate EN git diff changes to a locale |
-| [translate-locale.ts](#translate-localets) | Translate EN content to a locale via Claude API |
+| [translate-locale.ts](#translate-localets) | Translate EN content to a locale via LLM |
 | [check-links.ts](#check-linksts) | Validate wikilink targets in a locale |
 | [check-terms.ts](#check-termsts) | Check for unofficial feature/plugin name translations |
 | [build-publish-js.ts](#build-publish-jsts) | Generate locale `publish.js` from base and locale strings |
@@ -90,7 +90,7 @@ npx tsx scripts/migrate-locale.ts <locale> [--apply] [--commit <sha>]
 
 ## translate-locale.ts
 
-Translates EN markdown content into a locale using the Claude API. Reads stubs created by `sync-locale.ts` and writes fully translated files.
+Translates EN markdown content into a locale using an LLM. Reads stubs created by `sync-locale.ts` and writes fully translated files.
 
 ```bash
 npx tsx scripts/translate-locale.ts <locale> [options]
@@ -140,11 +140,19 @@ npx tsx scripts/apply-diff-locale.ts <locale> [--from <git-ref>] [--dry-run]
 
 - `--from <ref>`: compare against a specific git ref (default: HEAD, i.e. uncommitted changes)
 - Pure removals (paragraphs, callouts, headings) are applied structurally without the LLM
-- Additions and mixed changes are sent to Claude for intelligent translation
+- Additions and mixed changes are sent to the LLM for translation
 - Skips files that are still unlocalized stubs
 - Adds 1-second delay between LLM calls to respect rate limits
 
 When run with `--from`, unfinished pages and their starting commit SHAs are saved in `scripts/pending/<locale>.json` before processing and removed one by one as each page finishes. If a run fails partway (for example, when the API credit balance runs out), the next `--from` run resumes those pending pages from their recorded commits instead of retranslating already finished pages, and deletes the file once it is empty. To finish an interrupted run from the GitHub Actions tab, run the workflow manually with `from_ref` left empty. Do not use "Re-run jobs", because that starts from the old commit instead of continuing from the saved progress.
+
+To finish pending pages locally with Codex:
+
+```bash
+LLM_PROVIDER=codex npx tsx scripts/apply-diff-locale.ts <locale> --from HEAD
+```
+
+This uses your Codex login instead of an API key.
 
 ---
 
@@ -225,4 +233,4 @@ npx tsx scripts/publish-all.ts [--dry-run] [locale ...]
 
 ## Configuration
 
-LLM-backed scripts (`translate-locale.ts`, `translate-filenames.ts`, `apply-diff-locale.ts`) read API settings from `scripts/llm-config.json`. Copy `llm-config.example.json` to get started.
+LLM-backed scripts (`translate-locale.ts`, `translate-filenames.ts`, `apply-diff-locale.ts`) default to OpenAI (`gpt-6.2-sol`), with Anthropic (`claude-opus-4-6`) as a fallback. Set `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, or `LLM_PROVIDER=codex` (which uses your Codex login instead of an API key). You can also configure settings in `scripts/llm-config.json` (copy `llm-config.example.json` to get started). Optional overrides: `LLM_PROVIDER`, `LLM_MODEL`, and `LLM_API_ENDPOINT`.
