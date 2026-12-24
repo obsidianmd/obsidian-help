@@ -20,7 +20,7 @@ Anda dapat menambahkan lampiran ke brankas Anda dengan berbagai cara. Hanya [[Fo
 
 ## Menambahkan lampiran di seluler
 
-Saat mengedit catatan, pilih **Sisipkan lampiran** ![[lucide-paperclip.svg#icon]] di [[Papan ketik#Editor toolbar|bilah alat editor]], lalu pilih apa yang ingin ditambahkan:
+Saat mengedit catatan, pilih **Sisipkan lampiran** ![[lucide-paperclip.svg#icon]] di [[Papan ketik#Bilah alat editor|bilah alat editor]], lalu pilih apa yang ingin ditambahkan:
 
 - **File** — Pilih file dari perangkat Anda.
 - **Gambar** — Sketsa dengan pena, spidol, dan penghapus. Di Android, memerlukan versi 7 atau lebih baru.

@@ -2925,3 +2925,23 @@ translation=ជ្រើសរើសអត្ថបទ
 [heading.keyboard/Edit tables]
 original=Edit tables
 translation=កែសម្រួលតារាង
+
+[heading.navigation/Header]
+original=Header
+translation=បឋមកថា
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=របាររុករក
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=របារចំហៀង
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=ប្តូរផ្ទាំង
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=ឧបករណ៍ប្តូរផ្ទាំង

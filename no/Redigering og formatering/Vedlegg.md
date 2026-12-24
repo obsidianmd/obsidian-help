@@ -18,7 +18,7 @@ Du kan legge til vedlegg i hvelvet ditt på flere måter. Kun [[Aksepterte filfo
 
 ## Legg til et vedlegg på mobil
 
-Mens du redigerer et notat, velg **Sett inn vedlegg** ![[lucide-paperclip.svg#icon]] i [[Tastatur#Editor toolbar|verktøylinjen for redigering]], og velg deretter hva du vil legge til:
+Mens du redigerer et notat, velg **Sett inn vedlegg** ![[lucide-paperclip.svg#icon]] i [[Tastatur#Verktøylinje for redigering|verktøylinjen for redigering]], og velg deretter hva du vil legge til:
 
 - **Filer** — Velg filer fra enheten din.
 - **Tegning** — Tegn med penn, tusj og viskelær. På Android kreves versjon 7 eller nyere.

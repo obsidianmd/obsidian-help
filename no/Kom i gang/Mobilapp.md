@@ -19,57 +19,20 @@ For mobil- og OS-spesifikke funksjoner, se følgende sider:
 - [[Widgeter]]
 - [[Hurtignotat]]
 - [[Del-ark]]
+- [[Navigasjon]]
 - [[Tastatur]]
 
 ## Systemets brukergrensesnitt
 
-På telefoner kan Obsidian bruke systemets eget grensesnitt. Det native grensesnittet er på som standard og krever ett av følgende:
+På telefoner kan Obsidian bruke systemets eget grensesnitt. Det er på som standard på iPhones med iOS 26 eller nyere, og på Android-telefoner med Android 12 eller nyere.
 
-- **iPhone** — iOS 26 eller nyere. Bruker knapper, menyer, dialogbokser og søkefelt fra iOS.
-- **Android-telefoner** — Android 12 eller nyere. Bruker linjer, menyer og dialogbokser fra Android med fargene fra temaet ditt.
-
-På iPhone endrer ikke [[Temaer|temaet]] ditt de native knappene og menyene.
+På iPhone bruker det native grensesnittet knapper, menyer, dialogbokser og søkefelt fra iOS. [[Temaer|Temaet]] ditt endrer dem ikke. På Android bruker det linjer, menyer og dialogbokser fra Android med fargene fra temaet ditt.
 
 For å bruke Obsidians eget grensesnitt på begge systemer, åpne **[[Innstillinger]] → Grensesnitt** og slå av **Systemets brukergrensesnitt**.
 
-## Navigasjonslinje
+## Navigasjon
 
-Navigasjonslinjen er nederst på skjermen på telefoner. Den vises når du ikke redigerer.
-
-Med det native grensesnittet har navigasjonslinjen disse knappene som standard:
-
-- **Faner** viser de åpne fanene dine. Trykk og hold for å åpne en ny fane eller lukke faner.
-- ![[lucide-search.svg#icon]] **Hurtigåpner** finner eller oppretter et notat. Se [[Hurtigåpner]].
-- ![[lucide-chevron-left.svg#icon]] **Tilbake** og ![[lucide-chevron-right.svg#icon]] **Frem** beveger seg gjennom fanens historikk. De vises bare når det er et sted å gå. Trykk og hold på en av dem for å se historikken.
-- ![[lucide-plus.svg#icon]] **Ny** oppretter et notat, en [[Introduksjon til Bases|base]] eller et [[Canvas|canvas]], eller åpner [[Hurtignotat]].
-
-### Bytt faner
-
-Sveip til venstre eller høyre på navigasjonslinjen for å gå til neste eller forrige fane. Dette fungerer med det native grensesnittet på eller av.
-
-For å se alle fanene dine, velg faneknappen. For mer om faner, se [[Faner]].
-
-### Tilpass navigasjonslinjen
-
-Du kan velge hvilke knapper som vises i navigasjonslinjen, og legge til hvilken som helst kommando. Denne innstillingen krever det native grensesnittet, og er ikke tilgjengelig på iPhone Duo.
-
-1. Åpne **[[Innstillinger]] → Grensesnitt → Navigasjon**.
-2. Dra en knapp for å flytte den, eller fjern de du ikke bruker.
-3. Velg **Legg til en kommando…** for å legge til en knapp for en kommando.
-
-Knapper som ikke får plass havner i en **Flere valg** ![[lucide-more-horizontal.svg#icon]]-meny ved siden av **Ny**-knappen, som alltid forblir på linjen.
-
-For å hente tilbake en standardknapp, velg den under **Standardvalg**. For å angre alle endringene dine, velg **Tilbake til standard**.
-
-### Verktøylinjehandlinger
-
-Med det native grensesnittet på har telefoner ingen båndmeny. Kjør disse handlingene fra [[Kommandovelger|kommandovelgeren]], eller legg dem til i navigasjonslinjen.
-
-Med det native grensesnittet av, velg **Åpne meny** ![[lucide-menu.svg#icon]] på slutten av navigasjonslinjen. Se [[Bånd#Mobil|Tilpass båndet på mobil]].
-
-### Sidefelt
-
-For detaljert informasjon om hvordan sidefelt fungerer på mobil, se [[Sidefelt#Åpne skjulte sidefelt#Mobil og mindre nettbrett|Åpne sidefelt på mobil]].
+På telefoner åpner du sidefeltene fra toppen av skjermen, og bruker navigasjonslinjen nederst for å bytte faner, finne notater og opprette nye. Se [[Navigasjon]].
 
 ## iPhone Duo
 

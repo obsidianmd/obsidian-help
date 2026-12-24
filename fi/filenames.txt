@@ -310,6 +310,10 @@ translation=Lisää vaihtoehtoja -valikko
 original=Multiple cursors
 translation=Useita kohdistimia
 
+[file.navigation]
+original=Navigation
+translation=Navigointi
+
 [file.obsidian]
 original=About Obsidian
 translation=Tietoa Obsidianista

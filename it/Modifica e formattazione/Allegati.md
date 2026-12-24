@@ -20,7 +20,7 @@ Puoi aggiungere allegati alla tua cassaforte in diversi modi. Solo i [[Formati d
 
 ## Aggiungere un allegato su mobile
 
-Durante la modifica di una nota, seleziona **Inserisci allegato** ![[lucide-paperclip.svg#icon]] nella [[Tastiera#Editor toolbar|barra degli strumenti dell'editor]], e poi scegli cosa aggiungere:
+Durante la modifica di una nota, seleziona **Inserisci allegato** ![[lucide-paperclip.svg#icon]] nella [[Tastiera#Barra degli strumenti dell'editor|barra degli strumenti dell'editor]], e poi scegli cosa aggiungere:
 
 - **File** — Scegli file dal tuo dispositivo.
 - **Disegno** — Disegna con penna, pennarello e gomma. Su Android, richiede la versione 7 o successiva.

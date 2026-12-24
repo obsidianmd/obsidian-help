@@ -8,8 +8,8 @@ A [[Alap bővítmények|Gyors váltó]] egy [[Alap bővítmények|alap bővítm�
 
 A Gyors váltó többféleképpen nyitható meg, ha engedélyezve van:
 - Nyomja meg a `Ctrl+O` (vagy macOS-en a `Cmd+O`) billentyűkombinációt a Gyors váltó megnyitásához;
-- A [[Szalag|szalagon]] kattintson a **Gyors váltó megnyitása** ![[lucide-file-search.svg#icon]] gombra;
-- Mobilon, ha nem szerkeszt jegyzetet, koppintson a plusz ikonra az alkalmazás alsó részének közepén.
+- Asztali gépen válassza a **Fájl** → **Gyors megnyitás...** menüpontot az alkalmazás menüjében;
+- Telefonon, ha nem szerkeszt jegyzetet, koppintson a ![[lucide-search.svg#icon]] ikonra a [[Navigáció#Navigation bar|navigációs sávon]].
 
 ## Jegyzet megnyitása a Gyors váltóval
 
@@ -31,3 +31,13 @@ A kiválasztott jegyzetet új lapon nyithatja meg a `Ctrl+Enter` (vagy macOS-en 
 
 > [!info] Kizárt fájlok
 > A [[Beállítások#Kizárt fájlok|Kizárt fájlok]] mintáinak megfelelő fájlok hátrasorolódnak a Gyors váltó találataiban.
+
+## Fájl menüjének keresése
+
+Műveleteket végezhet egy fájlon, például átnevezést vagy áthelyezést, anélkül, hogy először megnyitná.
+
+1. [[#A Gyors váltó megnyitása|Nyissa meg a Gyors váltót]] és keresse meg a fájlt.
+2. Nyomja meg a `Jobbra` nyílbillentyűt a fájl menüjében való kereséshez. iPhone-on a [[Mobilalkalmazás#Native interface|natív felülettel]] húzza balra a fájlt.
+3. Gépeljen egy művelet kereséséhez, majd válassza ki vagy nyomja meg az `Enter` billentyűt.
+
+Az aktív fájl menüjében való kereséshez futtassa a **Gyors váltó: Keresés az aktuális fájl menüjében** parancsot a [[Parancspaletta|parancspalettából]].

@@ -19,9 +19,7 @@ Op desktop kun je ook met de rechtermuisknop op het tabblad van de notitie klikk
 
 ### Weergave en lay-out
 
-- **Teruglinks in document** toont de teruglinks van de notitie binnen de notitie. Hiervoor is de Terugverwijzing-plug-in nodig. Zie [[Terugverwijzing#Teruglinks weergeven in een notitie|Teruglinks weergeven in een notitie]].
 - **Leesweergave** en **Bronmodus** veranderen hoe de notitie eruitziet en hoe je deze bewerkt. Zie [[Weergaven en bewerkingsmodus]].
-- **Rechts opdelen** en **Beneden opdelen** openen de notitie in een nieuw paneel. Zie [[Tabbladen]].
 - **Open in nieuw venster** opent de notitie in een eigen venster. Zie [[Losstaande vensters]].
 
 ### De notitie beheren
@@ -38,7 +36,7 @@ Op desktop kun je ook met de rechtermuisknop op het tabblad van de notitie klikk
 
 ### Zoeken
 
-- **Vinden...** en **Vervangen...** doorzoeken de notitie op tekst en vervangen deze. Zie [[Zoeken en vervangen]].
+- **Zoeken in notitie** doorzoekt de notitie op tekst en kan deze vervangen. Zie [[Zoeken en vervangen]].
 
 ### Paden, geschiedenis en gelinkte weergaven
 
@@ -57,9 +55,17 @@ Op desktop kun je ook met de rechtermuisknop op het tabblad van de notitie klikk
 Klik met de rechtermuisknop op een tabblad om alles hierboven te zien, plus deze items.
 
 - **Sluiten** sluit het tabblad.
+- **Rechts opdelen** en **Beneden opdelen** openen de notitie in een nieuw paneel. Zie [[Tabbladen#Een tabbladgroep splitsen|Een tabbladgroep splitsen]].
 - **Vastmaken** maakt het tabblad vast. Zie [[Tabbladen#Een tabblad vastmaken|Een tabblad vastmaken]].
 - **Linken met tabblad...** koppelt het tabblad met een weergave zoals de lokale grafiek of het overzicht, zodat die weergave dit tabblad volgt.
 - **Verplaatsen naar nieuw venster** verplaatst het tabblad naar een eigen venster.
+
+### Margemenu
+
+Klik met de rechtermuisknop op de lege marge naast een notitie om te veranderen hoe de notitie wordt weergegeven.
+
+- **Leesbare regellengte** en **Regelnummers** veranderen de instelling voor elke notitie. **Regelnummers** verschijnt alleen tijdens het bewerken.
+- **Titelregel**, **Eigenschappen** en **Terugverwijzingen** tonen of verbergen dat onderdeel van de notitie in het huidige tabblad, zonder je instellingen te wijzigen. **Eigenschappen** verschijnt niet in bronmodus, en **Terugverwijzingen** vereist de Terugverwijzingen-plug-in. Zie [[Terugverwijzing#Teruglinks weergeven in een notitie|Teruglinks weergeven in een notitie]].
 
 ## Mobiel
 
@@ -72,7 +78,7 @@ Deze items werken hetzelfde als op desktop.
 - **Verplaats bestand naar ...**
 - **Volledig bestand samenvoegen met...**
 - **Voeg bestandseigenschap toe**
-- **Vinden...** en **Vervangen...**
+- **Zoeken in notitie**
 - **Pad kopiëren**, met de keuzes **als Obsidian-URL** en **vanaf kluismap**
 - **Open versiegeschiedenis**
 - **Gelinkte weergave openen**
@@ -81,6 +87,7 @@ Deze items werken hetzelfde als op desktop.
 
 Het mobiele menu bevat ook deze items.
 
-- **Sluiten** sluit de notitie.
-- **Vastmaken** maakt het tabblad vast.
-- **Delen** deelt de notitie. Op iOS opent dit het deelvenster.
+- **Kopiëren als Markdown** kopieert de hele notitie, inclusief de eigenschappen.
+- **Delen** deelt de notitie via het deelvenster van je apparaat.
+
+Om een tabblad te sluiten of vast te maken op een telefoon, gebruik je de tabbladwisselaar. Zie [[Navigatie#Navigatiebalk|Navigatiebalk]].

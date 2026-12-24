@@ -18,7 +18,7 @@ Kasanıza birden fazla yolla ek ekleyebilirsiniz. Yalnızca [[Kabul edilen dosya
 
 ## Mobilde ek ekleme
 
-Bir notu düzenlerken, [[Klavye#Editor toolbar|düzenleyici araç çubuğundaki]] **Ek dosya ekle** ![[lucide-paperclip.svg#icon]] seçeneğini belirleyin ve ardından ne eklemek istediğinizi seçin:
+Bir notu düzenlerken, [[Klavye#Düzenleyici araç çubuğu|düzenleyici araç çubuğundaki]] **Ek dosya ekle** ![[lucide-paperclip.svg#icon]] seçeneğini belirleyin ve ardından ne eklemek istediğinizi seçin:
 
 - **Dosyalar** — Cihazınızdan dosya seçin.
 - **Çizim** — Kalem, işaretleyici ve silgiyle çizim yapın. Android'de sürüm 7 veya üzeri gerektirir.

@@ -18,7 +18,7 @@ Podeu afegir adjunts a la vostra cambra forta de diverses maneres. Només es pod
 
 ## Afegir un adjunt al mòbil
 
-Mentre editeu una nota, seleccioneu **Insereix un adjunt** ![[lucide-paperclip.svg#icon]] a la [[Teclat#Editor toolbar|barra d'eines de l'editor]], i després trieu què voleu afegir:
+Mentre editeu una nota, seleccioneu **Insereix un adjunt** ![[lucide-paperclip.svg#icon]] a la [[Teclat#Barra d'eines de l'editor|barra d'eines de l'editor]], i després trieu què voleu afegir:
 
 - **Fitxers** — Trieu fitxers del vostre dispositiu.
 - **Dibuix** — Dibuixeu amb un bolígraf, retolador i goma d'esborrar. A Android, cal la versió 7 o posterior.

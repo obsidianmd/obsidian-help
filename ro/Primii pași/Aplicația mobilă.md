@@ -21,57 +21,20 @@ Pentru funcții specifice mobilului și sistemului de operare, consultați urmă
 - [[Widgeturi]]
 - [[Captură rapidă]]
 - [[Foaie de partajare]]
+- [[Navigare]]
 - [[Tastatură]]
 
 ## Interfață nativă
 
-Pe telefoane, Obsidian poate folosi interfața proprie a sistemului dumneavoastră. Interfața nativă este activată implicit și necesită una dintre următoarele:
+Pe telefoane, Obsidian poate folosi interfața proprie a sistemului dumneavoastră. Este activată implicit pe iPhone-urile cu iOS 26 sau mai recent și pe telefoanele Android cu Android 12 sau mai recent.
 
-- **iPhone** — iOS 26 sau mai recent. Folosește butoanele, meniurile, casetele de dialog și câmpurile de căutare din iOS.
-- **Telefoane Android** — Android 12 sau mai recent. Folosește barele, meniurile și casetele de dialog din Android, în culorile temei dvs.
-
-Pe iPhone, [[Teme|tema]] dvs. nu modifică butoanele și meniurile native.
+Pe iPhone, interfața nativă folosește butoanele, meniurile, casetele de dialog și câmpurile de căutare din iOS. [[Teme|Tema]] dvs. nu le modifică. Pe Android, folosește barele, meniurile și casetele de dialog din Android, în culorile temei dvs.
 
 Pentru a folosi interfața proprie a Obsidian pe oricare sistem, deschideți **[[Setări]] → Interfață** și dezactivați **Interfață nativă**.
 
-## Bara de navigare
+## Navigare
 
-Bara de navigare se află în partea de jos a ecranului pe telefoane. Apare atunci când nu editați.
-
-Cu interfața nativă, bara de navigare are implicit aceste butoane:
-
-- **File** afișează filele deschise. Apăsați și mențineți pentru a deschide o filă nouă sau a închide file.
-- ![[lucide-search.svg#icon]] **Comutator rapid** găsește sau creează o notă. Consultați [[Comutator rapid]].
-- ![[lucide-chevron-left.svg#icon]] **Înapoi** și ![[lucide-chevron-right.svg#icon]] **Înainte** navighează prin istoricul filei. Apar doar când există unde să mergeți. Apăsați și mențineți oricare pentru a vedea istoricul.
-- ![[lucide-plus.svg#icon]] **Nou** creează o notă, [[Introducere în Baze|bază]] sau [[Pânză|pânză]], sau deschide [[Captură rapidă]].
-
-### Comutarea între file
-
-Glisați la stânga sau la dreapta pe bara de navigare pentru a trece la fila următoare sau anterioară. Funcționează cu interfața nativă activată sau dezactivată.
-
-Pentru a vedea toate filele, selectați butonul de file. Pentru mai multe informații despre file, consultați [[File]].
-
-### Personalizați bara de navigare
-
-Puteți alege ce butoane apar în bara de navigare și adăuga orice comandă. Această setare necesită interfața nativă și nu este disponibilă pe iPhone Duo.
-
-1. Deschideți **[[Setări]] → Interfață → Navigare**.
-2. Trageți un buton pentru a-l muta sau eliminați-le pe cele pe care nu le folosiți.
-3. Selectați **Adaugă o comandă...** pentru a adăuga un buton pentru o comandă.
-
-Butoanele care nu încap apar într-un meniu **Mai multe opțiuni** ![[lucide-more-horizontal.svg#icon]] lângă butonul **Nou**, care rămâne întotdeauna pe bară.
-
-Pentru a readuce un buton implicit, selectați-l sub **Setări implicite**. Pentru a anula toate modificările, selectați **Restaurați varianta implicită**.
-
-### Acțiunile panglicii
-
-Cu interfața nativă activată, telefoanele nu au meniu panglică. Executați acele acțiuni din [[Paleta de comenzi]] sau adăugați-le pe bara de navigare.
-
-Cu interfața nativă dezactivată, selectați **Deschideți meniul** ![[lucide-menu.svg#icon]] la capătul barei de navigare. Consultați [[Panglică#Mobil|Personalizarea panglicii pe mobil]].
-
-### Barele laterale
-
-Pentru informații detaliate despre modul de funcționare al barelor laterale pe mobil, consultați [[Bara laterală#Deschiderea barelor laterale ascunse#Mobil și tablete mai mici|Deschiderea barelor laterale pe mobil]].
+Pe telefoane, deschideți barele laterale din partea de sus a ecranului și folosiți bara de navigare din partea de jos pentru a comuta între file, a găsi note și a crea altele noi. Consultați [[Navigare]].
 
 ## iPhone Duo
 

@@ -19,7 +19,7 @@ Vous pouvez ajouter des pièces jointes à votre coffre de plusieurs manières. 
 
 ## Ajouter une pièce jointe sur mobile
 
-Lors de l'édition d'une note, sélectionnez **Insérer une pièce jointe** ![[lucide-paperclip.svg#icon]] dans la [[Clavier#Editor toolbar|barre d'outils de l'éditeur]], puis choisissez quoi ajouter :
+Lors de l'édition d'une note, sélectionnez **Insérer une pièce jointe** ![[lucide-paperclip.svg#icon]] dans la [[Clavier#Barre d'outils de l'éditeur|barre d'outils de l'éditeur]], puis choisissez quoi ajouter :
 
 - **Fichiers** — Choisissez des fichiers depuis votre appareil.
 - **Dessin** — Dessinez avec un stylo, un marqueur et une gomme. Sur Android, nécessite la version 7 ou ultérieure.

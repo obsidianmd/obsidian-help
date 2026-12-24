@@ -18,7 +18,7 @@ Du kan lägga till bilagor i ditt valv på flera sätt. Bara [[Accepterade filfo
 
 ## Lägg till en bilaga på mobil
 
-När du redigerar en anteckning, välj **Infoga bilaga** ![[lucide-paperclip.svg#icon]] i [[Tangentbord#Editor toolbar|redigerarens verktygsfält]], och välj sedan vad du vill lägga till:
+När du redigerar en anteckning, välj **Infoga bilaga** ![[lucide-paperclip.svg#icon]] i [[Tangentbord#Redigerarens verktygsfält|redigerarens verktygsfält]], och välj sedan vad du vill lägga till:
 
 - **Filer** — Välj filer från din enhet.
 - **Teckning** — Skissa med penna, markeringspenna och suddgummi. På Android krävs version 7 eller senare.

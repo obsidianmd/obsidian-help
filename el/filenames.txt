@@ -310,6 +310,10 @@ translation=Μενού περισσότερων επιλογών
 original=Multiple cursors
 translation=Πολλαπλοί δρομείς
 
+[file.navigation]
+original=Navigation
+translation=Πλοήγηση
+
 [file.obsidian]
 original=About Obsidian
 translation=Σχετικά με το Obsidian

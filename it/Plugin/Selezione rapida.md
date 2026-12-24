@@ -10,8 +10,8 @@ Selezione rapida è un [[Plugin principali|plugin principale]] che permette di c
 
 Ci sono diversi modi per aprire la Selezione rapida, quando è abilitata:
 - Premi `Ctrl+O` (o `Cmd+O` su macOS) per aprire la Selezione rapida;
-- Nella barra degli strumenti, fai clic su **Apri selezione rapida** ![[lucide-file-search.svg#icon]];
-- Su mobile, quando non stai modificando una nota, tocca l'icona più al centro in basso dell'app.
+- Su desktop, seleziona **File** → **Apri selettore...** nel menu dell'app;
+- Su telefono, quando non stai modificando una nota, seleziona ![[lucide-search.svg#icon]] nella [[Navigazione#Navigation bar|barra di navigazione]].
 
 ## Aprire una nota con la Selezione rapida
 
@@ -33,3 +33,13 @@ Puoi aprire la nota selezionata in una nuova scheda premendo `Ctrl+Invio` (o `Cm
 
 > [!info] File esclusi
 > I file che corrispondono ai tuoi modelli di [[Impostazioni#File esclusi|File esclusi]] hanno una priorità inferiore nei risultati della Selezione rapida.
+
+## Cercare nel menu di un file
+
+Puoi eseguire un'azione su un file, come rinominarlo o spostarlo, senza aprirlo prima.
+
+1. [[#Aprire la Selezione rapida]] e trova il file.
+2. Premi la freccia `Destra` per cercare nel menu del file. Su iPhone con l'[[App mobile#Native interface|interfaccia nativa]], scorri verso sinistra sul file.
+3. Digita per trovare un'azione, quindi selezionala o premi `Invio`.
+
+Per cercare nel menu del file attivo, esegui **Selettore rapido: Cerca nel menu del file corrente** dal [[Riquadro comandi]].

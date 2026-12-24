@@ -310,6 +310,10 @@ translation=Menu więcej opcji
 original=Multiple cursors
 translation=Wiele kursorów
 
+[file.navigation]
+original=Navigation
+translation=Nawigacja
+
 [file.obsidian]
 original=About Obsidian
 translation=O Obsidian

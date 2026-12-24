@@ -18,8 +18,8 @@ Trên máy tính để bàn và máy tính bảng lớn hơn, mở thanh bên đ
 
 Trên di động và máy tính bảng nhỏ hơn, bạn có thể mở các thanh bên ẩn bằng các cách sau:
 
-- Vuốt sang trái hoặc phải
-- Chọn biểu tượng mở rộng trái ![[obsidian-icon-side-bar-left.svg#icon]] (chỉ thanh bên trái)
+- Vuốt sang phải để mở thanh bên trái, hoặc sang trái để mở thanh bên phải
+- Chọn biểu tượng mở rộng trái ![[obsidian-icon-side-bar-left.svg#icon]] hoặc mở rộng phải ![[obsidian-icon-side-bar-right.svg#icon]] ở đầu màn hình
 - Sử dụng tùy chọn *Bật/Tắt Thanh Bên Trái* hoặc *Bật/Tắt Thanh Bên Phải* trong [[Khay lệnh]].
 
 ## Thẻ

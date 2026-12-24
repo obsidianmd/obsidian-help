@@ -19,9 +19,7 @@ På desktop kan du også højreklikke på notens fane. Den menu har de samme ele
 
 ### Visning og layout
 
-- **Tilbagelinks i dokument** viser notens tilbagelinks inde i noten. Det kræver Tilbagelinks-pluginet. Se [[Tilbagelinks#Vis tilbagelinks i en note|Vis tilbagelinks i en note]].
 - **Læsevisning** og **Kildetilstand** ændrer, hvordan noten ser ud, og hvordan du redigerer den. Se [[Visninger og redigeringstilstand]].
-- **Opdel til højre** og **Opdel nedad** åbner noten i et nyt panel. Se [[Faner]].
 - **Åbn i nyt vindue** åbner noten i sit eget vindue. Se [[Pop ud-vinduer]].
 
 ### Administrer noten
@@ -38,7 +36,7 @@ På desktop kan du også højreklikke på notens fane. Den menu har de samme ele
 
 ### Find
 
-- **Find...** og **Erstat...** søger i noten efter tekst og erstatter den. Se [[Find og erstat]].
+- **Find i note** søger i noten efter tekst og kan erstatte den. Se [[Find og erstat]].
 
 ### Stier, historik og linkede visninger
 
@@ -57,9 +55,17 @@ På desktop kan du også højreklikke på notens fane. Den menu har de samme ele
 Højreklik på en fane for at se alt ovenstående plus disse elementer.
 
 - **Luk** lukker fanen.
+- **Opdel til højre** og **Opdel nedad** åbner noten i et nyt panel. Se [[Faner#Opdel en fanegruppe|Opdel en fanegruppe]].
 - **Fastgør** fastgør fanen. Se [[Faner#Fastgør en fane|Fastgør en fane]].
 - **Link med fane...** linker fanen med en visning såsom den lokale graf eller disposition, så den visning følger denne fane.
 - **Flyt til nyt vindue** flytter fanen til sit eget vindue.
+
+### Marginmenu
+
+Højreklik på den tomme margin ved siden af en note for at ændre, hvordan noten vises.
+
+- **Læsbar linjelængde** og **Linjenumre** ændrer indstillingen for alle noter. **Linjenumre** vises kun under redigering.
+- **Titel i indholdet**, **Egenskaber** og **Tilbagelinks** viser eller skjuler den del af noten i den aktuelle fane uden at ændre dine indstillinger. **Egenskaber** vises ikke i kildetilstand, og **Tilbagelinks** kræver Tilbagelinks-pluginet. Se [[Tilbagelinks#Vis tilbagelinks i en note|Vis tilbagelinks i en note]].
 
 ## Mobil
 
@@ -72,7 +78,7 @@ Disse elementer fungerer som på desktop.
 - **Flyt fil til...**
 - **Flet hele filen med...**
 - **Tilføj filegenskab**
-- **Find...** og **Erstat...**
+- **Find i note**
 - **Kopiér sti**, med valgmulighederne **som Obsidian-URL** og **fra boksmappe**
 - **Åbn versionshistorik**
 - **Åbn linket visning**
@@ -81,6 +87,7 @@ Disse elementer fungerer som på desktop.
 
 Mobilmenuen har også disse elementer.
 
-- **Luk** lukker noten.
-- **Fastgør** fastgør fanen.
-- **Del** deler noten. På iOS åbner dette delearket.
+- **Kopiér som Markdown** kopierer hele noten, inklusive dens egenskaber.
+- **Del** deler noten via din enheds delearkmenu.
+
+For at lukke eller fastgøre en fane på en telefon, brug faneskifteren. Se [[Navigation#Navigationslinje|Navigationslinje]].

@@ -310,6 +310,10 @@ translation=ម៉ឺនុយជម្រើសបន្ថែម
 original=Multiple cursors
 translation=ទស្សន៍បញ្ជីច្រើន
 
+[file.navigation]
+original=Navigation
+translation=ការរុករក
+
 [file.obsidian]
 original=About Obsidian
 translation=អំពី Obsidian

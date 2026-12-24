@@ -21,7 +21,7 @@ Du kan tilføje vedhæftninger til din boks på mange måder. Kun [[Accepterede 
 
 ## Tilføj en vedhæftning på mobil
 
-Mens du redigerer en note, vælg **Indsæt vedhæftning** ![[lucide-paperclip.svg#icon]] i [[Tastatur#Editor toolbar|editorens værktøjslinje]], og vælg derefter, hvad du vil tilføje:
+Mens du redigerer en note, vælg **Indsæt vedhæftning** ![[lucide-paperclip.svg#icon]] i [[Tastatur#Editorens værktøjslinje|editorens værktøjslinje]], og vælg derefter, hvad du vil tilføje:
 
 - **Filer** — Vælg filer fra din enhed.
 - **Tegning** — Tegn med pen, tusch og viskelæder. På Android kræves version 7 eller nyere.

@@ -19,9 +19,7 @@ No desktop, você também pode clicar com o botão direito na aba da nota. Esse 
 
 ### Visualização e layout
 
-- **Links inversos no documento** mostra os links inversos da nota dentro dela. Requer o plugin Links inversos. Veja [[Links inversos#Mostrar links inversos em uma nota|Mostrar links inversos em uma nota]].
 - **Modo de leitura** e **Modo de código-fonte** alteram a aparência da nota e como você a edita. Veja [[Visualizações e modo de edição]].
-- **Dividir à direita** e **Dividir abaixo** abrem a nota em um novo painel. Veja [[Abas]].
 - **Abrir em nova janela** abre a nota em sua própria janela. Veja [[Janelas destacáveis]].
 
 ### Gerenciar a nota
@@ -38,7 +36,7 @@ No desktop, você também pode clicar com o botão direito na aba da nota. Esse 
 
 ### Buscar
 
-- **Buscar...** e **Substituir...** pesquisam texto na nota e o substituem. Veja [[Pesquisar e Substituir]].
+- **Buscar na nota** pesquisa texto na nota e pode substituí-lo. Veja [[Pesquisar e Substituir]].
 
 ### Caminhos, histórico e visualizações vinculadas
 
@@ -57,9 +55,17 @@ No desktop, você também pode clicar com o botão direito na aba da nota. Esse 
 Clique com o botão direito em uma aba para ver tudo acima, além destes itens.
 
 - **Fechar** fecha a aba.
+- **Dividir à direita** e **Dividir abaixo** abrem a nota em um novo painel. Veja [[Abas#Dividir um grupo de abas|Dividir um grupo de abas]].
 - **Fixar** fixa a aba. Veja [[Abas#Fixar uma aba|Fixar uma aba]].
 - **Vincular com aba...** vincula a aba com uma visualização como o grafo local ou sumário, para que essa visualização acompanhe esta aba.
 - **Mover para nova janela** move a aba para sua própria janela.
+
+### Menu da margem
+
+Clique com o botão direito na margem vazia ao lado de uma nota para alterar como a nota é exibida.
+
+- **Largura de linha legível** e **Números de linha** alteram a configuração para todas as notas. **Números de linha** só aparece durante a edição.
+- **Título inline**, **Propriedades** e **Links inversos** mostram ou ocultam essa parte da nota na aba atual, sem alterar suas configurações. **Propriedades** não aparece no modo de código-fonte, e **Links inversos** requer o plugin Links inversos. Veja [[Links inversos#Mostrar links inversos em uma nota|Mostrar links inversos em uma nota]].
 
 ## Dispositivo móvel
 
@@ -72,7 +78,7 @@ Estes itens funcionam como no desktop.
 - **Mover arquivo para...**
 - **Mesclar arquivo inteiro com...**
 - **Adicionar propriedade ao arquivo**
-- **Buscar...** e **Substituir...**
+- **Buscar na nota**
 - **Copiar caminho**, com as opções **como URL do Obsidian** e **a partir da pasta do cofre**
 - **Abrir histórico de versões**
 - **Abrir visualização vinculada**
@@ -81,6 +87,7 @@ Estes itens funcionam como no desktop.
 
 O menu do dispositivo móvel também possui estes itens.
 
-- **Fechar** fecha a nota.
-- **Fixar** fixa a aba.
-- **Compartilhar** compartilha a nota. No iOS, isso abre a folha de compartilhamento.
+- **Copiar como Markdown** copia toda a nota, incluindo suas propriedades.
+- **Compartilhar** compartilha a nota usando a folha de compartilhamento do seu dispositivo.
+
+Para fechar ou fixar uma aba no celular, use o alternador de abas. Veja [[Navegação#Barra de navegação|Barra de navegação]].

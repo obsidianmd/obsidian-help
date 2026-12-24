@@ -8,8 +8,8 @@ O Alternador rápido é um [[Plugins Base|plugin principal]] que permite pesquis
 
 Existem várias formas de abrir o Alternador rápido, quando está ativado:
 - Pressione `Ctrl+O` (ou `Cmd+O` no macOS) para abrir o Alternador rápido;
-- Na barra de ferramentas, clique em **Abrir Quick Switcher** ![[lucide-file-search.svg#icon]];
-- No móvel, quando não está a editar uma nota, toque no ícone de mais no centro inferior da aplicação.
+- No ambiente de trabalho, selecione **Ficheiro** → **Abrir Rapidamente...** no menu da aplicação;
+- Em telemóveis, quando não está a editar uma nota, selecione ![[lucide-search.svg#icon]] na [[Navegação#Navigation bar|barra de navegação]].
 
 ## Abrir uma nota com o Alternador rápido
 
@@ -31,3 +31,13 @@ Pode abrir a nota selecionada num novo separador pressionando `Ctrl+Enter` (ou `
 
 > [!info] Ficheiros excluídos
 > Os ficheiros que correspondam aos padrões de [[Definições#Ficheiros excluídos|Ficheiros excluídos]] são despriorizados nos resultados do Alternador rápido.
+
+## Pesquisar o menu de um ficheiro
+
+Pode executar uma ação num ficheiro, como renomeá-lo ou movê-lo, sem o abrir primeiro.
+
+1. [[#Abrir o Alternador rápido]] e encontre o ficheiro.
+2. Pressione a seta `Direita` para pesquisar o menu do ficheiro. No iPhone com a [[Aplicação móvel#Native interface|interface nativa]], deslize para a esquerda sobre o ficheiro.
+3. Escreva para encontrar uma ação e depois selecione-a ou pressione `Enter`.
+
+Para pesquisar o menu do ficheiro ativo, execute **Navegação rápida: Pesquisar no menu do ficheiro atual** a partir da [[Paleta de comando|paleta de comandos]].

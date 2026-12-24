@@ -21,57 +21,20 @@ Para funciones específicas del móvil y del sistema operativo, consulta las sig
 - [[Widgets]]
 - [[Captura rápida]]
 - [[Hoja de compartir]]
+- [[Navegación]]
 - [[Teclado]]
 
 ## Interfaz nativa
 
-En teléfonos, Obsidian puede usar la interfaz propia de tu sistema. La interfaz nativa está activada de forma predeterminada y requiere uno de estos:
+En teléfonos, Obsidian puede usar la interfaz propia de tu sistema. Está activada de forma predeterminada en iPhones con iOS 26 o posterior, y en teléfonos Android con Android 12 o posterior.
 
-- **iPhone** — iOS 26 o posterior. Usa los botones, menús, cuadros de diálogo y campos de búsqueda de iOS.
-- **Teléfonos Android** — Android 12 o posterior. Usa las barras, los menús y los cuadros de diálogo de Android con los colores de tu tema.
-
-En iPhone, tu [[Temas|tema]] no cambia los botones ni los menús nativos.
+En iPhone, la interfaz nativa usa los botones, menús, cuadros de diálogo y campos de búsqueda de iOS. Tu [[Temas|tema]] no los cambia. En Android, usa las barras, los menús y los cuadros de diálogo de Android con los colores de tu tema.
 
 Para usar la interfaz propia de Obsidian en cualquiera de los sistemas, abre **[[Ajustes]] → Interfaz** y desactiva **Interfaz nativa**.
 
-## Barra de navegación
+## Navegación
 
-La barra de navegación está en la parte inferior de la pantalla en teléfonos. Aparece cuando no estás editando.
-
-Con la interfaz nativa, la barra de navegación tiene estos botones de forma predeterminada:
-
-- **Pestañas** muestra tus pestañas abiertas. Mantén presionado para abrir una nueva pestaña o cerrar pestañas.
-- ![[lucide-search.svg#icon]] **Selector rápido** busca o crea una nota. Consulta [[Selector rápido]].
-- ![[lucide-chevron-left.svg#icon]] **Atrás** y ![[lucide-chevron-right.svg#icon]] **Adelante** se desplazan por el historial de la pestaña. Solo aparecen cuando hay a dónde ir. Mantén presionado cualquiera de ellos para ver el historial.
-- ![[lucide-plus.svg#icon]] **Nuevo** crea una nota, [[Introducción a Bases|base]] o [[Canvas|canvas]], o abre la [[Captura rápida]].
-
-### Cambiar de pestaña
-
-Desliza hacia la izquierda o la derecha en la barra de navegación para moverte a la siguiente pestaña o la anterior. Esto funciona con la interfaz nativa activada o desactivada.
-
-Para ver todas tus pestañas, selecciona el botón de pestañas. Para más información sobre pestañas, consulta [[Pestañas]].
-
-### Personalizar la barra de navegación
-
-Puedes elegir qué botones aparecen en la barra de navegación y añadir cualquier comando. Este ajuste requiere la interfaz nativa y no está disponible en iPhone Duo.
-
-1. Abre **[[Ajustes]] → Interfaz → Navegación**.
-2. Arrastra un botón para moverlo o elimina los que no uses.
-3. Selecciona **Añadir un comando...** para añadir un botón para un comando.
-
-Los botones que no quepan irán a un menú **Más opciones** ![[lucide-more-horizontal.svg#icon]] junto al botón **Nuevo**, que siempre permanece en la barra.
-
-Para recuperar un botón predeterminado, selecciónalo en **Valores predeterminados**. Para deshacer todos tus cambios, selecciona **Restaurar los valores por defecto**.
-
-### Acciones del menú de cinta
-
-Con la interfaz nativa activada, los teléfonos no tienen menú de cinta. Ejecuta esas acciones desde la [[Paleta de comandos]] o añádelas a la barra de navegación.
-
-Con la interfaz nativa desactivada, selecciona **Abrir menú** ![[lucide-menu.svg#icon]] al final de la barra de navegación. Consulta [[Menú de cinta#Móvil|Personalizar el menú de cinta en móvil]].
-
-### Barras laterales
-
-Para información detallada sobre cómo funcionan las barras laterales en móvil, consulta [[Barra lateral#Abrir barras laterales ocultas#Móvil y tabletas pequeñas|Abrir barras laterales en móvil]].
+En teléfonos, abre las barras laterales desde la parte superior de la pantalla, y usa la barra de navegación en la parte inferior para cambiar de pestaña, buscar notas y crear nuevas. Consulta [[Navegación]].
 
 ## iPhone Duo
 

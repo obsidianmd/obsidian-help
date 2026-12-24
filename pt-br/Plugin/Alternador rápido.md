@@ -9,7 +9,7 @@ Navegação rápida é um [[Plugins nativos|plugin nativo]] que permite pesquisa
 Existem várias maneiras de abrir a Navegação rápida, quando está ativada:
 - Pressione `Ctrl+O` (ou `Cmd+O` no macOS) para abrir a Navegação rápida;
 - No menu lateral, clique em **Abrir a troca rápida** ![[lucide-file-search.svg#icon]];
-- No celular, quando você não está editando uma nota, selecione ![[lucide-search.svg#icon]] na [[Aplicativo móvel#Navigation bar|barra de navegação]].
+- No celular, quando você não está editando uma nota, selecione ![[lucide-search.svg#icon]] na [[Navegação#Barra de navegação|barra de navegação]].
 
 ## Abrir uma nota com a Navegação rápida
 

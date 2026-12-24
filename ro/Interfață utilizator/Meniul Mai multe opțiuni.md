@@ -19,9 +19,7 @@ Pe desktop, poți de asemenea să faci clic dreapta pe fila notiței. Acel meniu
 
 ### Vizualizare și aspect
 
-- **Linkuri inverse în document** afișează linkurile inverse ale notiței în interiorul notiței. Necesită modulul Referințe. Vezi [[Referințe#Afișează linkurile inverse într-o notiță|Afișează linkurile inverse într-o notiță]].
 - **Citire** și **Sursă** schimbă modul în care arată notița și cum o editezi. Vezi [[Moduri de vizualizare și editare]].
-- **Împarte la dreapta** și **Împarte în jos** deschid notița într-un nou panou. Vezi [[File]].
 - **Deschideți într-o fereastră nouă** deschide notița în propria fereastră. Vezi [[Ferestre desprinse]].
 
 ### Gestionează notița
@@ -38,7 +36,7 @@ Pe desktop, poți de asemenea să faci clic dreapta pe fila notiței. Acel meniu
 
 ### Căutare
 
-- **Căutați...** și **Înlocuiți...** caută text în notiță și îl înlocuiește. Vezi [[Căutare și înlocuire]].
+- **Căutați în notă** caută text în notiță și îl poate înlocui. Vezi [[Căutare și înlocuire]].
 
 ### Căi, istoric și vizualizări legate
 
@@ -57,9 +55,17 @@ Pe desktop, poți de asemenea să faci clic dreapta pe fila notiței. Acel meniu
 Fă clic dreapta pe o filă pentru a vedea tot ce este mai sus, plus aceste elemente.
 
 - **Închideți** închide fila.
+- **Împarte la dreapta** și **Împarte în jos** deschid notița într-un nou panou. Vezi [[File#Împarte un grup de file|Împarte un grup de file]].
 - **Fixează** fixează fila. Vezi [[File#Fixează o filă|Fixează o filă]].
 - **Legați de filă...** leagă fila de o vizualizare cum ar fi graficul local sau schița, astfel încât acea vizualizare urmărește această filă.
 - **Mută în fereastră nouă** mută fila în propria fereastră.
+
+### Meniul marginii
+
+Fă clic dreapta pe marginea goală de lângă o notiță pentru a schimba modul în care este afișată notița.
+
+- **Limitați lungimea rândului** și **Numerele liniilor** schimbă setarea pentru toate notițele. **Numerele liniilor** apare doar în timpul editării.
+- **Titlu în linie**, **Proprietăți** și **Referințe** afișează sau ascund acea parte a notiței în fila curentă, fără a schimba setările tale. **Proprietăți** nu apare în modul Sursă, iar **Referințe** necesită modulul Referințe. Vezi [[Referințe#Afișează linkurile inverse într-o notiță|Afișează linkurile inverse într-o notiță]].
 
 ## Mobil
 
@@ -72,7 +78,7 @@ Aceste elemente funcționează la fel ca pe desktop.
 - **Mută fițierul în...**
 - **Îmbină întregul fișier cu...**
 - **Adăugați o proprietate fișierului**
-- **Căutați...** și **Înlocuiți...**
+- **Căutați în notă**
 - **Copiază calea**, cu opțiunile **ca URL Obsidian** și **din directorul seifului**
 - **Deschide istoricul versiunilor**
 - **Deschideți vizualizarea legată**
@@ -81,6 +87,7 @@ Aceste elemente funcționează la fel ca pe desktop.
 
 Meniul mobil are și aceste elemente.
 
-- **Închideți** închide notița.
-- **Fixează** fixează fila.
-- **Împărtășește** împărtășește notița. Pe iOS, aceasta deschide foaia de partajare.
+- **Copiază ca Markdown** copiază întreaga notiță, inclusiv proprietățile sale.
+- **Împărtășește** împărtășește notița folosind foaia de partajare a dispozitivului tău.
+
+Pentru a închide sau fixa o filă pe telefon, folosește comutatorul de file. Vezi [[Navigare#Bara de navigare|Bara de navigare]].

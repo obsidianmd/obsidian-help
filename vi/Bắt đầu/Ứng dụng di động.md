@@ -22,57 +22,20 @@ Obsidian hoạt động tương tự trên di động như trên máy tính, nh�
 - [[Widget]]
 - [[Ghi lại nhanh]]
 - [[Bảng chia sẻ]]
+- [[Điều hướng]]
 - [[Bàn phím]]
 
 ## Giao diện hệ thống
 
-Trên điện thoại, Obsidian có thể sử dụng giao diện hệ thống của bạn. Giao diện hệ thống được bật theo mặc định và cần một trong các điều kiện sau:
+Trên điện thoại, Obsidian có thể sử dụng giao diện hệ thống của bạn. Nó được bật theo mặc định trên iPhone chạy iOS 26 trở lên và trên điện thoại Android chạy Android 12 trở lên.
 
-- **iPhone** — iOS 26 trở lên. Sử dụng các nút, menu, hộp thoại và ô tìm kiếm của iOS.
-- **Điện thoại Android** — Android 12 trở lên. Sử dụng các thanh, menu và hộp thoại của Android với màu sắc theo chủ đề của bạn.
-
-Trên iPhone, [[Chủ đề|chủ đề]] của bạn không ảnh hưởng đến các nút và menu hệ thống.
+Trên iPhone, giao diện hệ thống sử dụng các nút, menu, hộp thoại và ô tìm kiếm của iOS. [[Chủ đề|Chủ đề]] của bạn không ảnh hưởng đến chúng. Trên Android, nó sử dụng các thanh, menu và hộp thoại của Android với màu sắc theo chủ đề của bạn.
 
 Để sử dụng giao diện riêng của Obsidian trên cả hai hệ thống, mở **[[Cài đặt]] → Giao diện** và tắt **Giao diện hệ thống**.
 
-## Thanh điều hướng
+## Điều hướng
 
-Thanh điều hướng nằm ở cuối màn hình trên điện thoại. Nó hiển thị khi bạn không đang chỉnh sửa.
-
-Với giao diện hệ thống, thanh điều hướng có các nút mặc định sau:
-
-- **Tab** hiển thị các tab đang mở. Nhấn và giữ để mở tab mới hoặc đóng tab.
-- ![[lucide-search.svg#icon]] **Bộ chuyển đổi nhanh** tìm hoặc tạo ghi chú. Xem [[Bộ chuyển đổi nhanh]].
-- ![[lucide-chevron-left.svg#icon]] **Quay lại** và ![[lucide-chevron-right.svg#icon]] **Tiến** di chuyển qua lịch sử của tab. Chúng chỉ xuất hiện khi có nơi để đi. Nhấn và giữ một trong hai để xem lịch sử.
-- ![[lucide-plus.svg#icon]] **Tạo mới** tạo ghi chú, [[Giới thiệu về Bases|base]], hoặc [[Canvas|canvas]], hoặc mở [[Ghi lại nhanh]].
-
-### Chuyển đổi tab
-
-Vuốt sang trái hoặc phải trên thanh điều hướng để chuyển đến tab tiếp theo hoặc trước đó. Điều này hoạt động dù giao diện hệ thống bật hay tắt.
-
-Để xem tất cả các tab của bạn, chọn nút tab. Để biết thêm về tab, xem [[Tab]].
-
-### Tùy chỉnh thanh điều hướng
-
-Bạn có thể chọn các nút hiển thị trên thanh điều hướng và thêm bất kỳ lệnh nào. Cài đặt này cần giao diện hệ thống và không khả dụng trên iPhone Duo.
-
-1. Mở **[[Cài đặt]] → Giao diện → Điều hướng**.
-2. Kéo nút để di chuyển hoặc xóa các nút bạn không dùng.
-3. Chọn **Thêm lệnh...** để thêm nút cho một lệnh.
-
-Các nút không vừa sẽ nằm trong menu **Tùy chọn khác** ![[lucide-more-horizontal.svg#icon]] bên cạnh nút **Tạo mới**, nút này luôn ở trên thanh.
-
-Để khôi phục nút mặc định, chọn nút đó trong **Mặc định**. Để hoàn tác tất cả thay đổi, chọn **Khôi phục mặc định**.
-
-### Hành động Ribbon
-
-Với giao diện hệ thống bật, điện thoại không có menu ribbon. Chạy các hành động đó từ [[Bảng lệnh]], hoặc thêm chúng vào thanh điều hướng.
-
-Với giao diện hệ thống tắt, chọn **Mở menu** ![[lucide-menu.svg#icon]] ở cuối thanh điều hướng. Xem [[Thanh công cụ#Di động|Tùy chỉnh ribbon trên di động]].
-
-### Thanh bên
-
-Để biết thông tin chi tiết về cách thanh bên hoạt động trên di động, xem [[Thanh bên#Mở thanh bên ẩn#Di động và máy tính bảng nhỏ hơn|Mở thanh bên trên di động]].
+Trên điện thoại, mở thanh bên từ đầu màn hình và sử dụng thanh điều hướng ở cuối để chuyển tab, tìm ghi chú và tạo ghi chú mới. Xem [[Điều hướng]].
 
 ## iPhone Duo
 

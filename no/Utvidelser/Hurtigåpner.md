@@ -31,3 +31,13 @@ Du kan åpne det valgte notatet i en ny fane ved å trykke `Ctrl+Enter` (eller `
 
 > [!info] Ekskluderte filer
 > Filer som samsvarer med mønstrene for [[Innstillinger#Ekskluderte filer|Ekskluderte filer]] nedprioriteres i hurtigåpnerens resultater.
+
+## Søk i en fils meny
+
+Du kan utføre en handling på en fil, som å gi den nytt navn eller flytte den, uten å åpne den først.
+
+1. [[#Åpne hurtigåpner]] og finn filen.
+2. Trykk `Pil høyre` for å søke i filens meny. På iPhone med det [[Mobilapp#Native interface|native grensesnittet]], sveip til venstre på filen.
+3. Skriv for å finne en handling, og velg den eller trykk `Enter`.
+
+For å søke i menyen til den aktive filen, kjør **Hurtigåpner: Søk i menyen for gjeldende fil** fra [[Kommandovelger|kommandovelgeren]].

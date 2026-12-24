@@ -19,9 +19,7 @@ Na desktopu můžete také kliknout pravým tlačítkem na kartu poznámky. Toto
 
 ### Zobrazení a rozvržení
 
-- **Zpětné odkazy v dokumentu** zobrazuje zpětné odkazy poznámky přímo uvnitř poznámky. Vyžaduje plugin Zpětné odkazy. Viz [[Zpětné odkazy#Zobrazení zpětných odkazů v poznámce|Zobrazení zpětných odkazů v poznámce]].
 - **Režim čtení** a **Režim zdroje** mění vzhled poznámky a způsob úprav. Viz [[Zobrazení a režim úprav]].
-- **Rozdělit doprava** a **Rozdělit dolů** otevírají poznámku v novém panelu. Viz [[Karty]].
 - **Otevřít v novém okně** otevře poznámku ve vlastním okně. Viz [[Vyskakovací okna]].
 
 ### Správa poznámky
@@ -38,7 +36,7 @@ Na desktopu můžete také kliknout pravým tlačítkem na kartu poznámky. Toto
 
 ### Hledání
 
-- **Najít...** a **Nahradit...** prohledávají poznámku a nahrazují text. Viz [[Najít a nahradit]].
+- **Najít v poznámce** prohledává poznámku a může nahrazovat text. Viz [[Najít a nahradit]].
 
 ### Cesty, historie a propojená zobrazení
 
@@ -57,9 +55,17 @@ Na desktopu můžete také kliknout pravým tlačítkem na kartu poznámky. Toto
 Kliknutím pravým tlačítkem na kartu zobrazíte vše výše uvedené plus tyto položky.
 
 - **Zavřít** zavře kartu.
+- **Rozdělit doprava** a **Rozdělit dolů** otevírají poznámku v novém panelu. Viz [[Karty#Rozdělení skupiny karet|Rozdělení skupiny karet]].
 - **Připnout** připne kartu. Viz [[Karty#Připnutí karty|Připnutí karty]].
 - **Propojit s kartou...** propojí kartu se zobrazením, jako je místní graf nebo osnova, takže toto zobrazení sleduje tuto kartu.
 - **Přesunout do nového okna** přesune kartu do vlastního okna.
+
+### Menu okraje
+
+Kliknutím pravým tlačítkem na prázdný okraj vedle poznámky můžete změnit způsob zobrazení poznámky.
+
+- **Čitelná délka řádku** a **Čísla řádků** mění nastavení pro všechny poznámky. **Čísla řádků** se zobrazují pouze při úpravách.
+- **Název v poznámce**, **Vlastnosti** a **Zpětné odkazy** zobrazují nebo skrývají danou část poznámky v aktuální kartě, aniž by se měnilo vaše nastavení. **Vlastnosti** se nezobrazují v režimu zdrojového kódu a **Zpětné odkazy** vyžadují plugin Zpětné odkazy. Viz [[Zpětné odkazy#Zobrazení zpětných odkazů v poznámce|Zobrazení zpětných odkazů v poznámce]].
 
 ## Mobilní zařízení
 
@@ -72,7 +78,7 @@ Tyto položky fungují stejně jako na desktopu.
 - **Přesunout soubor do...**
 - **Sloučit celý soubor s…**
 - **Přidat vlastnost souboru**
-- **Najít...** a **Nahradit...**
+- **Najít v poznámce**
 - **Kopírovat cestu**, s možnostmi **jako Obsidian URL** a **ze složky trezoru**
 - **Otevřít historii verzí**
 - **Otevřít propojené zobrazení**
@@ -81,6 +87,7 @@ Tyto položky fungují stejně jako na desktopu.
 
 Mobilní menu obsahuje také tyto položky.
 
-- **Zavřít** zavře poznámku.
-- **Připnout** připne kartu.
-- **Sdílet** sdílí poznámku. Na iOS se otevře sdílecí nabídka.
+- **Kopírovat jako Markdown** zkopíruje celou poznámku včetně jejích vlastností.
+- **Sdílet** sdílí poznámku pomocí sdílecí nabídky vašeho zařízení.
+
+Pro zavření nebo připnutí karty na telefonu použijte přepínač karet. Viz [[Navigace#Navigační lišta|Navigační lišta]].

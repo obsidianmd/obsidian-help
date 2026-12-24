@@ -18,8 +18,8 @@ No desktop e em tablets maiores, abra uma barra lateral recolhida selecionando o
 
 Em dispositivos móveis e tablets menores, você pode abrir barras laterais escondidas das seguintes maneiras:
 
-- Deslize para a esquerda ou direita
-- Selecione o ícone de expandir à esquerda ![[obsidian-icon-side-bar-left.svg#icon]] (apenas barra lateral esquerda)
+- Deslize para a direita para a barra lateral esquerda, ou para a esquerda para a barra lateral direita
+- Selecione o ícone de expandir à esquerda ![[obsidian-icon-side-bar-left.svg#icon]] ou expandir à direita ![[obsidian-icon-side-bar-right.svg#icon]] no topo da tela
 - Use as opções *Alternar para a barra lateral à esquerda* ou *Alternar para a barra lateral à direita* na [[Paleta de comandos]].
 
 ## Abas

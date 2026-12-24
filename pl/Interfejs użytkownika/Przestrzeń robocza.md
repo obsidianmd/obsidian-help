@@ -23,9 +23,9 @@ W aplikacji desktopowej Obsidian przestrzeń robocza zawiera:
 
 W aplikacji mobilnej Obsidian przestrzeń robocza zawiera:
 
-- [[Karty]] zarządzane za pomocą licznika kart na [[Aplikacja mobilna#Pasek nawigacji|pasku nawigacji]]
+- [[Karty]] zarządzane za pomocą paska nawigacji na telefonach lub z góry ekranu na tabletach
 - [[Menu więcej opcji#Urządzenia mobilne|Menu więcej opcji]] dla aktywnej notatki
 - [[Panel boczny|Panele boczne]] (otwierane gestem przesunięcia w lewo i w prawo)
-- [[Aplikacja mobilna#Pasek nawigacji|Pasek nawigacji]] na dole ekranu
-- [[Wstążka|Wstążka]] na pasku nawigacji (zawiera konfigurowalne akcje)
-- [[Aplikacja mobilna|Pasek narzędzi edytora]] nad klawiaturą podczas edycji
+- [[Nawigacja#Pasek nawigacji|Pasek nawigacji]] na dole ekranu, na telefonach
+- [[Wstążka|Wstążka]] po lewej stronie, na tabletach
+- [[Klawiatura#Pasek narzędzi edytora|Pasek narzędzi edytora]] nad klawiaturą podczas edycji

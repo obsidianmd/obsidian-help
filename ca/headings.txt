@@ -1229,3 +1229,23 @@ translation=Seleccionar text
 [heading.keyboard/Edit tables]
 original=Edit tables
 translation=Editar taules
+
+[heading.navigation/Header]
+original=Header
+translation=Capçalera
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=Barra de navegació
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=Barres laterals
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=Canviar de pestanyes
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=Selector de pestanyes

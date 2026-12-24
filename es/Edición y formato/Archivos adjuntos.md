@@ -20,7 +20,7 @@ Puedes añadir adjuntos a tu bóveda de múltiples maneras. Solo se pueden añad
 
 ## Añadir un adjunto en el móvil
 
-Mientras editas una nota, selecciona **Insertar archivo adjunto** ![[lucide-paperclip.svg#icon]] en la [[Teclado#Editor toolbar|barra de herramientas del editor]], y luego elige qué añadir:
+Mientras editas una nota, selecciona **Insertar archivo adjunto** ![[lucide-paperclip.svg#icon]] en la [[Teclado#Barra de herramientas del editor|barra de herramientas del editor]], y luego elige qué añadir:
 
 - **Archivos** — Elige archivos desde tu dispositivo.
 - **Dibujo** — Dibuja con un bolígrafo, marcador y goma de borrar. En Android, requiere la versión 7 o posterior.

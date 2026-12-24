@@ -4405,3 +4405,23 @@ translation=Seleccionar texto
 [heading.keyboard/Edit tables]
 original=Edit tables
 translation=Editar tablas
+
+[heading.navigation/Header]
+original=Header
+translation=Encabezado
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=Barra de navegación
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=Barras laterales
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=Cambiar pestañas
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=Selector de pestañas

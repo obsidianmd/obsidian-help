@@ -20,7 +20,7 @@ Puteți adăuga atașamente în seiful dvs. în mai multe moduri. Doar [[Formate
 
 ## Adăugați un atașament pe mobil
 
-În timp ce editați o notă, selectați **Inserați un atașament** ![[lucide-paperclip.svg#icon]] din [[Tastatură#Editor toolbar|bara de instrumente a editorului]], apoi alegeți ce doriți să adăugați:
+În timp ce editați o notă, selectați **Inserați un atașament** ![[lucide-paperclip.svg#icon]] din [[Tastatură#Bara de instrumente a editorului|bara de instrumente a editorului]], apoi alegeți ce doriți să adăugați:
 
 - **Fișiere** — Alegeți fișiere de pe dispozitivul dvs.
 - **Desen** — Desenați cu un stilou, marker și radieră. Pe Android, necesită versiunea 7 sau mai recentă.

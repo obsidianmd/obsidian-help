@@ -4501,3 +4501,23 @@ translation=テキストを選択する
 [heading.keyboard/Edit tables]
 original=Edit tables
 translation=表を編集する
+
+[heading.navigation/Header]
+original=Header
+translation=ヘッダー
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=ナビゲーションバー
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=サイドバー
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=タブの切り替え
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=タブスイッチャー

@@ -4477,3 +4477,23 @@ translation=选择文本
 [heading.keyboard/Edit tables]
 original=Edit tables
 translation=编辑表格
+
+[heading.navigation/Header]
+original=Header
+translation=顶栏
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=导航栏
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=侧边栏
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=切换标签页
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=标签页切换器

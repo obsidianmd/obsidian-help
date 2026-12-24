@@ -8,8 +8,8 @@ Hızlı Geçiş, yalnızca klavyenizi kullanarak notları aramanıza ve açmanı
 
 Hızlı Geçiş etkinleştirildiğinde, açmanın birkaç yolu vardır:
 - Hızlı Geçişi açmak için `Ctrl+O` (veya macOS'ta `Cmd+O`) tuşlarına basın;
-- Araç çubuğunda, **Hızlı geçişi aç** ![[lucide-file-search.svg#icon]] simgesine tıklayın;
-- Mobilde, bir not düzenlemiyorken, uygulamanın alt ortasındaki artı simgesine dokunun.
+- Masaüstünde, uygulama menüsünden **Dosya** → **Hızlı Aç...** seçeneğini seçin;
+- Telefonlarda, bir not düzenlemiyorken, [[Navigasyon#Navigation bar|navigasyon çubuğundaki]] ![[lucide-search.svg#icon]] simgesini seçin.
 
 ## Hızlı Geçiş ile bir not açma
 
@@ -31,3 +31,13 @@ Metin herhangi bir notla eşleşmezse, bu adla bir not oluşturmak için `Enter`
 
 > [!info] Hariç tutulan dosyalar
 > [[Ayarlar#Hariç tutulan dosyalar|Hariç tutulan dosyalar]] kalıplarınızla eşleşen dosyalar, Hızlı Geçiş sonuçlarında daha düşük önceliğe sahip olur.
+
+## Dosya menüsünde arama
+
+Bir dosya üzerinde, yeniden adlandırma veya taşıma gibi bir eylemi, dosyayı açmadan gerçekleştirebilirsiniz.
+
+1. [[#Hızlı Geçişi açma|Hızlı Geçişi açın]] ve dosyayı bulun.
+2. Dosyanın menüsünü aramak için `Sağ` ok tuşuna basın. [[Mobil uygulama#Native interface|Yerel arayüz]] kullanan iPhone'da dosya üzerinde sola kaydırın.
+3. Bir eylem bulmak için yazın, ardından seçin veya `Enter` tuşuna basın.
+
+Etkin dosyanın menüsünde arama yapmak için [[Komut paleti]]nden **Hızlı geçiş: Geçerli dosyanın menüsünde ara** komutunu çalıştırın.

@@ -8,8 +8,8 @@ Szybki przełącznik to [[Wbudowane wtyczki|wbudowana wtyczka]], która pozwala 
 
 Istnieje kilka sposobów na otwarcie Szybkiego przełącznika, gdy jest włączony:
 - Naciśnij `Ctrl+O` (lub `Cmd+O` na macOS), aby otworzyć Szybki przełącznik;
-- Na wstążce kliknij **Otwórz okno szybkiego wyboru** ![[lucide-file-search.svg#icon]];
-- Na urządzeniu mobilnym, gdy nie edytujesz notatki, stuknij ikonę plusa na dole pośrodku aplikacji.
+- Na komputerze wybierz **Plik** → **Okno szybkiego wyboru...** w menu aplikacji;
+- Na telefonach, gdy nie edytujesz notatki, stuknij ![[lucide-search.svg#icon]] na [[Nawigacja#Navigation bar|pasku nawigacji]].
 
 ## Otwieranie notatki za pomocą Szybkiego przełącznika
 
@@ -31,3 +31,13 @@ Możesz otworzyć wybraną notatkę w nowej karcie, naciskając `Ctrl+Enter` (lu
 
 > [!info] Pominięte pliki
 > Pliki pasujące do wzorców [[Ustawienia#Pominięte pliki|Pominięte pliki]] są depriorytetyzowane w wynikach Szybkiego przełącznika.
+
+## Przeszukiwanie menu pliku
+
+Możesz wykonać akcję na pliku, np. zmienić jego nazwę lub go przenieść, bez konieczności otwierania go.
+
+1. [[#Otwieranie Szybkiego przełącznika]] i znajdź plik.
+2. Naciśnij strzałkę `W prawo`, aby przeszukać menu pliku. Na iPhonie z [[Aplikacja mobilna#Native interface|interfejsem natywnym]] przesuń palcem w lewo na pliku.
+3. Wpisz, aby znaleźć akcję, a następnie wybierz ją lub naciśnij `Enter`.
+
+Aby przeszukać menu aktywnego pliku, uruchom polecenie **Szybki wybór: Szukaj w menu bieżącego pliku** z [[Paleta poleceń|palety poleceń]].

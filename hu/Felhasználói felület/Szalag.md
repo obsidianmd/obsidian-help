@@ -6,19 +6,15 @@ description: 'Ismerd meg, hogyan használhatod a szalagot, az Obsidian gyakori p
 ---
 A szalag az Obsidianon belüli gyakori parancsok tereként működik.
 
-Asztali gépen a [[Oldalsáv#Rejtett oldalsávok megnyitása|bal oldali oldalsávban]] található, és akkor is látható marad, amikor a bal oldali oldalsáv be van zárva.
+Asztali gépen a [[Oldalsáv#Rejtett oldalsávok megnyitása|bal oldali oldalsávban]] található, és akkor is látható marad, amikor a bal oldali oldalsáv be van zárva. Az új széfek alapértelmezés szerint elrejtik a szalagot az asztalon. A bekapcsoláshoz lásd a [[#A szalag megjelenítése]] részt.
 
-Mobilon a [[Mobilalkalmazás#Szalag műveletek|Szalag műveleteket]] a **Menü** ![[lucide-menu.svg#icon]] ikonra koppintva érheted el az alkalmazás jobb alsó sarkában, amikor éppen nem szerkesztesz jegyzetet.
+Táblagépeken a bal oldalon található, akárcsak az asztalon, ha a **Szalag megjelenítése** be van kapcsolva. A telefonokon alapértelmezés szerint nincs szalag. A műveleteket a [[Parancspaletta|parancspalettából]] futtathatod, vagy hozzáadhatod őket a [[Navigáció#Navigációs sáv|navigációs sávhoz]].
 
 ## Műveletek
 
 Minden művelet egy ikonnal van ábrázolva a szalagon. Az ikonokra rámutatva megjelenik egy elemleírás, kiválasztásuk pedig aktiválja a hozzájuk tartozó műveletet. Mobilon koppintással aktiválhatod őket.
 
-1. **[[Széfek kezelése|Széfváltó]]** megnyitása ![[obsidian-icon-vault-switcher.svg#icon]].
-2. **Súgó** elérése ![[lucide-help-circle.svg#icon]].
-3. **[[Beállítások]]** megnyitása ![[lucide-settings.svg#icon]].
-
-A mobil verzióban beállíthatsz egy gyors hozzáférésű műveletet a szalagon. További információkért lásd a [[#Mobil|mobil szekciót]] és a [[Mobilalkalmazás]] oldalt.
+Ha a szalag rejtve van, a legtöbb műveletét a [[Parancspaletta|parancspalettából]] futtathatod. A széfváltó, a súgó és a [[Beállítások]] a [[Széfek kezelése|Széfprofil]] alatt találhatók a bal oldali oldalsáv alján.
 
 ## A szalag testreszabása
 
@@ -33,31 +29,33 @@ Az asztali verzióban a szalagot a következőképpen szabhatod testre:
 
 #### A szalag elrejtése
 
-A szalagot kétféleképpen rejtheted el:
+A szalagot az alábbi módokon rejtheted el:
 
 - Kattints jobb gombbal a szalagra, és válaszd a **Szalag elrejtése** lehetőséget.
-- Nyisd meg a **[[Beállítások]]** → **Megjelenés** menüt, görgess le a **Haladó** részhez, és tiltsd le a **Szalag megjelenítése** opciót.
+- Az alkalmazás menüjében válaszd a **Megtekintés** → **Szalag** lehetőséget.
+- Nyisd meg a **[[Beállítások]]** → **Felület** menüt, és kapcsold ki a **Szalag megjelenítése** opciót.
 
 #### A szalag megjelenítése
 
-Ha elrejtetted a szalagot és újra meg szeretnéd jeleníteni:
+A szalag megjelenítéséhez az ablak bal oldalán használd az alábbi módok egyikét:
 
-1. Nyisd meg a **[[Beállítások]]** → **Megjelenés** menüt.
-2. Görgess le a **Haladó** részhez.
-3. Engedélyezd a **Szalag megjelenítése** opciót.
-4. A szalag újra megjelenik az ablak bal oldalán.
+- Az alkalmazás menüjében válaszd a **Megtekintés** → **Szalag** lehetőséget.
+- Kattints jobb gombbal a bal oldali oldalsáv váltógombjára ![[obsidian-icon-side-bar-left.svg#icon]], és válaszd a **Szalag** lehetőséget.
+- Nyisd meg a **[[Beállítások]]** → **Felület** menüt, és kapcsold be a **Szalag megjelenítése** opciót.
 
 > [!tip] Egyéni CSS
 > Ha közösségi témát vagy egyéni CSS-t használsz, győződj meg arról, hogy az nem rejti el a szalagot egyéni stílusszabályokkal.
 
 ### Mobil
 
+> [!note] Natív felület
+> Telefonokon ezek a beállítások csak akkor jelennek meg, ha a [[Mobilalkalmazás#Natív felület|natív felület]] ki van kapcsolva. A szalagmenü megnyitásához válaszd a **Menü megnyitása** ![[lucide-menu.svg#icon]] lehetőséget a navigációs sáv végén.
+
 Az Obsidian mobil verziójában gyors hozzáférésű műveleteket végezhetsz, átrendezheted az elemeket és testreszabhatod a szalagmenüt. Ezekhez a testreszabásokhoz kövesd az alábbi lépéseket:
 
 1. Nyisd meg az Obsidian **[[Beállítások]]** ![[lucide-cog.svg#icon]] menüjét.
-2. Navigálj a **Megjelenés** szekcióhoz.
-3. Görgess le a **Haladó** beállításokhoz.
-4. Válaszd a **Kezelés** gombot a **Szalagmenü** elemnél.
+2. Válaszd a **Felület** szekciót.
+3. Válaszd a **Szalagmenü konfigurációja** lehetőséget.
 
 #### Gyors hozzáférés
 

@@ -19,9 +19,7 @@ Auf dem Desktop kannst du auch mit der rechten Maustaste auf den Tab der Notiz k
 
 ### Ansicht und Layout
 
-- **Rückverweise im Dokument** zeigt die Rückverweise der Notiz innerhalb der Notiz an. Dafür wird die Rückverweise-Erweiterung benötigt. Siehe [[Rückverweise#Rückverweise in einer Notiz anzeigen|Rückverweise in einer Notiz anzeigen]].
 - **Lesemodus** und **Quellcode-Ansicht** ändern das Erscheinungsbild der Notiz und die Art, wie du sie bearbeitest. Siehe [[Ansichten und Bearbeitungsmodus]].
-- **Rechts teilen** und **Unten teilen** öffnen die Notiz in einem neuen Bereich. Siehe [[Tabs]].
 - **In neuem Fenster öffnen** öffnet die Notiz in einem eigenen Fenster. Siehe [[Pop-out-Fenster]].
 
 ### Die Notiz verwalten
@@ -38,7 +36,7 @@ Auf dem Desktop kannst du auch mit der rechten Maustaste auf den Tab der Notiz k
 
 ### Suchen
 
-- **Suchen...** und **Ersetzen...** durchsuchen die Notiz nach Text und ersetzen ihn. Siehe [[Suche und Ersetze]].
+- **In Notiz suchen** durchsucht die Notiz nach Text und kann ihn ersetzen. Siehe [[Suche und Ersetze]].
 
 ### Pfade, Verlauf und verlinkte Ansichten
 
@@ -57,9 +55,17 @@ Auf dem Desktop kannst du auch mit der rechten Maustaste auf den Tab der Notiz k
 Klicke mit der rechten Maustaste auf einen Tab, um alles oben Genannte plus diese zusätzlichen Einträge zu sehen.
 
 - **Schließen** schließt den Tab.
+- **Rechts teilen** und **Unten teilen** öffnen die Notiz in einem neuen Bereich. Siehe [[Tabs#Eine Tab-Gruppe teilen|Eine Tab-Gruppe teilen]].
 - **Anheften** heftet den Tab an. Siehe [[Tabs#Einen Tab anheften|Einen Tab anheften]].
 - **Mit Tab verlinken...** verlinkt den Tab mit einer Ansicht wie dem lokalen Diagramm oder der Gliederung, sodass diese Ansicht diesem Tab folgt.
 - **In neues Fenster verschieben** verschiebt den Tab in ein eigenes Fenster.
+
+### Rand-Menü
+
+Klicke mit der rechten Maustaste auf den leeren Rand neben einer Notiz, um die Darstellung der Notiz zu ändern.
+
+- **Lesbare Zeilenlänge** und **Zeilennummern** ändern die Einstellung für alle Notizen. **Zeilennummern** erscheint nur im Bearbeitungsmodus.
+- **Titel in Notiz**, **Eigenschaften** und **Rückverweise** zeigen oder verbergen diesen Teil der Notiz im aktuellen Tab, ohne deine Einstellungen zu ändern. **Eigenschaften** erscheint nicht in der Quellcode-Ansicht, und **Rückverweise** benötigt die Rückverweise-Erweiterung. Siehe [[Rückverweise#Rückverweise in einer Notiz anzeigen|Rückverweise in einer Notiz anzeigen]].
 
 ## Mobil
 
@@ -72,7 +78,7 @@ Diese Einträge funktionieren wie auf dem Desktop.
 - **Datei verschieben nach...**
 - **Verbinde gesamte Notiz mit...**
 - **Dateieigenschaften hinzufügen**
-- **Suchen...** und **Ersetzen...**
+- **In Notiz suchen**
 - **Pfad kopieren**, mit den Optionen **als Obsidian-URL** und **aus dem Vault-Ordner**
 - **Versionsverlauf öffnen**
 - **Verlinkte Ansicht öffnen**
@@ -81,6 +87,7 @@ Diese Einträge funktionieren wie auf dem Desktop.
 
 Das mobile Menü enthält außerdem diese Einträge.
 
-- **Schließen** schließt die Notiz.
-- **Anheften** heftet den Tab an.
-- **Teilen** teilt die Notiz. Unter iOS öffnet dies das Teilen-Menü.
+- **Als Markdown kopieren** kopiert die gesamte Notiz, einschließlich ihrer Eigenschaften.
+- **Teilen** teilt die Notiz über das Teilen-Menü deines Geräts.
+
+Um einen Tab auf dem Handy zu schließen oder anzuheften, verwende den Tab-Umschalter. Siehe [[Navigation#Navigationsleiste|Navigationsleiste]].

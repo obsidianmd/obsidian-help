@@ -10,7 +10,7 @@ Không gian làm việc là vùng chứa chính cho tất cả các thành phầ
 
 Trong ứng dụng Obsidian trên máy tính để bàn, không gian làm việc bao gồm:
 
-- [[Thanh công cụ]] chạy dọc ở phía bên trái của ứng dụng
+- [[Thanh công cụ]] chạy dọc ở phía bên trái của ứng dụng, khi được bật
 - [[Thanh bên|Các thanh bên]] ở bên trái và bên phải (có thể thu gọn)
     - [[Thanh bên#Nhóm thẻ|Nhóm thẻ thanh bên]] (có thể chia dọc)
     - [[Thanh bên#Các thẻ|Các thẻ thanh bên]]
@@ -23,9 +23,9 @@ Trong ứng dụng Obsidian trên máy tính để bàn, không gian làm việc
 
 Trong ứng dụng Obsidian trên di động, không gian làm việc bao gồm:
 
-- [[Thẻ]] được quản lý từ bộ đếm thẻ trong [[Ứng dụng di động#Thanh điều hướng|Thanh điều hướng]]
+- [[Thẻ]] được quản lý từ thanh điều hướng trên điện thoại, hoặc phía trên cùng màn hình trên máy tính bảng
 - [[Menu tùy chọn khác#Di động|Menu tùy chọn khác]] cho ghi chú đang hoạt động
 - [[Thanh bên|Các thanh bên]] (mở bằng cử chỉ vuốt trái và phải)
-- [[Ứng dụng di động#Thanh điều hướng|Thanh điều hướng]] ở cuối màn hình
-- [[Thanh công cụ|Cấu hình Ribbon]] trong Thanh điều hướng (chứa các hành động có thể tùy chỉnh)
-- [[Ứng dụng di động|Thanh công cụ trình chỉnh sửa]] phía trên bàn phím khi chỉnh sửa
+- [[Điều hướng#Thanh điều hướng|Thanh điều hướng]] ở cuối màn hình, trên điện thoại
+- [[Thanh công cụ|Ribbon]] ở bên trái, trên máy tính bảng
+- [[Bàn phím#Thanh công cụ trình soạn thảo|Thanh công cụ trình soạn thảo]] phía trên bàn phím khi chỉnh sửa

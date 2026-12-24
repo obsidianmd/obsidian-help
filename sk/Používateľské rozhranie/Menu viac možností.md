@@ -19,9 +19,7 @@ Na desktope môžete tiež kliknúť pravým tlačidlom na kartu poznámky. Toto
 
 ### Zobrazenie a rozloženie
 
-- **Spätné odkazy v dokumente** zobrazuje spätné odkazy poznámky priamo v poznámke. Vyžaduje plugin Spätné odkazy. Pozrite [[Spätné odkazy#Zobrazenie spätných odkazov v poznámke|Zobrazenie spätných odkazov v poznámke]].
 - **Režim čítania** a **Režim zdroja** menia vzhľad poznámky a spôsob jej úprav. Pozrite [[Zobrazenia a režim úprav]].
-- **Rozdeliť vpravo** a **Rozdeliť dole** otvoria poznámku v novom paneli. Pozrite [[Karty]].
 - **Otvoriť v novom okne** otvorí poznámku vo vlastnom okne. Pozrite [[Vyskakovacie okná]].
 
 ### Správa poznámky
@@ -38,7 +36,7 @@ Na desktope môžete tiež kliknúť pravým tlačidlom na kartu poznámky. Toto
 
 ### Hľadanie
 
-- **Vyhľadať...** a **Nahradiť...** hľadajú text v poznámke a nahrádzajú ho. Pozrite [[Hľadať a nahradiť]].
+- **Nájsť v poznámke** hľadá text v poznámke a môže ho nahradiť. Pozrite [[Hľadať a nahradiť]].
 
 ### Cesty, história a prepojené zobrazenia
 
@@ -57,9 +55,17 @@ Na desktope môžete tiež kliknúť pravým tlačidlom na kartu poznámky. Toto
 Kliknite pravým tlačidlom na kartu, aby ste videli všetko vyššie uvedené, plus tieto položky.
 
 - **Zavrieť** zavrie kartu.
+- **Rozdeliť vpravo** a **Rozdeliť dole** otvoria poznámku v novom paneli. Pozrite [[Karty#Rozdelenie skupiny kariet|Rozdelenie skupiny kariet]].
 - **Pripnúť** pripne kartu. Pozrite [[Karty#Pripnutie karty|Pripnutie karty]].
 - **Prepojiť s kartou...** prepojí kartu so zobrazením, ako je lokálny graf alebo osnova, aby toto zobrazenie sledovalo túto kartu.
 - **Presunúť do nového okna** presunie kartu do vlastného okna.
+
+### Menu okraja
+
+Kliknite pravým tlačidlom na prázdny okraj vedľa poznámky, aby ste zmenili spôsob zobrazenia poznámky.
+
+- **Čitateľná dĺžka riadku** a **Čísla riadkov** menia nastavenie pre všetky poznámky. **Čísla riadkov** sa zobrazuje iba počas úprav.
+- **Riadkový nadpis**, **Vlastnosti** a **Spätné odkazy** zobrazia alebo skryjú danú časť poznámky v aktuálnej karte bez zmeny vašich nastavení. **Vlastnosti** sa nezobrazujú v režime zdrojového kódu a **Spätné odkazy** vyžadujú plugin Spätné odkazy. Pozrite [[Spätné odkazy#Zobrazenie spätných odkazov v poznámke|Zobrazenie spätných odkazov v poznámke]].
 
 ## Mobil
 
@@ -72,7 +78,7 @@ Tieto položky fungujú rovnako ako na desktope.
 - **Presunúť súbor do...**
 - **Zlúčiť celý súbor s...**
 - **Pridať vlastnosť súboru**
-- **Vyhľadať...** a **Nahradiť...**
+- **Nájsť v poznámke**
 - **Kopírovať cestu**, s možnosťami **ako Obsidian URL** a **z priečinka trezora**
 - **Otvoriť históriu verzií**
 - **Otvoriť prepojené zobrazenie**
@@ -81,6 +87,7 @@ Tieto položky fungujú rovnako ako na desktope.
 
 Mobilné menu má tiež tieto položky.
 
-- **Zavrieť** zavrie poznámku.
-- **Pripnúť** pripne kartu.
-- **Zdieľať** zdieľa poznámku. Na iOS sa otvorí zdieľací panel.
+- **Kopírovať ako Markdown** skopíruje celú poznámku vrátane jej vlastností.
+- **Zdieľať** zdieľa poznámku pomocou zdieľacieho panelu vášho zariadenia.
+
+Na zatvorenie alebo pripnutie karty na telefóne použite prepínač kariet. Pozrite [[Navigácia#Navigačný panel|Navigačný panel]].

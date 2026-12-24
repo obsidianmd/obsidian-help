@@ -18,7 +18,7 @@ Je kunt op meerdere manieren bijlagen aan je kluis toevoegen. Alleen [[Geaccepte
 
 ## Een bijlage toevoegen op mobiel
 
-Selecteer tijdens het bewerken van een notitie **Bijlage invoegen** ![[lucide-paperclip.svg#icon]] in de [[Toetsenbord#Editor toolbar|editorwerkbalk]] en kies vervolgens wat je wilt toevoegen:
+Selecteer tijdens het bewerken van een notitie **Bijlage invoegen** ![[lucide-paperclip.svg#icon]] in de [[Toetsenbord#Editorwerkbalk|editorwerkbalk]] en kies vervolgens wat je wilt toevoegen:
 
 - **Bestanden** — Kies bestanden van je apparaat.
 - **Tekening** — Schets met een pen, markeerstift en gum. Op Android is versie 7 of hoger vereist.

@@ -19,57 +19,20 @@ Per a funcionalitats específiques del mòbil i del sistema operatiu, consulteu 
 - [[Widgets]]
 - [[Captura ràpida]]
 - [[Full de compartició]]
+- [[Navegació]]
 - [[Teclat]]
 
 ## Interfície nativa
 
-Als telèfons, Obsidian pot utilitzar la interfície pròpia del vostre sistema. La interfície nativa està activada per defecte i requereix un d'aquests:
+Als telèfons, Obsidian pot utilitzar la interfície pròpia del vostre sistema. Està activada per defecte als iPhones amb iOS 26 o posterior i als telèfons Android amb Android 12 o posterior.
 
-- **iPhone** — iOS 26 o posterior. Utilitza els botons, menús, quadres de diàleg i camps de cerca d'iOS.
-- **Telèfons Android** — Android 12 o posterior. Utilitza les barres, els menús i els quadres de diàleg d'Android amb els colors del tema.
-
-A l'iPhone, el vostre [[Temes|tema]] no canvia els botons ni els menús natius.
+A l'iPhone, la interfície nativa utilitza els botons, menús, quadres de diàleg i camps de cerca d'iOS. El vostre [[Temes|tema]] no els canvia. A Android, utilitza les barres, els menús i els quadres de diàleg d'Android amb els colors del tema.
 
 Per utilitzar la interfície pròpia d'Obsidian en qualsevol dels dos sistemes, obriu **[[Configuració]] → Interfície** i desactiveu **Interfície nativa**.
 
-## Barra de navegació
+## Navegació
 
-La barra de navegació es troba a la part inferior de la pantalla als telèfons. Es mostra quan no esteu editant.
-
-Amb la interfície nativa, la barra de navegació té aquests botons per defecte:
-
-- **Pestanyes** mostra les pestanyes obertes. Manteniu-lo premut per obrir una pestanya nova o tancar pestanyes.
-- ![[lucide-search.svg#icon]] **Selector ràpid** cerca o crea una nota. Consulteu [[Selector ràpid]].
-- ![[lucide-chevron-left.svg#icon]] **Enrere** i ![[lucide-chevron-right.svg#icon]] **Endavant** es mouen per l'historial de la pestanya. Només apareixen quan hi ha algun lloc on anar. Manteniu-ne un premut per veure l'historial.
-- ![[lucide-plus.svg#icon]] **Nou** crea una nota, [[Introducció a Bases|base]] o [[Llenç|llenç]], o obre la [[Captura ràpida]].
-
-### Canviar de pestanya
-
-Llisqueu cap a l'esquerra o la dreta a la barra de navegació per passar a la pestanya següent o anterior. Això funciona amb la interfície nativa activada o desactivada.
-
-Per veure totes les pestanyes, seleccioneu el botó de pestanyes. Per a més informació sobre les pestanyes, consulteu [[Pestanyes]].
-
-### Personalitzar la barra de navegació
-
-Podeu triar quins botons apareixen a la barra de navegació i afegir qualsevol ordre. Aquesta configuració requereix la interfície nativa i no està disponible a l'iPhone Duo.
-
-1. Obriu **[[Configuració]] → Interfície → Navegació**.
-2. Arrossegueu un botó per moure'l o elimineu els que no feu servir.
-3. Seleccioneu **Afegeix una ordre...** per afegir un botó per a una ordre.
-
-Els botons que no hi caben van a un menú **Més opcions** ![[lucide-more-horizontal.svg#icon]] al costat del botó **Nou**, que sempre es manté a la barra.
-
-Per recuperar un botó per defecte, seleccioneu-lo a **Valors per defecte**. Per desfer tots els canvis, seleccioneu **Restaura la configuració predeterminada**.
-
-### Accions de la cinta
-
-Amb la interfície nativa activada, els telèfons no tenen un menú de cinta. Executeu aquestes accions des de la [[Paleta d'ordres]] o afegiu-les a la barra de navegació.
-
-Amb la interfície nativa desactivada, seleccioneu **Obre el menú** ![[lucide-menu.svg#icon]] al final de la barra de navegació. Consulteu [[Cinta#Mòbil|Personalitzar la cinta al mòbil]].
-
-### Barres laterals
-
-Per a informació detallada sobre com funcionen les barres laterals al mòbil, consulteu [[Barra lateral#Obrir barres laterals amagades#Mòbil i tauletes més petites|Obrir barres laterals al mòbil]].
+Als telèfons, obriu les barres laterals des de la part superior de la pantalla i utilitzeu la barra de navegació a la part inferior per canviar de pestanya, cercar notes i crear-ne de noves. Consulteu [[Navegació]].
 
 ## iPhone Duo
 

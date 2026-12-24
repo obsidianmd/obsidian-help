@@ -357,3 +357,23 @@ translation=টেক্সট নির্বাচন
 [heading.keyboard/Edit tables]
 original=Edit tables
 translation=টেবিল সম্পাদনা
+
+[heading.navigation/Header]
+original=Header
+translation=হেডার
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=নেভিগেশন বার
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=সাইডবার
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=ট্যাব পরিবর্তন করুন
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=ট্যাব সুইচার

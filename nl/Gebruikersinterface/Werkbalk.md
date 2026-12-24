@@ -6,19 +6,15 @@ description: 'Leer hoe je het lint gebruikt, een ruimte voor veelgebruikte opdra
 ---
 De werkbalk fungeert als een ruimte voor veelgebruikte opdrachten binnen Obsidian.
 
-Op de desktop bevindt deze zich in de [[Zijbalk#Verborgen zijbalken openen|linker zijbalk]] en blijft zichtbaar, zelfs wanneer de linker zijbalk gesloten is.
+Op de desktop bevindt deze zich in de [[Zijbalk#Verborgen zijbalken openen|linker zijbalk]] en blijft zichtbaar, zelfs wanneer de linker zijbalk gesloten is. Nieuwe kluizen verbergen het lint op de desktop. Om het in te schakelen, zie [[#De werkbalk weergeven]].
 
-Op mobiel kun je de [[Mobiele app#Werkbalkacties|werkbalkacties]] openen door op de **Menuoptie** ![[lucide-menu.svg#icon]] te tikken in de rechteronderhoek van de app wanneer je geen notitie aan het bewerken bent.
+Op tablets bevindt het zich aan de linkerkant, net als op de desktop, wanneer **Lint tonen** is ingeschakeld. Telefoons hebben standaard geen lint. Voer de acties uit via het [[Opdrachtenpaneel]], of voeg ze toe aan de [[Navigatie#Navigatiebalk|navigatiebalk]].
 
 ## Acties
 
 Elke actie wordt weergegeven door een pictogram in de werkbalk. Door over deze pictogrammen te zweven wordt een tooltip weergegeven, terwijl het selecteren ervan de bijbehorende actie activeert. Op mobiel kun je op deze pictogrammen tikken om ze te activeren.
 
-1. Open de **[[Kluizen beheren|Kluiswisselaar]]** ![[obsidian-icon-vault-switcher.svg#icon]].
-2. Open **help** ![[lucide-help-circle.svg#icon]].
-3. Open **[[Instellingen]]** ![[lucide-settings.svg#icon]].
-
-In de mobiele versie kun je een snelle-toegangsactie op de werkbalk configureren. Zie de [[#Mobiel|mobiele sectie]] en [[Mobiele app]] voor meer informatie.
+Wanneer het lint verborgen is, kun je de meeste acties uitvoeren via het [[Opdrachtenpaneel]]. De kluiswisselaar, help en [[Instellingen]] bevinden zich in het [[Kluizen beheren|Kluisprofiel]] onderaan de linker zijbalk.
 
 ## De werkbalk aanpassen
 
@@ -33,31 +29,33 @@ Op de desktopversie kun je de werkbalk als volgt aanpassen:
 
 #### De werkbalk verbergen
 
-Je kunt de werkbalk op twee manieren verbergen:
+Je kunt de werkbalk op de volgende manieren verbergen:
 
 - Klik met de rechtermuisknop op de werkbalk en selecteer **Werkbalk verbergen**.
-- Open **[[Instellingen]]** → **Uiterlijk**, scroll naar beneden naar **Geavanceerd** en schakel **Lint tonen** uit.
+- Selecteer in het app-menu **Beeld** → **Lint**.
+- Open **[[Instellingen]]** → **Interface** en schakel **Lint tonen** uit.
 
 #### De werkbalk weergeven
 
-Als je de werkbalk hebt verborgen en deze weer wilt weergeven:
+Om het lint aan de linkerkant van het venster weer te geven, gebruik je een van de volgende opties:
 
-1. Open **[[Instellingen]]** → **Uiterlijk**.
-2. Scroll naar beneden naar **Geavanceerd**.
-3. Schakel **Lint tonen** in.
-4. De werkbalk verschijnt weer aan de linkerkant van het venster.
+- Selecteer in het app-menu **Beeld** → **Lint**.
+- Klik met de rechtermuisknop op de schakelaar van de linker zijbalk ![[obsidian-icon-side-bar-left.svg#icon]] en selecteer **Lint**.
+- Open **[[Instellingen]]** → **Interface** en schakel **Lint tonen** in.
 
 > [!tip] Aangepaste CSS
 > Als je een communitythema of aangepaste CSS gebruikt, zorg er dan voor dat deze de werkbalk niet verbergt via aangepaste stijlregels.
 
 ### Mobiel
 
+> [!note] Systeeminterface
+> Op telefoons verschijnen deze instellingen alleen wanneer de [[Mobiele app#Systeeminterface|systeeminterface]] uitgeschakeld is. Om het lintmenu te openen, selecteer je **Menu openen** ![[lucide-menu.svg#icon]] aan het einde van de navigatiebalk.
+
 In de mobiele versie van Obsidian kun je snelle-toegangsacties uitvoeren, items herschikken en het werkbalkmenu aanpassen. Volg deze stappen om deze aanpassingen te openen:
 
 1. Open de **[[Instellingen]]** van Obsidian ![[lucide-cog.svg#icon]].
-2. Navigeer naar het gedeelte **Uiterlijk**.
-3. Scroll naar beneden naar de **Geavanceerde** opties.
-4. Selecteer de knop **Beheren** onder het item **Lint configuratie**.
+2. Selecteer **Interface**.
+3. Selecteer **Configuratie van lintmenu**.
 
 #### Snelle toegang
 

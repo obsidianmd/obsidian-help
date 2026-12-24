@@ -2105,3 +2105,23 @@ translation=Výber textu
 [heading.keyboard/Edit tables]
 original=Edit tables
 translation=Úprava tabuliek
+
+[heading.navigation/Header]
+original=Header
+translation=Hlavička
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=Navigačný panel
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=Bočné panely
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=Prepínanie kariet
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=Prepínač kariet

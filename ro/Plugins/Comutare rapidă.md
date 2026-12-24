@@ -10,8 +10,8 @@ Quick switcher este un [[Module de bază|modul integrat]] care îți permite să
 
 Există mai multe moduri de a deschide Comutarea rapidă, când este activată:
 - Apasă `Ctrl+O` (sau `Cmd+O` pe macOS) pentru a deschide Comutarea rapidă;
-- În panglică, dă clic pe **Open Quick switcher** ![[lucide-file-search.svg#icon]];
-- Pe mobil, când nu editezi o notă, atinge pictograma plus din centrul de jos al aplicației.
+- Pe desktop, selectează **Fișier** → **Deschide rapid...** din meniul aplicației;
+- Pe telefoane, când nu editezi o notă, selectează ![[lucide-search.svg#icon]] din [[Navigare#Navigation bar|bara de navigare]].
 
 ## Deschide o notă cu Comutarea rapidă
 
@@ -33,3 +33,13 @@ Poți deschide nota selectată într-o filă nouă apăsând `Ctrl+Enter` (sau `
 
 > [!info] Fișiere excluse
 > Fișierele care corespund tiparelor tale de [[Setări#Excluded files|Fișiere excluse]] sunt depriorizate în rezultatele Comutării rapide.
+
+## Caută în meniul unui fișier
+
+Poți executa o acțiune asupra unui fișier, cum ar fi redenumirea sau mutarea acestuia, fără a-l deschide mai întâi.
+
+1. [[#Deschide Comutarea rapidă]] și găsește fișierul.
+2. Apasă săgeata `Dreapta` pentru a căuta în meniul fișierului. Pe iPhone cu [[Aplicația mobilă#Native interface|interfața nativă]], glisează la stânga pe fișier.
+3. Scrie pentru a găsi o acțiune, apoi selecteaz-o sau apasă `Enter`.
+
+Pentru a căuta în meniul fișierului activ, execută **Quick switcher: Search current file menu** din [[Paleta de comenzi|paleta de comenzi]].

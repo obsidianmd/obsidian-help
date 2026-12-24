@@ -8,8 +8,8 @@ Rychlé přepínání je [[Základní pluginy|základní plugin]], který vám u
 
 Existuje několik způsobů, jak otevřít Rychlé přepínání, pokud je zapnuté:
 - Stiskněte `Ctrl+O` (nebo `Cmd+O` na macOS) pro otevření Rychlého přepínání;
-- Na postranním panelu nástrojů klikněte na **Otevřít rychlé přepínání** ![[lucide-file-search.svg#icon]];
-- Na mobilních zařízeních, když neupravujete poznámku, klepněte na ikonu plus ve spodní části obrazovky aplikace.
+- Na desktopu vyberte **Soubor** → **Otevřít rychle...** v nabídce aplikace;
+- Na telefonech, když neupravujete poznámku, vyberte ![[lucide-search.svg#icon]] na [[Navigace#Navigační lišta|navigační liště]].
 
 ## Otevření poznámky pomocí Rychlého přepínání
 
@@ -31,3 +31,13 @@ Vybranou poznámku můžete otevřít v nové kartě stisknutím `Ctrl+Enter` (n
 
 > [!info] Vyloučené soubory
 > Soubory odpovídající vašim vzorům [[Nastavení#Vyloučené soubory|Vyloučené soubory]] mají ve výsledcích Rychlého přepínání nižší prioritu.
+
+## Hledání v nabídce souboru
+
+Můžete provést akci se souborem, jako je přejmenování nebo přesunutí, aniž byste ho nejprve otevřeli.
+
+1. [[#Otevření Rychlého přepínání]] a najděte soubor.
+2. Stiskněte šipku `Doprava` pro hledání v nabídce souboru. Na iPhonu s [[Mobilní aplikace#Nativní rozhraní|nativním rozhraním]] přejeďte po souboru doleva.
+3. Zadejte text pro nalezení akce a poté ji vyberte nebo stiskněte `Enter`.
+
+Pro hledání v nabídce aktivního souboru spusťte **Rychlý přepínač: Hledat v nabídce aktuálního souboru** z [[Paleta příkazů|palety příkazů]].

@@ -310,6 +310,10 @@ translation=Menu tùy chọn khác
 original=Multiple cursors
 translation=Nhiều con trỏ
 
+[file.navigation]
+original=Navigation
+translation=Điều hướng
+
 [file.obsidian]
 original=About Obsidian
 translation=Giới thiệu về Obsidian

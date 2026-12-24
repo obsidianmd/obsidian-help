@@ -43,7 +43,7 @@ Du kan vise en aktiv notes tilbagelinks med at klikke på **Tilbagelinks** ![[ob
 > Hvis du ikke kan se tilbagelinks fanen, kan du gøre den synlig ved at åbne [[Kommandopaletten|kommandopaletten]] og køre kommandoen: **Tilbagelinks: Vis tilbagelinks**
 
 > [!info] Ekskluderede filer
-> Filer, der matcher dine [[Indstillinger#Excluded files|Ekskluderede filer]]-mønstre, vises ikke i Ikke-linkede omtaler.
+> Filer, der matcher dine [[Indstillinger#Ekskluderede filer|Ekskluderede filer]]-mønstre, vises ikke i Ikke-linkede omtaler.
 
 ## Se tilbagelinks for en bestemt note
 

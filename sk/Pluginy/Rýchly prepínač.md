@@ -9,7 +9,7 @@ Rýchly prepínač je [[Vstavané pluginy|základný plugin]], ktorý vám umož
 Existuje niekoľko spôsobov, ako otvoriť rýchly prepínač, keď je povolený:
 - Stlačte `Ctrl+O` (alebo `Cmd+O` na macOS) na otvorenie rýchleho prepínača;
 - Na paneli nástrojov kliknite na **Otvoriť rýchly prepínač** ![[lucide-file-search.svg#icon]];
-- Na telefónoch, keď neupravujete poznámku, vyberte ![[lucide-search.svg#icon]] v [[Mobilná aplikácia#Navigation bar|navigačnom paneli]].
+- Na telefónoch, keď neupravujete poznámku, vyberte ![[lucide-search.svg#icon]] v [[Navigácia#Navigačný panel|navigačnom paneli]].
 
 ## Otvorenie poznámky pomocou rýchleho prepínača
 

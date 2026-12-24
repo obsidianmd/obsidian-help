@@ -1513,3 +1513,23 @@ translation=Markér tekst
 [heading.keyboard/Edit tables]
 original=Edit tables
 translation=Rediger tabeller
+
+[heading.navigation/Header]
+original=Header
+translation=Overskrift
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=Navigationslinje
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=Sidepaneler
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=Skift faner
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=Faneskifter

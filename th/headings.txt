@@ -4397,3 +4397,23 @@ translation=เลือกข้อความ
 [heading.keyboard/Edit tables]
 original=Edit tables
 translation=แก้ไขตาราง
+
+[heading.navigation/Header]
+original=Header
+translation=ส่วนหัว
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=แถบนำทาง
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=แถบด้านข้าง
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=สลับแท็บ
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=ตัวสลับแท็บ

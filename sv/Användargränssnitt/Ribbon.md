@@ -6,19 +6,15 @@ description: 'Lär dig hur du använder menyfliksområdet, ett utrymme för vanl
 ---
 Ribbon fungerar som ett utrymme för vanliga kommandon i Obsidian.
 
-På skrivbordet finns det i [[Sidofält#Öppna dolda sidofält|vänstra sidofältet]] och förblir synligt även när det vänstra sidofältet är stängt.
+På skrivbordet finns det i [[Sidofält#Öppna dolda sidofält|vänstra sidofältet]] och förblir synligt även när det vänstra sidofältet är stängt. Nya valv döljer ribbon på skrivbordet. För att aktivera det, se [[#Visa ribbon]].
 
-På mobilen kan du komma åt [[Mobilapp#Ribbon-åtgärder|Ribbon-åtgärder]] genom att trycka på **Menyalternativet** ![[lucide-menu.svg#icon]] i appens nedre högra hörn när du inte redigerar en anteckning.
+På surfplattor finns det till vänster, precis som på skrivbordet, när **Visa ribbon** är aktiverat. Telefoner har inget ribbon som standard. Kör dess åtgärder från [[Kommandopalett|kommandopaletten]], eller lägg till dem i [[Navigering#Navigeringsfält|navigeringsfältet]].
 
 ## Åtgärder
 
 Varje åtgärd representeras av en ikon i ribbon. Hovring över dessa ikoner visar en inforuta, medan val av dem aktiverar den associerade åtgärden. På mobilen kan du trycka på dessa ikoner för att aktivera dem.
 
-1. Öppna **[[Hantera valv|Valvväxlare]]** ![[obsidian-icon-vault-switcher.svg#icon]].
-2. Få tillgång till **hjälp** ![[lucide-help-circle.svg#icon]].
-3. Öppna **[[Inställningar]]** ![[lucide-settings.svg#icon]].
-
-I mobilversionen kan du konfigurera en snabbåtkomståtgärd på ribbon. För mer information, se [[#Mobil|mobilavsnittet]] och [[Mobilapp]].
+När ribbon är dolt kan du köra de flesta av dess åtgärder från [[Kommandopalett|kommandopaletten]]. Valvväxlaren, hjälp och [[Inställningar]] finns i [[Hantera valv|Valvprofilen]] längst ned i det vänstra sidofältet.
 
 ## Anpassa ribbon
 
@@ -33,31 +29,33 @@ I skrivbordsversionen kan du anpassa ribbon på följande sätt:
 
 #### Dölj ribbon
 
-Du kan dölja ribbon på två sätt:
+Du kan dölja ribbon på något av dessa sätt:
 
 - Högerklicka på ribbon och välj **Dölj ribbon**.
-- Öppna **[[Inställningar]]** → **Utseende**, rulla ner till **Avancerat** och inaktivera **Visa ribbon**.
+- I appmenyn, välj **Visa** → **Ribbon**.
+- Öppna **[[Inställningar]]** → **Gränssnitt** och inaktivera **Visa ribbon**.
 
 #### Visa ribbon
 
-Om du har dolt ribbon och vill visa det igen:
+För att visa ribbon på vänstra sidan av fönstret, använd något av dessa:
 
-1. Öppna **[[Inställningar]]** → **Utseende**.
-2. Rulla ner till **Avancerat**.
-3. Aktivera **Visa ribbon**.
-4. Ribbon kommer att visas igen på vänstra sidan av fönstret.
+- I appmenyn, välj **Visa** → **Ribbon**.
+- Högerklicka på knappen för att växla vänster sidofält ![[obsidian-icon-side-bar-left.svg#icon]] och välj **Ribbon**.
+- Öppna **[[Inställningar]]** → **Gränssnitt** och aktivera **Visa ribbon**.
 
 > [!tip] Anpassad CSS
 > Om du använder ett gemenskapstema eller anpassad CSS, se till att det inte döljer ribbon genom anpassade stilregler.
 
 ### Mobil
 
+> [!note] Systemets gränssnitt
+> På telefoner visas dessa inställningar bara när [[Mobilapp#Systemets gränssnitt|systemets gränssnitt]] är avstängt. För att öppna ribbon-menyn, välj **Öppna meny** ![[lucide-menu.svg#icon]] i slutet av navigeringsfältet.
+
 I mobilversionen av Obsidian kan du utföra snabbåtkomståtgärder, ordna om objekt och anpassa ribbon-menyn. Följ dessa steg för att komma åt dessa anpassningar:
 
 1. Öppna Obsidians **[[Inställningar]]** ![[lucide-cog.svg#icon]].
-2. Navigera till avsnittet **Utseende**.
-3. Rulla ner till de **avancerade** alternativen.
-4. Välj knappen **Hantera** under alternativet **Ribbon-konfiguration**.
+2. Välj **Gränssnitt**.
+3. Välj **Konfiguration av ribbon-menyn**.
 
 #### Snabbåtkomst
 
@@ -66,7 +64,7 @@ Som standard är snabbåtkomstalternativet inställt på "Öppna ribbon-menyn" v
 - Det valda alternativet aktiveras med ett *kort tryck*.
 - Åtkomsten till ribbon-menyn ändras till ett *långt tryck*.
 
-> [!info] Snabbåtkomstalternativ beror på Obsidian-inställningarna och kärntilläggen du har aktiverat.
+> [!info] Snabbåtkomstalternativ beror på Obsidian-inställningarna och grundtilläggen du har aktiverat.
 
 #### Ordna om och synlighet
 

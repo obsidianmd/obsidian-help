@@ -20,7 +20,7 @@ Trong thanh bên, chọn **[[Cài đặt]]** ![[lucide-cog.svg#icon]]. Cài đ�
 
 Cài đặt được tổ chức thành các danh mục sau:
 
-- **Tùy chọn** — Cài đặt ứng dụng cốt lõi bao gồm [[#Chung]], [[#Trình chỉnh sửa]], [[#Tệp và liên kết]], [[#Giao diện]], và [[#Phím tắt]].
+- **Tùy chọn** — Cài đặt ứng dụng cốt lõi bao gồm [[#Chung]], [[#Trình chỉnh sửa]], [[#Tệp và liên kết]], [[#Giao diện]], [[#Giao diện người dùng]], và [[#Phím tắt]].
 - **[[Plugin cốt lõi]]** — Các plugin tích hợp sẵn đi kèm với Obsidian.
 - **[[Phần mở rộng từ cộng đồng]]** — Các plugin bên thứ ba được cài đặt từ cộng đồng.
 
@@ -67,11 +67,24 @@ Xem trạng thái giấy phép Catalyst của bạn. Nếu bạn có [[Bản quy
 
 Nếu bạn hỗ trợ [Obsidian cho công việc](<https://obsidian.md/blog/free-for-work/>), chọn **Kích hoạt** để nhập mã giấy phép thương mại, hoặc chọn **[Mua](https://obsidian.md/account/commercial)** để mua giấy phép. Chọn **[[Bản quyền thương mại|Tìm hiểu thêm]]** để biết thông tin về giấy phép thương mại.
 
+### Định dạng
+
+Chọn cách hiển thị ngày và giờ trong toàn bộ ứng dụng, chẳng hạn như trong [[Thuộc tính|thuộc tính]] ngày.
+
+- **Định dạng ngày** — Cách hiển thị ngày. Theo mặc định, ngày tuân theo vùng hệ thống của bạn.
+- **Ngày đầu tuần** — Ngày bắt đầu tuần trên lịch. Chỉ trên máy tính, vì di động sử dụng bộ chọn ngày của hệ thống.
+- **Định dạng giờ 24 tiếng** — Hiển thị giờ dưới dạng `14:00` thay vì `2:00 PM`.
+- **Chữ số** — Chữ số được sử dụng trong tên ghi chú hàng ngày, mẫu và các ngày được định dạng khác. Cài đặt này xuất hiện khi ngôn ngữ của bạn có bộ chữ số riêng, chẳng hạn như tiếng Ả Rập hoặc tiếng Bengal.
+
 ### Nâng cao
 
 #### Thông báo nếu khởi động lâu hơn dự kiến
 
 Khi được bật, Obsidian hiển thị thông báo nếu khởi động chậm bất thường. Thông báo bao gồm thông tin chẩn đoán về nguyên nhân gây chậm. Chọn biểu tượng đồng hồ ![[lucide-timer.svg#icon]] bên cạnh cài đặt này để [[Trợ giúp và hỗ trợ#Kiểm tra thời gian khởi động|kiểm tra thời gian khởi động]] của bạn.
+
+#### Tăng tốc phần cứng
+
+Bật Tăng tốc phần cứng, sử dụng GPU của bạn để Obsidian hoạt động mượt mà hơn. Nếu bạn tắt tùy chọn này, hiệu suất ứng dụng có thể bị giảm đáng kể nhưng có thể giải quyết một số vấn đề hiếm gặp.
 
 ## Trình chỉnh sửa
 
@@ -83,17 +96,21 @@ Khi bạn mở một liên kết trong thẻ mới, chuyển đến thẻ đó n
 
 ### Giao diện mặc định cho thẻ mới
 
-Chế độ xem mặc định khi mở thẻ tệp Markdown mới. Chọn giữa [[Các chế độ xem và chế độ chỉnh sửa#Chế độ đọc|Chế độ đọc]] hoặc [[Các chế độ xem và chế độ chỉnh sửa#Chế độ chỉnh sửa|Chế độ chỉnh sửa]].
+Chế độ xem mặc định khi mở thẻ tệp Markdown mới. Các tùy chọn bao gồm:
 
-### Chế độ chỉnh sửa mặc định
+- **Đọc** — Hiển thị ghi chú mà không có cú pháp Markdown. Xem [[Các chế độ xem và chế độ chỉnh sửa#Chế độ đọc|Chế độ đọc]].
+- **Chỉnh sửa** — Định dạng Markdown khi bạn gõ. Xem [[Các chế độ xem và chế độ chỉnh sửa#Xem trước trực tiếp|Xem trước trực tiếp]].
+- **Nguồn** — Hiển thị toàn bộ cú pháp Markdown. Xem [[Các chế độ xem và chế độ chỉnh sửa#Chế độ nguồn|Chế độ nguồn]].
 
-Chế độ chỉnh sửa mặc định mà thẻ mới sẽ bắt đầu. Chọn giữa [[Các chế độ xem và chế độ chỉnh sửa#Xem trước trực tiếp|Xem trước trực tiếp]] hoặc [[Các chế độ xem và chế độ chỉnh sửa#Chế độ nguồn|Chế độ nguồn]].
-
-### Trạng thái trình soạn thảo
+### Hiển thị chế độ chỉnh sửa trong thanh trạng thái
 
 Hiển thị nút chuyển đổi chế độ chỉnh sửa trong [[Thanh trạng thái|thanh trạng thái]].
 
 ### Hiển thị
+
+#### Tiêu đề nội tuyến
+
+Hiển thị tên tệp dưới dạng tiêu đề có thể chỉnh sửa nội tuyến với nội dung tệp. Tiêu đề nội tuyến hoạt động như một tiêu đề trong Obsidian nhưng không thêm tiêu đề vào ghi chú của bạn.
 
 #### Độ dài dòng dễ đọc
 
@@ -188,6 +205,10 @@ Nơi đặt các ghi chú mới được tạo. Các tùy chọn bao gồm:
 - **Trong thư mục được chỉ định dưới đây** — Ghi chú được tạo trong một thư mục cụ thể mà bạn chọn.
 
 Cài đặt này không áp dụng khi [[Liên kết nội bộ|liên kết nội bộ]] bao gồm đường dẫn thư mục. Ví dụ, tạo `[[Projects/Three laws of motion]]` sẽ tạo ghi chú trong thư mục `Projects` tương đối với thư mục gốc của kho.
+
+### Mẫu mặc định cho ghi chú mới
+
+Chọn một ghi chú có nội dung được thêm vào mỗi ghi chú trống mà bạn tạo, chẳng hạn từ **Ghi chú mới**, trình duyệt tệp, Canvas, hoặc một liên kết đến ghi chú chưa tồn tại. [[Ghi chú hàng ngày]] và [[Trình tạo ghi chú duy nhất|ghi chú duy nhất]] sử dụng mẫu riêng của chúng.
 
 ### Vị trí mặc định cho tệp đính kèm mới
 
@@ -292,7 +313,7 @@ Thiết lập phông chữ cho các vị trí như khối mã và siêu dữ li�
 
 #### Cỡ chữ
 
-Cỡ chữ tính bằng pixel ảnh hưởng đến chế độ chỉnh sửa và đọc. Điều chỉnh bằng thanh trượt.
+Cỡ chữ tính bằng pixel ảnh hưởng đến chế độ chỉnh sửa và đọc. Chọn **−** hoặc **+** để thay đổi.
 
 Cỡ chữ được lưu riêng trên mỗi thiết bị và không đồng bộ qua [[Giới thiệu về Obsidian Sync|Obsidian Sync]]. Trên di động, văn bản và các thành phần giao diện cũng thay đổi tỷ lệ theo kích thước văn bản ưa thích của hệ thống, bao gồm cả kích thước hỗ trợ tiếp cận.
 
@@ -300,26 +321,71 @@ Cỡ chữ được lưu riêng trên mỗi thiết bị và không đồng bộ
 
 Điều chỉnh cỡ chữ bằng `Ctrl+Cuộn` (Windows/Linux) hoặc `Cmd+Cuộn` (macOS), hoặc sử dụng cử chỉ phóng to/thu nhỏ trên trackpad. Bạn cũng có thể sử dụng **Tăng cỡ chữ** và **Giảm cỡ chữ** trong [[Bảng lệnh]], hoặc gán [[Phím tắt|phím tắt bàn phím]] cho chúng.
 
-### Giao diện
+### Nâng cao
 
-#### Tiêu đề nội tuyến
+#### Biểu tượng ứng dụng tùy chỉnh
 
-Hiển thị tên tệp dưới dạng tiêu đề có thể chỉnh sửa nội tuyến với nội dung tệp. Tiêu đề nội tuyến hoạt động như một tiêu đề trong Obsidian nhưng không thêm tiêu đề vào ghi chú của bạn.
+Đặt biểu tượng tùy chỉnh cho ứng dụng. Chọn **Chọn** để chọn tệp biểu tượng (`.icns`, `.ico`, `.png`, hoặc `.svg`). Tìm hiểu thêm về [[Giao diện#Biểu tượng ứng dụng tùy chỉnh|biểu tượng ứng dụng tùy chỉnh]].
 
-#### Hiển thị thanh tiêu đề thẻ
+#### Cửa sổ trong suốt
+
+Bật hiệu ứng trong suốt để tăng cảm giác chiều sâu. Tốt nhất khi sử dụng chế độ tối. Không hỗ trợ trên Linux.
+
+> [!info]+ Chỉ dành cho macOS
+> Tính năng này chủ yếu được thiết kế cho macOS. Tìm hiểu thêm về [[Giao diện#Trong suốt|hiệu ứng trong suốt]].
+
+### Mẩu CSS
+
+Quản lý và xem [[Mẩu CSS|mẩu CSS]] được lưu trữ trong kho của bạn. Mẩu CSS được lưu trong `/vault/.obsidian/snippets/`. Chọn biểu tượng làm mới để tải lại mẩu, hoặc biểu tượng thư mục ![[lucide-folder-open.svg#icon]] để mở thư mục mẩu.
+
+## Giao diện người dùng
+
+Trang Giao diện người dùng chứa các cài đặt cho các phần của ứng dụng xung quanh ghi chú của bạn.
+
+### Hiển thị thanh tiêu đề thẻ
 
 Hiển thị tiêu đề ở phía trên của mỗi thẻ.
 
-#### Hiển thị thanh công cụ
+### Hiển thị Ribbon
 
-Hiển thị thanh công cụ dọc ở bên cạnh cửa sổ. Tìm hiểu thêm về [[Thanh công cụ|thanh công cụ]].
+Hiển thị thanh công cụ dọc ở bên cạnh cửa sổ. Các kho mới ẩn Ribbon. Tìm hiểu thêm về [[Thanh công cụ|ribbon]].
 
-#### Cấu hình menu Ribbon
+### Cấu hình menu Ribbon
 
-Cấu hình các lệnh hiển thị trong menu Ribbon. Chọn **Quản lý** để tùy chỉnh.
+Cấu hình các lệnh hiển thị trong menu Ribbon. Trên máy tính, cài đặt này xuất hiện khi **Hiển thị Ribbon** được bật. Trên di động, nó xuất hiện trên máy tính bảng và trên điện thoại khi **Giao diện hệ thống** tắt.
 
 > [!info]+ Cấu hình Ribbon trên di động
 > Trên di động, tùy chỉnh Ribbon hoạt động khác. Xem [[Thanh công cụ#Di động|Tùy chỉnh Ribbon trên di động]] để biết chi tiết.
+
+### Di động
+
+#### Giao diện hệ thống
+
+Sử dụng các nút, menu và hộp thoại của hệ thống. Bật theo mặc định trên điện thoại có iOS 26 hoặc Android 12 trở lên. Tìm hiểu thêm về [[Ứng dụng di động#Giao diện hệ thống|giao diện hệ thống]].
+
+#### Toàn màn hình
+
+Tự động ẩn các thành phần giao diện khi đọc. Chỉ trên điện thoại.
+
+#### Điều hướng nổi
+
+Các nút điều hướng nổi trên nội dung thay vì được neo cố định. Với giao diện hệ thống, chúng luôn nổi nên cài đặt này bị ẩn.
+
+#### Điều hướng
+
+Chọn các nút ở cuối màn hình. Khả dụng trên điện thoại có **Giao diện hệ thống** bật, trừ iPhone Duo. Tìm hiểu cách [[Điều hướng#Navigation bar|tùy chỉnh thanh điều hướng]].
+
+#### Thanh công cụ trình soạn thảo
+
+Chọn các nút phía trên bàn phím. Tìm hiểu cách [[Bàn phím#Customize the editor toolbar|tùy chỉnh thanh công cụ trình soạn thảo]].
+
+#### Lệnh trình soạn thảo
+
+Chọn các lệnh được liệt kê đầu tiên dưới **Lệnh** trong thanh công cụ trình soạn thảo. Tìm hiểu cách [[Bàn phím#Customize the command list|tùy chỉnh danh sách lệnh]].
+
+#### Lệnh kéo xuống
+
+Chọn lệnh chạy khi bạn kéo xuống từ đầu màn hình. Tìm hiểu thêm về [[Ứng dụng di động#Lệnh kéo xuống|lệnh kéo xuống]].
 
 ### Nâng cao
 
@@ -339,24 +405,9 @@ Xác định phong cách thanh tiêu đề của các cửa sổ Obsidian. Yêu 
 - **Khung gốc** — Sử dụng khung cửa sổ mặc định của hệ điều hành.
 - **Khung ẩn** — Ẩn hoàn toàn thanh tiêu đề.
 
-#### Biểu tượng ứng dụng tùy chỉnh
+#### Mở cài đặt trong cửa sổ mới
 
-Đặt biểu tượng tùy chỉnh cho ứng dụng. Chọn **Chọn** để chọn tệp biểu tượng (`.icns`, `.ico`, `.png`, hoặc `.svg`). Tìm hiểu thêm về [[Giao diện#Biểu tượng ứng dụng tùy chỉnh|biểu tượng ứng dụng tùy chỉnh]].
-
-#### Cửa sổ trong suốt
-
-Bật hiệu ứng trong suốt để tăng cảm giác chiều sâu. Tốt nhất khi sử dụng chế độ tối. Không hỗ trợ trên Linux.
-
-> [!info]+ Chỉ dành cho macOS
-> Tính năng này chủ yếu được thiết kế cho macOS. Tìm hiểu thêm về [[Giao diện#Trong suốt|hiệu ứng trong suốt]].
-
-#### Tăng tốc phần cứng
-
-Bật Tăng tốc phần cứng, sử dụng GPU của bạn để Obsidian hoạt động mượt mà hơn. Nếu bạn tắt tùy chọn này, hiệu suất ứng dụng có thể bị giảm đáng kể nhưng có thể giải quyết một số vấn đề hiếm gặp.
-
-### Mẩu CSS
-
-Quản lý và xem [[Mẩu CSS|mẩu CSS]] được lưu trữ trong kho của bạn. Mẩu CSS được lưu trong `/vault/.obsidian/snippets/`. Chọn biểu tượng làm mới để tải lại mẩu, hoặc biểu tượng thư mục ![[lucide-folder-open.svg#icon]] để mở thư mục mẩu.
+Mở cài đặt trong cửa sổ riêng thay vì nhúng trong ứng dụng.
 
 ## Phím tắt
 
@@ -378,7 +429,7 @@ Sử dụng thanh tìm kiếm để lọc plugin theo tên.
 
 ### Chế độ hạn chế
 
-[[Bảo mật plugin#Chế độ hạn chế|Chế độ hạn chế]] vô hiệu hóa tất cả plugin cộng đồng vì lý do bảo mật. Chọn **Bật** để kích hoạt chế độ hạn chế.
+[[Bảo mật plugin#Chế độ hạn chế|Chế độ hạn chế]] vô hiệu hóa tất cả plugin cộng đồng vì lý do bảo mật. Chọn **Bật và tải lại** để kích hoạt chế độ hạn chế.
 
 ### Phần mở rộng hiện tại
 

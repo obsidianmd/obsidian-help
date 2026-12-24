@@ -31,3 +31,13 @@ Voit avata valitun muistiinpanon uuteen välilehteen painamalla `Ctrl+Enter` (ta
 
 > [!info] Pois jätettävät tiedostot
 > Tiedostot, jotka vastaavat [[Asetukset#Pois jätettävät tiedostot|Pois jätettävät tiedostot]] -asetuksen kuvioita, priorisoidaan alemmaksi pikavalitsimen tuloksissa.
+
+## Tiedoston valikon hakeminen
+
+Voit suorittaa toiminnon tiedostolle, kuten nimetä sen uudelleen tai siirtää sen, avaamatta sitä ensin.
+
+1. [[#Pikavalitsimen avaaminen|Avaa pikavaihdin]] ja etsi tiedosto.
+2. Paina `Oikea`-nuolinäppäintä hakeaksesi tiedoston valikosta. iPhonessa [[Mobiilisovellus#Natiivi käyttöliittymä|natiivilla käyttöliittymällä]] pyyhkäise tiedostoa vasemmalle.
+3. Kirjoita löytääksesi toiminnon ja valitse se tai paina `Enter`.
+
+Voit hakea aktiivisen tiedoston valikosta suorittamalla komennon **Pikavaihdin: Hae nykyisen tiedoston valikosta** [[Komentovalikko|komentovalikosta]].

@@ -19,57 +19,20 @@ Funkcie špecifické pre mobilné zariadenia a operačný systém nájdete na na
 - [[Widgety]]
 - [[Rýchle zachytenie]]
 - [[Zdieľací hárok]]
+- [[Navigácia]]
 - [[Klávesnica]]
 
 ## Natívne rozhranie
 
-Na telefónoch môže Obsidian používať rozhranie vášho systému. Natívne rozhranie je predvolene zapnuté a vyžaduje jedno z nasledovného:
+Na telefónoch môže Obsidian používať rozhranie vášho systému. Je predvolene zapnuté na iPhonoch s iOS 26 alebo novším a na telefónoch s Androidom s Androidom 12 alebo novším.
 
-- **iPhone** — iOS 26 alebo novší. Používa tlačidlá, ponuky, dialógové okná a vyhľadávacie polia systému iOS.
-- **Telefóny s Androidom** — Android 12 alebo novší. Používa lišty, ponuky a dialógové okná systému Android vo farbách vašej témy.
-
-Na iPhone vaša [[Témy|téma]] nemení natívne tlačidlá a ponuky.
+Na iPhone natívne rozhranie používa tlačidlá, ponuky, dialógové okná a vyhľadávacie polia systému iOS. Vaša [[Témy|téma]] ich nemení. Na Androide používa lišty, ponuky a dialógové okná systému Android vo farbách vašej témy.
 
 Ak chcete na oboch systémoch používať vlastné rozhranie Obsidianu, otvorte **[[Nastavenia]] → Rozhranie** a vypnite **Natívne rozhranie**.
 
-## Navigačný panel
+## Navigácia
 
-Navigačný panel je na telefónoch v spodnej časti obrazovky. Zobrazuje sa, keď neupravujete obsah.
-
-S natívnym rozhraním má navigačný panel predvolene tieto tlačidlá:
-
-- **Karty** zobrazujú vaše otvorené karty. Stlačením a podržaním otvoríte novú kartu alebo zatvoríte karty.
-- ![[lucide-search.svg#icon]] **Rýchly prepínač** nájde alebo vytvorí poznámku. Pozri [[Rýchly prepínač]].
-- ![[lucide-chevron-left.svg#icon]] **Naspäť** a ![[lucide-chevron-right.svg#icon]] **Dopredu** prechádzajú históriou karty. Zobrazujú sa len vtedy, keď je kam ísť. Stlačením a podržaním jedného z nich zobrazíte históriu.
-- ![[lucide-plus.svg#icon]] **Vytvoriť** vytvorí poznámku, [[Úvod do databáz|databázu]] alebo [[Plátno|plátno]], alebo otvorí [[Rýchle zachytenie]].
-
-### Prepínanie kariet
-
-Potiahnutím doľava alebo doprava na navigačnom paneli prejdete na ďalšiu alebo predchádzajúcu kartu. Funguje to s natívnym rozhraním zapnutým aj vypnutým.
-
-Ak chcete zobraziť všetky karty, vyberte tlačidlo kariet. Viac informácií o kartách nájdete v časti [[Karty]].
-
-### Prispôsobenie navigačného panela
-
-Môžete si vybrať, ktoré tlačidlá sa zobrazia na navigačnom paneli, a pridať ľubovoľný príkaz. Toto nastavenie vyžaduje natívne rozhranie a nie je dostupné na iPhone Duo.
-
-1. Otvorte **[[Nastavenia]] → Rozhranie → Navigácia**.
-2. Presuňte tlačidlo na zmenu pozície alebo odstráňte tie, ktoré nepoužívate.
-3. Vyberte **Pridať príkaz...** na pridanie tlačidla pre príkaz.
-
-Tlačidlá, ktoré sa nezmestia, sa zobrazia v ponuke **Viac možností** ![[lucide-more-horizontal.svg#icon]] vedľa tlačidla **Vytvoriť**, ktoré zostáva vždy na paneli.
-
-Ak chcete vrátiť predvolené tlačidlo, vyberte ho v časti **Predvolené nastavenia**. Ak chcete vrátiť všetky zmeny, vyberte **Obnoviť predvolené**.
-
-### Akcie pása s nástrojmi
-
-So zapnutým natívnym rozhraním telefóny nemajú pás s nástrojmi. Tieto akcie spúšťajte z [[Paleta príkazov|palety príkazov]] alebo ich pridajte na navigačný panel.
-
-S vypnutým natívnym rozhraním vyberte **Otvoriť menu** ![[lucide-menu.svg#icon]] na konci navigačného panela. Pozri [[Pás s nástrojmi#Mobil|Prispôsobenie pása s nástrojmi na mobile]].
-
-### Bočné panely
-
-Podrobné informácie o tom, ako fungujú bočné panely na mobile, nájdete v časti [[Bočný panel#Otvorenie skrytých bočných panelov#Mobil a menšie tablety|Otvorenie bočných panelov na mobile]].
+Na telefónoch otvorte bočné panely z hornej časti obrazovky a pomocou navigačného panela v spodnej časti prepínajte karty, hľadajte poznámky a vytvárajte nové. Pozri [[Navigácia]].
 
 ## iPhone Duo
 

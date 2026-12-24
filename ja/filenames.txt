@@ -310,6 +310,10 @@ translation=オプションメニュー
 original=Multiple cursors
 translation=マルチカーソル
 
+[file.navigation]
+original=Navigation
+translation=ナビゲーション
+
 [file.obsidian]
 original=About Obsidian
 translation=Obsidianについて

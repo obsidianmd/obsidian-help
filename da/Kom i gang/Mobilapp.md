@@ -22,57 +22,20 @@ For mobil- og OS-specifikke funktioner, se følgende sider:
 - [[Widgets]]
 - [[Hurtig indfangning]]
 - [[Delingsark]]
+- [[Navigation]]
 - [[Tastatur]]
 
 ## Systemets brugerflade
 
-På telefoner kan Obsidian bruge systemets egen brugerflade. Systemets brugerflade er slået til som standard og kræver en af følgende:
+På telefoner kan Obsidian bruge systemets egen brugerflade. Den er slået til som standard på iPhones med iOS 26 eller nyere og på Android-telefoner med Android 12 eller nyere.
 
-- **iPhone** — iOS 26 eller nyere. Bruger knapper, menuer, dialogbokse og søgefelter fra iOS.
-- **Android-telefoner** — Android 12 eller nyere. Bruger Androids bjælker, menuer og dialogbokse med farverne fra dit tema.
-
-På iPhone ændrer dit [[Temaer|tema]] ikke de native knapper og menuer.
+På iPhone bruger systemets brugerflade knapper, menuer, dialogbokse og søgefelter fra iOS. Dit [[Temaer|tema]] ændrer dem ikke. På Android bruger den Androids bjælker, menuer og dialogbokse med farverne fra dit tema.
 
 For at bruge Obsidians egen brugerflade på begge systemer, åbn **[[Indstillinger]] → Grænseflade** og slå **Systemets brugerflade** fra.
 
-## Navigationslinjen
+## Navigation
 
-Navigationslinjen er i bunden af skærmen på telefoner. Den vises, når du ikke redigerer.
-
-Med systemets brugerflade har navigationslinjen som standard disse knapper:
-
-- **Faner** viser dine åbne faner. Tryk og hold for at åbne en ny fane eller lukke faner.
-- ![[lucide-search.svg#icon]] **Hurtigskifter** finder eller opretter en note. Se [[Hurtigskifter]].
-- ![[lucide-chevron-left.svg#icon]] **Tilbage** og ![[lucide-chevron-right.svg#icon]] **Frem** bevæger sig gennem fanens historik. De vises kun, når der er et sted at gå hen. Tryk og hold på en af dem for at se historikken.
-- ![[lucide-plus.svg#icon]] **Opret** opretter en note, [[Introduktion til Baser|base]] eller et [[Lærred|lærred]], eller åbner [[Hurtig indfangning]].
-
-### Skift faner
-
-Stryg til venstre eller højre på navigationslinjen for at skifte til næste eller forrige fane. Dette virker uanset om systemets brugerflade er slået til eller fra.
-
-For at se alle dine faner, vælg faneknappen. For mere om faner, se [[Faner]].
-
-### Tilpas navigationslinjen
-
-Du kan vælge, hvilke knapper der vises i navigationslinjen, og tilføje enhver kommando. Denne indstilling kræver systemets brugerflade og er ikke tilgængelig på iPhone Duo.
-
-1. Åbn **[[Indstillinger]] → Grænseflade → Navigation**.
-2. Træk en knap for at flytte den, eller fjern dem, du ikke bruger.
-3. Vælg **Tilføj en kommando...** for at tilføje en knap til en kommando.
-
-Knapper, der ikke er plads til, havner i en **Flere muligheder** ![[lucide-more-horizontal.svg#icon]]-menu ved siden af **Opret**-knappen, som altid forbliver på linjen.
-
-For at gendanne en standardknap, vælg den under **Standarder**. For at fortryde alle dine ændringer, vælg **Gendan standard**.
-
-### Båndmenufunktioner
-
-Med systemets brugerflade slået til har telefoner ingen båndmenu. Kør disse funktioner fra [[Kommandopaletten]], eller tilføj dem til navigationslinjen.
-
-Med systemets brugerflade slået fra, vælg **Åbn menu** ![[lucide-menu.svg#icon]] i slutningen af navigationslinjen. Se [[Båndmenu#Mobil|Tilpas båndmenuen på mobil]].
-
-### Sidepaneler
-
-For detaljeret information om hvordan sidepaneler fungerer på mobil, se [[Sidebjælke#Open hidden sidebars#Mobile and smaller tablets|Åbn sidepaneler på mobil]].
+På telefoner kan du åbne sidepanelerne fra toppen af skærmen og bruge navigationslinjen i bunden til at skifte faner, finde noter og oprette nye. Se [[Navigation]].
 
 ## iPhone Duo
 

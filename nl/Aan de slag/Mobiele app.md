@@ -19,57 +19,20 @@ Zie de volgende pagina's voor mobiele en OS-specifieke functies:
 - [[Widgets]]
 - [[Snel vastleggen]]
 - [[Deelvenster]]
+- [[Navigatie]]
 - [[Toetsenbord]]
 
 ## Systeeminterface
 
-Op telefoons kan Obsidian de eigen interface van je systeem gebruiken. De systeeminterface staat standaard aan en vereist een van de volgende:
+Op telefoons kan Obsidian de eigen interface van je systeem gebruiken. Deze staat standaard aan op iPhones met iOS 26 of hoger, en op Android-telefoons met Android 12 of hoger.
 
-- **iPhone** — iOS 26 of hoger. Gebruikt de knoppen, menu's, dialoogvensters en zoekvelden van iOS.
-- **Android-telefoons** — Android 12 of hoger. Gebruikt de balken, menu's en dialoogvensters van Android in de kleuren van je thema.
-
-Op iPhone verandert je [[Thema's|thema]] de systeemknoppen en -menu's niet.
+Op iPhone gebruikt de systeeminterface de knoppen, menu's, dialoogvensters en zoekvelden van iOS. Je [[Thema's|thema]] verandert deze niet. Op Android gebruikt het de balken, menu's en dialoogvensters van Android in de kleuren van je thema.
 
 Om de eigen interface van Obsidian op een van beide systemen te gebruiken, open **[[Instellingen]] → Interface** en zet **Systeeminterface** uit.
 
-## Navigatiebalk
+## Navigatie
 
-De navigatiebalk bevindt zich onderaan het scherm op telefoons. Deze verschijnt wanneer je niet aan het bewerken bent.
-
-Met de systeeminterface heeft de navigatiebalk standaard deze knoppen:
-
-- **Tabbladen** toont je geopende tabbladen. Houd ingedrukt om een nieuw tabblad te openen of tabbladen te sluiten.
-- ![[lucide-search.svg#icon]] **Snel wisselen** zoekt of maakt een notitie. Zie [[Snel wisselen]].
-- ![[lucide-chevron-left.svg#icon]] **Terug** en ![[lucide-chevron-right.svg#icon]] **Vooruit** navigeren door de geschiedenis van het tabblad. Ze verschijnen alleen als er ergens naartoe te gaan is. Houd een van beide ingedrukt om de geschiedenis te bekijken.
-- ![[lucide-plus.svg#icon]] **Nieuw** maakt een notitie, [[Introductie tot Bases|base]] of [[Doek|doek]] aan, of opent [[Snel vastleggen]].
-
-### Van tabblad wisselen
-
-Veeg naar links of rechts op de navigatiebalk om naar het volgende of vorige tabblad te gaan. Dit werkt met de systeeminterface aan of uit.
-
-Om al je tabbladen te bekijken, selecteer de tabbladenknop. Zie [[Tabbladen]] voor meer informatie over tabbladen.
-
-### De navigatiebalk aanpassen
-
-Je kunt kiezen welke knoppen in de navigatiebalk verschijnen en elke opdracht toevoegen. Deze instelling vereist de systeeminterface en is niet beschikbaar op iPhone Duo.
-
-1. Open **[[Instellingen]] → Interface → Navigatie**.
-2. Sleep een knop om deze te verplaatsen, of verwijder de knoppen die je niet gebruikt.
-3. Selecteer **Een opdracht toevoegen...** om een knop voor een opdracht toe te voegen.
-
-Knoppen die niet passen komen in een **Meer opties** ![[lucide-more-horizontal.svg#icon]] menu naast de **Nieuw**-knop, die altijd op de balk blijft.
-
-Om een standaardknop terug te brengen, selecteer deze onder **Standaardinstellingen**. Om al je wijzigingen ongedaan te maken, selecteer **Herstel standaard**.
-
-### Lintacties
-
-Met de systeeminterface aan hebben telefoons geen lintmenu. Voer die acties uit via het [[Opdrachtenpaneel]], of voeg ze toe aan de navigatiebalk.
-
-Met de systeeminterface uit, selecteer **Menu openen** ![[lucide-menu.svg#icon]] aan het einde van de navigatiebalk. Zie [[Lint#Mobiel|Het lint aanpassen op mobiel]].
-
-### Zijbalken
-
-Zie [[Zijbalk#Verborgen zijbalken openen#Mobiel en kleinere tablets|Zijbalken openen op mobiel]] voor gedetailleerde informatie over hoe zijbalken werken op mobiel.
+Op telefoons open je de zijbalken vanaf de bovenkant van het scherm en gebruik je de navigatiebalk onderaan om van tabblad te wisselen, notities te zoeken en nieuwe aan te maken. Zie [[Navigatie]].
 
 ## iPhone Duo
 

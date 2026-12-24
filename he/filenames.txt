@@ -310,6 +310,10 @@ translation=תפריט אפשרויות נוספות
 original=Multiple cursors
 translation=סמנים מרובים
 
+[file.navigation]
+original=Navigation
+translation=ניווט
+
 [file.obsidian]
 original=About Obsidian
 translation=אודות Obsidian

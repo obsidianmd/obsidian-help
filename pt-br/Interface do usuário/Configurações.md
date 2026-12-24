@@ -20,7 +20,7 @@ Na barra lateral, selecione **[[Configurações]]** ![[lucide-cog.svg#icon]]. As
 
 As configurações são organizadas nas seguintes categorias:
 
-- **Configurações** — Configurações principais do aplicativo, incluindo [[#Geral]], [[#Editor]], [[#Arquivos e links]], [[#Aparência]] e [[#Teclas de atalho]].
+- **Configurações** — Configurações principais do aplicativo, incluindo [[#Geral]], [[#Editor]], [[#Arquivos e links]], [[#Aparência]], [[#Interface]] e [[#Teclas de atalho]].
 - **[[Plugins nativos]]** — Plugins integrados que vêm com o Obsidian.
 - **[[Plugins da comunidade]]** — Plugins de terceiros instalados pela comunidade.
 
@@ -67,11 +67,24 @@ Veja o status da sua licença Catalyst. Se você tem uma [[Licença Catalyst]] a
 
 Se você apoia o [Obsidian para trabalho](<https://obsidian.md/pt-BR/blog/free-for-work/>), selecione **Ativar** para inserir uma chave de licença comercial, ou selecione **[Comprar](https://obsidian.md/pt-BR/account/commercial)** para adquirir uma licença. Selecione **[[Licença comercial|Saiba mais]]** para informações sobre Licenças Comerciais.
 
+### Formatos
+
+Escolha como datas e horários aparecem em todo o app, como nas [[Propriedades|propriedades]] de data.
+
+- **Formato de data** — Como as datas são exibidas. Por padrão, as datas seguem a região do seu sistema.
+- **Primeiro dia da semana** — O dia em que as semanas começam nos calendários. Apenas desktop, pois o celular usa o seletor de data do sistema.
+- **Horário de 24 horas** — Mostra horários como `14:00` em vez de `2:00 PM`.
+- **Dígitos** — Os dígitos usados em nomes de notas diárias, templates e outras datas formatadas. Esta configuração aparece quando seu idioma tem seus próprios dígitos, como árabe ou bengali.
+
 ### Avançado
 
 #### Notifique se a inicialização demorar mais do que o esperado
 
 Quando ativado, o Obsidian exibe uma notificação se a inicialização estiver incomumente lenta. A notificação inclui informações de diagnóstico sobre o que está causando o atraso. Selecione o ícone de cronômetro ![[lucide-timer.svg#icon]] ao lado desta configuração para [[Ajuda e suporte#Verificar tempo de inicialização|verificar seu tempo de inicialização]].
+
+#### Aceleração de Hardware
+
+Ativa a Aceleração de Hardware, que usa sua GPU para deixar o Obsidian mais fluido. Se você desativar isto, o desempenho do app pode ser severamente degradado, mas pode resolver alguns problemas raros.
 
 ## Editor
 
@@ -83,17 +96,21 @@ Ao abrir um link em uma nova aba, mudar para ela imediatamente.
 
 ### Visualização padrão para novas abas
 
-A visualização padrão na qual uma nova aba de arquivo Markdown é aberta. Escolha entre [[Visualizações e modo de edição#Modo de leitura|Visualizar]] ou [[Visualizações e modo de edição#Modo de edição|Editor]].
+A visualização padrão na qual uma nova aba de arquivo Markdown é aberta. As opções incluem:
 
-### Modo de edição padrão
-
-O modo de edição padrão com o qual um novo painel começará. Escolha entre [[Visualizações e modo de edição#Visualização ao vivo|Visualização ao vivo]] ou [[Visualizações e modo de edição#Modo de origem|Modo de origem]].
+- **Leitura** — Mostra a nota sem a sintaxe Markdown. Veja [[Visualizações e modo de edição#Modo de leitura|Modo de leitura]].
+- **Edição** — Formata o Markdown enquanto você digita. Veja [[Visualizações e modo de edição#Visualização ao vivo|Visualização ao vivo]].
+- **Código fonte** — Mostra toda a sintaxe Markdown. Veja [[Visualizações e modo de edição#Modo de origem|Modo de origem]].
 
 ### Status do editor
 
 Mostra o alternador de modo de edição na [[Barra de status|barra de status]].
 
 ### Tela
+
+#### Título em linha
+
+Exibe o nome do arquivo como um título editável em linha com o conteúdo do arquivo. O título em linha age como um cabeçalho dentro do Obsidian, mas não adiciona um cabeçalho à sua nota.
 
 #### Margens de tamanho confortável
 
@@ -188,6 +205,10 @@ Determine onde novas notas serão criadas. As opções incluem:
 - **Na pasta especificada abaixo** — As notas são criadas em uma pasta específica que você escolher.
 
 Esta configuração não se aplica quando um [[Links internos|link interno]] inclui um caminho de pasta. Por exemplo, criar `[[Projetos/Três leis do movimento]]` cria a nota na pasta `Projetos` relativa à raiz do cofre.
+
+### Template padrão para novas notas
+
+Escolha uma nota cujo conteúdo é adicionado a cada nota em branco que você criar, como a partir de **Nova nota**, o Explorador de arquivos, Canvas ou um link para uma nota que ainda não existe. [[Notas diárias]] e [[Criador de nota única|notas únicas]] usam seus próprios templates.
 
 ### Pasta padrão para salvar novos arquivos
 
@@ -292,7 +313,7 @@ Definir fonte para lugares como blocos de código e pré-texto. Selecione **Admi
 
 #### Tamanho da fonte
 
-Tamanho da fonte em pixels que afeta o editor e a pré-visualização. Ajuste usando o controle deslizante.
+Tamanho da fonte em pixels que afeta os modos de edição e leitura. Selecione **−** ou **+** para alterá-lo.
 
 O tamanho da fonte é salvo separadamente em cada dispositivo e não é sincronizado através do [[Introdução ao Obsidian Sync|Obsidian Sync]]. No celular, o texto e os elementos da interface também se ajustam ao tamanho de texto preferido do sistema, incluindo tamanhos de acessibilidade.
 
@@ -300,26 +321,71 @@ O tamanho da fonte é salvo separadamente em cada dispositivo e não é sincroni
 
 Ajuste o tamanho da fonte usando `Ctrl+Scroll` (Windows/Linux) ou `Cmd+Scroll` (macOS), ou usando o gesto de pinça no trackpad. Você também pode usar **Aumentar tamanho da fonte** e **Diminuir tamanho da fonte** na [[Paleta de comandos]], ou atribuir [[Teclas de atalho|atalhos de teclado]].
 
-### Interface
+### Avançado
 
-#### Título em linha
+#### Ícone customizado
 
-Exibe o nome do arquivo como um título editável em linha com o conteúdo do arquivo. O título em linha age como um cabeçalho dentro do Obsidian, mas não adiciona um cabeçalho à sua nota.
+Define um ícone customizado para o app. Selecione **Escolher** para selecionar um arquivo de ícone (`.icns`, `.ico`, `.png` ou `.svg`). Saiba mais sobre [[Aparência#Ícone customizado do app|ícones customizados do app]].
 
-#### Mostrar a barra de título da aba
+#### Janela translúcida
+
+Ativa o efeito translúcido para realçar a percepção de profundidade. Aprimorado para o modo escuro. Não suportado no Linux.
+
+> [!info]+ Apenas macOS
+> Este recurso foi projetado principalmente para macOS. Saiba mais sobre [[Aparência#Translucidez|translucidez]].
+
+### Fragmentos CSS
+
+Gerencie e visualize [[Trechos CSS|fragmentos CSS]] armazenados no seu cofre. Os Fragmentos CSS são armazenados em `/cofre/.obsidian/snippets/`. Selecione o ícone de atualizar para recarregar os fragmentos, ou o ícone de pasta ![[lucide-folder-open.svg#icon]] para abrir a pasta de fragmentos.
+
+## Interface
+
+A página Interface contém configurações para as partes do app ao redor das suas notas.
+
+### Mostrar a barra de título da aba
 
 Exibe o cabeçalho no topo de cada aba.
 
-#### Mostrar o menu lateral
+### Mostrar o menu lateral
 
-Exibir barra de ferramentas vertical na lateral da janela. Saiba mais sobre a [[Faixa de opções|faixa de opções]].
+Exibir barra de ferramentas vertical na lateral da janela. Novos cofres ocultam a faixa de opções. Saiba mais sobre a [[Faixa de opções|faixa de opções]].
 
-#### Configuração da faixa de opções
+### Configuração da faixa de opções
 
-Configura quais itens devem aparecer na faixa de opções. Selecione **Administrar** para personalizar.
+Configura quais comandos aparecem no menu da faixa de opções. No desktop, esta configuração aparece quando **Mostrar o menu lateral** está ativado. No celular, aparece em tablets e em telefones com **Interface nativa** desativada.
 
 > [!info]+ Configuração da faixa de opções no celular
 > No celular, a personalização da faixa de opções funciona de forma diferente. Veja [[Faixa de opções#Celular|Personalização da faixa de opções no celular]] para detalhes.
+
+### Celular
+
+#### Interface nativa
+
+Use os botões, menus e diálogos nativos do seu sistema. Ativada por padrão em telefones com iOS 26 ou Android 12 e posterior. Saiba mais sobre a [[Aplicativo móvel#Interface nativa|interface nativa]].
+
+#### Tela cheia
+
+Oculta automaticamente elementos da interface durante a leitura. Apenas telefones.
+
+#### Navegação flutuante
+
+Botões de navegação flutuam sobre o conteúdo em vez de ficarem ancorados. Com a interface nativa, eles sempre flutuam, então esta configuração fica oculta.
+
+#### Navegação
+
+Escolha os botões ao longo da parte inferior da tela. Disponível em telefones com **Interface nativa** ativada, exceto iPhone Duo. Saiba como [[Navegação#Barra de navegação|personalizar a barra de navegação]].
+
+#### Barra de ferramentas do editor
+
+Escolha os botões acima do teclado. Saiba como [[Teclado#Personalizar a barra de ferramentas do editor|personalizar a barra de ferramentas do editor]].
+
+#### Comandos do editor
+
+Escolha os comandos listados primeiro em **Comandos** na barra de ferramentas do editor. Saiba como [[Teclado#Personalizar a lista de comandos|personalizar a lista de comandos]].
+
+#### Comando de puxar para baixo
+
+Escolha o comando que é executado quando você puxa para baixo a partir do topo da tela. Saiba mais sobre o [[Aplicativo móvel#Comando de puxar para baixo|comando de puxar para baixo]].
 
 ### Avançado
 
@@ -339,24 +405,9 @@ Determina o estilo da barra de título das janelas do Obsidian. Requer uma reini
 - **Estilo nativo** — Usa o quadro de janela padrão do seu sistema operacional.
 - **Quadro oculto** — Oculta a barra de título completamente.
 
-#### Ícone customizado
+#### Abrir configurações em nova janela
 
-Define um ícone customizado para o app. Selecione **Escolher** para selecionar um arquivo de ícone (`.icns`, `.ico`, `.png` ou `.svg`). Saiba mais sobre [[Aparência#Ícone customizado do app|ícones customizados do app]].
-
-#### Janela translúcida
-
-Ativa o efeito translúcido para realçar a percepção de profundidade. Aprimorado para o modo escuro. Não suportado no Linux.
-
-> [!info]+ Apenas macOS
-> Este recurso foi projetado principalmente para macOS. Saiba mais sobre [[Aparência#Translucidez|translucidez]].
-
-#### Aceleração de Hardware
-
-Ativa a Aceleração de Hardware, que usa sua GPU para deixar o Obsidian mais fluido. Se você desativar isto, o desempenho do app pode ser severamente degradado, mas pode resolver alguns problemas raros.
-
-### Fragmentos CSS
-
-Gerencie e visualize [[Trechos CSS|fragmentos CSS]] armazenados no seu cofre. Os Fragmentos CSS são armazenados em `/cofre/.obsidian/snippets/`. Selecione o ícone de atualizar para recarregar os fragmentos, ou o ícone de pasta ![[lucide-folder-open.svg#icon]] para abrir a pasta de fragmentos.
+Abre as configurações em sua própria janela em vez de incorporada no app.
 
 ## Teclas de atalho
 

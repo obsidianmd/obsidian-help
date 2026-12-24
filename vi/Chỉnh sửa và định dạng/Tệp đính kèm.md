@@ -18,7 +18,7 @@ Bạn có thể thêm tệp đính kèm vào kho của mình theo nhiều cách.
 
 ## Thêm tệp đính kèm trên di động
 
-Khi đang chỉnh sửa ghi chú, chọn **Chèn tệp đính kèm** ![[lucide-paperclip.svg#icon]] trong [[Bàn phím#Editor toolbar|thanh công cụ của trình soạn thảo]], sau đó chọn nội dung cần thêm:
+Khi đang chỉnh sửa ghi chú, chọn **Chèn tệp đính kèm** ![[lucide-paperclip.svg#icon]] trong [[Bàn phím#Thanh công cụ của trình soạn thảo|thanh công cụ của trình soạn thảo]], sau đó chọn nội dung cần thêm:
 
 - **Tệp** — Chọn tệp từ thiết bị của bạn.
 - **Bản vẽ** — Vẽ phác bằng bút, bút dạ và tẩy. Trên Android, cần phiên bản 7 trở lên.

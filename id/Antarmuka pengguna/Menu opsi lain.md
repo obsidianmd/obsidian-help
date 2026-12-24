@@ -19,26 +19,24 @@ Di desktop, Anda juga dapat mengklik kanan tab catatan. Menu tersebut memiliki i
 
 ### Tampilan dan tata letak
 
-- **Tautan balik dalam dokumen** menampilkan tautan balik catatan di dalam catatan. Memerlukan plugin Backlink. Lihat [[Backlink#Tampilkan backlink di catatan|Tampilkan backlink di catatan]].
-- **Tampilan baca** dan **Mode sumber** mengubah tampilan catatan dan cara Anda mengeditnya. Lihat [[Tampilan dan mode penyuntingan]].
-- **Pisah ke kanan** dan **Pisah ke bawah** membuka catatan di panel baru. Lihat [[Tab]].
+- **Baca** dan **Sumber** mengubah tampilan catatan dan cara Anda mengeditnya. Lihat [[Tampilan dan mode penyuntingan]].
 - **Buka di jendela baru** membuka catatan di jendelanya sendiri. Lihat [[Jendela pop-out]].
 
 ### Kelola catatan
 
-- **Ubah nama** mengubah nama catatan. Lihat [[Kelola catatan#Ganti nama catatan|Ganti nama catatan]].
+- **Ubah nama...** mengubah nama catatan. Lihat [[Kelola catatan#Ganti nama catatan|Ganti nama catatan]].
 - **Pindahkan berkas ke...** memindahkan catatan ke folder lain. Lihat [[Penjelajah berkas]].
 - **Tandai...** menambahkan catatan ke bookmark Anda. Memerlukan plugin Penanda. Lihat [[Penanda#Tambah bookmark|Tambah bookmark]].
 - **Gabungkan kesemua berkas dengan...** menggabungkan catatan dengan catatan lain. Memerlukan plugin Komposer catatan. Lihat [[Komposer catatan#Gabungkan catatan|Gabungkan catatan]].
 - **Publikasikan file saat ini** mempublikasikan catatan ke situs Anda. Memerlukan Obsidian Publish.
 - **Salin URL Publish** menyalin alamat catatan yang telah dipublikasikan. Memerlukan Obsidian Publish.
 - **Tambah properti berkas** menambahkan properti ke catatan. Lihat [[Properti]].
-- **Ekspor PDF** menyimpan catatan sebagai PDF. Lihat [[PDF#Ekspor catatan ke PDF|Ekspor catatan ke PDF]].
+- **Ekspor ke PDF...** menyimpan catatan sebagai PDF. Lihat [[PDF#Ekspor catatan ke PDF|Ekspor catatan ke PDF]].
 - **Hapus berkas** menghapus catatan. Lihat [[Kelola catatan#Hapus catatan|Hapus catatan]].
 
 ### Cari
 
-- **Cari...** dan **Ganti...** mencari teks dalam catatan dan menggantinya. Lihat [[Cari dan Ubah]].
+- **Cari dalam catatan** mencari teks dalam catatan dan dapat menggantinya. Lihat [[Cari dan Ubah]].
 
 ### Path, riwayat, dan tampilan tertaut
 
@@ -50,16 +48,24 @@ Di desktop, Anda juga dapat mengklik kanan tab catatan. Menu tersebut memiliki i
 
 - **Buka di aplikasi bawaan** membuka file di aplikasi yang digunakan komputer Anda untuk jenis file tersebut.
 - **Tampilkan di Filesystem** menampilkan file di pengelola file Anda. Di macOS, item ini tertulis **Tampilkan di Finder**. Di Windows dan Linux, tertulis **Tampilkan dalam folder**.
-- **Tunjukkan berkas di penjelajah berkas** menyorot catatan di Penjelajah berkas.
+- **Tunjukkan berkas di navigasi** menyorot catatan di Penjelajah berkas.
 
 ### Menu tab
 
 Klik kanan tab untuk melihat semua item di atas, ditambah item berikut.
 
 - **Tutup** menutup tab.
+- **Pisah ke kanan** dan **Pisah ke bawah** membuka catatan di panel baru. Lihat [[Tab#Pisahkan grup tab|Pisahkan grup tab]].
 - **Sematkan** menyematkan tab. Lihat [[Tab#Sematkan tab|Sematkan tab]].
 - **Tautkan dengan tab...** menautkan tab dengan tampilan seperti grafik lokal atau kerangka, sehingga tampilan tersebut mengikuti tab ini.
-- **Pindahkan ke Jendela Baru** memindahkan tab ke jendelanya sendiri.
+- **Pindahkan ke jendela baru** memindahkan tab ke jendelanya sendiri.
+
+### Menu margin
+
+Klik kanan margin kosong di samping catatan untuk mengubah tampilan catatan.
+
+- **Panjang baris yang mudah dibaca** dan **Nomor baris** mengubah pengaturan untuk semua catatan. **Nomor baris** hanya muncul saat mengedit.
+- **Judul sebaris**, **Properti**, dan **Backlink** menampilkan atau menyembunyikan bagian catatan tersebut di tab saat ini, tanpa mengubah pengaturan Anda. **Properti** tidak muncul di mode Sumber, dan **Backlink** memerlukan plugin Backlink. Lihat [[Backlink#Tampilkan backlink di catatan|Tampilkan backlink di catatan]].
 
 ## Seluler
 
@@ -67,12 +73,12 @@ Di seluler, pilih **Opsi lain** di catatan. Menu ini menggabungkan item dari men
 
 Item berikut berfungsi sama seperti di desktop.
 
-- **Tampilan baca** dan **Mode sumber**
-- **Ubah nama**
+- **Baca** dan **Sumber**
+- **Ubah nama...**
 - **Pindahkan berkas ke...**
 - **Gabungkan kesemua berkas dengan...**
 - **Tambah properti berkas**
-- **Cari...** dan **Ganti...**
+- **Cari dalam catatan**
 - **Salin path**, dengan pilihan **sebagai URL Obsidian** dan **dari folder brankas**
 - **Buka riwayat versi**
 - **Buka tampilan tertaut**
@@ -81,6 +87,7 @@ Item berikut berfungsi sama seperti di desktop.
 
 Menu seluler juga memiliki item berikut.
 
-- **Tutup** menutup catatan.
-- **Sematkan** menyematkan tab.
-- **Bagikan** membagikan catatan. Di iOS, ini membuka lembar berbagi.
+- **Salin sebagai Markdown** menyalin seluruh catatan, termasuk propertinya.
+- **Bagikan** membagikan catatan menggunakan lembar berbagi perangkat Anda.
+
+Untuk menutup atau menyematkan tab di ponsel, gunakan peralih tab. Lihat [[Navigasi#Bilah navigasi|Bilah navigasi]].

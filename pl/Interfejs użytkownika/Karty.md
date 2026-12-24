@@ -9,7 +9,7 @@ Karty w Obsidian działają podobnie jak karty w innych aplikacjach, na przykła
 W Obsidian możesz otwierać dowolną liczbę kart. Możesz również układać karty, tworząc niestandardowe układy, które są zachowywane do następnego otwarcia aplikacji.
 
 > [!note] Karty na urządzeniach mobilnych
-> Na urządzeniach mobilnych możesz zarządzać otwartymi kartami za pomocą licznika kart na [[Aplikacja mobilna#Pasek nawigacji|Pasku nawigacji]].
+> Na telefonach otwórz przełącznik kart za pomocą przycisku kart na [[Nawigacja#Pasek nawigacji|pasku nawigacji]] lub [[Nawigacja#Przełączanie kart|przesuń pasek nawigacji]], aby przełączać karty. Na tabletach karty znajdują się u góry ekranu, tak jak na komputerze.
 
 ## Otwieranie nowej karty
 

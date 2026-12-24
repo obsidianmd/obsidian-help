@@ -4,74 +4,72 @@ publish: true
 mobile: true
 description: Obsidian'da sık kullanılan komutlar için bir alan olan şeridi nasıl kullanacağınızı ve masaüstü ile mobilde nasıl özelleştireceğinizi öğrenin.
 ---
-Araç çubuğu, Obsidian içindeki yaygın komutlar için bir alan işlevi görür.
+Şerit, Obsidian içindeki yaygın komutlar için bir alan işlevi görür.
 
-Masaüstünde, [[Kenar çubuğu#Gizli kenar çubuklarını açma|sol Kenar Çubuğu]]'nda yer alır ve sol Kenar Çubuğu kapatıldığında bile görünür kalır.
+Masaüstünde, [[Kenar çubuğu#Gizli kenar çubuklarını açma|sol Kenar Çubuğu]]'nda yer alır ve sol Kenar Çubuğu kapatıldığında bile görünür kalır. Yeni kasalar masaüstünde şeridi gizler. Açmak için [[#Şeridi gösterme]] bölümüne bakın.
 
-Mobilde, bir notu düzenlemediğiniz sırada uygulamanın sağ alt köşesindeki **Menü seçeneği** ![[lucide-menu.svg#icon]] öğesine dokunarak [[Mobil uygulama#Araç çubuğu eylemleri|Araç Çubuğu Eylemleri]]'ne erişebilirsiniz.
+Tabletlerde, **Şeridi göster** açıkken masaüstündeki gibi solda yer alır. Telefonlarda varsayılan olarak şerit yoktur. Eylemlerini [[Komut paleti]]nden çalıştırın veya [[Navigasyon#Navigasyon çubuğu|navigasyon çubuğu]]na ekleyin.
 
 ## Eylemler
 
-Her eylem, araç çubuğunda bir simge ile temsil edilir. Bu simgelerin üzerine gelindiğinde bir araç ipucu görüntülenir, seçildiğinde ise ilgili eylem etkinleştirilir. Mobilde, bu simgelere dokunarak etkinleştirebilirsiniz.
+Her eylem, şeritte bir simge ile temsil edilir. Bu simgelerin üzerine gelindiğinde bir araç ipucu görüntülenir, seçildiğinde ise ilgili eylem etkinleştirilir. Mobilde, bu simgelere dokunarak etkinleştirebilirsiniz.
 
-1. **[[Kasaları yönet|Kasa değiştirici]]**'yi açın ![[obsidian-icon-vault-switcher.svg#icon]].
-2. **Yardım**'a erişin ![[lucide-help-circle.svg#icon]].
-3. **[[Ayarlar]]**'ı açın ![[lucide-settings.svg#icon]].
+Şerit gizlendiğinde, eylemlerinin çoğunu [[Komut paleti]]nden çalıştırabilirsiniz. Kasa değiştirici, yardım ve [[Ayarlar]], sol kenar çubuğunun altındaki [[Kasaları yönet|Kasa profili]]nde bulunur.
 
-Mobil sürümde, araç çubuğunda hızlı erişim eylemi yapılandırabilirsiniz. Daha fazla bilgi için [[#Mobil|mobil bölüm]]'e ve [[Mobil uygulama]] sayfasına bakın.
+## Şeridi özelleştirme
 
-## Araç çubuğunu özelleştirme
-
-Özelleştirilmiş araç çubuğu düzeniniz oturumlar arasında hatırlanır. Uygulama ayarları (`workspace.json` ve `workspace-mobile.json` dosyaları) senkronize edildiğinde diğer cihazlar ve mobil uygulama ile senkronize olur.
+Özelleştirilmiş şerit düzeniniz oturumlar arasında hatırlanır. Uygulama ayarları (`workspace.json` ve `workspace-mobile.json` dosyaları) senkronize edildiğinde diğer cihazlar ve mobil uygulama ile senkronize olur.
 
 ### Masaüstü
 
-Masaüstü sürümünde araç çubuğunu şu şekilde özelleştirebilirsiniz:
+Masaüstü sürümünde şeridi şu şekilde özelleştirebilirsiniz:
 
-- Araç çubuğu eylemlerinin sırasını simgeleri sürükleyip bırakarak yeniden düzenleyin.
-- Belirli eylemleri gizlemek için araç çubuğundaki boş bir alana sağ tıklayın ve gizlemek istediğiniz eylemlerin işaretini kaldırın.
+- Şerit eylemlerinin sırasını simgeleri sürükleyip bırakarak yeniden düzenleyin.
+- Belirli eylemleri gizlemek için şeritteki boş bir alana sağ tıklayın ve gizlemek istediğiniz eylemlerin işaretini kaldırın.
 
-#### Araç çubuğunu gizleme
+#### Şeridi gizleme
 
-Araç çubuğunu iki şekilde gizleyebilirsiniz:
+Şeridi şu yollardan herhangi biriyle gizleyebilirsiniz:
 
-- Araç çubuğuna sağ tıklayın ve **Araç çubuğunu gizle**'yi seçin.
-- **[[Ayarlar]]** → **Görünüm** yolunu açın, **Gelişmiş** bölümüne kaydırın ve **Şeridi göster**'i devre dışı bırakın.
+- Şeride sağ tıklayın ve **Şeridi gizle**'yi seçin.
+- Uygulama menüsünde **Görüntüle** → **Şerit**'i seçin.
+- **[[Ayarlar]]** → **Arayüz** yolunu açın ve **Şeridi göster**'i kapatın.
 
-#### Araç çubuğunu gösterme
+#### Şeridi gösterme
 
-Araç çubuğunu gizlediyseniz ve tekrar görüntülemek istiyorsanız:
+Şeridi pencerenin sol tarafında göstermek için şunlardan herhangi birini kullanın:
 
-1. **[[Ayarlar]]** → **Görünüm** yolunu açın.
-2. **Gelişmiş** bölümüne kaydırın.
-3. **Şeridi göster**'i etkinleştirin.
-4. Araç çubuğu pencerenin sol tarafında tekrar görünecektir.
+- Uygulama menüsünde **Görüntüle** → **Şerit**'i seçin.
+- Sol kenar çubuğu düğmesine ![[obsidian-icon-side-bar-left.svg#icon]] sağ tıklayın ve **Şerit**'i seçin.
+- **[[Ayarlar]]** → **Arayüz** yolunu açın ve **Şeridi göster**'i açın.
 
 > [!tip] Özel CSS
-> Bir topluluk teması veya özel CSS kullanıyorsanız, bunların özel stil kuralları aracılığıyla araç çubuğunu gizlemediğinden emin olun.
+> Bir topluluk teması veya özel CSS kullanıyorsanız, bunların özel stil kuralları aracılığıyla şeridi gizlemediğinden emin olun.
 
 ### Mobil
 
-Obsidian'ın mobil sürümünde hızlı erişim eylemleri gerçekleştirebilir, öğeleri yeniden sıralayabilir ve araç çubuğu menüsünü özelleştirebilirsiniz. Bu özelleştirmelere erişmek için şu adımları izleyin:
+> [!note] Yerel arayüz
+> Telefonlarda bu ayarlar yalnızca [[Mobil uygulama#Yerel arayüz|yerel arayüz]] kapalıyken görünür. Şerit menüsünü açmak için navigasyon çubuğunun sonundaki **Menüyü aç** ![[lucide-menu.svg#icon]] öğesini seçin.
+
+Obsidian'ın mobil sürümünde hızlı erişim eylemleri gerçekleştirebilir, öğeleri yeniden sıralayabilir ve şerit menüsünü özelleştirebilirsiniz. Bu özelleştirmelere erişmek için şu adımları izleyin:
 
 1. Obsidian'ın **[[Ayarlar]]** ![[lucide-cog.svg#icon]] bölümünü açın.
-2. **Görünüm** bölümüne gidin.
-3. **Gelişmiş** seçeneklerine kaydırın.
-4. **Şerit Yapılandırması** öğesinin altındaki **Yönet** düğmesini seçin.
+2. **Arayüz**'ü seçin.
+3. **Şerit menüsü yapılandırması**'nı seçin.
 
 #### Hızlı erişim
 
 Varsayılan olarak, hızlı erişim seçeneği *kısa basma* ile "Şerit menüsünü aç" olarak ayarlıdır. Hızlı erişiminiz olarak başka bir seçenek belirlerseniz:
 
 - Seçilen seçenek *kısa basma* ile tetiklenir.
-- Araç çubuğu menüsüne erişim *uzun basma* ile değişir.
+- Şerit menüsüne erişim *uzun basma* ile değişir.
 
 > [!info] Hızlı erişim seçenekleri, etkinleştirdiğiniz Obsidian ayarlarına ve çekirdek eklentilere bağlıdır.
 
 #### Yeniden sıralama ve görünürlük
 
-Araç çubuğu menüsündeki öğelerin sırasını değiştirmek için **sürükle ve bırak** ![[lucide-menu.svg#icon]] düğmesine basılı tutun ve seçili öğeyi yukarı veya aşağı taşıyın.
+Şerit menüsündeki öğelerin sırasını değiştirmek için **sürükle ve bırak** ![[lucide-menu.svg#icon]] düğmesine basılı tutun ve seçili öğeyi yukarı veya aşağı taşıyın.
 
-Kırmızı **kaldır** ![[lucide-minus-circle.svg#icon]] veya yeşil **ekle** ![[lucide-plus-circle.svg#icon]] düğmelerini kullanarak araç çubuğu menüsündeki öğeleri gösterebilir veya gizleyebilirsiniz.
+Kırmızı **kaldır** ![[lucide-minus-circle.svg#icon]] veya yeşil **ekle** ![[lucide-plus-circle.svg#icon]] düğmelerini kullanarak şerit menüsündeki öğeleri gösterebilir veya gizleyebilirsiniz.
 
  ![[ribbon-rearrange-visibility.jpeg#interface]]

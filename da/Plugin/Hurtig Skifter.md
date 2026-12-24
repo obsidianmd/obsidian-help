@@ -11,8 +11,8 @@ Hurtigskifteren er et [[Kerneplugins|kerneplugin]], der lader dig søge og åbne
 
 Der er flere måder at åbne Hurtigskifteren på, når den er aktiveret:
 - Tryk på `Ctrl+O` (eller `Cmd+O` på macOS) for at åbne Hurtigskifteren;
-- Klik på **Åbn Hurtigskifter** ![[lucide-file-search.svg#icon]] i værktøjslinjen;
-- På mobil, når du ikke redigerer en note, tryk på plus-ikonet nederst i midten af appen.
+- På desktop, vælg **Filer** → **Åbn hurtigt...** i appmenuen;
+- På telefoner, når du ikke redigerer en note, tryk på ![[lucide-search.svg#icon]] i [[Navigation#Navigation bar|navigationslinjen]].
 
 ## Åbn en note med Hurtigskifteren
 
@@ -34,3 +34,13 @@ Du kan åbne den valgte note i en ny fane ved at trykke `Ctrl+Enter` (eller `Cmd
 
 > [!info] Ekskluderede filer
 > Filer, der matcher dine [[Indstillinger#Ekskluderede filer|Ekskluderede filer]]-mønstre, nedprioriteres i Hurtigskifterens resultater.
+
+## Søg i en fils menu
+
+Du kan køre en handling på en fil, f.eks. omdøbe eller flytte den, uden at åbne den først.
+
+1. [[#Åbn Hurtigskifter]] og find filen.
+2. Tryk på `Højre` piletast for at søge i filens menu. På iPhone med den [[Mobilapp#Native interface|native grænseflade]], stryg til venstre på filen.
+3. Skriv for at finde en handling, og vælg den derefter, eller tryk `Retur`.
+
+For at søge i den aktive fils menu, kør **Hurtigskifter: Søg i den aktuelle fils menu** fra [[Kommandopalet|kommandopaletten]].

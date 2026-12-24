@@ -4345,3 +4345,19 @@ translation=Memilih teks
 [heading.keyboard/Edit tables]
 original=Edit tables
 translation=Menyunting tabel
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=Bilah navigasi
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=Bilah sisi
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=Beralih tab
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=Peralih tab

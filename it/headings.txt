@@ -4353,3 +4353,23 @@ translation=Selezionare il testo
 [heading.keyboard/Edit tables]
 original=Edit tables
 translation=Modificare le tabelle
+
+[heading.navigation/Header]
+original=Header
+translation=Intestazione
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=Barra di navigazione
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=Barre laterali
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=Cambiare scheda
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=Selettore schede

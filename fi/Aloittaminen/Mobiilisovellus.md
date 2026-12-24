@@ -8,7 +8,7 @@ description: 'Tutustu Obsidianin mobiilikohtaisiin ominaisuuksiin, kuten mobiili
 ---
 Obsidianin mobiilisovellukset ovat saatavilla [[iOS ja iPadOS|iOS:lle ja iPadOS:lle]] sekä [[Android|Androidille]]. Voit ladata ne [Apple App Storesta](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) ja [Google Playsta](https://play.google.com/store/apps/details?id=md.obsidian).
 
-Obsidian toimii mobiilissa samankaltaisesti kuin työpöydällä, mutta siinä on muutamia ainutlaatuisia ominaisuuksia, kuten widgetit, työkalurivi ja pikavalinta.
+Obsidian toimii mobiilissa samankaltaisesti kuin työpöydällä, mutta siinä on muutamia ainutlaatuisia ominaisuuksia, kuten widgetit, navigointipalkki, muokkaimen työkalurivi ja pikavalinta.
 
 ## Widgetit, pikakuvakkeet ja Siri
 
@@ -19,75 +19,35 @@ Mobiili- ja käyttöjärjestelmäkohtaisista ominaisuuksista lisätietoja seuraa
 - [[Widgetit]]
 - [[Pikakaappaus]]
 - [[Jakotaulukko]]
+- [[Navigointi]]
+- [[Näppäimistö]]
 
+## Natiivi käyttöliittymä
 
-## Mobiilityökalurivi
+Puhelimissa Obsidian voi käyttää järjestelmän omaa käyttöliittymää. Se on oletuksena käytössä iPhoneissa, joissa on iOS 26 tai uudempi, sekä Android-puhelimissa, joissa on Android 12 tai uudempi.
 
-Mobiilityökalurivi on mukautettava työkalurivi muistiinpanojen muokkaamiseen.
+iPhonessa natiivi käyttöliittymä käyttää iOS:n painikkeita, valikoita, valintaikkunoita ja hakukenttiä. [[Teemat|Teema]] ei vaikuta niihin. Androidissa käytetään Androidin palkkeja, valikoita ja valintaikkunoita teemasi väreillä.
 
-Kun muokkaat muistiinpanoa, näet kuvakerivin sovelluksen alareunassa. Toimintojen oletusjärjestys tarjoaa nopean pääsyn yleisimmin käytettyihin toimintoihin. Voit myös mukauttaa niitä.
+Jos haluat käyttää Obsidianin omaa käyttöliittymää kummassakin järjestelmässä, avaa **[[Asetukset]] → Käyttöliittymä** ja poista **Natiivi käyttöliittymä** käytöstä.
 
-> [!tip] Vieritä työkaluriviä
-> Jos työkalurivillä on paljon toimintoja, voit pyyhkäistä työkaluriviä vasemmalle ja oikealle paljastaaksesi lisää toimintoja.
+## Navigointi
 
-### Mukauta mobiilityökaluriviä
+Puhelimissa sivupalkit avataan näytön yläreunasta, ja alareunassa oleva navigointipalkki auttaa vaihtamaan välilehtiä, etsimään muistiinpanoja ja luomaan uusia. Katso [[Navigointi]].
 
-Valitse mobiilityökalurivillä **Mukauta työkalupalkkia** ![[lucide-wrench.svg#icon]] avataksesi sen asetukset.
+## iPhone Duo
 
-Voit myös avata **[[Asetukset]] → Käyttöliittymä → Mukauta työkalupalkkia**.
+Obsidian toimii iPhone Duolla taitettuna ja avattuna. Navigointipainikkeet ovat pystysuorassa palkissa kiinteässä järjestyksessä. Kun laite on avattuna, sivupalkki tai jaetut paneelit voivat olla muistiinpanon vieressä.
 
-Kohdassa **Hallinnoi työkalupalkin vaihtoehtoja** voit järjestellä toimintoja vetokahvoilla ja poistaa niitä poistopainikkeilla. Valitse toiminto kohdasta **Lisää vaihtoehtoja** lisätäksesi sen.
+## Muokkaimen työkalurivi
 
-### Lisää komento mobiilityökaluriviin
-
-Muokkaustoimintojen lisäksi voit lisätä yleisiä komentoja, kuten **Vaihda teemaa**.
-
-1. Avaa **[[Asetukset]] → Käyttöliittymä → Mukauta työkalupalkkia**.
-2. Valitse kohdasta **Hallinnoi työkalupalkin vaihtoehtoja** vaihtoehto **Lisää komento...**.
-3. Hae komento, jonka haluat lisätä.
-4. Valitse komento lisätäksesi sen työkalurivin loppuun.
+Muokkaimen työkalurivi on näppäimistön yläpuolella oleva painikерivi. Se avaa myös muotoilunäppäimistön ja Markdown Gamepadin. Katso [[Näppäimistö]].
 
 ## Pikavalinta
 
-Mobiilisovelluksessa voit määrittää yhden toiminnon, joka suoritetaan vetämällä alaspäin sovelluksen yläreunasta, samaan tapaan kuin päivität sisältöä sosiaalisen median sovelluksissa.
+Vedä alaspäin muistiinpanon yläreunasta suorittaaksesi komennon. Oletuksena tämä avaa [[Komentovalikko|komentovalikon]].
 
-Pikavalinta avaa oletuksena [[Komentovalikko|komentovalikon]].
+Valitaksesi toisen komennon:
 
-### Mukauta pikavalintaa
-
-1. Avaa Asetukset.
-2. Valitse **Käyttöliittymä**.
-3. Kohdassa **Määritä pikavalinta** napauta **Määritä**.
-4. Kirjoita komennon nimi.
-5. Valitse komento, jonka haluat asettaa.
-6. Sulje asetussivu.
-
-Nyt kun vedät alaspäin yläreunasta, uusi pikavalinta suoritetaan.
-
-## Navigointipalkki
-
-Mobiililaitteen navigointipalkki auttaa navigoimaan sovelluksessa. Navigointipalkki näkyy, kun et muokkaa sovelluksessa.
-
-**Näytä/piilota näppäimistö** -työkaluriviasetus sulkee mobiilityökalurivin ja vaihtaa sen sijaan navigointipalkkiin.
-
-### Siirry taaksepäin tai eteenpäin
-
-Navigointipalkissa kaksi ensimmäistä vaihtoehtoa auttavat siirtymään taaksepäin ![[lucide-chevron-left.svg#icon]] tai eteenpäin ![[lucide-chevron-right.svg#icon]]. Jos jokin vaihtoehdoista ei ole käytettävissä, kuvake näkyy harmaana.
-
-### Luo tai etsi muistiinpano
-
-Keskellä oleva plus-kuvake ympyrässä antaa sinun luoda uuden muistiinpanon tai vaihtaa olemassa olevaan muistiinpanoon. Tämä vastaa [[Pikavaihdin|pikavalitsimen]] avaamista.
-
-### Välilehtien hallinta
-
-Toinen kuvake oikealta näyttää, kuinka monta välilehteä on tällä hetkellä auki. Kuvake näyttää numeron laatikossa ja ilmaisee avointen välilehtien määrän.
-
-Kun napautat sitä, voit vaihtaa mihin tahansa avoimeen välilehteen. Voit myös avata uuden välilehden.
-
-### Nauhavalikkojen toiminnot
-
-Mobiilisovelluksessa ei ole [[Nauha|nauhaa]]. Sen sijaan nauhan toiminnot ovat käytettävissä, kun napautat **Avaa valikko** ![[lucide-menu.svg#icon]], joka on navigointipalkin viimeinen vaihtoehto.
-
-### Sivupalkit
-
-Yksityiskohtaista tietoa sivupalkkien toiminnasta mobiilissa, katso [[Sivupalkki#Avaa piilotetut sivupalkit#Mobiili ja pienemmät tabletit|Sivupalkkien avaaminen mobiilissa]].
+1. Avaa **[[Asetukset]] → Käyttöliittymä**.
+2. Kohdassa **Pikavalinta** valitse **Määritä**.
+3. Hae haluamasi komento ja valitse se.

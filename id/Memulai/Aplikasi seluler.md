@@ -19,57 +19,20 @@ Untuk fitur seluler dan khusus sistem operasi, lihat halaman berikut:
 - [[Widget]]
 - [[Tangkapan cepat]]
 - [[Lembar berbagi]]
+- [[Navigasi]]
 - [[Papan ketik]]
 
 ## Antarmuka native
 
-Di ponsel, Obsidian dapat menggunakan antarmuka bawaan sistem Anda. Antarmuka native aktif secara bawaan dan memerlukan salah satu dari ini:
+Di ponsel, Obsidian dapat menggunakan antarmuka bawaan sistem Anda. Antarmuka ini aktif secara bawaan di iPhone dengan iOS 26 atau lebih baru, dan di ponsel Android dengan Android 12 atau lebih baru.
 
-- **iPhone** — iOS 26 atau lebih baru. Menggunakan tombol, menu, dialog, dan kolom pencarian iOS.
-- **Ponsel Android** — Android 12 atau lebih baru. Menggunakan bilah, menu, dan dialog Android dengan warna tema Anda.
-
-Di iPhone, [[Tema|tema]] Anda tidak mengubah tombol dan menu native.
+Di iPhone, antarmuka native menggunakan tombol, menu, dialog, dan kolom pencarian iOS. [[Tema|tema]] Anda tidak mengubahnya. Di Android, antarmuka ini menggunakan bilah, menu, dan dialog Android dengan warna tema Anda.
 
 Untuk menggunakan antarmuka Obsidian sendiri di kedua sistem, buka **[[Pengaturan]] → Antarmuka** dan matikan **Antarmuka native**.
 
-## Bilah navigasi
+## Navigasi
 
-Bilah navigasi berada di bagian bawah layar pada ponsel. Bilah ini muncul saat Anda tidak sedang menyunting.
-
-Dengan antarmuka native, bilah navigasi memiliki tombol-tombol berikut secara bawaan:
-
-- **Tab** menampilkan tab yang terbuka. Tekan dan tahan untuk membuka tab baru atau menutup tab.
-- ![[lucide-search.svg#icon]] **Peralih cepat** mencari atau membuat catatan. Lihat [[Peralih cepat]].
-- ![[lucide-chevron-left.svg#icon]] **Kembali** dan ![[lucide-chevron-right.svg#icon]] **Maju** berpindah melalui riwayat tab. Tombol ini hanya muncul saat ada tempat untuk dituju. Tekan dan tahan salah satunya untuk melihat riwayat.
-- ![[lucide-plus.svg#icon]] **Baru** membuat catatan, [[Pengenalan Basis|basis]], atau [[Kanvas|kanvas]], atau membuka [[Tangkapan cepat]].
-
-### Beralih tab
-
-Geser ke kiri atau kanan pada bilah navigasi untuk berpindah ke tab berikutnya atau sebelumnya. Ini berfungsi baik dengan antarmuka native aktif maupun nonaktif.
-
-Untuk melihat semua tab Anda, pilih tombol tab. Untuk informasi lebih lanjut tentang tab, lihat [[Tab]].
-
-### Kustomisasi bilah navigasi
-
-Anda dapat memilih tombol mana yang muncul di bilah navigasi, dan menambahkan perintah apa pun. Pengaturan ini memerlukan antarmuka native, dan tidak tersedia di iPhone Duo.
-
-1. Buka **[[Pengaturan]] → Antarmuka → Navigasi**.
-2. Seret tombol untuk memindahkannya, atau hapus yang tidak Anda gunakan.
-3. Pilih **Tambahkan perintah...** untuk menambahkan tombol untuk perintah.
-
-Tombol yang tidak muat akan masuk ke menu **Opsi lain** ![[lucide-more-horizontal.svg#icon]] di sebelah tombol **Baru**, yang selalu tetap di bilah.
-
-Untuk mengembalikan tombol bawaan, pilih tombol tersebut di bawah **Bawaan**. Untuk membatalkan semua perubahan Anda, pilih **Pulihkan bawaan**.
-
-### Aksi ribbon
-
-Dengan antarmuka native aktif, ponsel tidak memiliki menu ribbon. Jalankan aksi tersebut dari [[Palet perintah]], atau tambahkan ke bilah navigasi.
-
-Dengan antarmuka native nonaktif, pilih **Buka menu** ![[lucide-menu.svg#icon]] di ujung bilah navigasi. Lihat [[Bilah alat#Seluler|Kustomisasi ribbon di seluler]].
-
-### Bilah samping
-
-Untuk informasi detail tentang cara kerja bilah samping di seluler, lihat [[Bilah samping#Buka bilah samping tersembunyi#Seluler dan tablet kecil|Membuka bilah samping di seluler]].
+Di ponsel, buka bilah sisi dari bagian atas layar, dan gunakan bilah navigasi di bagian bawah untuk beralih tab, mencari catatan, dan membuat yang baru. Lihat [[Navigasi]].
 
 ## iPhone Duo
 

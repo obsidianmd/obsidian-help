@@ -10,8 +10,8 @@ Peralih cepat adalah [[Plugin inti|plugin inti]] yang memungkinkan Anda mencari 
 
 Ada beberapa cara untuk membuka Peralih cepat, ketika diaktifkan:
 - Tekan `Ctrl+O` (atau `Cmd+O` di macOS) untuk membuka Peralih cepat;
-- Di bilah alat, klik **Buka peralih cepat** ![[lucide-file-search.svg#icon]];
-- Di perangkat seluler, saat Anda tidak sedang menyunting catatan, ketuk ikon plus di bagian bawah tengah aplikasi.
+- Di desktop, pilih **File** → **Buka Secara Cepat...** di menu aplikasi;
+- Di ponsel, saat Anda tidak sedang menyunting catatan, pilih ![[lucide-search.svg#icon]] di [[Navigasi#Navigation bar|bilah navigasi]].
 
 ## Membuka catatan dengan Peralih cepat
 
@@ -33,3 +33,13 @@ Anda dapat membuka catatan yang dipilih di tab baru dengan menekan `Ctrl+Enter` 
 
 > [!info] Berkas yang dikecualikan
 > File yang cocok dengan pola [[Pengaturan#Berkas yang dikecualikan|Berkas yang dikecualikan]] Anda diprioritaskan lebih rendah dalam hasil Peralih cepat.
+
+## Mencari menu file
+
+Anda dapat menjalankan tindakan pada file, seperti mengubah nama atau memindahkannya, tanpa membukanya terlebih dahulu.
+
+1. [[#Membuka Peralih cepat]] dan temukan file tersebut.
+2. Tekan tombol panah `Kanan` untuk mencari menu file. Di iPhone dengan [[Aplikasi seluler#Native interface|antarmuka native]], geser ke kiri pada file.
+3. Ketik untuk menemukan tindakan, lalu pilih atau tekan `Enter`.
+
+Untuk mencari menu file yang aktif, jalankan **Peralih cepat: Cari di menu file aktif** dari [[Palet perintah|palet perintah]].

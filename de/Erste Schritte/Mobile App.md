@@ -19,57 +19,20 @@ Für mobile und betriebssystemspezifische Funktionen siehe die folgenden Seiten:
 - [[Widgets]]
 - [[Schnellerfassung]]
 - [[Teilen-Menü]]
+- [[Navigation]]
 - [[Tastatur]]
 
 ## Native Benutzeroberfläche
 
-Auf Smartphones kann Obsidian die systemeigene Benutzeroberfläche verwenden. Die native Benutzeroberfläche ist standardmäßig aktiviert und erfordert eines der folgenden:
+Auf Smartphones kann Obsidian die systemeigene Benutzeroberfläche verwenden. Sie ist standardmäßig auf iPhones mit iOS 26 oder neuer und auf Android-Smartphones mit Android 12 oder neuer aktiviert.
 
-- **iPhone** — iOS 26 oder neuer. Verwendet die Schaltflächen, Menüs, Dialoge und Suchfelder von iOS.
-- **Android-Smartphones** — Android 12 oder neuer. Verwendet die Leisten, Menüs und Dialoge von Android in den Farben deines Themas.
-
-Auf dem iPhone ändert dein [[Themen|Thema]] nicht die nativen Schaltflächen und Menüs.
+Auf dem iPhone verwendet die native Benutzeroberfläche die Schaltflächen, Menüs, Dialoge und Suchfelder von iOS. Dein [[Themen|Thema]] ändert diese nicht. Auf Android werden die Leisten, Menüs und Dialoge von Android in den Farben deines Themas verwendet.
 
 Um die eigene Benutzeroberfläche von Obsidian auf beiden Systemen zu verwenden, öffne **[[Einstellungen]] → Bedienung** und deaktiviere **Native Benutzeroberfläche**.
 
-## Navigationsleiste
+## Navigation
 
-Die Navigationsleiste befindet sich am unteren Bildschirmrand auf Smartphones. Sie wird angezeigt, wenn du gerade nicht bearbeitest.
-
-Mit der nativen Benutzeroberfläche hat die Navigationsleiste standardmäßig diese Schaltflächen:
-
-- **Tabs** zeigt deine geöffneten Tabs. Drücke und halte, um einen neuen Tab zu öffnen oder Tabs zu schließen.
-- ![[lucide-search.svg#icon]] **Schnellauswahl** findet oder erstellt eine Notiz. Siehe [[Schnellauswahl]].
-- ![[lucide-chevron-left.svg#icon]] **Zurück** und ![[lucide-chevron-right.svg#icon]] **Vorwärts** bewegen sich durch den Verlauf des Tabs. Sie erscheinen nur, wenn es eine Navigation gibt. Drücke und halte eine der Schaltflächen, um den Verlauf anzuzeigen.
-- ![[lucide-plus.svg#icon]] **Neu** erstellt eine Notiz, [[Einführung in Bases|Base]] oder [[Canvas|Canvas]], oder öffnet die [[Schnellerfassung]].
-
-### Tabs wechseln
-
-Wische auf der Navigationsleiste nach links oder rechts, um zum nächsten oder vorherigen Tab zu wechseln. Dies funktioniert mit aktivierter und deaktivierter nativer Benutzeroberfläche.
-
-Um alle Tabs anzuzeigen, wähle die Tabs-Schaltfläche. Weitere Informationen zu Tabs findest du unter [[Tabs]].
-
-### Navigationsleiste anpassen
-
-Du kannst wählen, welche Schaltflächen in der Navigationsleiste erscheinen, und beliebige Befehle hinzufügen. Diese Einstellung erfordert die native Benutzeroberfläche und ist auf dem iPhone Duo nicht verfügbar.
-
-1. Öffne **[[Einstellungen]] → Bedienung → Navigation**.
-2. Ziehe eine Schaltfläche, um sie zu verschieben, oder entferne die, die du nicht verwendest.
-3. Wähle **Befehl hinzufügen...**, um eine Schaltfläche für einen Befehl hinzuzufügen.
-
-Schaltflächen, die nicht passen, werden in einem Menü **Weitere Optionen** ![[lucide-more-horizontal.svg#icon]] neben der **Neu**-Schaltfläche angezeigt, die immer in der Leiste bleibt.
-
-Um eine Standard-Schaltfläche wiederherzustellen, wähle sie unter **Standardeinstellungen** aus. Um alle Änderungen rückgängig zu machen, wähle **Standard wiederherstellen**.
-
-### Werkzeugleisten-Aktionen
-
-Mit aktivierter nativer Benutzeroberfläche haben Smartphones kein Werkzeugleisten-Menü. Führe diese Aktionen über die [[Befehlspalette]] aus oder füge sie zur Navigationsleiste hinzu.
-
-Mit deaktivierter nativer Benutzeroberfläche wähle **Menü öffnen** ![[lucide-menu.svg#icon]] am Ende der Navigationsleiste. Siehe [[Werkzeugleiste#Mobil|Werkzeugleiste auf Mobilgeräten anpassen]].
-
-### Seitenleisten
-
-Detaillierte Informationen darüber, wie Seitenleisten auf Mobilgeräten funktionieren, findest du unter [[Seitenleiste#Nicht sichtbare Seitenleisten öffnen#Mobile und kleinere Tablets|Seitenleisten auf Mobilgeräten öffnen]].
+Auf Smartphones öffnest du die Seitenleisten vom oberen Bildschirmrand aus und verwendest die Navigationsleiste am unteren Rand, um Tabs zu wechseln, Notizen zu finden und neue zu erstellen. Siehe [[Navigation]].
 
 ## iPhone Duo
 

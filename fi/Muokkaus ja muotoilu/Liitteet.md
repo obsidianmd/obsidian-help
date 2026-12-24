@@ -18,7 +18,7 @@ Voit lisätä liitteitä holviisi useilla tavoilla. Vain [[Hyväksytyt tiedostom
 
 ## Liitteen lisääminen mobiililaitteella
 
-Kun muokkaat muistiinpanoa, valitse **Lisää liite** ![[lucide-paperclip.svg#icon]] [[Näppäimistö#Editor toolbar|muokkaimen työkalupalkista]] ja valitse sitten, mitä haluat lisätä:
+Kun muokkaat muistiinpanoa, valitse **Lisää liite** ![[lucide-paperclip.svg#icon]] [[Näppäimistö#Muokkaimen työkalupalkki|muokkaimen työkalupalkista]] ja valitse sitten, mitä haluat lisätä:
 
 - **Tiedostot** — Valitse tiedostoja laitteeltasi.
 - **Piirros** — Piirrä kynällä, tussilla ja pyyhekumilla. Androidilla vaaditaan versio 7 tai uudempi.

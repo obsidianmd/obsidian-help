@@ -6,19 +6,15 @@ description: 'Naučte se, jak používat pás karet – prostor pro běžné př
 ---
 Postranní panel nástrojů slouží jako prostor pro běžné příkazy v rámci Obsidian.
 
-Na počítači se nachází v [[Postranní panel#Otevření skrytých postranních panelů|levém postranním panelu]] a zůstává viditelný, i když je levý postranní panel zavřený.
+Na počítači se nachází v [[Postranní panel#Otevření skrytých postranních panelů|levém postranním panelu]] a zůstává viditelný, i když je levý postranní panel zavřený. Nové trezory na počítači postranní panel nástrojů skrývají. Chcete-li jej zapnout, viz [[#Zobrazení postranního panelu nástrojů]].
 
-Na mobilním zařízení můžete přistupovat k [[Mobilní aplikace#Akce postranního panelu nástrojů|akcím postranního panelu nástrojů]] klepnutím na **Nabídku** ![[lucide-menu.svg#icon]] v pravém dolním rohu aplikace, když neupravujete poznámku.
+Na tabletech se nachází vlevo, stejně jako na počítači, když je zapnuto **Zobrazit panel nástrojů**. Telefony ve výchozím nastavení postranní panel nástrojů nemají. Jeho akce můžete spouštět z [[Paleta příkazů|palety příkazů]], nebo je přidat do [[Navigace#Panel navigace|navigačního panelu]].
 
 ## Akce
 
 Každá akce je reprezentována ikonou v postranním panelu nástrojů. Najetím na tyto ikony se zobrazí nápověda, kliknutím se aktivuje příslušná akce. Na mobilním zařízení můžete tyto ikony aktivovat klepnutím.
 
-1. Otevřít **[[Spravovat trezory|Přepínač trezorů]]** ![[obsidian-icon-vault-switcher.svg#icon]].
-2. Přístup k **nápovědě** ![[lucide-help-circle.svg#icon]].
-3. Otevřít **[[Nastavení]]** ![[lucide-settings.svg#icon]].
-
-V mobilní verzi můžete nastavit akci rychlého přístupu na postranním panelu nástrojů. Další informace naleznete v [[#Mobilní zařízení|sekci pro mobilní zařízení]] a [[Mobilní aplikace]].
+Když je postranní panel nástrojů skrytý, většinu jeho akcí můžete spustit z [[Paleta příkazů|palety příkazů]]. Přepínač trezorů, nápověda a [[Nastavení]] se nacházejí v [[Spravovat trezory|profilu trezoru]] ve spodní části levého postranního panelu.
 
 ## Přizpůsobení postranního panelu nástrojů
 
@@ -33,40 +29,42 @@ Na počítačové verzi můžete postranní panel nástrojů přizpůsobit násl
 
 #### Skrytí postranního panelu nástrojů
 
-Postranní panel nástrojů můžete skrýt dvěma způsoby:
+Postranní panel nástrojů můžete skrýt kterýmkoli z těchto způsobů:
 
-- Klikněte pravým tlačítkem na postranní panel nástrojů a vyberte **Skrýt postranní panel nástrojů**.
-- Otevřete **[[Nastavení]]** → **Vzhled**, přejděte dolů k **Rozšířené** a vypněte **Zobrazit ribbon**.
+- Klikněte pravým tlačítkem na postranní panel nástrojů a vyberte **Skrýt panel nástrojů**.
+- V nabídce aplikace vyberte **Zobrazit** → **Panel nástrojů**.
+- Otevřete **[[Nastavení]]** → **Rozhraní** a vypněte **Zobrazit panel nástrojů**.
 
 #### Zobrazení postranního panelu nástrojů
 
-Pokud jste postranní panel nástrojů skryli a chcete jej znovu zobrazit:
+Pro zobrazení postranního panelu nástrojů na levé straně okna použijte kterýkoli z těchto způsobů:
 
-1. Otevřete **[[Nastavení]]** → **Vzhled**.
-2. Přejděte dolů k **Rozšířené**.
-3. Zapněte **Zobrazit ribbon**.
-4. Postranní panel nástrojů se znovu objeví na levé straně okna.
+- V nabídce aplikace vyberte **Zobrazit** → **Panel nástrojů**.
+- Klikněte pravým tlačítkem na přepínač levého postranního panelu ![[obsidian-icon-side-bar-left.svg#icon]] a vyberte **Panel nástrojů**.
+- Otevřete **[[Nastavení]]** → **Rozhraní** a zapněte **Zobrazit panel nástrojů**.
 
 > [!tip] Vlastní CSS
 > Pokud používáte komunitní motiv nebo vlastní CSS, ujistěte se, že neskrývá postranní panel nástrojů prostřednictvím vlastních pravidel stylů.
 
 ### Mobilní zařízení
 
+> [!note] Nativní rozhraní
+> Na telefonech se tato nastavení zobrazují pouze tehdy, když je [[Mobilní aplikace#Nativní rozhraní|nativní rozhraní]] vypnuté. Pro otevření nabídky postranního panelu nástrojů vyberte **Otevřít nabídku** ![[lucide-menu.svg#icon]] na konci navigačního panelu.
+
 V mobilní verzi Obsidian můžete provádět akce rychlého přístupu, přeuspořádávat položky a přizpůsobovat nabídku postranního panelu nástrojů. Pro přístup k těmto přizpůsobením postupujte takto:
 
 1. Otevřete **[[Nastavení]]** Obsidian ![[lucide-cog.svg#icon]].
-2. Přejděte do sekce **Vzhled**.
-3. Přejděte dolů k **Rozšířeným** možnostem.
-4. Vyberte tlačítko **Spravovat** pod položkou **Ribbon Nastavení**.
+2. Vyberte **Rozhraní**.
+3. Vyberte **Nastavení panelu nástrojů**.
 
 #### Rychlý přístup
 
-Ve výchozím nastavení je možnost rychlého přístupu nastavena na „Otevřít ribbon nabídku" při *krátkém stisknutí*. Pokud zvolíte jinou možnost jako rychlý přístup:
+Ve výchozím nastavení je možnost rychlého přístupu nastavena na „Otevřít panel nástrojů" při *krátkém stisknutí*. Pokud zvolíte jinou možnost jako rychlý přístup:
 
 - Vybraná možnost se aktivuje *krátkým stisknutím*.
 - Přístup k nabídce postranního panelu nástrojů se změní na *dlouhé stisknutí*.
 
-> [!info] Možnosti rychlého přístupu závisí na nastavení Obsidian a základních pluginech, které máte zapnuté.
+> [!info] Možnosti rychlého přístupu závisí na nastavení Obsidian a vestavěných pluginech, které máte zapnuté.
 
 #### Přeuspořádání a viditelnost
 

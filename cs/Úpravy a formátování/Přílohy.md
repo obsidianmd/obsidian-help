@@ -18,7 +18,7 @@ Přílohy můžete do svého trezoru přidat několika způsoby. Přidat lze pou
 
 ## Přidání přílohy na mobilním zařízení
 
-Při úpravě poznámky vyberte **Vložit přílohu** ![[lucide-paperclip.svg#icon]] v [[Klávesnice#Editor toolbar|panelu nástrojů editoru]] a poté zvolte, co chcete přidat:
+Při úpravě poznámky vyberte **Vložit přílohu** ![[lucide-paperclip.svg#icon]] v [[Klávesnice#Panel nástrojů editoru|panelu nástrojů editoru]] a poté zvolte, co chcete přidat:
 
 - **Soubory** — Vyberte soubory ze svého zařízení.
 - **Kresba** — Kreslete perem, fixem a gumou. Na Androidu je potřeba verze 7 nebo novější.

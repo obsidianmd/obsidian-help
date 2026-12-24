@@ -18,8 +18,8 @@ Na komputerze i większych tabletach otwórz zwinięty panel boczny, wybierając
 
 Na urządzeniach mobilnych i mniejszych tabletach możesz otworzyć ukryte panele boczne na następujące sposoby:
 
-- Przesuń palcem w lewo lub w prawo
-- Wybierz ikonę rozwijania lewego paska ![[obsidian-icon-side-bar-left.svg#icon]] (tylko lewy panel boczny)
+- Przesuń palcem w prawo, aby otworzyć lewy panel boczny, lub w lewo, aby otworzyć prawy panel boczny
+- Wybierz ikonę rozwijania lewego ![[obsidian-icon-side-bar-left.svg#icon]] lub prawego ![[obsidian-icon-side-bar-right.svg#icon]] paska u góry ekranu
 - Użyj opcji *Przełącz lewy* lub *Przełącz prawy* z [[Lista poleceń]].
 
 ## Karty

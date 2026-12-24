@@ -8,8 +8,8 @@ Die Schnellauswahl ist eine [[Obsidian-Erweiterungen|integrierte Erweiterung]], 
 
 Es gibt mehrere Möglichkeiten, die Schnellauswahl zu öffnen, wenn sie aktiviert ist:
 - Drücke `Strg+O` (oder `Cmd+O` unter macOS), um die Schnellauswahl zu öffnen;
-- Klicke in der Werkzeugleiste auf **Schnellauswahl öffnen** ![[lucide-file-search.svg#icon]];
-- Tippe auf Mobilgeräten, wenn du keine Notiz bearbeitest, auf das Plus-Symbol unten in der Mitte der App.
+- Wähle auf dem Desktop **Datei** → **Schnell öffnen...** im App-Menü;
+- Tippe auf Mobilgeräten, wenn du keine Notiz bearbeitest, auf ![[lucide-search.svg#icon]] in der [[Navigation#Navigationsleiste|Navigationsleiste]].
 
 ## Eine Notiz mit der Schnellauswahl öffnen
 
@@ -31,3 +31,13 @@ Du kannst die ausgewählte Notiz in einem neuen Tab öffnen, indem du `Strg+Eing
 
 > [!info] Ignorierte Dateien
 > Dateien, die deinen [[Einstellungen#Ignorierte Dateien|Ignorierte Dateien]]-Mustern entsprechen, werden in den Ergebnissen der Schnellauswahl herabgestuft.
+
+## Dateimenü durchsuchen
+
+Du kannst eine Aktion für eine Datei ausführen, z. B. sie umbenennen oder verschieben, ohne sie vorher zu öffnen.
+
+1. [[#Schnellauswahl öffnen]] und die Datei finden.
+2. Drücke die `Pfeil nach rechts`-Taste, um das Dateimenü zu durchsuchen. Auf dem iPhone mit der [[Mobile App#Native Benutzeroberfläche|nativen Benutzeroberfläche]] wische auf der Datei nach links.
+3. Tippe, um eine Aktion zu finden, und wähle sie aus oder drücke `Eingabe`.
+
+Um das Menü der aktiven Datei zu durchsuchen, führe **Schnellauswahl: Menü der aktuellen Datei durchsuchen** über die [[Befehlspalette]] aus.

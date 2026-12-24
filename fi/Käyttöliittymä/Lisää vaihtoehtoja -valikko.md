@@ -19,9 +19,7 @@ Työpöytäversiossa voit myös napsauttaa muistiinpanon välilehteä hiiren oik
 
 ### Näkymä ja asettelu
 
-- **Tiedoston paluulinkit** näyttää muistiinpanon paluulinkit suoraan muistiinpanon sisällä. Vaatii Paluulinkit-lisäosan. Katso [[Paluulinkit#Näytä paluulinkit muistiinpanossa|Näytä paluulinkit muistiinpanossa]].
 - **Lukunäkymä** ja **Lähdekoodi** muuttavat muistiinpanon ulkoasua ja muokkaustapaa. Katso [[Näkymät ja muokkaustila]].
-- **Jaa näkymä oikealle** ja **Jaa näkymä alas** avaavat muistiinpanon uuteen ruutuun. Katso [[Välilehdet]].
 - **Avaa uudessa ikkunassa** avaa muistiinpanon omaan ikkunaansa. Katso [[Irtoikkunat]].
 
 ### Muistiinpanon hallinta
@@ -38,7 +36,7 @@ Työpöytäversiossa voit myös napsauttaa muistiinpanon välilehteä hiiren oik
 
 ### Etsi
 
-- **Etsi...** ja **Korvaa...** hakevat muistiinpanosta tekstiä ja korvaavat sen. Katso [[Etsi ja korvaa]].
+- **Etsi muistiinpanosta** hakee muistiinpanosta tekstiä ja voi korvata sen. Katso [[Etsi ja korvaa]].
 
 ### Polut, historia ja linkkinäkymät
 
@@ -57,9 +55,17 @@ Työpöytäversiossa voit myös napsauttaa muistiinpanon välilehteä hiiren oik
 Napsauta välilehteä hiiren oikealla painikkeella nähdäksesi kaikki yllä olevat kohdat sekä nämä lisäkohdat.
 
 - **Sulje** sulkee välilehden.
+- **Jaa näkymä oikealle** ja **Jaa näkymä alas** avaavat muistiinpanon uuteen ruutuun. Katso [[Välilehdet#Jaa välilehtiryhmä|Jaa välilehtiryhmä]].
 - **Kiinnitä** kiinnittää välilehden. Katso [[Välilehdet#Kiinnitä välilehti|Kiinnitä välilehti]].
 - **Kytke vieritys välilehteen...** linkittää välilehden näkymään, kuten lähiverkkoon tai sisällysluetteloon, jolloin kyseinen näkymä seuraa tätä välilehteä.
 - **Siirrä uuteen ikkunaan** siirtää välilehden omaan ikkunaansa.
+
+### Marginaalivalikko
+
+Napsauta muistiinpanon vieressä olevaa tyhjää marginaalia hiiren oikealla painikkeella muuttaaksesi muistiinpanon näyttötapaa.
+
+- **Luettava rivin pituus** ja **Rivinumerot** muuttavat asetuksen jokaiselle muistiinpanolle. **Rivinumerot** näkyy vain muokatessa.
+- **Otsikko asiakirjassa**, **Määreet** ja **Paluulinkit** näyttävät tai piilottavat kyseisen osan muistiinpanosta nykyisessä välilehdessä muuttamatta asetuksiasi. **Määreet** ei näy lähdekooditilassa, ja **Paluulinkit** vaatii Paluulinkit-lisäosan. Katso [[Paluulinkit#Näytä paluulinkit muistiinpanossa|Näytä paluulinkit muistiinpanossa]].
 
 ## Mobiili
 
@@ -72,7 +78,7 @@ Nämä kohdat toimivat samoin kuin työpöydällä.
 - **Siirrä tiedosto...**
 - **Yhdistä tiedostoon...**
 - **Lisää tiedostolle määre**
-- **Etsi...** ja **Korvaa...**
+- **Etsi muistiinpanosta**
 - **Kopioi polku** vaihtoehtoineen **Kopioi Obsidian-osoite** ja **holvikansiosta**
 - **Avaa versiohistoria**
 - **Avaa linkkinäkymä**
@@ -81,6 +87,7 @@ Nämä kohdat toimivat samoin kuin työpöydällä.
 
 Mobiilivalikossa on myös nämä kohdat.
 
-- **Sulje** sulkee muistiinpanon.
-- **Kiinnitä** kiinnittää välilehden.
-- **Jaa** jakaa muistiinpanon. iOS:ssä tämä avaa jakovalikon.
+- **Kopioi Markdown-muodossa** kopioi koko muistiinpanon, mukaan lukien sen määreet.
+- **Jaa** jakaa muistiinpanon laitteesi jakovalikon kautta.
+
+Voit sulkea tai kiinnittää välilehden puhelimessa välilehdenvaihdin-näkymässä. Katso [[Navigointi#Navigointipalkki|Navigointipalkki]].

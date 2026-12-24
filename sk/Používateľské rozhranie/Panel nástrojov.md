@@ -6,19 +6,15 @@ description: 'Naučte sa, ako používať pás s nástrojmi – priestor pre be�
 ---
 Panel nástrojov slúži ako priestor pre bežné príkazy v Obsidian.
 
-Na počítači sa nachádza v [[Bočný panel#Otvorenie skrytých bočných panelov|ľavom bočnom paneli]] a zostáva viditeľný aj keď je ľavý bočný panel zatvorený.
+Na počítači sa nachádza v [[Bočný panel#Otvorenie skrytých bočných panelov|ľavom bočnom paneli]] a zostáva viditeľný aj keď je ľavý bočný panel zatvorený. Nové trezory majú na počítači pás s nástrojmi skrytý. Ak ho chcete zapnúť, pozrite [[#Zobrazenie panelu nástrojov]].
 
-Na mobile môžete pristupovať k [[Mobilná aplikácia#Akcie panelu nástrojov|akciám panelu nástrojov]] ťuknutím na **Možnosti ponuky** ![[lucide-menu.svg#icon]] v pravom dolnom rohu aplikácie, keď neupravujete poznámku.
+Na tabletoch sa nachádza vľavo, rovnako ako na počítači, keď je zapnuté **Zobraziť pás s nástrojmi**. Telefóny predvolene nemajú pás s nástrojmi. Spúšťajte jeho akcie z [[Paleta príkazov|palety príkazov]], alebo ich pridajte do [[Navigácia#Navigačný panel|navigačného panelu]].
 
 ## Akcie
 
 Každá akcia je v paneli nástrojov reprezentovaná ikonou. Naídením na tieto ikony sa zobrazí popisok, zatiaľ čo ich výberom sa aktivuje priradená akcia. Na mobile môžete tieto ikony aktivovať ťuknutím.
 
-1. Otvoriť **[[Spravovať trezory|Prepínač trezorov]]** ![[obsidian-icon-vault-switcher.svg#icon]].
-2. Prístup k **pomocníkovi** ![[lucide-help-circle.svg#icon]].
-3. Otvoriť **[[Nastavenia]]** ![[lucide-settings.svg#icon]].
-
-V mobilnej verzii si môžete nakonfigurovať akciu rýchleho prístupu na paneli nástrojov. Pre viac informácií pozrite [[#Mobil|sekciu mobil]] a [[Mobilná aplikácia]].
+Keď je pás s nástrojmi skrytý, väčšinu jeho akcií môžete spustiť z [[Paleta príkazov|palety príkazov]]. Prepínač trezorov, nápoveda a [[Nastavenia]] sa nachádzajú v [[Spravovať trezory|profile trezoru]] v dolnej časti ľavého bočného panela.
 
 ## Prispôsobenie panelu nástrojov
 
@@ -33,31 +29,33 @@ Na desktopovej verzii môžete panel nástrojov prispôsobiť nasledovne:
 
 #### Skrytie panelu nástrojov
 
-Panel nástrojov môžete skryť dvoma spôsobmi:
+Panel nástrojov môžete skryť ktorýmkoľvek z týchto spôsobov:
 
 - Kliknite pravým tlačidlom na panel nástrojov a vyberte **Skryť panel nástrojov**.
-- Otvorte **[[Nastavenia]]** → **Vzhľad**, prejdite nadol na **Rozšírené** a vypnite **Zobraziť panel nástrojov**.
+- V ponuke aplikácie vyberte **Zobraziť** → **Pás s nástrojmi**.
+- Otvorte **[[Nastavenia]]** → **Rozhranie** a vypnite **Zobraziť pás s nástrojmi**.
 
 #### Zobrazenie panelu nástrojov
 
-Ak ste panel nástrojov skryli a chcete ho znova zobraziť:
+Ak chcete zobraziť pás s nástrojmi na ľavej strane okna, použite niektorý z týchto spôsobov:
 
-1. Otvorte **[[Nastavenia]]** → **Vzhľad**.
-2. Prejdite nadol na **Rozšírené**.
-3. Zapnite **Zobraziť panel nástrojov**.
-4. Panel nástrojov sa znova objaví na ľavej strane okna.
+- V ponuke aplikácie vyberte **Zobraziť** → **Pás s nástrojmi**.
+- Kliknite pravým tlačidlom na prepínač ľavého bočného panela ![[obsidian-icon-side-bar-left.svg#icon]] a vyberte **Pás s nástrojmi**.
+- Otvorte **[[Nastavenia]]** → **Rozhranie** a zapnite **Zobraziť pás s nástrojmi**.
 
 > [!tip] Vlastné CSS
 > Ak používate komunitnú tému alebo vlastné CSS, uistite sa, že neskrýva panel nástrojov prostredníctvom vlastných pravidiel štýlu.
 
 ### Mobil
 
+> [!note] Natívne rozhranie
+> Na telefónoch sa tieto nastavenia zobrazujú iba vtedy, keď je [[Mobilná aplikácia#Natívne rozhranie|natívne rozhranie]] vypnuté. Ak chcete otvoriť ponuku pásu s nástrojmi, vyberte **Otvoriť ponuku** ![[lucide-menu.svg#icon]] na konci navigačného panelu.
+
 V mobilnej verzii Obsidian môžete vykonávať akcie rýchleho prístupu, meniť poradie položiek a prispôsobiť ponuku panelu nástrojov. Pre prístup k týmto prispôsobeniam postupujte nasledovne:
 
 1. Otvorte **[[Nastavenia]]** Obsidian ![[lucide-cog.svg#icon]].
-2. Prejdite do sekcie **Vzhľad**.
-3. Prejdite nadol na **Rozšírené** možnosti.
-4. Vyberte tlačidlo **Spravovať** pod položkou **Konfigurácia panelu nástrojov**.
+2. Vyberte **Rozhranie**.
+3. Vyberte **Konfigurácia pásu s nástrojmi**.
 
 #### Rýchly prístup
 

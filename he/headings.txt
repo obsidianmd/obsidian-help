@@ -1281,3 +1281,23 @@ translation=בחירת טקסט
 [heading.keyboard/Edit tables]
 original=Edit tables
 translation=עריכת טבלאות
+
+[heading.navigation/Header]
+original=Header
+translation=כותרת עליונה
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=סרגל הניווט
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=סרגלי צד
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=החלפת כרטיסיות
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=מעבר כרטיסיות

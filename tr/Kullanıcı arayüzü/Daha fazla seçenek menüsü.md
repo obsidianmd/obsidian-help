@@ -19,9 +19,7 @@ Masaüstünde, notun sekmesine sağ tıklayabilirsiniz. Bu menü aynı öğeleri
 
 ### Görünüm ve düzen
 
-- **Belgedeki geri bağlantılar**, notun geri bağlantılarını notun içinde gösterir. Geri Bağlantılar eklentisini gerektirir. Bkz. [[Geri Bağlantılar#Bir notta geri bağlantıları gösterme|Bir notta geri bağlantıları gösterme]].
 - **Okuma görünümü** ve **Kaynak modu**, notun nasıl göründüğünü ve nasıl düzenlediğinizi değiştirir. Bkz. [[Görünümler ve düzenleme modu]].
-- **Sağa Böl** ve **Aşağı Böl**, notu yeni bir panelde açar. Bkz. [[Sekmeler]].
 - **Yeni pencerede aç**, notu kendi penceresinde açar. Bkz. [[Açılır pencereler]].
 
 ### Notu yönetme
@@ -38,7 +36,7 @@ Masaüstünde, notun sekmesine sağ tıklayabilirsiniz. Bu menü aynı öğeleri
 
 ### Bulma
 
-- **Bul...** ve **Değiştir...**, notta metin arar ve değiştirir. Bkz. [[Ara ve yer değiştir]].
+- **Notta bul**, notta metin arar ve değiştirebilir. Bkz. [[Ara ve yer değiştir]].
 
 ### Yollar, geçmiş ve bağlantılı görünümler
 
@@ -57,9 +55,17 @@ Masaüstünde, notun sekmesine sağ tıklayabilirsiniz. Bu menü aynı öğeleri
 Yukarıdakilerin tümünü ve aşağıdaki ek öğeleri görmek için bir sekmeye sağ tıklayın.
 
 - **Kapat**, sekmeyi kapatır.
+- **Sağa Böl** ve **Aşağı Böl**, notu yeni bir panelde açar. Bkz. [[Sekmeler#Bir sekme grubunu bölme|Bir sekme grubunu bölme]].
 - **Sabitle**, sekmeyi sabitler. Bkz. [[Sekmeler#Bir sekmeyi sabitleme|Bir sekmeyi sabitleme]].
 - **Sekme ile bağlantı...**, sekmeyi yerel graf veya anahat görünümü gibi bir görünümle bağlar, böylece o görünüm bu sekmeyi takip eder.
 - **Yeni pencereye taşı**, sekmeyi kendi penceresine taşır.
+
+### Kenar boşluğu menüsü
+
+Notun yanındaki boş kenar boşluğuna sağ tıklayarak notun nasıl görüntüleneceğini değiştirebilirsiniz.
+
+- **Okunabilir satır uzunluğu** ve **Satır numaraları**, her not için ayarı değiştirir. **Satır numaraları** yalnızca düzenleme sırasında görünür.
+- **Satır içi başlık**, **Özellikler** ve **Geri bağlantılar**, ayarlarınızı değiştirmeden geçerli sekmede notun o bölümünü gösterir veya gizler. **Özellikler** Kaynak modunda görünmez ve **Geri bağlantılar** Geri Bağlantılar eklentisini gerektirir. Bkz. [[Geri Bağlantılar#Bir notta geri bağlantıları gösterme|Bir notta geri bağlantıları gösterme]].
 
 ## Mobil
 
@@ -72,7 +78,7 @@ Bu öğeler masaüstündeki gibi çalışır.
 - **Dosyayı şuraya taşı...**
 - **Dosyanın tamamını şununla birleştir...**
 - **Dosya özellikleri ekle**
-- **Bul...** ve **Değiştir...**
+- **Notta bul**
 - **Yolu kopyala**, **Obsidian URL'si olarak** ve **kasa klasöründen** seçenekleriyle
 - **Sürüm geçmişini aç**
 - **Bağlantılı görünümü aç**
@@ -81,6 +87,7 @@ Bu öğeler masaüstündeki gibi çalışır.
 
 Mobil menü ayrıca şu öğeleri de içerir.
 
-- **Kapat**, notu kapatır.
-- **Sabitle**, sekmeyi sabitler.
-- **Paylaş**, notu paylaşır. iOS'ta bu, paylaşım sayfasını açar.
+- **Markdown olarak kopyala**, notun tamamını özellikleri dahil kopyalar.
+- **Paylaş**, cihazınızın paylaşım sayfasını kullanarak notu paylaşır.
+
+Telefonda bir sekmeyi kapatmak veya sabitlemek için sekme değiştiricisini kullanın. Bkz. [[Navigasyon#Navigasyon çubuğu|Navigasyon çubuğu]].

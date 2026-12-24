@@ -18,7 +18,7 @@ Pode adicionar anexos ao seu cofre de várias formas. Apenas [[Formatos de fiche
 
 ## Adicionar um anexo no móvel
 
-Ao editar uma nota, selecione **Inserir anexo** ![[lucide-paperclip.svg#icon]] na [[Teclado#Editor toolbar|barra de ferramentas do editor]] e, em seguida, escolha o que adicionar:
+Ao editar uma nota, selecione **Inserir anexo** ![[lucide-paperclip.svg#icon]] na [[Teclado#Barra de ferramentas do editor|barra de ferramentas do editor]] e, em seguida, escolha o que adicionar:
 
 - **Ficheiros** — Escolha ficheiros do seu dispositivo.
 - **Desenho** — Desenhe com caneta, marcador e borracha. No Android, requer a versão 7 ou posterior.

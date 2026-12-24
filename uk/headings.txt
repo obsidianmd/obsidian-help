@@ -4149,3 +4149,23 @@ translation=Виділення тексту
 [heading.keyboard/Edit tables]
 original=Edit tables
 translation=Редагування таблиць
+
+[heading.navigation/Header]
+original=Header
+translation=Заголовок
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=Панель навігації
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=Бічні панелі
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=Перемикання вкладок
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=Перемикач вкладок

@@ -18,7 +18,7 @@ Załączniki można dodawać do sejfu na wiele sposobów. Dodawać można tylko 
 
 ## Dodawanie załącznika na urządzeniu mobilnym
 
-Podczas edytowania notatki wybierz **Wstaw załącznik** ![[lucide-paperclip.svg#icon]] na [[Klawiatura#Editor toolbar|pasku narzędzi edytora]], a następnie wybierz, co chcesz dodać:
+Podczas edytowania notatki wybierz **Wstaw załącznik** ![[lucide-paperclip.svg#icon]] na [[Klawiatura#Pasek narzędzi edytora|pasku narzędzi edytora]], a następnie wybierz, co chcesz dodać:
 
 - **Pliki** — Wybierz pliki z urządzenia.
 - **Rysunek** — Szkicuj za pomocą pióra, markera i gumki. Na Androidzie wymaga wersji 7 lub nowszej.

@@ -310,6 +310,10 @@ translation=منوی گزینه‌های بیشتر
 original=Multiple cursors
 translation=نشانگرهای چندگانه
 
+[file.navigation]
+original=Navigation
+translation=ناوبری
+
 [file.obsidian]
 original=About Obsidian
 translation=درباره‌ی Obsidian

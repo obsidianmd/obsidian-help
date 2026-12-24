@@ -4313,3 +4313,23 @@ translation=Sélectionner du texte
 [heading.keyboard/Edit tables]
 original=Edit tables
 translation=Modifier les tableaux
+
+[heading.navigation/Header]
+original=Header
+translation=En-tête
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=Barre de navigation
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=Barres latérales
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=Changer d'onglet
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=Sélecteur d'onglets

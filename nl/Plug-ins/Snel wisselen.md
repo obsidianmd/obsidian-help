@@ -31,3 +31,13 @@ Je kunt de geselecteerde notitie in een nieuw tabblad openen door op `Ctrl+Enter
 
 > [!info] Uitgesloten bestanden
 > Bestanden die overeenkomen met je patronen voor [[Instellingen#Uitgesloten bestanden|Uitgesloten bestanden]] krijgen een lagere prioriteit in de resultaten van Snel wisselen.
+
+## Het menu van een bestand doorzoeken
+
+Je kunt een actie op een bestand uitvoeren, zoals hernoemen of verplaatsen, zonder het eerst te openen.
+
+1. [[#Snel wisselen openen]] en zoek het bestand.
+2. Druk op de `Pijl-rechts` om het menu van het bestand te doorzoeken. Op iPhone met de [[Mobiele app#Systeeminterface|systeeminterface]], veeg naar links op het bestand.
+3. Typ om een actie te vinden en selecteer deze of druk op `Enter`.
+
+Om het menu van het actieve bestand te doorzoeken, voer **Snel wisselen: Zoeken in het menu van het huidige bestand** uit vanuit het [[Opdrachtenpaneel]].

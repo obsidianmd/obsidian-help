@@ -1,26 +1,21 @@
 ---
 permalink: ribbon
-description: Découvrez comment utiliser le ruban, un espace dédié aux commandes courantes dans Obsidian, et comment le personnaliser sur ordinateur et mobile.
+description: 'Découvrez comment utiliser le ruban, un espace dédié aux commandes courantes dans Obsidian, et comment le personnaliser sur ordinateur et mobile.'
 publish: true
 mobile: true
 localized: '2026-03-18'
-
 ---
 Le ruban fonctionne comme un espace pour les commandes courantes dans Obsidian.
 
-Sur ordinateur, il est situé dans la [[Barre latérale#Ouvrir les barres latérales masquées|barre latérale gauche]] et reste visible même lorsque la barre latérale gauche est fermée.
+Sur ordinateur, il est situé dans la [[Barre latérale#Ouvrir les barres latérales masquées|barre latérale gauche]] et reste visible même lorsque la barre latérale gauche est fermée. Les nouveaux coffres masquent le ruban sur ordinateur. Pour l'activer, voir [[#Afficher le ruban]].
 
-Sur mobile, vous pouvez accéder aux [[Application mobile#Actions du ruban|actions du ruban]] en appuyant sur l'**option Menu** ![[lucide-menu.svg#icon]] dans le coin inférieur droit de l'application lorsque vous n'êtes pas en train de modifier une note.
+Sur les tablettes, il est situé à gauche, comme sur ordinateur, lorsque **Afficher le ruban** est activé. Les téléphones n'ont pas de ruban par défaut. Exécutez ses actions depuis la [[Palette de commandes]], ou ajoutez-les à la [[Navigation#Barre de navigation|barre de navigation]].
 
 ## Actions
 
 Chaque action est représentée par une icône dans le ruban. Le survol de ces icônes affiche une infobulle, tandis que leur sélection active l'action associée. Sur mobile, vous pouvez appuyer sur ces icônes pour les activer.
 
-1. Ouvrir le **[[Gérer les coffres|Sélecteur de coffre]]** ![[obsidian-icon-vault-switcher.svg#icon]].
-2. Accéder à l'**aide** ![[lucide-help-circle.svg#icon]].
-3. Ouvrir les **[[Paramètres]]** ![[lucide-settings.svg#icon]].
-
-Dans la version mobile, vous pouvez configurer une action d'accès rapide sur le ruban. Pour plus d'informations, consultez la [[#Mobile|section mobile]] et [[Application mobile]].
+Lorsque le ruban est masqué, vous pouvez exécuter la plupart de ses actions depuis la [[Palette de commandes]]. Le sélecteur de coffre, l'aide et les [[Paramètres]] se trouvent dans le [[Gérer les coffres|Profil du coffre]] en bas de la barre latérale gauche.
 
 ## Personnaliser le ruban
 
@@ -35,31 +30,33 @@ Sur la version de bureau, vous pouvez personnaliser le ruban comme suit :
 
 #### Masquer le ruban
 
-Vous pouvez masquer le ruban de deux façons :
+Vous pouvez masquer le ruban de plusieurs façons :
 
 - Faites un clic droit sur le ruban et sélectionnez **Masquer le ruban**.
-- Ouvrez **[[Paramètres]]** → **Apparence**, faites défiler jusqu'à **Avancé** et désactivez **Afficher le ruban**.
+- Dans le menu de l'application, sélectionnez **Affichage** → **Ruban**.
+- Ouvrez **[[Paramètres]]** → **Interface** et désactivez **Afficher le ruban**.
 
 #### Afficher le ruban
 
-Si vous avez masqué le ruban et souhaitez l'afficher à nouveau :
+Pour afficher le ruban sur le côté gauche de la fenêtre, utilisez l'une de ces méthodes :
 
-1. Ouvrez **[[Paramètres]]** → **Apparence**.
-2. Faites défiler jusqu'à **Avancé**.
-3. Activez **Afficher le ruban**.
-4. Le ruban apparaîtra à nouveau sur le côté gauche de la fenêtre.
+- Dans le menu de l'application, sélectionnez **Affichage** → **Ruban**.
+- Faites un clic droit sur le bouton de la barre latérale gauche ![[obsidian-icon-side-bar-left.svg#icon]] et sélectionnez **Ruban**.
+- Ouvrez **[[Paramètres]]** → **Interface** et activez **Afficher le ruban**.
 
 > [!tip] CSS personnalisé
 > Si vous utilisez un thème communautaire ou du CSS personnalisé, assurez-vous qu'il ne masque pas le ruban via des règles de style personnalisées.
 
 ### Mobile
 
+> [!note] Interface native
+> Sur les téléphones, ces paramètres n'apparaissent que lorsque l'[[Application mobile#Interface native|interface native]] est désactivée. Pour ouvrir le menu du ruban, sélectionnez **Ouvrir le menu** ![[lucide-menu.svg#icon]] à l'extrémité de la barre de navigation.
+
 Dans la version mobile d'Obsidian, vous pouvez effectuer des actions d'accès rapide, réorganiser les éléments et personnaliser le menu du ruban. Pour accéder à ces personnalisations, suivez ces étapes :
 
 1. Ouvrez les **[[Paramètres]]** d'Obsidian ![[lucide-cog.svg#icon]].
-2. Accédez à la section **Apparence**.
-3. Faites défiler jusqu'aux options **Avancé**.
-4. Sélectionnez le bouton **Gérer** sous l'élément **Menu du ruban**.
+2. Sélectionnez **Interface**.
+3. Sélectionnez **Configuration du menu du ruban**.
 
 #### Accès rapide
 

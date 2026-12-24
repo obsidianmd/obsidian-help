@@ -310,6 +310,10 @@ translation=Menu opsi lain
 original=Multiple cursors
 translation=Kursor ganda
 
+[file.navigation]
+original=Navigation
+translation=Navigasi
+
 [file.obsidian]
 original=About Obsidian
 translation=Tentang Obsidian

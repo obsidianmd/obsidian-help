@@ -19,57 +19,20 @@ Mobil ve işletim sistemine özel özellikler için aşağıdaki sayfalara bakı
 - [[Widget'lar]]
 - [[Hızlı yakala]]
 - [[Paylaş sayfası]]
+- [[Navigasyon]]
 - [[Klavye]]
 
 ## Yerel arayüz
 
-Telefonlarda Obsidian, sisteminizin kendi arayüzünü kullanabilir. Yerel arayüz varsayılan olarak açıktır ve şunlardan birini gerektirir:
+Telefonlarda Obsidian, sisteminizin kendi arayüzünü kullanabilir. iOS 26 veya üstüne sahip iPhone'larda ve Android 12 veya üstüne sahip Android telefonlarda varsayılan olarak açıktır.
 
-- **iPhone** — iOS 26 veya üstü. iOS düğmelerini, menülerini, iletişim kutularını ve arama alanlarını kullanır.
-- **Android telefonlar** — Android 12 veya üstü. Android çubuklarını, menülerini ve iletişim kutularını temanızın renkleriyle kullanır.
-
-iPhone'da [[Temalar|temanız]] yerel düğmeleri ve menüleri değiştirmez.
+iPhone'da yerel arayüz iOS düğmelerini, menülerini, iletişim kutularını ve arama alanlarını kullanır. [[Temalar|Temanız]] bunları değiştirmez. Android'de ise Android çubuklarını, menülerini ve iletişim kutularını temanızın renkleriyle kullanır.
 
 Her iki sistemde de Obsidian'ın kendi arayüzünü kullanmak için **[[Ayarlar]] → Arayüz** yolunu açın ve **Yerel arayüz** seçeneğini kapatın.
 
-## Navigasyon çubuğu
+## Navigasyon
 
-Navigasyon çubuğu telefonlarda ekranın alt kısmındadır. Düzenleme yapmadığınız zamanlarda görünür.
-
-Yerel arayüzle, navigasyon çubuğunda varsayılan olarak şu düğmeler bulunur:
-
-- **Sekmeler** açık sekmelerinizi gösterir. Yeni sekme açmak veya sekmeleri kapatmak için basılı tutun.
-- ![[lucide-search.svg#icon]] **Hızlı geçiş** bir notu bulur veya oluşturur. Bkz. [[Hızlı geçiş]].
-- ![[lucide-chevron-left.svg#icon]] **Geri** ve ![[lucide-chevron-right.svg#icon]] **İleri** sekme geçmişinde hareket eder. Yalnızca gidilecek bir yer olduğunda görünürler. Geçmişi görmek için herhangi birine basılı tutun.
-- ![[lucide-plus.svg#icon]] **Yeni** bir not, [[Tabanlara Giriş|taban]] veya [[Tuval|tuval]] oluşturur ya da [[Hızlı yakala]]'yı açar.
-
-### Sekmeler arası geçiş
-
-Sonraki veya önceki sekmeye geçmek için navigasyon çubuğunda sola veya sağa kaydırın. Bu, yerel arayüz açık veya kapalıyken çalışır.
-
-Tüm sekmelerinizi görmek için sekmeler düğmesini seçin. Sekmeler hakkında daha fazla bilgi için bkz. [[Sekmeler]].
-
-### Navigasyon çubuğunu özelleştirme
-
-Navigasyon çubuğunda hangi düğmelerin görüneceğini seçebilir ve herhangi bir komut ekleyebilirsiniz. Bu ayar yerel arayüzü gerektirir ve iPhone Duo'da kullanılamaz.
-
-1. **[[Ayarlar]] → Arayüz → Navigasyon** yolunu açın.
-2. Taşımak için bir düğmeyi sürükleyin veya kullanmadıklarınızı kaldırın.
-3. Bir komut için düğme eklemek üzere **Komut ekle...** seçeneğini seçin.
-
-Sığmayan düğmeler, her zaman çubukta kalan **Yeni** düğmesinin yanındaki **Daha fazla seçenek** ![[lucide-more-horizontal.svg#icon]] menüsüne gider.
-
-Varsayılan bir düğmeyi geri getirmek için **Varsayılanlar** altından seçin. Tüm değişikliklerinizi geri almak için **Varsayılana geri dön** seçeneğini seçin.
-
-### Şerit eylemleri
-
-Yerel arayüz açıkken telefonlarda şerit menüsü yoktur. Bu eylemleri [[Komut paleti]]'nden çalıştırın veya navigasyon çubuğuna ekleyin.
-
-Yerel arayüz kapalıyken navigasyon çubuğunun sonundaki **Menüyü aç** ![[lucide-menu.svg#icon]] seçeneğini seçin. Bkz. [[Şerit#Mobil|Mobilde şeridi özelleştirme]].
-
-### Kenar çubukları
-
-Kenar çubuklarının mobilde nasıl çalıştığı hakkında ayrıntılı bilgi için [[Kenar çubuğu#Gizli kenar çubuklarını açma#Mobil ve küçük tabletler|Mobilde kenar çubuklarını açma]] bölümüne bakın.
+Telefonlarda kenar çubuklarını ekranın üst kısmından açın ve alttaki navigasyon çubuğunu kullanarak sekmeler arasında geçiş yapın, notları bulun ve yenilerini oluşturun. Bkz. [[Navigasyon]].
 
 ## iPhone Duo
 

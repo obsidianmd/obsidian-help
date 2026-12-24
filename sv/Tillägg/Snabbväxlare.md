@@ -8,8 +8,8 @@ Snabbväxlare är ett [[Kärntillägg|kärntillägg]] som låter dig söka efter
 
 Det finns flera sätt att öppna snabbväxlaren när den är aktiverad:
 - Tryck `Ctrl+O` (eller `Cmd+O` på macOS) för att öppna snabbväxlaren;
-- I ribbon, klicka på **Öppna snabbväxlare** ![[lucide-file-search.svg#icon]];
-- På mobil, när du inte redigerar en anteckning, tryck på plusikonen längst ner i mitten av appen.
+- På skrivbordet, välj **Arkiv** → **Öppna snabbt...** i appmenyn;
+- På telefoner, när du inte redigerar en anteckning, välj ![[lucide-search.svg#icon]] i [[Navigering#Navigation bar|navigeringsfältet]].
 
 ## Öppna en anteckning med snabbväxlaren
 
@@ -31,3 +31,13 @@ Du kan öppna den valda anteckningen i en ny flik genom att trycka `Ctrl+Enter` 
 
 > [!info] Exkluderade filer
 > Filer som matchar dina [[Inställningar#Exkluderade filer|Exkluderade filer]]-mönster nedprioriteras i snabbväxlarens resultat.
+
+## Sök i en fils meny
+
+Du kan köra en åtgärd på en fil, som att byta namn eller flytta den, utan att öppna den först.
+
+1. [[#Öppna snabbväxlaren]] och hitta filen.
+2. Tryck på `Höger`-pilen för att söka i filens meny. På iPhone med det [[Mobilapp#Native interface|systemets gränssnitt]], svep åt vänster på filen.
+3. Skriv för att hitta en åtgärd och välj den sedan eller tryck `Enter`.
+
+För att söka i den aktiva filens meny, kör **Snabbväxlare: Sök i den aktuella filens meny** från [[Kommandopalett|kommandopaletten]].

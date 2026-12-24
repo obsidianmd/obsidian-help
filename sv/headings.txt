@@ -1209,3 +1209,23 @@ translation=Markera text
 [heading.keyboard/Edit tables]
 original=Edit tables
 translation=Redigera tabeller
+
+[heading.navigation/Header]
+original=Header
+translation=Sidhuvud
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=Navigeringsfält
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=Sidofält
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=Växla flikar
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=Flikväxlare

@@ -18,7 +18,7 @@ Du kannst Anhänge auf verschiedene Weisen zu deinem Vault hinzufügen. Nur [[Ak
 
 ## Einen Anhang auf Mobilgeräten hinzufügen
 
-Wähle beim Bearbeiten einer Notiz **Anhang hinzufügen** ![[lucide-paperclip.svg#icon]] in der [[Tastatur#Editor toolbar|Editor-Symbolleiste]] und wähle dann, was du hinzufügen möchtest:
+Wähle beim Bearbeiten einer Notiz **Anhang hinzufügen** ![[lucide-paperclip.svg#icon]] in der [[Tastatur#Editor-Symbolleiste|Editor-Symbolleiste]] und wähle dann, was du hinzufügen möchtest:
 
 - **Dateien** — Wähle Dateien von deinem Gerät.
 - **Zeichnung** — Skizziere mit Stift, Marker und Radierer. Auf Android wird Version 7 oder höher benötigt.

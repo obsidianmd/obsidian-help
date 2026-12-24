@@ -18,7 +18,7 @@ Többféleképpen adhatsz mellékleteket a széfedhez. Csak [[Elfogadott fájlfo
 
 ## Melléklet hozzáadása mobilon
 
-Egy jegyzet szerkesztése közben válaszd a **Melléklet beszúrása** ![[lucide-paperclip.svg#icon]] lehetőséget a [[Billentyűzet#Editor toolbar|szerkesztő eszköztárában]], majd válaszd ki, mit szeretnél hozzáadni:
+Egy jegyzet szerkesztése közben válaszd a **Melléklet beszúrása** ![[lucide-paperclip.svg#icon]] lehetőséget a [[Billentyűzet#Szerkesztő eszköztára|szerkesztő eszköztárában]], majd válaszd ki, mit szeretnél hozzáadni:
 
 - **Fájlok** — Fájlok kiválasztása az eszközödről.
 - **Rajz** — Rajzolás tollal, filctollal és radírral. Androidon 7-es vagy újabb verzió szükséges.

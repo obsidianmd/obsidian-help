@@ -8,8 +8,8 @@ El Selector ràpid és un [[Connectors principals|connector principal]] que et p
 
 Hi ha diverses maneres d'obrir el Selector ràpid, quan està activat:
 - Prem `Ctrl+O` (o `Cmd+O` a macOS) per obrir el Selector ràpid;
-- A la barra d'eines, fes clic a **Obre el selector ràpid** ![[lucide-file-search.svg#icon]];
-- Al mòbil, quan no estàs editant una nota, toca la icona de més al centre inferior de l'aplicació.
+- A l'escriptori, selecciona **Fitxer** → **Obre ràpidament...** al menú de l'aplicació;
+- Als telèfons, quan no estàs editant una nota, selecciona ![[lucide-search.svg#icon]] a la [[Navegació#Navigation bar|barra de navegació]].
 
 ## Obrir una nota amb el Selector ràpid
 
@@ -31,3 +31,13 @@ Pots obrir la nota seleccionada en una pestanya nova prement `Ctrl+Enter` (o `Cm
 
 > [!info] Fitxers exclosos
 > Els fitxers que coincideixen amb els patrons de [[Configuració#Fitxers exclosos|Fitxers exclosos]] tenen menys prioritat als resultats del Selector ràpid.
+
+## Cercar al menú d'un fitxer
+
+Pots executar una acció sobre un fitxer, com ara canviar-li el nom o moure'l, sense obrir-lo primer.
+
+1. [[#Obrir el Selector ràpid]] i cerca el fitxer.
+2. Prem la fletxa `Dreta` per cercar al menú del fitxer. A l'iPhone amb la [[Aplicació mòbil#Native interface|interfície nativa]], llisca cap a l'esquerra sobre el fitxer.
+3. Escriu per trobar una acció i després selecciona-la o prem `Enter`.
+
+Per cercar al menú del fitxer actiu, executa **Selector ràpid: Cerca al menú del fitxer actual** des de la [[Paleta d'ordres|paleta d'ordres]].

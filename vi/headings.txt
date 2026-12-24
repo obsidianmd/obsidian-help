@@ -4445,3 +4445,23 @@ translation=Chọn văn bản
 [heading.keyboard/Edit tables]
 original=Edit tables
 translation=Chỉnh sửa bảng
+
+[heading.navigation/Header]
+original=Header
+translation=Tiêu đề
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=Thanh điều hướng
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=Thanh bên
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=Chuyển đổi tab
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=Bộ chuyển đổi tab

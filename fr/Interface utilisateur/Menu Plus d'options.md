@@ -19,9 +19,7 @@ Sur ordinateur, vous pouvez également faire un clic droit sur l'onglet de la no
 
 ### Vue et mise en page
 
-- **Rétroliens dans le document** affiche les liens retour de la note à l'intérieur de celle-ci. Le module Rétroliens est nécessaire. Voir [[Rétroliens#Afficher les rétroliens dans une note|Afficher les rétroliens dans une note]].
 - **Mode lecture** et **Mode source** modifient l'apparence de la note et la façon dont vous la modifiez. Voir [[Vues et mode d'édition]].
-- **Fractionner à droite** et **Fractionner en bas** ouvrent la note dans un nouveau panneau. Voir [[Onglets]].
 - **Ouvrir dans une nouvelle fenêtre** ouvre la note dans sa propre fenêtre. Voir [[Fenêtres détachées]].
 
 ### Gérer la note
@@ -38,7 +36,7 @@ Sur ordinateur, vous pouvez également faire un clic droit sur l'onglet de la no
 
 ### Chercher
 
-- **Chercher...** et **Remplacer...** permettent de rechercher du texte dans la note et de le remplacer. Voir [[Trouver et remplacer]].
+- **Chercher dans la note** permet de rechercher du texte dans la note et de le remplacer. Voir [[Trouver et remplacer]].
 
 ### Chemins, historique et vues liées
 
@@ -57,9 +55,17 @@ Sur ordinateur, vous pouvez également faire un clic droit sur l'onglet de la no
 Faites un clic droit sur un onglet pour voir tout ce qui précède, plus ces éléments.
 
 - **Fermer** ferme l'onglet.
+- **Fractionner à droite** et **Fractionner en bas** ouvrent la note dans un nouveau panneau. Voir [[Onglets#Fractionner un groupe d'onglets|Fractionner un groupe d'onglets]].
 - **Épingler** épingle l'onglet. Voir [[Onglets#Épingler un onglet|Épingler un onglet]].
 - **Lier avec l'onglet...** lie l'onglet à une vue telle que le graphe local ou le plan, de sorte que cette vue suive cet onglet.
 - **Déplacer vers une nouvelle fenêtre** déplace l'onglet dans sa propre fenêtre.
+
+### Menu de la marge
+
+Faites un clic droit sur la marge vide à côté d'une note pour modifier la façon dont la note est affichée.
+
+- **Longueur de ligne lisible** et **Numéros de ligne** modifient le paramètre pour toutes les notes. **Numéros de ligne** n'apparaît qu'en mode édition.
+- **Titre intégré**, **Propriétés** et **Rétroliens** affichent ou masquent cette partie de la note dans l'onglet actuel, sans modifier vos paramètres. **Propriétés** n'apparaît pas en mode source, et **Rétroliens** nécessite le module Rétroliens. Voir [[Rétroliens#Afficher les rétroliens dans une note|Afficher les rétroliens dans une note]].
 
 ## Mobile
 
@@ -72,7 +78,7 @@ Ces éléments fonctionnent comme sur ordinateur.
 - **Déplacer le fichier vers...**
 - **Fusionner tout le fichier avec...**
 - **Ajouter une propriété au fichier**
-- **Chercher...** et **Remplacer...**
+- **Chercher dans la note**
 - **Copier le chemin**, avec les choix **en tant qu'URL Obsidian** et **depuis le dossier du coffre**
 - **Ouvrir d'historique de version**
 - **Ouvrir la vue liée**
@@ -81,6 +87,7 @@ Ces éléments fonctionnent comme sur ordinateur.
 
 Le menu mobile contient également ces éléments.
 
-- **Fermer** ferme la note.
-- **Épingler** épingle l'onglet.
-- **Partager** partage la note. Sur iOS, cela ouvre la feuille de partage.
+- **Copier au format Markdown** copie la note entière, y compris ses propriétés.
+- **Partager** partage la note via la feuille de partage de votre appareil.
+
+Pour fermer ou épingler un onglet sur un téléphone, utilisez le sélecteur d'onglets. Voir [[Navigation#Barre de navigation|Barre de navigation]].

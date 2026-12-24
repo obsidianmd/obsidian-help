@@ -19,9 +19,7 @@ På skrivebord kan du også høyreklikke på notatets fane. Den menyen har de sa
 
 ### Visning og oppsett
 
-- **Tilbakelenker i dokument** viser notatets tilbakelenker inne i notatet. Det krever Tilbakelenker-utvidelsen. Se [[Lenker tilbake#Vis tilbakelenker i et notat|Vis tilbakelenker i et notat]].
 - **Lesevisning** og **Kildemodus** endrer hvordan notatet ser ut og hvordan du redigerer det. Se [[Visninger og redigeringsmodus]].
-- **Del til høyre** og **Del nedover** åpner notatet i et nytt panel. Se [[Faner]].
 - **Åpne i nytt vindu** åpner notatet i sitt eget vindu. Se [[Løsrevne vinduer]].
 
 ### Administrer notatet
@@ -38,7 +36,7 @@ På skrivebord kan du også høyreklikke på notatets fane. Den menyen har de sa
 
 ### Finn
 
-- **Finn...** og **Erstatt...** søker i notatet etter tekst og erstatter den. Se [[Finn og erstatt]].
+- **Finn i notatet** søker i notatet etter tekst og kan erstatte den. Se [[Finn og erstatt]].
 
 ### Stier, historikk og lenkede visninger
 
@@ -57,9 +55,17 @@ På skrivebord kan du også høyreklikke på notatets fane. Den menyen har de sa
 Høyreklikk på en fane for å se alt ovenfor, pluss disse elementene.
 
 - **Lukk** lukker fanen.
+- **Del til høyre** og **Del nedover** åpner notatet i et nytt panel. Se [[Faner#Del en fanegruppe|Del en fanegruppe]].
 - **Fest** fester fanen. Se [[Faner#Fest en fane|Fest en fane]].
 - **Koble til fane...** kobler fanen med en visning som den lokale grafen eller disposisjonen, slik at visningen følger denne fanen.
 - **Flytt til nytt vindu** flytter fanen til sitt eget vindu.
+
+### Margmeny
+
+Høyreklikk på den tomme margen ved siden av et notat for å endre hvordan notatet vises.
+
+- **Lesbar linjelengde** og **Linjenummer** endrer innstillingen for alle notater. **Linjenummer** vises bare under redigering.
+- **Innebygd tittel**, **Egenskaper** og **Tilbakelenker** viser eller skjuler den delen av notatet i den gjeldende fanen, uten å endre innstillingene dine. **Egenskaper** vises ikke i kildemodus, og **Tilbakelenker** krever Tilbakelenker-tillegget. Se [[Lenker tilbake#Vis tilbakelenker i et notat|Vis tilbakelenker i et notat]].
 
 ## Mobil
 
@@ -72,7 +78,7 @@ Disse elementene fungerer som på skrivebordet.
 - **Flytt fil til...**
 - **Slå sammen hele filen med...**
 - **Legg til filegenskap**
-- **Finn...** og **Erstatt...**
+- **Finn i notatet**
 - **Kopier sti**, med valgene **som Obsidian-URL** og **fra hvelvmappen**
 - **Åpne versjonshistorikk**
 - **Åpne lenket visning**
@@ -81,6 +87,7 @@ Disse elementene fungerer som på skrivebordet.
 
 Mobilmenyen har også disse elementene.
 
-- **Lukk** lukker notatet.
-- **Fest** fester fanen.
-- **Del** deler notatet. På iOS åpner dette delingsarket.
+- **Kopier som Markdown** kopierer hele notatet, inkludert egenskapene.
+- **Del** deler notatet ved hjelp av enhetens delingsark.
+
+For å lukke eller feste en fane på en telefon, bruk fanebytteren. Se [[Navigasjon#Navigasjonslinje|Navigasjonslinje]].

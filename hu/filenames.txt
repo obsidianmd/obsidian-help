@@ -310,6 +310,10 @@ translation=További lehetőségek menü
 original=Multiple cursors
 translation=Több kurzor
 
+[file.navigation]
+original=Navigation
+translation=Navigáció
+
 [file.obsidian]
 original=About Obsidian
 translation=Az Obsidianről
