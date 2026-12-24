@@ -8,7 +8,8 @@
  * Pure removals (callouts, headings, paragraphs) are applied structurally
  * without calling the LLM. Additions and mixed changes use the LLM.
  *
- * --from <ref>   compare against this git ref (default: HEAD = uncommitted changes)
+ * --from <ref>   compare against this git ref (default: HEAD = uncommitted changes);
+ *                tracks unfinished pages in scripts/pending/<locale>.json to resume on retry
  * --dry-run      preview which files would be changed without writing
  *
  * Complement to sync-locale (which handles file additions/deletions).
@@ -18,7 +19,7 @@
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
-import { execSync } from "child_process";
+import { execFileSync } from "child_process";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const SCRIPTS_DIR = import.meta.dirname;
@@ -38,6 +39,7 @@ if (!locale) {
 
 const enDir = path.join(ROOT, "en");
 const localeDir = path.join(ROOT, locale);
+const pendingPath = path.join(SCRIPTS_DIR, "pending", `${locale}.json`);
 
 if (!fs.existsSync(localeDir)) {
   console.error(`Locale directory not found: ${localeDir}`);
@@ -169,17 +171,40 @@ function loadGlossary(langCode: string): string {
   return [...terms.entries()].map(([k, v]) => `${k} = ${v}`).join("\n");
 }
 
-// ─── Git helpers ──────────────────────────────────────────────────────────────
+// ─── Pending state ────────────────────────────────────────────────────────────
 
-function getGitDiff(): string {
-  const cmd = fromRef ? `git diff "${fromRef}" -- en/` : "git diff HEAD -- en/";
-  return execSync(cmd, { cwd: ROOT, encoding: "utf8" });
+function loadPending(): Record<string, string> {
+  if (!fs.existsSync(pendingPath)) return {};
+  return JSON.parse(fs.readFileSync(pendingPath, "utf8")) as Record<string, string>;
 }
 
-function getOldEnContent(enRelPath: string): string | null {
-  const ref = fromRef ?? "HEAD";
+function savePending(pending: Record<string, string>) {
+  if (dryRun || !fromRef) return;
+  const keys = Object.keys(pending).sort();
+  if (keys.length === 0) {
+    if (fs.existsSync(pendingPath)) fs.unlinkSync(pendingPath);
+    return;
+  }
+  const sorted: Record<string, string> = {};
+  for (const k of keys) sorted[k] = pending[k];
+  fs.mkdirSync(path.dirname(pendingPath), { recursive: true });
+  fs.writeFileSync(pendingPath, JSON.stringify(sorted, null, 2) + "\n", "utf8");
+}
+
+// ─── Git helpers ──────────────────────────────────────────────────────────────
+
+function resolveRef(ref: string): string {
+  return execFileSync("git", ["rev-parse", ref], { cwd: ROOT, encoding: "utf8" }).trim();
+}
+
+function getGitDiff(ref: string, enRelPath?: string): string {
+  const target = enRelPath ? `en/${enRelPath}` : "en/";
+  return execFileSync("git", ["diff", ref, "--", target], { cwd: ROOT, encoding: "utf8" });
+}
+
+function getOldEnContent(ref: string, enRelPath: string): string | null {
   try {
-    return execSync(`git show "${ref}:en/${enRelPath}"`, { cwd: ROOT, encoding: "utf8" });
+    return execFileSync("git", ["show", `${ref}:en/${enRelPath}`], { cwd: ROOT, encoding: "utf8" });
   } catch {
     return null; // file didn't exist at that ref (new file — handled by sync-locale)
   }
@@ -191,11 +216,12 @@ interface HunkLine { type: "context" | "removed" | "added"; content: string; }
 
 interface FileDiff {
   enRelPath: string;     // path relative to en/
+  from: string;
   hunks: HunkLine[][];
   isPureRemoval: boolean;
 }
 
-function parseGitDiff(diff: string): FileDiff[] {
+function parseGitDiff(diff: string, from: string): FileDiff[] {
   const result: FileDiff[] = [];
   const lines = diff.split("\n");
   let i = 0;
@@ -240,7 +266,7 @@ function parseGitDiff(diff: string): FileDiff[] {
 
     if (hunks.length === 0) continue;
     const isPureRemoval = hunks.every(h => h.every(l => l.type !== "added"));
-    result.push({ enRelPath, hunks, isPureRemoval });
+    result.push({ enRelPath, from, hunks, isPureRemoval });
   }
 
   return result;
@@ -514,15 +540,43 @@ function buildLocaleIndex(): Map<string, LocaleEntry> {
 // ─── Main ─────────────────────────────────────────────────────────────────────
 
 async function main() {
-  const diffOutput = getGitDiff();
-  if (!diffOutput.trim()) {
-    console.log("No EN changes detected.");
-    return;
+  const fromSha = fromRef ? resolveRef(fromRef) : null;
+  const baseRef = fromSha ?? "HEAD";
+  const pending = fromSha ? loadPending() : {};
+
+  const diffOutput = getGitDiff(baseRef);
+  const byPath = new Map<string, FileDiff>();
+  for (const d of parseGitDiff(diffOutput, baseRef)) {
+    byPath.set(d.enRelPath, d);
   }
 
-  const fileDiffs = parseGitDiff(diffOutput);
+  if (fromSha) {
+    for (const [enRelPath, sha] of Object.entries(pending)) {
+      if (!fs.existsSync(path.join(enDir, enRelPath))) {
+        delete pending[enRelPath];
+        byPath.delete(enRelPath);
+        continue;
+      }
+      // Pending diff starts earlier than --from, so it covers both changes.
+      const [d] = parseGitDiff(getGitDiff(sha, enRelPath), sha);
+      if (!d) {
+        delete pending[enRelPath];
+        byPath.delete(enRelPath);
+        continue;
+      }
+      byPath.set(enRelPath, d);
+    }
+  }
+
+  const fileDiffs = [...byPath.values()];
+  if (fromSha) {
+    // Save all pages upfront so a killed run loses nothing.
+    for (const d of fileDiffs) pending[d.enRelPath] = d.from;
+    savePending(pending);
+  }
+
   if (fileDiffs.length === 0) {
-    console.log("No relevant EN .md changes found.");
+    console.log(diffOutput.trim() ? "No relevant EN .md changes found." : "No EN changes detected.");
     return;
   }
 
@@ -535,7 +589,14 @@ async function main() {
   let skipped = 0;
   let failed = 0;
 
-  for (const fileDiff of fileDiffs) {
+  const settle = (enRelPath: string) => {
+    if (!fromSha || dryRun) return;
+    delete pending[enRelPath];
+    savePending(pending);
+  };
+
+  for (let i = 0; i < fileDiffs.length; i++) {
+    const fileDiff = fileDiffs[i];
     const enAbsPath = path.join(enDir, fileDiff.enRelPath);
 
     let enParsed: matter.GrayMatterFile<string>;
@@ -544,6 +605,7 @@ async function main() {
     } catch {
       // Deleted files are handled by sync-locale
       console.log(`  SKIP  en/${fileDiff.enRelPath} (deleted — run sync-locale)`);
+      settle(fileDiff.enRelPath);
       skipped++;
       continue;
     }
@@ -551,6 +613,7 @@ async function main() {
     const permalink = enParsed.data?.permalink as string | undefined;
     if (!permalink) {
       console.log(`  SKIP  en/${fileDiff.enRelPath} (no permalink)`);
+      settle(fileDiff.enRelPath);
       skipped++;
       continue;
     }
@@ -558,6 +621,7 @@ async function main() {
     const localeEntry = localeIndex.get(permalink);
     if (!localeEntry) {
       console.log(`  SKIP  en/${fileDiff.enRelPath} (no locale file for permalink: ${permalink})`);
+      settle(fileDiff.enRelPath);
       skipped++;
       continue;
     }
@@ -568,6 +632,7 @@ async function main() {
     // Skip stubs — translate-locale handles them
     if (localeParsed.data?.localized === false) {
       console.log(`  SKIP  ${localeRelPath} (untranslated stub — run translate-locale)`);
+      settle(fileDiff.enRelPath);
       skipped++;
       continue;
     }
@@ -588,6 +653,7 @@ async function main() {
           }
           applied++;
         }
+        settle(fileDiff.enRelPath);
         continue;
       }
 
@@ -611,9 +677,10 @@ async function main() {
     }
 
     try {
-      const oldRaw = getOldEnContent(fileDiff.enRelPath);
+      const oldRaw = getOldEnContent(fileDiff.from, fileDiff.enRelPath);
       if (!oldRaw) {
         console.log(`    SKIP (file not in ref — new file, run sync-locale + translate-locale)`);
+        settle(fileDiff.enRelPath);
         skipped++;
         continue;
       }
@@ -653,6 +720,7 @@ async function main() {
         matter.stringify(updatedContent.trim() + "\n", localeParsed.data, { lineWidth: -1 } as any),
         "utf8",
       );
+      settle(fileDiff.enRelPath);
       console.log(`    ✓ updated`);
       applied++;
 
@@ -663,6 +731,13 @@ async function main() {
       console.error(`    ERROR: ${err}`);
       skipped++;
       failed++;
+      const msg = err instanceof Error ? err.message : String(err);
+      if (msg.toLowerCase().includes("credit balance is too low")) {
+        const remaining = fromSha ? Object.keys(pending).length : fileDiffs.length - i;
+        console.error(`\nStopping: API credit balance is too low (${remaining} page(s) left)`);
+        process.exitCode = 1;
+        break;
+      }
     }
   }
 

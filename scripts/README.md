@@ -144,6 +144,8 @@ npx tsx scripts/apply-diff-locale.ts <locale> [--from <git-ref>] [--dry-run]
 - Skips files that are still unlocalized stubs
 - Adds 1-second delay between LLM calls to respect rate limits
 
+When run with `--from`, unfinished pages and their starting commit SHAs are saved in `scripts/pending/<locale>.json` before processing and removed one by one as each page finishes. If a run fails partway (for example, when the API credit balance runs out), the next `--from` run resumes those pending pages from their recorded commits instead of retranslating already finished pages, and deletes the file once it is empty. To finish an interrupted run from the GitHub Actions tab, run the workflow manually with `from_ref` left empty. Do not use "Re-run jobs", because that starts from the old commit instead of continuing from the saved progress.
+
 ---
 
 ## check-links.ts
