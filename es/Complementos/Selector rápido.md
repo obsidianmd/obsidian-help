@@ -9,7 +9,7 @@ El Selector rápido es un [[Complementos principales|complemento principal]] que
 Hay varias formas de abrir el Selector rápido cuando está habilitado:
 - Presiona `Ctrl+O` (o `Cmd+O` en macOS) para abrir el Selector rápido;
 - En escritorio, selecciona **Archivo** → **Abrir rápidamente...** en el menú de la aplicación;
-- En teléfonos, cuando no estás editando una nota, selecciona ![[lucide-search.svg#icon]] en la [[Navegación#Navigation bar|barra de navegación]].
+- En teléfonos, cuando no estás editando una nota, selecciona ![[lucide-search.svg#icon]] en la [[Navegación#Barra de navegación|barra de navegación]].
 
 ## Abrir una nota con el Selector rápido
 

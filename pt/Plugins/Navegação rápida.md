@@ -9,7 +9,7 @@ O Alternador rápido é um [[Plugins Base|plugin principal]] que permite pesquis
 Existem várias formas de abrir o Alternador rápido, quando está ativado:
 - Pressione `Ctrl+O` (ou `Cmd+O` no macOS) para abrir o Alternador rápido;
 - No ambiente de trabalho, selecione **Ficheiro** → **Abrir Rapidamente...** no menu da aplicação;
-- Em telemóveis, quando não está a editar uma nota, selecione ![[lucide-search.svg#icon]] na [[Navegação#Navigation bar|barra de navegação]].
+- Em telemóveis, quando não está a editar uma nota, selecione ![[lucide-search.svg#icon]] na [[Navegação#Barra de navegação|barra de navegação]].
 
 ## Abrir uma nota com o Alternador rápido
 

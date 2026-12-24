@@ -47,6 +47,7 @@ Vous pouvez utiliser n'importe lequel des caractères suivants dans vos mots-cl�
 - Tiret bas (`_`)
 - Tiret (`-`)
 - Barre oblique (`/`) pour les [[#Mots-clés imbriqués]]
+- Caractères Unicode couramment acceptés, y compris les émojis et autres symboles
 
 Les mots-clés doivent contenir au moins un caractère non numérique. Par exemple, #1984 n'est pas un mot-clé valide, mais #y1984 l'est.
 

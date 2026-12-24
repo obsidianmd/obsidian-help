@@ -171,7 +171,7 @@ A diagramok létrehozásáról további információkért tekintse meg a [hivata
 
 ## Matematika
 
-Matematikai kifejezéseket adhat a jegyzeteihez a [MathJax](http://docs.mathja x.org/en/latest/basic/mathjax.html) és a LaTeX jelölés használatával.
+Matematikai kifejezéseket adhat a jegyzeteihez a [MathJax](http://docs.mathjax.org/en/latest/basic/mathjax.html) és a LaTeX jelölés használatával.
 
 MathJax kifejezés hozzáadásához fogja közre dupla dollárjelekkel (`$$`).
 
@@ -197,6 +197,6 @@ Ez egy soron belüli matematikai kifejezés: $e^{2i\pi} = 1$.
 
 Ez egy soron belüli matematikai kifejezés: $e^{2i\pi} = 1$.
 
-A szintaxisról további információkért tekintse meg a [MathJax alapszintű útmutató és gyors referencia](https://math.meta.stackexchange.com/questions/5045/mathjax-basic-tutorial-and-quick-reference) oldalt.
+A szintaxisról további információkért tekintse meg a [MathJax alapszintű útmutató és gyors referencia](https://math.meta.stackexchange.com/questions/5020/mathjax-basic-tutorial-and-quick-reference) oldalt.
 
 A támogatott MathJax csomagok listájáért tekintse meg a [TeX/LaTeX bővítmények listáját](http://docs.mathjax.org/en/latest/input/tex/extensions/index.html).

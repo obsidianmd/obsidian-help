@@ -11,7 +11,7 @@ Trình chuyển nhanh là một [[Plugin cốt lõi|plugin cốt lõi]] cho phé
 Có nhiều cách để mở trình chuyển nhanh khi nó đã được kích hoạt:
 - Nhấn `Ctrl+O` (hoặc `Cmd+O` trên macOS) để mở trình chuyển nhanh;
 - Trên máy tính, chọn **File** → **Open Quickly...** trong menu ứng dụng;
-- Trên điện thoại, khi bạn không đang chỉnh sửa ghi chú, chọn ![[lucide-search.svg#icon]] trong [[Điều hướng#Navigation bar|thanh điều hướng]].
+- Trên điện thoại, khi bạn không đang chỉnh sửa ghi chú, chọn ![[lucide-search.svg#icon]] trong [[Điều hướng#Thanh điều hướng|thanh điều hướng]].
 
 ## Mở ghi chú bằng trình chuyển nhanh
 

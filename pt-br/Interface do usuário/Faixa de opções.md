@@ -8,7 +8,7 @@ A faixa de opções funciona como um espaço para comandos comuns dentro do Obsi
 
 No desktop, ela está localizada na [[Barra lateral#Abrir barras laterais escondidas|barra lateral esquerda]] e permanece visível mesmo quando a barra lateral esquerda está fechada. Novos cofres ocultam a faixa de opções no desktop. Para ativá-la, consulte [[#Mostrar a faixa de opções]].
 
-Em tablets, ela fica à esquerda, como no desktop, quando **Mostrar o menu lateral** está ativado. Celulares não possuem faixa de opções por padrão. Execute suas ações a partir da [[Paleta de comandos]], ou adicione-as à [[Navegação#Navigation bar|barra de navegação]].
+Em tablets, ela fica à esquerda, como no desktop, quando **Mostrar o menu lateral** está ativado. Celulares não possuem faixa de opções por padrão. Execute suas ações a partir da [[Paleta de comandos]], ou adicione-as à [[Navegação#Barra de navegação|barra de navegação]].
 
 ## Ações
 

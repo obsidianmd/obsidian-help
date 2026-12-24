@@ -43,9 +43,9 @@ Når du har scannet siderne, vælg **Gem som PDF** for at beholde dem i én fil,
 
 Vedhæftninger bliver som standard tilføjet til roden af din boks.
 
-Du kan ændre standardstedet for vedhæftninger i **[[Indstillinger|Indstillinger]] → Filer og links → Standardplacering for nye vedhæftninger**
+Du kan ændre standardstedet for vedhæftninger i **[[Indstillinger|Indstillinger]] → Filer og links → Standardplacering for nye vedhæftninger**.
 
-- **Boks mappe** tilføjer en vedhæftning til roden af boksen
-- **I mappen angivet nedenfor** tilføjer en vedhæftning til en specifik mappe
-- **I samme mappe som filen ligger** tilføjer en vedhæftning til den samme mappe som noten ligger i
-- **I undermappe under nuværende mappe** tilføjer en vedhæftning til en specifik mappe i den mappe, som noten ligge i. Hvis mappen ikke eksisterer, vil Obsidian oprette den og tilføje vedhæftningen deri
+- **Boks mappe** tilføjer en vedhæftning til roden af boksen.
+- **I mappen angivet nedenfor** tilføjer en vedhæftning til en specifik mappe.
+- **I samme mappe som filen ligger** tilføjer en vedhæftning til den samme mappe som noten ligger i.
+- **I undermappe under nuværende mappe** tilføjer en vedhæftning til en specifik mappe i den mappe, som noten ligge i. Hvis mappen ikke eksisterer, vil Obsidian oprette den og tilføje vedhæftningen deri.

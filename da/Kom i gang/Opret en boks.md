@@ -27,3 +27,5 @@ Hvis du allerede har en mappe, som du vil benytte som din boks skal du:
 3. Klik derefter på **Åben**
 
 Hvis du vil vide mere om hvordan bokse virker kan du læse guiden om [[Hvordan Obsidian gemmer data|hvordan Obsidian gemmer data]].
+
+Nu, hvor du har oprettet din boks, er du klar til at [[Opret din første note]].

@@ -9,7 +9,7 @@ Snabbväxlare är ett [[Kärntillägg|kärntillägg]] som låter dig söka efter
 Det finns flera sätt att öppna snabbväxlaren när den är aktiverad:
 - Tryck `Ctrl+O` (eller `Cmd+O` på macOS) för att öppna snabbväxlaren;
 - På skrivbordet, välj **Arkiv** → **Öppna snabbt...** i appmenyn;
-- På telefoner, när du inte redigerar en anteckning, välj ![[lucide-search.svg#icon]] i [[Navigering#Navigation bar|navigeringsfältet]].
+- På telefoner, när du inte redigerar en anteckning, välj ![[lucide-search.svg#icon]] i [[Navigering#Navigeringsfält|navigeringsfältet]].
 
 ## Öppna en anteckning med snabbväxlaren
 

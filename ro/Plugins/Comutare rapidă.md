@@ -11,7 +11,7 @@ Quick switcher este un [[Module de bază|modul integrat]] care îți permite să
 Există mai multe moduri de a deschide Comutarea rapidă, când este activată:
 - Apasă `Ctrl+O` (sau `Cmd+O` pe macOS) pentru a deschide Comutarea rapidă;
 - Pe desktop, selectează **Fișier** → **Deschide rapid...** din meniul aplicației;
-- Pe telefoane, când nu editezi o notă, selectează ![[lucide-search.svg#icon]] din [[Navigare#Navigation bar|bara de navigare]].
+- Pe telefoane, când nu editezi o notă, selectează ![[lucide-search.svg#icon]] din [[Navigare#Bara de navigare|bara de navigare]].
 
 ## Deschide o notă cu Comutarea rapidă
 

@@ -8,9 +8,9 @@ aliases:
 ---
 Ribbon berfungsi sebagai tempat untuk perintah-perintah umum di dalam Obsidian.
 
-Di desktop, ribbon terletak di [[Bilah samping#Open hidden sidebars|Bilah Sisi kiri]] dan tetap terlihat meskipun Bilah Sisi kiri ditutup. Vault baru menyembunyikan ribbon di desktop. Untuk mengaktifkannya, lihat [[#Menampilkan ribbon]].
+Di desktop, ribbon terletak di [[Bilah samping#Buka bilah samping tersembunyi|Bilah Sisi kiri]] dan tetap terlihat meskipun Bilah Sisi kiri ditutup. Vault baru menyembunyikan ribbon di desktop. Untuk mengaktifkannya, lihat [[#Menampilkan ribbon]].
 
-Di tablet, ribbon berada di kiri, seperti di desktop, saat **Tampilkan ribbon** diaktifkan. Ponsel tidak memiliki ribbon secara bawaan. Jalankan aksinya dari [[Palet perintah|Palet perintah]], atau tambahkan ke [[Navigasi#Navigation bar|bilah navigasi]].
+Di tablet, ribbon berada di kiri, seperti di desktop, saat **Tampilkan ribbon** diaktifkan. Ponsel tidak memiliki ribbon secara bawaan. Jalankan aksinya dari [[Palet perintah|Palet perintah]], atau tambahkan ke [[Navigasi#Bilah navigasi|bilah navigasi]].
 
 ## Aksi
 

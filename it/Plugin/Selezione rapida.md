@@ -11,7 +11,7 @@ Selezione rapida è un [[Plugin principali|plugin principale]] che permette di c
 Ci sono diversi modi per aprire la Selezione rapida, quando è abilitata:
 - Premi `Ctrl+O` (o `Cmd+O` su macOS) per aprire la Selezione rapida;
 - Su desktop, seleziona **File** → **Apri selettore...** nel menu dell'app;
-- Su telefono, quando non stai modificando una nota, seleziona ![[lucide-search.svg#icon]] nella [[Navigazione#Navigation bar|barra di navigazione]].
+- Su telefono, quando non stai modificando una nota, seleziona ![[lucide-search.svg#icon]] nella [[Navigazione#Barra di navigazione|barra di navigazione]].
 
 ## Aprire una nota con la Selezione rapida
 

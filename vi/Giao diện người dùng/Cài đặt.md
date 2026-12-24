@@ -373,15 +373,15 @@ Các nút điều hướng nổi trên nội dung thay vì được neo cố đ�
 
 #### Điều hướng
 
-Chọn các nút ở cuối màn hình. Khả dụng trên điện thoại có **Giao diện hệ thống** bật, trừ iPhone Duo. Tìm hiểu cách [[Điều hướng#Navigation bar|tùy chỉnh thanh điều hướng]].
+Chọn các nút ở cuối màn hình. Khả dụng trên điện thoại có **Giao diện hệ thống** bật, trừ iPhone Duo. Tìm hiểu cách [[Điều hướng#Thanh điều hướng|tùy chỉnh thanh điều hướng]].
 
 #### Thanh công cụ trình soạn thảo
 
-Chọn các nút phía trên bàn phím. Tìm hiểu cách [[Bàn phím#Customize the editor toolbar|tùy chỉnh thanh công cụ trình soạn thảo]].
+Chọn các nút phía trên bàn phím. Tìm hiểu cách [[Bàn phím#Tùy chỉnh thanh công cụ của trình soạn thảo|tùy chỉnh thanh công cụ trình soạn thảo]].
 
 #### Lệnh trình soạn thảo
 
-Chọn các lệnh được liệt kê đầu tiên dưới **Lệnh** trong thanh công cụ trình soạn thảo. Tìm hiểu cách [[Bàn phím#Customize the command list|tùy chỉnh danh sách lệnh]].
+Chọn các lệnh được liệt kê đầu tiên dưới **Lệnh** trong thanh công cụ trình soạn thảo. Tìm hiểu cách [[Bàn phím#Tùy chỉnh danh sách lệnh|tùy chỉnh danh sách lệnh]].
 
 #### Lệnh kéo xuống
 

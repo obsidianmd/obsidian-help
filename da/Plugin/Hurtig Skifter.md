@@ -12,7 +12,7 @@ Hurtigskifteren er et [[Kerneplugins|kerneplugin]], der lader dig søge og åbne
 Der er flere måder at åbne Hurtigskifteren på, når den er aktiveret:
 - Tryk på `Ctrl+O` (eller `Cmd+O` på macOS) for at åbne Hurtigskifteren;
 - På desktop, vælg **Filer** → **Åbn hurtigt...** i appmenuen;
-- På telefoner, når du ikke redigerer en note, tryk på ![[lucide-search.svg#icon]] i [[Navigation#Navigation bar|navigationslinjen]].
+- På telefoner, når du ikke redigerer en note, tryk på ![[lucide-search.svg#icon]] i [[Navigation#Navigationslinje|navigationslinjen]].
 
 ## Åbn en note med Hurtigskifteren
 

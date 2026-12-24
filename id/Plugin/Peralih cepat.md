@@ -11,7 +11,7 @@ Peralih cepat adalah [[Plugin inti|plugin inti]] yang memungkinkan Anda mencari 
 Ada beberapa cara untuk membuka Peralih cepat, ketika diaktifkan:
 - Tekan `Ctrl+O` (atau `Cmd+O` di macOS) untuk membuka Peralih cepat;
 - Di desktop, pilih **File** → **Buka Secara Cepat...** di menu aplikasi;
-- Di ponsel, saat Anda tidak sedang menyunting catatan, pilih ![[lucide-search.svg#icon]] di [[Navigasi#Navigation bar|bilah navigasi]].
+- Di ponsel, saat Anda tidak sedang menyunting catatan, pilih ![[lucide-search.svg#icon]] di [[Navigasi#Bilah navigasi|bilah navigasi]].
 
 ## Membuka catatan dengan Peralih cepat
 

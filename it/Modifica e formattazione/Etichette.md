@@ -48,6 +48,7 @@ Puoi utilizzare qualsiasi dei seguenti caratteri nelle tue etichette:
 - Trattino basso (`_`)
 - Trattino (`-`)
 - Barra obliqua (`/`) per le [[#Etichette nidificate]]
+- Caratteri Unicode comunemente accettati, inclusi emoji e altri simboli
 
 Le etichette devono contenere almeno un carattere non numerico. Ad esempio, #1984 non è un'etichetta valida, ma #y1984 lo è.
 

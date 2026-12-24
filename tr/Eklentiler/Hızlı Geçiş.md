@@ -9,7 +9,7 @@ Hızlı Geçiş, yalnızca klavyenizi kullanarak notları aramanıza ve açmanı
 Hızlı Geçiş etkinleştirildiğinde, açmanın birkaç yolu vardır:
 - Hızlı Geçişi açmak için `Ctrl+O` (veya macOS'ta `Cmd+O`) tuşlarına basın;
 - Masaüstünde, uygulama menüsünden **Dosya** → **Hızlı Aç...** seçeneğini seçin;
-- Telefonlarda, bir not düzenlemiyorken, [[Navigasyon#Navigation bar|navigasyon çubuğundaki]] ![[lucide-search.svg#icon]] simgesini seçin.
+- Telefonlarda, bir not düzenlemiyorken, [[Navigasyon#Navigasyon çubuğu|navigasyon çubuğundaki]] ![[lucide-search.svg#icon]] simgesini seçin.
 
 ## Hızlı Geçiş ile bir not açma
 

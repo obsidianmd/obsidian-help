@@ -9,7 +9,7 @@ El Selector ràpid és un [[Connectors principals|connector principal]] que et p
 Hi ha diverses maneres d'obrir el Selector ràpid, quan està activat:
 - Prem `Ctrl+O` (o `Cmd+O` a macOS) per obrir el Selector ràpid;
 - A l'escriptori, selecciona **Fitxer** → **Obre ràpidament...** al menú de l'aplicació;
-- Als telèfons, quan no estàs editant una nota, selecciona ![[lucide-search.svg#icon]] a la [[Navegació#Navigation bar|barra de navegació]].
+- Als telèfons, quan no estàs editant una nota, selecciona ![[lucide-search.svg#icon]] a la [[Navegació#Barra de navegació|barra de navegació]].
 
 ## Obrir una nota amb el Selector ràpid
 

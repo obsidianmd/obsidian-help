@@ -40,7 +40,7 @@ Nadat je de pagina's hebt gescand, kies je **Opslaan als PDF** om ze in één be
 
 Standaard worden bijlagen toegevoegd aan de hoofdmap van je kluis.
 
-Je kunt de standaard bijlagelocatie wijzigen via **[[Instellingen]] → Bestanden & Links → Standaard locatie voor nieuwe bijlagen**.
+Je kunt de standaard bijlagelocatie wijzigen via **[[Instellingen]] → Bestanden & Links → Standaardlocatie voor nieuwe bijlagen**.
 
 - **Kluis root** voegt de bijlage toe aan de hoofdmap van je kluis.
 - **In de onderstaande map** voegt de bijlage toe aan een opgegeven map.

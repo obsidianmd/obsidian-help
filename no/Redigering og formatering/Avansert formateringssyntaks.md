@@ -21,9 +21,9 @@ Du kan opprette tabeller ved å bruke vertikale streker (`|`) for å skille kolo
 
 Selv om de vertikale strekene på hver side av tabellen er valgfrie, anbefales det å inkludere dem for lesbarheten.
 
-> [!tip] I _Live-forhåndsvisning_ kan du høyreklikke på en tabell for å legge til eller slette kolonner og rader. Du kan også sortere og flytte dem ved hjelp av kontekstmenyen. For å slette hele tabellen, plasser markøren i en celle og kjør **Tabell: Slett tabell** fra [[Kommandovelger|kommandovelgeren]].
+> [!tip] I _Live-forhåndsvisning_ kan du høyreklikke på en tabell for å legge til eller slette kolonner og rader. Du kan også sortere og flytte dem ved hjelp av kontekstmenyen. For å slette hele tabellen, plasser markøren i en celle og kjør **Tabell: Slett tabell** fra [[kommandovelger|kommandovelgeren]].
 
-Du kan sette inn en tabell ved å bruke kommandoen **Sett inn tabell** fra [[Kommandovelger|Kommandopalett]] eller ved å høyreklikke og velge _Sett inn → Tabell_. Dette gir deg en grunnleggende, redigerbar tabell:
+Du kan sette inn en tabell ved å bruke kommandoen **Sett inn tabell** fra [[kommandovelger|Kommandopalett]] eller ved å høyreklikke og velge _Sett inn → Tabell_. Dette gir deg en grunnleggende, redigerbar tabell:
 
 ```md
 |     |     |

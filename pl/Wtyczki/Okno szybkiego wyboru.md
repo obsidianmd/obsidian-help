@@ -9,7 +9,7 @@ Szybki przełącznik to [[Wbudowane wtyczki|wbudowana wtyczka]], która pozwala 
 Istnieje kilka sposobów na otwarcie Szybkiego przełącznika, gdy jest włączony:
 - Naciśnij `Ctrl+O` (lub `Cmd+O` na macOS), aby otworzyć Szybki przełącznik;
 - Na komputerze wybierz **Plik** → **Okno szybkiego wyboru...** w menu aplikacji;
-- Na telefonach, gdy nie edytujesz notatki, stuknij ![[lucide-search.svg#icon]] na [[Nawigacja#Navigation bar|pasku nawigacji]].
+- Na telefonach, gdy nie edytujesz notatki, stuknij ![[lucide-search.svg#icon]] na [[Nawigacja#Pasek nawigacji|pasku nawigacji]].
 
 ## Otwieranie notatki za pomocą Szybkiego przełącznika
 

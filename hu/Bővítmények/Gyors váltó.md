@@ -9,7 +9,7 @@ A [[Alap bővítmények|Gyors váltó]] egy [[Alap bővítmények|alap bővítm�
 A Gyors váltó többféleképpen nyitható meg, ha engedélyezve van:
 - Nyomja meg a `Ctrl+O` (vagy macOS-en a `Cmd+O`) billentyűkombinációt a Gyors váltó megnyitásához;
 - Asztali gépen válassza a **Fájl** → **Gyors megnyitás...** menüpontot az alkalmazás menüjében;
-- Telefonon, ha nem szerkeszt jegyzetet, koppintson a ![[lucide-search.svg#icon]] ikonra a [[Navigáció#Navigation bar|navigációs sávon]].
+- Telefonon, ha nem szerkeszt jegyzetet, koppintson a ![[lucide-search.svg#icon]] ikonra a [[Navigáció#Navigációs sáv|navigációs sávon]].
 
 ## Jegyzet megnyitása a Gyors váltóval
 
