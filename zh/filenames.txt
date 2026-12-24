@@ -282,6 +282,10 @@ translation=下载与安装
 original=iOS and iPadOS
 translation=iOS 与 iPadOS
 
+[file.keyboard]
+original=Keyboard
+translation=键盘
+
 [file.language]
 original=Language settings
 translation=语言设置

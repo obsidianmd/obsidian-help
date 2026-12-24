@@ -63,4 +63,6 @@ För att visa bakåtlänkar i en anteckning:
 1. Öppna [[Kommandopalett|kommandopaletten]].
 2. Välj **Bakåtlänkar: Växla bakåtlänkar i dokument**.
 
-Eller aktivera **Bakåtlänkar i dokument** under tilläggsinställningarna för Bakåtlänkar för att automatiskt växla bakåtlänkar när du öppnar en ny anteckning.
+På skrivbordet kan du också högerklicka i marginalen på anteckningen och välja **Bakåtlänkar**.
+
+För att visa bakåtlänkar i alla anteckningar, aktivera **Visa bakåtlänkar längst ned i anteckningar** i tilläggsinställningarna för Bakåtlänkar.

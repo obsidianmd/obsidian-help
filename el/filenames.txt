@@ -274,6 +274,10 @@ translation=Λήψη και εγκατάσταση του Obsidian
 original=iOS and iPadOS
 translation=iOS και iPadOS
 
+[file.keyboard]
+original=Keyboard
+translation=Πληκτρολόγιο
+
 [file.language]
 original=Language settings
 translation=Ρυθμίσεις γλώσσας

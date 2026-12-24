@@ -204,17 +204,9 @@ date: 2020-08-21
 ---
 ```
 
-Päivämäärävalitsin noudattaa käyttöjärjestelmäsi oletuspäivämäärä- ja aikamuotoa. Voit muuttaa sitä järjestelmäasetuksista:
+Työpöytäsovelluksessa voit kirjoittaa päivämäärän tai valita sen kalenterista. Mobiilissa Obsidian avaa laitteesi päivämäärävalitsimen.
 
-> [!info]- Windows
-> **[[Asetukset]] → Aika ja kieli → Kieli ja alue → Alueellinen muoto → Muuta muotoja**
-> 
-> ![[Windows-OS-DateTime.png#interface]]
-
-> [!info]- Mac OS
-> **Järjestelmäasetukset → Kieli ja alue → Päiväyksen muoto**
-> 
-> ![[Mac-OS-DateTime.png|450]]
+Päivämäärät näytetään oletuksena järjestelmäsi muodossa. Voit muuttaa muotoa kohdasta **[[Asetukset]] → Yleiset** ja valitsemalla **Päivämäärän muoto**. Tämä muuttaa vain päivämäärien ulkoasua, ei niiden tallennusmuotoa. Katso [[Asetukset#Muodot]].
 
 Kun [[Päivittäiset muistiinpanot]]-lisäosa on käytössä, päiväysmääre toimii lisäksi sisäisenä linkkinä kyseisen päivän muistiinpanoon.
 
@@ -230,7 +222,7 @@ time: 2020-08-21T10:30:00
 ---
 ```
 
-Kuten [[#Päiväys|päiväysmääreissä]], päivämäärä- ja aikavalikko noudattaa käyttöjärjestelmäsi oletusmuotoa. Voit muuttaa sitä järjestelmäasetuksista.
+Kuten [[#Päiväys|päiväysmääreissä]], päivämäärät ja kellonajat noudattavat oletuksena järjestelmäsi muotoa. Voit muuttaa niitä kohdasta **[[Asetukset]] → Yleiset** asetuksilla **Päivämäärän muoto** ja **24 tunnin kello**.
 
 ### Tunnisteet
 

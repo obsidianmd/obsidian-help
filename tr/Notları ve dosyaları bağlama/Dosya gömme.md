@@ -56,6 +56,16 @@ Harici olarak barındırılan bir görseli Markdown bağlantısı kullanarak da 
 
 ![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
 
+### Koyu modda bir görseli ters çevirme
+
+Koyu modda bir görselin renklerini ters çevirmek için bağlantı hedefine `#invert` ekleyin. Bu, bir çizim veya diyagramdaki gibi saydam arka plan üzerindeki siyah mürekkebi okunabilir tutar.
+
+```md
+![[Drawing.png#invert]]
+```
+
+Genişliği de ayarlamak için `#invert` ifadesinden sonra ekleyin. Örneğin, `![[Drawing.png#invert|300]]`.
+
 ## Bir nota ses dosyası gömme
 
 Bir ses dosyası gömmek için:

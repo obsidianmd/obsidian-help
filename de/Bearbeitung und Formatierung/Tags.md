@@ -35,6 +35,8 @@ Erstelle verschachtelte Tags, indem du Schrägstriche (`/`) im Tag-Namen verwend
 - In der [[Tag-Übersicht]] werden verschachtelte Tags als zugehörig zu ihrem übergeordneten Tag angezeigt.
 - In [[Einführung in Bases|Basen]] werden verschachtelte Tags von der [[Funktionen#hasTag|`hasTag`]]-Funktion erkannt, sodass `file.hasTag("a")` sowohl `#a` als auch `#a/b` findet.
 
+Um einen Tag umzubenennen oder unter einen anderen zu verschieben, siehe [[Tag-Übersicht#Einen Tag umbenennen|Einen Tag umbenennen]] und [[Tag-Übersicht#Einen Tag verschachteln|Einen Tag verschachteln]].
+
 ## Tag-Format
 
 Du kannst die folgenden Zeichen in deinen Tags verwenden:
@@ -44,6 +46,7 @@ Du kannst die folgenden Zeichen in deinen Tags verwenden:
 - Unterstrich (`_`)
 - Bindestrich (`-`)
 - Schrägstrich (`/`) für [[#Verschachtelte Tags]]
+- Allgemein akzeptierte Unicode-Zeichen, einschließlich Emojis und anderer Symbole
 
 Tags müssen mindestens ein nicht-numerisches Zeichen enthalten. Zum Beispiel ist #1984 kein gültiger Tag, aber #y1984 schon.
 

@@ -274,6 +274,10 @@ translation=Obsidian herunterladen und installieren
 original=iOS and iPadOS
 translation=iOS und iPadOS
 
+[file.keyboard]
+original=Keyboard
+translation=Tastatur
+
 [file.language]
 original=Language settings
 translation=Spracheinstellungen

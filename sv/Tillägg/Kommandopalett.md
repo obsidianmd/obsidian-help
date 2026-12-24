@@ -13,6 +13,8 @@ För att köra ett kommando från kommandopaletten:
 > [!tip] Tips
 > Kommandopaletten stöder _fuzzy matching_, vilket gör att du kan söka efter kommandon även om du inte vet deras exakta namn. Till exempel kommer "scf" att hitta kommandot **S**ave **c**urrent **f**ile (Spara aktuell fil).
 
+Vissa kommandon matchar även andra ord för samma sak. Till exempel hittar "preferences" kommandot **Öppna inställningar**. Om Obsidian inte är på engelska kan du fortfarande hitta inbyggda kommandon med deras engelska namn.
+
 Från och med **version 1.8.3** visas nyligen använda kommandon överst i kommandopaletten. Dessa nyligen använda kommandon omfattas dock fortfarande av _fuzzy matching_-algoritmen. När du börjar filtrera prioriteras kortare kommandon framför nyligen använda.
 
 ## Fästa kommandon
@@ -23,6 +25,12 @@ Du kan fästa ofta använda kommandon överst i kommandopaletten för att snabbt
 > Om du snabbt vill köra ofta använda kommandon kan du också [[Snabbkommandon#Ange en tangentbordsgenväg|ange tangentbordsgenvägar]] för dem.
 
 ### Fäst ett kommando
+
+I kommandopaletten, högerklicka på ett kommando, eller tryck och håll på mobilen, och välj sedan **Fäst**. På iPhone med det [[Mobilapp#Systemets gränssnitt|systemets gränssnitt]] kan du även svepa åt vänster på kommandot.
+
+Samma meny har **Lossa** för fästa kommandon. Om du har ett fysiskt tangentbord finns även **Gå till kortkommandon**, där du kan ställa in en tangentbordsgenväg.
+
+För att fästa ett kommando från inställningarna:
 
 1. Öppna **[[Inställningar]]**.
 2. Klicka på **Kommandopalett** under **Tilläggsinställningar** i sidofältet.

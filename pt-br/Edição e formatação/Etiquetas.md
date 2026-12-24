@@ -38,6 +38,8 @@ Crie etiquetas aninhadas usando barras (`/`) no nome da etiqueta, por exemplo `#
 - No [[Visão de tags|Painel de etiquetas]], etiquetas aninhadas são exibidas como pertencentes à sua etiqueta pai.
 - No [[Introdução ao Bases|Bases]], etiquetas aninhadas são reconhecidas pela função [[Funções#hasTag|`hasTag`]], então `file.hasTag("a")` corresponderá tanto a `#a` quanto a `#a/b`.
 
+Para renomear uma etiqueta ou movê-la para dentro de outra, veja [[Visão de tags#Renomear uma etiqueta|Renomear uma etiqueta]] e [[Visão de tags#Aninhar uma etiqueta|Aninhar uma etiqueta]].
+
 ## Formato de etiqueta
 
 Você pode usar qualquer um dos seguintes caracteres em suas etiquetas:
@@ -47,6 +49,7 @@ Você pode usar qualquer um dos seguintes caracteres em suas etiquetas:
 - Sublinhado (`_`)
 - Hífen (`-`)
 - Barra (`/`) para [[#Etiquetas aninhadas]]
+- Caracteres Unicode comumente aceitos, incluindo emojis e outros símbolos
 
 Etiquetas devem conter pelo menos um caractere não numérico. Por exemplo, #1984 não é uma etiqueta válida, mas #y1984 é.
 

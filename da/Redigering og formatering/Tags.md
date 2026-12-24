@@ -33,7 +33,11 @@ Indlejrede tags definerer hierakier af nøgleord, som kan gøre det nemmere at f
 
 Opret indlejrede tags ved at tilføje en skråstreg (`/`) i navnet på tagget, fx. `#indbakke/ulæste` and `#indbakke/læst`.
 
-Både [[Søg|søge]]- og [[Tagsvisning|tagsvisnings]]panelet understøtter indlejdrede tags.
+- I [[Søg]] vil `tag:indbakke` matche `#indbakke` samt alle indlejrede tags som fx `#indbakke/ulæste`.  
+- I [[Tagsvisning|Tagsvisnings]]panelet vises indlejrede tags som tilhørende deres overordnede tag.  
+- I [[Introduktion til Baser|Baser]] genkendes indlejrede tags af funktionen [[Funktioner#hasTag|`hasTag`]], så `file.hasTag("a")` vil matche både `#a` og `#a/b`.  
+
+For at omdøbe et tag eller flytte det under et andet, se [[Tagspanel#Rename a tag|Omdøb et tag]] og [[Tagspanel#Nest a tag|Indlejr et tag]].
 
 ## Tag formatet
 
@@ -44,13 +48,14 @@ Du kan benytte følgende tegn i dine tags:
 - Understreg (`_`)
 - Bindestreg (`-`)
 - Skråstreg (`/`) for [[#Indlejrede tags]]
+- Almindeligt accepterede Unicode-tegn, herunder emojis og andre symboler
 
 Tags skal indeholde mindst et ikke-nummerisk tegn, fx. er #1984 ikke et legalt tag, men #y1984 er.
 
 Der tages ikke hensyn til store eller små bogstaver i tags. Fx. er #tag og #TAG identiske tags. 
 
 > [!note] 
-I [[Tagsvisning|Tagsvisnings]] panelet vil tags stå med samme brug af store og små bogstaver, som første gang det blev oprettet. 
+> I [[Tagsvisning|Tagsvisnings]] panelet vil tags stå med samme brug af store og små bogstaver, som første gang det blev oprettet. 
 > Fx. Hvis #Tag er defineret først og man derefter skriver #TAG, så vil #Tag blive vist.
 
 Tags kan ikke indeholde mellemrum. Du kan i stedet for anvende fx. en af følgende formater:

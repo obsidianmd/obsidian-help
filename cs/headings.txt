@@ -957,3 +957,35 @@ translation=Přizpůsobení widgetů
 [heading.widgets/Add a widget]
 original=Add a widget
 translation=Přidání widgetu
+
+[heading.keyboard/Editor toolbar]
+original=Editor toolbar
+translation=Panel nástrojů editoru
+
+[heading.keyboard/Contextual options]
+original=Contextual options
+translation=Kontextové možnosti
+
+[heading.keyboard/Customize the editor toolbar]
+original=Customize the editor toolbar
+translation=Přizpůsobení panelu nástrojů editoru
+
+[heading.keyboard/Customize the command list]
+original=Customize the command list
+translation=Přizpůsobení seznamu příkazů
+
+[heading.keyboard/Switch keyboards]
+original=Switch keyboards
+translation=Přepínání klávesnic
+
+[heading.keyboard/Formatting keyboard]
+original=Formatting keyboard
+translation=Klávesnice pro formátování
+
+[heading.keyboard/Select text]
+original=Select text
+translation=Výběr textu
+
+[heading.keyboard/Edit tables]
+original=Edit tables
+translation=Úprava tabulek

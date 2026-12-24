@@ -56,6 +56,16 @@ Também pode incorporar uma imagem alojada externamente utilizando uma ligação
 
 ![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
 
+### Inverter uma imagem no modo escuro
+
+Adicione `#invert` ao destino da ligação para inverter as cores de uma imagem no modo escuro. Isto mantém legível a tinta preta num fundo transparente, como num desenho ou diagrama.
+
+```md
+![[Drawing.png#invert]]
+```
+
+Para também definir a largura, adicione-a após `#invert`. Por exemplo, `![[Drawing.png#invert|300]]`.
+
 ## Incorporar um ficheiro de áudio numa nota
 
 Para incorporar um ficheiro de áudio:

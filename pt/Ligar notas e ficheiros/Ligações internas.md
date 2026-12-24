@@ -50,6 +50,8 @@ Para criar uma ligação enquanto está na vista de edição, utilize uma das se
 - Selecione texto no editor e depois escreva `[[`.
 - Abra a [[Paleta de comando]] e depois selecione Adicionar link interno.
 
+Para reutilizar uma ligação, clique com o botão direito sobre ela e selecione **Copiar link**. A ligação copiada utiliza o formato de ligação do seu cofre.
+
 Embora possa criar ligações para qualquer um dos [[Formatos de ficheiro aceites]], as ligações para formatos de ficheiro que não sejam Markdown precisam de incluir a extensão do ficheiro, como `[[Figura 1.png]]`.
 
 > [!tip] Prefixar uma ligação interna com um ponto de exclamação (!) permite-lhe incorporar o conteúdo ligado. Para mais detalhes, consulte [[Incorporar ficheiros]].

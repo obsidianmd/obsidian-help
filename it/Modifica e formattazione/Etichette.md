@@ -37,6 +37,8 @@ Crea etichette nidificate utilizzando le barre oblique (`/`) nel nome dell'etich
 - Nel [[Pannello delle etichette|Pannello delle etichette]], le etichette nidificate vengono mostrate come appartenenti alla loro etichetta genitore.
 - In [[Introduzione a Base|Base]], le etichette nidificate sono riconosciute dalla funzione [[Funzioni#hasTag|`hasTag`]], quindi `file.hasTag("a")` corrisponderà sia a `#a` che a `#a/b`.
 
+Per rinominare un'etichetta o spostarla sotto un'altra, consulta [[Pannello delle etichette#Rename a tag|Rinominare un'etichetta]] e [[Pannello delle etichette#Nest a tag|Nidificare un'etichetta]].
+
 ## Formato delle etichette
 
 Puoi utilizzare qualsiasi dei seguenti caratteri nelle tue etichette:

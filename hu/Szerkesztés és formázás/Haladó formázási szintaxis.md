@@ -21,7 +21,7 @@ Táblázatokat függőleges vonalak (`|`) segítségével hozhat létre az oszlo
 
 Bár a táblázat két oldalán lévő függőleges vonalak opcionálisak, az olvashatóság érdekében ajánlott használni őket.
 
-> [!tip] Az _Élő előnézetben_ jobb egérgombbal kattinthat egy táblázatra oszlopok és sorok hozzáadásához vagy törléséhez. A helyi menü segítségével rendezheti és áthelyezheti őket.
+> [!tip] Az _Élő előnézetben_ jobb egérgombbal kattinthat egy táblázatra oszlopok és sorok hozzáadásához vagy törléséhez. A helyi menü segítségével rendezheti és áthelyezheti őket. A teljes táblázat törléséhez helyezze a kurzort egy cellába, és futtassa a **Táblázat: Táblázat törlése** parancsot a [[Parancspaletta|Parancspalettáról]].
 
 Táblázatot beszúrhat a **Táblázat beszúrása** paranccsal a [[Parancspaletta|Parancspalettáról]], vagy jobb egérgombbal kattintva a _Beszúrás → Táblázat_ lehetőséget választva. Ez egy alap, szerkeszthető táblázatot hoz létre:
 

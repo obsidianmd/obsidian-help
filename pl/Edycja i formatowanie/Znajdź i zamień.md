@@ -8,15 +8,15 @@ Użyj funkcji znajdź i zamień, aby szukać w aktywnej notatce. Aby szukać w c
 
 ## Otwieranie okna znajdź i zamień
 
-- Aby znaleźć tekst w aktywnej notatce, otwórz [[Lista poleceń|Listę poleceń]] i wybierz **Szukaj w aktywnym pliku**.
-- Aby znaleźć i zamienić tekst w aktywnej notatce, wybierz **Szukaj i zamień w aktywnym pliku** z palety poleceń.
-- Możesz również wybrać **Więcej opcji** ![[lucide-more-horizontal.svg#icon]] w notatce, a następnie wybrać **Znajdź...** lub **Zamień...**. Zobacz [[Menu więcej opcji]].
+- Aby znaleźć tekst w aktywnej notatce, otwórz [[Lista poleceń|Listę poleceń]] i wybierz **Znajdź w widoku**.
+- Aby znaleźć i zamienić tekst w aktywnej notatce, wybierz **Znajdź i zastąp w notatce** z palety poleceń.
+- Możesz również wybrać **Więcej opcji** ![[lucide-more-horizontal.svg#icon]] w notatce, a następnie wybrać **Znajdź w notatce**. Aby zastąpić tekst z tego miejsca, wybierz **Znajdź i zastąp** na pasku wyszukiwania lub **Znajdź lub zastąp** na urządzeniu mobilnym. Zobacz [[Menu więcej opcji]].
 
 > [!tip]- Skróty klawiszowe
 > Oto domyślne skróty klawiszowe.
 >
-> - `Ctrl+F` (Windows i Linux) lub `Command+F` (macOS) dla **Szukaj w aktywnym pliku**.
-> - `Ctrl+H` (Windows i Linux) lub `Command+Option+F` (macOS) dla **Szukaj i zamień w aktywnym pliku**.
+> - `Ctrl+F` (Windows i Linux) lub `Command+F` (macOS) dla **Znajdź w widoku**.
+> - `Ctrl+H` (Windows i Linux) lub `Command+Option+F` (macOS) dla **Znajdź i zastąp w notatce**.
 >
 > Możesz je zmienić w [[Skróty klawiszowe]].
 
@@ -26,6 +26,8 @@ Użyj funkcji znajdź i zamień, aby szukać w aktywnej notatce. Aby szukać w c
 2. Wpisz tekst, którego chcesz szukać.
 3. Wybierz **Poprzednie** lub **Następne**, aby przechodzić między dopasowaniami.
 4. Wybierz **Znajdź wszystkie**, aby zaznaczyć każde dopasowanie w aktywnej notatce.
+
+Wyszukiwanie ignoruje znaki diakrytyczne, więc `cafe` znajdzie również `café`.
 
 ## Zastępowanie dopasowań
 

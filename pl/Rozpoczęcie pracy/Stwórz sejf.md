@@ -12,7 +12,8 @@ Aby stworzyć nowy pusty sejf:
 1. Po prawej stronie opcji **Stwórz nowy sejf** kliknij **Stwórz**.
 2. W polu **Nazwa sejfu** wprowadź nazwę swojego sejfu.
 3. Kliknij **Przeglądaj**, aby wybrać, gdzie ma zostać utworzony nowy sejf.
-4. Kliknij **Stwórz**.
+4. Aby ponownie wykorzystać ustawienia, wtyczki, motywy, snippety i skróty klawiszowe z innego sejfu, wybierz **Ustawienia z innego sejfu**, a następnie wskaż sejf. Ta opcja pojawia się, jeśli masz już sejf na tym komputerze.
+5. Kliknij **Utwórz sejf**.
 
 ## Otwórz istniejący folder
 

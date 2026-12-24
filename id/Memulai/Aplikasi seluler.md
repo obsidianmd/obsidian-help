@@ -8,7 +8,7 @@ description: 'Pelajari tentang fitur-fitur khusus perangkat seluler di Obsidian,
 ---
 Aplikasi seluler Obsidian tersedia untuk [[iOS dan iPadOS]] dan [[Android]]. Anda dapat mengunduhnya dari [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) dan [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
-Obsidian bekerja serupa di seluler seperti di desktop, tetapi memiliki beberapa fitur unik seperti widget, bilah alat, dan aksi cepat.
+Obsidian bekerja serupa di seluler seperti di desktop, tetapi memiliki beberapa fitur unik seperti widget, bilah navigasi, bilah alat editor, dan perintah tarik-turun.
 
 ## Widget, pintasan, dan Siri
 
@@ -19,75 +19,72 @@ Untuk fitur seluler dan khusus sistem operasi, lihat halaman berikut:
 - [[Widget]]
 - [[Tangkapan cepat]]
 - [[Lembar berbagi]]
+- [[Papan ketik]]
 
+## Antarmuka native
 
-## Bilah alat seluler
+Di ponsel, Obsidian dapat menggunakan antarmuka bawaan sistem Anda. Antarmuka native aktif secara bawaan dan memerlukan salah satu dari ini:
 
-Bilah alat seluler adalah bilah alat kustomisasi untuk menyunting catatan.
+- **iPhone** — iOS 26 atau lebih baru. Menggunakan tombol, menu, dialog, dan kolom pencarian iOS.
+- **Ponsel Android** — Android 12 atau lebih baru. Menggunakan bilah, menu, dan dialog Android dengan warna tema Anda.
 
-Saat menyunting catatan, Anda akan melihat deretan ikon di bagian bawah aplikasi. Susunan bawaan dari aksi-aksi tersebut menyediakan akses cepat ke fungsi yang sering digunakan. Anda juga dapat menyesuaikannya.
+Di iPhone, [[Tema|tema]] Anda tidak mengubah tombol dan menu native.
 
-> [!tip] Gulir bilah alat
-> Jika Anda memiliki banyak aksi di bilah alat, Anda dapat menggeser ke kiri dan kanan pada bilah alat untuk menampilkan lebih banyak aksi.
-
-### Kustomisasi bilah alat seluler
-
-Di bilah alat seluler, pilih **Atur bilah alat seluler** ![[lucide-wrench.svg#icon]] untuk membuka pengaturannya.
-
-Anda juga dapat membuka **[[Pengaturan]] → Antarmuka → Atur bilah alat seluler**.
-
-Di bawah **Kelola opsi bilah alat**, gunakan pegangan grip untuk mengurutkan ulang aksi dan tombol hapus untuk menghapusnya. Pilih aksi di bawah **Opsi bilah alat lainnya** untuk menambahkannya.
-
-### Tambahkan perintah ke bilah alat seluler
-
-Selain aksi penyuntingan, Anda dapat menambahkan perintah global seperti **Ubah tema**.
-
-1. Buka **[[Pengaturan]] → Antarmuka → Atur bilah alat seluler**.
-2. Di bawah **Kelola opsi bilah alat**, pilih **Tambahkan perintah...**.
-3. Cari perintah yang ingin Anda tambahkan.
-4. Pilih perintah untuk menambahkannya di akhir bilah alat.
-
-## Aksi Cepat
-
-Di aplikasi seluler, Anda dapat menentukan satu aksi yang dipanggil dengan menarik ke bawah dari bagian atas aplikasi, mirip dengan cara Anda menarik untuk memuat ulang di aplikasi media sosial.
-
-Aksi Cepat secara bawaan membuka [[Palet perintah]].
-
-### Kustomisasi Aksi Cepat
-
-1. Buka Pengaturan.
-2. Pilih **Antarmuka**.
-3. Di bawah **Konfigurasikan Aksi Cepat seluler**, ketuk **Konfigurasi**.
-4. Ketik nama perintah.
-5. Pilih perintah yang ingin Anda atur.
-6. Tutup halaman pengaturan.
-
-Sekarang, saat Anda menarik ke bawah dari atas, Aksi Cepat baru akan dipanggil.
+Untuk menggunakan antarmuka Obsidian sendiri di kedua sistem, buka **[[Pengaturan]] → Antarmuka** dan matikan **Antarmuka native**.
 
 ## Bilah navigasi
 
-Bilah navigasi di seluler membantu Anda menavigasi aplikasi. Bilah navigasi muncul saat Anda tidak sedang menyunting di aplikasi.
+Bilah navigasi berada di bagian bawah layar pada ponsel. Bilah ini muncul saat Anda tidak sedang menyunting.
 
-Dengan opsi bilah alat **Peralih keyboard**, Anda dapat menutup bilah alat seluler dan beralih ke bilah navigasi.
+Dengan antarmuka native, bilah navigasi memiliki tombol-tombol berikut secara bawaan:
 
-### Kembali atau maju
+- **Tab** menampilkan tab yang terbuka. Tekan dan tahan untuk membuka tab baru atau menutup tab.
+- ![[lucide-search.svg#icon]] **Peralih cepat** mencari atau membuat catatan. Lihat [[Peralih cepat]].
+- ![[lucide-chevron-left.svg#icon]] **Kembali** dan ![[lucide-chevron-right.svg#icon]] **Maju** berpindah melalui riwayat tab. Tombol ini hanya muncul saat ada tempat untuk dituju. Tekan dan tahan salah satunya untuk melihat riwayat.
+- ![[lucide-plus.svg#icon]] **Baru** membuat catatan, [[Pengenalan Basis|basis]], atau [[Kanvas|kanvas]], atau membuka [[Tangkapan cepat]].
 
-Di bilah navigasi, dua opsi pertama membantu Anda kembali ![[lucide-chevron-left.svg#icon]] atau maju ![[lucide-chevron-right.svg#icon]]. Jika salah satu opsi tidak tersedia, ikon akan berwarna abu-abu.
+### Beralih tab
 
-### Buat atau cari catatan
+Geser ke kiri atau kanan pada bilah navigasi untuk berpindah ke tab berikutnya atau sebelumnya. Ini berfungsi baik dengan antarmuka native aktif maupun nonaktif.
 
-Ikon plus dalam lingkaran di tengah memungkinkan Anda membuat catatan baru atau beralih ke catatan yang sudah ada. Ini setara dengan membuka [[Peralih cepat]].
+Untuk melihat semua tab Anda, pilih tombol tab. Untuk informasi lebih lanjut tentang tab, lihat [[Tab]].
 
-### Manajemen tab
+### Kustomisasi bilah navigasi
 
-Ikon kedua dari kanan menunjukkan berapa banyak tab yang sedang terbuka. Ikon tersebut terlihat seperti angka dalam kotak dan menunjukkan berapa banyak tab yang terbuka.
+Anda dapat memilih tombol mana yang muncul di bilah navigasi, dan menambahkan perintah apa pun. Pengaturan ini memerlukan antarmuka native, dan tidak tersedia di iPhone Duo.
 
-Saat Anda mengetuknya, Anda dapat beralih ke tab mana pun yang terbuka. Anda juga dapat membuka tab baru.
+1. Buka **[[Pengaturan]] → Antarmuka → Navigasi**.
+2. Seret tombol untuk memindahkannya, atau hapus yang tidak Anda gunakan.
+3. Pilih **Tambahkan perintah...** untuk menambahkan tombol untuk perintah.
 
-### Aksi bilah alat
+Tombol yang tidak muat akan masuk ke menu **Opsi lain** ![[lucide-more-horizontal.svg#icon]] di sebelah tombol **Baru**, yang selalu tetap di bilah.
 
-Aplikasi seluler tidak memiliki [[Bilah alat]]. Sebagai gantinya, aksi bilah alat akan tersedia saat Anda mengetuk **Buka menu** ![[lucide-menu.svg#icon]], opsi terakhir di bilah navigasi.
+Untuk mengembalikan tombol bawaan, pilih tombol tersebut di bawah **Bawaan**. Untuk membatalkan semua perubahan Anda, pilih **Pulihkan bawaan**.
+
+### Aksi ribbon
+
+Dengan antarmuka native aktif, ponsel tidak memiliki menu ribbon. Jalankan aksi tersebut dari [[Palet perintah]], atau tambahkan ke bilah navigasi.
+
+Dengan antarmuka native nonaktif, pilih **Buka menu** ![[lucide-menu.svg#icon]] di ujung bilah navigasi. Lihat [[Bilah alat#Seluler|Kustomisasi ribbon di seluler]].
 
 ### Bilah samping
 
 Untuk informasi detail tentang cara kerja bilah samping di seluler, lihat [[Bilah samping#Buka bilah samping tersembunyi#Seluler dan tablet kecil|Membuka bilah samping di seluler]].
+
+## iPhone Duo
+
+Obsidian berfungsi dengan iPhone Duo dalam keadaan terlipat maupun terbuka. Tombol navigasi berada di bilah vertikal, dalam urutan tetap. Saat terbuka, bilah sisi atau panel terpisah dapat ditempatkan di samping catatan Anda.
+
+## Bilah alat editor
+
+Bilah alat editor adalah deretan tombol di atas keyboard. Bilah ini juga membuka keyboard pemformatan dan Markdown Gamepad. Lihat [[Papan ketik]].
+
+## Perintah tarik-turun
+
+Tarik ke bawah dari bagian atas catatan untuk menjalankan perintah. Secara bawaan, ini membuka [[Palet perintah]].
+
+Untuk memilih perintah yang berbeda:
+
+1. Buka **[[Pengaturan]] → Antarmuka**.
+2. Di sebelah **Perintah tarik-turun**, pilih **Konfigurasi**.
+3. Cari perintah yang Anda inginkan, lalu pilih.

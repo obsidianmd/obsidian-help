@@ -8,15 +8,15 @@ Použite hľadanie a nahradenie na vyhľadávanie v aktívnej poznámke. Na vyh�
 
 ## Otvorenie hľadania a nahradenia
 
-- Na vyhľadanie textu v aktívnej poznámke otvorte [[Paleta príkazov|paletu príkazov]] a zvoľte **Hľadať v aktuálnom súbore**.
-- Na vyhľadanie a nahradenie textu v aktívnej poznámke zvoľte **Hľadať a nahradiť v aktuálnom súbore** z palety príkazov.
-- Môžete tiež zvoliť **Viac možností** ![[lucide-more-horizontal.svg#icon]] v poznámke a potom zvoliť **Vyhľadať...** alebo **Nahradiť...**. Pozrite [[Menu viac možností]].
+- Na vyhľadanie textu v aktívnej poznámke otvorte [[Paleta príkazov|paletu príkazov]] a zvoľte **Nájsť v aktuálnom zobrazení**.
+- Na vyhľadanie a nahradenie textu v aktívnej poznámke zvoľte **Nájsť a nahradiť v poznámke** z palety príkazov.
+- Môžete tiež zvoliť **Viac možností** ![[lucide-more-horizontal.svg#icon]] v poznámke a potom zvoliť **Nájsť v poznámke**. Na nahradenie textu odtiaľ zvoľte **Nájsť a nahradiť** v paneli hľadania, alebo **Nájsť alebo nahradiť** na mobile. Pozrite [[Menu viac možností]].
 
 > [!tip]- Klávesové skratky
 > Toto sú predvolené klávesové skratky.
 >
-> - `Ctrl+F` (Windows a Linux) alebo `Command+F` (macOS) pre **Hľadať v aktuálnom súbore**.
-> - `Ctrl+H` (Windows a Linux) alebo `Command+Option+F` (macOS) pre **Hľadať a nahradiť v aktuálnom súbore**.
+> - `Ctrl+F` (Windows a Linux) alebo `Command+F` (macOS) pre **Nájsť v aktuálnom zobrazení**.
+> - `Ctrl+H` (Windows a Linux) alebo `Command+Option+F` (macOS) pre **Nájsť a nahradiť v poznámke**.
 >
 > Tieto skratky môžete zmeniť v [[Klávesové skratky|Klávesových skratkách]].
 
@@ -26,6 +26,8 @@ Použite hľadanie a nahradenie na vyhľadávanie v aktívnej poznámke. Na vyh�
 2. Zadajte text, ktorý chcete vyhľadať.
 3. Zvoľte **Predchádzajúci** alebo **Nasledujúci** na presun medzi zhodami.
 4. Zvoľte **Hľadať všetky** na výber každej zhody v aktívnej poznámke.
+
+Hľadanie ignoruje diakritiku, takže `cafe` nájde aj `café`.
 
 ## Nahradenie zhôd
 

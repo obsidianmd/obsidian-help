@@ -1249,3 +1249,35 @@ translation=מיקומי לכידה
 [heading.quick-capture/Quick capture templates]
 original=Quick capture templates
 translation=תבניות לכידה מהירה
+
+[heading.keyboard/Editor toolbar]
+original=Editor toolbar
+translation=סרגל הכלים של העורך
+
+[heading.keyboard/Contextual options]
+original=Contextual options
+translation=אפשרויות לפי הקשר
+
+[heading.keyboard/Customize the editor toolbar]
+original=Customize the editor toolbar
+translation=התאמה אישית של סרגל הכלים של העורך
+
+[heading.keyboard/Customize the command list]
+original=Customize the command list
+translation=התאמה אישית של רשימת הפקודות
+
+[heading.keyboard/Switch keyboards]
+original=Switch keyboards
+translation=מעבר בין מקלדות
+
+[heading.keyboard/Formatting keyboard]
+original=Formatting keyboard
+translation=מקלדת העיצוב
+
+[heading.keyboard/Select text]
+original=Select text
+translation=בחירת טקסט
+
+[heading.keyboard/Edit tables]
+original=Edit tables
+translation=עריכת טבלאות

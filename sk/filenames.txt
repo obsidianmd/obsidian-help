@@ -274,6 +274,10 @@ translation=Stiahnutie a inštalácia Obsidian
 original=iOS and iPadOS
 translation=iOS a iPadOS
 
+[file.keyboard]
+original=Keyboard
+translation=Klávesnica
+
 [file.language]
 original=Language settings
 translation=Nastavenia jazyka

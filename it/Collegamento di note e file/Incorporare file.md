@@ -56,6 +56,16 @@ Puoi anche incorporare un'immagine ospitata esternamente utilizzando un collegam
 
 ![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
 
+### Invertire un'immagine in modalità scura
+
+Aggiungi `#invert` alla destinazione del collegamento per invertire i colori di un'immagine in modalità scura. Questo mantiene leggibile l'inchiostro nero su sfondo trasparente, ad esempio in un disegno o un diagramma.
+
+```md
+![[Drawing.png#invert]]
+```
+
+Per impostare anche la larghezza, aggiungila dopo `#invert`. Ad esempio, `![[Drawing.png#invert|300]]`.
+
 ## Incorporare un file audio in una nota
 
 Per incorporare un file audio:

@@ -204,17 +204,9 @@ date: 2020-08-21
 ---
 ```
 
-Výber dátumu sa riadi predvoleným formátom dátumu a času vášho operačného systému. Môžete ho zmeniť v systémových nastaveniach:
+Na desktope zadajte dátum alebo ho vyberte z kalendára. Na mobile Obsidian otvorí výber dátumu vášho zariadenia.
 
-> [!info]- Windows
-> **[[Nastavenia]] → Čas a jazyk → Jazyk a región → Regionálny formát → Zmeniť formáty**
-> 
-> ![[Windows-OS-DateTime.png#interface]]
-
-> [!info]- Mac OS
-> **Systémové nastavenia → Jazyk a región → Formát dátumu**
-> 
-> ![[Mac-OS-DateTime.png|450]]
+Dátumy sa predvolene zobrazujú vo formáte vášho systému. Ak ho chcete zmeniť, otvorte **[[Nastavenia]] → Všeobecné** a zvoľte **Formát dátumu**. Toto mení iba spôsob zobrazenia dátumov, nie spôsob ich uloženia. Pozrite si [[Nastavenia#Formáty]].
 
 S povoleným pluginom [[Každodenné poznámky]] bude vlastnosť dátumu navyše fungovať ako interný odkaz na zodpovedajúcu dennú poznámku pre daný dátum.
 
@@ -230,7 +222,7 @@ time: 2020-08-21T10:30:00
 ---
 ```
 
-Rovnako ako [[#Dátum|vlastnosti typu dátum]], výber dátumu a času sa riadi predvoleným formátom vášho operačného systému. Môžete ho zmeniť v systémových nastaveniach.
+Rovnako ako [[#Dátum|vlastnosti typu dátum]], dátumy a časy sa predvolene riadia formátom vášho systému. Zmeňte ich pomocou **Formát dátumu** a **24-hodinový formát času** v **[[Nastavenia]] → Všeobecné**.
 
 ### Značky
 

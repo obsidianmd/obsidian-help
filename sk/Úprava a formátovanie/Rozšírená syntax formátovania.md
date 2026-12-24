@@ -21,7 +21,7 @@ Tabuľky môžete vytvárať pomocou zvislých čiar (`|`) na oddelenie stĺpcov
 
 Hoci zvislé čiary na oboch stranách tabuľky sú voliteľné, ich zahrnutie sa odporúča pre lepšiu čitateľnosť.
 
-> [!tip] V _živom náhľade_ môžete kliknúť pravým tlačidlom myši na tabuľku a pridať alebo odstrániť stĺpce a riadky. Pomocou kontextového menu ich môžete tiež zoradiť a presúvať.
+> [!tip] V _živom náhľade_ môžete kliknúť pravým tlačidlom myši na tabuľku a pridať alebo odstrániť stĺpce a riadky. Pomocou kontextového menu ich môžete tiež zoradiť a presúvať. Na odstránenie celej tabuľky umiestnite kurzor do bunky a spustite príkaz **Tabuľka: Odstrániť tabuľku** z [[Paleta príkazov|Palety príkazov]].
 
 Tabuľku môžete vložiť pomocou príkazu **Vložiť tabuľku** z [[Paleta príkazov|Palety príkazov]] alebo kliknutím pravým tlačidlom myši a výberom _Vložiť → Tabuľka_. Tým získate základnú upraviteľnú tabuľku:
 

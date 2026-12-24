@@ -9,7 +9,7 @@ localized: '2026-03-18'
 ---
 Les applications mobiles Obsidian sont disponibles pour [[iOS et iPadOS]] et [[Android]]. Vous pouvez les télécharger depuis l'[Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) et [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
-Obsidian fonctionne de manière similaire sur mobile et sur ordinateur, mais dispose de quelques fonctionnalités uniques comme les widgets, la barre d'outils et l'action rapide.
+Obsidian fonctionne de manière similaire sur mobile et sur ordinateur, mais dispose de quelques fonctionnalités uniques comme les widgets, une barre de navigation, une barre d'outils de l'éditeur et une commande par glissement vers le bas.
 
 ## Widgets, raccourcis et Siri
 
@@ -20,75 +20,72 @@ Pour les fonctionnalités spécifiques au mobile et au système d'exploitation, 
 - [[Widgets]]
 - [[Capture rapide]]
 - [[Feuille de partage]]
+- [[Clavier]]
 
+## Interface native
 
-## Barre d'outils mobile
+Sur les téléphones, Obsidian peut utiliser l'interface native de votre système. L'interface native est activée par défaut et nécessite l'un des éléments suivants :
 
-La barre d'outils mobile est une barre d'outils personnalisable pour l'édition de notes.
+- **iPhone** — iOS 26 ou ultérieur. Utilise les boutons, menus, boîtes de dialogue et champs de recherche d'iOS.
+- **Téléphones Android** — Android 12 ou ultérieur. Utilise les barres, menus et boîtes de dialogue d'Android aux couleurs de votre thème.
 
-Lorsque vous éditez une note, vous remarquerez une rangée d'icônes en bas de l'application. La disposition par défaut des actions offre un accès rapide aux fonctionnalités couramment utilisées. Vous pouvez également les personnaliser.
+Sur iPhone, votre [[Thèmes|thème]] ne modifie pas les boutons et menus natifs.
 
-> [!tip] Faire défiler la barre d'outils
-> Si vous avez beaucoup d'actions sur la barre d'outils, vous pouvez balayer vers la gauche et la droite sur la barre d'outils pour révéler plus d'actions.
-
-### Personnaliser la barre d'outils mobile
-
-Dans la barre d'outils mobile, sélectionnez **Configurer la barre d'outils mobile** ![[lucide-wrench.svg#icon]] pour ouvrir ses paramètres.
-
-Vous pouvez également ouvrir **[[Paramètres]] → Interface → Configurer la barre d'outils mobile**.
-
-Sous **Gérer les options de la barre d'outils**, utilisez les poignées pour réorganiser les actions et les boutons de suppression pour les retirer. Sélectionnez une action sous **Plus d'options de barre d'outils** pour l'ajouter.
-
-### Ajouter une commande à la barre d'outils mobile
-
-En plus des actions d'édition, vous pouvez ajouter des commandes globales comme **Changer de thème**.
-
-1. Ouvrez **[[Paramètres]] → Interface → Configurer la barre d'outils mobile**.
-2. Sous **Gérer les options de la barre d'outils**, sélectionnez **Ajouter une commande…**.
-3. Recherchez la commande que vous souhaitez ajouter.
-4. Sélectionnez la commande pour l'ajouter à la fin de la barre d'outils.
-
-## Action rapide
-
-Sur l'application mobile, vous pouvez définir une action qui est invoquée en tirant vers le bas depuis le haut de l'application, de manière similaire au geste de rafraîchissement sur les applications de réseaux sociaux.
-
-L'action rapide ouvre par défaut la [[Palette de commandes]].
-
-### Personnaliser l'action rapide
-
-1. Ouvrez les Paramètres.
-2. Choisissez **Interface**.
-3. Sous **Configurer l'action rapide mobile**, appuyez sur **Configurer**.
-4. Saisissez le nom de la commande.
-5. Sélectionnez la commande que vous souhaitez définir.
-6. Fermez la page des paramètres.
-
-Désormais, lorsque vous tirerez vers le bas depuis le haut, la nouvelle action rapide sera invoquée.
+Pour utiliser l'interface propre à Obsidian sur l'un ou l'autre système, ouvrez **[[Paramètres]] → Interface** et désactivez **Interface native**.
 
 ## Barre de navigation
 
-La barre de navigation sur mobile vous aide à naviguer dans l'application. La barre de navigation s'affiche lorsque vous n'êtes pas en mode édition.
+La barre de navigation se trouve en bas de l'écran sur les téléphones. Elle s'affiche lorsque vous n'êtes pas en mode édition.
 
-Avec l'option **Basculer le clavier** de la barre d'outils, vous pouvez fermer la barre d'outils mobile et passer à la barre de navigation à la place.
+Avec l'interface native, la barre de navigation comprend ces boutons par défaut :
 
-### Revenir en arrière ou avancer
+- **Onglets** affiche vos onglets ouverts. Maintenez appuyé pour ouvrir un nouvel onglet ou fermer des onglets.
+- ![[lucide-search.svg#icon]] **Sélecteur rapide** trouve ou crée une note. Voir [[Sélecteur rapide]].
+- ![[lucide-chevron-left.svg#icon]] **Précédent** et ![[lucide-chevron-right.svg#icon]] **Suivant** permettent de naviguer dans l'historique de l'onglet. Ils n'apparaissent que lorsqu'il y a un endroit où aller. Maintenez appuyé l'un ou l'autre pour voir l'historique.
+- ![[lucide-plus.svg#icon]] **Nouveau** crée une note, une [[Introduction aux Bases|base]] ou un [[Canvas|canvas]], ou ouvre la [[Capture rapide]].
 
-Dans la barre de navigation, les deux premières options vous permettent de revenir en arrière ![[lucide-chevron-left.svg#icon]] ou d'avancer ![[lucide-chevron-right.svg#icon]]. Si l'une des options n'est pas disponible, l'icône est grisée.
+### Changer d'onglet
 
-### Créer ou trouver une note
+Balayez vers la gauche ou la droite sur la barre de navigation pour passer à l'onglet suivant ou précédent. Cela fonctionne que l'interface native soit activée ou non.
 
-L'icône centrale en forme de plus dans un cercle vous permet de créer une nouvelle note ou de basculer vers une note existante. Cela équivaut à ouvrir le [[Sélecteur rapide]].
+Pour voir tous vos onglets, sélectionnez le bouton des onglets. Pour plus d'informations sur les onglets, voir [[Onglets]].
 
-### Gestion des onglets
+### Personnaliser la barre de navigation
 
-La deuxième icône en partant de la droite vous indique combien d'onglets sont actuellement ouverts. L'icône ressemble à un nombre dans un cadre et indique combien d'onglets sont ouverts.
+Vous pouvez choisir quels boutons apparaissent dans la barre de navigation et ajouter n'importe quelle commande. Ce paramètre nécessite l'interface native et n'est pas disponible sur iPhone Duo.
 
-Lorsque vous appuyez dessus, vous pouvez basculer vers n'importe quel onglet ouvert. Vous pouvez également ouvrir un nouvel onglet.
+1. Ouvrez **[[Paramètres]] → Interface → Navigation**.
+2. Faites glisser un bouton pour le déplacer, ou supprimez ceux que vous n'utilisez pas.
+3. Sélectionnez **Ajouter une commande…** pour ajouter un bouton pour une commande.
+
+Les boutons qui ne tiennent pas vont dans un menu **Plus d'options** ![[lucide-more-horizontal.svg#icon]] à côté du bouton **Nouveau**, qui reste toujours sur la barre.
+
+Pour rétablir un bouton par défaut, sélectionnez-le sous **Paramètres par défaut**. Pour annuler toutes vos modifications, sélectionnez **Restaurer par défaut**.
 
 ### Actions du ruban
 
-L'application mobile n'a pas de [[Ruban]]. À la place, les actions du ruban sont disponibles lorsque vous appuyez sur **Ouvrir le menu** ![[lucide-menu.svg#icon]], la dernière option de la barre de navigation.
+Avec l'interface native activée, les téléphones n'ont pas de menu du ruban. Exécutez ces actions depuis la [[Palette de commandes]], ou ajoutez-les à la barre de navigation.
+
+Avec l'interface native désactivée, sélectionnez **Ouvrir le menu** ![[lucide-menu.svg#icon]] à la fin de la barre de navigation. Voir [[Ruban#Mobile|Personnaliser le ruban sur mobile]].
 
 ### Barres latérales
 
 Pour des informations détaillées sur le fonctionnement des barres latérales sur mobile, consultez [[Barre latérale#Ouvrir les barres latérales masquées#Mobile et petites tablettes|Ouvrir les barres latérales sur mobile]].
+
+## iPhone Duo
+
+Obsidian fonctionne avec l'iPhone Duo plié et déplié. Les boutons de navigation se trouvent dans la barre verticale, dans un ordre fixe. Lorsqu'il est déplié, une barre latérale ou des volets fractionnés peuvent se placer à côté de votre note.
+
+## Barre d'outils de l'éditeur
+
+La barre d'outils de l'éditeur est la rangée de boutons au-dessus du clavier. Elle ouvre également le clavier de mise en forme et le Markdown Gamepad. Voir [[Clavier]].
+
+## Commande par glissement vers le bas
+
+Tirez vers le bas depuis le haut d'une note pour exécuter une commande. Par défaut, cela ouvre la [[Palette de commandes]].
+
+Pour choisir une commande différente :
+
+1. Ouvrez **[[Paramètres]] → Interface**.
+2. À côté de **Commande par glissement vers le bas**, sélectionnez **Configurer**.
+3. Recherchez la commande souhaitée, puis sélectionnez-la.

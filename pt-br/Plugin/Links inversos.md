@@ -2,7 +2,7 @@
 permalink: plugins/backlinks
 publish: true
 mobile: false
-description: Com o plugin Links inversos, você pode ver todos os links inversos da nota ativa.
+description: 'Com o plugin Links inversos, você pode ver todos os links inversos da nota ativa.'
 aliases:
   - Plugins/Backlinks
 ---
@@ -65,4 +65,6 @@ Para mostrar links inversos em uma nota:
 1. Abra a [[Paleta de comandos]].
 2. Selecione **Links inversos: Alternar links inversos no documento**.
 
-Ou ative **Links inversos no documento** nas configurações do plugin Links inversos para alternar automaticamente os links inversos ao abrir uma nova nota.
+No desktop, você também pode clicar com o botão direito na margem da nota e selecionar **Links inversos**.
+
+Para mostrar links inversos em todas as notas, ative **Mostrar links inversos na parte inferior das notas** nas configurações do plugin Links inversos.

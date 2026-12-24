@@ -50,6 +50,8 @@ Om een koppeling te maken in de bewerkingsweergave, gebruik je een van de volgen
 - Selecteer tekst in de editor en typ vervolgens `[[`.
 - Open het [[Opdrachtenpaneel]] en selecteer vervolgens Voeg interne link toe.
 
+Om een koppeling te hergebruiken, klik je er met de rechtermuisknop op en selecteer je **Link kopiëren**. De gekopieerde koppeling gebruikt het koppelingsformaat van je kluis.
+
 Hoewel je naar elk van de [[Geaccepteerde bestandsformaten]] kunt koppelen, moeten koppelingen naar andere bestandsformaten dan Markdown een bestandsextensie bevatten, zoals `[[Figuur 1.png]]`.
 
 > [!tip] Door een interne koppeling vooraf te laten gaan door een uitroepteken (!) kun je de gekoppelde inhoud insluiten. Zie [[Bestanden insluiten]] voor meer informatie.

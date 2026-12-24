@@ -8,7 +8,7 @@ description: 'Lær om mobilspesifikke funksjoner i Obsidian, inkludert mobilverk
 ---
 Obsidian mobilapper er tilgjengelige for [[iOS og iPadOS]] og [[Android]]. Du kan laste dem ned fra [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) og [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
-Obsidian fungerer på lignende måte på mobil som på skrivebord, men har noen unike funksjoner som widgeter, verktøylinje og hurtighandling.
+Obsidian fungerer på lignende måte på mobil som på skrivebord, men har noen unike funksjoner som widgeter, en navigasjonslinje, en verktøylinje for redigering og en nedtrekkskommando.
 
 ## Widgeter, snarveier og Siri
 
@@ -19,75 +19,72 @@ For mobil- og OS-spesifikke funksjoner, se følgende sider:
 - [[Widgeter]]
 - [[Hurtignotat]]
 - [[Del-ark]]
+- [[Tastatur]]
 
+## Systemets brukergrensesnitt
 
-## Mobil verktøylinje
+På telefoner kan Obsidian bruke systemets eget grensesnitt. Det native grensesnittet er på som standard og krever ett av følgende:
 
-Mobil verktøylinje er en tilpassbar verktøylinje for redigering av notater.
+- **iPhone** — iOS 26 eller nyere. Bruker knapper, menyer, dialogbokser og søkefelt fra iOS.
+- **Android-telefoner** — Android 12 eller nyere. Bruker linjer, menyer og dialogbokser fra Android med fargene fra temaet ditt.
 
-Når du redigerer et notat, vil du se en rad med ikoner nederst i appen. Standardoppsettet av handlinger gir rask tilgang til ofte brukte funksjoner. Du kan også tilpasse dem.
+På iPhone endrer ikke [[Temaer|temaet]] ditt de native knappene og menyene.
 
-> [!tip] Rull verktøylinjen
-> Hvis du har mange handlinger på verktøylinjen, kan du sveipe til venstre og høyre på verktøylinjen for å vise flere handlinger.
-
-### Tilpass mobil verktøylinje
-
-I den mobile verktøylinjen, velg **Konfigurer mobil verktøylinje** ![[lucide-wrench.svg#icon]] for å åpne innstillingene.
-
-Du kan også åpne **[[Innstillinger]] → Grensesnitt → Konfigurer mobil verktøylinje**.
-
-Under **Administrer alternativer for verktøylinje**, bruk drahåndtakene til å endre rekkefølgen på handlinger og fjernknappene til å fjerne dem. Velg en handling under **Flere alternativer for verktøylinjen** for å legge den til.
-
-### Legg til kommando i mobil verktøylinje
-
-I tillegg til redigeringshandlinger kan du legge til globale kommandoer som **Bytt tema**.
-
-1. Åpne **[[Innstillinger]] → Grensesnitt → Konfigurer mobil verktøylinje**.
-2. Under **Administrer alternativer for verktøylinje**, velg **Legg til en kommando…**.
-3. Søk etter kommandoen du ønsker å legge til.
-4. Velg kommandoen for å legge den til på slutten av verktøylinjen.
-
-## Hurtighandling
-
-I mobilappen kan du definere én handling som utføres ved å dra ned fra toppen av appen, på lignende måte som du ville dratt for å oppdatere i sosiale medier-apper.
-
-Hurtighandling er som standard satt til å åpne [[Kommandovelger|kommandopaletten]].
-
-### Tilpass Hurtighandling
-
-1. Åpne Innstillinger.
-2. Velg **Grensesnitt**.
-3. Under **Konfigurer mobil Hurtighandling**, trykk på **Konfigurer**.
-4. Skriv inn navnet på kommandoen.
-5. Velg kommandoen du ønsker å angi.
-6. Lukk innstillingssiden.
-
-Nå, når du drar ned fra toppen, vil den nye Hurtighandlingen bli utført.
+For å bruke Obsidians eget grensesnitt på begge systemer, åpne **[[Innstillinger]] → Grensesnitt** og slå av **Systemets brukergrensesnitt**.
 
 ## Navigasjonslinje
 
-Navigasjonslinjen på mobil hjelper deg med å navigere i appen. Navigasjonslinjen vises når du ikke redigerer i appen.
+Navigasjonslinjen er nederst på skjermen på telefoner. Den vises når du ikke redigerer.
 
-Med verktøylinjealternativet **Veksle tastatur** kan du lukke den mobile verktøylinjen og bytte til navigasjonslinjen i stedet.
+Med det native grensesnittet har navigasjonslinjen disse knappene som standard:
 
-### Gå tilbake eller frem
+- **Faner** viser de åpne fanene dine. Trykk og hold for å åpne en ny fane eller lukke faner.
+- ![[lucide-search.svg#icon]] **Hurtigåpner** finner eller oppretter et notat. Se [[Hurtigåpner]].
+- ![[lucide-chevron-left.svg#icon]] **Tilbake** og ![[lucide-chevron-right.svg#icon]] **Frem** beveger seg gjennom fanens historikk. De vises bare når det er et sted å gå. Trykk og hold på en av dem for å se historikken.
+- ![[lucide-plus.svg#icon]] **Ny** oppretter et notat, en [[Introduksjon til Bases|base]] eller et [[Canvas|canvas]], eller åpner [[Hurtignotat]].
 
-På navigasjonslinjen hjelper de to første alternativene deg med å gå tilbake ![[lucide-chevron-left.svg#icon]] eller frem ![[lucide-chevron-right.svg#icon]]. Hvis et av alternativene ikke er tilgjengelig, er ikonet nedtonet.
+### Bytt faner
 
-### Opprett eller finn notat
+Sveip til venstre eller høyre på navigasjonslinjen for å gå til neste eller forrige fane. Dette fungerer med det native grensesnittet på eller av.
 
-Det midterste pluss-i-sirkel-ikonet lar deg opprette et nytt notat eller bytte til et eksisterende notat. Dette tilsvarer å åpne [[Hurtigåpner|hurtigbytteren]].
+For å se alle fanene dine, velg faneknappen. For mer om faner, se [[Faner]].
 
-### Fanehåndtering
+### Tilpass navigasjonslinjen
 
-Det nest siste ikonet til høyre viser deg hvor mange faner som er åpne. Ikonet ser ut som et tall i en boks og indikerer hvor mange faner som er åpne.
+Du kan velge hvilke knapper som vises i navigasjonslinjen, og legge til hvilken som helst kommando. Denne innstillingen krever det native grensesnittet, og er ikke tilgjengelig på iPhone Duo.
 
-Når du trykker på det, kan du bytte til hvilken som helst åpen fane. Du kan også åpne en ny fane.
+1. Åpne **[[Innstillinger]] → Grensesnitt → Navigasjon**.
+2. Dra en knapp for å flytte den, eller fjern de du ikke bruker.
+3. Velg **Legg til en kommando…** for å legge til en knapp for en kommando.
+
+Knapper som ikke får plass havner i en **Flere valg** ![[lucide-more-horizontal.svg#icon]]-meny ved siden av **Ny**-knappen, som alltid forblir på linjen.
+
+For å hente tilbake en standardknapp, velg den under **Standardvalg**. For å angre alle endringene dine, velg **Tilbake til standard**.
 
 ### Verktøylinjehandlinger
 
-Mobilappen har ingen [[Verktøylinje|verktøylinje]]. I stedet vil verktøylinjehandlingene være tilgjengelige når du trykker på **Åpne meny** ![[lucide-menu.svg#icon]], det siste alternativet på navigasjonslinjen.
+Med det native grensesnittet på har telefoner ingen båndmeny. Kjør disse handlingene fra [[Kommandovelger|kommandovelgeren]], eller legg dem til i navigasjonslinjen.
+
+Med det native grensesnittet av, velg **Åpne meny** ![[lucide-menu.svg#icon]] på slutten av navigasjonslinjen. Se [[Bånd#Mobil|Tilpass båndet på mobil]].
 
 ### Sidefelt
 
 For detaljert informasjon om hvordan sidefelt fungerer på mobil, se [[Sidefelt#Åpne skjulte sidefelt#Mobil og mindre nettbrett|Åpne sidefelt på mobil]].
+
+## iPhone Duo
+
+Obsidian fungerer med iPhone Duo brettet og utbrettet. Navigasjonsknappene er i den vertikale linjen, i en fast rekkefølge. Når den er utbrettet, kan et sidepanel eller delte paneler stå ved siden av notatet ditt.
+
+## Verktøylinje for redigering
+
+Verktøylinjen for redigering er raden med knapper over tastaturet. Den åpner også formateringstastaturet og Markdown Gamepad. Se [[Tastatur]].
+
+## Nedtrekkskommando
+
+Dra ned fra toppen av et notat for å kjøre en kommando. Som standard åpner dette [[Kommandovelger|kommandovelgeren]].
+
+For å velge en annen kommando:
+
+1. Åpne **[[Innstillinger]] → Grensesnitt**.
+2. Ved siden av **Nedtrekkskommando**, velg **Konfigurer**.
+3. Søk etter kommandoen du ønsker, og velg den.

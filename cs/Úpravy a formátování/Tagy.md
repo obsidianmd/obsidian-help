@@ -35,6 +35,8 @@ Vnořené štítky vytvoříte použitím lomítek (`/`) v názvu štítku, nap�
 - V [[Panel tagů|Panelu tagů]] jsou vnořené štítky zobrazeny jako podřízené svému nadřazenému štítku.
 - V [[Úvod do Základen|Základnách]] jsou vnořené štítky rozpoznávány funkcí [[Funkce#hasTag|`hasTag`]], takže `file.hasTag("a")` bude odpovídat jak `#a`, tak `#a/b`.
 
+Pro přejmenování štítku nebo jeho přesunutí pod jiný štítek viz [[Panel tagů#Přejmenování štítku|Přejmenování štítku]] a [[Panel tagů#Vnoření štítku|Vnoření štítku]].
+
 ## Formát štítků
 
 Ve svých štítcích můžete používat následující znaky:

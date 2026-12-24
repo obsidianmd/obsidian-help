@@ -4301,3 +4301,39 @@ translation=위젯 사용자 지정
 [heading.widgets/Add a widget]
 original=Add a widget
 translation=위젯 추가
+
+[heading.keyboard/Editor toolbar]
+original=Editor toolbar
+translation=편집기 툴바
+
+[heading.keyboard/Contextual options]
+original=Contextual options
+translation=상황별 옵션
+
+[heading.keyboard/Customize the editor toolbar]
+original=Customize the editor toolbar
+translation=편집기 툴바 커스터마이즈
+
+[heading.keyboard/Customize the command list]
+original=Customize the command list
+translation=명령 목록 커스터마이즈
+
+[heading.keyboard/Switch keyboards]
+original=Switch keyboards
+translation=키보드 전환
+
+[heading.keyboard/Formatting keyboard]
+original=Formatting keyboard
+translation=서식 키보드
+
+[heading.keyboard/Markdown Gamepad]
+original=Markdown Gamepad
+translation=Markdown 게임패드
+
+[heading.keyboard/Select text]
+original=Select text
+translation=텍스트 선택
+
+[heading.keyboard/Edit tables]
+original=Edit tables
+translation=표 편집

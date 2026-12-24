@@ -56,6 +56,16 @@ També podeu incrustar una imatge allotjada externament utilitzant un enllaç de
 
 ![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
 
+### Invertir una imatge en mode fosc
+
+Afegiu `#invert` a la destinació de l'enllaç per invertir els colors d'una imatge en mode fosc. Això manté la tinta negra sobre un fons transparent llegible, com ara en un dibuix o diagrama.
+
+```md
+![[Drawing.png#invert]]
+```
+
+Per establir també l'amplada, afegiu-la després de `#invert`. Per exemple, `![[Drawing.png#invert|300]]`.
+
 ## Incrustar un fitxer d'àudio en una nota
 
 Per incrustar un fitxer d'àudio:

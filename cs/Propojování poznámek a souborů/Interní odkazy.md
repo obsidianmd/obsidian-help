@@ -50,6 +50,8 @@ Pro vytvoření odkazu v režimu úprav použijte jeden z následujících způs
 - Vyberte text v editoru a poté zadejte `[[`.
 - Otevřete [[Paleta příkazů|paletu příkazů]] a vyberte Přidat interní odkaz.
 
+Pro opětovné použití odkazu na něj klikněte pravým tlačítkem a vyberte **Kopírovat odkaz**. Zkopírovaný odkaz použije formát odkazů vašeho trezoru.
+
 I když můžete odkazovat na jakýkoli z [[Podporované formáty souborů|podporovaných formátů souborů]], odkazy na jiné formáty než Markdown musí obsahovat příponu souboru, například `[[Figure 1.png]]`.
 
 > [!tip] Přidáním vykřičníku (!) před interní odkaz můžete vložit odkazovaný obsah. Více informací najdete v [[Vkládání souborů]].

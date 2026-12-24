@@ -66,4 +66,6 @@ Untuk menampilkan tautan balik dalam catatan:
 1. Buka [[Palet perintah]].
 2. Pilih **Backlinks: Aktifkan backlink di dokumen**.
 
-Atau, aktifkan **Tautan balik dalam dokumen** di Pengaturan plugin Backlink untuk secara otomatis mengaktifkan tautan balik saat Anda membuka catatan baru.
+Di desktop, Anda juga dapat mengklik kanan margin catatan dan memilih **Backlink**.
+
+Untuk menampilkan tautan balik di setiap catatan, aktifkan **Tampilkan backlink di bagian bawah catatan** di Pengaturan plugin Backlink.

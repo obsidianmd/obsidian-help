@@ -16,6 +16,26 @@ Prílohy môžete do trezoru pridať viacerými spôsobmi. Pridať je možné ib
  > [!todo]- Stiahnutie príloh do priečinka trezoru
  > Prílohu si môžete stiahnuť priamo do trezoru, napríklad ak [[Import poznámok#Ďalšie formáty|importujete z prehliadača]], alebo z iných aplikácií, ktoré ukladajú súbory priamo do súborového systému.
 
+## Pridanie prílohy na mobile
+
+Počas úpravy poznámky vyberte **Vložiť prílohu** ![[lucide-paperclip.svg#icon]] v [[Klávesnica#Editor toolbar|paneli nástrojov editora]] a potom zvoľte, čo chcete pridať:
+
+- **Súbory** — Vyberte súbory zo svojho zariadenia.
+- **Kresba** — Kreslite perom, fixkou a gumou. Na Androide vyžaduje verziu 7 alebo novšiu.
+- **Skenovať** — Naskenujte papierové dokumenty fotoaparátom. Na Androide vyžaduje služby Google Play.
+- **Fotoaparát** — Odfotografujte.
+- **Fotografie** — Vyberte jednu alebo viac fotografií z knižnice.
+
+Obsidian uloží súbor do predvoleného umiestnenia príloh a vloží ho do poznámky.
+
+### Kresba
+
+Kresby sa ukladajú ako obrázky. Obsidian pridá `#invert` k vloženiu, aby čierny atrament zostal čitateľný v tmavom režime. Pozrite si [[Vkladanie súborov#Invertovanie obrázka v tmavom režime|Invertovanie obrázka v tmavom režime]].
+
+### Skenovanie dokumentu
+
+Po naskenovaní strán zvoľte **Uložiť ako PDF**, aby ste ich uchovali v jednom súbore, alebo **Uložiť ako obrázky**, aby ste uložili každú stranu samostatne.
+
 ## Zmena predvoleného umiestnenia príloh
 
 V predvolenom nastavení sa prílohy pridávajú do koreňového adresára trezoru.

@@ -8,7 +8,7 @@ description: 'Lär dig om mobilspecifika funktioner i Obsidian, inklusive mobilv
 ---
 Obsidians mobilappar finns tillgängliga för [[iOS och iPadOS]] och [[Android]]. Du kan ladda ner dem från [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) och [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
-Obsidian fungerar på liknande sätt på mobil som på dator, men har några unika funktioner som widgetar, verktygsfält och snabbåtgärd.
+Obsidian fungerar på liknande sätt på mobil som på dator, men har några unika funktioner som widgetar, ett navigeringsfält, ett redigeringsverktygsfält och ett nerdragningskommando.
 
 ## Widgetar, genvägar och Siri
 
@@ -19,75 +19,72 @@ För mobil- och OS-specifika funktioner, se följande sidor:
 - [[Widgetar]]
 - [[Snabbfångst]]
 - [[Delningsblad]]
+- [[Tangentbord]]
 
+## Systemets gränssnitt
 
-## Mobilt verktygsfält
+På telefoner kan Obsidian använda ditt systems eget gränssnitt. Systemets gränssnitt är aktiverat som standard och kräver något av följande:
 
-Det mobila verktygsfältet är ett anpassningsbart verktygsfält för redigering av anteckningar.
+- **iPhone** — iOS 26 eller senare. Använder knappar, menyer, dialogrutor och sökfält från iOS.
+- **Android-telefoner** — Android 12 eller senare. Använder Androids fält, menyer och dialogrutor med färgerna från ditt tema.
 
-När du redigerar en anteckning ser du en rad ikoner längst ner i appen. Standarduppsättningen av åtgärder ger snabb åtkomst till vanligt använda funktioner. Du kan även anpassa dem.
+På iPhone ändrar ditt [[Teman|tema]] inte de inbyggda knapparna och menyerna.
 
-> [!tip] Rulla i verktygsfältet
-> Om du har många åtgärder i verktygsfältet kan du svepa åt vänster och höger i verktygsfältet för att visa fler åtgärder.
-
-### Anpassa mobilt verktygsfält
-
-I det mobila verktygsfältet, välj **Konfigurera mobilt verktygsfält** ![[lucide-wrench.svg#icon]] för att öppna dess inställningar.
-
-Du kan också öppna **[[Inställningar]] → Gränssnitt → Konfigurera mobilt verktygsfält**.
-
-Under **Hantera verktygsfältsalternativ**, använd grepphandtagen för att ordna om åtgärder och borttagningsknapparna för att ta bort dem. Välj en åtgärd under **Fler verktygsfältsalternativ** för att lägga till den.
-
-### Lägg till kommando i mobilt verktygsfält
-
-Utöver redigeringsåtgärder kan du lägga till globala kommandon som **Byt tema**.
-
-1. Öppna **[[Inställningar]] → Gränssnitt → Konfigurera mobilt verktygsfält**.
-2. Under **Hantera verktygsfältsalternativ**, välj **Lägg till ett kommando...**.
-3. Sök efter kommandot du vill lägga till.
-4. Välj kommandot för att lägga till det i slutet av verktygsfältet.
-
-## Snabbåtgärd
-
-I mobilappen kan du definiera en åtgärd som aktiveras genom att dra ner från toppen av appen, liknande hur du drar för att uppdatera i appar för sociala medier.
-
-Snabbåtgärd är som standard inställd på att öppna [[Kommandopalett]].
-
-### Anpassa snabbåtgärd
-
-1. Öppna Inställningar.
-2. Välj **Gränssnitt**.
-3. Under **Konfigurera mobil Snabbåtgärd**, tryck på **Konfigurera**.
-4. Skriv namnet på kommandot.
-5. Välj kommandot du vill ställa in.
-6. Stäng inställningssidan.
-
-Nu, när du drar ner från toppen, kommer den nya snabbåtgärden att aktiveras.
+För att använda Obsidians eget gränssnitt på något av systemen, öppna **[[Inställningar]] → Gränssnitt** och stäng av **Systemets gränssnitt**.
 
 ## Navigeringsfält
 
-Navigeringsfältet på mobil hjälper dig att navigera i appen. Navigeringsfältet visas när du inte redigerar i appen.
+Navigeringsfältet finns längst ner på skärmen på telefoner. Det visas när du inte redigerar.
 
-Med verktygsfältsalternativet **Växla tangentbord** kan du stänga det mobila verktygsfältet och byta till navigeringsfältet istället.
+Med systemets gränssnitt har navigeringsfältet dessa knappar som standard:
 
-### Gå tillbaka eller framåt
+- **Flikar** visar dina öppna flikar. Tryck och håll för att öppna en ny flik eller stänga flikar.
+- ![[lucide-search.svg#icon]] **Snabbväxlare** hittar eller skapar en anteckning. Se [[Snabbväxlare]].
+- ![[lucide-chevron-left.svg#icon]] **Tillbaka** och ![[lucide-chevron-right.svg#icon]] **Framåt** rör sig genom flikens historik. De visas bara när det finns någonstans att gå. Tryck och håll på någon av dem för att se historiken.
+- ![[lucide-plus.svg#icon]] **Ny** skapar en anteckning, [[Introduktion till Bases|base]] eller [[Canvas|canvas]], eller öppnar [[Snabbfångst]].
 
-I navigeringsfältet hjälper de två första alternativen dig att gå tillbaka ![[lucide-chevron-left.svg#icon]] eller framåt ![[lucide-chevron-right.svg#icon]]. Om ett av alternativen inte är tillgängligt är ikonen nedtonad.
+### Byta flikar
 
-### Skapa eller hitta anteckning
+Svep åt vänster eller höger på navigeringsfältet för att gå till nästa eller föregående flik. Detta fungerar oavsett om systemets gränssnitt är aktiverat eller inte.
 
-Den mellersta plus-i-cirkel-ikonen låter dig skapa en ny anteckning eller byta till en befintlig anteckning. Detta motsvarar att öppna [[Snabbväxlare]].
+För att se alla dina flikar, välj flikknappen. För mer om flikar, se [[Flikar]].
 
-### Flikhantering
+### Anpassa navigeringsfältet
 
-Den näst sista ikonen till höger visar hur många flikar som för närvarande är öppna. Ikonen ser ut som ett nummer i en ruta och anger hur många flikar som är öppna.
+Du kan välja vilka knappar som visas i navigeringsfältet och lägga till valfritt kommando. Denna inställning kräver systemets gränssnitt och är inte tillgänglig på iPhone Duo.
 
-När du trycker på den kan du byta till valfri öppen flik. Du kan också öppna en ny flik.
+1. Öppna **[[Inställningar]] → Gränssnitt → Navigering**.
+2. Dra en knapp för att flytta den, eller ta bort de du inte använder.
+3. Välj **Lägg till ett kommando...** för att lägga till en knapp för ett kommando.
+
+Knappar som inte får plats hamnar i en **Fler alternativ** ![[lucide-more-horizontal.svg#icon]]-meny bredvid **Ny**-knappen, som alltid finns kvar i fältet.
+
+För att återställa en standardknapp, välj den under **Standardinställningar**. För att ångra alla dina ändringar, välj **Återställ standard**.
 
 ### Ribbon-åtgärder
 
-Mobilappen har inget [[Ribbon]]. Istället är ribbon-åtgärderna tillgängliga när du trycker på **Öppna meny** ![[lucide-menu.svg#icon]], det sista alternativet i navigeringsfältet.
+Med systemets gränssnitt aktiverat har telefoner ingen ribbon-meny. Kör dessa åtgärder från [[Kommandopalett]], eller lägg till dem i navigeringsfältet.
+
+Med systemets gränssnitt avstängt, välj **Öppna meny** ![[lucide-menu.svg#icon]] i slutet av navigeringsfältet. Se [[Ribbon#Mobil|Anpassa ribbon på mobil]].
 
 ### Sidofält
 
 För detaljerad information om hur sidofält fungerar på mobil, se [[Sidofält#Öppna dolda sidofält#Mobil och mindre surfplattor|Öppna sidofält på mobil]].
+
+## iPhone Duo
+
+Obsidian fungerar med iPhone Duo hopfälld och uppfälld. Navigeringsknapparna finns i det vertikala fältet, i en fast ordning. När den är uppfälld kan ett sidofält eller delade paneler sitta bredvid din anteckning.
+
+## Redigeringsverktygsfält
+
+Redigeringsverktygsfältet är raden av knappar ovanför tangentbordet. Det öppnar även formateringstangentbordet och Markdown Gamepad. Se [[Tangentbord]].
+
+## Nerdragningskommando
+
+Dra ner från toppen av en anteckning för att köra ett kommando. Som standard öppnar detta [[Kommandopalett]].
+
+För att välja ett annat kommando:
+
+1. Öppna **[[Inställningar]] → Gränssnitt**.
+2. Bredvid **Nerdragningskommando**, välj **Konfigurera**.
+3. Sök efter kommandot du vill ha och välj det sedan.

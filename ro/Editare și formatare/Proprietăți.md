@@ -206,17 +206,9 @@ date: 2020-08-21
 ---
 ```
 
-Selectorul de dată urmează formatul implicit de dată și oră al sistemului dvs. de operare. Îl puteți schimba din preferințele sistemului dvs.: 
+Pe desktop, introduceți o dată sau alegeți una din calendar. Pe mobil, Obsidian deschide selectorul de dată al dispozitivului dvs.
 
-> [!info]- Windows
-> **[[Setări]] → Time & Language → Language & Region → Regional Format → Change Formats**
-> 
-> ![[Windows-OS-DateTime.png#interface]]
-
-> [!info]- Mac OS
-> **System Preferences → Language and Region → Date format**
-> 
-> ![[Mac-OS-DateTime.png|450]]
+Datele sunt afișate implicit în formatul sistemului dvs. Pentru a-l schimba, deschideți **[[Setări]] → General** și alegeți un **Format al datei**. Aceasta schimbă doar modul în care arată datele, nu modul în care sunt stocate. Consultați [[Setări#Formate]].
 
 Cu modulul [[Note zilnice|Note zilnice]] activat, proprietatea de dată va funcționa suplimentar ca o legătură internă către nota zilnică corespunzătoare acelei date.
 
@@ -232,7 +224,7 @@ time: 2020-08-21T10:30:00
 ---
 ```
 
-La fel ca [[#Date|proprietățile de tip dată]], selectorul de dată și oră urmează formatul implicit al sistemului dvs. de operare. Îl puteți schimba din preferințele sistemului dvs.
+La fel ca [[#Date|proprietățile de tip dată]], datele și orele urmează implicit formatul sistemului dvs. Schimbați-l cu **Format al datei** și **Format orar de 24 de ore** din **[[Setări]] → General**.
 
 ### Tags
 

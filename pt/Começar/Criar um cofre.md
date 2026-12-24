@@ -12,7 +12,8 @@ Para criar um novo cofre vazio:
 1. À direita de **Criar novo vault**, clique em **Criar**.
 2. Em **Nome do vault**, introduza o nome do seu cofre.
 3. Clique em **Selecionar** para escolher onde o seu novo cofre será criado.
-4. Clique em **Criar**.
+4. Para reutilizar as definições, plugins, temas, fragmentos e atalhos de teclado de outro cofre, selecione **Definições de outro cofre** e, em seguida, escolha o cofre. Esta opção aparece se já tiver um cofre neste computador.
+5. Clique em **Criar cofre**.
 
 ## Abrir uma pasta existente
 

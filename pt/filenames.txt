@@ -274,6 +274,10 @@ translation=Transferir e instalar o Obsidian
 original=iOS and iPadOS
 translation=iOS e iPadOS
 
+[file.keyboard]
+original=Keyboard
+translation=Teclado
+
 [file.language]
 original=Language settings
 translation=Definições de idioma

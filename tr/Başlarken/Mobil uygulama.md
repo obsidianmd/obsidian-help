@@ -8,7 +8,7 @@ description: 'Obsidian''daki mobil araç çubuğu, hızlı eylemler ve gezinme �
 ---
 Obsidian mobil uygulamaları [[iOS ve iPadOS]] ve [[Android]] için mevcuttur. [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) ve [Google Play](https://play.google.com/store/apps/details?id=md.obsidian) üzerinden indirebilirsiniz.
 
-Obsidian mobilde masaüstüne benzer şekilde çalışır, ancak widget'lar, araç çubuğu ve hızlı eylem gibi birkaç kendine özgü özelliğe sahiptir.
+Obsidian mobilde masaüstüne benzer şekilde çalışır, ancak widget'lar, navigasyon çubuğu, düzenleyici araç çubuğu ve aşağı çekme komutu gibi birkaç kendine özgü özelliğe sahiptir.
 
 ## Widget'lar, kısayollar ve Siri
 
@@ -19,75 +19,72 @@ Mobil ve işletim sistemine özel özellikler için aşağıdaki sayfalara bakı
 - [[Widget'lar]]
 - [[Hızlı yakala]]
 - [[Paylaş sayfası]]
+- [[Klavye]]
 
+## Yerel arayüz
 
-## Mobil araç çubuğu
+Telefonlarda Obsidian, sisteminizin kendi arayüzünü kullanabilir. Yerel arayüz varsayılan olarak açıktır ve şunlardan birini gerektirir:
 
-Mobil araç çubuğu, not düzenlemek için özelleştirilebilen bir araç çubuğudur.
+- **iPhone** — iOS 26 veya üstü. iOS düğmelerini, menülerini, iletişim kutularını ve arama alanlarını kullanır.
+- **Android telefonlar** — Android 12 veya üstü. Android çubuklarını, menülerini ve iletişim kutularını temanızın renkleriyle kullanır.
 
-Bir notu düzenlerken, uygulamanın alt kısmında bir simge sırası göreceksiniz. Varsayılan eylem düzeni, sık kullanılan işlevlere hızlı erişim sağlar. Bunları özelleştirebilirsiniz de.
+iPhone'da [[Temalar|temanız]] yerel düğmeleri ve menüleri değiştirmez.
 
-> [!tip] Araç çubuğunu kaydırın
-> Araç çubuğunda çok sayıda eylem varsa, daha fazla eylemi görmek için araç çubuğunda sola ve sağa kaydırabilirsiniz.
-
-### Mobil araç çubuğunu özelleştirme
-
-Mobil araç çubuğunda, ayarlarını açmak için **Mobil araç çubuğunu ayarla** ![[lucide-wrench.svg#icon]] seçeneğini seçin.
-
-Ayrıca **[[Ayarlar]] → Arayüz → Mobil araç çubuğunu ayarla** yolunu da kullanabilirsiniz.
-
-**Araç çubuğu seçeneklerini yönet** altında, eylemleri yeniden sıralamak için tutma kollarını ve kaldırmak için kaldırma düğmelerini kullanın. Eklemek için **Daha fazla araç çubuğu seçeneği** altından bir eylem seçin.
-
-### Mobil araç çubuğuna komut ekleme
-
-Düzenleme eylemlerine ek olarak, **Tema değiştir** gibi genel komutlar da ekleyebilirsiniz.
-
-1. **[[Ayarlar]] → Arayüz → Mobil araç çubuğunu ayarla** yolunu açın.
-2. **Araç çubuğu seçeneklerini yönet** altında **Komut ekle...** seçeneğini seçin.
-3. Eklemek istediğiniz komutu arayın.
-4. Araç çubuğunun sonuna eklemek için komutu seçin.
-
-## Hızlı Eylem
-
-Mobil uygulamada, uygulamanın üst kısmından aşağı çekerek çağrılan bir eylem tanımlayabilirsiniz; sosyal medya uygulamalarında yenilemek için aşağı çekmeye benzer.
-
-Hızlı Eylem varsayılan olarak [[Komut Paleti]]'ni açar.
-
-### Hızlı Eylemi özelleştirme
-
-1. Ayarları açın.
-2. **Arayüz** seçeneğini seçin.
-3. **Mobil Hızlı Eylemleri ayarla** altında **Yapılandırma** seçeneğine dokunun.
-4. Komutun adını yazın.
-5. Ayarlamak istediğiniz komutu seçin.
-6. Ayarlar sayfasını kapatın.
-
-Artık üst kısımdan aşağı çektiğinizde yeni Hızlı Eylem çağrılacaktır.
+Her iki sistemde de Obsidian'ın kendi arayüzünü kullanmak için **[[Ayarlar]] → Arayüz** yolunu açın ve **Yerel arayüz** seçeneğini kapatın.
 
 ## Navigasyon çubuğu
 
-Mobilde navigasyon çubuğu, uygulamada gezinmenize yardımcı olur. Navigasyon çubuğu, uygulamada düzenleme yapmadığınız zamanlarda görünür.
+Navigasyon çubuğu telefonlarda ekranın alt kısmındadır. Düzenleme yapmadığınız zamanlarda görünür.
 
-**Klavyeyi kapat** araç çubuğu seçeneğiyle, mobil araç çubuğunu kapatıp bunun yerine navigasyon çubuğuna geçebilirsiniz.
+Yerel arayüzle, navigasyon çubuğunda varsayılan olarak şu düğmeler bulunur:
 
-### Geri veya ileri gitme
+- **Sekmeler** açık sekmelerinizi gösterir. Yeni sekme açmak veya sekmeleri kapatmak için basılı tutun.
+- ![[lucide-search.svg#icon]] **Hızlı geçiş** bir notu bulur veya oluşturur. Bkz. [[Hızlı geçiş]].
+- ![[lucide-chevron-left.svg#icon]] **Geri** ve ![[lucide-chevron-right.svg#icon]] **İleri** sekme geçmişinde hareket eder. Yalnızca gidilecek bir yer olduğunda görünürler. Geçmişi görmek için herhangi birine basılı tutun.
+- ![[lucide-plus.svg#icon]] **Yeni** bir not, [[Tabanlara Giriş|taban]] veya [[Tuval|tuval]] oluşturur ya da [[Hızlı yakala]]'yı açar.
 
-Navigasyon çubuğunda, ilk iki seçenek geri ![[lucide-chevron-left.svg#icon]] veya ileri ![[lucide-chevron-right.svg#icon]] gitmenize yardımcı olur. Seçeneklerden biri kullanılamıyorsa, simge grileştirilir.
+### Sekmeler arası geçiş
 
-### Not oluşturma veya bulma
+Sonraki veya önceki sekmeye geçmek için navigasyon çubuğunda sola veya sağa kaydırın. Bu, yerel arayüz açık veya kapalıyken çalışır.
 
-Ortadaki daire içinde artı simgesi, yeni bir not oluşturmanızı veya mevcut bir nota geçmenizi sağlar. Bu, [[Hızlı Geçiş]]'i açmaya eşdeğerdir.
+Tüm sekmelerinizi görmek için sekmeler düğmesini seçin. Sekmeler hakkında daha fazla bilgi için bkz. [[Sekmeler]].
 
-### Sekme yönetimi
+### Navigasyon çubuğunu özelleştirme
 
-Sağdan ikinci simge, şu anda kaç sekmenin açık olduğunu gösterir. Simge bir kutu içinde sayı şeklinde görünür ve kaç sekmenin açık olduğunu belirtir.
+Navigasyon çubuğunda hangi düğmelerin görüneceğini seçebilir ve herhangi bir komut ekleyebilirsiniz. Bu ayar yerel arayüzü gerektirir ve iPhone Duo'da kullanılamaz.
 
-Dokunduğunuzda, açık herhangi bir sekmeye geçebilirsiniz. Ayrıca yeni bir sekme de açabilirsiniz.
+1. **[[Ayarlar]] → Arayüz → Navigasyon** yolunu açın.
+2. Taşımak için bir düğmeyi sürükleyin veya kullanmadıklarınızı kaldırın.
+3. Bir komut için düğme eklemek üzere **Komut ekle...** seçeneğini seçin.
 
-### Araç çubuğu eylemleri
+Sığmayan düğmeler, her zaman çubukta kalan **Yeni** düğmesinin yanındaki **Daha fazla seçenek** ![[lucide-more-horizontal.svg#icon]] menüsüne gider.
 
-Mobil uygulamada [[Araç çubuğu]] yoktur. Bunun yerine, araç çubuğu eylemleri, navigasyon çubuğundaki son seçenek olan **Menüyü aç** ![[lucide-menu.svg#icon]] simgesine dokunduğunuzda kullanılabilir olacaktır.
+Varsayılan bir düğmeyi geri getirmek için **Varsayılanlar** altından seçin. Tüm değişikliklerinizi geri almak için **Varsayılana geri dön** seçeneğini seçin.
+
+### Şerit eylemleri
+
+Yerel arayüz açıkken telefonlarda şerit menüsü yoktur. Bu eylemleri [[Komut paleti]]'nden çalıştırın veya navigasyon çubuğuna ekleyin.
+
+Yerel arayüz kapalıyken navigasyon çubuğunun sonundaki **Menüyü aç** ![[lucide-menu.svg#icon]] seçeneğini seçin. Bkz. [[Şerit#Mobil|Mobilde şeridi özelleştirme]].
 
 ### Kenar çubukları
 
 Kenar çubuklarının mobilde nasıl çalıştığı hakkında ayrıntılı bilgi için [[Kenar çubuğu#Gizli kenar çubuklarını açma#Mobil ve küçük tabletler|Mobilde kenar çubuklarını açma]] bölümüne bakın.
+
+## iPhone Duo
+
+Obsidian, iPhone Duo katlanmış ve açılmış durumda çalışır. Navigasyon düğmeleri dikey çubukta sabit sırayla yer alır. Açıldığında, notunuzun yanına bir kenar çubuğu veya bölünmüş paneller yerleştirilebilir.
+
+## Düzenleyici araç çubuğu
+
+Düzenleyici araç çubuğu, klavyenin üzerindeki düğme sırasıdır. Ayrıca biçimlendirme klavyesini ve Markdown Gamepad'i açar. Bkz. [[Klavye]].
+
+## Aşağı çekme komutu
+
+Bir komut çalıştırmak için notun üst kısmından aşağı çekin. Varsayılan olarak bu, [[Komut paleti]]'ni açar.
+
+Farklı bir komut seçmek için:
+
+1. **[[Ayarlar]] → Arayüz** yolunu açın.
+2. **Aşağı çekme komutu**'nun yanında **Yapılandır** seçeneğini seçin.
+3. İstediğiniz komutu arayın ve ardından seçin.

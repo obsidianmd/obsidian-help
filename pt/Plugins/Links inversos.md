@@ -63,4 +63,6 @@ Para mostrar links inversos numa nota:
 1. Abra a [[Paleta de comando]].
 2. Selecione **Links inversos: Ativar backlinks no document**.
 
-Ou ative **Links inversos no documento** nas opções do plugin de Links inversos para ativar automaticamente os links inversos quando abre uma nova nota.
+No ambiente de trabalho, também pode clicar com o botão direito na margem da nota e selecionar **Backlinks**.
+
+Para mostrar links inversos em todas as notas, ative **Mostrar backlinks no fim das notas** nas opções do plugin de Links inversos.

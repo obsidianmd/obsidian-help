@@ -55,6 +55,8 @@ Du kan oprette et link i redigeringstilstand på en af følgende måder:
 - Vælge noget tekst i editoren og derefter skrive `[[`
 - Åbne [[Kommandopaletten|kommandopaletten]] og derefter søge og vælge **Tilføj internt link**
 
+For at genbruge et link skal du højreklikke på det og vælge **Kopiér link**. Det kopierede link bruger din boks' linkformat.
+
 Du kan linke til alle [[Accepterede filformater|accepterede filformater]]; dog skal alle links til andre filformater end Markdown filer (altså Obsidian noter) have inkluderet filtypenavnet, fx. `[[Figur 1.png]]`.
 
 > [!tip] Hvis du præfikser et internt link med et udråbstegn (!) så indlejrer du det linkede indhold. Se siden "[[Indlejr filer]]" for flere detaljer.

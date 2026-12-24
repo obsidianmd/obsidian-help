@@ -63,4 +63,6 @@ So zeigst du Rückverweise in einer Notiz an:
 1. Öffne die [[Befehlspalette]].
 2. Wähle **Rückverweise: Rückverweise im Dokument ein-/ausblenden**.
 
-Alternativ kannst du **Rückverweise im Dokument** in den Erweiterungs-Einstellungen der Rückverweise-Erweiterung aktivieren, um Rückverweise automatisch umzuschalten, wenn du eine neue Notiz öffnest.
+Auf dem Desktop kannst du auch mit der rechten Maustaste auf den Rand der Notiz klicken und **Rückverweise** auswählen.
+
+Um Rückverweise in jeder Notiz anzuzeigen, aktiviere **Rückverweise am Ende einer Notiz anzeigen** in den Erweiterungs-Einstellungen der Rückverweise-Erweiterung.

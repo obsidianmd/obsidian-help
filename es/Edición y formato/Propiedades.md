@@ -206,17 +206,9 @@ date: 2020-08-21
 ---
 ```
 
-El selector de fecha sigue el formato predeterminado de fecha y hora de tu sistema operativo. Puedes cambiarlo en las preferencias del sistema:
+En escritorio, escribe una fecha o elige una del calendario. En móvil, Obsidian abre el selector de fecha de tu dispositivo.
 
-> [!info]- Windows
-> **[[Configuración]] → Hora e idioma → Idioma y región → Formato regional → Cambiar formatos**
-> 
-> ![[Windows-OS-DateTime.png#interface]]
-
-> [!info]- Mac OS
-> **Preferencias del Sistema → Idioma y región → Formato de fecha**
-> 
-> ![[Mac-OS-DateTime.png|450]]
+Las fechas se muestran en el formato de tu sistema de forma predeterminada. Para cambiarlo, abre **[[Configuración]] → General** y elige un **Formato de fecha**. Esto solo cambia cómo se ven las fechas, no cómo se almacenan. Consulta [[Configuración#Formatos]].
 
 Con el complemento [[Notas diarias]] habilitado, la propiedad de fecha funcionará adicionalmente como un enlace interno a la nota diaria correspondiente a esa fecha.
 
@@ -232,7 +224,7 @@ time: 2020-08-21T10:30:00
 ---
 ```
 
-Al igual que las [[#Fecha|propiedades de fecha]], el selector de fecha y hora sigue el formato predeterminado de tu sistema operativo. Puedes cambiarlo en las preferencias del sistema.
+Al igual que las [[#Fecha|propiedades de fecha]], las fechas y horas siguen el formato de tu sistema de forma predeterminada. Cámbialo con **Formato de fecha** y **Formato de 24 horas** en **[[Configuración]] → General**.
 
 ### Etiquetas
 

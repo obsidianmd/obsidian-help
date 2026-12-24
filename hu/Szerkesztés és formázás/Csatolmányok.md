@@ -16,6 +16,26 @@ Többféleképpen adhatsz mellékleteket a széfedhez. Csak [[Elfogadott fájlfo
  > [!todo]- Mellékletek letöltése a széf mappájába
  > A mellékleteket közvetlenül a széfedbe is letöltheted, például ha [[Jegyzetek importálása#További formátumok|a böngésződből importálsz]], vagy más alkalmazásokból, amelyek közvetlenül a fájlrendszeredbe mentik a fájlokat.
 
+## Melléklet hozzáadása mobilon
+
+Egy jegyzet szerkesztése közben válaszd a **Melléklet beszúrása** ![[lucide-paperclip.svg#icon]] lehetőséget a [[Billentyűzet#Editor toolbar|szerkesztő eszköztárában]], majd válaszd ki, mit szeretnél hozzáadni:
+
+- **Fájlok** — Fájlok kiválasztása az eszközödről.
+- **Rajz** — Rajzolás tollal, filctollal és radírral. Androidon 7-es vagy újabb verzió szükséges.
+- **Szkennelés** — Papír dokumentumok szkennelése a kamerával. Androidon Google Play szolgáltatások szükségesek.
+- **Kamera** — Fénykép készítése.
+- **Fotók** — Egy vagy több fotó kiválasztása a könyvtáradból.
+
+Az Obsidian elmenti a fájlt az alapértelmezett melléklet helyre, és beágyazza a jegyzetbe.
+
+### Rajzolás
+
+A rajzok képként kerülnek mentésre. Az Obsidian hozzáadja az `#invert` paramétert a beágyazáshoz, így a fekete tinta olvasható marad sötét módban. Lásd: [[Fájlok beágyazása#Kép invertálása sötét módban|Kép invertálása sötét módban]].
+
+### Dokumentum szkennelése
+
+Az oldalak beszkennelése után válaszd a **Mentés PDF-ként** lehetőséget, hogy egyetlen fájlban tartsd őket, vagy a **Mentés képekként** lehetőséget, hogy minden oldalt külön ments el.
+
 ## Az alapértelmezett melléklet hely módosítása
 
 Alapértelmezés szerint a mellékletek a széfed gyökérkönyvtárába kerülnek.

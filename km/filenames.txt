@@ -274,6 +274,10 @@ translation=ទាញយក និងដំឡើង Obsidian
 original=iOS and iPadOS
 translation=iOS និង iPadOS
 
+[file.keyboard]
+original=Keyboard
+translation=ក្តារចុច
+
 [file.language]
 original=Language settings
 translation=ការកំណត់ភាសា

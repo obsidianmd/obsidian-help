@@ -2893,3 +2893,35 @@ translation=ការប្ដូរទីតាំងតាមតម្រូ�
 [heading.share-sheet/Using a template when sharing]
 original=Using a template when sharing
 translation=ការប្រើពុម្ពនៅពេលចែករំលែក
+
+[heading.keyboard/Editor toolbar]
+original=Editor toolbar
+translation=របារឧបករណ៍របស់កម្មវិធីកែសម្រួល
+
+[heading.keyboard/Contextual options]
+original=Contextual options
+translation=ជម្រើសតាមបរិបទ
+
+[heading.keyboard/Customize the editor toolbar]
+original=Customize the editor toolbar
+translation=ប្ដូររបារឧបករណ៍របស់កម្មវិធីកែសម្រួលតាមតម្រូវការ
+
+[heading.keyboard/Customize the command list]
+original=Customize the command list
+translation=ប្ដូរបញ្ជីពាក្យបញ្ជាតាមតម្រូវការ
+
+[heading.keyboard/Switch keyboards]
+original=Switch keyboards
+translation=ប្តូរក្តារចុច
+
+[heading.keyboard/Formatting keyboard]
+original=Formatting keyboard
+translation=ក្តារចុចសម្រាប់កំណត់ទម្រង់
+
+[heading.keyboard/Select text]
+original=Select text
+translation=ជ្រើសរើសអត្ថបទ
+
+[heading.keyboard/Edit tables]
+original=Edit tables
+translation=កែសម្រួលតារាង

@@ -56,6 +56,16 @@ Külső helyen tárolt képet is beágyazhat Markdown hivatkozás használatáva
 
 ![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
 
+### Kép invertálása sötét módban
+
+Adja hozzá a `#invert` értéket a hivatkozás célhelyéhez, hogy a kép színeit invertálja sötét módban. Ezáltal az átlátszó háttéren lévő fekete tinta olvasható marad, például rajzok vagy diagramok esetén.
+
+```md
+![[Drawing.png#invert]]
+```
+
+A szélesség beállításához adja hozzá az értéket a `#invert` után. Például: `![[Drawing.png#invert|300]]`.
+
 ## Hangfájl beágyazása egy jegyzetbe
 
 Hangfájl beágyazásához:

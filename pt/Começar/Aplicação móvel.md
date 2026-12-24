@@ -8,7 +8,7 @@ description: 'Saiba mais sobre funcionalidades específicas para dispositivos m�
 ---
 As aplicações móveis do Obsidian estão disponíveis para [[iOS e iPadOS]] e [[Android]]. Pode transferi-las a partir da [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) e do [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
-O Obsidian funciona de forma semelhante no móvel e no computador, mas tem algumas funcionalidades únicas, como widgets, barra de ferramentas e ação rápida.
+O Obsidian funciona de forma semelhante no móvel e no computador, mas tem algumas funcionalidades únicas, como widgets, uma barra de navegação, uma barra de ferramentas do editor e um comando ao puxar para baixo.
 
 ## Widgets, atalhos e Siri
 
@@ -19,75 +19,72 @@ Para funcionalidades específicas do móvel e do sistema operativo, consulte as 
 - [[Widgets]]
 - [[Captura rápida]]
 - [[Folha de partilha]]
+- [[Teclado]]
 
+## Interface nativa
 
-## Barra de ferramentas móvel
+Nos telemóveis, o Obsidian pode usar a interface do seu sistema. A interface nativa está ativada por predefinição e requer uma das seguintes condições:
 
-A barra de ferramentas móvel é uma barra de ferramentas personalizável para editar notas.
+- **iPhone** — iOS 26 ou posterior. Utiliza os botões, menus, caixas de diálogo e campos de pesquisa do iOS.
+- **Telemóveis Android** — Android 12 ou posterior. Utiliza as barras, os menus e as caixas de diálogo do Android com as cores do tema.
 
-Ao editar uma nota, verá uma fila de ícones na parte inferior da aplicação. A disposição predefinida de ações proporciona acesso rápido a funcionalidades comummente utilizadas. Também pode personalizá-las.
+No iPhone, o seu [[Temas|tema]] não altera os botões e menus nativos.
 
-> [!tip] Deslocar a barra de ferramentas
-> Se tiver muitas ações na barra de ferramentas, pode deslizar para a esquerda e para a direita na barra de ferramentas para revelar mais ações.
-
-### Personalizar a barra de ferramentas móvel
-
-Na barra de ferramentas móvel, selecione **Configurar barra de ferramentas móvel** ![[lucide-wrench.svg#icon]] para abrir as suas definições.
-
-Também pode abrir **[[Definições]] → Interface → Configurar barra de ferramentas móvel**.
-
-Em **Gerir opções da barra de ferramentas**, utilize as pegas de arrastar para reordenar ações e os botões de remover para as remover. Selecione uma ação em **Mais opções da barra de ferramentas** para a adicionar.
-
-### Adicionar comando à barra de ferramentas móvel
-
-Além das ações de edição, pode adicionar comandos globais como **Mudar o tema**.
-
-1. Abra **[[Definições]] → Interface → Configurar barra de ferramentas móvel**.
-2. Em **Gerir opções da barra de ferramentas**, selecione **Adicionar um comando...**.
-3. Pesquise o comando que deseja adicionar.
-4. Selecione o comando para o adicionar ao final da barra de ferramentas.
-
-## Ação Rápida
-
-Na aplicação móvel, pode definir uma ação que é invocada ao puxar para baixo a partir do topo da aplicação, semelhante à forma como puxa para atualizar em aplicações de redes sociais.
-
-A Ação Rápida está predefinida para abrir a [[Paleta de comando]].
-
-### Personalizar a Ação Rápida
-
-1. Abra as Definições.
-2. Escolha **Interface**.
-3. Em **Configurar Ações Rápidas**, toque em **Configurar**.
-4. Escreva o nome do comando.
-5. Selecione o comando que gostaria de definir.
-6. Feche a página de definições.
-
-Agora, quando puxar para baixo a partir do topo, a nova Ação Rápida será invocada.
+Para usar a interface própria do Obsidian em qualquer sistema, abra **[[Definições]] → Interface** e desative **Interface nativa**.
 
 ## Barra de navegação
 
-A barra de navegação no móvel ajuda-o a navegar na aplicação. A barra de navegação aparece quando não está a editar na aplicação.
+A barra de navegação está na parte inferior do ecrã nos telemóveis. Aparece quando não está a editar.
 
-Com a opção **Ativar teclado** na barra de ferramentas, pode fechar a barra de ferramentas móvel e mudar para a barra de navegação em vez disso.
+Com a interface nativa, a barra de navegação tem estes botões por predefinição:
 
-### Voltar ou seguinte
+- **Separadores** mostra os seus separadores abertos. Pressione e mantenha premido para abrir um novo separador ou fechar separadores.
+- ![[lucide-search.svg#icon]] **Navegação rápida** localiza ou cria uma nota. Consulte [[Navegação rápida]].
+- ![[lucide-chevron-left.svg#icon]] **Voltar** e ![[lucide-chevron-right.svg#icon]] **Avançar** movem-se pelo histórico do separador. Só aparecem quando há para onde ir. Pressione e mantenha premido qualquer um deles para ver o histórico.
+- ![[lucide-plus.svg#icon]] **Novo** cria uma nota, [[Introdução às Bases|base]] ou [[Canvas|canvas]], ou abre a [[Captura rápida]].
 
-Na barra de navegação, as duas primeiras opções ajudam-no a voltar ![[lucide-chevron-left.svg#icon]] ou avançar ![[lucide-chevron-right.svg#icon]]. Se uma das opções não estiver disponível, o ícone fica acinzentado.
+### Mudar de separador
 
-### Criar ou encontrar nota
+Deslize para a esquerda ou para a direita na barra de navegação para passar para o separador seguinte ou anterior. Isto funciona com a interface nativa ativada ou desativada.
 
-O ícone do meio com um sinal de mais num círculo permite-lhe criar uma nova nota ou mudar para uma nota existente. Isto é equivalente a abrir o [[Navegação rápida|Alternador rápido]].
+Para ver todos os seus separadores, selecione o botão de separadores. Para mais informações sobre separadores, consulte [[Separadores]].
 
-### Gestão de separadores
+### Personalizar a barra de navegação
 
-O segundo ícone à direita mostra quantos separadores estão atualmente abertos. O ícone parece um número numa caixa e indica quantos separadores estão abertos.
+Pode escolher quais botões aparecem na barra de navegação e adicionar qualquer comando. Esta definição requer a interface nativa e não está disponível no iPhone Duo.
 
-Quando toca nele, poderá mudar para qualquer separador aberto. Também pode abrir um novo separador.
+1. Abra **[[Definições]] → Interface → Navegação**.
+2. Arraste um botão para o mover ou remova os que não utiliza.
+3. Selecione **Adicionar um comando...** para adicionar um botão para um comando.
 
-### Ações da barra de ferramentas
+Os botões que não cabem vão para um menu **Mais opções** ![[lucide-more-horizontal.svg#icon]] junto ao botão **Novo**, que permanece sempre na barra.
 
-A aplicação móvel não tem [[Barra de ferramentas]]. Em vez disso, as ações da barra de ferramentas estarão disponíveis quando tocar em **Abrir menu** ![[lucide-menu.svg#icon]], a última opção na barra de navegação.
+Para recuperar um botão predefinido, selecione-o em **Predefinições**. Para anular todas as suas alterações, selecione **Restaurar predefinição**.
+
+### Ações do friso
+
+Com a interface nativa ativada, os telemóveis não têm menu do friso. Execute essas ações a partir da [[Paleta de comandos]] ou adicione-as à barra de navegação.
+
+Com a interface nativa desativada, selecione **Abrir menu** ![[lucide-menu.svg#icon]] no final da barra de navegação. Consulte [[Friso#Móvel|Personalizar o friso no móvel]].
 
 ### Barras laterais
 
 Para informações detalhadas sobre como as barras laterais funcionam no móvel, consulte [[Barra lateral#Abrir barras laterais ocultas#Móvel e tablets mais pequenos|Abrir barras laterais no móvel]].
+
+## iPhone Duo
+
+O Obsidian funciona com o iPhone Duo dobrado e desdobrado. Os botões de navegação estão na barra vertical, numa ordem fixa. Quando está desdobrado, uma barra lateral ou painéis divididos podem ficar ao lado da sua nota.
+
+## Barra de ferramentas do editor
+
+A barra de ferramentas do editor é a fila de botões acima do teclado. Também abre o teclado de formatação e o Markdown Gamepad. Consulte [[Teclado]].
+
+## Comando ao puxar para baixo
+
+Puxe para baixo a partir do topo de uma nota para executar um comando. Por predefinição, isto abre a [[Paleta de comandos]].
+
+Para escolher um comando diferente:
+
+1. Abra **[[Definições]] → Interface**.
+2. Junto a **Comando ao puxar para baixo**, selecione **Configurar**.
+3. Pesquise o comando que deseja e selecione-o.

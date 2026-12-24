@@ -18,13 +18,33 @@ Anda dapat menambahkan lampiran ke brankas Anda dengan berbagai cara. Hanya [[Fo
  > [!todo]- Unduh lampiran ke folder brankas
  > Anda dapat mengunduh lampiran langsung ke brankas Anda, misalnya jika Anda [[Impor catatan#Format lainnya|mengimpor dari peramban]], atau dari aplikasi lain yang menyimpan file langsung ke sistem file Anda.
 
+## Menambahkan lampiran di seluler
+
+Saat mengedit catatan, pilih **Sisipkan lampiran** ![[lucide-paperclip.svg#icon]] di [[Papan ketik#Editor toolbar|bilah alat editor]], lalu pilih apa yang ingin ditambahkan:
+
+- **File** — Pilih file dari perangkat Anda.
+- **Gambar** — Sketsa dengan pena, spidol, dan penghapus. Di Android, memerlukan versi 7 atau lebih baru.
+- **Pindai** — Pindai dokumen kertas dengan kamera Anda. Di Android, memerlukan layanan Google Play.
+- **Kamera** — Ambil foto.
+- **Foto** — Pilih satu atau beberapa foto dari perpustakaan Anda.
+
+Obsidian menyimpan file ke lokasi lampiran bawaan Anda dan menyematkannya di catatan.
+
+### Menggambar
+
+Gambar disimpan sebagai file gambar. Obsidian menambahkan `#invert` ke sematan, sehingga tinta hitam tetap terbaca dalam mode gelap. Lihat [[Sematkan file#Invert an image in dark mode|Membalikkan gambar dalam mode gelap]].
+
+### Memindai dokumen
+
+Setelah Anda memindai halaman, pilih **Simpan sebagai PDF** untuk menyimpannya dalam satu file, atau **Simpan sebagai gambar** untuk menyimpan setiap halaman secara terpisah.
+
 ## Mengubah lokasi lampiran bawaan
 
 Secara bawaan, lampiran ditambahkan ke root brankas Anda.
 
-Anda dapat mengubah lokasi lampiran bawaan di **[[Pengaturan]] → Files & Links → Default location for new attachments**.
+Anda dapat mengubah lokasi lampiran bawaan di **[[Pengaturan]] → File & Tautan → Lokasi bawaan untuk lampiran baru**.
 
-- **Vault folder** menambahkan lampiran ke root brankas Anda.
+- **Folder vault** menambahkan lampiran ke root brankas Anda.
 - **In the folder specified below** menambahkan lampiran ke folder yang ditentukan.
 - **Same folder as current file** menambahkan lampiran ke folder yang sama dengan catatan tempat Anda menambahkannya.
 - **In subfolder under current folder** menambahkan lampiran ke folder yang ditentukan di samping catatan tempat Anda menambahkan lampiran. Jika folder tersebut belum ada, Obsidian akan membuatnya saat Anda menambahkan lampiran.

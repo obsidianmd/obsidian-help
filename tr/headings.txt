@@ -4405,3 +4405,35 @@ translation=Widget'ları özelleştirme
 [heading.widgets/Add a widget]
 original=Add a widget
 translation=Widget ekleme
+
+[heading.keyboard/Editor toolbar]
+original=Editor toolbar
+translation=Düzenleyici araç çubuğu
+
+[heading.keyboard/Contextual options]
+original=Contextual options
+translation=Bağlamsal seçenekler
+
+[heading.keyboard/Customize the editor toolbar]
+original=Customize the editor toolbar
+translation=Düzenleyici araç çubuğunu özelleştirme
+
+[heading.keyboard/Customize the command list]
+original=Customize the command list
+translation=Komut listesini özelleştirme
+
+[heading.keyboard/Switch keyboards]
+original=Switch keyboards
+translation=Klavye değiştirme
+
+[heading.keyboard/Formatting keyboard]
+original=Formatting keyboard
+translation=Biçimlendirme klavyesi
+
+[heading.keyboard/Select text]
+original=Select text
+translation=Metin seçme
+
+[heading.keyboard/Edit tables]
+original=Edit tables
+translation=Tablo düzenleme

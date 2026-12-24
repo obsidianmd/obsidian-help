@@ -37,6 +37,8 @@ Creați etichete imbricate folosind bare oblice (`/`) în numele etichetei, de e
 - În [[Panoul cu etichete|modul de vizualizare a etichetelor]], etichetele imbricate sunt afișate ca aparținând etichetei părinte.  
 - În [[Introducere în Baze|Baze]], etichetele imbricate sunt recunoscute de funcția [[Funcții#hasTag|`hasTag`]], astfel încât `file.hasTag("a")` se va potrivi atât cu `#a`, cât și cu `#a/b`.  
 
+Pentru a redenumi o etichetă sau a o muta sub alta, consultați [[Panoul cu etichete#Rename a tag|Redenumește o etichetă]] și [[Panoul cu etichete#Nest a tag|Imbrichează o etichetă]].
+
 ## Formatul etichetelor
 
 Puteți folosi oricare dintre următoarele caractere în etichetele dvs.:

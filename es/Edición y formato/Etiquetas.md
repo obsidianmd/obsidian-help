@@ -37,6 +37,8 @@ Crea etiquetas anidadas usando barras diagonales (`/`) en el nombre de la etique
 - En la [[Vista de etiquetas]], las etiquetas anidadas se muestran como pertenecientes a su etiqueta padre.
 - En [[Introducción a Bases|Bases]], las etiquetas anidadas son reconocidas por la función [[Funciones#hasTag|`hasTag`]], por lo que `file.hasTag("a")` coincidirá tanto con `#a` como con `#a/b`.
 
+Para renombrar una etiqueta o moverla dentro de otra, consulta [[Vista de etiquetas#Renombrar una etiqueta|Renombrar una etiqueta]] y [[Vista de etiquetas#Anidar una etiqueta|Anidar una etiqueta]].
+
 ## Formato de etiquetas
 
 Puedes usar cualquiera de los siguientes caracteres en tus etiquetas:
@@ -46,6 +48,7 @@ Puedes usar cualquiera de los siguientes caracteres en tus etiquetas:
 - Guion bajo (`_`)
 - Guion (`-`)
 - Barra diagonal (`/`) para [[#Etiquetas anidadas]]
+- Caracteres Unicode comúnmente aceptados, incluyendo emojis y otros símbolos
 
 Las etiquetas deben contener al menos un carácter no numérico. Por ejemplo, #1984 no es una etiqueta válida, pero #y1984 sí lo es.
 

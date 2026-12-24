@@ -16,6 +16,26 @@ Załączniki można dodawać do sejfu na wiele sposobów. Dodawać można tylko 
  > [!todo]- Pobieranie załączników do folderu sejfu
  > Możesz pobrać załącznik bezpośrednio do swojego sejfu, na przykład jeśli [[Importuj notatki#Więcej formatów|importujesz z przeglądarki]] lub z innych aplikacji, które zapisują pliki bezpośrednio w systemie plików.
 
+## Dodawanie załącznika na urządzeniu mobilnym
+
+Podczas edytowania notatki wybierz **Wstaw załącznik** ![[lucide-paperclip.svg#icon]] na [[Klawiatura#Editor toolbar|pasku narzędzi edytora]], a następnie wybierz, co chcesz dodać:
+
+- **Pliki** — Wybierz pliki z urządzenia.
+- **Rysunek** — Szkicuj za pomocą pióra, markera i gumki. Na Androidzie wymaga wersji 7 lub nowszej.
+- **Skanuj** — Skanuj dokumenty papierowe aparatem. Na Androidzie wymaga usług Google Play.
+- **Aparat** — Zrób zdjęcie.
+- **Zdjęcia** — Wybierz jedno lub więcej zdjęć z biblioteki.
+
+Obsidian zapisuje plik w domyślnej lokalizacji załączników i osadza go w notatce.
+
+### Rysowanie
+
+Rysunki są zapisywane jako obrazy. Obsidian dodaje `#invert` do osadzenia, dzięki czemu czarny atrament pozostaje czytelny w trybie ciemnym. Zobacz [[Osadzanie plików#Odwracanie obrazu w trybie ciemnym|Odwracanie obrazu w trybie ciemnym]].
+
+### Skanowanie dokumentu
+
+Po zeskanowaniu stron wybierz **Zapisz jako PDF**, aby zachować je w jednym pliku, lub **Zapisz jako obrazy**, aby zapisać każdą stronę osobno.
+
 ## Zmiana domyślnej lokalizacji załączników
 
 Domyślnie załączniki są dodawane do katalogu głównego sejfu.

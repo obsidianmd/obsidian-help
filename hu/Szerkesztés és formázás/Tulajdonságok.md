@@ -204,17 +204,9 @@ date: 2020-08-21
 ---
 ```
 
-A dátumválasztó az operációs rendszer alapértelmezett dátum- és időformátumát követi. Ezt a rendszerbeállításokban módosíthatja:
+Asztali gépen írjon be egy dátumot, vagy válasszon egyet a naptárból. Mobilon az Obsidian az eszköz dátumválasztóját nyitja meg.
 
-> [!info]- Windows
-> **[[Beállítások]] → Idő és nyelv → Nyelv és régió → Regionális formátum → Formátumok módosítása**
-> 
-> ![[Windows-OS-DateTime.png#interface]]
-
-> [!info]- Mac OS
-> **Rendszerbeállítások → Nyelv és régió → Dátumformátum**
-> 
-> ![[Mac-OS-DateTime.png|450]]
+A dátumok alapértelmezés szerint a rendszer formátumában jelennek meg. A módosításhoz nyissa meg a **[[Beállítások]] → Általános** menüt, és válasszon egy **Dátumformátumot**. Ez csak a dátumok megjelenítését változtatja meg, a tárolási formátumot nem. Lásd: [[Beállítások#Formátumok]].
 
 Ha a [[Napi jegyzetek]] bővítmény engedélyezve van, a dátum tulajdonság belső hivatkozásként is működik az adott dátumhoz tartozó napi jegyzethez.
 
@@ -230,7 +222,7 @@ time: 2020-08-21T10:30:00
 ---
 ```
 
-A [[#Dátum|dátum tulajdonságokhoz]] hasonlóan a dátum- és időválasztó az operációs rendszer alapértelmezett formátumát követi. Ezt a rendszerbeállításokban módosíthatja.
+A [[#Dátum|dátum tulajdonságokhoz]] hasonlóan a dátumok és időpontok alapértelmezés szerint a rendszer formátumát követik. A módosításhoz használja a **Dátumformátum** és a **24 órás időformátum** beállításokat a **[[Beállítások]] → Általános** menüben.
 
 ### Címkék
 

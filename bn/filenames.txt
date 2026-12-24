@@ -274,6 +274,10 @@ translation=Obsidian ডাউনলোড ও ইনস্টল করুন
 original=iOS and iPadOS
 translation=iOS এবং iPadOS
 
+[file.keyboard]
+original=Keyboard
+translation=কীবোর্ড
+
 [file.language]
 original=Language settings
 translation=ভাষা সেটিংস

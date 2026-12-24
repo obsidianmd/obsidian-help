@@ -37,6 +37,8 @@ Buat tag bertingkat dengan menggunakan garis miring (`/`) dalam nama tag, misaln
 - Di [[Panel tag]], tag bertingkat ditampilkan sebagai bagian dari tag induknya.
 - Di [[Pengenalan Basis|Basis]], tag bertingkat dikenali oleh fungsi [[Fungsi#hasTag|`hasTag`]], sehingga `file.hasTag("a")` akan mencocokkan baik `#a` maupun `#a/b`.
 
+Untuk mengubah nama tag atau memindahkannya ke bawah tag lain, lihat [[Panel tag#Rename a tag|Ubah nama tag]] dan [[Panel tag#Nest a tag|Buat tag bertingkat]].
+
 ## Format tag
 
 Anda dapat menggunakan karakter berikut dalam tag Anda:
@@ -46,6 +48,7 @@ Anda dapat menggunakan karakter berikut dalam tag Anda:
 - Garis bawah (`_`)
 - Tanda hubung (`-`)
 - Garis miring (`/`) untuk [[#Tag bertingkat]]
+- Karakter Unicode yang umum diterima, termasuk emoji dan simbol lainnya
 
 Tag harus mengandung setidaknya satu karakter non-numerik. Misalnya, #1984 bukan tag yang valid, tetapi #y1984 valid.
 

@@ -1,7 +1,6 @@
 ---
 permalink: tags
 localized: '2026-03-18'
-
 ---
 Les mots-clés sont des termes ou des sujets qui vous aident à retrouver rapidement les notes que vous cherchez.
 
@@ -36,6 +35,8 @@ Créez des mots-clés imbriqués en utilisant des barres obliques (`/`) dans le 
 - Dans [[Rechercher]], `tag:inbox` correspondra à `#inbox` ainsi qu'à tous les mots-clés imbriqués tels que `#inbox/à-lire`.
 - Dans le [[Volet de mots-clés]], les mots-clés imbriqués sont affichés comme appartenant à leur mot-clé parent.
 - Dans les [[Introduction aux Bases|Bases]], les mots-clés imbriqués sont reconnus par la fonction [[Fonctions#hasTag|`hasTag`]], ainsi `file.hasTag("a")` correspondra à la fois à `#a` et `#a/b`.
+
+Pour renommer un mot-clé ou le déplacer sous un autre, consultez [[Volet de mots-clés#Renommer un mot-clé|Renommer un mot-clé]] et [[Volet de mots-clés#Imbriquer un mot-clé|Imbriquer un mot-clé]].
 
 ## Format des mots-clés
 

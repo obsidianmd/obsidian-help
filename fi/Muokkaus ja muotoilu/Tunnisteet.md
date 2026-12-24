@@ -35,6 +35,8 @@ Luo sisäkkäisiä tunnisteita käyttämällä kauttaviivoja (`/`) tunnisteen ni
 - [[Tunnistenäkymä|Tunnistenäkymässä]] sisäkkäiset tunnisteet näytetään ylätason tunnisteen alla.
 - [[Johdanto kantoihin|Kannoissa]] sisäkkäiset tunnisteet tunnistetaan [[Funktiot#hasTag|`hasTag`]]-funktiolla, joten `file.hasTag("a")` vastaa sekä tunnistetta `#a` että `#a/b`.
 
+Jos haluat nimetä tunnisteen uudelleen tai siirtää sen toisen tunnisteen alle, katso [[Tunnistenäkymä#Tunnisteen nimen muuttaminen|Tunnisteen nimen muuttaminen]] ja [[Tunnistenäkymä#Tunnisteen sisäkkäistäminen|Tunnisteen sisäkkäistäminen]].
+
 ## Tunnisteen muoto
 
 Voit käyttää tunnisteissa mitä tahansa seuraavista merkeistä:

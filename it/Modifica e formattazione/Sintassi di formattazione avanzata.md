@@ -23,7 +23,7 @@ Puoi creare tabelle utilizzando le barre verticali (`|`) per separare le colonne
 
 Sebbene le barre verticali ai lati della tabella siano opzionali, è consigliabile includerle per una migliore leggibilità.
 
-> [!tip] Nell'_anteprima dal vivo_, puoi fare clic destro su una tabella per aggiungere o eliminare colonne e righe. Puoi anche ordinarle e spostarle utilizzando il menu contestuale.
+> [!tip] Nell'_anteprima dal vivo_, puoi fare clic destro su una tabella per aggiungere o eliminare colonne e righe. Puoi anche ordinarle e spostarle utilizzando il menu contestuale. Per eliminare l'intera tabella, posiziona il cursore in una cella ed esegui **Tabella: Elimina tabella** dal [[Riquadro comandi|riquadro comandi]].
 
 Puoi inserire una tabella utilizzando il comando **Inserisci tabella** dalla [[Riquadro comandi|Tavolozza dei comandi]] o facendo clic destro e selezionando _Inserisci → Tabella_. Questo ti fornirà una tabella base e modificabile:
 

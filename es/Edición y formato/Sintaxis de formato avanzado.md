@@ -21,7 +21,7 @@ Puedes crear tablas usando barras verticales (`|`) para separar columnas y guion
 
 Aunque las barras verticales a cada lado de la tabla son opcionales, se recomienda incluirlas para mayor legibilidad.
 
-> [!tip] En la _vista previa en vivo_, puedes hacer clic derecho en una tabla para añadir o eliminar columnas y filas. También puedes ordenarlas y moverlas usando el menú contextual.
+> [!tip] En la _vista previa en vivo_, puedes hacer clic derecho en una tabla para añadir o eliminar columnas y filas. También puedes ordenarlas y moverlas usando el menú contextual. Para eliminar toda la tabla, coloca el cursor en una celda y ejecuta **Tabla: Eliminar tabla** desde la [[Paleta de comandos]].
 
 Puedes insertar una tabla usando el comando **Insertar tabla** desde la [[Paleta de comandos]] o haciendo clic derecho y seleccionando _Insertar → Tabla_. Esto te dará una tabla básica y editable:
 

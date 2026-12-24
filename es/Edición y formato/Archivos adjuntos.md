@@ -18,6 +18,26 @@ Puedes añadir adjuntos a tu bóveda de múltiples maneras. Solo se pueden añad
  > [!todo]- Descargar adjuntos a la carpeta de la bóveda
  > Puedes descargar un adjunto directamente a tu bóveda, por ejemplo si [[Importar notas#Más formatos|importas desde tu navegador]], o desde otras aplicaciones que guardan archivos directamente en tu sistema de archivos.
 
+## Añadir un adjunto en el móvil
+
+Mientras editas una nota, selecciona **Insertar archivo adjunto** ![[lucide-paperclip.svg#icon]] en la [[Teclado#Editor toolbar|barra de herramientas del editor]], y luego elige qué añadir:
+
+- **Archivos** — Elige archivos desde tu dispositivo.
+- **Dibujo** — Dibuja con un bolígrafo, marcador y goma de borrar. En Android, requiere la versión 7 o posterior.
+- **Escanear** — Escanea documentos en papel con tu cámara. En Android, requiere Google Play Services.
+- **Cámara** — Toma una foto.
+- **Fotos** — Elige una o más fotos de tu biblioteca.
+
+Obsidian guarda el archivo en tu ubicación predeterminada de adjuntos y lo incrusta en la nota.
+
+### Dibujar
+
+Los dibujos se guardan como imágenes. Obsidian añade `#invert` a la incrustación, para que la tinta negra siga siendo legible en el modo oscuro. Consulta [[Incrustar archivos#Invertir una imagen en modo oscuro|Invertir una imagen en modo oscuro]].
+
+### Escanear un documento
+
+Después de escanear las páginas, elige **Guardar como PDF** para conservarlas en un solo archivo, o **Guardar como imágenes** para guardar cada página por separado.
+
 ## Cambiar la ubicación predeterminada de adjuntos
 
 Por defecto, los adjuntos se añaden a la raíz de tu bóveda.

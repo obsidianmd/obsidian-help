@@ -23,7 +23,7 @@ Puteți crea tabele folosind bare verticale (`|`) pentru a separa coloanele și 
 
 Deși barele verticale de pe ambele părți ale tabelului sunt opționale, includerea lor este recomandată pentru lizibilitate.
 
-> [!tip] În _Live Preview_, puteți face clic dreapta pe un tabel pentru a adăuga sau șterge coloane și rânduri. De asemenea, le puteți sorta și muta folosind meniul contextual.
+> [!tip] În _Live Preview_, puteți face clic dreapta pe un tabel pentru a adăuga sau șterge coloane și rânduri. De asemenea, le puteți sorta și muta folosind meniul contextual. Pentru a șterge întregul tabel, plasați cursorul într-o celulă și rulați **Tabel: Șterge tabelul** din [[Paleta de comenzi|paleta de comenzi]].
 
 Puteți insera un tabel folosind comanda **Insert Table** din [[Paleta de comenzi|Paleta de comenzi]] sau făcând clic dreapta și selectând _Insert → Table_. Astfel veți obține un tabel simplu, editabil:
 

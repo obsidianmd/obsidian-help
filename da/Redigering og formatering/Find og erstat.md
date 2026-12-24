@@ -8,15 +8,15 @@ Brug find og erstat til at søge i den aktive note. For at søge på tværs af d
 
 ## Åbn find og erstat
 
-- For at finde tekst i den aktive note, åbn [[Fastgjorte kommandoer|kommandopaletten]] og vælg **Søg i nuværende fil**.
-- For at finde og erstatte tekst i den aktive note, vælg **Søg og erstat i nuværende fil** fra kommandopaletten.
-- Du kan også vælge **Flere muligheder** ![[lucide-more-horizontal.svg#icon]] i noten og derefter vælge **Find...** eller **Erstat...**. Se [[Flere muligheder-menu]].
+- For at finde tekst i den aktive note, åbn [[Fastgjorte kommandoer|kommandopaletten]] og vælg **Find i visningen**.
+- For at finde og erstatte tekst i den aktive note, vælg **Find og erstat i note** fra kommandopaletten.
+- Du kan også vælge **Flere muligheder** ![[lucide-more-horizontal.svg#icon]] i noten og derefter vælge **Find i note**. For at erstatte tekst derfra, vælg **Find og erstat** i søgelinjen, eller **Find eller erstat** på mobil. Se [[Flere muligheder-menu]].
 
 > [!tip]- Tastaturgenveje
 > Dette er standardtastaturgenvejene.
 >
-> - `Ctrl+F` (Windows og Linux) eller `Command+F` (macOS) for **Søg i nuværende fil**.
-> - `Ctrl+H` (Windows og Linux) eller `Command+Option+F` (macOS) for **Søg og erstat i nuværende fil**.
+> - `Ctrl+F` (Windows og Linux) eller `Command+F` (macOS) for **Find i visningen**.
+> - `Ctrl+H` (Windows og Linux) eller `Command+Option+F` (macOS) for **Find og erstat i note**.
 >
 > Du kan ændre disse i [[Genvejstaster]].
 
@@ -26,6 +26,8 @@ Brug find og erstat til at søge i den aktive note. For at søge på tværs af d
 2. Indtast den tekst, du vil søge efter.
 3. Vælg **Forrige** eller **Næste** for at flytte mellem matches.
 4. Vælg **Find alle** for at vælge hvert match i den aktive note.
+
+Find ignorerer accenter, så `cafe` finder også `café`.
 
 ## Erstat matches
 

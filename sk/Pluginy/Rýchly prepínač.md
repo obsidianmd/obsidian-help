@@ -9,7 +9,7 @@ Rýchly prepínač je [[Vstavané pluginy|základný plugin]], ktorý vám umož
 Existuje niekoľko spôsobov, ako otvoriť rýchly prepínač, keď je povolený:
 - Stlačte `Ctrl+O` (alebo `Cmd+O` na macOS) na otvorenie rýchleho prepínača;
 - Na paneli nástrojov kliknite na **Otvoriť rýchly prepínač** ![[lucide-file-search.svg#icon]];
-- Na mobile, keď neupravujete poznámku, ťuknite na ikonu plus v dolnej časti obrazovky aplikácie.
+- Na telefónoch, keď neupravujete poznámku, vyberte ![[lucide-search.svg#icon]] v [[Mobilná aplikácia#Navigation bar|navigačnom paneli]].
 
 ## Otvorenie poznámky pomocou rýchleho prepínača
 
@@ -31,3 +31,13 @@ Vybranú poznámku môžete otvoriť v novej karte stlačením `Ctrl+Enter` (ale
 
 > [!info] Vylúčené súbory
 > Súbory zodpovedajúce vašim vzorcom [[Nastavenia#Vylúčené súbory|Vylúčené súbory]] sú vo výsledkoch rýchleho prepínača deprioritizované.
+
+## Vyhľadávanie v ponuke súboru
+
+Môžete vykonať akciu so súborom, napríklad ho premenovať alebo presunúť, bez toho, aby ste ho najskôr otvárali.
+
+1. [[#Otvorenie rýchleho prepínača]] a nájdite súbor.
+2. Stlačte šípku `Vpravo` na vyhľadávanie v ponuke súboru. Na iPhone s [[Mobilná aplikácia#Native interface|natívnym rozhraním]] potiahnite prstom vľavo na súbore.
+3. Napíšte text na nájdenie akcie a potom ju vyberte alebo stlačte `Enter`.
+
+Na vyhľadávanie v ponuke aktívneho súboru spustite **Rýchly prepínač: Hľadať v ponuke aktuálneho súboru** z [[Paleta príkazov|palety príkazov]].

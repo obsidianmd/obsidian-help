@@ -9,7 +9,7 @@ Navegação rápida é um [[Plugins nativos|plugin nativo]] que permite pesquisa
 Existem várias maneiras de abrir a Navegação rápida, quando está ativada:
 - Pressione `Ctrl+O` (ou `Cmd+O` no macOS) para abrir a Navegação rápida;
 - No menu lateral, clique em **Abrir a troca rápida** ![[lucide-file-search.svg#icon]];
-- No celular, quando você não está editando uma nota, toque no ícone de mais na parte inferior central do aplicativo.
+- No celular, quando você não está editando uma nota, selecione ![[lucide-search.svg#icon]] na [[Aplicativo móvel#Navigation bar|barra de navegação]].
 
 ## Abrir uma nota com a Navegação rápida
 
@@ -31,3 +31,13 @@ Você pode abrir a nota selecionada em uma nova aba pressionando `Ctrl+Enter` (o
 
 > [!info] Arquivos excluídos
 > Arquivos que correspondem aos seus padrões de [[Configurações#Arquivos excluídos|Arquivos excluídos]] são despriorizados nos resultados da Navegação rápida.
+
+## Pesquisar o menu de um arquivo
+
+Você pode executar uma ação em um arquivo, como renomear ou mover, sem precisar abri-lo primeiro.
+
+1. [[#Abrir a Navegação rápida]] e encontre o arquivo.
+2. Pressione a seta `Direita` para pesquisar o menu do arquivo. No iPhone com a [[Aplicativo móvel#Native interface|interface nativa]], deslize para a esquerda no arquivo.
+3. Digite para encontrar uma ação e então selecione-a ou pressione `Enter`.
+
+Para pesquisar o menu do arquivo ativo, execute **Navegação rápida: Pesquisar menu do arquivo atual** na [[Paleta de comandos]].

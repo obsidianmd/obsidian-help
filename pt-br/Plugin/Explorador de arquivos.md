@@ -114,7 +114,7 @@ Clique com o botão direito em um arquivo ou pasta no Explorador de arquivos.
 - **Duplicar** cria uma cópia do arquivo.
 - **Mover arquivo para...** move o arquivo para outra pasta. Veja [[#Mover um arquivo ou pasta]].
 - **Favoritar...** adiciona o arquivo aos seus favoritos. Requer o plugin Favoritos. Veja [[Favoritos#Adicionar um favorito]].
-- **Mesclar arquivo inteiro com...** combina a nota com outra. Requer o plugin Compositor de notas. Veja [[Compositor de notas#Mesclar notas]].
+- **Mesclar arquivo com...** combina a nota com outra. Requer o plugin Compositor de notas. Veja [[Compositor de notas#Mesclar notas]].
 - **Publicar arquivo atual** publica a nota no seu site. Requer o Obsidian Publish. Veja [[Introdução ao Obsidian Publish|Publish]].
 - **Copiar caminho** copia a localização do arquivo como uma URL do Obsidian, a partir da pasta do cofre ou a partir da raiz do sistema.
 - **Abrir histórico de versões** mostra versões anteriores do arquivo. Requer uma assinatura ativa do Obsidian Sync. Veja [[Histórico de versões]].

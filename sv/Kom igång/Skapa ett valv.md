@@ -12,7 +12,8 @@ För att skapa ett nytt tomt valv:
 1. Till höger om **Skapa nytt valv**, klicka på **Skapa**.
 2. I **Valvnamn**, ange namnet på ditt valv.
 3. Klicka på **Bläddra** för att välja var ditt nya valv ska skapas.
-4. Klicka på **Skapa**.
+4. För att återanvända inställningar, tillägg, teman, CSS-kodfragment och kortkommandon från ett annat valv, välj **Inställningar från ett valv** och välj sedan valvet. Detta alternativ visas om du redan har ett valv på den här datorn.
+5. Klicka på **Skapa valv**.
 
 ## Öppna en befintlig mapp
 

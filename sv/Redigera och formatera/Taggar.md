@@ -35,6 +35,8 @@ Skapa nästlade taggar genom att använda snedstreck (`/`) i taggnamnet, till ex
 - I [[Taggpanel|Taggpanelen]] visas nästlade taggar som tillhörande sin överordnade tagg.
 - I [[Introduktion till baser|Baser]] känns nästlade taggar igen av funktionen [[Funktioner#hasTag|`hasTag`]], så `file.hasTag("a")` matchar både `#a` och `#a/b`.
 
+För att byta namn på en tagg eller flytta den under en annan, se [[Taggpanel#Byt namn på en tagg|Byt namn på en tagg]] och [[Taggpanel#Nästla en tagg|Nästla en tagg]].
+
 ## Taggformat
 
 Du kan använda följande tecken i dina taggar:

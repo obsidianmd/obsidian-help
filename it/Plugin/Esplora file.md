@@ -114,7 +114,7 @@ Fare clic con il tasto destro su un file o una cartella nell'Esplora file.
 - **Duplica** crea una copia del file.
 - **Sposta file in...** sposta il file in un'altra cartella. Vedi [[#Spostare un file o una cartella]].
 - **Segnalibro...** aggiunge il file ai segnalibri. Richiede il plugin Segnalibri. Vedi [[Segnalibri#Aggiungere un segnalibro]].
-- **Unisci intero file con...** combina la nota con un'altra. Richiede il plugin Gestione note. Vedi [[Gestione note#Unire le note]].
+- **Unisci file con...** combina la nota con un'altra. Richiede il plugin Gestione note. Vedi [[Gestione note#Unire le note]].
 - **Pubblica file attuale** pubblica la nota sul sito. Richiede Obsidian Publish. Vedi [[Introduzione a Obsidian Publish|Publish]].
 - **Copia percorso** copia la posizione del file come URL Obsidian, dalla cartella del vault o dalla radice di sistema.
 - **Apri cronologia delle versioni** mostra le versioni precedenti del file. Richiede un abbonamento attivo a Obsidian Sync. Vedi [[Cronologia delle versioni]].

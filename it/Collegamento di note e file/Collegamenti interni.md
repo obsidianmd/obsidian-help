@@ -52,6 +52,8 @@ Per creare un collegamento nella vista Modifica, utilizza uno dei seguenti metod
 - Seleziona del testo nell'editor e poi digita `[[`.
 - Apri la [[Command palette|tavolozza dei comandi]] e poi seleziona Aggiungi collegamento interno.
 
+Per riutilizzare un collegamento, fai clic con il tasto destro su di esso e seleziona **Copia collegamento**. Il collegamento copiato utilizza il formato di collegamento del tuo vault.
+
 Sebbene sia possibile collegare qualsiasi tipo tra i [[Formati di file accettati|formati di file accettati]], i collegamenti a formati di file diversi da Markdown necessitano di includere un'estensione, come `[[Figure 1.png]]`.
 
 > [!tip] Prefissare un collegamento interno con un punto esclamativo (!) consente di incorporare il contenuto collegato. Per maggiori dettagli, consulta [[Incorporare file|Incorporare file]].

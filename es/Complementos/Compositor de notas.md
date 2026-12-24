@@ -11,14 +11,13 @@ Cuando seleccionas la nota con la que fusionar, puedes elegir entre los siguient
 
 - `Enter`: Añade la nota de origen al _final_ de la nota de destino.
 - `Shift+Enter`: Añade la nota de origen al _inicio_ de la nota de destino.
-- `Ctrl+Enter` (o `Cmd+Enter` en macOS): Crea una nueva nota con el contenido de la nota de origen.
 
 Para fusionar la nota activa con otra nota en tu bóveda:
 
 **Explorador de archivos**
 
 1. En el explorador de archivos, haz clic derecho en la nota que deseas fusionar.
-2. Haz clic en **Combinar el archivo entero con...**.
+2. Haz clic en **Combinar archivo con...**.
 3. Selecciona la nota con la que deseas fusionar.
 4. Haz clic en **Fusionar** para confirmar.
 
@@ -29,8 +28,16 @@ Para fusionar la nota activa con otra nota en tu bóveda:
 3. Selecciona la nota con la que deseas fusionar.
 4. Haz clic en **Fusionar** para confirmar.
 
+Antes de fusionar, el compositor de notas te pide confirmación e indica qué ocurrirá con la nota de origen. Para conservar ambas notas y colocar su contenido combinado en una nota separada, selecciona **En una nota nueva** en lugar de **Fusionar**.
+
 > [!tip] Consejo
-> Por defecto, el compositor de notas te pide confirmación al fusionar notas. Si desactivas la confirmación y fusionas una nota por error, aún puedes recuperarla con el complemento de [[Recuperación de archivos]].
+> Si fusionas una nota por error, puedes recuperarla con el complemento de [[Recuperación de archivos]].
+
+### Fusionar varias notas
+
+1. En el explorador de archivos, selecciona dos o más notas. Mantén `Alt` (u `Option` en macOS) para seleccionarlas una por una, o `Shift` para seleccionar un rango.
+2. Haz clic derecho en la selección y selecciona **Fusionar N notas**, donde N es el número de notas.
+3. Selecciona **Fusionar** para combinarlas en la primera nota que seleccionaste, o **En una nota nueva** para combinarlas en una nota nueva y conservar las originales.
 
 ## Extraer nota
 

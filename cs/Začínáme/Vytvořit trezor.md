@@ -12,7 +12,8 @@ Pro vytvoření nového prázdného trezoru:
 1. Napravo od **Vytvořit nový trezor** klikněte na **Vytvořit**.
 2. Do pole **Název trezoru** zadejte název svého trezoru.
 3. Klikněte na **Procházet** pro výběr umístění, kde bude váš nový trezor vytvořen.
-4. Klikněte na **Vytvořit**.
+4. Chcete-li znovu použít nastavení, pluginy, motivy, snippety a klávesové zkratky z jiného trezoru, vyberte **Nastavení z jiného trezoru** a poté zvolte trezor. Tato možnost se zobrazí, pokud již máte na tomto počítači trezor.
+5. Klikněte na **Vytvořit trezor**.
 
 ## Otevření existující složky
 

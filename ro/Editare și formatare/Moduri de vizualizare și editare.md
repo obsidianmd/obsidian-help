@@ -11,6 +11,8 @@ Obsidian vă permite să controlați modul în care citiți și editați notele 
 > [!note] Notă
 > Implicit, Obsidian deschide filele noi în modul de editare. Puteți schimba acest lucru din **[[Setări]] → Editor → Alegeți modul implicit al filelor nou create**.
 
+Meniurile și setările folosesc denumiri prescurtate: **Citire** pentru modul de citire, **Editare** pentru Live Preview și **Sursă** pentru modul sursă. Unele meniuri afișează doar **Citire** și **Sursă**.
+
 ## Modul de citire
 
 *Modul de citire* vă afișează nota fără sintaxă Markdown, oferind un format curat, ușor de citit, pentru o analiză concentrată.
@@ -18,7 +20,8 @@ Obsidian vă permite să controlați modul în care citiți și editați notele 
 Pentru a comuta la *modul de citire*:
 
 - Faceți clic pe comutatorul de mod ![[lucide-book-icon.svg#icon]] din colțul din dreapta sus al editorului.
-- Sau faceți clic pe pictograma interactivă de stare ![[lucide-edit-3.svg#icon]] sau ![[lucide-code-xml.svg#icon]] din bara de stare și selectați **Modul de citire**.
+- Sau faceți clic pe pictograma interactivă de stare ![[lucide-edit-3.svg#icon]] sau ![[lucide-code-xml.svg#icon]] din bara de stare și selectați **Citire**.
+- Sau selectați **Mai multe opțiuni** ![[lucide-more-horizontal.svg#icon]] și apoi **Citire**.
 - Sau apăsați `Ctrl+E` (`Cmd+E` pe macOS).
 
 > [!note] Notă
@@ -42,12 +45,9 @@ Pentru a comuta la *modul de citire*:
 Pentru a comuta la *Live Preview*:
 
 - Faceți clic pe comutatorul de mod ![[lucide-edit-3.svg#icon]] din colțul din dreapta sus al editorului.
-- Sau faceți clic pe pictograma interactivă de stare ![[lucide-book-icon.svg#icon]] sau ![[lucide-code-xml.svg#icon]] din bara de stare și selectați **Live Preview**.
+- Sau faceți clic pe pictograma interactivă de stare ![[lucide-book-icon.svg#icon]] sau ![[lucide-code-xml.svg#icon]] din bara de stare și selectați **Editare**.
 - Sau apăsați `Ctrl+E` (`Cmd+E` pe macOS).
 - Sau folosiți [[Paleta de comenzi|comanda]] **Comutați modul de citire**.
-
-> [!note] Notă
-> Implicit, modul de editare este setat la *Live Preview*. Puteți schimba acest lucru din **[[Setări]] → Editor → Alegeți modul de editare implicit**.
 
 > [!tip] În multe cazuri, Live Preview poate elimina necesitatea de a comuta la [[#Reading view|modul de citire]].
 
@@ -56,16 +56,13 @@ Pentru a comuta la *Live Preview*:
 *Modul sursă* afișează toată sintaxa Markdown exact așa cum a fost scrisă. Folosiți-l dacă preferați text simplu sau aveți nevoie de control precis asupra formatării.
 
 Pentru a comuta la *modul sursă*:
-- Faceți clic pe pictograma interactivă de stare ![[lucide-book-icon.svg#icon]] sau ![[lucide-edit-3.svg#icon]] din bara de stare și selectați **Modul sursă**.
+
+- Faceți clic pe pictograma interactivă de stare ![[lucide-book-icon.svg#icon]] sau ![[lucide-edit-3.svg#icon]] din bara de stare și selectați **Sursă**.
+- Sau selectați **Mai multe opțiuni** ![[lucide-more-horizontal.svg#icon]] și apoi **Sursă**.
+- Sau folosiți [[Paleta de comenzi|comanda]] **Comutați modul sursă**.
 
 > [!note] Notă
-> Implicit, modul de editare este setat la *Live Preview*. Schimbați acest lucru la *modul sursă* din **[[Setări]] → Editor → Alegeți modul de editare implicit**.
-> 
-> Pentru a comuta la *modul sursă*, acum puteți suplimentar:
-> 
-> - Faceți clic pe comutatorul de mod ![[lucide-edit-3.svg#icon]] din colțul din dreapta sus al notei dvs.
-> - Sau apăsați `Ctrl+E` (`Cmd+E` pe macOS).
-> - Sau folosiți [[Paleta de comenzi|comanda]] **Comutați modul de citire**.
+> Pentru a deschide filele noi în *modul sursă*, setați **[[Setări]] → Editor → Alegeți modul implicit al filelor nou create** la **Sursă**.
 
 > [!tip] Comutați *modul de editare*
-> Pentru a comuta rapid între *Live Preview* și *modul sursă*, puteți seta o [[Combinații de taste|combinație de taste]] pentru comanda **Comutați modul previzualizare în direct/sursă** din [[Paleta de comenzi|Paleta de comenzi]].
+> Pentru a comuta rapid între *Live Preview* și *modul sursă*, setați o [[Combinații de taste|combinație de taste]] pentru [[Paleta de comenzi|comanda]] **Comutați modul sursă**.

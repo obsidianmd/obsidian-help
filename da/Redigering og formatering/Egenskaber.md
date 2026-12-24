@@ -207,17 +207,9 @@ date: 2020-08-21
 ---
 ```
 
-Datovælgeren følger dit operativsystems standard dato og tid format. Du kan ændre den i dit systems indstillinger:
+På desktop kan du skrive en dato eller vælge en fra kalenderen. På mobil åbner Obsidian din enheds datovælger.
 
-> [!info]- Windows
-> **[[Indstillinger]] → Time & Language → Language & Region → Regional Format → Change Formats**
-> 
-> ![[Windows-OS-DateTime.png#interface]]
-
-> [!info]- Mac OS
-> **System Preferences → Language and Region → Date format**
-> 
-> ![[Mac-OS-DateTime.png|450]]
+Datoer vises som standard i dit systems format. For at ændre det skal du åbne **[[Indstillinger]] → Generelt** og vælge et **Datoformat**. Dette ændrer kun, hvordan datoer ser ud, ikke hvordan de gemmes. Se [[Indstillinger#Formater]].
 
 Hvis du har [[Daglige noter|daglige noter]] pluginnet aktiveret, vil dato egenskaben også fungere som et internt link til den tilsvarende note for den dag.
 
@@ -233,7 +225,7 @@ time: 2020-08-21T10:30:00
 ---
 ```
 
-Ligesom [[#Dato|datoegenskaber]] følger dato- og tidsvælgeren dit operativsystems standardformat. Du kan ændre det i dit systems indstillinger.
+Ligesom [[#Dato|datoegenskaber]] følger datoer og tider som standard dit systems format. Ændr det med **Datoformat** og **24-timers tidsformat** under **[[Indstillinger]] → Generelt**.
 
 ### Tags
 

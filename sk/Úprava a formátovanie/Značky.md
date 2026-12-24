@@ -35,6 +35,8 @@ Vnorené značky vytvoríte pomocou lomiek (`/`) v názve značky, napríklad `#
 - V [[Panel značiek|Paneli značiek]] sa vnorené značky zobrazujú ako patriace k nadradenej značke.
 - V [[Úvod do Databáz|Databázach]] sú vnorené značky rozpoznávané funkciou [[Funkcie#hasTag|`hasTag`]], takže `file.hasTag("a")` nájde `#a` aj `#a/b`.
 
+Ak chcete premenovať značku alebo ju presunúť pod inú, pozrite si [[Panel značiek#Premenovanie značky|Premenovanie značky]] a [[Panel značiek#Vnorenie značky|Vnorenie značky]].
+
 ## Formát značiek
 
 V značkách môžete použiť nasledujúce znaky:

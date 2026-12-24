@@ -16,6 +16,26 @@ Du kan lägga till bilagor i ditt valv på flera sätt. Bara [[Accepterade filfo
  > [!todo]- Ladda ner bilagor till valvmappen
  > Du kan ladda ner en bilaga direkt till ditt valv, till exempel om du [[Importera anteckningar#Fler format|importerar från din webbläsare]], eller från andra appar som sparar filer direkt till ditt filsystem.
 
+## Lägg till en bilaga på mobil
+
+När du redigerar en anteckning, välj **Infoga bilaga** ![[lucide-paperclip.svg#icon]] i [[Tangentbord#Editor toolbar|redigerarens verktygsfält]], och välj sedan vad du vill lägga till:
+
+- **Filer** — Välj filer från din enhet.
+- **Teckning** — Skissa med penna, markeringspenna och suddgummi. På Android krävs version 7 eller senare.
+- **Skanna** — Skanna pappersdokument med din kamera. På Android krävs Google Play-tjänster.
+- **Kamera** — Ta ett foto.
+- **Foton** — Välj ett eller flera foton från ditt bibliotek.
+
+Obsidian sparar filen på din standardplats för bilagor och bäddar in den i anteckningen.
+
+### Rita
+
+Teckningar sparas som bilder. Obsidian lägger till `#invert` i inbäddningen, så att svart bläck förblir läsbart i mörkt läge. Se [[Bädda in filer#Invertera en bild i mörkt läge|Invertera en bild i mörkt läge]].
+
+### Skanna ett dokument
+
+Efter att du har skannat sidorna, välj **Spara som PDF** för att behålla dem i en fil, eller **Spara som bilder** för att spara varje sida separat.
+
 ## Ändra standardplats för bilagor
 
 Som standard läggs bilagor till i roten av ditt valv.

@@ -63,4 +63,6 @@ Ak chcete zobraziť spätné odkazy v poznámke:
 1. Otvorte [[Paleta príkazov|paletu príkazov]].
 2. Vyberte **Spätné odkazy: Zapnúť/vypnúť spätné odkazy v dokumente**.
 
-Prípadne aktivujte **Spätné odkazy v dokumente** v možnostiach pluginu Spätné odkazy, aby sa spätné odkazy automaticky prepínali pri otvorení novej poznámky.
+Na desktope môžete tiež kliknúť pravým tlačidlom na okraj poznámky a vybrať **Spätné odkazy**.
+
+Ak chcete zobraziť spätné odkazy v každej poznámke, zapnite **Zobraziť spätné odkazy v dolnej časti poznámok** v možnostiach pluginu Spätné odkazy.

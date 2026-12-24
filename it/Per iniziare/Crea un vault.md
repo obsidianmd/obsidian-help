@@ -14,7 +14,8 @@ Per creare una nuova cassaforte vuota:
 1. A destra di **Crea nuovo vault**, fai clic su **Crea**.
 2. In **Nome vault**, inserisci il nome della tua cassaforte.
 3. Fai clic su **Sfoglia** per selezionare dove verrà creata la nuova cassaforte.
-4. Fai clic su **Crea**.
+4. Per riutilizzare le impostazioni, i plugin, i temi, gli snippet e le scorciatoie da tastiera di un altro vault, seleziona **Impostazioni di un vault**, quindi scegli il vault. Questa opzione appare se hai già un vault su questo computer.
+5. Fai clic su **Crea vault**.
 
 ## Apri una cartella esistente
 

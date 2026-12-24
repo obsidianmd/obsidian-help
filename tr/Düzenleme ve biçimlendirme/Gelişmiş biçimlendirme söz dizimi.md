@@ -21,7 +21,7 @@ Sütunları ayırmak için dikey çizgiler (`|`) ve başlıkları tanımlamak i�
 
 Tablonun her iki tarafındaki dikey çizgiler isteğe bağlı olsa da, okunabilirlik açısından bunları eklemeniz önerilir.
 
-> [!tip] *Canlı önizleme*'de bir tabloya sağ tıklayarak sütun ve satır ekleyebilir veya silebilirsiniz. Ayrıca bağlam menüsünü kullanarak bunları sıralayabilir ve taşıyabilirsiniz.
+> [!tip] *Canlı önizleme*'de bir tabloya sağ tıklayarak sütun ve satır ekleyebilir veya silebilirsiniz. Ayrıca bağlam menüsünü kullanarak bunları sıralayabilir ve taşıyabilirsiniz. Tablonun tamamını silmek için imlecinizi bir hücreye yerleştirin ve [[Komut Paleti]]'nden **Tablo: Tabloyu sil** komutunu çalıştırın.
 
 **Tablo ekle** komutunu [[Komut Paleti|Komut Paleti]]'nden veya sağ tıklayıp _Ekle → Tablo_ seçeneğini belirleyerek bir tablo ekleyebilirsiniz. Bu size temel, düzenlenebilir bir tablo verecektir:
 

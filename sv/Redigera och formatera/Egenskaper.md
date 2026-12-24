@@ -204,17 +204,9 @@ date: 2020-08-21
 ---
 ```
 
-Datumväljaren följer ditt operativsystems standardformat för datum och tid. Du kan ändra det i dina systeminställningar:
+På skrivbordet kan du skriva ett datum eller välja ett från kalendern. På mobil öppnar Obsidian enhetens datumväljare.
 
-> [!info]- Windows
-> **[[Inställningar]] → Tid och språk → Språk och region → Regionalt format → Ändra format**
-> 
-> ![[Windows-OS-DateTime.png#interface]]
-
-> [!info]- Mac OS
-> **Systeminställningar → Språk och region → Datumformat**
-> 
-> ![[Mac-OS-DateTime.png|450]]
+Datum visas i ditt systems format som standard. För att ändra det, öppna **[[Inställningar]] → Allmänt** och välj ett **Datumformat**. Detta ändrar bara hur datum ser ut, inte hur de lagras. Se [[Inställningar#Format]].
 
 Med tillägget [[Dagliga anteckningar]] aktiverat fungerar datumegenskapen dessutom som en intern länk till motsvarande dagliga anteckning för det datumet.
 
@@ -230,7 +222,7 @@ time: 2020-08-21T10:30:00
 ---
 ```
 
-Liksom [[#Datum|datumegenskaper]] följer datum- och tidsväljaren ditt operativsystems standardformat. Du kan ändra det i dina systeminställningar.
+Liksom [[#Datum|datumegenskaper]] följer datum och tider ditt systems format som standard. Ändra det med **Datumformat** och **24-timmarsformat** under **[[Inställningar]] → Allmänt**.
 
 ### Taggar
 

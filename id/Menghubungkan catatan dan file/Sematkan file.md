@@ -58,6 +58,16 @@ Anda juga dapat menyematkan gambar yang dihosting secara eksternal menggunakan t
 
 ![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
 
+### Membalikkan warna gambar dalam mode gelap
+
+Tambahkan `#invert` ke tujuan tautan untuk membalikkan warna gambar dalam mode gelap. Ini menjaga tinta hitam pada latar belakang transparan tetap terbaca, seperti pada gambar atau diagram.
+
+```md
+![[Drawing.png#invert]]
+```
+
+Untuk juga mengatur lebar, tambahkan setelah `#invert`. Misalnya, `![[Drawing.png#invert|300]]`.
+
 ## Menyematkan file audio di catatan
 
 Untuk menyematkan file audio:

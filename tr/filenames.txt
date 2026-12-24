@@ -274,6 +274,10 @@ translation=Obsidian'ı indirin ve kurun
 original=iOS and iPadOS
 translation=iOS ve iPadOS
 
+[file.keyboard]
+original=Keyboard
+translation=Klavye
+
 [file.language]
 original=Language settings
 translation=Dil ayarları

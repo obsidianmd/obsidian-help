@@ -11,7 +11,7 @@ aliases:
 ---
 Ứng dụng di động Obsidian có sẵn cho [[iOS và iPadOS]] và [[Android]]. Bạn có thể tải chúng từ [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) và [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
-Obsidian hoạt động tương tự trên di động như trên máy tính, nhưng có một số tính năng riêng biệt như widget, thanh công cụ và hành động nhanh.
+Obsidian hoạt động tương tự trên di động như trên máy tính, nhưng có một số tính năng riêng biệt như widget, thanh điều hướng, thanh công cụ trình soạn thảo và lệnh kéo xuống.
 
 ## Widget, phím tắt và Siri
 
@@ -22,75 +22,72 @@ Obsidian hoạt động tương tự trên di động như trên máy tính, nh�
 - [[Widget]]
 - [[Ghi lại nhanh]]
 - [[Bảng chia sẻ]]
+- [[Bàn phím]]
 
+## Giao diện hệ thống
 
-## Thanh công cụ di động
+Trên điện thoại, Obsidian có thể sử dụng giao diện hệ thống của bạn. Giao diện hệ thống được bật theo mặc định và cần một trong các điều kiện sau:
 
-Thanh công cụ di động là thanh công cụ tùy chỉnh để chỉnh sửa ghi chú.
+- **iPhone** — iOS 26 trở lên. Sử dụng các nút, menu, hộp thoại và ô tìm kiếm của iOS.
+- **Điện thoại Android** — Android 12 trở lên. Sử dụng các thanh, menu và hộp thoại của Android với màu sắc theo chủ đề của bạn.
 
-Khi chỉnh sửa ghi chú, bạn sẽ thấy một hàng biểu tượng ở cuối ứng dụng. Cách sắp xếp mặc định các hành động cung cấp quyền truy cập nhanh vào các chức năng thường dùng. Bạn cũng có thể tùy chỉnh chúng.
+Trên iPhone, [[Chủ đề|chủ đề]] của bạn không ảnh hưởng đến các nút và menu hệ thống.
 
-> [!tip] Cuộn thanh công cụ
-> Nếu bạn có nhiều hành động trên thanh công cụ, bạn có thể vuốt sang trái và phải trên thanh công cụ để hiển thị thêm các hành động.
-
-### Tùy chỉnh thanh công cụ di động
-
-Trên thanh công cụ di động, chọn **Cấu hình thanh công cụ di động** ![[lucide-wrench.svg#icon]] để mở cài đặt của nó.
-
-Bạn cũng có thể mở **[[Cài đặt]] → Giao diện → Cấu hình thanh công cụ di động**.
-
-Trong **Quản lý tùy chọn thanh công cụ**, sử dụng các tay nắm kéo để sắp xếp lại các hành động và các nút xóa để loại bỏ chúng. Chọn một hành động trong **Thêm tùy chọn thanh công cụ** để thêm nó.
-
-### Thêm lệnh vào thanh công cụ di động
-
-Ngoài các hành động chỉnh sửa, bạn có thể thêm các lệnh toàn cục như **Thay đổi chủ đề**.
-
-1. Mở **[[Cài đặt]] → Giao diện → Cấu hình thanh công cụ di động**.
-2. Trong **Quản lý tùy chọn thanh công cụ**, chọn **Thêm lệnh...**.
-3. Tìm kiếm lệnh bạn muốn thêm.
-4. Chọn lệnh để thêm nó vào cuối thanh công cụ.
-
-## Hành động nhanh
-
-Trên ứng dụng di động, bạn có thể định nghĩa một hành động được kích hoạt bằng cách kéo xuống từ đầu ứng dụng, tương tự như cách bạn kéo để làm mới trên các ứng dụng mạng xã hội.
-
-Hành động nhanh mặc định là mở [[Khay lệnh|Bảng lệnh]].
-
-### Tùy chỉnh Hành động nhanh
-
-1. Mở Cài đặt.
-2. Chọn **Giao diện**.
-3. Trong **Cấu hình Hành động Nhanh di động**, nhấn **Cấu hình**.
-4. Nhập tên lệnh.
-5. Chọn lệnh bạn muốn đặt.
-6. Đóng trang cài đặt.
-
-Bây giờ, khi bạn kéo xuống từ đầu ứng dụng, Hành động nhanh mới sẽ được kích hoạt.
+Để sử dụng giao diện riêng của Obsidian trên cả hai hệ thống, mở **[[Cài đặt]] → Giao diện** và tắt **Giao diện hệ thống**.
 
 ## Thanh điều hướng
 
-Thanh điều hướng trên di động giúp bạn điều hướng ứng dụng. Thanh điều hướng hiển thị khi bạn không đang chỉnh sửa trong ứng dụng.
+Thanh điều hướng nằm ở cuối màn hình trên điện thoại. Nó hiển thị khi bạn không đang chỉnh sửa.
 
-Với tùy chọn thanh công cụ **Chuyển đổi bàn phím**, bạn có thể đóng thanh công cụ di động và chuyển sang thanh điều hướng.
+Với giao diện hệ thống, thanh điều hướng có các nút mặc định sau:
 
-### Quay lại hoặc tiến
+- **Tab** hiển thị các tab đang mở. Nhấn và giữ để mở tab mới hoặc đóng tab.
+- ![[lucide-search.svg#icon]] **Bộ chuyển đổi nhanh** tìm hoặc tạo ghi chú. Xem [[Bộ chuyển đổi nhanh]].
+- ![[lucide-chevron-left.svg#icon]] **Quay lại** và ![[lucide-chevron-right.svg#icon]] **Tiến** di chuyển qua lịch sử của tab. Chúng chỉ xuất hiện khi có nơi để đi. Nhấn và giữ một trong hai để xem lịch sử.
+- ![[lucide-plus.svg#icon]] **Tạo mới** tạo ghi chú, [[Giới thiệu về Bases|base]], hoặc [[Canvas|canvas]], hoặc mở [[Ghi lại nhanh]].
 
-Trên thanh điều hướng, hai tùy chọn đầu tiên giúp bạn quay lại ![[lucide-chevron-left.svg#icon]] hoặc tiến ![[lucide-chevron-right.svg#icon]]. Nếu một trong các tùy chọn không khả dụng, biểu tượng sẽ bị mờ đi.
+### Chuyển đổi tab
 
-### Tạo hoặc tìm ghi chú
+Vuốt sang trái hoặc phải trên thanh điều hướng để chuyển đến tab tiếp theo hoặc trước đó. Điều này hoạt động dù giao diện hệ thống bật hay tắt.
 
-Biểu tượng dấu cộng trong vòng tròn ở giữa cho phép bạn tạo ghi chú mới hoặc chuyển đến ghi chú hiện có. Điều này tương đương với việc mở [[Bộ chuyển đổi nhanh|Trình chuyển nhanh]].
+Để xem tất cả các tab của bạn, chọn nút tab. Để biết thêm về tab, xem [[Tab]].
 
-### Quản lý thẻ
+### Tùy chỉnh thanh điều hướng
 
-Biểu tượng thứ hai từ bên phải cho bạn thấy có bao nhiêu thẻ đang mở. Biểu tượng trông như một số trong hộp và cho biết có bao nhiêu thẻ đang mở.
+Bạn có thể chọn các nút hiển thị trên thanh điều hướng và thêm bất kỳ lệnh nào. Cài đặt này cần giao diện hệ thống và không khả dụng trên iPhone Duo.
 
-Khi bạn nhấn vào, bạn sẽ có thể chuyển đổi sang bất kỳ thẻ nào đang mở. Bạn cũng có thể mở thẻ mới.
+1. Mở **[[Cài đặt]] → Giao diện → Điều hướng**.
+2. Kéo nút để di chuyển hoặc xóa các nút bạn không dùng.
+3. Chọn **Thêm lệnh...** để thêm nút cho một lệnh.
 
-### Hành động thanh công cụ
+Các nút không vừa sẽ nằm trong menu **Tùy chọn khác** ![[lucide-more-horizontal.svg#icon]] bên cạnh nút **Tạo mới**, nút này luôn ở trên thanh.
 
-Ứng dụng di động không có [[Thanh công cụ]]. Thay vào đó, các hành động thanh công cụ sẽ khả dụng khi bạn nhấn **Mở menu** ![[lucide-menu.svg#icon]], tùy chọn cuối cùng trên thanh điều hướng.
+Để khôi phục nút mặc định, chọn nút đó trong **Mặc định**. Để hoàn tác tất cả thay đổi, chọn **Khôi phục mặc định**.
+
+### Hành động Ribbon
+
+Với giao diện hệ thống bật, điện thoại không có menu ribbon. Chạy các hành động đó từ [[Bảng lệnh]], hoặc thêm chúng vào thanh điều hướng.
+
+Với giao diện hệ thống tắt, chọn **Mở menu** ![[lucide-menu.svg#icon]] ở cuối thanh điều hướng. Xem [[Thanh công cụ#Di động|Tùy chỉnh ribbon trên di động]].
 
 ### Thanh bên
 
 Để biết thông tin chi tiết về cách thanh bên hoạt động trên di động, xem [[Thanh bên#Mở thanh bên ẩn#Di động và máy tính bảng nhỏ hơn|Mở thanh bên trên di động]].
+
+## iPhone Duo
+
+Obsidian hoạt động với iPhone Duo ở trạng thái gập và mở. Các nút điều hướng nằm trong thanh dọc, theo thứ tự cố định. Khi mở ra, thanh bên hoặc các cửa sổ chia đôi có thể nằm cạnh ghi chú của bạn.
+
+## Thanh công cụ trình soạn thảo
+
+Thanh công cụ trình soạn thảo là hàng nút phía trên bàn phím. Nó cũng mở bàn phím định dạng và Markdown Gamepad. Xem [[Bàn phím]].
+
+## Lệnh kéo xuống
+
+Kéo xuống từ đầu ghi chú để chạy một lệnh. Theo mặc định, thao tác này mở [[Bảng lệnh]].
+
+Để chọn lệnh khác:
+
+1. Mở **[[Cài đặt]] → Giao diện**.
+2. Bên cạnh **Lệnh kéo xuống**, chọn **Cấu hình**.
+3. Tìm kiếm lệnh bạn muốn, sau đó chọn nó.

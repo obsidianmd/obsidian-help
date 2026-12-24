@@ -17,6 +17,8 @@ Pour exécuter une commande depuis la palette de commandes :
 > [!tip] Astuce
 > La palette de commandes prend en charge la _correspondance approximative_, vous permettant de rechercher des commandes même si vous ne connaissez pas leur nom exact. Par exemple, taper « elf » trouvera la commande **E**nregistrer **l**e **f**ichier courant.
 
+Certaines commandes correspondent également à d'autres mots ayant le même sens. Par exemple, « preferences » trouve **Ouvrir les paramètres**. Si Obsidian n'est pas en anglais, vous pouvez toujours trouver les commandes intégrées par leur nom anglais.
+
 Depuis la **version 1.8.3**, les commandes récemment utilisées apparaissent en haut de la palette de commandes. Cependant, ces commandes récemment utilisées restent soumises à l'algorithme de _correspondance approximative_. Lorsque vous commencez à filtrer, les commandes plus courtes seront prioritaires par rapport aux commandes récemment utilisées.
 
 ## Commandes épinglées
@@ -27,6 +29,12 @@ Vous pouvez épingler les commandes fréquemment utilisées en haut de la palett
 > Si vous souhaitez exécuter rapidement des commandes fréquemment utilisées, vous pouvez également [[Raccourcis clavier#Définir des raccourcis clavier|définir des raccourcis clavier]] pour celles-ci.
 
 ### Épingler une commande
+
+Dans la palette de commandes, faites un clic droit sur une commande, ou appuyez longuement dessus sur mobile, puis sélectionnez **Épingler**. Sur iPhone avec l'[[Application mobile#Interface native|interface native]], vous pouvez également glisser vers la gauche sur la commande.
+
+Le même menu propose **Désépingler** pour les commandes épinglées. Si vous disposez d'un clavier physique, il propose également **Accéder aux raccourcis clavier**, où vous pouvez définir un raccourci clavier.
+
+Pour épingler une commande depuis les paramètres :
 
 1. Ouvrez les **[[Paramètres]]**.
 2. Dans la barre latérale, cliquez sur **Palette de commandes** sous **Options des modules**.

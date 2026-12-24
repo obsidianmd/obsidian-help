@@ -35,6 +35,8 @@ Maak geneste labels door schuine strepen (`/`) te gebruiken in de labelnaam, bij
 - In het [[Labelvenster]] worden geneste labels weergegeven als behorend bij hun bovenliggend label.
 - In [[Introductie tot Bases|Bases]] worden geneste labels herkend door de [[Functies#hasTag|`hasTag`]]-functie, dus `file.hasTag("a")` komt overeen met zowel `#a` als `#a/b`.
 
+Om een label te hernoemen of onder een ander label te plaatsen, zie [[Labelvenster#Een label hernoemen|Een label hernoemen]] en [[Labelvenster#Een label nesten|Een label nesten]].
+
 ## Labelformaat
 
 Je kunt de volgende tekens gebruiken in je labels:

@@ -4117,3 +4117,35 @@ translation=Місця захоплення
 [heading.quick-capture/Quick capture templates]
 original=Quick capture templates
 translation=Шаблони швидкого захоплення
+
+[heading.keyboard/Editor toolbar]
+original=Editor toolbar
+translation=Панель інструментів редактора
+
+[heading.keyboard/Contextual options]
+original=Contextual options
+translation=Контекстні параметри
+
+[heading.keyboard/Customize the editor toolbar]
+original=Customize the editor toolbar
+translation=Налаштування панелі інструментів редактора
+
+[heading.keyboard/Customize the command list]
+original=Customize the command list
+translation=Налаштування списку команд
+
+[heading.keyboard/Switch keyboards]
+original=Switch keyboards
+translation=Перемикання клавіатур
+
+[heading.keyboard/Formatting keyboard]
+original=Formatting keyboard
+translation=Клавіатура форматування
+
+[heading.keyboard/Select text]
+original=Select text
+translation=Виділення тексту
+
+[heading.keyboard/Edit tables]
+original=Edit tables
+translation=Редагування таблиць

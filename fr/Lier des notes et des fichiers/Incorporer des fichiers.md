@@ -57,6 +57,16 @@ Vous pouvez également intégrer une image hébergée en externe en utilisant un
 
 ![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
 
+### Inverser une image en mode sombre
+
+Ajoutez `#invert` à la destination du lien pour inverser les couleurs d'une image en mode sombre. Cela permet de garder lisible l'encre noire sur un fond transparent, par exemple dans un dessin ou un diagramme.
+
+```md
+![[Drawing.png#invert]]
+```
+
+Pour définir également la largeur, ajoutez-la après `#invert`. Par exemple, `![[Drawing.png#invert|300]]`.
+
 ## Intégrer un fichier audio dans une note
 
 Pour intégrer un fichier audio :

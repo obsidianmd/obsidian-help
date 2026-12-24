@@ -15,6 +15,8 @@ Para ejecutar un comando desde la Paleta de comandos:
 > [!tip] Consejo
 > La Paleta de comandos admite _coincidencia difusa_, lo que te permite buscar comandos incluso si no conoces sus nombres exactos. Por ejemplo, escribir "gaa" encontrará el comando **G**uardar **a**rchivo **a**ctual.
 
+Algunos comandos también coinciden con otras palabras que significan lo mismo. Por ejemplo, "preferencias" encuentra **Abrir ajustes**. Si Obsidian no está en español, aún puedes encontrar los comandos integrados por sus nombres en inglés.
+
 A partir de la **versión 1.8.3**, los comandos usados recientemente aparecen en la parte superior de la Paleta de comandos. Sin embargo, estos comandos usados recientemente siguen sujetos al algoritmo de _coincidencia difusa_. Cuando comienzas a filtrar, los comandos más cortos tendrán prioridad sobre los usados recientemente.
 
 ## Comandos fijados
@@ -25,6 +27,12 @@ Puedes fijar comandos de uso frecuente en la parte superior de la Paleta de coma
 > Si deseas ejecutar rápidamente comandos de uso frecuente, también puedes [[Teclas de acceso rápido#Configurar atajos de teclado|configurar atajos de teclado]] para ellos.
 
 ### Fijar un comando
+
+En la Paleta de comandos, haz clic derecho en un comando, o mantenlo presionado en el móvil, y luego selecciona **Fijar**. En iPhone con la [[Aplicación móvil#Interfaz nativa|interfaz nativa]], también puedes deslizar hacia la izquierda sobre el comando.
+
+El mismo menú tiene **Desfijar** para los comandos fijados. Si tienes un teclado físico, también tiene **Ir a los atajos de teclado**, donde puedes configurar un atajo de teclado.
+
+Para fijar un comando desde los ajustes:
 
 1. Abre **[[Configuración]]**.
 2. En la barra lateral, haz clic en **Paleta de comandos** bajo **Opciones de complementos**.

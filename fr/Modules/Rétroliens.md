@@ -1,6 +1,6 @@
 ---
 permalink: plugins/backlinks
-description: Avec le module Rétroliens, vous pouvez voir tous les liens retour de la note active.
+description: 'Avec le module Rétroliens, vous pouvez voir tous les liens retour de la note active.'
 publish: true
 mobile: false
 aliases:
@@ -66,4 +66,6 @@ Pour afficher les liens retour dans une note :
 1. Ouvrez la [[Palette de commandes]].
 2. Sélectionnez **Rétroliens : Activer/désactiver les liens retour dans le document**.
 
-Ou activez **Liens retour dans le document** dans les options du module Rétroliens pour activer automatiquement les liens retour lorsque vous ouvrez une nouvelle note.
+Sur ordinateur, vous pouvez également faire un clic droit dans la marge de la note et sélectionner **Rétroliens**.
+
+Pour afficher les liens retour dans toutes les notes, activez **Afficher les rétroliens au bas des notes** dans les options du module Rétroliens.
