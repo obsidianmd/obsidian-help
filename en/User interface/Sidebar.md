@@ -23,8 +23,8 @@ On desktop and larger tablets, open a collapsed sidebar by selecting the left ex
 
 On mobile and smaller tablets, you can open hidden sidebars in the following ways:
 
-- Swipe left or right
-- Select the left expand ![[obsidian-icon-side-bar-left.svg#icon]] icon (left sidebar only)
+- Swipe right for the left sidebar, or left for the right sidebar
+- Select the left expand ![[obsidian-icon-side-bar-left.svg#icon]] or right expand ![[obsidian-icon-side-bar-right.svg#icon]] icon at the top of the screen
 - Use the *Toggle left* or *Toggle right* [[Command palette]] options. 
 
 ## Tabs

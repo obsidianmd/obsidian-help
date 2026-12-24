@@ -9,7 +9,7 @@ Quick switcher is a [[Core plugins|core plugin]] that lets you search and open n
 There are several ways to open Quick Switcher, when it's enabled:
 - Press `Ctrl+O` (or `Cmd+O` on macOS) to open the Quick switcher;
 - On desktop, select **File** → **Open Quickly...** in the app menu;
-- On phones, when you're not editing a note, select ![[lucide-search.svg#icon]] in the [[Mobile app#Navigation bar|navigation bar]].
+- On phones, when you're not editing a note, select ![[lucide-search.svg#icon]] in the [[Navigation#Navigation bar|navigation bar]].
 
 ## Open a note with Quick switcher
 

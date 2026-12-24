@@ -29,6 +29,6 @@ In the Obsidian mobile app the workspace includes:
 - [[Tabs]] managed from the navigation bar on phones, or the top of the screen on tablets
 - [[More options menu#Mobile|More options menu]] for the active note
 - [[Sidebar|Sidebars]] (opened using left and right swipe gestures)
-- [[Mobile app#Navigation bar|Navigation bar]] at the bottom of the screen, on phones
-- [[Ribbon]] in the navigation bar on phones with the [[Mobile app#Native interface|native interface]] off, or on the left on tablets
+- [[Navigation#Navigation bar|Navigation bar]] at the bottom of the screen, on phones
+- [[Ribbon]] on the left, on tablets
 - [[Keyboard#Editor toolbar|Editor toolbar]] above the keyboard when editing

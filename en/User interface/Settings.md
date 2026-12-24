@@ -376,7 +376,7 @@ Navigation buttons float over the content instead of being anchored. With the na
 
 #### Navigation
 
-Choose the buttons along the bottom of the screen. Available on phones with **Native interface** on, except iPhone Duo. Learn how to [[Mobile app#Customize the navigation bar|customize the navigation bar]].
+Choose the buttons along the bottom of the screen. Available on phones with **Native interface** on, except iPhone Duo. Learn how to [[Navigation#Navigation bar|customize the navigation bar]].
 
 #### Editor toolbar
 
