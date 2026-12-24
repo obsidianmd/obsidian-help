@@ -11,7 +11,7 @@ The ribbon functions as a space for common commands within Obsidian.
 
 On desktop, it's located in the [[Sidebar#Open hidden sidebars|left Sidebar]] and remains visible even when the left Sidebar is closed. New vaults hide the ribbon on desktop. To turn it on, see [[#Show the ribbon]].
 
-On mobile, you can access the [[Mobile app#Ribbon actions|Ribbon Actions]] by tapping the **Menu option** ![[lucide-menu.svg#icon]] at the bottom-right corner of the app when you're not editing a note.
+On phones with the [[Mobile app#Native interface|native interface]], there's no ribbon. With it off, open the ribbon actions by selecting **Open menu** ![[lucide-menu.svg#icon]] in the [[Mobile app#Navigation bar|navigation bar]]. On tablets, the ribbon is on the left, like on desktop, when **Show ribbon** is on.
 
 ## Actions
 
@@ -19,7 +19,7 @@ Each action is represented by an icon in the ribbon. Hovering over these icons w
 
 When the ribbon is hidden, you can run most of its actions from the [[Command palette]]. The vault switcher, help, and [[Settings]] are in the [[Manage vaults|Vault profile]] at the bottom of the left sidebar.
 
-In the mobile version, you can configure a quick access action on the ribbon. For more information, see the [[#Mobile|mobile section]] and [[Mobile app]].
+On phones with the native interface off, you can configure a quick access action on the ribbon. For more information, see the [[#Mobile|mobile section]] and [[Mobile app]].
 
 ## Customize the ribbon
 
@@ -52,6 +52,9 @@ To show the ribbon on the left side of the window, use any of these:
 > If you're using a community theme or custom CSS, make sure it does not hide the ribbon through custom style rules.
 
 ### Mobile
+
+> [!note] Native interface
+> These settings are hidden on phones with the native interface. Customize the [[Mobile app#Customize the navigation bar|navigation bar]] instead.
 
 In the mobile version of Obsidian, you can perform quick access actions, rearrange items, and customize the ribbon menu. To access these customizations, follow these steps:
 

@@ -65,4 +65,6 @@ To show backlinks in a note:
 1. Open the [[Command palette]].
 2. Select **Backlinks: Toggle backlinks in document**.
 
-Or, enable **Backlink in document** under the Backlinks plugin options to automatically toggle backlinks when you open a new note.
+On desktop, you can also right-click the margin of the note and select **Backlinks**.
+
+To show backlinks in every note, turn on **Show backlinks at the bottom of notes** in the Backlinks plugin options.

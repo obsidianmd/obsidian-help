@@ -1,5 +1,5 @@
 ---
-description: Learn about mobile-specific features in Obsidian, including the mobile toolbar, quick actions, and navigation bar.
+description: Learn about mobile-specific features in Obsidian, including the native interface, navigation bar, editor toolbar, and pull-down command.
 mobile: true
 permalink: mobile
 publish: true
@@ -9,7 +9,7 @@ cssclasses:
 
 Obsidian mobile apps are available for [[iOS and iPadOS]] and [[Android]]. You can download them from the [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) and [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
-Obsidian works similarly on mobile as it does on desktop, but has a few unique features such as widgets, toolbar, and quick action.
+Obsidian works similarly on mobile as it does on desktop, but has a few unique features such as widgets, a navigation bar, an editor toolbar, and a pull-down command.
 
 ## Widgets, shortcuts, and Siri
 
@@ -20,75 +20,72 @@ For mobile and OS-specific features, see the following pages:
 - [[Widgets]]
 - [[Quick capture]]
 - [[Share sheet]]
+- [[Keyboard]]
 
+## Native interface
 
-## Mobile toolbar
+On phones, Obsidian can use your system's own interface. The native interface is on by default and needs one of these:
 
-Mobile toolbar is a customization toolbar for editing notes.
+- **iPhone** — iOS 26 or later. Uses iOS buttons, menus, dialogs, and search fields.
+- **Android phones** — Android 12 or later. Uses Android's bars, menus, and dialogs in your theme's colors.
 
-When editing a note, you will notice a row of icons at the bottom of the app. The default arrangement of actions provides quick access to commonly used functionalities. You can customize them as well.
+On iPhone, your [[Themes|theme]] doesn't change the native buttons and menus.
 
-> [!tip] Scroll the toolbar
-> If you have lots of actions on the toolbar, you can swipe left and right on the toolbar to reveal more actions.
-
-### Customize mobile toolbar
-
-In the mobile toolbar, select **Configure mobile toolbar** ![[lucide-wrench.svg#icon]] to open its settings.
-
-You can also open **[[Settings]] → Interface → Configure mobile toolbar**.
-
-Under **Manage toolbar options**, use the grip handles to reorder actions and the remove buttons to remove them. Select an action under **More toolbar options** to add it.
-
-### Add command to mobile toolbar
-
-In addition to editing actions, you can add global commands such as **Change theme**.
-
-1. Open **[[Settings]] → Interface → Configure mobile toolbar**.
-2. Under **Manage toolbar options**, select **Add a command...**.
-3. Search for the command you want to add.
-4. Select the command to add it to the end of the toolbar.
-
-## Quick Action
-
-On the mobile app, you can define one action that gets invoked by pulling down from the top of the app, similar to how you would pull to refresh on social media apps.
-
-Quick Action defaults to open [[Command palette]].
-
-### Customize Quick Action
-
-1. Open Settings.
-2. Choose **Interface**.
-3. Under **Configure mobile Quick Action**, tap **Configure**.
-4. Type the name of the command.
-5. Select the command you’d like to set.
-6. Close the setting page.
-
-Now, when you pull down from the top, the new Quick Action will be invoked.
+To use Obsidian's own interface on either system, open **[[Settings]] → Interface** and turn off **Native interface**.
 
 ## Navigation bar
 
-The navigation bar on mobile helps you navigate the app. The navigation bar shows up when you’re not editing the app.
+The navigation bar is at the bottom of the screen on phones. It shows when you're not editing.
 
-With the **Toggle keyboard** toolbar option, you can close the mobile toolbar and switch to the navigation bar instead.
+With the native interface, the navigation bar has these buttons by default:
 
-### Go back or forward
+- **Tabs** shows your open tabs. Press and hold it to open a new tab or close tabs.
+- ![[lucide-search.svg#icon]] **Quick switcher** finds or creates a note. See [[Quick switcher]].
+- ![[lucide-chevron-left.svg#icon]] **Back** and ![[lucide-chevron-right.svg#icon]] **Forward** move through the tab's history. They only appear when there's somewhere to go. Press and hold either one to see the history.
+- ![[lucide-plus.svg#icon]] **New** creates a note, [[Introduction to Bases|base]], or [[Canvas|canvas]], or opens [[Quick capture]].
 
-On the navigation bar, the first two options helps you go back ![[lucide-chevron-left.svg#icon]] or forward ![[lucide-chevron-right.svg#icon]]. If one of the options is not available, the icon is greyed out.
+### Switch tabs
 
-### Create or find note
+Swipe left or right on the navigation bar to move to the next or previous tab. This works with the native interface on or off.
 
-The middle plus in circle icon lets you create a new note or switch to an existing note. This is equivalent to opening [[Quick switcher]].
+To see all your tabs, select the tabs button. For more about tabs, see [[Tabs]].
 
-### Tab management
+### Customize the navigation bar
 
-The second icon to the right shows you how many tabs are currently open. The icon looks like a number in a box and indicates how many tabs open.
+You can choose which buttons appear in the navigation bar, and add any command. This setting needs the native interface, and isn't available on iPhone Duo.
 
-When you tap it, you’ll be able to switch to any open tab. You can also open a new tab.
+1. Open **[[Settings]] → Interface → Navigation**.
+2. Drag a button to move it, or remove the ones you don't use.
+3. Select **Add a command...** to add a button for a command.
+
+Buttons that don't fit go in a **More options** ![[lucide-more-horizontal.svg#icon]] menu next to the **New** button, which always stays on the bar.
+
+To bring back a default button, select it under **Defaults**. To undo all your changes, select **Restore default**.
 
 ### Ribbon actions
 
-The mobile app has no [[Ribbon]]. Instead, the ribbon actions will be available when you tap **Open menu** ![[lucide-menu.svg#icon]], the last option on the navigation bar.
+With the native interface on, phones don't have a ribbon menu. Run those actions from the [[Command palette]], or add them to the navigation bar.
+
+With the native interface off, select **Open menu** ![[lucide-menu.svg#icon]] at the end of the navigation bar. See [[Ribbon#Mobile|Customize the ribbon on mobile]].
 
 ### Sidebars
 
 For detailed information about how sidebars work on mobile, see [[Sidebar#Open hidden sidebars#Mobile and smaller tablets|Opening sidebars on mobile]].
+
+## iPhone Duo
+
+Obsidian works with iPhone Duo folded and unfolded. The navigation buttons are in the vertical bar, in a fixed order. When it's unfolded, a sidebar or split panes can sit next to your note.
+
+## Editor toolbar
+
+The editor toolbar is the row of buttons above the keyboard. It also opens the formatting keyboard and the Markdown Gamepad. See [[Keyboard]].
+
+## Pull-down command
+
+Pull down from the top of a note to run a command. By default, this opens the [[Command palette]].
+
+To choose a different command:
+
+1. Open **[[Settings]] → Interface**.
+2. Next to **Pull-down command**, select **Configure**.
+3. Search for the command you want, and then select it.

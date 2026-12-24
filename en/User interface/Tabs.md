@@ -15,7 +15,7 @@ Tabs in Obsidian work much like tabs in other apps, such as web browsers.
 You can open as many tabs as you want in Obsidian. You can also arrange tabs to create custom layouts that persist until the next time you open the app.
 
 > [!note] Mobile tabs
-> On mobile, you can manage open tabs from the tab counter in the [[Mobile app#Navigation bar|Navigation bar]].
+> On phones, open the tab switcher from the tabs button in the [[Mobile app#Navigation bar|navigation bar]], or [[Mobile app#Switch tabs|swipe the navigation bar]] to switch tabs. On tablets, tabs are at the top of the screen, like on desktop.
 
 ## Open a new tab
 

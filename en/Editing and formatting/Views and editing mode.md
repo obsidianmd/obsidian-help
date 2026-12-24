@@ -19,6 +19,8 @@ Obsidian lets you control how you read and edit notes written in Markdown using 
 > [!note] Note
 > By default, Obsidian opens new tabs in editing mode. You can change this under **[[Settings]] → Editor → Default view for new tabs**.
 
+Menus and settings use shorter names: **Read** for Reading view, **Edit** for Live Preview, and **Source** for Source mode. Some menus only list **Read** and **Source**.
+
 ## Reading view
 
 *Reading view* shows your note without Markdown syntax, offering a clean, readable format for focused review.
@@ -26,7 +28,8 @@ Obsidian lets you control how you read and edit notes written in Markdown using 
 To switch to *Reading view*:
 
 - Click the view switcher ![[lucide-book-icon.svg#icon]] in the upper-right corner of the editor.
-- Or click the interactive status icon ![[lucide-edit-3.svg#icon]] or ![[lucide-code-xml.svg#icon]] in the status bar and select **Reading view**.
+- Or click the interactive status icon ![[lucide-edit-3.svg#icon]] or ![[lucide-code-xml.svg#icon]] in the status bar and select **Read**.
+- Or select **More options** ![[lucide-more-horizontal.svg#icon]] and then **Read**.
 - Or press `Ctrl+E` (`Cmd+E` on macOS).
 
 > [!note] Note
@@ -50,12 +53,9 @@ While in *Editing view*, the *Editing mode* defines, how Markdown is displayed. 
 To switch to *Live Preview*:
 
 - Click the view switcher ![[lucide-edit-3.svg#icon]] in the upper-right corner of the editor.
-- Or click the interactive status icon ![[lucide-book-icon.svg#icon]] or ![[lucide-code-xml.svg#icon]] in the status bar and select **Live Preview**.
+- Or click the interactive status icon ![[lucide-book-icon.svg#icon]] or ![[lucide-code-xml.svg#icon]] in the status bar and select **Edit**.
 - Or press `Ctrl+E` (`Cmd+E` on macOS).
-- Or use the [[Command palette|command]] **Toggle Reading view**.
-
-> [!note] Note
-> By default, editing view is set to *Live Preview*. You can change this under **[[Settings]] → Editor → Default editing mode**.
+- Or use the [[Command palette|command]] **Toggle reading view**.
 
 > [!tip] In many cases, Live Preview can eliminate the need to switch to [[#Reading view]].
 
@@ -64,17 +64,14 @@ To switch to *Live Preview*:
 *Source mode* displays all Markdown syntax exactly as written. Use it if you prefer plain text or need precise formatting control.
 
 To switch to *Source mode*:
-- Click the interactive status icon ![[lucide-book-icon.svg#icon]] or ![[lucide-edit-3.svg#icon]]  in the status bar and select **Source mode**.
+
+- Click the interactive status icon ![[lucide-book-icon.svg#icon]] or ![[lucide-edit-3.svg#icon]] in the status bar and select **Source**.
+- Or select **More options** ![[lucide-more-horizontal.svg#icon]] and then **Source**.
+- Or use the [[Command palette|command]] **Toggle source mode**.
 
 > [!note] Note
-> By default, editing view is set to *Live Preview*. Change this to *Source mode* under **[[Settings]] → Editor → Default editing mode**.
-> 
-> To switch to *Source mode*, now additionally you can:
-> 
-> - Click the view switcher ![[lucide-edit-3.svg#icon]] in the upper right corner of your note.
-> - Or press `Ctrl+E` (`Cmd+E` on macOS).
-> - Or use the [[Command palette|command]] **Toggle Reading view**.
+> To open new tabs in *Source mode*, set **[[Settings]] → Editor → Default view for new tabs** to **Source**.
 
 > [!tip] Toggle *Editing mode*
-> To toggle between *Live Preview* and *Source mode* quickly, you can set a [[Hotkeys|Hotkey]] for the [[Command palette|command]] **Toggle Live Preview/Source mode**.
+> To toggle between *Live Preview* and *Source mode* quickly, set a [[Hotkeys|keyboard shortcut]] for the [[Command palette|command]] **Toggle source mode**.
 
