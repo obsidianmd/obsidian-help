@@ -18,8 +18,8 @@ En escritorio y tabletas más grandes, abre una barra lateral contraída selecci
 
 En móvil y tabletas más pequeñas, puedes abrir las barras laterales ocultas de las siguientes maneras:
 
-- Deslizar hacia la izquierda o la derecha
-- Seleccionar el icono de expandir izquierda ![[obsidian-icon-side-bar-left.svg#icon]] (solo barra lateral izquierda)
+- Deslizar hacia la derecha para abrir la barra lateral izquierda o hacia la izquierda para abrir la barra lateral derecha
+- Seleccionar el ícono de expandir izquierda ![[obsidian-icon-side-bar-left.svg#icon]] o expandir derecha ![[obsidian-icon-side-bar-right.svg#icon]] en la parte superior de la pantalla
 - Usar las opciones *Alternar barra lateral izquierda* o *Alternar barra lateral derecha* de la [[Paleta de comandos]].
 
 ## Pestañas

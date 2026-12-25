@@ -77,7 +77,7 @@ tags:
 
 ## Chèn mẫu vào ghi chú đang hoạt động
 
-> [!todo] [[#Thiết lập thư mục mẫu]] trước khi chèn mẫu.
+> [!todo] [[#Thiết lập thư mục mẫu]] trước khi chèn mẫu. Lệnh **Chèn mẫu** chỉ xuất hiện khi bạn đã thiết lập thư mục mẫu và đang chỉnh sửa một ghi chú.
 
 1. Trên thanh công cụ, chọn **Chèn mẫu**.
 2. Chọn mẫu để chèn tại vị trí con trỏ trong ghi chú đang hoạt động.
@@ -85,6 +85,8 @@ tags:
 Để chèn mẫu bằng [[Khay lệnh]] hoặc [[Phím tắt#Thiết lập phím tắt|phím tắt tùy chỉnh]], sử dụng lệnh `Mẫu: Chèn mẫu`.
 
 Nội dung của mẫu được chèn tại vị trí con trỏ hiện tại. Nếu con trỏ của bạn không ở trong phần nội dung ghi chú, nội dung sẽ được chèn tại vị trí con trỏ cuối cùng.
+
+Để mọi ghi chú mới đều bắt đầu từ cùng một mẫu, hãy thiết lập [[Cài đặt#Mẫu mặc định cho ghi chú mới|mẫu mặc định cho ghi chú mới]].
 
 ### Thuộc tính mẫu
 

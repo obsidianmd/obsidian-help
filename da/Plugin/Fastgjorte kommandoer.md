@@ -17,6 +17,8 @@ For at køre en kommando fra kommandopaletten skal du:
 > [!tip]
 >Kommandopaletten understøtter _fuzzysøgning_, som lader sig søge efter kommandoer selvom du ikke kender dets præcise navn. Fx. kan du skrive "gnf" for at finde kommandoen "**G**em **n**uværende **f**il".
 
+Nogle kommandoer kan også findes ved at søge på andre ord med samme betydning. Du kan for eksempel søge efter "preferences" for at finde **Åbn indstillinger**. Selvom Obsidian bruger et andet sprog end engelsk, kan du stadig finde indbyggede kommandoer ved at søge på deres engelske navne.
+
 ## Fastgjorte kommandoer
 
 Du kan fastgøre ofte benyttede kommandoer til toppen af kommandopaletten, så du kan tilgå dem hurtigt, så du ikke behøver at søge efter dem efter navn.
@@ -25,6 +27,12 @@ Du kan fastgøre ofte benyttede kommandoer til toppen af kommandopaletten, så d
 > Hvis du vil kunne køre ofte benyttede kommandoer hurtigt, kan du [[Genvejstaster|associere genvejstaster]] med dem.
 
 ### Fastgør en kommando
+
+Højreklik på en kommando i kommandopaletten, eller tryk på den og hold den nede på mobil, og vælg derefter **Fastgør**. På iPhone med [[Mobilapp#Systemets brugerflade|systemets brugerflade]] kan du også stryge til venstre på kommandoen.
+
+I samme menu kan du vælge **Frigør** for fastgjorte kommandoer. Hvis du har et fysisk tastatur, kan du også vælge **Gå til genvejstaster**, hvor du kan angive en genvejstast.
+
+Sådan fastgør du en kommando fra indstillingerne:
 
 1. Åben **Indstillinger**
 2. Vælg **Komandopalette** i sidepanelet under **Kerne plugins**

@@ -11,14 +11,13 @@ Når du velger notatet du vil slå sammen med, kan du velge mellom følgende met
 
 - `Enter`: Legger kildenotatet til på _slutten_ av målnotatet.
 - `Shift+Enter`: Legger kildenotatet til i _starten_ av målnotatet.
-- `Ctrl+Enter` (eller `Cmd+Enter` på macOS): Oppretter et nytt notat med innholdet fra kildenotatet.
 
 For å slå sammen det aktive notatet med et annet notat i hvelvet ditt:
 
 **Filutforsker**
 
 1. I filutforskeren, høyreklikk på notatet du vil slå sammen.
-2. Klikk på **Slå sammen hele filen med...**.
+2. Klikk på **Slå sammen filen med...**.
 3. Velg notatet du vil slå sammen med.
 4. Klikk på **Slå sammen** for å bekrefte.
 
@@ -29,8 +28,16 @@ For å slå sammen det aktive notatet med et annet notat i hvelvet ditt:
 3. Velg notatet du vil slå sammen med.
 4. Klikk på **Slå sammen** for å bekrefte.
 
+Før sammenslåingen ber Notatbygger deg om å bekrefte og forteller hva som skjer med kildenotatet. For å beholde begge notatene og samle innholdet i et eget notat, velg **Til nytt notat** i stedet for **Slå sammen**.
+
 > [!tip] Tips
-> Som standard ber Notatkomponist deg om å bekrefte ved sammenslåing av notater. Hvis du deaktiverer bekreftelsen og slår sammen et notat ved en feil, kan du fortsatt gjenopprette det med [[Filgjenoppretting]]-utvidelsen.
+> Hvis du slår sammen et notat ved en feil, kan du gjenopprette det med tillegget [[Filgjenoppretting]].
+
+### Slå sammen flere notater
+
+1. Marker to eller flere notater i filutforskeren. Hold inne `Alt` (eller `Option` på macOS) for å markere dem ett om gangen, eller `Shift` for å markere en sammenhengende rekke.
+2. Høyreklikk på utvalget og velg **Slå sammen N notater**, der N er antallet notater.
+3. Velg **Slå sammen** for å samle innholdet i det første notatet du markerte, eller **Til nytt notat** for å samle innholdet i et nytt notat og beholde originalene.
 
 ## Trekk ut notat
 

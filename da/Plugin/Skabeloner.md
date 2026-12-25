@@ -79,7 +79,7 @@ tags:
 
 ## Indsæt en skabelon i den aktive note
 
-> [!todo] [[#Indstil din skabelonmappe]] før du indsætter en skabelon.
+> [!todo] [[#Indstil din skabelonmappe]] før du indsætter en skabelon. Kommandoen **Indsæt skabelon** vises kun, når du har angivet skabelonmappen og er ved at redigere en note.
 
 1. I båndmenuen skal du vælge **Indsæt skabelon**
 2. Vælg den skabelon, som du vil indsætte på markørpositionen i den aktive note
@@ -87,6 +87,8 @@ tags:
 For at indsætte en skabelon ved hjælp af [[Kommandopalet|kommandopaletten]] eller [[Genvejstaster#Set a hotkey|en brugerdefineret tastaturgenvej]], brug kommandoen `Skabeloner: Indsæt skabelon`.
 
 Skabelonens indhold indsættes ved din nuværende markørposition. Hvis din markør ikke er i noteteksten, indsættes indholdet ved din seneste markørposition.
+
+Hvis du vil bruge den samme skabelon, hver gang du opretter en note, skal du angive en [[Indstillinger#Standardskabelon til nye noter|standardskabelon til nye noter]].
 
 ### Skabelon egenskaber
 

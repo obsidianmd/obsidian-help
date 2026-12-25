@@ -50,6 +50,8 @@ Düzenleyici görünümündeyken bir bağlantı oluşturmak için aşağıdaki y
 - Düzenleyicide bir metin seçin ve ardından `[[` yazın.
 - [[Komut Paleti]]'ni açın ve ardından Dahili link ekle'yi seçin.
 
+Bir bağlantıyı yeniden kullanmak için bağlantıya sağ tıklayın ve **Bağlantıyı kopyala** seçeneğini seçin. Kopyalanan bağlantı, kasanızın bağlantı biçimini kullanır.
+
 [[Kabul edilen dosya biçimleri|Kabul edilen dosya biçimlerinden]] herhangi birine bağlantı verebilirsiniz, ancak Markdown dışındaki dosya biçimlerine bağlantılar `[[Şekil 1.png]]` gibi bir dosya uzantısı içermelidir.
 
 > [!tip] Dahili bağlantının başına ünlem işareti (!) eklemek, bağlantılı içeriği gömmenizi sağlar. Daha fazla ayrıntı için [[Dosya gömme]] sayfasına bakın.

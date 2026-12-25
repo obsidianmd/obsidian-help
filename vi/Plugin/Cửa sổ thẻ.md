@@ -16,3 +16,17 @@ Plugin cung cấp các tùy chọn sau:
 - **Mở rộng tất cả** và **Thu gọn tất cả** mở rộng và thu gọn cấu trúc phân cấp thẻ lồng nhau.
 
 Bạn có thể chọn mở rộng hoặc thu gọn từng cấp lồng nhau riêng biệt bằng cách nhấp vào mũi tên bên cạnh nó.
+
+## Đổi tên thẻ
+
+Khi bạn đổi tên một thẻ, Obsidian cập nhật thẻ đó và mọi thẻ lồng bên dưới nó trong tất cả các ghi chú.
+
+1. Nhấp chuột phải vào thẻ hoặc nhấn và giữ thẻ trên thiết bị di động.
+2. Chọn **Đổi tên**.
+3. Nhập tên mới rồi nhấn `Enter`.
+
+Nếu tên mới đã tồn tại, Obsidian sẽ yêu cầu xác nhận trước khi hợp nhất hai thẻ.
+
+## Lồng thẻ
+
+Kéo một thẻ vào thẻ khác để lồng nó bên dưới thẻ đó. Bạn cũng có thể nhấp chuột phải vào thẻ hoặc nhấn và giữ thẻ trên thiết bị di động, rồi chọn **Di chuyển đến...**. Chọn thẻ cha hoặc chọn **Cấp cao nhất** để đưa thẻ ra khỏi cấu trúc lồng nhau. Để tìm hiểu thêm về thẻ lồng nhau, xem [[Chỉnh sửa và định dạng/Thẻ#Thẻ lồng nhau|Thẻ lồng nhau]].

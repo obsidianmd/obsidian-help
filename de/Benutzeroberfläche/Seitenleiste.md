@@ -18,8 +18,8 @@ Auf dem Desktop und größeren Tablets öffnest du eine eingeklappte Seitenleist
 
 Auf Mobilgeräten und kleineren Tablets kannst du nicht sichtbare Seitenleisten auf folgende Weise öffnen:
 
-- Nach links oder rechts wischen
-- Das Symbol zum Ausklappen links ![[obsidian-icon-side-bar-left.svg#icon]] auswählen (nur linke Seitenleiste)
+- Für die linke Seitenleiste nach rechts wischen oder für die rechte Seitenleiste nach links wischen
+- Am oberen Bildschirmrand das Symbol zum Ausklappen links ![[obsidian-icon-side-bar-left.svg#icon]] oder rechts ![[obsidian-icon-side-bar-right.svg#icon]] auswählen
 - Die Optionen *Linke Seitenleiste umschalten* oder *Rechte Seitenleiste umschalten* in der [[Befehlspalette]] verwenden.
 
 ## Tabs

@@ -18,8 +18,8 @@ Op de desktop en grotere tablets open je een ingeklapte zijbalk door het pictogr
 
 Op mobiel en kleinere tablets kun je verborgen zijbalken op de volgende manieren openen:
 
-- Naar links of rechts vegen
-- Het pictogram linkerzijbalk uitvouwen ![[obsidian-icon-side-bar-left.svg#icon]] selecteren (alleen linker zijbalk)
+- Naar rechts vegen voor de linkerzijbalk of naar links voor de rechterzijbalk
+- Bovenaan het scherm het icoon voor het uitvouwen van de linkerzijbalk ![[obsidian-icon-side-bar-left.svg#icon]] of de rechterzijbalk ![[obsidian-icon-side-bar-right.svg#icon]] selecteren
 - De opties *Links omschakelen* of *Rechts omschakelen* in het [[Opdrachtenpaneel|Opdrachtenpaneel]] gebruiken.
 
 ## Tabbladen

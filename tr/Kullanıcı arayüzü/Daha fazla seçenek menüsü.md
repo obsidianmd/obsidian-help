@@ -19,7 +19,7 @@ Masaüstünde, notun sekmesine sağ tıklayabilirsiniz. Bu menü aynı öğeleri
 
 ### Görünüm ve düzen
 
-- **Okuma görünümü** ve **Kaynak modu**, notun nasıl göründüğünü ve nasıl düzenlediğinizi değiştirir. Bkz. [[Görünümler ve düzenleme modu]].
+- **Okuma** ve **Kaynak**, notun nasıl göründüğünü ve nasıl düzenlediğinizi değiştirir. Bkz. [[Görünümler ve düzenleme modu]].
 - **Yeni pencerede aç**, notu kendi penceresinde açar. Bkz. [[Açılır pencereler]].
 
 ### Notu yönetme
@@ -27,7 +27,7 @@ Masaüstünde, notun sekmesine sağ tıklayabilirsiniz. Bu menü aynı öğeleri
 - **Yeniden adlandır**, not adını değiştirir. Bkz. [[Notları yönet#Bir notu yeniden adlandırma|Bir notu yeniden adlandırma]].
 - **Dosyayı şuraya taşı...**, notu başka bir klasöre taşır. Bkz. [[Dosya Gezgini]].
 - **Yer işaretleri...**, notu yer imlerinize ekler. Yer İmleri eklentisini gerektirir. Bkz. [[Yer İmleri#Yer imi ekleme|Yer imi ekleme]].
-- **Dosyanın tamamını şununla birleştir...**, notu başka bir notla birleştirir. Not Oluşturucu eklentisini gerektirir. Bkz. [[Not Oluşturucu#Notları birleştirme|Notları birleştirme]].
+- **Dosyayı şununla birleştir...**, notu başka bir notla birleştirir. Not Oluşturucu eklentisini gerektirir. Bkz. [[Not Oluşturucu#Notları birleştirme|Notları birleştirme]].
 - **Mevcut dosyayı yayımla**, notu sitenizde yayınlar. Obsidian Publish gerektirir.
 - **Publish URL'sini Kopyala**, yayınlanmış notun adresini kopyalar. Obsidian Publish gerektirir.
 - **Dosya özellikleri ekle**, nota bir özellik ekler. Bkz. [[Özellikler]].
@@ -73,10 +73,10 @@ Mobilde, notta **Daha fazla seçenek**'i seçin. Menü, masaüstü sekme menüs�
 
 Bu öğeler masaüstündeki gibi çalışır.
 
-- **Okuma görünümü** ve **Kaynak modu**
+- **Okuma** ve **Kaynak**
 - **Yeniden adlandır**
 - **Dosyayı şuraya taşı...**
-- **Dosyanın tamamını şununla birleştir...**
+- **Dosyayı şununla birleştir...**
 - **Dosya özellikleri ekle**
 - **Notta bul**
 - **Yolu kopyala**, **Obsidian URL'si olarak** ve **kasa klasöründen** seçenekleriyle

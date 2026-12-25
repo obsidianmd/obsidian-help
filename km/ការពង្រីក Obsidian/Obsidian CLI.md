@@ -1,114 +1,158 @@
 ---
 permalink: cli
-description: អ្វីគ្រប់យ៉ាងដែលអ្នកអាចធ្វើបាននៅក្នុង Obsidian អាចធ្វើបានពីបន្ទាត់ពាក្យបញ្ជា។
+description: អ្វីៗទាំងអស់ដែលអ្នកអាចធ្វើក្នុង Obsidian ក៏អាចធ្វើបានតាមបន្ទាត់ពាក្យបញ្ជាដែរ។
 ---
-Obsidian CLI គឺជាចំណុចប្រទាក់បន្ទាត់ពាក្យបញ្ជាដែលអនុញ្ញាតឱ្យអ្នកគ្រប់គ្រង Obsidian ពី terminal របស់អ្នកសម្រាប់ការសរសេរស្គ្រីប ស្វ័យប្រវត្តិកម្ម និងការរួមបញ្ចូលជាមួយឧបករណ៍ខាងក្រៅ។
+Obsidian CLI គឺជាចំណុចប្រទាក់បន្ទាត់ពាក្យបញ្ជាដែលអនុញ្ញាតឱ្យអ្នកបញ្ជា Obsidian ពីស្ថានីយរបស់អ្នក ដើម្បីសរសេរស្គ្រីប ធ្វើការងារដោយស្វ័យប្រវត្តិ និងរួមបញ្ចូលជាមួយឧបករណ៍ខាងក្រៅ។
 
-អ្វីដែលអ្នកអាចធ្វើនៅក្នុង Obsidian អ្នកអាចធ្វើពីបន្ទាត់ពាក្យបញ្ជា។ Obsidian CLI រួមបញ្ចូលទាំង [[#Developer commands|ពាក្យបញ្ជាអ្នកអភិវឌ្ឍន៍]] ដើម្បីចូលប្រើឧបករណ៍អ្នកអភិវឌ្ឍន៍ ពិនិត្យធាតុ ថតរូបអេក្រង់ ផ្ទុកកម្មវិធីជំនួយឡើងវិញ និងច្រើនទៀត។
+អ្វីៗដែលអ្នកអាចធ្វើក្នុង Obsidian អ្នកក៏អាចធ្វើតាមបន្ទាត់ពាក្យបញ្ជាបានដែរ។ Obsidian CLI ក៏មាន [[#ពាក្យបញ្ជាសម្រាប់អ្នកអភិវឌ្ឍន៍|ពាក្យបញ្ជាសម្រាប់អ្នកអភិវឌ្ឍន៍]] ដើម្បីចូលប្រើឧបករណ៍អភិវឌ្ឍន៍ ពិនិត្យធាតុ ថតរូបអេក្រង់ ផ្ទុកកម្មវិធីជំនួយឡើងវិញ និងធ្វើការងារផ្សេងទៀត។
 
 ![[obsidian-cli.mp4#interface]]
 
 > [!warning] ត្រូវការកម្មវិធីដំឡើង Obsidian 1.12
-> ការប្រើប្រាស់ CLI ត្រូវការកម្មវិធីដំឡើង Obsidian 1.12។ សូមមើល [[អាប់ដេត Obsidian#Installer updates|ការណែនាំអំពីការអាប់ដេតកំណែកម្មវិធីដំឡើង]]។
+> ដើម្បីប្រើ CLI អ្នកត្រូវការកម្មវិធីដំឡើង Obsidian 1.12។ សូមមើល [[អាប់ដេត Obsidian#ការអាប់ដេតកម្មវិធីដំឡើង|មគ្គុទ្ទេសក៍អាប់ដេតកំណែកម្មវិធីដំឡើង]]។
 
 ## ដំឡើង Obsidian CLI
 
-ធ្វើបច្ចុប្បន្នភាពទៅ [[អាប់ដេត Obsidian|កំណែកម្មវិធីដំឡើង Obsidian]] ចុងក្រោយបំផុត (1.12.7+)។
+ដំឡើងកំណែទៅ [[អាប់ដេត Obsidian|កំណែកម្មវិធីដំឡើង Obsidian]] ចុងក្រោយបំផុត (1.12.7 ឬថ្មីជាងនេះ)។
 
-បើកដំណើរការ Obsidian CLI នៅក្នុង Obsidian៖
+បើកដំណើរការ Obsidian CLI ក្នុង Obsidian៖
 
-1. ទៅកាន់ **Settings** → **General**។
-2. បើកដំណើរការ **Command line interface**។
-3. ធ្វើតាមការណែនាំដើម្បីចុះឈ្មោះ Obsidian CLI។
+1. ចូលទៅ **ការកំណត់** → **ទូទៅ**។
+2. បើកដំណើរការ **ចំណុចប្រទាក់បន្ទាត់ពាក្យបញ្ជា**។
+3. អនុវត្តតាមសេចក្ដីណែនាំនៅលើអេក្រង់ ដើម្បីចុះឈ្មោះ Obsidian CLI។
 
-ប្រសិនបើអ្នកជួបបញ្ហាក្នុងការដំឡើង Obsidian CLI សូមមើល [[#Troubleshooting]]។
+ប្រសិនបើអ្នកជួបបញ្ហាក្នុងការដំឡើង Obsidian CLI សូមមើល [[#ការដោះស្រាយបញ្ហា]]។
 
-## ចាប់ផ្តើម
+## ចាប់ផ្តើមប្រើ
 
-Obsidian CLI គាំទ្រទាំងពាក្យបញ្ជាតែមួយ និងចំណុចប្រទាក់អ្នកប្រើ terminal (TUI) ដែលមានជំនួយអន្តរកម្ម និង autocomplete។
+Obsidian CLI អនុញ្ញាតឱ្យអ្នកដំណើរការពាក្យបញ្ជាម្តងមួយៗ ឬប្រើចំណុចប្រទាក់អ្នកប្រើក្នុងស្ថានីយ (TUI) ដែលមានជំនួយអន្តរកម្ម និងការបំពេញស្វ័យប្រវត្តិ។
 
 > [!info] កម្មវិធី Obsidian ត្រូវតែកំពុងដំណើរការ
-> Obsidian CLI ត្រូវការឱ្យកម្មវិធី Obsidian កំពុងដំណើរការ។ ប្រសិនបើ Obsidian មិនកំពុងដំណើរការទេ ពាក្យបញ្ជាដំបូងដែលអ្នកដំណើរការនឹងបើក Obsidian។
+> ដើម្បីប្រើ Obsidian CLI កម្មវិធី Obsidian ត្រូវតែកំពុងដំណើរការ។ បើ Obsidian មិនទាន់ដំណើរការ ពាក្យបញ្ជាដំបូងដែលអ្នកដំណើរការនឹងបើក Obsidian។
 >
-> កំពុងស្វែងរកការ sync ដោយមិនប្រើកម្មវិធី desktop? សូមមើល [[Obsidian Headless|Obsidian Headless]]។
+> ចង់ធ្វើសមកាលកម្មដោយមិនប្រើកម្មវិធីកុំព្យូទ័រមែនទេ? សូមមើល [[Obsidian Headless|Obsidian Headless]]។
 
 ### ដំណើរការពាក្យបញ្ជា
 
 ដំណើរការពាក្យបញ្ជាមួយដោយមិនបើក TUI៖
 
 ```shell
-# ដំណើរការពាក្យបញ្ជា help
+# Run the help command
 obsidian help
 ```
 
-### ប្រើចំណុចប្រទាក់ terminal
+### ប្រើចំណុចប្រទាក់ស្ថានីយ
 
-ប្រើ TUI ដោយវាយ `obsidian`។ ពាក្យបញ្ជាបន្តបន្ទាប់អាចវាយដោយមិនចាំបាច់មាន `obsidian`។
+បញ្ចូល `obsidian` ដើម្បីបើក TUI។ ពេលបញ្ចូលពាក្យបញ្ជាបន្ទាប់ អ្នកអាចរំលង `obsidian` បាន។
 
 ```shell
-# បើក TUI បន្ទាប់មកដំណើរការ help
+# Open the TUI, then run help
 obsidian
 help
 ```
 
-TUI គាំទ្រ autocomplete ប្រវត្តិពាក្យបញ្ជា និងការស្វែងរកថយក្រោយ។ ប្រើ `Ctrl+R` ដើម្បីស្វែងរកប្រវត្តិពាក្យបញ្ជារបស់អ្នក។ សូមមើល [[#Keyboard shortcuts]] សម្រាប់ផ្លូវកាត់ទាំងអស់ដែលមាន។
+TUI គាំទ្រការបំពេញស្វ័យប្រវត្តិ ប្រវត្តិពាក្យបញ្ជា និងការស្វែងរកថយក្រោយ។ ប្រើ `Ctrl+R` ដើម្បីស្វែងរកក្នុងប្រវត្តិពាក្យបញ្ជារបស់អ្នក។ សូមមើល [[#ផ្លូវកាត់ក្តារចុច]] សម្រាប់ផ្លូវកាត់ទាំងអស់ដែលអាចប្រើបាន។
 
 ## ឧទាហរណ៍
 
-នេះជាឧទាហរណ If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If
+ខាងក្រោមនេះជាឧទាហរណ៍មួយចំនួននៃអ្វីដែលអ្នកអាចធ្វើជាមួយ Obsidian CLI។
 
-នេះជាឧទាហរណ If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If If
+### ការប្រើប្រាស់ប្រចាំថ្ងៃ
 
-## How to
+```shell
+# Open today's daily note
+obsidian daily
 
-### Use parameters and flags
+# Add a task to your daily note
+obsidian daily:append content="- [ ] Buy groceries"
 
-Commands can use **parameters** and **flags**. Most commands do not require any parameters or flags. Required parameters are marked as `required`. For example:
+# Search your vault
+obsidian search query="meeting notes"
+
+# Read the active file
+obsidian read
+
+# List all tasks from your daily note
+obsidian tasks daily
+
+# Create a new note from a template
+obsidian create name="Trip to Paris" template=Travel
+
+# List all tags in your vault with counts
+obsidian tags counts
+
+# Compare two versions of a file
+obsidian diff file=README from=1 to=3
+```
+
+### សម្រាប់អ្នកអភិវឌ្ឍន៍
+
+អ្នកអាចប្រើ [[#ពាក្យបញ្ជាសម្រាប់អ្នកអភិវឌ្ឍន៍]] ជាច្រើន ដើម្បីអភិវឌ្ឍកម្មវិធីជំនួយ និងធីម។ ពាក្យបញ្ជាទាំងនេះអនុញ្ញាតឱ្យឧបករណ៍សរសេរកូដបែបភ្នាក់ងារធ្វើតេស្ត និងបំបាត់កំហុសដោយស្វ័យប្រវត្តិ។
+
+```shell
+# Open developer tools
+obsidian devtools
+
+# Reload a community plugin you're developing
+obsidian plugin:reload id=my-plugin
+
+# Take a screenshot of the app
+obsidian dev:screenshot path=screenshot.png
+
+# Run JavaScript in the app console
+obsidian eval code="app.vault.getFiles().length"
+```
+
+## របៀបប្រើ
+
+### ប្រើប៉ារ៉ាម៉ែត្រ និងទង់ជម្រើស
+
+ពាក្យបញ្ជាអាចប្រើ **ប៉ារ៉ាម៉ែត្រ** និង **ទង់ជម្រើស**។ ពាក្យបញ្ជាភាគច្រើនអាចដំណើរការបានដោយគ្មានប៉ារ៉ាម៉ែត្រ ឬទង់ជម្រើស។ ប៉ារ៉ាម៉ែត្រចាំបាច់មានសម្គាល់ដោយ `required`។ ឧទាហរណ៍៖
 
 ```shell
 # Create a new note using the default "Untitled" name
 obsidian create
 ```
 
-A **parameter** takes a value, written as `parameter=value`. If the value has spaces, wrap it in quotes:
+**ប៉ារ៉ាម៉ែត្រ** ទទួលតម្លៃ ហើយសរសេរជាទម្រង់ `parameter=value`។ បើតម្លៃមានដកឃ្លា សូមដាក់តម្លៃនោះក្នុងសញ្ញាសម្រង់៖
 
 ```shell
 # Create a new note called "Note" with content "Hello world"
 obsidian create name=Note content="Hello world"
 ```
 
-A **flag** is a boolean switch with no value. Include it to turn it on, for example `open` and `overwrite` are flags:
+**ទង់ជម្រើស** ជាជម្រើសបិទ/បើកដែលមិនទទួលតម្លៃ។ បញ្ចូលឈ្មោះទង់ជម្រើសដើម្បីបើកវា។ ឧទាហរណ៍ `open` និង `overwrite` ជាទង់ជម្រើស៖
 
 ```shell
 # Create a note and open it
 obsidian create name=Note content="Hello" open overwrite
 ```
 
-For multiline content use `\n` for newline. Use `\t` for tab.
+សម្រាប់មាតិកាច្រើនបន្ទាត់ សូមប្រើ `\n` ដើម្បីចុះបន្ទាត់ និង `\t` ដើម្បីបញ្ចូលតួអក្សរថេប។
 
 ```bash
 obsidian create name=Note content="# Title\n\nBody text"
 ```
 
-### Target a vault
+### កំណត់វ៉ាល់គោលដៅ
 
-If your terminal's current working directory is a vault folder, that vault is used by default. Otherwise, the currently active vault is used.
+បើថតការងារបច្ចុប្បន្នរបស់ស្ថានីយជាថតវ៉ាល់ វ៉ាល់នោះនឹងត្រូវបានប្រើតាមលំនាំដើម។ ក្នុងករណីផ្សេងទៀត វ៉ាល់ដែលកំពុងសកម្មនឹងត្រូវបានប្រើ។
 
-Use `vault=<name>` or `vault=<id>` to target a specific vault. This must be the first parameter before your command:
+ប្រើ `vault=<name>` ឬ `vault=<id>` ដើម្បីកំណត់វ៉ាល់ជាក់លាក់។ ប៉ារ៉ាម៉ែត្រនេះត្រូវតែស្ថិតនៅមុខពាក្យបញ្ជារបស់អ្នក៖
 
 ```shell
 obsidian vault=Notes daily
 obsidian vault="My Vault" search query="test"
 ```
 
-In the TUI, use `vault:open <name>` or `<id>` to switch to a different vault.
+ក្នុង TUI ប្រើ `vault:open <name>` ឬ `vault:open <id>` ដើម្បីប្តូរទៅវ៉ាល់ផ្សេង។
 
-### Target a file
+### កំណត់ឯកសារគោលដៅ
 
-Many commands accept `file` and `path` parameters to target a specific file. If neither is provided, the command defaults to the active file.
+ពាក្យបញ្ជាជាច្រើនទទួលប៉ារ៉ាម៉ែត្រ `file` និង `path` ដើម្បីកំណត់ឯកសារជាក់លាក់។ បើអ្នកមិនផ្ដល់ប៉ារ៉ាម៉ែត្រទាំងពីរនេះ ពាក្យបញ្ជានឹងប្រើឯកសារសកម្មតាមលំនាំដើម។
 
-- `file=<name>` resolves the file using the same link resolution as [[តំណភ្ជាប់ផ្ទៃក្នុង|wikilinks]], matching by file name without requiring the full path or extension.
-- `path=<path>` requires the exact path from the vault root, e.g. `folder/note.md`.
+- `file=<name>` ស្វែងរកឯកសារតាមវិធីដូចគ្នានឹង [[តំណភ្ជាប់ផ្ទៃក្នុង|តំណភ្ជាប់ wiki]] ដោយផ្គូផ្គងឈ្មោះឯកសារ ដោយមិនចាំបាច់បញ្ជាក់ផ្លូវពេញលេញ ឬផ្នែកបន្ថែមឯកសារ។
+- `path=<path>` ត្រូវការផ្លូវជាក់លាក់ចាប់ពីថតឫសនៃវ៉ាល់ ឧទាហរណ៍ `folder/note.md`។
 
 ```shell
 # These are equivalent if "Recipe.md" is the only file with that name
@@ -116,9 +160,9 @@ obsidian read file=Recipe
 obsidian read path="Templates/Recipe.md"
 ```
 
-### Copy output
+### ចម្លងលទ្ធផល
 
-Add `--copy` to any command to copy the output to the clipboard:
+បន្ថែម `--copy` ទៅពាក្យបញ្ជាណាមួយ ដើម្បីចម្លងលទ្ធផលទៅឃ្លីបបត៖
 
 ```shell
 read --copy
@@ -126,44 +170,44 @@ search query="TODO" --copy
 ```
 
 
-## General commands
+## ពាក្យបញ្ជាទូទៅ
 
 ### `help`
 
-Show list of all available commands.
+បង្ហាញបញ្ជីពាក្យបញ្ជាទាំងអស់ដែលអាចប្រើបាន។
 
-| Parameter   | Description                       |
+| ប៉ារ៉ាម៉ែត្រ | សេចក្ដីពិពណ៌នា |
 | ----------- | --------------------------------- |
-| `<command>` | Show help for a specific command. |
+| `<command>` | បង្ហាញជំនួយសម្រាប់ពាក្យបញ្ជាជាក់លាក់មួយ។ |
 
 ### `version`
 
-Show Obsidian version.
+បង្ហាញកំណែ Obsidian។
 
 ### `reload`
 
-Reload the app window.
+ផ្ទុកបង្អួចកម្មវិធីឡើងវិញ។
 
 ### `restart`
 
-Restart the app.
+ចាប់ផ្តើមកម្មវិធីឡើងវិញ។
 
 
-## Bases
+## មូលដ្ឋាន
 
-Commands for [[ការណែនាំអំពី Bases|Bases]].
+ពាក្យបញ្ជាសម្រាប់ [[ការណែនាំអំពី Bases|មូលដ្ឋាន]]។
 
 ### `bases`
 
-List all `.base` files in the vault.
+រាយឯកសារ `.base` ទាំងអស់ក្នុងវ៉ាល់។
 
 ### `base:views`
 
-List views in the current base file.
+រាយទិដ្ឋភាពក្នុងឯកសារមូលដ្ឋានបច្ចុប្បន្ន។
 
 ### `base:create`
 
-Create a new item in a base. Defaults to the active base view if no file is specified.
+បង្កើតធាតុថ្មីក្នុងមូលដ្ឋាន។ បើមិនបានបញ្ជាក់ឯកសារ ពាក្យបញ្ជានេះប្រើទិដ្ឋភាពមូលដ្ឋានដែលកំពុងសកម្មតាមលំនាំដើម។
 
 ```bash
 file=<name>        # base file name
@@ -178,7 +222,7 @@ newtab             # open in new tab
 
 ### `base:query`
 
-Query a base and return results.
+ស្វែងរកទិន្នន័យក្នុងមូលដ្ឋាន ហើយបង្ហាញលទ្ធផល។
 
 ```bash
 file=<name>                    # base file name
@@ -187,13 +231,13 @@ view=<name>                    # view name to query
 format=json|csv|tsv|md|paths   # output format (default: json)
 ```
 
-## Bookmarks
+## ចំណាំ
 
-Commands for [[កំណត់ត្រា]].
+ពាក្យបញ្ជាសម្រាប់ [[កំណត់ត្រា]]។
 
 ### `bookmarks`
 
-List bookmarks.
+រាយចំណាំ។
 
 ```bash
 total              # return bookmark count
@@ -203,7 +247,7 @@ format=json|tsv|csv  # output format (default: tsv)
 
 ### `bookmark`
 
-Add a bookmark.
+បន្ថែមចំណាំ។
 
 ```bash
 file=<path>        # file to bookmark
@@ -214,13 +258,13 @@ url=<url>          # URL to bookmark
 title=<title>      # bookmark title
 ```
 
-## Command palette
+## ក្ដារលាយពាក្យបញ្ជា
 
-Commands for [[ក្ដារលាយពាក្យបញ្ជា]] and [[ផ្លូវកាត់ក្តារចុច]]. This includes all commands registered by plugins.
+ពាក្យបញ្ជាសម្រាប់ [[ក្ដារលាយពាក្យបញ្ជា]] និង [[ផ្លូវកាត់ក្តារចុច]]។ ពាក្យបញ្ជាទាំងនេះគ្របដណ្តប់លើពាក្យបញ្ជាទាំងអស់ដែលកម្មវិធីជំនួយបានចុះឈ្មោះ។
 
 ### `commands`
 
-List available command IDs.
+រាយ ID នៃពាក្យបញ្ជាដែលអាចប្រើបាន។
 
 ```bash
 filter=<prefix>    # filter by ID prefix
@@ -228,7 +272,7 @@ filter=<prefix>    # filter by ID prefix
 
 ### `command`
 
-Execute an Obsidian command.
+អនុវត្តពាក្យបញ្ជា Obsidian មួយ។
 
 ```bash
 id=<command-id>    # (required) command ID to execute
@@ -236,7 +280,7 @@ id=<command-id>    # (required) command ID to execute
 
 ### `hotkeys`
 
-List hotkeys for all commands.
+រាយផ្លូវកាត់ក្តារចុចសម្រាប់ពាក្យបញ្ជាទាំងអស់។
 
 ```bash
 total              # return hotkey count
@@ -246,7 +290,7 @@ format=json|tsv|csv  # output format (default: tsv)
 
 ### `hotkey`
 
-Get hotkey for a command.
+បង្ហាញផ្លូវកាត់ក្តារចុចរបស់ពាក្យបញ្ជាមួយ។
 
 ```bash
 id=<command-id>    # (required) command ID
@@ -254,13 +298,13 @@ id=<command-id>    # (required) command ID
 verbose            # show if custom or default
 ```
 
-## Daily notes
+## កំណត់ចំណាំប្រចាំថ្ងៃ
 
-Commands for [[កំណត់ចំណាំប្រចាំថ្ងៃ]].
+ពាក្យបញ្ជាសម្រាប់ [[កំណត់ចំណាំប្រចាំថ្ងៃ]]។
 
 ### `daily`
 
-Open daily note.
+បើកកំណត់ចំណាំប្រចាំថ្ងៃ។
 
 ```bash
 paneType=tab|split|window    # pane type to open in
@@ -268,15 +312,15 @@ paneType=tab|split|window    # pane type to open in
 
 ### `daily:path`
 
-Get daily note path. Returns the expected path even if the file hasn't been created yet.
+បង្ហាញផ្លូវរបស់កំណត់ចំណាំប្រចាំថ្ងៃ។ ពាក្យបញ្ជានេះបង្ហាញផ្លូវដែលគ្រោងនឹងប្រើ ទោះបីឯកសារមិនទាន់ត្រូវបានបង្កើតក៏ដោយ។
 
 ### `daily:read`
 
-Read daily note contents.
+អានមាតិកានៃកំណត់ចំណាំប្រចាំថ្ងៃ។
 
 ### `daily:append`
 
-Append content to daily note.
+បន្ថែមមាតិកានៅខាងចុងកំណត់ចំណាំប្រចាំថ្ងៃ។
 
 ```bash
 content=<text>     # (required) content to append
@@ -289,7 +333,7 @@ open               # open file after adding
 
 ### `daily:prepend`
 
-Prepend content to daily note.
+បន្ថែមមាតិកានៅខាងដើមកំណត់ចំណាំប្រចាំថ្ងៃ។
 
 ```bash
 content=<text>     # (required) content to prepend
@@ -300,11 +344,11 @@ inline             # prepend without newline
 open               # open file after adding
 ```
 
-## File history
+## ប្រវត្តិឯកសារ
 
 ### `diff`
 
-List or compare versions from local [[ការស្តារឯកសារឡើងវិញ]] and [[ការណែនាំអំពី Obsidian Sync|Sync]]. Versions are numbered from newest to oldest.
+រាយ ឬប្រៀបធៀបកំណែពី [[ការស្តារឯកសារឡើងវិញ]] ក្នុងឧបករណ៍ និងពី [[ការណែនាំអំពី Obsidian Sync|Obsidian Sync]]។ កំណែត្រូវបានដាក់លេខរៀងពីថ្មីបំផុតទៅចាស់បំផុត។
 
 ```bash
 file=<name>          # file name
@@ -314,7 +358,7 @@ to=<n>               # version number to diff to
 filter=local|sync    # filter by version source
 ```
 
-**Examples:**
+**ឧទាហរណ៍៖**
 
 ```shell
 # List all versions of the active file
@@ -335,7 +379,7 @@ diff filter=sync
 
 ### `history`
 
-List versions from [[ការស្តារឯកសារឡើងវិញ]] only. See [[#Sync|sync:history]] for the equivalent Sync command.
+រាយតែកំណែពី [[ការស្តារឯកសារឡើងវិញ]]។ សម្រាប់ពាក្យបញ្ជាដែលមានមុខងារដូចគ្នាក្នុង Obsidian Sync សូមមើល [[#សមកាលកម្ម|sync:history]]។
 
 ```bash
 file=<name>        # file name
@@ -344,11 +388,11 @@ path=<path>        # file path
 
 ### `history:list`
 
-List all files with local history.
+រាយឯកសារទាំងអស់ដែលមានប្រវត្តិក្នុងឧបករណ៍។
 
 ### `history:read`
 
-Read a local history version.
+អានកំណែមួយពីប្រវត្តិក្នុងឧបករណ៍។
 
 ```bash
 file=<name>        # file name
@@ -358,7 +402,7 @@ version=<n>        # version number (default: 1)
 
 ### `history:restore`
 
-Restore a local history version.
+ស្ដារកំណែមួយពីប្រវត្តិក្នុងឧបករណ៍ឡើងវិញ។
 
 ```bash
 file=<name>        # file name
@@ -368,25 +412,25 @@ version=<n>        # (required) version number
 
 ### `history:open`
 
-Open file recovery.
+បើកការស្តារឯកសារឡើងវិញ។
 
 ```bash
 file=<name>        # file name
 path=<path>        # file path
 ```
 
-## Files and folders
+## ឯកសារ និងថត
 
 ### `file`
 
-Show file info (default: active file).
+បង្ហាញព័ត៌មានអំពីឯកសារ (លំនាំដើមគឺឯកសារសកម្ម)។
 
 ```bash
 file=<name>        # file name
 path=<path>        # file path
 ```
 
-Example:
+ឧទាហរណ៍៖
 
 ```
 path       Notes/Recipe.md
@@ -399,7 +443,7 @@ modified   1700001000000
 
 ### `files`
 
-List files in the vault.
+រាយឯកសារក្នុងវ៉ាល់។
 
 ```bash
 folder=<path>      # filter by folder
@@ -410,7 +454,7 @@ total              # return file count
 
 ### `folder`
 
-Show folder info.
+បង្ហាញព័ត៌មានអំពីថត។
 
 ```bash
 path=<path>              # (required) folder path
@@ -419,7 +463,7 @@ info=files|folders|size  # return specific info only
 
 ### `folders`
 
-List folders in the vault.
+រាយថតក្នុងវ៉ាល់។
 
 ```bash
 folder=<path>      # filter by parent folder
@@ -429,7 +473,7 @@ total              # return folder count
 
 ### `open`
 
-Open a file.
+បើកឯកសារ។
 
 ```bash
 file=<name>        # file name
@@ -440,7 +484,7 @@ newtab             # open in new tab
 
 ### `create`
 
-Create or overwrite a file.
+បង្កើតឯកសារ ឬសរសេរជាន់លើឯកសារដែលមានស្រាប់។
 
 ```bash
 name=<name>        # file name
@@ -455,7 +499,7 @@ newtab             # open in new tab
 
 ### `read`
 
-Read file contents (default: active file).
+អានមាតិកាឯកសារ (លំនាំដើមគឺឯកសារសកម្ម)។
 
 ```bash
 file=<name>        # file name
@@ -464,7 +508,7 @@ path=<path>        # file path
 
 ### `append`
 
-Append content to a file (default: active file).
+បន្ថែមមាតិកានៅខាងចុងឯកសារ (លំនាំដើមគឺឯកសារសកម្ម)។
 
 ```bash
 file=<name>        # file name
@@ -477,7 +521,7 @@ inline             # append without newline
 
 ### `prepend`
 
-Prepend content after frontmatter (default: active file).
+បន្ថែមមាតិកានៅដើមឯកសារ បន្ទាប់ពីទិន្នន័យមេតាដើមឯកសារ (លំនាំដើមគឺឯកសារសកម្ម)។
 
 ```bash
 file=<name>        # file name
@@ -490,7 +534,7 @@ inline             # prepend without newline
 
 ### `move`
 
-Move or rename a file (default: active file). This will automatically update [[តំណភ្ជាប់ផ្ទៃក្នុង]] if turned on in your [[ការកំណត់#Automatically update internal links|vault settings]].
+ផ្លាស់ទី ឬប្តូរឈ្មោះឯកសារ (លំនាំដើមគឺឯកសារសកម្ម)។ ពាក្យបញ្ជានេះនឹងអាប់ដេត [[តំណភ្ជាប់ផ្ទៃក្នុង]] ដោយស្វ័យប្រវត្តិ បើអ្នកបានបើកជម្រើសនេះក្នុង [[ការកំណត់#អាប់ដេតតំណខាងក្នុងដោយស្វ័យប្រវត្តិ|ការកំណត់វ៉ាល់]]។
 
 ```bash
 file=<name>        # file name
@@ -500,7 +544,7 @@ to=<path>          # (required) destination folder or path
 
 ### `rename`
 
-Rename a file (default: active file). The file extension is preserved automatically if omitted from the new name. Use [[#`move`|move]] to rename and move a file at the same time. This will automatically update [[តំណភ្ជាប់ផ្ទៃក្នុង]] if turned on in your [[ការកំណត់#Automatically update internal links|vault settings]].
+ប្តូរឈ្មោះឯកសារ (លំនាំដើមគឺឯកសារសកម្ម)។ បើអ្នកមិនបញ្ចូលផ្នែកបន្ថែមឯកសារក្នុងឈ្មោះថ្មី ផ្នែកបន្ថែមចាស់នឹងត្រូវបានរក្សាទុកដោយស្វ័យប្រវត្តិ។ ប្រើ [[#`move`|move]] ដើម្បីប្តូរឈ្មោះ និងផ្លាស់ទីឯកសារក្នុងពេលតែមួយ។ ពាក្យបញ្ជានេះនឹងអាប់ដេត [[តំណភ្ជាប់ផ្ទៃក្នុង]] ដោយស្វ័យប្រវត្តិ បើអ្នកបានបើកជម្រើសនេះក្នុង [[ការកំណត់#អាប់ដេតតំណខាងក្នុងដោយស្វ័យប្រវត្តិ|ការកំណត់វ៉ាល់]]។
 
 ```bash
 file=<name>        # file name
@@ -510,7 +554,7 @@ name=<name>        # (required) new file name
 
 ### `delete`
 
-Delete a file (default: active file, trash by default).
+លុបឯកសារ។ តាមលំនាំដើម ពាក្យបញ្ជានេះផ្លាស់ទីឯកសារសកម្មទៅធុងសំរាម។
 
 ```bash
 file=<name>        # file name
@@ -519,13 +563,13 @@ path=<path>        # file path
 permanent          # skip trash, delete permanently
 ```
 
-## Links
+## តំណភ្ជាប់
 
-Commands for [[តំណភ្ជាប់ខាងក្រោយ]] and [[តំណភ្ជាប់ចេញ]].
+ពាក្យបញ្ជាសម្រាប់ [[តំណភ្ជាប់ខាងក្រោយ]] និង [[តំណភ្ជាប់ចេញ]]។
 
 ### `backlinks`
 
-List backlinks to a file (default: active file).
+រាយតំណភ្ជាប់ខាងក្រោយទៅឯកសារមួយ (លំនាំដើមគឺឯកសារសកម្ម)។
 
 ```bash
 file=<name>        # target file name
@@ -538,7 +582,7 @@ format=json|tsv|csv  # output format (default: tsv)
 
 ### `links`
 
-List outgoing links from a file (default: active file).
+រាយតំណភ្ជាប់ចេញពីឯកសារមួយ (លំនាំដើមគឺឯកសារសកម្ម)។
 
 ```bash
 file=<name>        # file name
@@ -549,7 +593,7 @@ total              # return link count
 
 ### `unresolved`
 
-List unresolved links in vault.
+រាយតំណភ្ជាប់ដែលរកគោលដៅមិនឃើញក្នុងវ៉ាល់។
 
 ```bash
 total              # return unresolved link count
@@ -560,7 +604,7 @@ format=json|tsv|csv  # output format (default: tsv)
 
 ### `orphans`
 
-List files with no incoming links.
+រាយឯកសារដែលគ្មានតំណភ្ជាប់ចូល។
 
 ```bash
 total              # return orphan count
@@ -568,19 +612,19 @@ total              # return orphan count
 
 ### `deadends`
 
-List files with no outgoing links.
+រាយឯកសារដែលគ្មានតំណភ្ជាប់ចេញ។
 
 ```bash
 total              # return dead-end count
 ```
 
-## Outline
+## គ្រោង
 
-Commands for [[គ្រោង]].
+ពាក្យបញ្ជាសម្រាប់ [[គ្រោង]]។
 
 ### `outline`
 
-Show headings for the current file.
+បង្ហាញចំណងជើងក្នុងឯកសារបច្ចុប្បន្ន។
 
 ```bash
 file=<name>        # file name
@@ -590,13 +634,13 @@ format=tree|md|json  # output format (default: tree)
 total              # return heading count
 ```
 
-## Plugins
+## កម្មវិធីជំនួយ
 
-Commands for [[កម្មវិធីជំនួយចម្បង]] and [[កម្មវិធីជំនួយសហគមន៍]].
+ពាក្យបញ្ជាសម្រាប់ [[កម្មវិធីជំនួយចម្បង]] និង [[កម្មវិធីជំនួយសហគមន៍]]។
 
 ### `plugins`
 
-List installed plugins.
+រាយកម្មវិធីជំនួយដែលបានដំឡើង។
 
 ```bash
 filter=core|community  # filter by plugin type
@@ -607,7 +651,7 @@ format=json|tsv|csv    # output format (default: tsv)
 
 ### `plugins:enabled`
 
-List enabled plugins.
+រាយកម្មវិធីជំនួយដែលបានបើក។
 
 ```bash
 filter=core|community  # filter by plugin type
@@ -618,7 +662,7 @@ format=json|tsv|csv    # output format (default: tsv)
 
 ### `plugins:restrict`
 
-Toggle or check restricted mode.
+បិទ/បើករបៀបដាក់កម្រិត ឬពិនិត្យស្ថានភាពរបស់វា។
 
 ```bash
 on                 # enable restricted mode
@@ -627,7 +671,7 @@ off                # disable restricted mode
 
 ### `plugin`
 
-Get plugin info.
+បង្ហាញព័ត៌មានអំពីកម្មវិធីជំនួយ។
 
 ```bash
 id=<plugin-id>     # (required) plugin ID
@@ -635,7 +679,7 @@ id=<plugin-id>     # (required) plugin ID
 
 ### `plugin:enable`
 
-Enable a plugin.
+បើកដំណើរការកម្មវិធីជំនួយ។
 
 ```bash
 id=<id>                # (required) plugin ID
@@ -644,7 +688,7 @@ filter=core|community  # plugin type
 
 ### `plugin:disable`
 
-Disable a plugin.
+បិទដំណើរការកម្មវិធីជំនួយ។
 
 ```bash
 id=<id>                # (required) plugin ID
@@ -653,7 +697,7 @@ filter=core|community  # plugin type
 
 ### `plugin:install`
 
-Install a community plugin.
+ដំឡើងកម្មវិធីជំនួយសហគមន៍។
 
 ```bash
 id=<id>            # (required) plugin ID
@@ -663,7 +707,7 @@ enable             # enable after install
 
 ### `plugin:uninstall`
 
-Uninstall a community plugin.
+លុបការដំឡើងកម្មវិធីជំនួយសហគមន៍។
 
 ```bash
 id=<id>            # (required) plugin ID
@@ -671,19 +715,19 @@ id=<id>            # (required) plugin ID
 
 ### `plugin:reload`
 
-Reload a plugin (for developers).
+ផ្ទុកកម្មវិធីជំនួយឡើងវិញ (សម្រាប់អ្នកអភិវឌ្ឍន៍)។
 
 ```bash
 id=<id>            # (required) plugin ID
 ```
 
-## Properties
+## លក្ខណៈសម្បត្តិ
 
-Commands related to [[លក្ខណៈសម្បត្តិ]].
+ពាក្យបញ្ជាទាក់ទងនឹង [[លក្ខណៈសម្បត្តិ]]។
 
 ### `aliases`
 
-List aliases in the vault. Use `active` or `file`/`path` to show aliases for a specific file.
+រាយឈ្មោះជំនួសក្នុងវ៉ាល់។ ប្រើ `active` ឬ `file`/`path` ដើម្បីបង្ហាញឈ្មោះជំនួសរបស់ឯកសារជាក់លាក់មួយ។
 
 ```bash
 file=<name>        # file name
@@ -696,7 +740,7 @@ active             # show aliases for active file
 
 ### `properties`
 
-List properties in the vault. Use `active` or `file`/`path` to show properties for a specific file.
+រាយលក្ខណៈសម្បត្តិក្នុងវ៉ាល់។ ប្រើ `active` ឬ `file`/`path` ដើម្បីបង្ហាញលក្ខណៈសម្បត្តិរបស់ឯកសារជាក់លាក់មួយ។
 
 ```bash
 file=<name>        # show properties for file
@@ -712,7 +756,7 @@ active             # show properties for active file
 
 ### `property:set`
 
-Set a property on a file (default: active file).
+កំណត់លក្ខណៈសម្បត្តិក្នុងឯកសារ (លំនាំដើមគឺឯកសារសកម្ម)។
 
 ```bash
 name=<name>                                    # (required) property name
@@ -724,7 +768,7 @@ path=<path>                                    # file path
 
 ### `property:remove`
 
-Remove a property from a file (default: active file).
+ដកលក្ខណៈសម្បត្តិចេញពីឯកសារ (លំនាំដើមគឺឯកសារសកម្ម)។
 
 ```bash
 name=<name>        # (required) property name
@@ -734,7 +778,7 @@ path=<path>        # file path
 
 ### `property:read`
 
-Read a property value from a file (default: active file).
+អានតម្លៃនៃលក្ខណៈសម្បត្តិក្នុងឯកសារ (លំនាំដើមគឺឯកសារសកម្ម)។
 
 ```bash
 name=<name>        # (required) property name
@@ -742,17 +786,17 @@ file=<name>        # file name
 path=<path>        # file path
 ```
 
-## Publish
+## ការផ្សាយ
 
-Commands for [[ការណែនាំអំពី Obsidian Publish|Obsidian Publish]].
+ពាក្យបញ្ជាសម្រាប់ [[ការណែនាំអំពី Obsidian Publish|Obsidian Publish]]។
 
 ### `publish:site`
 
-Show publish site info (slug, URL).
+បង្ហាញព័ត៌មានអំពីគេហទំព័រដែលបានផ្សាយ (slug និង URL)។
 
 ### `publish:list`
 
-List published files.
+រាយឯកសារដែលបានផ្សាយ។
 
 ```bash
 total              # return published file count
@@ -760,7 +804,7 @@ total              # return published file count
 
 ### `publish:status`
 
-List publish changes.
+រាយការផ្លាស់ប្តូរដែលត្រូវផ្សាយ។
 
 ```bash
 total              # return change count
@@ -771,7 +815,7 @@ deleted            # show deleted files only
 
 ### `publish:add`
 
-Publish a file or all changed files (default: active file).
+ផ្សាយឯកសារមួយ ឬឯកសារទាំងអស់ដែលបានផ្លាស់ប្តូរ (លំនាំដើមគឺឯកសារសកម្ម)។
 
 ```bash
 file=<name>        # file name
@@ -782,7 +826,7 @@ changed            # publish all changed files
 
 ### `publish:remove`
 
-Unpublish a file (default: active file).
+ដកឯកសារចេញពីការផ្សាយ (លំនាំដើមគឺឯកសារសកម្ម)។
 
 ```bash
 file=<name>        # file name
@@ -791,20 +835,20 @@ path=<path>        # file path
 
 ### `publish:open`
 
-Open file on published site (default: active file).
+បើកឯកសារនៅលើគេហទំព័រដែលបានផ្សាយ (លំនាំដើមគឺឯកសារសកម្ម)។
 
 ```bash
 file=<name>        # file name
 path=<path>        # file path
 ```
 
-## Random notes
+## កំណត់ចំណាំចៃដន្យ
 
-Commands for [[កំណត់ចំណាំចៃដន្យ]].
+ពាក្យបញ្ជាសម្រាប់ [[កំណត់ចំណាំចៃដន្យ]]។
 
 ### `random`
 
-Open a random note.
+បើកកំណត់ចំណាំចៃដន្យមួយ។
 
 ```bash
 folder=<path>      # limit to folder
@@ -814,19 +858,19 @@ newtab             # open in new tab
 
 ### `random:read`
 
-Read a random note (includes path).
+អានកំណត់ចំណាំចៃដន្យមួយ រួមទាំងផ្លូវឯកសារ។
 
 ```bash
 folder=<path>      # limit to folder
 ```
 
-## Search
+## ស្វែងរក
 
-Commands for [[ស្វែងរក]].
+ពាក្យបញ្ជាសម្រាប់ [[ស្វែងរក]]។
 
 ### `search`
 
-Search vault for text. Returns matching file paths.
+ស្វែងរកអត្ថបទក្នុងវ៉ាល់ ហើយបង្ហាញផ្លូវឯកសារដែលត្រូវគ្នា។
 
 ```bash
 query=<text>       # (required) search query
@@ -840,7 +884,7 @@ case               # case sensitive
 
 ### `search:context`
 
-Search with matching line context. Returns grep-style `path:line: text` output.
+ស្វែងរក និងបង្ហាញបន្ទាត់ដែលត្រូវគ្នា។ លទ្ធផលមានទម្រង់ `path:line: text` ដូច `grep`។
 
 ```bash
 query=<text>       # (required) search query
@@ -853,22 +897,22 @@ case               # case sensitive
 
 ### `search:open`
 
-Open search view.
+បើកទិដ្ឋភាពស្វែងរក។
 
 ```bash
 query=<text>       # initial search query
 ```
 
-## Sync
+## សមកាលកម្ម
 
-Commands for [[ការណែនាំអំពី Obsidian Sync|Obsidian Sync]].
+ពាក្យបញ្ជាសម្រាប់ [[ការណែនាំអំពី Obsidian Sync|Obsidian Sync]]។
 
-> [!tip] Sync without the desktop app
-> These commands control Sync within the running Obsidian app. To sync vaults from the command line without the desktop app, see [[Sync គ្មានក្បាល]].
+> [!tip] ធ្វើសមកាលកម្មដោយមិនប្រើកម្មវិធីកុំព្យូទ័រ
+> ពាក្យបញ្ជាទាំងនេះគ្រប់គ្រងការធ្វើសមកាលកម្មក្នុងកម្មវិធី Obsidian ដែលកំពុងដំណើរការ។ ដើម្បីធ្វើសមកាលកម្មវ៉ាល់ពីបន្ទាត់ពាក្យបញ្ជាដោយមិនប្រើកម្មវិធីកុំព្យូទ័រ សូមមើល [[Sync គ្មានក្បាល]]។
 
 ### `sync`
 
-Pause or resume sync.
+ផ្អាក ឬបន្តសមកាលកម្ម។
 
 ```bash
 on                 # resume sync
@@ -877,11 +921,11 @@ off                # pause sync
 
 ### `sync:status`
 
-Show sync status and usage.
+បង្ហាញស្ថានភាពសមកាលកម្ម និងព័ត៌មានអំពីការប្រើប្រាស់។
 
 ### `sync:history`
 
-List sync version history for a file (default: active file).
+រាយប្រវត្តិកំណែសមកាលកម្មរបស់ឯកសារ (លំនាំដើមគឺឯកសារសកម្ម)។
 
 ```bash
 file=<name>        # file name
@@ -892,7 +936,7 @@ total              # return version count
 
 ### `sync:read`
 
-Read a sync version (default: active file).
+អានកំណែដែលបានធ្វើសមកាលកម្ម (លំនាំដើមគឺឯកសារសកម្ម)។
 
 ```bash
 file=<name>        # file name
@@ -902,7 +946,7 @@ version=<n>        # (required) version number
 
 ### `sync:restore`
 
-Restore a sync version (default: active file).
+ស្ដារកំណែដែលបានធ្វើសមកាលកម្មឡើងវិញ (លំនាំដើមគឺឯកសារសកម្ម)។
 
 ```bash
 file=<name>        # file name
@@ -912,7 +956,7 @@ version=<n>        # (required) version number
 
 ### `sync:open`
 
-Open sync history (default: active file).
+បើកប្រវត្តិសមកាលកម្ម (លំនាំដើមគឺឯកសារសកម្ម)។
 
 ```bash
 file=<name>        # file name
@@ -921,19 +965,19 @@ path=<path>        # file path
 
 ### `sync:deleted`
 
-List deleted files in sync.
+រាយឯកសារដែលបានលុបក្នុង Obsidian Sync។
 
 ```bash
 total              # return deleted file count
 ```
 
-## Tags
+## ស្លាក
 
-Commands for [[ស្លាក]].
+ពាក្យបញ្ជាសម្រាប់ [[ស្លាក]]។
 
 ### `tags`
 
-List tags in the vault. Use `active` or `file`/`path` to show tags for a specific file.
+រាយស្លាកក្នុងវ៉ាល់។ ប្រើ `active` ឬ `file`/`path` ដើម្បីបង្ហាញស្លាករបស់ឯកសារជាក់លាក់មួយ។
 
 ```bash
 file=<name>        # file name
@@ -948,7 +992,7 @@ active             # show tags for active file
 
 ### `tag`
 
-Get tag info.
+បង្ហាញព័ត៌មានអំពីស្លាក។
 
 ```bash
 name=<tag>         # (required) tag name
@@ -957,13 +1001,13 @@ total              # return occurrence count
 verbose            # include file list and count
 ```
 
-## Tasks
+## កិច្ចការ
 
-Commands for task management.
+ពាក្យបញ្ជាសម្រាប់គ្រប់គ្រងកិច្ចការ។
 
 ### `tasks`
 
-List tasks in the vault. Use `active` or `file`/`path` to show tasks for a specific file.
+រាយកិច្ចការក្នុងវ៉ាល់។ ប្រើ `active` ឬ `file`/`path` ដើម្បីបង្ហាញកិច្ចការក្នុងឯកសារជាក់លាក់មួយ។
 
 ```bash
 file=<name>        # filter by file name
@@ -979,7 +1023,7 @@ active             # show tasks for active file
 daily              # show tasks from daily note
 ```
 
-**Examples:**
+**ឧទាហរណ៍៖**
 
 ```bash
 # List all tasks in the vault
@@ -1006,7 +1050,7 @@ tasks 'status=?'
 
 ### `task`
 
-Show or update a task.
+បង្ហាញ ឬអាប់ដេតកិច្ចការមួយ។
 
 ```bash
 ref=<path:line>    # task reference (path:line)
@@ -1021,7 +1065,7 @@ done               # mark as done
 todo               # mark as todo
 ```
 
-**Examples:**
+**ឧទាហរណ៍៖**
 
 ```bash
 # Show task info
@@ -1042,13 +1086,13 @@ task daily line=3 done            # Mark daily note task as done
 ```
 
 
-## Templates
+## ពុម្ព
 
-Commands for [[Plugins/ពុម្ព|Templates]].
+ពាក្យបញ្ជាសម្រាប់ [[Plugins/ពុម្ព|ពុម្ព]]។
 
 ### `templates`
 
-List templates.
+រាយពុម្ព។
 
 ```bash
 total              # return template count
@@ -1056,7 +1100,7 @@ total              # return template count
 
 ### `template:read`
 
-Read template content.
+អានមាតិកាពុម្ព។
 
 ```bash
 name=<template>    # (required) template name
@@ -1067,23 +1111,24 @@ resolve            # resolve template variables
 
 ### `template:insert`
 
-Insert template into active file.
+បញ្ចូលពុម្ពទៅក្នុងឯកសារសកម្ម។
 
 ```bash
 name=<template>    # (required) template name
 ```
 
-**Notes:**
-- `resolve` option processes `{{date}}`, `{{time}}`, `{{title}}` variables
-- Use `create path=<path> template=<name>` to create a file with a template
+**កំណត់ចំណាំ៖**
 
-## Themes and snippets
+- ជម្រើស `resolve` បំពេញតម្លៃឱ្យអថេរ `{{date}}`, `{{time}}` និង `{{title}}`។
+- ប្រើ `create path=<path> template=<name>` ដើម្បីបង្កើតឯកសារពីពុម្ព។
 
-Commands for [[រូបរាង]] and [[ស្នីប៉ែត CSS]].
+## ធីម និងស្នីប៉ែត
+
+ពាក្យបញ្ជាសម្រាប់ [[រូបរាង]] និង [[ស្នីប៉ែត CSS]]។
 
 ### `themes`
 
-List installed themes.
+រាយធីមដែលបានដំឡើង។
 
 ```bash
 versions           # include version numbers
@@ -1091,7 +1136,7 @@ versions           # include version numbers
 
 ### `theme`
 
-Show active theme or get info.
+បង្ហាញធីមសកម្ម ឬព័ត៌មានអំពីធីម។
 
 ```bash
 name=<name>        # theme name for details
@@ -1099,7 +1144,7 @@ name=<name>        # theme name for details
 
 ### `theme:set`
 
-Set active theme.
+កំណត់ធីមសកម្ម។
 
 ```bash
 name=<name>        # (required) theme name (empty for default)
@@ -1107,7 +1152,7 @@ name=<name>        # (required) theme name (empty for default)
 
 ### `theme:install`
 
-Install a community theme.
+ដំឡើងធីមសហគមន៍។
 
 ```bash
 name=<name>        # (required) theme name
@@ -1117,7 +1162,7 @@ enable             # activate after install
 
 ### `theme:uninstall`
 
-Uninstall a theme.
+លុបការដំឡើងធីម។
 
 ```bash
 name=<name>        # (required) theme name
@@ -1125,15 +1170,15 @@ name=<name>        # (required) theme name
 
 ### `snippets`
 
-List installed CSS snippets.
+រាយស្នីប៉ែត CSS ដែលបានដំឡើង។
 
 ### `snippets:enabled`
 
-List enabled CSS snippets.
+រាយស្នីប៉ែត CSS ដែលបានបើក។
 
 ### `snippet:enable`
 
-Enable a CSS snippet.
+បើកដំណើរការស្នីប៉ែត CSS។
 
 ```bash
 name=<name>        # (required) snippet name
@@ -1141,19 +1186,19 @@ name=<name>        # (required) snippet name
 
 ### `snippet:disable`
 
-Disable a CSS snippet.
+បិទដំណើរការស្នីប៉ែត CSS។
 
 ```bash
 name=<name>        # (required) snippet name
 ```
 
-## Unique notes
+## កំណត់ចំណាំតែមួយគត់
 
-Commands for [[អ្នកបង្កើតកំណត់ចំណាំពិសេស]].
+ពាក្យបញ្ជាសម្រាប់ [[អ្នកបង្កើតកំណត់ចំណាំពិសេស]]។
 
 ### `unique`
 
-Create unique note.
+បង្កើតកំណត់ចំណាំតែមួយគត់។
 
 ```bash
 name=<text>        # note name
@@ -1163,11 +1208,11 @@ paneType=tab|split|window    # pane type to open in
 open               # open file after creating
 ```
 
-## Vault
+## វ៉ាល់
 
 ### `vault`
 
-Show vault info.
+បង្ហាញព័ត៌មានអំពីវ៉ាល់។
 
 ```bash
 info=name|path|files|folders|size  # return specific info only
@@ -1175,7 +1220,7 @@ info=name|path|files|folders|size  # return specific info only
 
 ### `vaults`
 
-List known vaults.
+រាយវ៉ាល់ដែល Obsidian ស្គាល់។
 
 ```bash
 total              # return vault count
@@ -1184,19 +1229,19 @@ verbose            # include vault paths
 
 ### `vault:open`
 
-Switch to a different vault (TUI only).
+ប្តូរទៅវ៉ាល់ផ្សេង (ប្រើបានតែក្នុង TUI)។
 
 ```bash
 name=<name>        # (required) vault name
 ```
 
-## Web viewer
+## កម្មវិធីមើលវេប
 
-Commands for [[កម្មវិធីមើលវេប]].
+ពាក្យបញ្ជាសម្រាប់ [[កម្មវិធីមើលវេប]]។
 
 ### `web`
 
-Open URL in web viewer.
+បើក URL ក្នុងកម្មវិធីមើលវេប។
 
 ```bash
 url=<url>          # (required) URL to open
@@ -1204,13 +1249,13 @@ url=<url>          # (required) URL to open
 newtab             # open in new tab
 ```
 
-## Wordcount
+## រាប់​ពាក្យ
 
-Commands for [[រាប់​ពាក្យ]].
+ពាក្យបញ្ជាសម្រាប់ [[រាប់​ពាក្យ]]។
 
 ### `wordcount`
 
-Count words and characters (default: active file).
+រាប់ពាក្យ និងតួអក្សរ (លំនាំដើមគឺឯកសារសកម្ម)។
 
 ```bash
 file=<name>        # file name
@@ -1220,13 +1265,13 @@ words              # return word count only
 characters         # return character count only
 ```
 
-## Workspace
+## កន្លែងការងារ
 
-Commands for [[កន្លែងធ្វើការ]] and the [[កន្លែងធ្វើការ]] plugin.
+ពាក្យបញ្ជាសម្រាប់ [[កន្លែងធ្វើការ|កន្លែងការងារ]] និងកម្មវិធីជំនួយ [[កន្លែងធ្វើការ|កន្លែងការងារ]]។
 
 ### `workspace`
 
-Show workspace tree.
+បង្ហាញរចនាសម្ព័ន្ធមែកធាងនៃកន្លែងការងារ។
 
 ```bash
 ids                # include workspace item IDs
@@ -1234,7 +1279,7 @@ ids                # include workspace item IDs
 
 ### `workspaces`
 
-List saved workspaces.
+រាយកន្លែងការងារដែលបានរក្សាទុក។
 
 ```bash
 total              # return workspace count
@@ -1242,7 +1287,7 @@ total              # return workspace count
 
 ### `workspace:save`
 
-Save current layout as workspace.
+រក្សាទុកប្លង់បច្ចុប្បន្នជាកន្លែងការងារ។
 
 ```bash
 name=<name>        # workspace name
@@ -1250,7 +1295,7 @@ name=<name>        # workspace name
 
 ### `workspace:load`
 
-Load a saved workspace.
+ផ្ទុកកន្លែងការងារដែលបានរក្សាទុក។
 
 ```bash
 name=<name>        # (required) workspace name
@@ -1258,7 +1303,7 @@ name=<name>        # (required) workspace name
 
 ### `workspace:delete`
 
-Delete a saved workspace.
+លុបកន្លែងការងារដែលបានរក្សាទុក។
 
 ```bash
 name=<name>        # (required) workspace name
@@ -1266,7 +1311,7 @@ name=<name>        # (required) workspace name
 
 ### `tabs`
 
-List open tabs.
+រាយផ្ទាំងដែលកំពុងបើក។
 
 ```bash
 ids                # include tab IDs
@@ -1274,7 +1319,7 @@ ids                # include tab IDs
 
 ### `tab:open`
 
-Open a new tab.
+បើកផ្ទាំងថ្មី។
 
 ```bash
 group=<id>         # tab group ID
@@ -1284,23 +1329,23 @@ view=<type>        # view type to open
 
 ### `recents`
 
-List recently opened files.
+រាយឯកសារដែលបានបើកថ្មីៗ។
 
 ```bash
 total              # return recent file count
 ```
 
-## Developer commands
+## ពាក្យបញ្ជាសម្រាប់អ្នកអភិវឌ្ឍន៍
 
-Commands to help you develop [[កម្មវិធីជំនួយសហគមន៍]] and [[រូបរាង]]. Learn more by heading to the [Obsidian Developer Documentation](https://docs.obsidian.md).
+ពាក្យបញ្ជាសម្រាប់ជួយអ្នកអភិវឌ្ឍ [[កម្មវិធីជំនួយសហគមន៍]] និង [[រូបរាង|ធីម]]។ ស្វែង​យល់​បន្ថែមក្នុង [ឯកសារសម្រាប់អ្នកអភិវឌ្ឍន៍ Obsidian](https://docs.obsidian.md)។
 
 ### `devtools`
 
-Toggle Electron dev tools.
+បិទ/បើកឧបករណ៍អភិវឌ្ឍន៍ Electron។
 
 ### `dev:debug`
 
-Attach/detach Chrome DevTools Protocol debugger.
+ភ្ជាប់ ឬផ្ដាច់ឧបករណ៍បំបាត់កំហុស Chrome DevTools Protocol។
 
 ```bash
 on                 # attach debugger
@@ -1309,7 +1354,7 @@ off                # detach debugger
 
 ### `dev:cdp`
 
-Run a Chrome DevTools Protocol command.
+ដំណើរការពាក្យបញ្ជា Chrome DevTools Protocol។
 
 ```bash
 method=<CDP.method>  # (required) CDP method to call
@@ -1318,7 +1363,7 @@ params=<json>        # method parameters as JSON
 
 ### `dev:errors`
 
-Show captured JavaScript errors.
+បង្ហាញកំហុស JavaScript ដែលបានចាប់យក។
 
 ```bash
 clear              # clear the error buffer
@@ -1326,7 +1371,7 @@ clear              # clear the error buffer
 
 ### `dev:screenshot`
 
-Take a screenshot (returns base64 PNG).
+ថតរូបអេក្រង់ (ផ្ដល់លទ្ធផលជារូបភាព PNG ដែលបានអ៊ិនកូដជា base64)។
 
 ```bash
 path=<filename>    # output file path
@@ -1334,7 +1379,7 @@ path=<filename>    # output file path
 
 ### `dev:console`
 
-Show captured console messages.
+បង្ហាញសារកុងសូលដែលបានចាប់យក។
 
 ```bash
 limit=<n>                        # max messages to show (default 50)
@@ -1345,7 +1390,7 @@ clear                            # clear the console buffer
 
 ### `dev:css`
 
-Inspect CSS with source locations.
+ពិនិត្យ CSS និងបង្ហាញទីតាំងកូដប្រភព។
 
 ```bash
 selector=<css>     # (required) CSS selector
@@ -1354,7 +1399,7 @@ prop=<name>        # filter by property name
 
 ### `dev:dom`
 
-Query DOM elements.
+ស្វែងរកធាតុ DOM។
 
 ```bash
 selector=<css>     # (required) CSS selector
@@ -1369,7 +1414,7 @@ all                # return all matches instead of first
 
 ### `dev:mobile`
 
-Toggle mobile emulation.
+បិទ/បើកការត្រាប់តាមឧបករណ៍ចល័ត។
 
 ```bash
 on                 # enable mobile emulation
@@ -1378,111 +1423,111 @@ off                # disable mobile emulation
 
 ### `eval`
 
-Execute JavaScript and return result.
+អនុវត្តកូដ JavaScript ហើយបង្ហាញលទ្ធផល។
 
 ```bash
 code=<javascript>  # (required) JavaScript code to execute
 ```
 
-## Keyboard shortcuts
+## ផ្លូវកាត់ក្តារចុច
 
-These shortcuts are available in the [[#Use the terminal interface|TUI]].
+ផ្លូវកាត់ទាំងនេះអាចប្រើបានក្នុង [[#ប្រើចំណុចប្រទាក់ស្ថានីយ|TUI]]។
 
-### Navigation
+### ការរុករក
 
-| Action                                                | Shortcut       |
+| សកម្មភាព | ផ្លូវកាត់ |
 | ----------------------------------------------------- | -------------- |
-| Move cursor left                                      | `←` / `Ctrl+B` |
-| Move cursor right (accepts suggestion at end of line) | `→` / `Ctrl+F` |
-| Jump to start of line                                 | `Ctrl+A`       |
-| Jump to end of line                                   | `Ctrl+E`       |
-| Move back one word                                    | `Alt+B`        |
-| Move forward one word                                 | `Alt+F`        |
+| ផ្លាស់ទីទស្សន៍ទ្រនិចទៅឆ្វេង | `←` / `Ctrl+B` |
+| ផ្លាស់ទីទស្សន៍ទ្រនិចទៅស្តាំ (ទទួលយកការណែនាំនៅចុងបន្ទាត់) | `→` / `Ctrl+F` |
+| លោតទៅដើមបន្ទាត់ | `Ctrl+A` |
+| លោតទៅចុងបន្ទាត់ | `Ctrl+E` |
+| ថយក្រោយមួយពាក្យ | `Alt+B` |
+| ទៅមុខមួយពាក្យ | `Alt+F` |
 
-### Editing
+### ការកែសម្រួល
 
-| Action                  | Shortcut                   |
+| សកម្មភាព | ផ្លូវកាត់ |
 | ----------------------- | -------------------------- |
-| Delete to start of line | `Ctrl+U`                   |
-| Delete to end of line   | `Ctrl+K`                   |
-| Delete previous word    | `Ctrl+W` / `Alt+Backspace` |
+| លុបពីទស្សន៍ទ្រនិចទៅដើមបន្ទាត់ | `Ctrl+U` |
+| លុបពីទស្សន៍ទ្រនិចទៅចុងបន្ទាត់ | `Ctrl+K` |
+| លុបពាក្យមុន | `Ctrl+W` / `Alt+Backspace` |
 
-### Autocomplete
+### ការបំពេញស្វ័យប្រវត្តិ
 
-| Action                                             | Shortcut    |
+| សកម្មភាព | ផ្លូវកាត់ |
 | -------------------------------------------------- | ----------- |
-| Enter suggestion mode / accept selected suggestion | `Tab`       |
-| Exit suggestion mode                               | `Shift+Tab` |
-| Enter suggestion mode (from fresh input)           | `↓`         |
-| Accept first/selected suggestion (at end of line)  | `→`         |
+| ចូលរបៀបបង្ហាញការណែនាំ / ទទួលយកការណែនាំដែលបានជ្រើសរើស | `Tab` |
+| ចេញពីរបៀបបង្ហាញការណែនាំ | `Shift+Tab` |
+| ចូលរបៀបបង្ហាញការណែនាំ (ពេលវាលបញ្ចូលនៅទទេ) | `↓` |
+| ទទួលយកការណែនាំដំបូង ឬការណែនាំដែលបានជ្រើសរើស (នៅចុងបន្ទាត់) | `→` |
 
-### History
+### ប្រវត្តិ
 
-| Action                                                     | Shortcut       |
+| សកម្មភាព | ផ្លូវកាត់ |
 | ---------------------------------------------------------- | -------------- |
-| Previous history entry / navigate suggestions up           | `↑` / `Ctrl+P` |
-| Next history entry / navigate suggestions down             | `↓` / `Ctrl+N` |
-| Reverse history search (type to filter, `Ctrl+R` to cycle) | `Ctrl+R`       |
+| ទៅកាន់ធាតុមុនក្នុងប្រវត្តិ / រុករកឡើងលើក្នុងបញ្ជីការណែនាំ | `↑` / `Ctrl+P` |
+| ទៅកាន់ធាតុបន្ទាប់ក្នុងប្រវត្តិ / រុករកចុះក្រោមក្នុងបញ្ជីការណែនាំ | `↓` / `Ctrl+N` |
+| ស្វែងរកថយក្រោយក្នុងប្រវត្តិ (វាយអត្ថបទដើម្បីត្រង ហើយចុច `Ctrl+R` ម្ដងទៀតដើម្បីបន្តទៅលទ្ធផលបន្ទាប់) | `Ctrl+R` |
 
-### Other
+### ផ្សេងទៀត
 
-| Action                                                 | Shortcut            |
+| សកម្មភាព | ផ្លូវកាត់ |
 | ------------------------------------------------------ | ------------------- |
-| Execute command or accept suggestion                   | `Enter`             |
-| Undo autocomplete / exit suggestion mode / clear input | `Escape`            |
-| Clear screen                                           | `Ctrl+L`            |
-| Exit                                                   | `Ctrl+C` / `Ctrl+D` |
+| អនុវត្តពាក្យបញ្ជា ឬទទួលយកការណែនាំ | `Enter` |
+| មិនធ្វើការបំពេញស្វ័យប្រវត្តិវិញ / ចេញពីរបៀបបង្ហាញការណែនាំ / ជម្រះអត្ថបទដែលបានបញ្ចូល | `Escape` |
+| ជម្រះអេក្រង់ | `Ctrl+L` |
+| ចេញ | `Ctrl+C` / `Ctrl+D` |
 
-## Troubleshooting
+## ការដោះស្រាយបញ្ហា
 
-If you are having trouble running Obsidian CLI:
+ប្រសិនបើអ្នកជួបបញ្ហាក្នុងការដំណើរការ Obsidian CLI៖
 
-- Make sure you are using the latest [[អាប់ដេត Obsidian|Obsidian installer version]] (1.12.7 or above).
-- If you just updated Obsidian from an earlier version, turn off the CLI setting and turn it back on again, then allow Obsidian to perform the automatic PATH registration.
-- Restart your terminal after registering the CLI for the PATH changes to take effect.
-- Obsidian must be running. The CLI connects to the running Obsidian instance.
+- សូមប្រាកដថាអ្នកកំពុងប្រើ [[អាប់ដេត Obsidian|កំណែកម្មវិធីដំឡើង Obsidian]] ចុងក្រោយបំផុត (1.12.7 ឬថ្មីជាងនេះ)។
+- បើអ្នកទើបអាប់ដេត Obsidian ពីកំណែចាស់ សូមបិទការកំណត់ CLI រួចបើកវាឡើងវិញ ហើយអនុញ្ញាតឱ្យ Obsidian ចុះឈ្មោះក្នុង PATH ដោយស្វ័យប្រវត្តិ។
+- ចាប់ផ្តើមស្ថានីយរបស់អ្នកឡើងវិញបន្ទាប់ពីចុះឈ្មោះ CLI ដើម្បីឱ្យការផ្លាស់ប្តូរ PATH មានប្រសិទ្ធភាព។
+- Obsidian ត្រូវតែកំពុងដំណើរការ។ CLI ភ្ជាប់ទៅកម្មវិធី Obsidian ដែលកំពុងដំណើរការ។
 
 ### Windows
 
-Windows uses a terminal redirector that connects Obsidian to stdin/stdout properly. This is necessary because Obsidian normally runs as a GUI app which is incompatible with terminal outputs on Windows. When you install Obsidian 1.12.7+ the `Obsidian.com` terminal redirector will be added in the folder where you installed the `Obsidian.exe` file.
+Windows ប្រើកម្មវិធីបញ្ជូនបន្តសម្រាប់ស្ថានីយ ដើម្បីភ្ជាប់ Obsidian ទៅ `stdin` និង `stdout` ឱ្យបានត្រឹមត្រូវ។ កម្មវិធីបញ្ជូនបន្តនេះចាំបាច់ ព្រោះតាមធម្មតា Obsidian ដំណើរការជាកម្មវិធីដែលមានចំណុចប្រទាក់ក្រាហ្វិក ហើយទម្រង់ដំណើរការនេះមិនឆបគ្នានឹងការបញ្ចេញលទ្ធផលទៅស្ថានីយលើ Windows ទេ។ ពេលអ្នកដំឡើង Obsidian 1.12.7 ឬថ្មីជាងនេះ កម្មវិធីបញ្ជូនបន្ត `Obsidian.com` នឹងត្រូវបានបន្ថែមទៅក្នុងថតដែលអ្នកបានដំឡើងឯកសារ `Obsidian.exe`។
 
-The CLI registration adds Obsidian into your user's PATH variable, which only takes effect after you re-start the terminal.
+ការចុះឈ្មោះ CLI បន្ថែម Obsidian ទៅក្នុងអថេរ PATH របស់អ្នកប្រើ។ ការផ្លាស់ប្តូរនេះមានប្រសិទ្ធភាពបន្ទាប់ពីអ្នកចាប់ផ្តើមស្ថានីយឡើងវិញ។
 
 ### macOS
 
-The CLI registration creates a symlink at `/usr/local/bin/obsidian` pointing to the CLI binary bundled inside the app. This requires administrator privileges — you will be prompted via a system dialog.
+ការចុះឈ្មោះ CLI បង្កើតតំណភ្ជាប់និមិត្តសញ្ញានៅ `/usr/local/bin/obsidian` ដែលចង្អុលទៅឯកសារប្រតិបត្តិ CLI នៅក្នុងកញ្ចប់កម្មវិធី។ សកម្មភាពនេះត្រូវការសិទ្ធិអ្នកគ្រប់គ្រង ហើយប្រព័ន្ធនឹងបង្ហាញប្រអប់ស្នើសុំសិទ្ធិ។
 
-Check that the symlink exists and points to the correct binary:
+ពិនិត្យថាតំណភ្ជាប់និមិត្តសញ្ញាមាន និងចង្អុលទៅឯកសារប្រតិបត្តិត្រឹមត្រូវ៖
 
 ```
 ls -l /usr/local/bin/obsidian
 ```
 
-If the symlink is missing, create it manually:
+បើគ្មានតំណភ្ជាប់និមិត្តសញ្ញា សូមបង្កើតវាដោយដៃ៖
 
 ```
 sudo ln -sf /Applications/Obsidian.app/Contents/MacOS/obsidian-cli /usr/local/bin/obsidian
 ```
 
-> [!note] If you previously registered the CLI with an older version of Obsidian, you may have a leftover PATH entry in `~/.zprofile`. The new registration process removes this automatically, but if it remains, you can safely delete the lines starting with `# Added by Obsidian` from `~/.zprofile`.
+> [!note] បើអ្នកធ្លាប់ចុះឈ្មោះ CLI ដោយប្រើ Obsidian កំណែចាស់ ធាតុ PATH ចាស់អាចនៅសល់ក្នុង `~/.zprofile`។ ដំណើរការចុះឈ្មោះថ្មីដកធាតុនេះដោយស្វ័យប្រវត្តិ។ បើវានៅសល់ អ្នកអាចលុបបន្ទាត់ដែលចាប់ផ្តើមដោយ `# Added by Obsidian` ចេញពី `~/.zprofile` ដោយសុវត្ថិភាព។
 
 ### Linux
 
-The CLI registration copies the CLI binary to `~/.local/bin/obsidian`. This is done because some Linux installation methods run from temporary directories that cannot be symlinked persistently.
+ការចុះឈ្មោះ CLI ចម្លងឯកសារប្រតិបត្តិ CLI ទៅ `~/.local/bin/obsidian`។ វិធីនេះចាំបាច់ ព្រោះវិធីដំឡើងមួយចំនួនលើ Linux ដំណើរការពីថតបណ្ដោះអាសន្ន ដែលតំណភ្ជាប់និមិត្តសញ្ញាមិនអាចចង្អុលទៅបានជាអចិន្ត្រៃយ៍។
 
-Make sure `~/.local/bin` is in your PATH. Add the following to your `~/.bashrc` or `~/.zshrc` if it isn't:
+សូមប្រាកដថា `~/.local/bin` មានក្នុង PATH របស់អ្នក។ បើមិនទាន់មានទេ សូមបន្ថែមបន្ទាត់ខាងក្រោមទៅ `~/.bashrc` ឬ `~/.zshrc` របស់អ្នក៖
 
 ```
 export PATH="$PATH:$HOME/.local/bin"
 ```
 
-Check that the binary exists:
+ពិនិត្យថាឯកសារប្រតិបត្តិមាន៖
 
 ```
 ls -l ~/.local/bin/obsidian
 ```
 
-If the binary is missing, copy it manually from the Obsidian installation directory:
+បើគ្មានឯកសារប្រតិបត្តិ សូមចម្លងវាដោយដៃពីថតដំឡើង Obsidian៖
 
 ```
 cp /path/to/Obsidian/obsidian-cli ~/.local/bin/obsidian

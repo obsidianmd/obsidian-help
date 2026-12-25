@@ -9,7 +9,7 @@ Karty v Obsidian fungujú podobne ako karty v iných aplikáciách, napríklad v
 V Obsidian môžete otvoriť toľko kariet, koľko chcete. Karty môžete tiež usporiadať a vytvoriť vlastné rozloženia, ktoré sa zachovajú až do ďalšieho otvorenia aplikácie.
 
 > [!note] Mobilné karty
-> Na mobile môžete spravovať otvorené karty cez počítadlo kariet v [[Mobilná aplikácia#Navigačný panel|Navigačnom paneli]].
+> Na telefónoch otvorte prepínač kariet tlačidlom kariet na [[Navigácia#Navigačný panel|navigačnom paneli]] alebo prepnite na inú kartu [[Navigácia#Prepínanie kariet|potiahnutím prstom po navigačnom paneli]]. Na tabletoch sú karty v hornej časti obrazovky, rovnako ako na desktope.
 
 ## Otvorenie novej karty
 

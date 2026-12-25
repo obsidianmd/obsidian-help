@@ -25,9 +25,9 @@ I Obsidians desktop-app indeholder arbejdsområdet:
 
 I Obsidians mobil-app indeholder arbejdsområdet:
 
-- [[Faner]] administreret fra fanetælleren i [[Brug af mobil appen#Navigationslinje|navigationslinjen]]
+- [[Faner]], som administreres fra navigationslinjen på telefoner eller fra toppen af skærmen på tablets
 - [[Flere muligheder-menu#Mobil|Flere muligheder-menu]] for den aktive note
 - [[Sidepanel|Sidepaneler]] (åbnes med swipe-bevægelser til venstre og højre)
-- [[Brug af mobil appen#Navigationslinje|Navigationslinje]] i bunden af skærmen
-- [[Båndmenu]] i navigationslinjen (indeholder handlinger, der kan tilpasses)
-- [[Brug af mobil appen|Editorværktøjslinje]] over tastaturet under redigering
+- [[Navigation#Navigationslinje|Navigationslinje]] i bunden af skærmen på telefoner
+- [[Båndmenu]] i venstre side på tablets
+- [[Tastatur#Editorens værktøjslinje|Editorens værktøjslinje]] over tastaturet under redigering

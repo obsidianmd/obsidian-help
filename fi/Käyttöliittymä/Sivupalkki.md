@@ -18,8 +18,8 @@ Työpöydällä ja suuremmilla tableteilla avaa kutistettu sivupalkki valitsemal
 
 Mobiilissa ja pienemmillä tableteilla voit avata piilotetut sivupalkit seuraavilla tavoilla:
 
-- Pyyhkäise vasemmalle tai oikealle
-- Valitse vasemman laajenna ![[obsidian-icon-side-bar-left.svg#icon]] -kuvake (vain vasen sivupalkki)
+- Avaa vasen sivupalkki pyyhkäisemällä oikealle tai oikea sivupalkki pyyhkäisemällä vasemmalle
+- Valitse näytön yläreunasta vasemman sivupalkin laajennuskuvake ![[obsidian-icon-side-bar-left.svg#icon]] tai oikean sivupalkin laajennuskuvake ![[obsidian-icon-side-bar-right.svg#icon]]
 - Käytä *Näytä/piilota vasen* tai *Näytä/piilota oikea* [[Komentovalikko|komentovalikon]] vaihtoehtoja.
 
 ## Välilehdet

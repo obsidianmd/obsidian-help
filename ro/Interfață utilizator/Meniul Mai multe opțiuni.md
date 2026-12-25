@@ -27,7 +27,7 @@ Pe desktop, poți de asemenea să faci clic dreapta pe fila notiței. Acel meniu
 - **Redenumește** schimbă numele notiței. Vezi [[Gestionează notițele#Redenumește o notiță|Redenumește o notiță]].
 - **Mută fițierul în...** mută notița într-un alt director. Vezi [[Exploratorul de fișiere]].
 - **Adaugă marcaj...** adaugă notița la marcajele tale. Necesită modulul Marcaje. Vezi [[Marcaje#Adaugă un marcaj|Adaugă un marcaj]].
-- **Îmbină întregul fișier cu...** combină notița cu alta. Necesită modulul Compozitor de însemnări. Vezi [[Compozitor de notițe#Îmbină notițe|Îmbină notițe]].
+- **Îmbină fișierul cu...** combină notița cu alta. Necesită modulul Compozitor de însemnări. Vezi [[Compozitor de notițe#Îmbină notițe|Îmbină notițe]].
 - **Publică fișierul curent** publică notița pe site-ul tău. Necesită Obsidian Publish.
 - **Copiază URL-ul Publish** copiază adresa notiței publicate. Necesită Obsidian Publish.
 - **Adăugați o proprietate fișierului** adaugă o proprietate notiței. Vezi [[Proprietăți]].
@@ -76,7 +76,7 @@ Aceste elemente funcționează la fel ca pe desktop.
 - **Citire** și **Sursă**
 - **Redenumește**
 - **Mută fițierul în...**
-- **Îmbină întregul fișier cu...**
+- **Îmbină fișierul cu...**
 - **Adăugați o proprietate fișierului**
 - **Căutați în notă**
 - **Copiază calea**, cu opțiunile **ca URL Obsidian** și **din directorul seifului**

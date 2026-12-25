@@ -19,7 +19,7 @@ På skrivbordet kan du även högerklicka på anteckningens flik. Den menyn har 
 
 ### Vy och layout
 
-- **Läsvy** och **Källkodsläge** ändrar hur anteckningen ser ut och hur du redigerar den. Se [[Vyer och redigeringsläge]].
+- **Läsläge** och **Källkod** ändrar hur anteckningen ser ut och hur du redigerar den. Se [[Vyer och redigeringsläge]].
 - **Öppna i nytt fönster** öppnar anteckningen i ett eget fönster. Se [[Fristående fönster]].
 
 ### Hantera anteckningen
@@ -27,7 +27,7 @@ På skrivbordet kan du även högerklicka på anteckningens flik. Den menyn har 
 - **Byt namn** ändrar anteckningens namn. Se [[Hantera anteckningar#Byt namn på en anteckning|Byt namn på en anteckning]].
 - **Flytta fil till...** flyttar anteckningen till en annan mapp. Se [[Filutforskare]].
 - **Bokmärk...** lägger till anteckningen bland dina bokmärken. Det kräver tillägget Bokmärken. Se [[Bokmärken#Lägg till ett bokmärke|Lägg till ett bokmärke]].
-- **Slå samman hela filen med...** kombinerar anteckningen med en annan. Det kräver tillägget Anteckningshantering. Se [[Anteckningskompositör#Sammanfoga anteckningar|Sammanfoga anteckningar]].
+- **Sammanfoga filen med...** kombinerar anteckningen med en annan. Det kräver tillägget Anteckningshantering. Se [[Anteckningskompositör#Sammanfoga anteckningar|Sammanfoga anteckningar]].
 - **Publicera aktuell fil** publicerar anteckningen på din webbplats. Det kräver Obsidian Publish.
 - **Kopiera Publish-URL** kopierar adressen till den publicerade anteckningen. Det kräver Obsidian Publish.
 - **Lägg till filegenskap** lägger till en egenskap i anteckningen. Se [[Egenskaper]].
@@ -36,7 +36,7 @@ På skrivbordet kan du även högerklicka på anteckningens flik. Den menyn har 
 
 ### Hitta
 
-- **Hitta i anteckning** söker i anteckningen efter text och kan ersätta den. Se [[Sök och ersätt]].
+- **Hitta i anteckningen** söker i anteckningen efter text och kan ersätta den. Se [[Sök och ersätt]].
 
 ### Sökvägar, historik och länkade vyer
 
@@ -73,12 +73,12 @@ På mobil, välj **Fler alternativ** i anteckningen. Menyn blandar alternativ fr
 
 Dessa alternativ fungerar som på skrivbordet.
 
-- **Läsvy** och **Källkodsläge**
+- **Läsläge** och **Källkod**
 - **Byt namn**
 - **Flytta fil till...**
-- **Slå samman hela filen med...**
+- **Sammanfoga filen med...**
 - **Lägg till filegenskap**
-- **Hitta i anteckning**
+- **Hitta i anteckningen**
 - **Kopiera sökväg**, med valen **som Obsidian-URL** och **från valvmappen**
 - **Öppna versionshistorik**
 - **Öppna länkad vy**

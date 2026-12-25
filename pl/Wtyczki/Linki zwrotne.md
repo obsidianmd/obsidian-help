@@ -63,4 +63,6 @@ Aby pokazać linki zwrotne w notatce:
 1. Otwórz [[Lista poleceń|paletę poleceń]].
 2. Wybierz **Linki zwrotne: Linki zwrotne w dokumencie**.
 
-Możesz też włączyć opcję **Linki zwrotne w dokumencie** w opcjach wtyczki Linki zwrotne, aby automatycznie przełączać linki zwrotne po otwarciu nowej notatki.
+W aplikacji komputerowej możesz również kliknąć prawym przyciskiem myszy margines notatki i wybrać **Linki zwrotne**.
+
+Aby pokazywać linki zwrotne w każdej notatce, włącz opcję **Pokaż linki zwrotne na dole notatek** w opcjach wtyczki Linki zwrotne.

@@ -55,8 +55,8 @@ Bạn có thể loại trừ một tổ hợp biểu thức bằng dấu ngoặc
 - `meeting [duration:<5]` trả về các tệp có chứa meeting và duration nhỏ hơn 5.
 - `meeting [duration:>5]` trả về các tệp có chứa meeting và duration lớn hơn 5.
 
-> [!tip]- Giải thích từ khóa tìm kiếm
-> Nếu bạn cần gỡ lỗi một từ khóa tìm kiếm phức tạp, bạn có thể nhấp **Giải thích từ khóa tìm kiếm** trong Tìm kiếm để xem giải thích về từ khóa tìm kiếm của bạn.
+> [!tip]- Giải thích thuật ngữ tìm kiếm
+> Để khắc phục sự cố với một truy vấn tìm kiếm phức tạp, hãy chọn **Tùy chọn khác** ![[lucide-more-horizontal.svg#icon]] bên cạnh ô tìm kiếm, rồi chọn **Giải thích thuật ngữ tìm kiếm**. Trên thiết bị di động, menu nằm cạnh nút chuyển đổi chế độ xem của thanh bên.
 
 ## Toán tử tìm kiếm
 
@@ -104,7 +104,7 @@ Cả thuộc tính và giá trị đều cho phép các truy vấn con, chẳng 
 
 ## Thay đổi phân biệt chữ hoa/thường
 
-Theo mặc định, các từ khóa tìm kiếm không phân biệt chữ hoa/thường. Nếu bạn muốn tìm kiếm chính xác chữ hoa/thường của từ khóa tìm kiếm, hãy chọn **Khớp chữ hoa/thường** ![[obsidian-icon-upper-lowercase.svg#icon]] bên trong thanh tìm kiếm.
+Theo mặc định, các từ khóa tìm kiếm không phân biệt chữ hoa/thường. Nếu bạn muốn tìm kiếm chính xác chữ hoa/thường của từ khóa tìm kiếm, hãy chọn **Khớp chữ hoa/thường** ![[obsidian-icon-upper-lowercase.svg#icon]] trong ô tìm kiếm. Bạn cũng có thể tìm thấy tùy chọn này trong **Tùy chọn khác** ![[lucide-more-horizontal.svg#icon]].
 
 Cài đặt này có thể bật/tắt. Nếu biểu tượng **Khớp chữ hoa/thường** được tô sáng, điều đó có nghĩa là bạn đang thực hiện tìm kiếm phân biệt chữ hoa/thường.
 
@@ -112,10 +112,11 @@ Cài đặt này có thể bật/tắt. Nếu biểu tượng **Khớp chữ hoa
 
 1. Nhập một [[#Từ khóa tìm kiếm|từ khóa tìm kiếm]].
 2. Dưới trường tìm kiếm, chọn menu thả xuống ở bên phải.
-3. Chọn thứ tự sắp xếp bạn muốn. Mặc định là "Sắp xếp theo tên tệp (A đến Z)".
+3. Chọn thứ tự sắp xếp bạn muốn. Mặc định là "Mức độ liên quan".
 
 Các tùy chọn có sẵn sau:
 
+- Mức độ liên quan
 - Sắp xếp theo tên tệp (A đến Z)
 - Sắp xếp theo tên tệp (Z đến A)
 - Sắp xếp theo thời gian chỉnh sửa (mới đến cũ)
@@ -146,13 +147,15 @@ Bạn thậm chí có thể kết hợp biểu thức chính quy với các toá
 
 ## Cấu hình cài đặt tìm kiếm
 
-Để cấu hình Tìm kiếm, hãy chọn **Cài đặt tìm kiếm** ![[lucide-sliders-horizontal.svg#icon]] ở phía bên phải của thanh tìm kiếm để xem các tùy chọn bật/tắt.
+Để cấu hình Tìm kiếm, hãy chọn **Tùy chọn khác** ![[lucide-more-horizontal.svg#icon]] bên cạnh ô tìm kiếm. Trên thiết bị di động, menu nằm cạnh nút chuyển đổi chế độ xem của thanh bên.
 
-| Cài đặt                 | Mô tả                                                                 |
-|-------------------------|-----------------------------------------------------------------------------|
-| **Giải thích từ khóa tìm kiếm** | Phân tích các từ khóa tìm kiếm và giải thích bằng văn bản thuần.                 |
-| **Thu gọn kết quả**    | Bật/tắt hiển thị ngữ cảnh tìm kiếm.                                 |
-| **Hiển thị nhiều ngữ cảnh hơn**   | Mở rộng kết quả tìm kiếm để hiển thị thêm văn bản xung quanh kết quả khớp.               |
+| Cài đặt | Mô tả |
+| --- | --- |
+| **Khớp chữ hoa/thường** | Chỉ tìm văn bản có cách viết hoa và viết thường giống với từ khóa tìm kiếm. |
+| **Thu gọn kết quả** | Ẩn văn bản khớp bên dưới tên mỗi tệp. |
+| **Hiển thị nhiều ngữ cảnh hơn** | Hiển thị thêm văn bản xung quanh mỗi kết quả khớp. |
+| **Giải thích thuật ngữ tìm kiếm** | Giải thích từ khóa tìm kiếm của bạn bằng văn bản thuần. |
+| **Sắp xếp** | Thay đổi [[#Thay đổi thứ tự sắp xếp kết quả\|thứ tự kết quả]]. |
 
 ## Nhúng kết quả tìm kiếm vào ghi chú
 

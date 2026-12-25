@@ -19,7 +19,7 @@ Auf dem Desktop kannst du auch mit der rechten Maustaste auf den Tab der Notiz k
 
 ### Ansicht und Layout
 
-- **Lesemodus** und **Quellcode-Ansicht** ändern das Erscheinungsbild der Notiz und die Art, wie du sie bearbeitest. Siehe [[Ansichten und Bearbeitungsmodus]].
+- **Lesen** und **Quelle** ändern das Erscheinungsbild der Notiz und die Art, wie du sie bearbeitest. Siehe [[Ansichten und Bearbeitungsmodus]].
 - **In neuem Fenster öffnen** öffnet die Notiz in einem eigenen Fenster. Siehe [[Pop-out-Fenster]].
 
 ### Die Notiz verwalten
@@ -27,7 +27,7 @@ Auf dem Desktop kannst du auch mit der rechten Maustaste auf den Tab der Notiz k
 - **Umbenennen** ändert den Namen der Notiz. Siehe [[Notizen verwalten#Eine Notiz umbenennen|Eine Notiz umbenennen]].
 - **Datei verschieben nach...** verschiebt die Notiz in einen anderen Ordner. Siehe [[Dateiexplorer]].
 - **Lesezeichen setzen...** fügt die Notiz zu deinen Lesezeichen hinzu. Dafür wird die Lesezeichen-Erweiterung benötigt. Siehe [[Lesezeichen#Ein Lesezeichen hinzufügen|Ein Lesezeichen hinzufügen]].
-- **Verbinde gesamte Notiz mit...** kombiniert die Notiz mit einer anderen. Dafür wird die Notizen-Werkbank-Erweiterung benötigt. Siehe [[Notizen-Werkbank#Notizen mergen|Notizen mergen]].
+- **Datei zusammenführen mit …** kombiniert die Notiz mit einer anderen. Dafür wird die Notizen-Werkbank-Erweiterung benötigt. Siehe [[Notizen-Werkbank#Notizen mergen|Notizen mergen]].
 - **Aktive Datei veröffentlichen** veröffentlicht die Notiz auf deiner Website. Dafür wird Obsidian Publish benötigt.
 - **Publish-URL kopieren** kopiert die Adresse der veröffentlichten Notiz. Dafür wird Obsidian Publish benötigt.
 - **Dateieigenschaften hinzufügen** fügt der Notiz eine Eigenschaft hinzu. Siehe [[Eigenschaften]].
@@ -73,10 +73,10 @@ Auf Mobilgeräten wähle **Weitere Optionen** in der Notiz. Das Menü kombiniert
 
 Diese Einträge funktionieren wie auf dem Desktop.
 
-- **Lesemodus** und **Quellcode-Ansicht**
+- **Lesen** und **Quelle**
 - **Umbenennen**
 - **Datei verschieben nach...**
-- **Verbinde gesamte Notiz mit...**
+- **Datei zusammenführen mit …**
 - **Dateieigenschaften hinzufügen**
 - **In Notiz suchen**
 - **Pfad kopieren**, mit den Optionen **als Obsidian-URL** und **aus dem Vault-Ordner**

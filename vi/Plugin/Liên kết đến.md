@@ -65,4 +65,6 @@ Thay vì hiển thị các liên kết ngược trong một thẻ riêng biệt,
 1. Mở [[Khay lệnh]].
 2. Chọn **Liên kết đến: Bật/tắt liên kết đến trong tài liệu**.
 
-Hoặc, bật **Liên kết đến trong tài liệu** trong tùy chọn plugin Liên kết đến để tự động bật/tắt liên kết ngược khi bạn mở ghi chú mới.
+Trên máy tính, bạn cũng có thể nhấp chuột phải vào lề của ghi chú và chọn **Liên kết ngược**.
+
+Để hiển thị liên kết ngược trong mọi ghi chú, hãy bật **Hiển thị liên kết ngược ở cuối ghi chú** trong tùy chọn plugin Liên kết đến.

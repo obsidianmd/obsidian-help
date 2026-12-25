@@ -77,7 +77,7 @@ tags:
 
 ## Vloženie šablóny do aktívnej poznámky
 
-> [!todo] Pred vložením šablóny najprv [[#Nastavenie priečinka šablón|nastavte priečinok šablón]].
+> [!todo] Pred vložením šablóny najprv [[#Nastavenie priečinka šablón|nastavte priečinok šablón]]. Príkaz **Vložiť šablónu** sa zobrazí iba vtedy, keď je priečinok nastavený a upravujete poznámku.
 
 1. Na paneli nástrojov vyberte **Vložiť šablónu**.
 2. Vyberte šablónu, ktorá sa vloží na pozíciu kurzora v aktívnej poznámke.
@@ -85,6 +85,8 @@ tags:
 Na vloženie šablóny pomocou [[Paleta príkazov|palety príkazov]] alebo [[Klávesové skratky#Nastavenie klávesovej skratky|vlastnej klávesovej skratky]] použite príkaz `Šablóny: Vložiť šablónu`.
 
 Obsah šablóny sa vloží na aktuálnu pozíciu kurzora. Ak kurzor nie je v tele poznámky, obsah sa vloží na poslednú pozíciu kurzora.
+
+Ak chcete každú novú poznámku vytvoriť z rovnakej šablóny, nastavte [[Nastavenia#Predvolená šablóna pre nové poznámky|predvolenú šablónu pre nové poznámky]].
 
 ### Vlastnosti šablóny
 

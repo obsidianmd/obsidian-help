@@ -9,7 +9,7 @@ Die Schnellauswahl ist eine [[Obsidian-Erweiterungen|integrierte Erweiterung]], 
 Es gibt mehrere Möglichkeiten, die Schnellauswahl zu öffnen, wenn sie aktiviert ist:
 - Drücke `Strg+O` (oder `Cmd+O` unter macOS), um die Schnellauswahl zu öffnen;
 - Wähle auf dem Desktop **Datei** → **Schnell öffnen...** im App-Menü;
-- Tippe auf Mobilgeräten, wenn du keine Notiz bearbeitest, auf ![[lucide-search.svg#icon]] in der [[Navigation#Navigationsleiste|Navigationsleiste]].
+- Tippe auf Smartphones, wenn du keine Notiz bearbeitest, auf ![[lucide-search.svg#icon]] in der [[Navigation#Navigationsleiste|Navigationsleiste]].
 
 ## Eine Notiz mit der Schnellauswahl öffnen
 

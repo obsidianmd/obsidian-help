@@ -35,8 +35,8 @@ For at udelukke et ord fra søgeresultater kan du tilføje en bindestreg (`-`) f
 
 - `møde -arbejde` returnerer filer, som indholder `møde`, men ikke `arbejde`
 
-> [!tip] Forklar søgeterm
-> Hvis du har brug for at fejlfinde en kompleks søgeterm, kan du få en forklaring ved at klikke på **Forklar søgeterm** (Ikonet med et spørgsmålstegn indeni en cirkel) nederst på søgepanelet
+> [!tip]- Forklar søgeord
+> Hvis du vil fejlfinde en kompleks søgning, skal du vælge **Flere muligheder** ![[lucide-more-horizontal.svg#icon]] ved siden af søgefeltet og derefter vælge **Forklar søgeord**. På mobil finder du menuen ved siden af sidepanelets visningsskifter.
 
 ## Søgeoperatorer
 
@@ -61,6 +61,26 @@ Nogle operatorer tillader dig endda at indlejre søgetermer i parenteser, fx. `t
 
 ## Søg efter egenskaber
 
+## Skeln mellem store og små bogstaver
+
+Som standard skelner søgningen ikke mellem store og små bogstaver. Hvis du vil finde tekst med samme brug af store og små bogstaver som i din søgeterm, skal du vælge **Skeln mellem store og små bogstaver** ![[obsidian-icon-upper-lowercase.svg#icon]] i søgefeltet. Du finder også indstillingen under **Flere muligheder** ![[lucide-more-horizontal.svg#icon]].
+
+## Skift sorteringsrækkefølge for søgeresultater
+
+1. Indtast en [[#Søgetermer|søgeterm]].
+2. Vælg rullemenuen til højre under søgefeltet.
+3. Vælg den ønskede sorteringsrækkefølge. Standarden er **Relevans**.
+
+Du kan vælge mellem:
+
+- Relevans
+- Filnavn (A til Å)
+- Filnavn (Å til A)
+- Sidst ændret (nyeste først)
+- Sidst ændret (ældste først)
+- Oprettet (nyeste først)
+- Oprettet (ældste først)
+
 ## Brug af regulære udtryk i søgetermer
 
 Et regulært udtryk er et sæt af tegn, som beskriver et tekstmønster. For at anvende regulære udtryk i dine søgetermer skal du omkranse udtrykket med slash (`/`).
@@ -78,15 +98,15 @@ Du kan få mere information om [regulære udtryk her](https://developer.mozilla.
 
 ## Konfiguration af søgeindstillinger
 
-Du kan konfigurere **Søg** i indstillingerne i toppen af søgepanelet (Med standard temaet):
+For at konfigurere **Søg** skal du vælge **Flere muligheder** ![[lucide-more-horizontal.svg#icon]] ved siden af søgefeltet. På mobil finder du menuen ved siden af sidepanelets visningsskifter.
 
-| Setting                 | Description                                                                 |
-|-------------------------|-----------------------------------------------------------------------------|
-| **Forskel på store og små bogstaver**          | Skifter mellem søgning med eller uden forskel på store og små bogstaver.                                            |
-| **Forklar søgeterm** | Opdeler søgetermerne og forklarer dem i almindelig tekst.                 |
-| **Sammenfold resultater**    | Skifter mellem at vise filer med søgeindhold eller kun filnavne.                                 |
-| **Vis mere kontekst**   | Udfolder søgereultater, så der ses mere tekst omrking søgeresultaterne.               |
-| **Skift sorteringsrækkefølge**   | Skifter sorteringsrækkefølge for søgeresultaterne.                                     |
+| Indstilling | Beskrivelse |
+|-------------|-------------|
+| **Skeln mellem store og små bogstaver** | Finder kun tekst med samme brug af store og små bogstaver som i søgetermen. |
+| **Skjul resultater** | Skjuler den matchende tekst under hvert filnavn. |
+| **Vis mere kontekst** | Viser mere tekst omkring hvert match. |
+| **Forklar søgeord** | Forklarer din søgeterm i almindelig tekst. |
+| **Sortér** | Ændrer [[#Skift sorteringsrækkefølge for søgeresultater\|rækkefølgen af søgeresultaterne]]. |
 | **Kopier søgeresultater** | Konverterer og kopierer søgeresultaterne som en Markdownliste, hvor du også kan få links indlejret. |
 
 ## Indlejr søgeresultater i en note

@@ -18,8 +18,8 @@ Asztali gépen és nagyobb táblagépeken az összecsukott oldalsávat a bal old
 
 Mobilon és kisebb táblagépeken a rejtett oldalsávakat az alábbi módokon nyithatod meg:
 
-- Húzd balra vagy jobbra az ujjad
-- Koppints a bal oldali kibontás ![[obsidian-icon-side-bar-left.svg#icon]] ikonra (csak bal oldali oldalsáv)
+- Húzd jobbra az ujjad a bal oldalsáv megnyitásához, vagy balra a jobb oldalsáv megnyitásához
+- Koppints a képernyő tetején a bal oldali kibontás ![[obsidian-icon-side-bar-left.svg#icon]] vagy a jobb oldali kibontás ![[obsidian-icon-side-bar-right.svg#icon]] ikonra
 - Használd a *Bal oldali oldalsáv ki/be* vagy *Jobb oldali oldalsáv ki/be* [[Parancspaletta]] opciókat.
 
 ## Lapok

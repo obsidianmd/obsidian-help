@@ -19,7 +19,7 @@ Na komputerze możesz również kliknąć prawym przyciskiem myszy kartę notatk
 
 ### Podgląd i układ
 
-- **Tryb odczytu** i **Tryb źródłowy** zmieniają wygląd notatki i sposób jej edycji. Zobacz [[Podglądy i tryb edycji]].
+- **Odczyt** i **Źródło** zmieniają wygląd notatki i sposób jej edycji. Zobacz [[Podglądy i tryb edycji]].
 - **Otwórz w nowym oknie** otwiera notatkę w osobnym oknie. Zobacz [[Okna wyskakujące]].
 
 ### Zarządzanie notatką
@@ -27,7 +27,7 @@ Na komputerze możesz również kliknąć prawym przyciskiem myszy kartę notatk
 - **Zmień nazwę** zmienia nazwę notatki. Zobacz [[Zarządzanie notatkami#Zmiana nazwy notatki|Zmiana nazwy notatki]].
 - **Przenieś plik do...** przenosi notatkę do innego folderu. Zobacz [[Przeglądarka plików]].
 - **Dodaj do ulubionych...** dodaje notatkę do ulubionych. Wymaga wtyczki Ulubione. Zobacz [[Ulubione#Dodawanie zakładki|Dodawanie zakładki]].
-- **Scal cały plik z...** łączy notatkę z inną. Wymaga wtyczki Kompozytor notatek. Zobacz [[Kompozytor notatek#Scalanie notatek|Scalanie notatek]].
+- **Scal plik z...** łączy notatkę z inną. Wymaga wtyczki Kompozytor notatek. Zobacz [[Kompozytor notatek#Scalanie notatek|Scalanie notatek]].
 - **Opublikuj aktywny plik** publikuje notatkę na Twojej stronie. Wymaga Obsidian Publish.
 - **Skopiuj adres URL Publish** kopiuje adres opublikowanej notatki. Wymaga Obsidian Publish.
 - **Dodaj atrybut** dodaje atrybut do notatki. Zobacz [[Atrybuty]].
@@ -73,10 +73,10 @@ Na urządzeniach mobilnych wybierz **Więcej opcji** w notatce. Menu łączy ele
 
 Te elementy działają tak samo jak na komputerze.
 
-- **Tryb odczytu** i **Tryb źródłowy**
+- **Odczyt** i **Źródło**
 - **Zmień nazwę**
 - **Przenieś plik do...**
-- **Scal cały plik z...**
+- **Scal plik z...**
 - **Dodaj atrybut**
 - **Znajdź w notatce**
 - **Skopiuj ścieżkę**, z opcjami **jako adres URL Obsidian** i **z folderu sejfu**

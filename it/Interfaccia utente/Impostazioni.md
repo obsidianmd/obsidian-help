@@ -69,6 +69,15 @@ Visualizza lo stato della tua licenza Catalyst. Se possiedi una [[Licenza Cataly
 
 Se supporti [Obsidian per il lavoro](<https://obsidian.md/it/blog/free-for-work/>), seleziona **Attiva** per inserire una chiave di licenza commerciale, oppure seleziona **[Acquista](https://obsidian.md/it/account/commercial)** per comprare una licenza. Seleziona **[[Licenza commerciale|Scopri di più]]** per informazioni sulle licenze commerciali.
 
+### Formati
+
+Scegli come vengono visualizzate le date e gli orari nell'app, ad esempio nelle [[Proprietà|proprietà]] di tipo Data.
+
+- **Formato della data** — Determina come vengono visualizzate le date. Per impostazione predefinita, le date seguono le impostazioni regionali del sistema.
+- **Primo giorno della settimana** — Imposta il giorno in cui inizia la settimana nei calendari. Disponibile solo su desktop, perché su mobile si usa il selettore di date del sistema.
+- **Formato a 24 ore** — Mostra gli orari come `14:00` invece di `2:00 PM`.
+- **Cifre** — Imposta le cifre usate nei nomi delle note giornaliere, nei modelli e nelle altre date formattate. Questa impostazione compare quando la lingua usa cifre proprie, come l'arabo o il bengalese.
+
 ### Avanzate
 
 #### Notifica se l'avvio richiede più tempo del previsto
@@ -83,13 +92,13 @@ La pagina Editor contiene le impostazioni per la visualizzazione e la modifica d
 
 Quando apri un collegamento in una nuova scheda, passa subito alla nuova scheda.
 
-### Visualizzazione predefinita per le nuove schede
+### Vista predefinita per le nuove schede
 
-La visualizzazione predefinita con cui viene aperta una nuova scheda di file Markdown. Scegli tra [[Viste e modalità di modifica#Vista lettura|Vista lettura]] o [[Viste e modalità di modifica#Modifica|Modifica]].
+La vista predefinita con cui viene aperta una nuova scheda di un file Markdown. Le opzioni includono:
 
-### Modalità di modifica predefinita
-
-La modalità di modifica predefinita con cui aprire una nuova scheda. Scegli tra [[Viste e modalità di modifica#Anteprima dal vivo|Anteprima dal vivo]] o [[Viste e modalità di modifica#Modalità sorgente|Modalità sorgente]].
+- **Lettura** — Mostra la nota senza la sintassi Markdown. Consulta [[Viste e modalità di modifica#Vista lettura|Vista lettura]].
+- **Modifica** — Formatta il testo Markdown mentre scrivi. Consulta [[Viste e modalità di modifica#Anteprima dal vivo|Anteprima dinamica]].
+- **Sorgente** — Mostra tutta la sintassi Markdown. Consulta [[Viste e modalità di modifica#Modalità sorgente|Modalità sorgente]].
 
 ### Stato dell'editor
 
@@ -191,6 +200,10 @@ Indica dove inserire le note appena create. Le opzioni includono:
 
 Questa impostazione non si applica quando un [[Collegamenti interni|collegamento interno]] include un percorso di cartella. Ad esempio, creando `[[Progetti/Tre leggi del moto]]` la nota viene creata nella cartella `Progetti` relativa alla radice del vault.
 
+### Modello predefinito per le nuove note
+
+Scegli una nota il cui contenuto viene aggiunto a ogni nota vuota che crei, ad esempio tramite **Nuova nota**, da Esplora file, da Canvas o da un collegamento a una nota che non esiste ancora. Le [[Note del giorno|note giornaliere]] e le [[Note univoche|note univoche]] usano i propri modelli.
+
 ### Posizione predefinita dei nuovi allegati
 
 Dove vengono inseriti i nuovi [[Allegati|allegati]]. Le opzioni includono:
@@ -282,7 +295,7 @@ Mostra il numero di temi della community installati.
 
 #### Carattere interfaccia
 
-Imposta il carattere di base per Obsidian. Seleziona **Gestisci** per scegliere un carattere personalizzato o inserire il nome di un carattere.
+Imposta il carattere di base per Obsidian. Seleziona **Gestisci** per scegliere un carattere personalizzato o inserire un carattere.
 
 #### Carattere testo
 
@@ -294,7 +307,7 @@ Imposta il carattere per posti come i blocchi di codice e i metadati iniziali. S
 
 #### Dimensione carattere
 
-Dimensione del carattere in pixel che ha effetto su editor e anteprima. Regola tramite il cursore.
+Dimensione del carattere in pixel che ha effetto su editor e anteprima. Seleziona **−** o **+** per modificarla.
 
 La dimensione del carattere viene salvata separatamente su ogni dispositivo e non viene sincronizzata tramite [[Introduzione a Obsidian Sync|Obsidian Sync]]. Su mobile, il testo e gli elementi dell'interfaccia si adattano anche alla dimensione del testo preferita del sistema, incluse le dimensioni di accessibilità.
 
@@ -318,10 +331,36 @@ Visualizza la barra degli strumenti verticale sul lato della finestra. Scopri di
 
 #### Configurazione barra multifunzione
 
-Configura i pulsanti visualizzati nella barra laterale primaria. Seleziona **Gestisci** per personalizzare.
+Configura i pulsanti visualizzati nella barra laterale primaria. Seleziona **Gestisci** per personalizzare. Su desktop, questa impostazione compare quando **Mostra barra multifunzione** è attiva. Su mobile, compare sui tablet e sui telefoni con **Interfaccia nativa** disattivata.
 
 > [!info]+ Configurazione barra multifunzione su mobile
 > Su mobile, la personalizzazione della barra multifunzione funziona in modo diverso. Consulta [[Barra multifunzione#Mobile|Personalizzazione della barra multifunzione su mobile]] per i dettagli.
+
+#### Mobile
+
+##### Interfaccia nativa
+
+Usa i pulsanti, i menu e le finestre di dialogo del sistema. È attiva per impostazione predefinita sui telefoni con iOS 26, Android 12 o versioni successive. Scopri di più sull'[[App mobile#Interfaccia nativa|interfaccia nativa]].
+
+##### Navigazione fluttuante
+
+I pulsanti di navigazione fluttuano sopra il contenuto invece di essere ancorati. Con l'interfaccia nativa, i pulsanti fluttuano sempre e questa impostazione è nascosta.
+
+##### Navigazione
+
+Scegli i pulsanti da mostrare nella parte inferiore dello schermo. Disponibile sui telefoni con **Interfaccia nativa** attiva, tranne che su iPhone Duo. Scopri come [[Navigazione#Barra di navigazione|personalizzare la barra di navigazione]].
+
+##### Barra degli strumenti dell’editor
+
+Scegli i pulsanti da mostrare sopra la tastiera. Scopri come [[Tastiera#Personalizzare la barra degli strumenti dell'editor|personalizzare la barra degli strumenti dell’editor]].
+
+##### Comandi dell’editor
+
+Scegli quali comandi compaiono per primi sotto **Comandi** nella barra degli strumenti dell’editor. Scopri come [[Tastiera#Personalizzare l'elenco dei comandi|personalizzare l’elenco dei comandi]].
+
+##### Comando con scorrimento verso il basso
+
+Scegli il comando da eseguire quando scorri verso il basso a partire dalla parte superiore dello schermo. Scopri di più sul [[App mobile#Comando a trascinamento verso il basso|comando con scorrimento verso il basso]].
 
 ### Avanzate
 

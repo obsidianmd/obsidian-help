@@ -112,7 +112,7 @@ Klik met de rechtermuisknop op een bestand of map in de verkenner.
 - **Dupliceren** maakt een kopie van het bestand.
 - **Verplaats bestand naar...** verplaatst het bestand naar een andere map. Zie [[#Een bestand of map verplaatsen]].
 - **Bladwijzer...** voegt het bestand toe aan je bladwijzers. Hiervoor is de Bladwijzers-plug-in nodig. Zie [[Bladwijzers#Een bladwijzer toevoegen]].
-- **Volledig bestand samenvoegen met...** combineert de notitie met een andere. Hiervoor is de Notitiesamensteller-plug-in nodig. Zie [[Notitiesamensteller#Notities samenvoegen]].
+- **Bestand samenvoegen met...** combineert de notitie met een andere. Hiervoor is de Notitiesamensteller-plug-in nodig. Zie [[Notitiesamensteller#Notities samenvoegen]].
 - **Huidig bestand publiceren** publiceert de notitie naar je site. Hiervoor is Obsidian Publish nodig. Zie [[Introductie tot Obsidian Publish|Publish]].
 - **Pad kopiëren** kopieert de locatie van het bestand als een Obsidian-URL, vanaf de kluismap of vanaf de systeemroot.
 - **Open versiegeschiedenis** toont eerdere versies van het bestand. Hiervoor is een actief Obsidian Sync-abonnement nodig. Zie [[Versiegeschiedenis]].

@@ -19,7 +19,7 @@ Op desktop kun je ook met de rechtermuisknop op het tabblad van de notitie klikk
 
 ### Weergave en lay-out
 
-- **Leesweergave** en **Bronmodus** veranderen hoe de notitie eruitziet en hoe je deze bewerkt. Zie [[Weergaven en bewerkingsmodus]].
+- **Lezen** en **Bron** veranderen hoe de notitie eruitziet en hoe je deze bewerkt. Zie [[Weergaven en bewerkingsmodus]].
 - **Open in nieuw venster** opent de notitie in een eigen venster. Zie [[Losstaande vensters]].
 
 ### De notitie beheren
@@ -27,7 +27,7 @@ Op desktop kun je ook met de rechtermuisknop op het tabblad van de notitie klikk
 - **Hernoemen** wijzigt de naam van de notitie. Zie [[Notities beheren#Een notitie hernoemen|Een notitie hernoemen]].
 - **Verplaats bestand naar ...** verplaatst de notitie naar een andere map. Zie [[Bestandsverkenner]].
 - **Bladwijzer...** voegt de notitie toe aan je bladwijzers. Hiervoor is de Bladwijzers-plug-in nodig. Zie [[Bladwijzers#Een bladwijzer toevoegen|Een bladwijzer toevoegen]].
-- **Volledig bestand samenvoegen met...** combineert de notitie met een andere. Hiervoor is de Notitiesamensteller-plug-in nodig. Zie [[Notitiesamensteller#Notities samenvoegen|Notities samenvoegen]].
+- **Bestand samenvoegen met...** combineert de notitie met een andere. Hiervoor is de Notitiesamensteller-plug-in nodig. Zie [[Notitiesamensteller#Notities samenvoegen|Notities samenvoegen]].
 - **Huidig bestand publiceren** publiceert de notitie naar je site. Hiervoor is Obsidian Publish nodig.
 - **Publish-URL kopiëren** kopieert het adres van de gepubliceerde notitie. Hiervoor is Obsidian Publish nodig.
 - **Voeg bestandseigenschap toe** voegt een eigenschap toe aan de notitie. Zie [[Eigenschappen]].
@@ -73,10 +73,10 @@ Op mobiel selecteer je **Meer opties** in de notitie. Het menu combineert items 
 
 Deze items werken hetzelfde als op desktop.
 
-- **Leesweergave** en **Bronmodus**
+- **Lezen** en **Bron**
 - **Hernoemen**
 - **Verplaats bestand naar ...**
-- **Volledig bestand samenvoegen met...**
+- **Bestand samenvoegen met...**
 - **Voeg bestandseigenschap toe**
 - **Zoeken in notitie**
 - **Pad kopiëren**, met de keuzes **als Obsidian-URL** en **vanaf kluismap**

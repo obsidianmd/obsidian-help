@@ -69,6 +69,15 @@ Lihat status lisensi Catalyst Anda. Jika Anda memiliki [[Lisensi Catalyst]] akti
 
 Jika Anda mendukung [Obsidian untuk kerja](<https://obsidian.md/blog/free-for-work/>), pilih **Aktifkan** untuk memasukkan kunci lisensi komersial, atau pilih **[Beli](https://obsidian.md/account/commercial)** untuk membeli lisensi. Pilih **[[Lisensi Komersial|Pelajari lebih lanjut]]** untuk informasi tentang lisensi komersial.
 
+### Format
+
+Pilih cara tanggal dan waktu ditampilkan di seluruh aplikasi, misalnya pada [[Properti|properti]] tanggal.
+
+- **Format tanggal** — Menentukan cara tanggal ditampilkan. Secara bawaan, tanggal mengikuti setelan wilayah sistem Anda.
+- **Hari pertama dalam seminggu** — Menentukan hari pertama dalam seminggu pada kalender. Hanya tersedia di desktop karena perangkat seluler menggunakan pemilih tanggal sistem.
+- **Format waktu 24 jam** — Menampilkan waktu sebagai `14:00` alih-alih `2:00 PM`.
+- **Digit** — Menentukan digit yang digunakan dalam nama catatan harian, template, dan tanggal lain yang diformat. Pengaturan ini muncul jika bahasa Anda memiliki digit tersendiri, seperti bahasa Arab atau Bengali.
+
 ### Lanjutan
 
 #### Beri tahu jika startup lebih lama dari perkiraan
@@ -85,11 +94,11 @@ Saat membuka tautan di tab baru, langsung beralih ke tab tersebut.
 
 ### Tampilan bawaan untuk tab baru
 
-Tampilan bawaan saat tab file Markdown baru dibuka. Pilih antara [[Tampilan dan mode penyuntingan#Tampilan baca|Tampilan baca]] atau [[Tampilan dan mode penyuntingan#Tampilan pengeditan|Pengubah]].
+Tampilan bawaan saat tab file Markdown baru dibuka. Pilih salah satu opsi berikut.
 
-### Mode ubah bawaan
-
-Mode bawaan pengubah pada saat tab baru dimulai. Pilih antara [[Tampilan dan mode penyuntingan#Pratinjau langsung|Pratinjau langsung]] atau [[Tampilan dan mode penyuntingan#Mode sumber|Mode sumber]].
+- **Baca** — Menampilkan catatan tanpa sintaks Markdown. Lihat [[Tampilan dan mode penyuntingan#Tampilan baca|Tampilan baca]].
+- **Edit** — Memformat Markdown saat Anda mengetik. Lihat [[Tampilan dan mode penyuntingan#Pratinjau langsung|Pratinjau langsung]].
+- **Sumber** — Menampilkan semua sintaks Markdown. Lihat [[Tampilan dan mode penyuntingan#Mode sumber|Mode sumber]].
 
 ### Status Pengubah
 
@@ -190,6 +199,10 @@ Di mana menaruh setiap catatan yang baru dibuat. Opsi meliputi:
 - **Dalam folder yang dikhususkan ini** — Catatan dibuat di folder spesifik yang Anda pilih.
 
 Pengaturan ini tidak berlaku ketika [[Tautan internal|tautan internal]] menyertakan jalur folder. Misalnya, membuat `[[Projects/Three laws of motion]]` akan membuat catatan di folder `Projects` relatif terhadap root brankas.
+
+### Template bawaan untuk catatan baru
+
+Pilih catatan yang isinya akan ditambahkan ke setiap catatan kosong yang Anda buat, misalnya melalui **Catatan baru**, penjelajah file, kanvas, atau tautan ke catatan yang belum ada. [[Catatan harian]] dan [[Pembuat catatan unik|catatan unik]] menggunakan template masing-masing.
 
 ### Lokasi bawaan untuk lampiran baru
 
@@ -294,7 +307,7 @@ Atur font untuk tempat-tempat seperti blok kode dan frontmatter. Pilih **Kelola*
 
 #### Ukuran font
 
-Ukuran font dalam piksel yang mempengaruhi editor dan pratinjau. Sesuaikan menggunakan slider.
+Ukuran font dalam piksel yang mempengaruhi editor dan pratinjau. Pilih **−** atau **+** untuk mengubahnya.
 
 Ukuran font disimpan secara terpisah di setiap perangkat dan tidak disinkronkan melalui [[Pengantar Obsidian Sync|Obsidian Sync]]. Di seluler, teks dan elemen antarmuka juga menyesuaikan dengan ukuran teks pilihan sistem Anda, termasuk ukuran aksesibilitas.
 
@@ -318,10 +331,36 @@ Tampilkan toolbar vertikal di sisi jendela. Pelajari lebih lanjut tentang [[Bila
 
 #### Menu ribbon
 
-Atur perintah apa yang tampil pada menu ribbon. Pilih **Kelola** untuk menyesuaikan.
+Atur perintah apa yang tampil pada menu ribbon. Pilih **Kelola** untuk menyesuaikan. Di desktop, pengaturan ini muncul saat **Tampilkan ribbon** diaktifkan. Di perangkat seluler, pengaturan ini muncul di tablet dan di ponsel dengan **Antarmuka native** dinonaktifkan.
 
 > [!info]+ Konfigurasi ribbon seluler
 > Di seluler, kustomisasi ribbon bekerja secara berbeda. Lihat [[Bilah alat#Seluler|Kustomisasi ribbon di seluler]] untuk detail.
+
+#### Seluler
+
+##### Antarmuka native
+
+Gunakan tombol, menu, dan dialog bawaan sistem Anda. Pengaturan ini diaktifkan secara bawaan di ponsel dengan iOS 26 atau lebih baru maupun Android 12 atau lebih baru. Pelajari lebih lanjut tentang [[Aplikasi seluler#Antarmuka native|antarmuka native]].
+
+##### Navigasi mengambang
+
+Tombol navigasi mengambang di atas konten alih-alih ditambatkan. Saat antarmuka native diaktifkan, tombol navigasi selalu mengambang sehingga pengaturan ini disembunyikan.
+
+##### Navigasi
+
+Pilih tombol yang ditampilkan di bagian bawah layar. Tersedia di ponsel dengan **Antarmuka native** diaktifkan, kecuali iPhone Duo. Pelajari cara [[Navigasi#Bilah navigasi|menyesuaikan bilah navigasi]].
+
+##### Bilah alat editor
+
+Pilih tombol yang ditampilkan di atas keyboard. Pelajari cara [[Papan ketik#Kustomisasi bilah alat editor|menyesuaikan bilah alat editor]].
+
+##### Perintah editor
+
+Pilih perintah yang ditampilkan paling atas dalam daftar **Perintah** di bilah alat editor. Pelajari cara [[Papan ketik#Kustomisasi daftar perintah|menyesuaikan daftar perintah]].
+
+##### Perintah tarik ke bawah
+
+Pilih perintah yang dijalankan saat Anda menarik ke bawah dari bagian atas layar. Pelajari lebih lanjut tentang [[Aplikasi seluler#Perintah tarik-turun|perintah tarik ke bawah]].
 
 ### Lanjutan
 

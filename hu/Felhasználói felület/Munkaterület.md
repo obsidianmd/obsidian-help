@@ -23,9 +23,9 @@ Az Obsidian asztali alkalmazásban a munkaterület a következőket tartalmazza:
 
 Az Obsidian mobilalkalmazásban a munkaterület a következőket tartalmazza:
 
-- [[Lapok]], amelyeket a [[Mobilalkalmazás#Navigációs sáv|Navigációs sáv]] lapszámlálójából kezelhet
+- [[Lapok]], amelyeket telefonon a navigációs sávról, táblagépen pedig a képernyő tetejéről kezelhetsz
 - [[További lehetőségek menü#Mobil|További lehetőségek menü]] az aktív jegyzethez
 - [[Oldalsáv|Oldalsávok]] (bal és jobb csúsztatási gesztusokkal nyithatók meg)
-- [[Mobilalkalmazás#Navigációs sáv|Navigációs sáv]] a képernyő alján
-- [[Szalag|Szalagmenü]] a Navigációs sávban (testreszabható műveleteket tartalmaz)
-- [[Mobilalkalmazás|Szerkesztő eszköztár]] a billentyűzet felett szerkesztéskor
+- [[Navigáció#Navigációs sáv|Navigációs sáv]] a képernyő alján telefonon
+- [[Szalag]] a bal oldalon táblagépen
+- [[Billentyűzet#Szerkesztő eszköztára|Szerkesztő eszköztára]] a billentyűzet felett szerkesztéskor

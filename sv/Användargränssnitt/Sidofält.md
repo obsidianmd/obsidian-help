@@ -18,8 +18,8 @@ På datorer och större surfplattor öppnar du ett kollapat sidofält genom att 
 
 På mobiler och mindre surfplattor kan du öppna dolda sidofält på följande sätt:
 
-- Svep åt vänster eller höger
-- Välj ikonen för vänster expandering ![[obsidian-icon-side-bar-left.svg#icon]] (endast vänster sidofält)
+- Svep åt höger för att öppna vänster sidofält eller åt vänster för att öppna höger sidofält
+- Välj ikonen för vänster expandering ![[obsidian-icon-side-bar-left.svg#icon]] eller höger expandering ![[obsidian-icon-side-bar-right.svg#icon]] högst upp på skärmen
 - Använd alternativen *Växla vänster sidofält* eller *Växla höger sidofält* i [[Kommandopalett|Kommandopaletten]].
 
 ## Flikar

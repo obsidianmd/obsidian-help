@@ -77,7 +77,7 @@ tags:
 
 ## Inserir um modelo na nota ativa
 
-> [!todo] [[#Definir a pasta de modelos]] antes de inserir um modelo.
+> [!todo] [[#Definir a pasta de modelos]] antes de inserir um modelo. O comando **Inserir modelo** só aparece depois de definir a pasta e enquanto estiver a editar uma nota.
 
 1. Na barra de ferramentas, selecione **Inserir templates**.
 2. Selecione o modelo a inserir na posição do cursor na nota ativa.
@@ -85,6 +85,8 @@ tags:
 Para inserir um modelo usando a [[Paleta de comando]] ou [[Atalhos de teclado#Definir um atalho de teclado|um atalho de teclado personalizado]], use o comando `Modelos: Inserir templates`.
 
 O conteúdo do modelo é inserido na posição atual do cursor. Se o cursor não estiver no corpo da nota, o conteúdo é inserido na última posição do cursor.
+
+Para começar cada nova nota com o mesmo modelo, configure a opção [[Definições#Modelo predefinido para novas notas|Modelo predefinido para novas notas]].
 
 ### Propriedades do modelo
 

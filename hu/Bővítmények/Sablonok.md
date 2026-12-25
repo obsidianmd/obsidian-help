@@ -77,7 +77,7 @@ tags:
 
 ## Sablon beszúrása az aktív jegyzetbe
 
-> [!todo] Sablon beszúrása előtt [[#Sablonmappa beállítása|állítsa be a sablonmappát]].
+> [!todo] Sablon beszúrása előtt [[#Sablonmappa beállítása|állítsa be a sablonmappát]]. A **Sablon beszúrása** parancs csak akkor jelenik meg, ha már beállította a sablonmappát, és éppen egy jegyzetet szerkeszt.
 
 1. A szalagon válassza a **Sablon beszúrása** lehetőséget.
 2. Válassza ki a sablont, amelyet az aktív jegyzet kurzorpozíciójába szeretne beszúrni.
@@ -85,6 +85,8 @@ tags:
 Sablon beszúrásához a [[Parancspaletta]] vagy [[Gyorsbillentyűk#Gyorsbillentyű beállítása|egyéni billentyűkombináció]] használatával alkalmazza a `Sablonok: Sablon beszúrása` parancsot.
 
 A sablon tartalma az aktuális kurzorpozícióba kerül beszúrásra. Ha a kurzor nem a jegyzet törzsében van, a tartalom az utolsó kurzorpozícióba kerül.
+
+Ha minden új jegyzetet ugyanabból a sablonból szeretne létrehozni, állítson be egy [[Beállítások#Alapértelmezett sablon az új jegyzetekhez|alapértelmezett sablont az új jegyzetekhez]].
 
 ### Sablon tulajdonságok
 

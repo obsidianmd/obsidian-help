@@ -63,4 +63,6 @@ Paluulinkkien näyttäminen muistiinpanossa:
 1. Avaa [[Komentovalikko]].
 2. Valitse **Paluulinkit: Näytä tai piilota tiedoston paluulinkit**.
 
-Vaihtoehtoisesti voit ottaa käyttöön **Tiedoston paluulinkit** Paluulinkit-lisäosan asetuksista, jolloin paluulinkit näytetään automaattisesti uuden muistiinpanon avaamisen yhteydessä.
+Työpöytäsovelluksessa voit myös napsauttaa muistiinpanon marginaalia hiiren oikealla painikkeella ja valita **Paluulinkit**.
+
+Jos haluat näyttää paluulinkit jokaisessa muistiinpanossa, ota käyttöön **Näytä paluulinkit muistiinpanon alla** Paluulinkit-lisäosan asetuksissa.

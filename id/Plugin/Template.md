@@ -79,7 +79,7 @@ tags:
 
 ## Menyisipkan template ke dalam catatan aktif
 
-> [!todo] [[#Mengatur folder template]] sebelum menyisipkan template.
+> [!todo] [[#Mengatur folder template]] sebelum menyisipkan template. Perintah **Masukkan template** hanya muncul setelah folder template ditetapkan dan Anda sedang mengedit catatan.
 
 1. Di bilah alat, pilih **Masukkan template**.
 2. Pilih template untuk disisipkan pada posisi kursor di catatan aktif.
@@ -87,6 +87,8 @@ tags:
 Untuk menyisipkan template menggunakan [[Palet perintah]] atau [[Pintasan#Menetapkan pintasan keyboard|pintasan keyboard kustom]], gunakan perintah `Template: Masukkan template`.
 
 Konten template disisipkan pada posisi kursor Anda saat ini. Jika kursor Anda tidak berada di badan catatan, konten akan disisipkan pada posisi kursor terakhir Anda.
+
+Untuk memulai setiap catatan baru dengan template yang sama, atur [[Pengaturan#Template bawaan untuk catatan baru|template bawaan untuk catatan baru]].
 
 ### Properti template
 

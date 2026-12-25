@@ -69,6 +69,15 @@ Vizualizați starea licenței dvs. Catalyst. Dacă aveți o [[Licența Catalyst]
 
 Dacă susțineți [Obsidian pentru companii](<https://obsidian.md/blog/free-for-work/>), selectați **Activați** pentru a introduce o cheie de licență comercială, sau selectați **[Cumpărați](https://obsidian.md/account/commercial)** pentru a achiziționa o licență. Selectați **[[Licență comercială|Aflați mai multe]]** pentru informații despre licențele comerciale.
 
+### Formate
+
+Alegeți cum sunt afișate datele și orele în aplicație, de exemplu în [[Proprietăți|proprietățile]] de tip dată.
+
+- **Formatul datei** — Stabilește cum sunt afișate datele. Implicit, se folosesc setările regionale ale sistemului.
+- **Prima zi a săptămânii** — Stabilește ziua cu care începe săptămâna în calendare. Opțiunea este disponibilă doar pe desktop, deoarece pe mobil se folosește selectorul de dată al sistemului.
+- **Format orar de 24 de ore** — Afișează orele ca `14:00` în loc de `2:00 PM`.
+- **Cifre** — Stabilește cifrele folosite în numele notelor zilnice, în șabloane și în alte date formatate. Această setare apare dacă limba dvs. are cifre proprii, cum este cazul limbilor arabă și bengaleză.
+
 ### Avansat
 
 #### Notifică dacă pornirea durează mai mult decât se așteaptă
@@ -85,11 +94,11 @@ Atunci când deschideți o legătură într-o filă nouă, comutați imediat la 
 
 ### Alegeți modul implicit al filelor nou create
 
-Modul implicit în care se deschide o filă Markdown nou creată. Alegeți între [[Moduri de vizualizare și editare#Modul de citire|Modul de citire]] sau [[Moduri de vizualizare și editare#Modul de editare|Modul de editare]].
+Modul implicit în care se deschide o filă nouă cu un fișier Markdown. Opțiunile includ:
 
-### Modul de editare implicit
-
-Modul de editare implicit cu care va porni o filă nouă. Alegeți între [[Moduri de vizualizare și editare#Modul de previzualizare în direct|Modul de previzualizare în direct]] sau [[Moduri de vizualizare și editare#Modul sursă|Modul sursă]].
+- **Citire** — Afișează nota fără sintaxa Markdown. Consultați [[Moduri de vizualizare și editare#Modul de citire|Modul de citire]].
+- **Editare** — Formatează textul Markdown pe măsură ce scrieți. Consultați [[Moduri de vizualizare și editare#Modul de previzualizare în direct|Modul de previzualizare în direct]].
+- **Sursă** — Afișează întreaga sintaxă Markdown. Consultați [[Moduri de vizualizare și editare#Modul sursă|Modul sursă]].
 
 ### Afișați modul de editare în bara de stare
 
@@ -190,6 +199,10 @@ Unde sunt plasate notele nou create. Opțiunile includ:
 - **În directorul specificat mai jos** — Notele sunt create într-un director specific ales de dvs.
 
 Această setare nu se aplică atunci când o [[Legături interne|legătură internă]] include o cale de director. De exemplu, crearea `[[Projects/Three laws of motion]]` creează nota în directorul `Projects`, relativ la rădăcina seifului.
+
+### Șablon implicit pentru notele noi
+
+Alegeți o notă al cărei conținut va fi adăugat la fiecare notă goală pe care o creați, de exemplu cu **Notă nouă**, din exploratorul de fișiere, dintr-o pânză sau dintr-o legătură către o notă care încă nu există. [[Note zilnice|Notele zilnice]] și [[Creator de note unice|notele unice]] folosesc propriile șabloane.
 
 ### Locația implicită pentru atașamentele noi
 
@@ -294,7 +307,7 @@ Setează fontul pentru locuri precum blocurile de cod și proprietățile. Selec
 
 #### Alegeți dimensiunea fontului
 
-Dimensiunea fontului în pixeli, care afectează vizualizările de editare și citire. Ajustați folosind cursorul.
+Dimensiunea fontului în pixeli, care afectează vizualizările de editare și citire. Selectați **−** sau **+** pentru a o modifica.
 
 Dimensiunea fontului este salvată separat pe fiecare dispozitiv și nu se sincronizează prin [[Introducere în Obsidian Sync|Obsidian Sync]]. Pe mobil, textul și elementele interfeței se scalează, de asemenea, cu dimensiunea de text preferată a sistemului dvs., inclusiv dimensiunile de accesibilitate.
 
@@ -318,10 +331,36 @@ Afișează bara de instrumente verticală de pe partea laterală a ferestrei. Af
 
 #### Configurarea meniului panglicii
 
-Configurați ce comenzi apar în meniul panglicii. Selectați **Gestionați** pentru a personaliza.
+Configurați ce comenzi apar în meniul panglicii. Pe desktop, această setare apare când opțiunea **Afișează panglica** este activată. Pe mobil, apare pe tablete și pe telefoanele pe care opțiunea **Interfață nativă** este dezactivată.
 
 > [!info]+ Configurarea panglicii pe mobil
 > Pe mobil, personalizarea panglicii funcționează diferit. Consultați [[Panglică#Mobil|Personalizarea panglicii pe mobil]] pentru detalii.
+
+### Mobil
+
+#### Interfață nativă
+
+Folosiți butoanele, meniurile și casetele de dialog ale sistemului. Opțiunea este activată implicit pe telefoanele cu iOS 26, Android 12 sau versiuni ulterioare ale acestor sisteme. Aflați mai multe despre [[Aplicația mobilă#Interfață nativă|interfața nativă]].
+
+#### Navigare flotantă
+
+Butoanele de navigare plutesc peste conținut, în loc să fie ancorate. Când interfața nativă este activată, butoanele plutesc întotdeauna, iar setarea este ascunsă.
+
+#### Navigare
+
+Alegeți butoanele din partea de jos a ecranului. Opțiunea este disponibilă pe telefoanele pe care **Interfață nativă** este activată, cu excepția iPhone Duo. Aflați cum să [[Navigare#Bara de navigare|personalizați bara de navigare]].
+
+#### Bara de instrumente a editorului
+
+Alegeți butoanele de deasupra tastaturii. Aflați cum să [[Tastatură#Personalizează bara de instrumente a editorului|personalizați bara de instrumente a editorului]].
+
+#### Comenzile editorului
+
+Alegeți comenzile care apar primele sub **Comenzi** în bara de instrumente a editorului. Aflați cum să [[Tastatură#Personalizează lista de comenzi|personalizați lista de comenzi]].
+
+#### Comandă la glisarea în jos
+
+Alegeți comanda care se execută când glisați în jos din partea de sus a ecranului. Aflați mai multe despre [[Aplicația mobilă#Comanda prin tragere în jos|comanda la glisarea în jos]].
 
 ### Avansat
 

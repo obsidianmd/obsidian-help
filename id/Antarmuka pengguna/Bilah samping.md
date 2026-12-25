@@ -20,8 +20,8 @@ Di desktop dan tablet yang lebih besar, buka bilah samping yang diperkecil denga
 
 Di perangkat seluler dan tablet yang lebih kecil, Anda dapat membuka bilah samping tersembunyi dengan cara berikut:
 
-- Geser ke kiri atau kanan
-- Pilih ikon perluas kiri ![[obsidian-icon-side-bar-left.svg#icon]] (hanya bilah samping kiri)
+- Geser ke kanan untuk membuka bilah sisi kiri, atau ke kiri untuk membuka bilah sisi kanan
+- Pilih ikon perluas kiri ![[obsidian-icon-side-bar-left.svg#icon]] atau perluas kanan ![[obsidian-icon-side-bar-right.svg#icon]] di bagian atas layar
 - Gunakan opsi *Toggle left* atau *Toggle right* di [[Palet perintah]].
 
 ## Tab

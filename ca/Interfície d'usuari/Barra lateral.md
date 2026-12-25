@@ -18,8 +18,8 @@ A l'escriptori i les tauletes grans, obriu una barra lateral contreguda seleccio
 
 Al mòbil i les tauletes petites, podeu obrir les barres laterals ocultes de les maneres següents:
 
-- Lliscar cap a l'esquerra o la dreta
-- Seleccionar la icona d'expandir esquerra ![[obsidian-icon-side-bar-left.svg#icon]] (només barra lateral esquerra)
+- Lliscar cap a la dreta per obrir la barra lateral esquerra o cap a l'esquerra per obrir la barra lateral dreta
+- Seleccionar la icona d'expandir esquerra ![[obsidian-icon-side-bar-left.svg#icon]] o expandir dreta ![[obsidian-icon-side-bar-right.svg#icon]] a la part superior de la pantalla
 - Utilitzar les opcions *Alterna la barra lateral esquerra* o *Alterna la barra lateral dreta* de la [[Paleta d'ordres]].
 
 ## Pestanyes

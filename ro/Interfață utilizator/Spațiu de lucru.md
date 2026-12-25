@@ -25,9 +25,9 @@ Spațiul de lucru este containerul principal pentru toate componentele care alc�
 
 În aplicația mobilă Obsidian, spațiul de lucru include:
 
-- [[File]], gestionate din contorul de file din [[Aplicația mobilă#Navigation bar|Bara de navigare]]
+- [[File]], gestionate din bara de navigare pe telefoane sau din partea de sus a ecranului pe tablete
 - [[Meniul Mai multe opțiuni#Mobil|Meniul Mai multe opțiuni]] pentru însemnarea activă
 - [[Bara laterală|Bare laterale]] (deschise folosind gesturi de glisare la stânga și la dreapta)
-- [[Aplicația mobilă#Navigation bar|Bara de navigare]] din partea de jos a ecranului
-- [[Panglică|Meniul panglicii]] în bara de navigare (conține acțiuni personalizabile)
-- [[Aplicația mobilă|Bara de instrumente a editorului]] deasupra tastaturii atunci când editați
+- [[Navigare#Bara de navigare|Bara de navigare]] din partea de jos a ecranului pe telefoane
+- [[Panglică]] în partea stângă pe tablete
+- [[Tastatură#Bara de instrumente a editorului|Bara de instrumente a editorului]] deasupra tastaturii atunci când editați

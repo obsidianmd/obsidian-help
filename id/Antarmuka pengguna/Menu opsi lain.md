@@ -27,7 +27,7 @@ Di desktop, Anda juga dapat mengklik kanan tab catatan. Menu tersebut memiliki i
 - **Ubah nama...** mengubah nama catatan. Lihat [[Kelola catatan#Ganti nama catatan|Ganti nama catatan]].
 - **Pindahkan berkas ke...** memindahkan catatan ke folder lain. Lihat [[Penjelajah berkas]].
 - **Tandai...** menambahkan catatan ke bookmark Anda. Memerlukan plugin Penanda. Lihat [[Penanda#Tambah bookmark|Tambah bookmark]].
-- **Gabungkan kesemua berkas dengan...** menggabungkan catatan dengan catatan lain. Memerlukan plugin Komposer catatan. Lihat [[Komposer catatan#Gabungkan catatan|Gabungkan catatan]].
+- **Gabungkan file dengan...** menggabungkan catatan dengan catatan lain. Memerlukan plugin Komposer catatan. Lihat [[Komposer catatan#Gabungkan catatan|Gabungkan catatan]].
 - **Publikasikan file saat ini** mempublikasikan catatan ke situs Anda. Memerlukan Obsidian Publish.
 - **Salin URL Publish** menyalin alamat catatan yang telah dipublikasikan. Memerlukan Obsidian Publish.
 - **Tambah properti berkas** menambahkan properti ke catatan. Lihat [[Properti]].
@@ -76,7 +76,7 @@ Item berikut berfungsi sama seperti di desktop.
 - **Baca** dan **Sumber**
 - **Ubah nama...**
 - **Pindahkan berkas ke...**
-- **Gabungkan kesemua berkas dengan...**
+- **Gabungkan file dengan...**
 - **Tambah properti berkas**
 - **Cari dalam catatan**
 - **Salin path**, dengan pilihan **sebagai URL Obsidian** dan **dari folder brankas**

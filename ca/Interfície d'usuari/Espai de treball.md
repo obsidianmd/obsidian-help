@@ -23,9 +23,9 @@ A l'aplicació d'escriptori d'Obsidian, l'espai de treball inclou:
 
 A l'aplicació mòbil d'Obsidian, l'espai de treball inclou:
 
-- [[Pestanyes]] gestionades des del comptador de pestanyes a la [[Aplicació mòbil#Barra de navegació|Barra de navegació]]
+- [[Pestanyes]] gestionades des de la barra de navegació als telèfons o des de la part superior de la pantalla a les tauletes
 - [[Menú de més opcions#Mòbil|Menú de més opcions]] per a la nota activa
 - [[Barra lateral|Barres laterals]] (s'obren amb gestos de lliscar a l'esquerra i a la dreta)
-- [[Aplicació mòbil#Barra de navegació|Barra de navegació]] a la part inferior de la pantalla
-- [[Cinta|Menú de la cinta]] a la barra de navegació (conté accions personalitzables)
-- [[Aplicació mòbil|Barra d'eines de l'editor]] sobre el teclat quan s'està editant
+- [[Navegació#Barra de navegació|Barra de navegació]] a la part inferior de la pantalla als telèfons
+- [[Cinta]] a l'esquerra a les tauletes
+- [[Teclat#Barra d'eines de l'editor|Barra d'eines de l'editor]] sobre el teclat quan s'està editant

@@ -9,7 +9,7 @@ Hurtigåpner er en [[Kjerneutvidelser|kjerneutvidelse]] som lar deg søke etter 
 Det finnes flere måter å åpne hurtigåpneren på, når den er aktivert:
 - Trykk `Ctrl+O` (eller `Cmd+O` på macOS) for å åpne hurtigåpneren;
 - I verktøylinjen, klikk **Åpne hurtigåpner** ![[lucide-file-search.svg#icon]];
-- På mobil, når du ikke redigerer et notat, trykk på pluss-ikonet nederst i midten av appen.
+- På telefoner, når du ikke redigerer et notat, trykk på ![[lucide-search.svg#icon]] i [[Navigasjon#Navigasjonslinje|navigasjonslinjen]].
 
 ## Åpne et notat med hurtigåpneren
 

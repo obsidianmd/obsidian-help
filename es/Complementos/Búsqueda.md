@@ -55,8 +55,8 @@ Para filtrar resultados usando los operadores menor que (`<`) y mayor que (`>`),
 - `meeting [duration:<5]` devuelve archivos donde meeting está presente, y duration es menor que 5.
 - `meeting [duration:>5]` devuelve archivos donde meeting está presente, y duration es mayor que 5.
 
-> [!tip]- Explicar término de búsqueda
-> Si necesitas depurar un término de búsqueda complejo, puedes hacer clic en **Explicar término de búsqueda** en Búsqueda para obtener una explicación de tu término de búsqueda.
+> [!tip]- Explicar términos de búsqueda
+> Para depurar una búsqueda compleja, selecciona **Más opciones** ![[lucide-more-horizontal.svg#icon]] junto al campo de búsqueda y, a continuación, selecciona **Explicar términos de búsqueda**. En móvil, el menú está junto al selector de vistas de la barra lateral.
 
 ## Operadores de búsqueda
 
@@ -104,7 +104,7 @@ Tanto la propiedad como el valor admiten subconsultas, como paréntesis para agr
 
 ## Cambiar sensibilidad a mayúsculas y minúsculas
 
-De forma predeterminada, los términos de búsqueda no distinguen entre mayúsculas y minúsculas. Si deseas buscar con la capitalización exacta de tu término de búsqueda, selecciona **Coincidir mayúsculas y minúsculas** ![[obsidian-icon-upper-lowercase.svg#icon]] dentro de la barra de búsqueda.
+De forma predeterminada, los términos de búsqueda no distinguen entre mayúsculas y minúsculas. Si deseas buscar con la capitalización exacta de tu término de búsqueda, selecciona **Coincidir mayúsculas y minúsculas** ![[obsidian-icon-upper-lowercase.svg#icon]] dentro del campo de búsqueda. También encontrarás esta opción en **Más opciones** ![[lucide-more-horizontal.svg#icon]].
 
 Esta configuración puede alternarse. Si el icono de **Coincidir mayúsculas y minúsculas** está resaltado, significa que actualmente estás realizando una búsqueda sensible a mayúsculas y minúsculas.
 
@@ -112,10 +112,11 @@ Esta configuración puede alternarse. Si el icono de **Coincidir mayúsculas y m
 
 1. Introduce un [[#Términos de búsqueda|término de búsqueda]].
 2. Debajo del campo de búsqueda, selecciona el menú desplegable a la derecha.
-3. Selecciona el orden que desees. El predeterminado es "Nombre de archivo (A-Z)".
+3. Selecciona el orden que desees. El predeterminado es "Relevancia".
 
 Las siguientes opciones están disponibles:
 
+- Relevancia
 - Ordenar por nombre de archivo (A-Z)
 - Ordenar por nombre de archivo (Z-A)
 - Ordenar por fecha de edición (más reciente)
@@ -146,13 +147,15 @@ Para más información sobre cómo escribir expresiones regulares, consulta la [
 
 ## Configurar ajustes de búsqueda
 
-Para configurar Búsqueda, selecciona **Ajustes de búsqueda** ![[lucide-sliders-horizontal.svg#icon]] en el lado derecho de la barra de búsqueda para ver las opciones.
+Para configurar Búsqueda, selecciona **Más opciones** ![[lucide-more-horizontal.svg#icon]] junto al campo de búsqueda. En móvil, el menú está junto al selector de vistas de la barra lateral.
 
-| Ajuste                          | Descripción                                                                 |
-|---------------------------------|-----------------------------------------------------------------------------|
-| **Explicar término de búsqueda** | Desglosa los términos de búsqueda y los explica en texto sin formato.       |
-| **Colapsar resultados**          | Alterna si se muestra el contexto de búsqueda.                              |
-| **Mostrar más contexto**         | Expande el resultado de búsqueda para mostrar más texto alrededor de la coincidencia. |
+| Ajuste                                 | Descripción                                                             |
+|----------------------------------------|-------------------------------------------------------------------------|
+| **Coincidir mayúsculas y minúsculas**    | Solo encuentra texto que coincide en mayúsculas y minúsculas.            |
+| **Contraer resultados**                | Oculta el texto coincidente debajo de cada nombre de archivo.           |
+| **Mostrar más contexto**               | Muestra más texto alrededor de cada coincidencia.                       |
+| **Explicar términos de búsqueda**      | Explica tu término de búsqueda en texto sin formato.                    |
+| **Ordenar**                            | Cambia el [[#Cambiar el orden de los resultados\|orden de los resultados]]. |
 
 ## Incrustar resultados de búsqueda en una nota
 

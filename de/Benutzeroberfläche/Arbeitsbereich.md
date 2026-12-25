@@ -23,9 +23,9 @@ In der Obsidian-Desktop-App umfasst der Workspace:
 
 In der mobilen Obsidian-App umfasst der Workspace:
 
-- [[Tabs]], verwaltet über den Tab-Zähler in der [[Mobile App#Navigationsleiste|Navigationsleiste]]
+- [[Tabs]], die auf Smartphones über die Navigationsleiste und auf Tablets am oberen Bildschirmrand verwaltet werden
 - [[Weitere-Optionen-Menü#Mobil|Weitere-Optionen-Menü]] für die aktive Notiz
 - [[Seitenleiste|Seitenleisten]] (werden durch Wischgesten nach links und rechts geöffnet)
-- [[Mobile App#Navigationsleiste|Navigationsleiste]] am unteren Bildschirmrand
-- [[Menüband|Werkzeugleisten-Konfiguration]] in der Navigationsleiste (enthält anpassbare Aktionen)
-- [[Mobile App|Editor-Symbolleiste]] über der Tastatur beim Bearbeiten
+- [[Navigation#Navigationsleiste|Navigationsleiste]] am unteren Bildschirmrand auf Smartphones
+- [[Menüband|Werkzeugleiste]] auf der linken Seite auf Tablets
+- [[Tastatur#Editor-Symbolleiste|Editor-Symbolleiste]] über der Tastatur beim Bearbeiten

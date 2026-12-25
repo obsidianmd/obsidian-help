@@ -112,7 +112,7 @@ Dosya Gezgini'ndeki bir dosya veya klasöre sağ tıklayın.
 - **Çoğalt** dosyanın bir kopyasını oluşturur.
 - **Dosyayı şuraya taşı...** dosyayı başka bir klasöre taşır. Bkz. [[#Dosya veya klasörü taşıma]].
 - **Yer işaretleri...** dosyayı yer imlerinize ekler. Yer İmleri eklentisini gerektirir. Bkz. [[Yer İmleri#Yer imi ekleme]].
-- **Dosyanın tamamını şununla birleştir...** notu başka bir notla birleştirir. Not Oluşturucu eklentisini gerektirir. Bkz. [[Not Oluşturucu#Notları birleştirme]].
+- **Dosyayı şununla birleştir...** notu başka bir notla birleştirir. Not Oluşturucu eklentisini gerektirir. Bkz. [[Not Oluşturucu#Notları birleştirme]].
 - **Mevcut dosyayı yayımla** notu sitenizde yayınlar. Obsidian Publish gerektirir. Bkz. [[Obsidian Publish'e Giriş|Publish]].
 - **Yolu kopyala** dosyanın konumunu Obsidian URL'si olarak, kasa klasöründen veya sistem kökünden kopyalar.
 - **Sürüm geçmişini aç** dosyanın önceki sürümlerini gösterir. Etkin bir Obsidian Sync aboneliği gerektirir. Bkz. [[Sürüm geçmişi]].

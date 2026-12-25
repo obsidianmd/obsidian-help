@@ -18,8 +18,8 @@ No ambiente de trabalho e em tablets maiores, abra uma barra lateral recolhida s
 
 Em dispositivos móveis e tablets mais pequenos, pode abrir as barras laterais ocultas das seguintes formas:
 
-- Deslizar para a esquerda ou para a direita
-- Selecionar o ícone de expandir à esquerda ![[obsidian-icon-side-bar-left.svg#icon]] (apenas barra lateral esquerda)
+- Deslizar para a direita para abrir a barra lateral esquerda ou para a esquerda para abrir a barra lateral direita
+- Selecionar o ícone de expandir à esquerda ![[obsidian-icon-side-bar-left.svg#icon]] ou de expandir à direita ![[obsidian-icon-side-bar-right.svg#icon]] na parte superior do ecrã
 - Utilizar as opções *Alternar Barra Lateral da Esquerda* ou *Alternar Barra Lateral da Direita* da [[Paleta de comando]].
 
 ## Separadores

@@ -65,4 +65,6 @@ Pentru a afișa referințele într-o notă:
 1. Deschide [[Paleta de comenzi|Paleta de comenzi]].
 2. Selectează **Backlinks: Toggle backlinks in document**.
 
-Sau, activează **Backlink in document** în opțiunile modulului Referințe pentru a comuta automat referințele atunci când deschizi o notă nouă.
+În aplicația desktop, poți și să dai clic dreapta pe marginea notei și să selectezi **Referințe**.
+
+Pentru a afișa referințele în toate notele, activează **Afișează referințele în partea de jos a notelor** în opțiunile modulului Referințe.

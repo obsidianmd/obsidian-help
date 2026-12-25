@@ -7,14 +7,13 @@ aliases:
 publish: true
 mobile: true
 ---
-
 Obsidian har et sidepanel til venstre og et til højre. I desktop versionen og større tablets inkluderer det venstre sidepanel [[Båndmenu|båndmenuen]]. På mobil og mindre tablets er sidepanelerne [[#Åben skjulte sidepaneler|skjulte som standard]].
 
 ## Åben skjulte sidepaneler
 
 I desktop versione og på større tablets: Åben et skjult sidepanel ved at klikke på det venstre vis ikon ![[obsidian-icon-side-bar-left.svg#icon]] eller det højre vis ikon ![[obsidian-icon-side-bar-right.svg#icon]].
 
-På mobil eller små tablets: Stryg til venstre eller højre, eller tryk på venstre vis ikon ![[obsidian-icon-side-bar-left.svg#icon]], eller tryk langt tid på note menuen ![[lucide-ellipsis-vertical.svg#icon]].
+På mobil eller små tablets: Stryg til højre for at åbne det venstre sidepanel eller til venstre for at åbne det højre sidepanel, eller tryk på venstre vis ikon ![[obsidian-icon-side-bar-left.svg#icon]] eller højre vis ikon ![[obsidian-icon-side-bar-right.svg#icon]] øverst på skærmen, eller tryk langt tid på note menuen ![[lucide-ellipsis-vertical.svg#icon]].
 
 
 ## Faner

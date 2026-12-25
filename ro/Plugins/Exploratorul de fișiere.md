@@ -114,7 +114,7 @@ Dă clic dreapta pe un fișier sau un director din Exploratorul de fișiere.
 - **Duplicate** creează o copie a fișierului.
 - **Move file to...** mută fișierul într-un alt director. Vezi [[#Mută un fișier sau un director]].
 - **Bookmark...** adaugă fișierul la marcajele tale. Necesită modulul Bookmarks. Vezi [[Marcaje#Add a bookmark]].
-- **Merge entire file with...** combină nota cu alta. Necesită modulul Note composer. Vezi [[Compozitor de notițe#Merge notes]].
+- **Îmbină fișierul cu...** combină nota cu alta. Necesită modulul Note composer. Vezi [[Compozitor de notițe#Merge notes]].
 - **Publish current file** publică nota pe site-ul tău. Necesită Obsidian Publish. Vezi [[Introducere în Obsidian Publish|Publish]].
 - **Copy path** copiază locația fișierului ca URL Obsidian, din directorul seifului sau din rădăcina sistemului.
 - **Open version history** afișează versiunile anterioare ale fișierului. Necesită un abonament activ Obsidian Sync. Vezi [[Istoricul versiunilor]].

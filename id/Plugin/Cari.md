@@ -55,8 +55,8 @@ Untuk memfilter hasil menggunakan operator kurang dari (`<`) dan lebih dari (`>`
 - `meeting [duration:<5]` mengembalikan file di mana meeting ada, dan duration kurang dari 5.
 - `meeting [duration:>5]` mengembalikan file di mana meeting ada, dan duration lebih dari 5.
 
-> [!tip]- Jelaskan istilah pencarian
-> Jika Anda perlu memecahkan masalah istilah pencarian yang kompleks, Anda dapat mengklik **Jelaskan istilah pencarian** di Cari untuk mendapatkan penjelasan tentang istilah pencarian Anda.
+> [!tip]- Jelaskan istilah penelusuran
+> Untuk memecahkan masalah pada pencarian yang kompleks, pilih **Opsi lain** ![[lucide-more-horizontal.svg#icon]] di samping kolom pencarian, lalu pilih **Jelaskan istilah penelusuran**. Di perangkat seluler, menu ini berada di samping peralih tampilan bilah sisi.
 
 ## Operator pencarian
 
@@ -104,7 +104,7 @@ Baik properti maupun nilai memungkinkan sub-kueri, seperti tanda kurung untuk pe
 
 ## Mengubah sensitivitas huruf besar/kecil
 
-Secara bawaan, istilah pencarian tidak peka huruf besar/kecil. Jika Anda ingin mencari dengan huruf besar/kecil yang tepat dari istilah pencarian Anda, pilih **Sesuaikan huruf** ![[obsidian-icon-upper-lowercase.svg#icon]] di dalam bilah pencarian.
+Secara bawaan, istilah pencarian tidak peka huruf besar/kecil. Jika Anda ingin mencari dengan huruf besar/kecil yang tepat dari istilah pencarian Anda, pilih **Sesuaikan huruf** ![[obsidian-icon-upper-lowercase.svg#icon]] di dalam kolom pencarian. Anda juga dapat menemukannya di menu **Opsi lain** ![[lucide-more-horizontal.svg#icon]].
 
 Pengaturan ini dapat diaktifkan/dinonaktifkan. Jika ikon **Sesuaikan huruf** disorot, itu berarti Anda sedang melakukan pencarian yang peka huruf besar/kecil.
 
@@ -112,10 +112,11 @@ Pengaturan ini dapat diaktifkan/dinonaktifkan. Jika ikon **Sesuaikan huruf** dis
 
 1. Masukkan [[#Istilah pencarian|istilah pencarian]].
 2. Di bawah kolom pencarian, pilih dropdown di sebelah kanan.
-3. Pilih urutan pengurutan yang Anda inginkan. Bawaan adalah "Nama berkas (A ke Z)".
+3. Pilih urutan pengurutan yang Anda inginkan. Bawaan adalah "Relevansi".
 
 Opsi berikut tersedia:
 
+- Relevansi
 - Nama berkas (A ke Z)
 - Nama berkas (Z ke A)
 - Waktu modifikasi (baru ke lama)
@@ -146,13 +147,15 @@ Untuk informasi lebih lanjut tentang cara menulis ekspresi reguler, lihat [Pandu
 
 ## Mengonfigurasi pengaturan pencarian
 
-Untuk mengonfigurasi Cari, pilih **Pengaturan pencarian** ![[lucide-sliders-horizontal.svg#icon]] di sisi kanan bilah pencarian untuk melihat toggle.
+Untuk mengonfigurasi Cari, pilih **Opsi lain** ![[lucide-more-horizontal.svg#icon]] di samping kolom pencarian. Di perangkat seluler, menu ini berada di samping peralih tampilan bilah sisi.
 
-| Pengaturan                    | Deskripsi                                                                   |
-|-------------------------------|-----------------------------------------------------------------------------|
-| **Jelaskan istilah pencarian** | Menguraikan istilah pencarian dan menjelaskannya dalam teks biasa.          |
-| **Ciutkan hasil**             | Mengaktifkan/menonaktifkan apakah konteks pencarian ditampilkan.            |
-| **Tampilkan lebih banyak konteks** | Memperluas hasil pencarian untuk menampilkan lebih banyak teks di sekitar kecocokan. |
+| Pengaturan                         | Deskripsi                                                               |
+|------------------------------------|-------------------------------------------------------------------------|
+| **Sesuaikan huruf**                 | Hanya menemukan teks dengan penggunaan huruf besar dan kecil yang sama. |
+| **Ciutkan hasil**                   | Menyembunyikan teks yang cocok di bawah setiap nama file.               |
+| **Tampilkan lebih banyak konteks**  | Menampilkan lebih banyak teks di sekitar setiap kecocokan.             |
+| **Jelaskan istilah penelusuran**    | Menjelaskan istilah pencarian Anda dalam teks biasa.                    |
+| **Urutkan**                        | Mengubah [[#Mengubah urutan pengurutan hasil\|urutan hasil]].           |
 
 ## Menyematkan hasil pencarian di catatan
 

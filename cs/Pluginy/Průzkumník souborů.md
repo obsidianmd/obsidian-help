@@ -112,7 +112,7 @@ Klikněte pravým tlačítkem na soubor nebo složku v Průzkumníku souborů.
 - **Duplikovat** vytvoří kopii souboru.
 - **Přesunout soubor do...** přesune soubor do jiné složky. Viz [[#Přesunutí souboru nebo složky]].
 - **Záložky...** přidá soubor do vašich záložek. Vyžaduje plugin Záložky. Viz [[Záložky#Přidání záložky]].
-- **Sloučit celý soubor s...** zkombinuje poznámku s jinou. Vyžaduje plugin Kompozitor poznámek. Viz [[Kompozitor poznámek#Sloučení poznámek]].
+- **Sloučit soubor s…** zkombinuje poznámku s jinou. Vyžaduje plugin Kompozitor poznámek. Viz [[Kompozitor poznámek#Sloučení poznámek]].
 - **Publikovat aktuální soubor** publikuje poznámku na váš web. Vyžaduje Obsidian Publish. Viz [[Úvod do Obsidian Publish|Publish]].
 - **Kopírovat cestu** zkopíruje umístění souboru jako Obsidian URL, ze složky trezoru nebo od kořene systému.
 - **Otevřít historii verzí** zobrazí starší verze souboru. Vyžaduje aktivní předplatné Obsidian Sync. Viz [[Historie verzí]].

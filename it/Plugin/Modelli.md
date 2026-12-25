@@ -79,7 +79,7 @@ tags:
 
 ## Inserire un modello nella nota attiva
 
-> [!todo] [[#Impostare la cartella dei modelli]] prima di inserire un modello.
+> [!todo] [[#Impostare la cartella dei modelli]] prima di inserire un modello. Il comando **Inserisci modello** compare solo se la cartella è stata impostata e si sta modificando una nota.
 
 1. Nella barra degli strumenti, selezionare **Inserisci modello**.
 2. Selezionare il modello da inserire nella posizione del cursore nella nota attiva.
@@ -87,6 +87,8 @@ tags:
 Per inserire un modello utilizzando la [[Riquadro comandi|tavolozza dei comandi]] o [[Tasti di scelta rapida#Impostare una scorciatoia da tastiera|una scorciatoia da tastiera personalizzata]], usare il comando `Modelli: Inserisci modello`.
 
 Il contenuto del modello viene inserito nella posizione corrente del cursore. Se il cursore non si trova nel corpo della nota, il contenuto viene inserito nell'ultima posizione del cursore.
+
+Per creare ogni nuova nota a partire dallo stesso modello, impostare un [[Impostazioni#Modello predefinito per le nuove note|modello predefinito per le nuove note]].
 
 ### Proprietà dei modelli
 

@@ -112,7 +112,7 @@ Kattintson jobb gombbal egy fájlra vagy mappára a Fájlkezelőben.
 - **Duplikálás** – másolatot készít a fájlról.
 - **Fájl áthelyezése ide...** – áthelyezi a fájlt egy másik mappába. Lásd: [[#Fájl vagy mappa áthelyezése]].
 - **Könyvjelző...** – hozzáadja a fájlt a könyvjelzőkhöz. A Könyvjelzők bővítmény szükséges hozzá. Lásd: [[Könyvjelzők#Könyvjelző hozzáadása]].
-- **Teljes fájl egyesítése...** – egyesíti a jegyzetet egy másikkal. A Jegyzet-szerkesztő bővítmény szükséges hozzá. Lásd: [[Jegyzet-szerkesztő#Jegyzetek egyesítése]].
+- **Fájl összevonása ezzel...** – egyesíti a jegyzetet egy másikkal. A Jegyzet-szerkesztő bővítmény szükséges hozzá. Lásd: [[Jegyzet-szerkesztő#Jegyzetek egyesítése]].
 - **Aktuális fájl publikálása** – publikálja a jegyzetet a webhelyére. Az Obsidian Publish szükséges hozzá. Lásd: [[Bevezetés az Obsidian Publish-be|Publish]].
 - **Útvonal másolása** – másolja a fájl helyét Obsidian URL-ként, a széf mappájából vagy a rendszer gyökerétől.
 - **Verziótörténet megnyitása** – megjeleníti a fájl korábbi verzióit. Aktív Obsidian Sync előfizetés szükséges hozzá. Lásd: [[Verziótörténet]].

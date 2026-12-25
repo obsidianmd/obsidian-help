@@ -112,7 +112,7 @@ Kliknij prawym przyciskiem myszy plik lub folder w Przeglądarce plików.
 - **Duplikuj** tworzy kopię pliku.
 - **Przenieś plik do...** przenosi plik do innego folderu. Zobacz [[#Przenoszenie pliku lub folderu]].
 - **Dodaj do ulubionych...** dodaje plik do ulubionych. Wymaga wtyczki Zakładki. Zobacz [[Zakładki#Dodawanie zakładki]].
-- **Scal cały plik z...** łączy notatkę z inną. Wymaga wtyczki Kompozytor notatek. Zobacz [[Kompozytor notatek#Scalanie notatek]].
+- **Scal plik z...** łączy notatkę z inną. Wymaga wtyczki Kompozytor notatek. Zobacz [[Kompozytor notatek#Scalanie notatek]].
 - **Opublikuj aktywny plik** publikuje notatkę na twojej stronie. Wymaga Obsidian Publish. Zobacz [[Wprowadzenie do Obsidian Publish|Publish]].
 - **Skopiuj ścieżkę** kopiuje lokalizację pliku jako adres URL Obsidian, ze ścieżką z folderu sejfu lub z katalogu głównego systemu.
 - **Otwórz historię wersji** pokazuje wcześniejsze wersje pliku. Wymaga aktywnej subskrypcji Obsidian Sync. Zobacz [[Historia wersji]].

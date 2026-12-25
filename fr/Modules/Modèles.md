@@ -81,7 +81,7 @@ tags:
 
 ## Insérer un modèle dans la note active
 
-> [!todo] [[#Définir votre dossier de modèles]] avant d'insérer un modèle.
+> [!todo] [[#Définir votre dossier de modèles]] avant d'insérer un modèle. La commande **Insérer le modèle** n'apparaît que si le dossier est défini et que vous modifiez une note.
 
 1. Dans le ruban, sélectionnez **Insérer un modèle**.
 2. Sélectionnez le modèle à insérer à la position du curseur dans la note active.
@@ -89,6 +89,8 @@ tags:
 Pour insérer un modèle à l'aide de la [[Palette de commandes]] ou d'[[Raccourcis clavier#Définir un raccourci clavier|un raccourci clavier personnalisé]], utilisez la commande `Modèles : Insérer le modèle`.
 
 Le contenu du modèle est inséré à la position actuelle de votre curseur. Si votre curseur n'est pas dans le corps de la note, le contenu est inséré à la dernière position de votre curseur.
+
+Pour commencer chaque nouvelle note avec le même modèle, définissez un [[Paramètres#Modèle par défaut pour les nouvelles notes|modèle par défaut pour les nouvelles notes]].
 
 ### Propriétés de modèle
 

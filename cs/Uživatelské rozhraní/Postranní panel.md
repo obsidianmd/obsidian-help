@@ -18,8 +18,8 @@ Na desktopu a větších tabletech otevřete sbalený postranní panel výběrem
 
 Na mobilních zařízeních a menších tabletech můžete otevřít skryté postranní panely následujícími způsoby:
 
-- Přejetím doleva nebo doprava
-- Výběrem ikony rozbalení vlevo ![[obsidian-icon-side-bar-left.svg#icon]] (pouze levý postranní panel)
+- Přejetím doprava otevřete levý postranní panel, přejetím doleva pravý postranní panel
+- Výběrem ikony rozbalení vlevo ![[obsidian-icon-side-bar-left.svg#icon]] nebo rozbalení vpravo ![[obsidian-icon-side-bar-right.svg#icon]] v horní části obrazovky
 - Použitím možností *Toggle left* nebo *Toggle right* v [[Paleta příkazů|paletě příkazů]].
 
 ## Karty

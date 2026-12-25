@@ -77,7 +77,7 @@ tags:
 
 ## Infoga en mall i den aktiva anteckningen
 
-> [!todo] [[#Ställ in din mallmapp]] innan du infogar en mall.
+> [!todo] [[#Ställ in din mallmapp]] innan du infogar en mall. Kommandot **Infoga mall** visas bara när mallmappen är inställd och du redigerar en anteckning.
 
 1. I ribbonen, välj **Infoga mall**.
 2. Välj mallen som ska infogas vid markörens position i den aktiva anteckningen.
@@ -85,6 +85,8 @@ tags:
 För att infoga en mall med [[Kommandopalett|kommandopaletten]] eller [[Snabbkommandon#Ställ in ett snabbkommando|en anpassad tangentbordsgenväg]], använd kommandot `Mallar: Infoga mall`.
 
 Mallens innehåll infogas vid din aktuella markörposition. Om din markör inte är i anteckningens brödtext infogas innehållet vid din senaste markörposition.
+
+Om du vill utgå från samma mall för varje ny anteckning, ställ in en [[Inställningar#Standardmall för nya anteckningar|standardmall för nya anteckningar]].
 
 ### Mallegenskaper
 

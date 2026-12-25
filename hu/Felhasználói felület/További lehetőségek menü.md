@@ -19,7 +19,7 @@ Asztali gépen a jegyzet lapjára jobb egérgombbal is kattinthatsz. Ez a menü 
 
 ### Nézet és elrendezés
 
-- **Olvasási nézet** és **Forrás mód** megváltoztatja a jegyzet megjelenését és szerkesztési módját. Lásd: [[Nézetek és szerkesztési mód]].
+- **Olvasás** és **Forrás** megváltoztatja a jegyzet megjelenését és szerkesztési módját. Lásd: [[Nézetek és szerkesztési mód]].
 - **Megnyitás új ablakban** megnyitja a jegyzetet saját ablakban. Lásd: [[Kiugró ablakok]].
 
 ### A jegyzet kezelése
@@ -27,7 +27,7 @@ Asztali gépen a jegyzet lapjára jobb egérgombbal is kattinthatsz. Ez a menü 
 - **Átnevezés** megváltoztatja a jegyzet nevét. Lásd: [[Jegyzetek kezelése#Jegyzet átnevezése|Jegyzet átnevezése]].
 - **Fájl áthelyezése ide...** áthelyezi a jegyzetet egy másik mappába. Lásd: [[Fájlkezelő]].
 - **Könyvjelző...** hozzáadja a jegyzetet a könyvjelzőkhöz. Szükséges hozzá a Könyvjelzők bővítmény. Lásd: [[Könyvjelzők#Könyvjelző hozzáadása|Könyvjelző hozzáadása]].
-- **Teljes fájl egyesítése...** kombinálja a jegyzetet egy másikkal. Szükséges hozzá a Jegyzet-szerkesztő bővítmény. Lásd: [[Jegyzet-szerkesztő#Jegyzetek összevonása|Jegyzetek összevonása]].
+- **Fájl összevonása ezzel...** kombinálja a jegyzetet egy másikkal. Szükséges hozzá a Jegyzet-szerkesztő bővítmény. Lásd: [[Jegyzet-szerkesztő#Jegyzetek összevonása|Jegyzetek összevonása]].
 - **Aktuális fájl publikálása** publikálja a jegyzetet a webhelyedre. Szükséges hozzá az Obsidian Publish.
 - **Publish URL másolása** másolja a publikált jegyzet címét. Szükséges hozzá az Obsidian Publish.
 - **Fájltulajdonság hozzáadása** tulajdonságot ad a jegyzethez. Lásd: [[Tulajdonságok]].
@@ -73,10 +73,10 @@ Mobilon válaszd a **További lehetőségek** lehetőséget a jegyzetben. A men�
 
 Ezek az elemek ugyanúgy működnek, mint asztali gépen.
 
-- **Olvasási nézet** és **Forrás mód**
+- **Olvasás** és **Forrás**
 - **Átnevezés**
 - **Fájl áthelyezése ide...**
-- **Teljes fájl egyesítése...**
+- **Fájl összevonása ezzel...**
 - **Fájltulajdonság hozzáadása**
 - **Keresés a jegyzetben**
 - **Útvonal másolása**, az **Obsidian URL-ként** és **a széf mappájából** választási lehetőségekkel

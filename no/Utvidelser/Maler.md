@@ -77,7 +77,7 @@ tags:
 
 ## Sett inn en mal i det aktive notatet
 
-> [!todo] [[#Angi malmappen din]] før du setter inn en mal.
+> [!todo] [[#Angi malmappen din]] før du setter inn en mal. Kommandoen **Sett inn mal** vises bare når malmappen er angitt og du redigerer et notat.
 
 1. I verktøylinjen, velg **Sett inn mal**.
 2. Velg malen som skal settes inn ved markørposisjonen i det aktive notatet.
@@ -85,6 +85,8 @@ tags:
 For å sette inn en mal med [[Kommandovelger|kommandopaletten]] eller [[Hurtigtaster#Sett en hurtigtast|en egendefinert hurtigtast]], bruk kommandoen `Maler: Sett inn mal`.
 
 Innholdet i malen settes inn ved gjeldende markørposisjon. Hvis markøren ikke er i notatets brødtekst, settes innholdet inn ved siste markørposisjon.
+
+Hvis du vil bruke samme mal for alle nye notater, kan du angi en [[Innstillinger#Standardmal for nye notater|standardmal for nye notater]].
 
 ### Malegenskaper
 

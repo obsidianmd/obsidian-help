@@ -53,8 +53,8 @@ Aby filtrować wyniki za pomocą operatorów mniejszy niż (`<`) i większy niż
 - `meeting [duration:<5]` zwraca pliki, w których występuje meeting, a duration jest mniejsze niż 5.
 - `meeting [duration:>5]` zwraca pliki, w których występuje meeting, a duration jest większe niż 5.
 
-> [!tip]- Wyjaśnij frazę wyszukiwania
-> Jeśli musisz debugować złożoną frazę wyszukiwania, możesz kliknąć **Wyjaśnij frazę wyszukiwania** w Wyszukiwarce, aby uzyskać wyjaśnienie frazy.
+> [!tip]- Wyjaśnij zapytanie
+> Jeśli masz problem ze złożonym zapytaniem, wybierz **Więcej opcji** ![[lucide-more-horizontal.svg#icon]] obok pola wyszukiwania, a następnie wybierz **Wyjaśnij zapytanie**. W aplikacji mobilnej menu znajduje się obok przełącznika widoków w panelu bocznym.
 
 ## Operatory wyszukiwania
 
@@ -102,7 +102,7 @@ Zarówno atrybut, jak i wartość pozwalają na podzapytania, takie jak nawiasy 
 
 ## Zmiana rozróżniania wielkości liter
 
-Domyślnie frazy wyszukiwania nie rozróżniają wielkości liter. Jeśli chcesz wyszukiwać z dokładnym rozróżnianiem wielkości liter, wybierz **Rozróżniaj wielkość liter** ![[obsidian-icon-upper-lowercase.svg#icon]] wewnątrz paska wyszukiwania.
+Domyślnie frazy wyszukiwania nie rozróżniają wielkości liter. Jeśli chcesz wyszukiwać z dokładnym rozróżnianiem wielkości liter, wybierz **Rozróżniaj wielkość liter** ![[obsidian-icon-upper-lowercase.svg#icon]] w polu wyszukiwania. Tę opcję znajdziesz również w menu **Więcej opcji** ![[lucide-more-horizontal.svg#icon]].
 
 To ustawienie można przełączać. Jeśli ikona **Rozróżniaj wielkość liter** jest podświetlona, oznacza to, że aktualnie wyszukujesz z rozróżnianiem wielkości liter.
 
@@ -110,10 +110,11 @@ To ustawienie można przełączać. Jeśli ikona **Rozróżniaj wielkość liter
 
 1. Wpisz [[#Frazy wyszukiwania|frazę wyszukiwania]].
 2. Pod polem wyszukiwania wybierz listę rozwijaną po prawej stronie.
-3. Wybierz żądaną kolejność sortowania. Domyślna to „wg nazwy (od A do Z)".
+3. Wybierz żądaną kolejność sortowania. Domyślna to „Trafność”.
 
 Dostępne są następujące opcje:
 
+- Trafność
 - wg nazwy (od A do Z)
 - wg nazwy (od Z do A)
 - wg daty edycji (od najnowszych)
@@ -144,13 +145,15 @@ Aby uzyskać więcej informacji o pisaniu wyrażeń regularnych, zapoznaj się z
 
 ## Konfiguracja ustawień wyszukiwania
 
-Aby skonfigurować Wyszukiwarkę, wybierz **Ustawienia wyszukiwania** ![[lucide-sliders-horizontal.svg#icon]] po prawej stronie paska wyszukiwania, aby zobaczyć przełączniki.
+Aby skonfigurować Wyszukiwarkę, wybierz **Więcej opcji** ![[lucide-more-horizontal.svg#icon]] obok pola wyszukiwania. W aplikacji mobilnej menu znajduje się obok przełącznika widoków w panelu bocznym.
 
-| Ustawienie                       | Opis                                                                           |
-|----------------------------------|--------------------------------------------------------------------------------|
-| **Wyjaśnij frazę wyszukiwania** | Rozkłada frazę wyszukiwania i wyjaśnia ją zwykłym tekstem.                     |
-| **Zwiń wyniki wyszukiwania**     | Przełącza, czy wyświetlać kontekst wyszukiwania.                               |
-| **Pokaż dodatkowy kontekst**     | Rozwija wynik wyszukiwania, aby pokazać więcej tekstu wokół dopasowania.        |
+| Ustawienie                      | Opis                                                                                |
+|---------------------------------|-------------------------------------------------------------------------------------|
+| **Rozróżniaj wielkość liter**   | Wyszukuje tylko tekst o tej samej wielkości liter co w zapytaniu.                     |
+| **Zwiń wyniki**                 | Ukrywa dopasowany tekst pod nazwą każdego pliku.                                     |
+| **Pokaż więcej kontekstu**      | Pokazuje więcej tekstu wokół każdego dopasowania.                                   |
+| **Wyjaśnij zapytanie**          | Wyjaśnia zapytanie zwykłym tekstem.                                                  |
+| **Sortuj**                      | Zmienia [[#Zmiana kolejności sortowania wyników\|kolejność wyników]].                |
 
 ## Osadzanie wyników wyszukiwania w notatce
 

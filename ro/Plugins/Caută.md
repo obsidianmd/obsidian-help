@@ -6,7 +6,6 @@ description: 'Search este un modul integrat care te ajută să găsești date î
 aliases:
   - Search
 ---
-
 Search este un [[Module de bază|modul integrat]] care te ajută să găsești date în seiful tău Obsidian, folosind termeni de căutare și operatori pentru a restrânge rezultatele.
 
 Implicit, poți găsi Caută în bara laterală stângă ![[lucide-search.svg#icon]]. Poți deschide și Caută apăsând `Ctrl+Shift+F` (Windows/Linux) sau `Command+Shift+F` (macOS).
@@ -57,7 +56,7 @@ Pentru a filtra rezultatele folosind operatorii mai mic decât (`<`) și mai mar
 - `meeting [duration:>5]` returnează fișierele în care apare meeting, iar durata este mai mare de 5.
 
 > [!tip]- Explică termenul de căutare
-> Dacă trebuie să depanezi un termen de căutare complex, poți da clic pe **Explain search term** în Caută pentru o explicație a termenului tău de căutare.
+> Pentru a depana o căutare complexă, selectează **Mai multe opțiuni** ![[lucide-more-horizontal.svg#icon]] lângă câmpul de căutare, apoi selectează **Explică termenul de căutare**. Pe mobil, meniul se află lângă comutatorul de vizualizări din bara laterală.
 
 ## Operatori de căutare
 
@@ -105,7 +104,7 @@ Atât proprietatea, cât și valoarea permit subinterogări, precum paranteze pe
 
 ## Schimbă sensibilitatea la majuscule/minuscule
 
-Implicit, termenii de căutare nu sunt sensibili la majuscule/minuscule. Dacă vrei să cauți exact cu majusculele/minusculele termenului tău de căutare, selectează **Match case** ![[obsidian-icon-upper-lowercase.svg#icon]] în interiorul barei de căutare.
+Implicit, termenii de căutare nu sunt sensibili la majuscule/minuscule. Dacă vrei să cauți exact cu majusculele/minusculele termenului tău de căutare, selectează **Căutare exactă după minuscule sau majuscule** ![[obsidian-icon-upper-lowercase.svg#icon]] în câmpul de căutare. Găsești această opțiune și în meniul **Mai multe opțiuni** ![[lucide-more-horizontal.svg#icon]].
 
 Această setare poate fi comutată. Dacă pictograma **Match case** este evidențiată, înseamnă că faci în prezent o căutare sensibilă la majuscule/minuscule.
 
@@ -113,10 +112,11 @@ Această setare poate fi comutată. Dacă pictograma **Match case** este eviden�
 
 1. Introdu un [[#Termeni de căutare|termen de căutare]].
 2. Sub câmpul de căutare, selectează meniul derulant din dreapta.
-3. Selectează ordinea de sortare dorită. Implicit este „File name (A to Z)”.
+3. Selectează ordinea de sortare dorită. Implicit este „Relevanță”.
 
 Sunt disponibile următoarele opțiuni:
 
+- Relevanță
 - File name (A to Z)
 - File name (Z to A)
 - Modified time (new to old)
@@ -147,13 +147,15 @@ Pentru mai multe informații despre cum să scrii expresii regulate, consultă g
 
 ## Configurează setările de căutare
 
-Pentru a configura Caută, selectează **Search settings** ![[lucide-sliders-horizontal.svg#icon]] în partea dreaptă a barei de căutare pentru a vedea comutatoarele.
+Pentru a configura Caută, selectează **Mai multe opțiuni** ![[lucide-more-horizontal.svg#icon]] lângă câmpul de căutare. Pe mobil, meniul se află lângă comutatorul de vizualizări din bara laterală.
 
-| Setare                 | Descriere                                                                 |
-|-------------------------|-----------------------------------------------------------------------------|
-| **Explain search term** | Descompune termenii de căutare și îi explică în text simplu.                 |
-| **Collapse results**    | Comută afișarea contextului căutării.                                 |
-| **Show more context**   | Extinde rezultatul căutării pentru a arăta mai mult text în jurul potrivirii.               |
+| Setare | Descriere |
+| --- | --- |
+| **Căutare exactă după minuscule sau majuscule** | Găsește doar textul care folosește aceleași majuscule și minuscule ca termenul de căutare. |
+| **Restrânge rezultatele** | Ascunde textul găsit sub numele fiecărui fișier. |
+| **Extinde contextul** | Afișează mai mult text în jurul fiecărei potriviri. |
+| **Explică termenul de căutare** | Explică termenul tău de căutare în text simplu. |
+| **Sortează** | Schimbă [[#Schimbă ordinea de sortare a rezultatelor\|ordinea rezultatelor]]. |
 
 ## Încorporează rezultatele căutării într-o notă
 

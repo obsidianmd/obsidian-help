@@ -368,11 +368,15 @@ translation=ផ្នែកបន្ថែម Share Sheet
 
 [heading.ios/Siri integration]
 original=Siri integration
-translation=ការរួមបញ្ចូល Siri
+translation=ការរួមបញ្ចូលជាមួយ Siri
 
 [heading.ios/Spotlight integration]
 original=Spotlight integration
-translation=ការរួមបញ្ចូល Spotlight
+translation=ការរួមបញ្ចូលជាមួយ Spotlight
+
+[heading.ios/Shortcuts]
+original=Shortcuts
+translation=ផ្លូវកាត់
 
 [heading.2fa/Enable 2FA]
 original=Enable 2FA
@@ -2144,7 +2148,7 @@ translation=ទម្រង់ URI
 
 [heading.uri/Open note]
 original=Open note
-translation=បើកកំណត់ត្រា
+translation=បើកកំណត់ចំណាំ
 
 [heading.uri/Examples]
 original=Examples
@@ -2156,7 +2160,7 @@ translation=ប៉ារ៉ាម៉ែត្រ
 
 [heading.uri/Create note]
 original=Create note
-translation=បង្កើតកំណត់ត្រា
+translation=បង្កើតកំណត់ចំណាំ
 
 [heading.uri/Create or open daily note]
 original=Create or open daily note
@@ -2164,7 +2168,7 @@ translation=បង្កើត ឬបើកកំណត់ចំណាំប្�
 
 [heading.uri/Unique Note]
 original=Unique Note
-translation=កំណត់ត្រាពិសេស
+translation=កំណត់ចំណាំតែមួយគត់
 
 [heading.uri/Open search]
 original=Open search
@@ -2172,11 +2176,11 @@ translation=បើកការស្វែងរក
 
 [heading.uri/Open Vault Manager]
 original=Open Vault Manager
-translation=បើកកម្មវិធីគ្រប់គ្រង Vault
+translation=បើកកម្មវិធីគ្រប់គ្រងវ៉ាល់
 
 [heading.uri/Integrate with Hook]
 original=Integrate with Hook
-translation=រួមបញ្ចូលជាមួយ Hook
+translation=ភ្ជាប់ជាមួយ Hook
 
 [heading.uri/Example]
 original=Example
@@ -2188,15 +2192,23 @@ translation=ប្រើប៉ារ៉ាម៉ែត្រ x-callback-url
 
 [heading.uri/Shorthand formats]
 original=Shorthand formats
-translation=ទម្រង់កាត់
+translation=ទម្រង់សង្ខេប
 
 [heading.uri/Troubleshooting]
 original=Troubleshooting
-translation=ការដោះស្រាយបញ្ហា
+translation=ដោះស្រាយបញ្ហា
 
 [heading.uri/Register Obsidian URI]
 original=Register Obsidian URI
 translation=ចុះឈ្មោះ Obsidian URI
+
+[heading.uri/Copy an Obsidian URL]
+original=Copy an Obsidian URL
+translation=ចម្លង URL របស់ Obsidian
+
+[heading.uri/Quick capture]
+original=Quick capture
+translation=ការចាប់យករហ័ស
 
 [heading.community-plugins/Browse community plugins]
 original=Browse community plugins
@@ -2576,35 +2588,35 @@ translation=សំណួរ និងដំបូន្មាន
 
 [heading.resources/Report bugs and request features]
 original=Report bugs and request features
-translation=រាយការណ៍អំពីបញ្ហា និងស្នើសុំមុខងារ
+translation=រាយការណ៍កំហុស និងស្នើមុខងារ
 
 [heading.resources/Collect debug information]
 original=Collect debug information
-translation=ប្រមូលព័ត៌មានបំភ្លឺ
+translation=ប្រមូលព័ត៌មានបំបាត់កំហុស
 
 [heading.resources/Check startup time]
 original=Check startup time
-translation=ពិនិត្យពេលវេលាចាប់ផ្ដើម
+translation=ពិនិត្យរយៈពេលចាប់ផ្តើម
 
 [heading.resources/Capture console logs]
 original=Capture console logs
-translation=ចាប់យកកំណត់ហេតុ console
+translation=ចាប់យកកំណត់ហេតុកុងសូល
 
 [heading.resources/Contact Obsidian support]
 original=Contact Obsidian support
-translation=ទំនាក់ទំនងផ្នែកជំនួយ Obsidian
+translation=ទាក់ទងផ្នែកជំនួយ Obsidian
 
 [heading.resources/Report a security issue]
 original=Report a security issue
-translation=រាយការណ៍អំពីបញ្ហាសុវត្ថិភាព
+translation=រាយការណ៍បញ្ហាសុវត្ថិភាព
 
 [heading.resources/Report a Code of Conduct violation]
 original=Report a Code of Conduct violation
-translation=រាយការណ៍អំពីការរំលោភក្រមសីលធម៌
+translation=រាយការណ៍ការរំលោភក្រមសីលធម៌
 
 [heading.resources/Contributing to Obsidian]
 original=Contributing to Obsidian
-translation=ការរួមចំណែកដល់ Obsidian
+translation=រួមចំណែកដល់ Obsidian
 
 [heading.import/Create an Airtable personal access token]
 original=Create an Airtable personal access token
@@ -2945,3 +2957,920 @@ translation=ប្តូរផ្ទាំង
 [heading.navigation/Tab switcher]
 original=Tab switcher
 translation=ឧបករណ៍ប្តូរផ្ទាំង
+
+[heading.bases/views/Toolbar]
+original=Toolbar
+translation=របារឧបករណ៍
+
+[heading.bases/views/Add and switch views]
+original=Add and switch views
+translation=បន្ថែម និងប្តូរទិដ្ឋភាព
+
+[heading.bases/views/View settings]
+original=View settings
+translation=ការកំណត់ទិដ្ឋភាព
+
+[heading.bases/views/Layout]
+original=Layout
+translation=ប្លង់
+
+[heading.bases/views/Filters]
+original=Filters
+translation=តម្រង
+
+[heading.bases/views/Components of a filter]
+original=Components of a filter
+translation=សមាសភាគនៃតម្រង
+
+[heading.bases/views/Conjunctions]
+original=Conjunctions
+translation=ឧបករណ៍ភ្ជាប់តក្កវិទ្យា
+
+[heading.bases/views/Filter groups]
+original=Filter groups
+translation=ក្រុមតម្រង
+
+[heading.bases/views/Advanced filter editor]
+original=Advanced filter editor
+translation=កម្មវិធីកែសម្រួលតម្រងកម្រិតខ្ពស់
+
+[heading.bases/views/Sort and group results]
+original=Sort and group results
+translation=តម្រៀប និងដាក់លទ្ធផលជាក្រុម
+
+[heading.bases/views/Add a sort]
+original=Add a sort
+translation=បន្ថែមការតម្រៀប
+
+[heading.bases/views/Remove a sort]
+original=Remove a sort
+translation=ដកការតម្រៀប
+
+[heading.bases/views/Group results]
+original=Group results
+translation=ដាក់លទ្ធផលជាក្រុម
+
+[heading.bases/views/Reorder, hide, and add groups]
+original=Reorder, hide, and add groups
+translation=ប្តូរលំដាប់ លាក់ និងបន្ថែមក្រុម
+
+[heading.bases/views/Collapse groups]
+original=Collapse groups
+translation=បង្រួមក្រុម
+
+[heading.bases/views/Limit, copy, and export results]
+original=Limit, copy, and export results
+translation=កំណត់ចំនួន ចម្លង និងនាំចេញលទ្ធផល
+
+[heading.bases/views/Limit results]
+original=Limit results
+translation=កំណត់ចំនួនលទ្ធផល
+
+[heading.bases/views/Copy to clipboard]
+original=Copy to clipboard
+translation=ចម្លងទៅឃ្លីបបត
+
+[heading.bases/views/Export CSV]
+original=Export CSV
+translation=នាំចេញជា CSV
+
+[heading.bases/views/Embed a view]
+original=Embed a view
+translation=បង្កប់ទិដ្ឋភាព
+
+[heading.sync/troubleshoot/General]
+original=General
+translation=ទូទៅ
+
+[heading.sync/troubleshoot/Conflict resolution]
+original=Conflict resolution
+translation=ការដោះស្រាយជម្លោះ
+
+[heading.sync/troubleshoot/How Obsidian Sync handles conflicts]
+original=How Obsidian Sync handles conflicts
+translation=របៀបដែល Obsidian Sync ដោះស្រាយជម្លោះ
+
+[heading.sync/troubleshoot/Conflict resolution options]
+original=Conflict resolution options
+translation=ជម្រើសសម្រាប់ការដោះស្រាយជម្លោះ
+
+[heading.sync/troubleshoot/Sync deleted a note I just created on two devices]
+original=Sync deleted a note I just created on two devices
+translation=Sync បានលុបកំណត់ចំណាំដែលខ្ញុំទើបបង្កើតនៅលើឧបករណ៍ពីរ
+
+[heading.sync/troubleshoot/Sync will not sync my plugins and settings updates]
+original=Sync will not sync my plugins and settings updates
+translation=Sync មិនធ្វើសមកាលកម្មការអាប់ដេតកម្មវិធីជំនួយ និងការកំណត់របស់ខ្ញុំ
+
+[heading.sync/troubleshoot/My files keep disappearing from Sync as soon as I restore it]
+original=My files keep disappearing from Sync as soon as I restore it
+translation=ឯកសាររបស់ខ្ញុំតែងតែបាត់ពី Sync ភ្លាមៗពេលខ្ញុំស្ដារវាឡើងវិញ
+
+[heading.cli/Install Obsidian CLI]
+original=Install Obsidian CLI
+translation=ដំឡើង Obsidian CLI
+
+[heading.cli/Get started]
+original=Get started
+translation=ចាប់ផ្តើមប្រើ
+
+[heading.cli/Run a command]
+original=Run a command
+translation=ដំណើរការពាក្យបញ្ជា
+
+[heading.cli/Use the terminal interface]
+original=Use the terminal interface
+translation=ប្រើចំណុចប្រទាក់ស្ថានីយ
+
+[heading.cli/Examples]
+original=Examples
+translation=ឧទាហរណ៍
+
+[heading.cli/Everyday use]
+original=Everyday use
+translation=ការប្រើប្រាស់ប្រចាំថ្ងៃ
+
+[heading.cli/For developers]
+original=For developers
+translation=សម្រាប់អ្នកអភិវឌ្ឍន៍
+
+[heading.cli/How to]
+original=How to
+translation=របៀបប្រើ
+
+[heading.cli/Use parameters and flags]
+original=Use parameters and flags
+translation=ប្រើប៉ារ៉ាម៉ែត្រ និងទង់ជម្រើស
+
+[heading.cli/Target a vault]
+original=Target a vault
+translation=កំណត់វ៉ាល់គោលដៅ
+
+[heading.cli/Target a file]
+original=Target a file
+translation=កំណត់ឯកសារគោលដៅ
+
+[heading.cli/Copy output]
+original=Copy output
+translation=ចម្លងលទ្ធផល
+
+[heading.cli/General commands]
+original=General commands
+translation=ពាក្យបញ្ជាទូទៅ
+
+[heading.cli/Bases]
+original=Bases
+translation=មូលដ្ឋាន
+
+[heading.cli/Bookmarks]
+original=Bookmarks
+translation=ចំណាំ
+
+[heading.cli/Command palette]
+original=Command palette
+translation=ក្ដារលាយពាក្យបញ្ជា
+
+[heading.cli/Daily notes]
+original=Daily notes
+translation=កំណត់ចំណាំប្រចាំថ្ងៃ
+
+[heading.cli/File history]
+original=File history
+translation=ប្រវត្តិឯកសារ
+
+[heading.cli/Files and folders]
+original=Files and folders
+translation=ឯកសារ និងថត
+
+[heading.cli/Links]
+original=Links
+translation=តំណភ្ជាប់
+
+[heading.cli/Outline]
+original=Outline
+translation=គ្រោង
+
+[heading.cli/Plugins]
+original=Plugins
+translation=កម្មវិធីជំនួយ
+
+[heading.cli/Properties]
+original=Properties
+translation=លក្ខណៈសម្បត្តិ
+
+[heading.cli/Publish]
+original=Publish
+translation=ការផ្សាយ
+
+[heading.cli/Random notes]
+original=Random notes
+translation=កំណត់ចំណាំចៃដន្យ
+
+[heading.cli/Search]
+original=Search
+translation=ស្វែងរក
+
+[heading.cli/Sync]
+original=Sync
+translation=សមកាលកម្ម
+
+[heading.cli/Tags]
+original=Tags
+translation=ស្លាក
+
+[heading.cli/Tasks]
+original=Tasks
+translation=កិច្ចការ
+
+[heading.cli/Templates]
+original=Templates
+translation=ពុម្ព
+
+[heading.cli/Themes and snippets]
+original=Themes and snippets
+translation=ធីម និងស្នីប៉ែត
+
+[heading.cli/Unique notes]
+original=Unique notes
+translation=កំណត់ចំណាំតែមួយគត់
+
+[heading.cli/Vault]
+original=Vault
+translation=វ៉ាល់
+
+[heading.cli/Web viewer]
+original=Web viewer
+translation=កម្មវិធីមើលវេប
+
+[heading.cli/Wordcount]
+original=Wordcount
+translation=រាប់​ពាក្យ
+
+[heading.cli/Workspace]
+original=Workspace
+translation=កន្លែងការងារ
+
+[heading.cli/Developer commands]
+original=Developer commands
+translation=ពាក្យបញ្ជាសម្រាប់អ្នកអភិវឌ្ឍន៍
+
+[heading.cli/Keyboard shortcuts]
+original=Keyboard shortcuts
+translation=ផ្លូវកាត់ក្តារចុច
+
+[heading.cli/Navigation]
+original=Navigation
+translation=ការរុករក
+
+[heading.cli/Editing]
+original=Editing
+translation=ការកែសម្រួល
+
+[heading.cli/Autocomplete]
+original=Autocomplete
+translation=ការបំពេញស្វ័យប្រវត្តិ
+
+[heading.cli/History]
+original=History
+translation=ប្រវត្តិ
+
+[heading.cli/Other]
+original=Other
+translation=ផ្សេងទៀត
+
+[heading.cli/Troubleshooting]
+original=Troubleshooting
+translation=ការដោះស្រាយបញ្ហា
+
+[heading.settings/Open Settings]
+original=Open Settings
+translation=បើកការកំណត់
+
+[heading.settings/Desktop]
+original=Desktop
+translation=កុំព្យូទ័រ
+
+[heading.settings/Mobile]
+original=Mobile
+translation=ឧបករណ៍ចល័ត
+
+[heading.settings/Settings organization]
+original=Settings organization
+translation=ការរៀបចំការកំណត់
+
+[heading.settings/General]
+original=General
+translation=ទូទៅ
+
+[heading.settings/Version and updates]
+original=Version and updates
+translation=កំណែ និងអាប់ដេត
+
+[heading.settings/Language]
+original=Language
+translation=ភាសា
+
+[heading.settings/Help]
+original=Help
+translation=ជំនួយ
+
+[heading.settings/Account]
+original=Account
+translation=គណនី
+
+[heading.settings/Formats]
+original=Formats
+translation=ទម្រង់
+
+[heading.settings/Advanced]
+original=Advanced
+translation=កម្រិតខ្ពស់
+
+[heading.settings/Notify if startup takes longer than expected]
+original=Notify if startup takes longer than expected
+translation=ជូនដំណឹង ប្រសិនបើការចាប់ផ្តើមយូរជាងការរំពឹងទុក
+
+[heading.settings/Hardware acceleration]
+original=Hardware acceleration
+translation=ការបង្កើនល្បឿនផ្នែករឹង
+
+[heading.settings/Editor]
+original=Editor
+translation=កម្មវិធីកែសម្រួល
+
+[heading.settings/Always focus new tabs]
+original=Always focus new tabs
+translation=ផ្តោតលើផ្ទាំងថ្មីជានិច្ច
+
+[heading.settings/Default view for new tabs]
+original=Default view for new tabs
+translation=ទិដ្ឋភាពលំនាំដើមសម្រាប់ផ្ទាំងថ្មី
+
+[heading.settings/Show editing mode in status bar]
+original=Show editing mode in status bar
+translation=បង្ហាញរបៀបកែសម្រួលនៅក្នុងរបារស្ថានភាព
+
+[heading.settings/Display]
+original=Display
+translation=ការបង្ហាញ
+
+[heading.settings/Inline title]
+original=Inline title
+translation=ចំណងជើងក្នុងបន្ទាត់
+
+[heading.settings/Readable line length]
+original=Readable line length
+translation=ប្រវែងបន្ទាត់ដែលអាចអានបាន
+
+[heading.settings/Strict line breaks]
+original=Strict line breaks
+translation=ការបំបែកបន្ទាត់យ៉ាងតឹងរ៉ឹង
+
+[heading.settings/Properties in document]
+original=Properties in document
+translation=លក្ខណៈសម្បត្តិនៅក្នុងឯកសារ
+
+[heading.settings/Fold heading]
+original=Fold heading
+translation=បត់ចំណងជើង
+
+[heading.settings/Fold indent]
+original=Fold indent
+translation=បត់ការចូលបន្ទាត់
+
+[heading.settings/Show line numbers]
+original=Show line numbers
+translation=បង្ហាញលេខបន្ទាត់
+
+[heading.settings/Show indentation guides]
+original=Show indentation guides
+translation=បង្ហាញបន្ទាត់ណែនាំការចូលបន្ទាត់
+
+[heading.settings/Right-to-left (RTL)]
+original=Right-to-left (RTL)
+translation=ស្តាំ​ទៅ​ឆ្វេង (RTL)
+
+[heading.settings/Auto-pair brackets]
+original=Auto-pair brackets
+translation=ផ្គូផ្គងតង្កៀបដោយស្វ័យប្រវត្តិ
+
+[heading.settings/Auto-pair Markdown syntax]
+original=Auto-pair Markdown syntax
+translation=ផ្គូផ្គងវាក្យសម្ព័ន្ធ Markdown ដោយស្វ័យប្រវត្តិ
+
+[heading.settings/Smart lists]
+original=Smart lists
+translation=បញ្ជីឆ្លាតវៃ
+
+[heading.settings/Indent using tabs]
+original=Indent using tabs
+translation=ចូលបន្ទាត់ដោយប្រើថេប
+
+[heading.settings/Convert pasted HTML to Markdown]
+original=Convert pasted HTML to Markdown
+translation=បម្លែង HTML ដែលបានបិទភ្ជាប់ទៅជា Markdown
+
+[heading.settings/Behavior]
+original=Behavior
+translation=អាកប្បកិរិយា
+
+[heading.settings/Spellcheck]
+original=Spellcheck
+translation=ពិនិត្យអក្ខរាវិរុទ្ធ
+
+[heading.settings/Spellcheck languages]
+original=Spellcheck languages
+translation=ភាសាសម្រាប់ពិនិត្យអក្ខរាវិរុទ្ធ
+
+[heading.settings/Indent visual width]
+original=Indent visual width
+translation=ទទឹងនៃការចូលបន្ទាត់
+
+[heading.settings/Vim key bindings]
+original=Vim key bindings
+translation=ផ្លូវកាត់ក្តារចុច Vim
+
+[heading.settings/Files and links]
+original=Files and links
+translation=ឯកសារ & តំណ
+
+[heading.settings/Default location for new notes]
+original=Default location for new notes
+translation=ទីតាំងលំនាំដើមសម្រាប់កំណត់ចំណាំថ្មី
+
+[heading.settings/Default template for new notes]
+original=Default template for new notes
+translation=ពុម្ពលំនាំដើមសម្រាប់កំណត់ចំណាំថ្មី
+
+[heading.settings/Default location for new attachments]
+original=Default location for new attachments
+translation=ទីតាំងលំនាំដើមសម្រាប់ឯកសារភ្ជាប់ថ្មី
+
+[heading.settings/Links]
+original=Links
+translation=តំណភ្ជាប់
+
+[heading.settings/New link format]
+original=New link format
+translation=ទម្រង់តំណភ្ជាប់ថ្មី
+
+[heading.settings/Automatically update internal links]
+original=Automatically update internal links
+translation=អាប់ដេតតំណខាងក្នុងដោយស្វ័យប្រវត្តិ
+
+[heading.settings/Use Wikilinks]
+original=Use Wikilinks
+translation=ប្រើតំណភ្ជាប់ wiki
+
+[heading.settings/Show all file types]
+original=Show all file types
+translation=បង្ហាញប្រភេទឯកសារទាំងអស់
+
+[heading.settings/Trash]
+original=Trash
+translation=ធុងសំរាម
+
+[heading.settings/Confirm file deletion]
+original=Confirm file deletion
+translation=បញ្ជាក់ការលុបឯកសារ
+
+[heading.settings/Deleted files]
+original=Deleted files
+translation=ឯកសារដែលបានលុប
+
+[heading.settings/Excluded files]
+original=Excluded files
+translation=ឯកសារដែលមិនរាប់បញ្ចូល
+
+[heading.settings/Override config folder]
+original=Override config folder
+translation=ប្តូរថតកំណត់រចនាសម្ព័ន្ធ
+
+[heading.settings/Allow URI callbacks]
+original=Allow URI callbacks
+translation=អនុញ្ញាត URI callbacks
+
+[heading.settings/Rebuild vault cache]
+original=Rebuild vault cache
+translation=បង្កើតឃ្លាំងសម្ងាត់របស់វ៉ាល់ឡើងវិញ
+
+[heading.settings/Appearance]
+original=Appearance
+translation=រូបរាង
+
+[heading.settings/Base color scheme]
+original=Base color scheme
+translation=ពណ៌ចម្រុះមូលដ្ឋាន
+
+[heading.settings/Accent color]
+original=Accent color
+translation=ពណ៌រំលេច
+
+[heading.settings/Themes]
+original=Themes
+translation=ធីម
+
+[heading.settings/Current community themes]
+original=Current community themes
+translation=ធីមសហគមន៍បច្ចុប្បន្ន
+
+[heading.settings/Font]
+original=Font
+translation=ពុម្ពអក្សរ
+
+[heading.settings/Interface font]
+original=Interface font
+translation=ពុម្ពអក្សរចំណុចប្រទាក់
+
+[heading.settings/Text font]
+original=Text font
+translation=ពុម្ពអក្សរអត្ថបទ
+
+[heading.settings/Monospace font]
+original=Monospace font
+translation=ពុម្ពអក្សរ monospace
+
+[heading.settings/Font size]
+original=Font size
+translation=ទំហំពុម្ពអក្សរ
+
+[heading.settings/Quick font size adjustment]
+original=Quick font size adjustment
+translation=ការកែតម្រូវទំហំអក្សររហ័ស
+
+[heading.settings/Custom app icon]
+original=Custom app icon
+translation=រូបតំណាងកម្មវិធីផ្ទាល់ខ្លួន
+
+[heading.settings/Translucent window]
+original=Translucent window
+translation=បង្អួចថ្លា
+
+[heading.settings/CSS snippets]
+original=CSS snippets
+translation=ស្នីប៉ែត CSS
+
+[heading.settings/Interface]
+original=Interface
+translation=ចំណុចប្រទាក់
+
+[heading.settings/Show tab title bar]
+original=Show tab title bar
+translation=បង្ហាញរបារចំណងជើងផ្ទាំង
+
+[heading.settings/Show ribbon]
+original=Show ribbon
+translation=បង្ហាញរីបិន
+
+[heading.settings/Ribbon menu configuration]
+original=Ribbon menu configuration
+translation=ការកំណត់រចនាសម្ព័ន្ធម៉ឺនុយរីបិន
+
+[heading.settings/Native interface]
+original=Native interface
+translation=ចំណុចប្រទាក់របស់ប្រព័ន្ធ
+
+[heading.settings/Full screen]
+original=Full screen
+translation=អេក្រង់ពេញ
+
+[heading.settings/Floating navigation]
+original=Floating navigation
+translation=ការរុករកអណ្ដែត
+
+[heading.settings/Navigation]
+original=Navigation
+translation=ការរុករក
+
+[heading.settings/Editor toolbar]
+original=Editor toolbar
+translation=របារឧបករណ៍របស់កម្មវិធីកែសម្រួល
+
+[heading.settings/Editor commands]
+original=Editor commands
+translation=ពាក្យបញ្ជារបស់កម្មវិធីកែសម្រួល
+
+[heading.settings/Pull-down command]
+original=Pull-down command
+translation=ពាក្យបញ្ជាពេលអូសចុះ
+
+[heading.settings/Zoom level]
+original=Zoom level
+translation=កម្រិតពង្រីក
+
+[heading.settings/Native menus]
+original=Native menus
+translation=ម៉ឺនុយដើម
+
+[heading.settings/Window frame style]
+original=Window frame style
+translation=រចនាប័ទ្មស៊ុមបង្អួច
+
+[heading.settings/Open settings in new window]
+original=Open settings in new window
+translation=បើកការកំណត់ក្នុងបង្អួចថ្មី
+
+[heading.settings/Hotkeys]
+original=Hotkeys
+translation=ផ្លូវកាត់ក្តារចុច
+
+[heading.settings/Core plugins]
+original=Core plugins
+translation=កម្មវិធីជំនួយចម្បង
+
+[heading.settings/Community plugins]
+original=Community plugins
+translation=កម្មវិធីជំនួយសហគមន៍
+
+[heading.settings/Restricted mode]
+original=Restricted mode
+translation=របៀបដាក់កម្រិត
+
+[heading.settings/Current plugins]
+original=Current plugins
+translation=កម្មវិធីជំនួយបច្ចុប្បន្ន
+
+[heading.settings/Installed plugins]
+original=Installed plugins
+translation=កម្មវិធីជំនួយដែលបានដំឡើង
+[heading.bases/syntax/Example]
+original=Example
+translation=ឧទាហរណ៍
+
+[heading.bases/syntax/Filters]
+original=Filters
+translation=តម្រង
+
+[heading.bases/syntax/Formulas]
+original=Formulas
+translation=រូបមន្ត
+
+[heading.bases/syntax/Properties]
+original=Properties
+translation=លក្ខណៈសម្បត្តិ
+
+[heading.bases/syntax/Summaries]
+original=Summaries
+translation=សេចក្តីសង្ខេប
+
+[heading.bases/syntax/Default Summary Formulas]
+original=Default Summary Formulas
+translation=រូបមន្តសង្ខេបលំនាំដើម
+
+[heading.bases/syntax/Views]
+original=Views
+translation=ទិដ្ឋភាព
+
+[heading.bases/syntax/Note properties]
+original=Note properties
+translation=លក្ខណៈសម្បត្តិកំណត់ចំណាំ
+
+[heading.bases/syntax/File properties]
+original=File properties
+translation=លក្ខណៈសម្បត្តិឯកសារ
+
+[heading.bases/syntax/Access properties with `this`]
+original=Access properties with `this`
+translation=ចូលប្រើលក្ខណៈសម្បត្តិដោយប្រើ `this`
+
+[heading.bases/syntax/Operators]
+original=Operators
+translation=សញ្ញាប្រមាណវិធី
+
+[heading.bases/syntax/Arithmetic operators]
+original=Arithmetic operators
+translation=សញ្ញាប្រមាណវិធីនព្វន្ត
+
+[heading.bases/syntax/Date arithmetic]
+original=Date arithmetic
+translation=ការគណនាលើកាលបរិច្ឆេទ
+
+[heading.bases/syntax/Comparison operators]
+original=Comparison operators
+translation=សញ្ញាប្រមាណវិធីប្រៀបធៀប
+
+[heading.bases/syntax/Boolean operators]
+original=Boolean operators
+translation=សញ្ញាប្រមាណវិធីប៊ូលីន
+
+[heading.bases/syntax/Functions]
+original=Functions
+translation=អនុគមន៍
+
+[heading.bases/syntax/Types]
+original=Types
+translation=ប្រភេទទិន្នន័យ
+
+[heading.bases/syntax/Strings, numbers, and booleans]
+original=Strings, numbers, and booleans
+translation=ខ្សែអក្សរ លេខ និងតម្លៃប៊ូលីន
+
+[heading.bases/syntax/Dates and durations]
+original=Dates and durations
+translation=កាលបរិច្ឆេទ និងរយៈពេល
+
+[heading.bases/syntax/Objects and lists]
+original=Objects and lists
+translation=អង្គ និងបញ្ជី
+
+[heading.bases/syntax/Files and links]
+original=Files and links
+translation=ឯកសារ & តំណ
+
+[heading.bases/syntax/URLs]
+original=URLs
+translation=URL
+
+[heading.sync/region/Available regions]
+original=Available regions
+translation=តំបន់ដែលអាចជ្រើសរើសបាន
+
+[heading.sync/region/Record your settings]
+original=Record your settings
+translation=កត់ត្រាការកំណត់របស់អ្នក
+
+[heading.sync/region/Change Sync region]
+original=Change Sync region
+translation=ផ្លាស់ប្តូរតំបន់ Sync
+
+[heading.sync/region/Reconnect your other devices]
+original=Reconnect your other devices
+translation=ភ្ជាប់ឧបករណ៍ផ្សេងទៀតរបស់អ្នកឡើងវិញ
+[heading.bases/functions/Global]
+original=Global
+translation=សកល
+
+[heading.bases/functions/Any type]
+original=Any type
+translation=ប្រភេទណាមួយ
+
+[heading.bases/functions/Date type]
+original=Date type
+translation=ប្រភេទកាលបរិច្ឆេទ
+
+[heading.bases/functions/Fields]
+original=Fields
+translation=វាល
+
+[heading.bases/functions/String type]
+original=String type
+translation=ប្រភេទខ្សែអក្សរ
+
+[heading.bases/functions/Number type]
+original=Number type
+translation=ប្រភេទលេខ
+
+[heading.bases/functions/List type]
+original=List type
+translation=ប្រភេទបញ្ជី
+
+[heading.bases/functions/Link type]
+original=Link type
+translation=ប្រភេទតំណភ្ជាប់
+
+[heading.bases/functions/URL type]
+original=URL type
+translation=ប្រភេទ URL
+
+[heading.bases/functions/File type]
+original=File type
+translation=ប្រភេទឯកសារ
+
+[heading.bases/functions/Object type]
+original=Object type
+translation=ប្រភេទវត្ថុ
+
+[heading.bases/functions/Regular expression type]
+original=Regular expression type
+translation=ប្រភេទកន្សោមធម្មតា
+
+[heading.sync/messages/Sync status icon]
+original=Sync status icon
+translation=រូបតំណាងស្ថានភាពសមកាលកម្ម
+
+[heading.sync/messages/Sync activity log]
+original=Sync activity log
+translation=កំណត់ហេតុសកម្មភាពសមកាលកម្ម
+
+[heading.sync/messages/General messages]
+original=General messages
+translation=សារទូទៅ
+
+[heading.sync/messages/Error messages]
+original=Error messages
+translation=សារកំហុស
+
+[heading.sync/messages/Skipped messages]
+original=Skipped messages
+translation=សារអំពីឯកសារដែលបានរំលង
+
+[heading.sync/messages/Account messages]
+original=Account messages
+translation=សារអំពីគណនី
+
+[heading.sync/messages/Network messages]
+original=Network messages
+translation=សារអំពីបណ្តាញ
+
+[heading.callouts/Change the title]
+original=Change the title
+translation=ផ្លាស់ប្តូរចំណងជើង
+
+[heading.callouts/Foldable callouts]
+original=Foldable callouts
+translation=ប្រអប់រំលេចដែលអាចបង្រួមបាន
+
+[heading.callouts/Nested callouts]
+original=Nested callouts
+translation=ប្រអប់រំលេចត្រួតគ្នា
+
+[heading.callouts/Customize callouts]
+original=Customize callouts
+translation=ប្ដូរប្រអប់រំលេចតាមតម្រូវការ
+
+[heading.callouts/Supported types]
+original=Supported types
+translation=ប្រភេទដែលគាំទ្រ
+[heading.sync/vault-types/File-based sync services]
+original=File-based sync services
+translation=សេវាសមកាលកម្មតាមឯកសារ
+
+[heading.sync/vault-types/Sync behavior]
+original=Sync behavior
+translation=របៀបដំណើរការនៃការសមកាលកម្ម
+
+[heading.sync/vault-types/Offline behavior]
+original=Offline behavior
+translation=របៀបដំណើរការពេលគ្មានអ៊ីនធឺណិត
+
+[heading.sync/vault-types/Next steps]
+original=Next steps
+translation=ជំហានបន្ទាប់
+
+[heading.web-clipper/filters/Dates]
+original=Dates
+translation=កាលបរិច្ឆេទ
+
+[heading.web-clipper/filters/Text conversion and capitalization]
+original=Text conversion and capitalization
+translation=ការបម្លែងអត្ថបទ និងការកំណត់អក្សរធំតូច
+
+[heading.web-clipper/filters/Text formatting]
+original=Text formatting
+translation=ការកំណត់ទម្រង់អត្ថបទ
+
+[heading.web-clipper/filters/`h1` to `h6`]
+original=`h1` to `h6`
+translation=`h1` ដល់ `h6`
+
+[heading.web-clipper/filters/Numbers]
+original=Numbers
+translation=លេខ
+
+[heading.web-clipper/filters/HTML processing]
+original=HTML processing
+translation=ការដំណើរការ HTML
+
+[heading.web-clipper/filters/Arrays and objects]
+original=Arrays and objects
+translation=អារេ និងវត្ថុ
+
+[heading.sync-notes/Syncing methods]
+original=Syncing methods
+translation=វិធីសមកាលកម្ម
+
+[heading.sync-notes/iPhone and iPad syncing]
+original=iPhone and iPad syncing
+translation=ការសមកាលកម្មនៅលើ iPhone និង iPad
+
+[heading.sync-notes/Frequently asked questions]
+original=Frequently asked questions
+translation=សំណួរដែលគេសួរញឹកញាប់
+
+[heading.import/airtable/Create an Airtable personal access token]
+original=Create an Airtable personal access token
+translation=បង្កើតថូខិនចូលប្រើផ្ទាល់ខ្លួនសម្រាប់ Airtable
+
+[heading.import/airtable/Import your Airtable data]
+original=Import your Airtable data
+translation=នាំចូលទិន្នន័យ Airtable របស់អ្នក
+
+[heading.import/airtable/Import options]
+original=Import options
+translation=ជម្រើសនាំចូល
+
+[heading.import/airtable/Configure how Airtable fields are imported]
+original=Configure how Airtable fields are imported
+translation=កំណត់របៀបនាំចូលវាល Airtable
+
+[heading.import/airtable/What gets imported]
+original=What gets imported
+translation=ទិន្នន័យដែលត្រូវបាននាំចូល
+
+[heading.import/airtable/Limitations]
+original=Limitations
+translation=ដែនកំណត់
+
+[heading.import/airtable/Troubleshooting]
+original=Troubleshooting
+translation=ដោះស្រាយបញ្ហា

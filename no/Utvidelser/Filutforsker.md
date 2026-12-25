@@ -112,7 +112,7 @@ Høyreklikk på en fil eller mappe i filutforskeren.
 - **Dupliser** lager en kopi av filen.
 - **Flytt fil til...** flytter filen til en annen mappe. Se [[#Flytt en fil eller mappe]].
 - **Bokmerke...** legger filen til i bokmerkene dine. Den krever Bokmerker-tillegget. Se [[Bokmerker#Legg til et bokmerke]].
-- **Slå sammen hele filen med...** kombinerer notatet med et annet. Den krever Notatkomponist-tillegget. Se [[Notatkomponist#Slå sammen notater]].
+- **Slå sammen filen med...** kombinerer notatet med et annet. Den krever Notatkomponist-tillegget. Se [[Notatkomponist#Slå sammen notater]].
 - **Publiser gjeldende fil** publiserer notatet til nettstedet ditt. Den krever Obsidian Publish. Se [[Introduksjon til Obsidian Publish|Publish]].
 - **Kopier sti** kopierer filens plassering som en Obsidian-URL, fra hvelvmappen eller fra systemroten.
 - **Åpne versjonshistorikk** viser tidligere versjoner av filen. Den krever et aktivt Obsidian Sync-abonnement. Se [[Versjonshistorikk]].

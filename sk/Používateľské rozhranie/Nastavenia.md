@@ -67,6 +67,15 @@ Zobrazte stav vašej licencie Catalyst. Ak máte aktívnu [[Licencia Catalyst|li
 
 Ak podporujete [Obsidian pre prácu](<https://obsidian.md/blog/free-for-work/>), vyberte **Aktivovať** na zadanie kľúča komerčnej licencie alebo vyberte **[Kúpiť](https://obsidian.md/account/commercial)** na zakúpenie licencie. Vyberte **[[Komerčná licencia|Viac informácií]]** pre informácie o komerčných licenciách.
 
+### Formáty
+
+Vyberte, ako sa v aplikácii zobrazujú dátumy a časy, napríklad v dátumových [[Vlastnosti|vlastnostiach]].
+
+- **Formát dátumu** — Určuje, ako sa zobrazujú dátumy. Predvolene sa dátumy zobrazujú podľa oblasti nastavenej v systéme.
+- **Prvý deň v týždni** — Určuje, ktorým dňom sa v kalendároch začína týždeň. Platí len na počítači, pretože mobil používa systémový výber dátumu.
+- **24-hodinový formát času** — Zobrazuje čas ako `14:00` namiesto `2:00 PM`.
+- **Číslice** — Určuje, ktoré číslice sa používajú v názvoch denných poznámok, šablónach a ďalších formátovaných dátumoch. Toto nastavenie sa zobrazí, ak váš jazyk používa vlastné číslice, napríklad v arabčine alebo bengálčine.
+
 ### Rozšírené
 
 #### Upozorniť ak spustenie trvá príliš dlho
@@ -83,11 +92,11 @@ Pri otvorení odkazu v novej karte sa na ňu hneď prepne.
 
 ### Predvolené zobrazenie pre nové karty
 
-Predvolené zobrazenie, v ktorom sa otvorí nová karta so súborom Markdown. Vyberte medzi [[Zobrazenia a režim úprav#Režim čítania|režimom čítania]] alebo [[Zobrazenia a režim úprav#Editor|editorom]].
+Predvolené zobrazenie, v ktorom sa otvorí nová karta so súborom Markdown. Možnosti zahŕňajú:
 
-### Predvolený režim úprav
-
-Predvolený režim úprav, ktorý sa použije na novú kartu. Vyberte medzi [[Zobrazenia a režim úprav#Živý náhľad|živým náhľadom]] alebo [[Zobrazenia a režim úprav#Režim zdroja|režimom zdroja]].
+- **Čítanie** — Zobrazí poznámku bez syntaxe Markdown. Pozrite si [[Zobrazenia a režim úprav#Režim čítania|režim čítania]].
+- **Úpravy** — Formátuje Markdown počas písania. Pozrite si [[Zobrazenia a režim úprav#Živý náhľad|živý náhľad]].
+- **Zdroj** — Zobrazí celú syntax Markdown. Pozrite si [[Zobrazenia a režim úprav#Režim zdroja|režim zdrojového kódu]].
 
 ### Stav editora
 
@@ -188,6 +197,10 @@ Kde sa umiestnia novo vytvorené poznámky. Možnosti zahŕňajú:
 - **V priečinku uvedenom nižšie** — Poznámky sa vytvárajú v konkrétnom priečinku, ktorý si vyberiete.
 
 Toto nastavenie sa neuplatňuje, keď [[Interné odkazy|interný odkaz]] obsahuje cestu k priečinku. Napríklad vytvorenie `[[Projekty/Tri zákony pohybu]]` vytvorí poznámku v priečinku `Projekty` relatívne ku koreňu trezoru.
+
+### Predvolená šablóna pre nové poznámky
+
+Vyberte poznámku, ktorej obsah sa pridá do každej prázdnej poznámky, ktorú vytvoríte napríklad príkazom **Nová poznámka**, v prieskumníkovi súborov, na plátne alebo z odkazu na poznámku, ktorá ešte neexistuje. [[Každodenné poznámky|Denné poznámky]] a [[Unikátny tvorca poznámok|unikátne poznámky]] používajú vlastné šablóny.
 
 ### Predvolené umiestnenie pre nové prílohy
 
@@ -292,7 +305,7 @@ Nastavenie písma pre miesta ako bloky kódu a úvodné metadáta. Vyberte **Spr
 
 #### Veľkosť písma
 
-Veľkosť písma v pixeloch, pre editor a náhľad. Upravte pomocou posúvača.
+Veľkosť písma v pixeloch, pre editor a náhľad. Veľkosť zmeníte výberom **−** alebo **+**.
 
 Veľkosť písma sa ukladá samostatne na každom zariadení a nesynchronizuje sa cez [[Úvod do Obsidian Sync|Obsidian Sync]]. Na mobilných zariadeniach sa text a prvky rozhrania tiež škálujú podľa preferovanej veľkosti textu systému, vrátane veľkostí pre prístupnosť.
 
@@ -316,10 +329,36 @@ Zobrazovať vertikálny panel nástrojov na kraji okna. Viac informácií o [[Pa
 
 #### Konfigurácia panelu nástrojov
 
-Nastavenie príkazov, zobrazených v paneli nástrojov. Vyberte **Spravovať** na prispôsobenie.
+Nastavenie príkazov, zobrazených v paneli nástrojov. Vyberte **Spravovať** na prispôsobenie. Na počítači sa toto nastavenie zobrazí, keď je zapnutá možnosť **Zobraziť pás s nástrojmi**. Na mobilných zariadeniach sa zobrazí na tabletoch a na telefónoch s vypnutou možnosťou **Natívne rozhranie**.
 
 > [!info]+ Konfigurácia panelu nástrojov na mobile
 > Na mobile funguje prispôsobenie panelu nástrojov inak. Pozrite si [[Panel nástrojov#Mobil|Prispôsobenie panelu nástrojov na mobile]] pre podrobnosti.
+
+### Mobil
+
+#### Natívne rozhranie
+
+Používa tlačidlá, ponuky a dialógové okná operačného systému. Predvolene je zapnuté na telefónoch so systémom iOS 26 alebo novším či Android 12 alebo novším. Viac informácií o [[Mobilná aplikácia#Natívne rozhranie|natívnom rozhraní]].
+
+#### Plávajúca navigácia
+
+Navigačné tlačidlá plávajú nad obsahom namiesto toho, aby boli ukotvené. V natívnom rozhraní plávajú vždy, preto je toto nastavenie skryté.
+
+#### Navigácia
+
+Vyberte tlačidlá, ktoré sa zobrazia v dolnej časti obrazovky. Dostupné na telefónoch so zapnutým nastavením **Natívne rozhranie**, okrem iPhone Duo. Zistite, ako [[Navigácia#Navigačný panel|prispôsobiť navigačný panel]].
+
+#### Panel nástrojov editora
+
+Vyberte tlačidlá, ktoré sa zobrazia nad klávesnicou. Zistite, ako [[Klávesnica#Prispôsobenie panela nástrojov editora|prispôsobiť panel nástrojov editora]].
+
+#### Príkazy editora
+
+Vyberte príkazy, ktoré sa zobrazia ako prvé v ponuke **Príkazy** na paneli nástrojov editora. Zistite, ako [[Klávesnica#Prispôsobenie zoznamu príkazov|prispôsobiť zoznam príkazov]].
+
+#### Príkaz pri potiahnutí nadol
+
+Vyberte príkaz, ktorý sa spustí pri potiahnutí nadol z hornej časti obrazovky. Viac informácií o [[Mobilná aplikácia#Príkaz potiahnutím nadol|príkaze pri potiahnutí nadol]].
 
 ### Rozšírené
 

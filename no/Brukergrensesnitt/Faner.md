@@ -9,7 +9,7 @@ Faner i Obsidian fungerer omtrent som faner i andre apper, for eksempel nettlese
 Du kan åpne så mange faner du vil i Obsidian. Du kan også ordne faner for å lage egendefinerte oppsett som bevares til neste gang du åpner appen.
 
 > [!note] Mobilfaner
-> På mobil kan du administrere åpne faner fra fanetelleren i [[Mobilapp#Navigasjonslinje|navigasjonslinjen]].
+> På telefoner kan du åpne fanevelgeren med faneknappen i [[Navigasjon#Navigasjonslinje|navigasjonslinjen]], eller [[Navigasjon#Bytte faner|sveipe på navigasjonslinjen]] for å bytte fane. På nettbrett vises fanene øverst på skjermen, som på skrivebordet.
 
 ## Åpne en ny fane
 

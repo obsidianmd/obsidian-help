@@ -23,9 +23,9 @@ V desktopové aplikaci Obsidian pracovní prostor zahrnuje:
 
 V mobilní aplikaci Obsidian pracovní prostor zahrnuje:
 
-- [[Karty]] spravované pomocí počítadla karet v [[Mobilní aplikace#Navigační lišta|navigační liště]]
+- [[Karty]] spravované z navigační lišty na telefonech nebo z horní části obrazovky na tabletech
 - [[Nabídka dalších možností#Mobilní|Nabídka dalších možností]] pro aktivní poznámku
 - [[Postranní panel|Postranní panely]] (otevírané gesty přejetí doleva a doprava)
-- [[Mobilní aplikace#Navigační lišta|Navigační lišta]] ve spodní části obrazovky
-- [[Postranní panel nástrojů|Ribbon Nastavení]] v navigační liště (obsahuje přizpůsobitelné akce)
-- [[Mobilní aplikace|Nástrojový panel editoru]] nad klávesnicí při úpravách
+- [[Navigace#Navigační lišta|Navigační lišta]] ve spodní části obrazovky na telefonech
+- [[Postranní panel nástrojů]] na levé straně na tabletech
+- [[Klávesnice#Panel nástrojů editoru|Panel nástrojů editoru]] nad klávesnicí při úpravách

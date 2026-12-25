@@ -53,8 +53,8 @@ Suodattaaksesi tuloksia pienempi kuin (`<`) ja suurempi kuin (`>`) -operaattorei
 - `meeting [duration:<5]` palauttaa tiedostot, joissa meeting esiintyy ja duration on pienempi kuin 5.
 - `meeting [duration:>5]` palauttaa tiedostot, joissa meeting esiintyy ja duration on suurempi kuin 5.
 
-> [!tip]- Selitä hakutermi
-> Jos sinun täytyy selvittää monimutkaista hakutermiä, voit napsauttaa **Selitä hakutermi** Haussa saadaksesi selityksen hakutermistäsi.
+> [!tip]- Selitä hakusyntaksi
+> Jos haluat selvittää monimutkaisen haun toimintaa, valitse hakukentän vierestä **Lisää vaihtoehtoja** ![[lucide-more-horizontal.svg#icon]] ja sitten **Selitä hakusyntaksi**. Mobiilissa valikko on sivupalkin näkymänvaihtimen vieressä.
 
 ## Hakuoperaattorit
 
@@ -102,7 +102,7 @@ Sekä määre että arvo sallivat alikyselyt, kuten sulkeet ryhmittelyyn, `OR`-o
 
 ## Kirjainkoon huomioinnin muuttaminen
 
-Oletuksena hakutermit eivät huomioi kirjainkokoa. Jos haluat hakea hakutermisi tarkkaa kirjainkokoa, valitse **Kirjainkoolla on väliä** ![[obsidian-icon-upper-lowercase.svg#icon]] hakupalkin sisällä.
+Oletuksena hakutermit eivät huomioi kirjainkokoa. Jos haluat hakea hakutermisi tarkkaa kirjainkokoa, valitse **Kirjainkoolla on väliä** ![[obsidian-icon-upper-lowercase.svg#icon]] hakukentässä. Löydät asetuksen myös **Lisää vaihtoehtoja** -valikosta ![[lucide-more-horizontal.svg#icon]].
 
 Tätä asetusta voi vaihtaa. Jos **Kirjainkoolla on väliä** -kuvake on korostettuna, teet parhaillaan kirjainkoon huomioivan haun.
 
@@ -110,10 +110,11 @@ Tätä asetusta voi vaihtaa. Jos **Kirjainkoolla on väliä** -kuvake on koroste
 
 1. Syötä [[#Hakutermit|hakutermi]].
 2. Valitse hakukentän alla oikealla oleva pudotusvalikko.
-3. Valitse haluamasi järjestys. Oletus on "Tiedostonimi (A–Ö)".
+3. Valitse haluamasi järjestys. Oletus on "Osuvuus".
 
 Käytettävissä ovat seuraavat vaihtoehdot:
 
+- Osuvuus
 - Tiedostonimi (A–Ö)
 - Tiedostonimi (Ö–A)
 - Muokkausaika (uusi-vanha)
@@ -144,13 +145,15 @@ Lisätietoja säännöllisten lausekkeiden kirjoittamisesta löydät FreeCodeCam
 
 ## Hakuasetusten määrittäminen
 
-Määrittääksesi Haun asetuksia, valitse **Hakuasetukset** ![[lucide-sliders-horizontal.svg#icon]] hakupalkin oikealta puolelta nähdäksesi vaihtoehdot.
+Voit määrittää Haun asetuksia valitsemalla hakukentän vierestä **Lisää vaihtoehtoja** ![[lucide-more-horizontal.svg#icon]]. Mobiilissa valikko on sivupalkin näkymänvaihtimen vieressä.
 
-| Asetus                     | Kuvaus                                                                       |
-|----------------------------|------------------------------------------------------------------------------|
-| **Selitä hakutermi**       | Erittelee hakutermit ja selittää ne selkokielellä.                           |
-| **Kutista tulokset**       | Vaihtaa, näytetäänkö haun konteksti.                                         |
-| **Näytä enemmän kontekstia** | Laajentaa hakutulosta näyttämään enemmän tekstiä osuman ympäriltä.          |
+| Asetus | Kuvaus |
+| ------ | ------ |
+| **Kirjainkoolla on väliä** | Löytää vain tekstin, jonka kirjainkoko vastaa hakutermiä. |
+| **Kutista tulokset** | Piilottaa osumat kunkin tiedostonimen alta. |
+| **Näytä enemmän kontekstia** | Näyttää enemmän tekstiä kunkin osuman ympäriltä. |
+| **Selitä hakusyntaksi** | Selittää hakutermisi tekstinä ilman muotoilua. |
+| **Järjestä** | Muuttaa [[#Tulosten järjestyksen muuttaminen\|tulosten järjestystä]]. |
 
 ## Hakutulosten upottaminen muistiinpanoon
 
