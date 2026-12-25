@@ -25,13 +25,13 @@ The token is a long string of numbers and letters typically starting with `ntn_.
 1. Sign into your [Notion Connections](https://app.notion.com/developers/connections) dashboard.
 2. Choose **New connection**.
 	1. Give your connection a name, e.g. "Personal". Any name can be used.
-	2. Choose **Access token** as the authentication method.
+	2. Choose **API token** as the authentication method.
 	3. Choose the workspace you want to export as **Installable in**.
 
 ![[notion-integration.png#interface]]
 
 3. Click **Create connection**.
-4. In the **Configuration** tab your API token is accessible in the **Access token** field. 
+4. In the **Configuration** tab your API token is accessible in the **API token** field.
 5. Select **Show** then **Copy**.
 6. Save the token to a safe place like your password manager.
 
@@ -55,7 +55,7 @@ You will need the official Obsidian [[Importer]] plugin, which you can [install 
 3. Enable the Importer plugin.
 4. Open Importer in Settings or using the [[Command palette]].
 5. Under **File format** select **Notion (API)**
-6. Under **API token**, click **Link...** to add a new secret. For the **ID**, give it a name like `notion`, and for the **Secret** paste your **Access token** from Notion.
+6. Under **API token**, click **Link...** to add a new secret. For the **ID**, give it a name like `notion`, and for the **Secret** paste your **API token** from Notion.
 7. Click **Load** to choose the databases and pages you want to import.
 8. Review and edit the import options.
 9. Select **Import** to review the generated template and preview examples from your pages.
