@@ -15,7 +15,7 @@ Aşağıdaki hizmetler için satın alma tarihinden itibaren 7 gün içinde, sor
 > - [[Obsidian Kredisi]] iade edilemez çünkü kredi başka bir hesaba aktarılabilir.
 
 > [!tip] Bir insanla konuşun
-> Bir işlemle ilgili herhangi bir sorun yaşıyorsanız veya istisnai koşullar nedeniyle satın alma tarihinden 7 gün sonra iade almanız gerekiyorsa, [[Yardım ve destek#Obsidian destek ile iletişime geçin|Obsidian destek ile iletişime geçin]].
+> Bir işlemle ilgili herhangi bir sorun yaşıyorsanız veya istisnai koşullar nedeniyle satın alma tarihinden 7 gün sonra iade almanız gerekiyorsa, [[Yardım ve destek#Obsidian desteğiyle iletişime geçin|Obsidian destek ile iletişime geçin]].
 
 ## İade talep etme
 
@@ -33,7 +33,7 @@ Obsidian Sync veya Obsidian Publish aboneliğinin iadesi, uzak kasaların veya P
 Hayır, bu tür durumlarda verileriniz 30 gün boyunca saklanır. Bu süre içinde yeniden abone olmazsanız uzak kasanız veya Publish site verileriniz silinecektir. Yerel verileriniz etkilenmeyecektir.
 
 **İndirim almaya hak kazandım ama son 7 gün içinde aboneliğimi ödedim, ne yapmalıyım?**
-Lütfen seçeneklerinizi değerlendirebilmemiz için [[Yardım ve destek#Obsidian destek ile iletişime geçin|Obsidian destek]] ile iletişime geçin.
+Lütfen seçeneklerinizi değerlendirebilmemiz için [[Yardım ve destek#Obsidian desteğiyle iletişime geçin|Obsidian destek]] ile iletişime geçin.
 ^discount-then-refund
 
 **Aboneliğimi birkaç hafta önce satın aldım ve şimdi indirime hak kazandım. Kısmi iade alabilir miyim?**

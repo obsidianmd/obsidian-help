@@ -20,7 +20,7 @@ Definuje šírku karty.
 
 ### Vlastnosť obrázka
 
-Karty podporujú voliteľný obrázok obálky, čo je [[Vlastnosti|vlastnosť]], ktorá sa zobrazuje ako obrázok v hornej časti karty. Vlastnosť môže byť ľubovoľná z nasledujúcich:
+Karty podporujú voliteľný obrázok obálky, čo je [[Úprava a formátovanie/Vlastnosti|vlastnosť]], ktorá sa zobrazuje ako obrázok v hornej časti karty. Vlastnosť môže byť ľubovoľná z nasledujúcich:
 
 - Odkaz na lokálnu [[Prílohy|prílohu]] `"[[odkaz/na/prílohu.jpg]]"`
 - Externý odkaz (URL)

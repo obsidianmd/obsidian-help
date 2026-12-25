@@ -26,12 +26,12 @@ På desktop kan du også højreklikke på notens fane. Den menu har de samme ele
 
 - **Omdøb...** ændrer notens navn. Se [[Administrer noter#Omdøb en note|Omdøb en note]].
 - **Flyt fil til...** flytter noten til en anden mappe. Se [[Filstifinder]].
-- **Bogmærk...** tilføjer noten til dine bogmærker. Det kræver Bogmærker-pluginet. Se [[Bogmærker#Tilføj et bogmærke|Tilføj et bogmærke]].
+- **Bogmærk...** tilføjer noten til dine bogmærker. Det kræver Bogmærker-pluginet. Se [[Bogmærker#Sådan tilføjer du et bogmærke|Tilføj et bogmærke]].
 - **Flet filen med...** kombinerer noten med en anden. Det kræver Notekomponist-pluginet. Se [[Notekomponist#Flet noter|Flet noter]].
 - **Udgiv nuværende fil** udgiver noten til dit websted. Det kræver Obsidian Publish.
 - **Kopiér Publish-URL** kopierer adressen på den udgivne note. Det kræver Obsidian Publish.
-- **Tilføj filegenskab** tilføjer en egenskab til noten. Se [[Egenskaber]].
-- **Eksportér til PDF...** gemmer noten som en PDF. Se [[PDF'er#Eksportér en note til PDF|Eksportér en note til PDF]].
+- **Tilføj filegenskab** tilføjer en egenskab til noten. Se [[Redigering og formatering/Egenskaber|Egenskaber]].
+- **Eksportér til PDF...** gemmer noten som en PDF. Se [[PDF-filer#Eksportér en note til PDF|Eksportér en note til PDF]].
 - **Slet fil** sletter noten. Se [[Administrer noter#Slet en note|Slet en note]].
 
 ### Find

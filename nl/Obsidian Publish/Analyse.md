@@ -12,8 +12,8 @@ Om analyses te gebruiken op je [[Inleiding tot Obsidian Publish|Obsidian Publish
 
 Om Google Analytics in te schakelen voor je Obsidian Publish-site:
 
-1. Klik in de werkbalk, aan de linkerkant van het toepassingsvenster, op **Wijzigingen publiceren** ![[lucide-send.svg#icon]].
-2. Klik in het dialoogvenster **Wijzigingen publiceren** op **Verander site-opties** ![[lucide-cog.svg#icon]].
+1. Open het [[Opdrachtenpaneel]] en voer **Publiceren: Publiceer veranderingen** uit.
+2. Klik in het dialoogvenster **Publiceer veranderingen** op **Verander site-opties** ![[lucide-cog.svg#icon]].
 3. Voer in **Google Analytics traceringscode** je traceringscode in.
 
 Om Google Tag Manager te gebruiken in plaats van Google Analytics, gebruik je aangepast JavaScript om je eigen scripts toe te voegen.

@@ -30,7 +30,7 @@ Az Obsidian CLI egyszeri parancsokat és egy terminál felhasználói felületet
 > [!info] Az Obsidian alkalmazásnak futnia kell
 > Az Obsidian CLI-hez az Obsidian alkalmazásnak futnia kell. Ha az Obsidian nem fut, az első parancs, amelyet futtatsz, elindítja az Obsidiant.
 >
-> Szeretnél szinkronizálni az asztali alkalmazás nélkül? Lásd: [[Fej nélküli Sync|Obsidian Headless]].
+> Szeretnél szinkronizálni az asztali alkalmazás nélkül? Lásd: [[Obsidian Headless]].
 
 ### Parancs futtatása
 

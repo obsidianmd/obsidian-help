@@ -162,7 +162,7 @@ Voit kopioida Obsidian-osoitteen millä tahansa seuraavista tavoista:
 
 ## Pikakaappaus
 
-`capture`-toiminto avaa [[Pikakaappaus|pikakaappauksen]] mobiilissa. Vaatii iOS- tai iPadOS 26:n tai uudemman, tai Android 8.0:n tai uudemman.
+`capture`-toiminto avaa [[Pikatallenna|pikakaappauksen]] mobiilissa. Vaatii iOS- tai iPadOS 26:n tai uudemman, tai Android 8.0:n tai uudemman.
 
 ### Esimerkkejä
 

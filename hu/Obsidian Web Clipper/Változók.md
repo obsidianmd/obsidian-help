@@ -101,7 +101,7 @@ A szelektor változók közvetlenül is használhatók a [[Logika|sablon logiká
 
 ## Schema.org változók
 
-A schema változók lehetővé teszik adatok kinyerését az oldal [schema.org](https://schema.org/) JSON-LD adataiból. A schema.org adatok arra is használhatók, hogy automatikusan [[Obsidian Web Clipper/Sablonok#Schema.org illesztés|aktiváljanak egy sablont]].
+A schema változók lehetővé teszik adatok kinyerését az oldal [schema.org](https://schema.org/) JSON-LD adataiból. A schema.org adatok arra is használhatók, hogy automatikusan [[Obsidian Web Clipper/Sablonok#Schema.org egyeztetés|aktiváljanak egy sablont]].
 
 - `{{schema:@Típus:kulcs}}` a schema adott kulcsának értékét adja vissza.
 - `{{schema:@Típus:szülő.gyermek}}` egy beágyazott tulajdonság értékét adja vissza.

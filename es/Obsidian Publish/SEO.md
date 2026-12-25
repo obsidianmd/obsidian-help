@@ -27,7 +27,7 @@ Los metadatos de la página se pueden personalizar usando [[Propiedades#Propieda
 
 | Propiedad     | Descripción                                                                                                       |
 | ------------- | ----------------------------------------------------------------------------------------------------------------- |
-| `publish`     | Ver [[Publicar tu contenido#Seleccionar automáticamente notas para publicar\|Seleccionar automáticamente notas para publicar]]. |
+| `publish`     | Ver [[Publicar tu contenido#Seleccionar datos automáticamente para publicar\|Seleccionar automáticamente notas para publicar]]. |
 | `permalink`   | Ver [[Enlaces permanentes\|Enlaces permanentes]].                                                                 |
 | `description` | Ver [[Vistas previas de enlaces en redes sociales#Descripción\|Descripción]].                                     |
 | `image`       | Ver [[Vistas previas de enlaces en redes sociales#Imagen\|Imagen]].                                               |

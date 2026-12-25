@@ -106,7 +106,7 @@ Per installare manualmente, copia le cartelle in `plugins/obsidian/skills/` nell
 
 ## Requisiti
 
-La skill `obsidian-cli` richiede l'app desktop Obsidian in esecuzione con [[Obsidian CLI#Installa Obsidian CLI|Obsidian CLI attivato]] e un agente in grado di eseguire comandi sul tuo computer.
+La skill `obsidian-cli` richiede l'app desktop Obsidian in esecuzione con [[Obsidian CLI#Installare Obsidian CLI|Obsidian CLI attivato]] e un agente in grado di eseguire comandi sul tuo computer.
 
 Le skill Markdown, Base e Canvas descrivono solo formati di file, quindi funzionano in qualsiasi agente che può leggere e scrivere file nel tuo vault.
 

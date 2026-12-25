@@ -28,7 +28,7 @@ Para encontrar instruções sobre como instalar versões de acesso antecipado no
 
 1. Baixe e instale o [Discord](<https://discord.com>).
 2. Entre no [servidor do Obsidian no Discord](https://discord.gg/obsidianmd).
-3. [[Licença Catalyst#Obtenha seu selo do Discord|Obtenha seu selo do Discord]] para acessar os canais internos.
+3. [[Licença Catalyst#Obter seu distintivo do Discord|Obtenha seu selo do Discord]] para acessar os canais internos.
 4. No canal `#insider-welcome`, você encontrará instruções para acessar seu download com base no tipo do seu dispositivo.
 
 ## Relatar problemas e outras avaliações

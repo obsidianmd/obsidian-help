@@ -4,9 +4,9 @@ mobile: true
 ---
 A Canvas egy [[Alap bővítmények|alap bővítmény]] a vizuális jegyzeteléshez. Végtelen teret biztosít jegyzetek elrendezéséhez, valamint más jegyzetekhez, mellékletekhez és weboldalakhoz való kapcsolásukhoz.
 
-A vizuális jegyzetelés segít megérteni jegyzeteidet azáltal, hogy 2D térben rendezed el őket. Kösd össze a jegyzeteket vonalakkal, és csoportosítsd az összetartozó jegyzeteket, hogy jobban megértsd a köztük lévő kapcsolatokat.
+Ha 2D térben rendezed el a jegyzeteidet, könnyebben átlátod és megérted a köztük lévő kapcsolatokat. Kösd össze a jegyzeteket vonalakkal, és csoportosítsd az összetartozó jegyzeteket.
 
-Az Obsidianban létrehozott Canvas adatok `.canvas` fájlokként kerülnek mentésre a nyílt [JSON Canvas](https://jsoncanvas.org/) fájlformátum használatával.
+Az Obsidian a vásznakat `.canvas` fájlokként menti a nyílt [JSON Canvas](https://jsoncanvas.org/) formátumban.
 
 ## Új vászon létrehozása
 
@@ -22,16 +22,12 @@ A Canvas használatának megkezdéséhez először létre kell hoznod egy fájlt
 - A [[Fájlkezelő|fájlkezelőben]] kattints jobb gombbal arra a mappára, amelyben a vásznat létre szeretnéd hozni.
 - Válaszd az **Új vászon** lehetőséget.
 
-**Szalag:**
-
-- A függőleges szalagmenüben válaszd az **Új vászon létrehozása** ![[lucide-layout-dashboard.svg#icon]] lehetőséget, hogy az aktív fájllal azonos mappában hozz létre egy vásznat.
-
 > [!note] A .canvas kiterjesztés
 > Az Obsidian a vászon adatait `.canvas` fájlokként tárolja egy [JSON Canvas](https://jsoncanvas.org/) nevű nyílt fájlformátum használatával.
 
 ## Kártyák hozzáadása
 
-Fájlokat húzhatsz a vásznedre az Obsidianból vagy más alkalmazásokból. Például Markdown fájlokat, képeket, hangfájlokat, PDF-eket, vagy akár nem felismert fájltípusokat is.
+Fájlokat húzhatsz a vásznadra az Obsidianból vagy más alkalmazásokból. Például Markdown fájlokat, képeket, hangfájlokat, PDF-eket, vagy akár nem felismert fájltípusokat is.
 
 ### Szöveges kártyák hozzáadása
 
@@ -45,10 +41,10 @@ Szöveges kártyákat a vászonra dupla kattintással is hozzáadhatsz.
 
 Szöveges kártya átalakítása fájllá:
 
-1. Kattints jobb gombbal a szöveges kártyára, majd válaszd az **Átalakítás fájlra...** lehetőséget.
+1. Kattints jobb gombbal a szöveges kártyára, majd válaszd az **Átalakítás fájllá...** lehetőséget.
 2. Add meg a jegyzet nevét, majd válaszd a **Mentés** lehetőséget.
 
-> [!note] Megjegyzés
+> [!note] Szöveges kártyák és visszahivatkozások
 > A csak szöveget tartalmazó kártyák nem jelennek meg a [[Visszahivatkozások|visszahivatkozásokban]]. Ahhoz, hogy megjelenjenek, fájllá kell konvertálnod őket.
 
 ### Kártyák hozzáadása jegyzetekből
@@ -63,9 +59,9 @@ Jegyzeteket a vászon helyi menüjéből is hozzáadhatsz:
 1. Kattints jobb gombbal a vászonra, majd válaszd a **Jegyzet hozzáadása széfből** lehetőséget.
 2. Válaszd ki a hozzáadni kívánt jegyzetet.
 
-A fájlt a [[Fájlkezelő|fájlkezelőből]] a vászonra húzva is hozzáadhatod.
+A jegyzeteket a [[Fájlkezelő|fájlkezelőből]] a vászonra húzva is hozzáadhatod.
 
-Ha csak egy jegyzet egy részét szeretnéd megjeleníteni egy kártyában, kattints jobb gombbal a kártyára, majd válaszd a **Szűkítés címre...** vagy a **Szűkítés blokkra...** lehetőséget. Ezután válaszd ki a kívánt fejlécet vagy blokkot.
+Ha csak egy jegyzet egy részét szeretnéd megjeleníteni egy kártyában, kattints jobb gombbal a kártyára, majd válaszd a **Szűkítés címsorra...** vagy a **Szűkítés blokkra...** lehetőséget. Ezután válaszd ki a kívánt címsort vagy blokkot.
 
 ### Kártyák hozzáadása médiából
 
@@ -79,7 +75,7 @@ Médiát a vászon helyi menüjéből is hozzáadhatsz:
 1. Kattints jobb gombbal a vászonra, majd válaszd a **Média hozzáadása széfből** lehetőséget.
 2. Válaszd ki a hozzáadni kívánt médiafájlt.
 
-A fájlt a [[Fájlkezelő|fájlkezelőből]] a vászonra húzva is hozzáadhatod.
+A médiafájlokat a [[Fájlkezelő|fájlkezelőből]] a vászonra húzva is hozzáadhatod.
 
 ### Kártyák hozzáadása weboldalakból
 
@@ -111,7 +107,7 @@ Az alapértelmezett nézethez való visszatéréshez válaszd ismét a **Nézet 
 
 ### Kártyák hozzáadása mappákból
 
-Húzz egy mappát a fájlkezelőből a vászonra, hogy a mappa összes fájlját hozzáadd.
+Húzz egy mappát a [[Fájlkezelő|fájlkezelőből]] a vászonra, hogy a mappa összes fájlját hozzáadd.
 
 ### Kártya szerkesztése
 
@@ -169,7 +165,7 @@ Az oldalarány megtartásához átméretezés közben tartsd lenyomva a `Shift` 
 
 Több kártya sorakoztatásához jelölj ki kettő vagy több kártyát. A kijelölés vezérlőiben válaszd az **Igazítás** lehetőséget, majd válassz egy opciót.
 
-- A **Balra igazítás**, **Középre igazítás** és **Jobbra igazítás** a kártyákat függőleges vonalra igazítja.
+- Az **Igazítás balra**, **Igazítás középre** és **Igazítás jobbra** a kártyákat függőleges vonalra igazítja.
 - A **Fentre igazítás**, **Középre igazítás** és **Lentre igazítás** a kártyákat vízszintes vonalra igazítja.
 - Az **Elrendezés sorban**, **Elrendezés oszlopban** és **Elrendezés rácsban** a kártyákat az adott elrendezésbe mozgatja.
 - A **Vízszintes távolság elosztása** és **Függőleges távolság elosztása** egyenletesen helyezi el a kártyákat.
@@ -177,7 +173,7 @@ Több kártya sorakoztatásához jelölj ki kettő vagy több kártyát. A kijel
 
 ## Kártyák összekapcsolása
 
-Rajzolj vonalakat kártyák között, hogy kapcsolatokat hozz létre közöttük. Használj színeket és címkéket annak leírásához, hogyan kapcsolódnak egymáshoz.
+Rajzolj vonalakat a kártyák közé, hogy megmutasd a köztük lévő kapcsolatokat. Használj színeket és feliratokat annak leírásához, hogyan kapcsolódnak egymáshoz.
 
 ### Két kártya összekapcsolása
 
@@ -186,8 +182,8 @@ Két kártya irányított vonallal történő összekapcsolása:
 1. Vidd az egérmutatót a kártya egyik széle fölé, amíg egy kitöltött kör meg nem jelenik.
 2. Húzd a kört egy másik kártya szélére az összekapcsoláshoz.
 
-> [!tip] Tipp
-> Ha a vonalat húzod anélkül, hogy egy másik kártyához csatlakoztatnád, utána hozzáadhatod azt a kártyát, amelyhez csatlakoztatni szeretnéd.
+> [!tip]- Kártya létrehozása új kapcsolatból
+> Ha úgy húzod el a vonalat, hogy nem csatlakoztatod egy másik kártyához, új kártyát hozhatsz létre a vonal másik végén.
 
 ### Két kártya szétkapcsolása
 
@@ -209,20 +205,20 @@ Kapcsolódási vonal egyik végének áthelyezése:
 
 Ha két összekapcsolt kártya messze van egymástól, a kapcsolat másik végén lévő kártyához ugorhatsz. Kattints jobb gombbal a vonalra az egyik vége közelében, majd válaszd a **Kapcsolat követése** lehetőséget. A vászon a másik végén lévő kártyához ugrik.
 
-### Címke hozzáadása egy kapcsolathoz
+### Felirat hozzáadása egy kapcsolathoz
 
-Címkét adhatsz egy vonalhoz, hogy leírd két kártya közötti kapcsolatot.
+Feliratot adhatsz egy vonalhoz, hogy leírd a két kártya közötti kapcsolatot.
 
-Kapcsolat felcímkézése:
+Kapcsolat feliratozása:
 
 1. Kattints duplán a vonalra.
-2. Add meg a címkét, majd nyomd meg az `Escape` billentyűt, vagy kattints a vászon bármely pontjára.
+2. Add meg a feliratot, majd nyomd meg az `Escape` billentyűt, vagy kattints a vászon bármely pontjára.
 
-A kapcsolatot úgy is felcímkézheted, hogy kijelölöd, majd a kijelölés vezérlőiben a **Címke szerkesztése** lehetőséget választod.
+A kapcsolatot úgy is feliratozhatod, hogy kijelölöd, majd a kijelölés vezérlőiben a **Felirat szerkesztése** lehetőséget választod.
 
-Kapcsolat címkéjének szerkesztéséhez kattints duplán a vonalra, vagy kattints jobb gombbal a vonalra, majd válaszd a **Címke szerkesztése** lehetőséget.
+A kapcsolat feliratának szerkesztéséhez kattints duplán a vonalra, vagy kattints jobb gombbal a vonalra, majd válaszd a **Felirat szerkesztése** lehetőséget.
 
-Címke eltávolításához jelöld ki a kapcsolatot, majd válaszd a **Címke eltávolítása** lehetőséget a kijelölés vezérlőiben.
+A felirat eltávolításához jelöld ki a kapcsolatot, majd válaszd a **Felirat eltávolítása** lehetőséget a kijelölés vezérlőiben.
 
 ### Kapcsolat irányának módosítása
 
@@ -265,7 +261,7 @@ A háttér módosításához jelöld ki a csoportot, majd válaszd a **Háttér 
 
 - A **Háttér cseréje** másik képet választ.
 - A **Háttér eltávolítása** eltávolítja a képet.
-- A **Borító** a képet a csoport teljes területére kiterjeszti.
+- A **Fedés** a képet a csoport teljes területére kiterjeszti.
 - A **Képarány megtartása** megőrzi a kép arányait.
 - Az **Ismétlés** a képet a csoport egész területén csempézi.
 
@@ -302,9 +298,9 @@ A nagyítási szint alapértelmezetthez való visszaállításához válaszd az 
 
 Ha nagy vásznon egy csoporthoz szeretnél közvetlenül ugrani, nyisd meg a parancspalettát, és válaszd a **Canvas: Ugrás csoportba** lehetőséget. Megjelenik a vásznon található csoportok listája. Válaszd ki azt a csoportot, amelyhez navigálni szeretnél, és a vászon középre igazítja azt.
 
-## Vászon beállítások
+## Vászonbeállítások
 
-Válaszd a **Vászon beállítások** ![[lucide-settings.svg#icon]] lehetőséget a vászon vezérlői felett, hogy módosítsd a vászon viselkedését.
+Válaszd a **Vászonbeállítások** ![[lucide-settings.svg#icon]] lehetőséget a vászon vezérlői felett, hogy módosítsd a vászon viselkedését.
 
 - A **Rácshoz illesztés** a kártyákat a háttér rácsához illeszti mozgatáskor és átméretezéskor.
 - Az **Objektumokhoz illesztés** a kártyákat a közeli kártyákhoz illeszti mozgatáskor és átméretezéskor.
@@ -332,13 +328,13 @@ Az utolsó módosítás visszavonásához válaszd a **Visszavonás** lehetősé
 
 Egy módosítás újra végrehajtásához válaszd az **Újra** lehetőséget. Vagy nyomd meg a `Ctrl+Y` vagy `Ctrl+Shift+Z` (Windows és Linux), illetve `Command+Y` vagy `Command+Shift+Z` (macOS) billentyűkombinációt.
 
-## Vászon súgó
+## Vászonsúgó
 
-Asztali gépen válaszd a **Vászon súgó** ![[lucide-help-circle.svg#icon]] lehetőséget a vászon vezérlők alatt, hogy megtekinthesd a nézet mozgatása, nagyítás, kijelölés és kártyák mozgatása billentyűparancsainak listáját.
+Asztali gépen válaszd a **Vászonsúgó** ![[lucide-help-circle.svg#icon]] lehetőséget a vászon vezérlők alatt, hogy megtekinthesd a nézet mozgatása, nagyítás, kijelölés és kártyák mozgatása billentyűparancsainak listáját.
 
 ## Vászon beágyazása
 
-A vásznat beágyazhatod egy jegyzetbe a szabványos beágyazási szintaxis használatával. További információkért lásd: [[Fájlok beágyazása#Embed a canvas in a note|Vászon beágyazása egy jegyzetbe]].
+A vásznat beágyazhatod egy jegyzetbe a szabványos beágyazási szintaxis használatával. További információkért lásd: [[Fájlok beágyazása#Vászon beágyazása egy jegyzetbe|Vászon beágyazása egy jegyzetbe]].
 
 ## A Canvas használata mobilon
 
@@ -357,7 +353,7 @@ Amikor megnyitsz egy vásznat telefonon vagy táblagépen, az Obsidian három ti
 - **Média hozzáadása széfből** médiát ad hozzá a széfedből.
 - **Weboldal hozzáadása** weboldalt ágyaz be.
 - **Csoport létrehozása** üres csoportot hoz létre.
-- A **Rácshoz illesztés**, **Objektumokhoz illesztés** és **Írásvédetté tétel** ugyanazok a beállítások, mint a **Vászon beállításokban**.
+- A **Rácshoz illesztés**, **Objektumokhoz illesztés** és **Írásvédetté tétel** ugyanazok a beállítások, mint a **Vászonbeállítások** alatt.
 
 ### Kártyák hozzáadása
 
@@ -392,7 +388,7 @@ Koppints egy kártyára a kijelöléséhez. Egy eszköztár jelenik meg a kárty
 
 - A **Nagyítás kijelölésre** a vásznat a kártyára nagyítja.
 - A **Szerkesztés** szerkeszti a kártyát.
-- Az **Átalakítás fájlra...** szöveges kártyát jegyzetté alakít.
+- Az **Átalakítás fájllá...** szöveges kártyát jegyzetté alakít.
 - A **Duplikálás** másolatot készít a kártyáról.
 - Az **Eltávolítás** törli a kártyát.
 
@@ -403,13 +399,13 @@ Szöveges vagy jegyzetkártya szerkesztéséhez az alábbi módszerek bármelyik
 - Koppints a kártyára a kijelöléséhez, majd koppints rá duplán. A billentyűzet megnyílik.
 - Koppints a kártyára a kijelöléséhez, majd válaszd a **Szerkesztés** ![[lucide-square-pen.svg#icon]] lehetőséget a kártya feletti eszköztárban.
 
-### Kapcsolat felcímkézése
+### Kapcsolat feliratozása
 
 1. Koppints a vonalra a kijelöléséhez.
-2. Az eszköztárban válaszd a **Címke szerkesztése** ![[lucide-square-pen.svg#icon]] lehetőséget. A billentyűzet megnyílik.
-3. Add meg a címkét.
+2. Az eszköztárban válaszd a **Felirat szerkesztése** ![[lucide-square-pen.svg#icon]] lehetőséget. A billentyűzet megnyílik.
+3. Add meg a feliratot.
 
-Címke eltávolításához koppints a vonalra, majd válaszd a **Címke eltávolítása** lehetőséget az eszköztárban.
+A felirat eltávolításához koppints a vonalra, majd válaszd a **Felirat eltávolítása** lehetőséget az eszköztárban.
 
 ### Kapcsolat irányának módosítása
 
@@ -421,7 +417,7 @@ Címke eltávolításához koppints a vonalra, majd válaszd a **Címke eltávol
 
 Érintsd meg és tartsd lenyomva a két kártyát összekötő vonalat. A menü az alábbi elemeket tartalmazza.
 
-- A **Címke szerkesztése** hozzáadja vagy módosítja a vonal címkéjét.
+- A **Felirat szerkesztése** hozzáadja vagy módosítja a vonal feliratát.
 - A **Kapcsolat követése** a vászon nézetet a vonal másik végén lévő kártyára mozgatja.
 - Az **Eltávolítás** törli a kapcsolatot.
 
@@ -437,7 +433,7 @@ Ha a vonalat húzod és egy üres területen engeded el, egy menü jelenik meg a
 Kapcsolat eltávolításához az alábbi módszerek bármelyikét használhatod.
 
 - Koppints a vonalra, majd válaszd az **Eltávolítás** ![[lucide-trash-2.svg#icon]] lehetőséget.
-- Húzd a vonal nyíl végét vissza arra a kártyára, ahonnan indult. A vonal eltűnik.
+- Húzd vissza a vonal nyílhegyes végét arra a kártyára, ahonnan indult. A vonal eltűnik.
 
 ### Kártyák csoportosítása
 
@@ -459,10 +455,10 @@ A vászon jobb oldalán található vezérlők a nézetet és a beállításokat
 - Az **Alapértelmezett nagyítás** visszaállítja a vásznat az alapértelmezett nagyítási szintre.
 - A **Nagyítás illeszkedésre** a vászon minden kártyáját megjeleníti.
 - A **Visszavonás** és **Újra** visszavonja vagy megismétli az utolsó módosítást.
-- A **Vászon beállítások** tartalmazza a **Rácshoz illesztés**, **Objektumokhoz illesztés** és **Írásvédetté tétel** beállításokat.
+- A **Vászonbeállítások** alatt találod a **Rácshoz illesztés**, **Objektumokhoz illesztés** és **Írásvédetté tétel** beállításokat.
 
 ## Haladó tippek
 
 Készítettünk néhány rövid videót a Canvas néhány haladó felhasználási esetének bemutatásához.
 
-[Itt megtekintheted mind a 72 tippet](https://obsidian.md/canvas#protips). Kérjük, vedd figyelembe, hogy a tipp videók csak asztali számítógépen láthatók.
+[Itt megtekintheted mind a 72 tippet](https://obsidian.md/canvas#protips). A tippeket bemutató videók csak asztali számítógépen láthatók.

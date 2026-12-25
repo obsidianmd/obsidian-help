@@ -47,7 +47,7 @@ Vyer kan visas med olika layouter inklusive som ![[lucide-table.svg#icon]] **tab
 | [[Tabellvy\|Tabell]]      | Visa filer som rader i en tabell. Kolumner fylls i från [[Egenskaper\|egenskaper]] i dina anteckningar.            | 1.9              |
 | [[Kortvy\|Kort]]          | Visa filer som ett rutnät av kort. Låter dig skapa galleri-liknande vyer med bilder.                              | 1.9              |
 | [[Listvy\|Lista]]         | Visa filer som en [[Grundläggande formateringssyntax#Listor\|lista]] med punkter eller numrerade markörer.        | 1.10             |
-| [[Kanbanvy\|Kanban]]      | Visa filer som kort organiserade i kolumner baserat på en grupperad egenskap.                                     | 1.14             |
+| [[Kanban-vy\|Kanban]]      | Visa filer som kort organiserade i kolumner baserat på en grupperad egenskap.                                     | 1.14             |
 | [[Kartvy\|Karta]]         | Visa filer som nålar på en interaktiv karta. Kräver tillägget Maps.                                               | 1.10             |
 
 

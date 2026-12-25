@@ -4,9 +4,11 @@ publish: true
 mobile: true
 description: Cerca és un connector principal que us ajuda a trobar dades a la vostra caixa forta d'Obsidian mitjançant termes de cerca i operadors per refinar els resultats.
 ---
-Cerca és un [[Connectors principals|connector principal]] que t'ajuda a trobar dades a la teva cambra forta d'Obsidian utilitzant termes de cerca i operadors per restringir els resultats.
+Cerca és un [[Connectors principals|connector bàsic]] que t'ajuda a trobar dades a la teva arca d'Obsidian utilitzant termes de cerca i operadors per restringir els resultats.
 
 Per defecte, pots trobar la Cerca a la barra lateral esquerra ![[lucide-search.svg#icon]]. També pots obrir la Cerca prement `Ctrl+Shift+F` (Windows/Linux) o `Command+Shift+F` (macOS).
+
+Per cercar només dins de la nota activa, utilitza [[Cerca i reemplaça|Cerca i substitueix]].
 
 - **Cerca el text seleccionat**: Si selecciones text a l'editor i obres la Cerca amb la drecera de teclat, la Cerca et mostra els resultats per al text seleccionat.
 - **Cerca termes de cerca recents**: Obre la Cerca amb un terme de cerca buit per llistar els termes de cerca recents. Fes clic a qualsevol d'ells per utilitzar el terme de cerca de nou.
@@ -16,10 +18,10 @@ Per defecte, pots trobar la Cerca a la barra lateral esquerra ![[lucide-search.s
 
 ## Termes de cerca
 
-Un terme de cerca és la paraula o frase que introdueixes al camp de cerca. Aprendre a escriure termes de cerca de manera efectiva pot ajudar-te a trobar ràpidament el que busques, fins i tot en cambres fortes grans. Obsidian només cerca els continguts de notes i Canvas.
+Un terme de cerca és la paraula o frase que introdueixes al camp de cerca. Aprendre a escriure termes de cerca de manera efectiva pot ajudar-te a trobar ràpidament el que busques, fins i tot en arques grans. Obsidian només cerca els continguts de notes i fitxers Canvas.
 
 > [!tip]- Cercar rutes i noms de fitxer
-> Per defecte, només pots cercar les rutes i noms de fitxer de notes i Canvas. Per cercar una ruta o nom de fitxer de qualsevol fitxer a la cambra forta, utilitza l'operador `path` o `file`.
+> Per defecte, només pots cercar les rutes i noms de fitxer de notes i fitxers Canvas. Per cercar una ruta o nom de fitxer de qualsevol fitxer a l'arca, utilitza l'operador `path` o `file`.
 
 Cada paraula del terme de cerca es busca de manera independent dins de cada fitxer. Per cercar una frase exacta, envolta-la amb cometes, per exemple `"star wars"`. Per cercar text entre cometes dins d'una frase exacta, pots _escapar_ les cometes afegint una barra invertida (`\`) davant de la cometa, per exemple `"they said \"hello\" to each other"`.
 
@@ -64,8 +66,8 @@ Alguns operadors fins i tot et permeten afegir un terme de cerca imbricat dins d
 
 | Operador de cerca | Descripció                                                                                                                                                                                                                                                                                                         |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `file:`           | Cerca text en el nom del fitxer. Coincideix amb qualsevol fitxer de la cambra forta.<p/>Exemple: `file:.jpg` o `file:202209`.                                                                                                                                                                                       |
-| `path:`           | Cerca text en la ruta del fitxer. Coincideix amb qualsevol fitxer de la cambra forta.<p/>Exemple: `path:"Daily notes/2022-07"`.                                                                                                                                                                                     |
+| `file:`           | Cerca text en el nom del fitxer. Coincideix amb qualsevol fitxer de l'arca.<p/>Exemple: `file:.jpg` o `file:202209`. |
+| `path:`           | Cerca text en la ruta del fitxer. Coincideix amb qualsevol fitxer de l'arca.<p/>Exemple: `path:"Daily notes/2022-07"`. |
 | `content:`        | Cerca text en el contingut del fitxer.<p/>Exemple: `content:"happy cat"`.                                                                                                                                                                                                                                          |
 | `match-case:`     | Coincidència amb majúscules i minúscules.<p/>Exemple: `match-case:HappyCat`.                                                                                                                                                                                                                                       |
 | `ignore-case:`    | Coincidència sense distinció de majúscules i minúscules.<p/>Exemple: `ignore-case:ikea`.                                                                                                                                                                                                                           |
@@ -115,10 +117,10 @@ Aquesta configuració es pot alternar. Si la icona de **Coincidència de majúsc
 Les opcions disponibles són:
 
 - Rellevància
-- Ordena per nom de fitxer (A a Z)
-- Ordena per nom de fitxer (Z a A)
-- Ordena per hora d'edició (nou a vell)
-- Ordena per hora d'edició (vell a nou)
+- Nom del fitxer (A a Z)
+- Nom del fitxer (Z a A)
+- Hora de modificació (nou a vell)
+- Hora de modificació (vell a nou)
 - Hora de creació (nou a vell)
 - Hora de creació (vell a nou)
 
@@ -165,6 +167,6 @@ embed OR search
 ```
 ````
 
-[[Introducció a Obsidian Publish|Obsidian Publish]] no admet els [[Limitacions de Publish#Cerca|resultats de cerca]] incrustats. Per veure un exemple renderitzat en viu, utilitza el bloc de codi anterior dins la teva cambra forta.
+[[Introducció a Obsidian Publish|Obsidian Publish]] no admet els [[Limitacions de Publish#Cerca|resultats de cerca]] incrustats. Per veure un exemple renderitzat en viu, utilitza el bloc de codi anterior dins la teva arca.
 
 ![[search-query-rendered.png]]

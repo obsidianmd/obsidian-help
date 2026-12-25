@@ -14,5 +14,5 @@ description: 'Özellikler görünümü, Özellikleri yönetmek için kullanabile
 "Tüm özellikler" görünümü ile şunları yapabilirsiniz:
 
 - Özellikleri ada veya sıklığa (kasanızdaki toplam kullanım sayısı) göre sıralama.
-- [[Ara]] görünümünü [[Ara#Özelliklerde arama|özellik araması]] söz dizimi önceden doldurulmuş şekilde açmak için bir özelliğe tıklama.
+- [[Ara]] görünümünü [[Ara#Arama özellikleri|özellik araması]] söz dizimi önceden doldurulmuş şekilde açmak için bir özelliğe tıklama.
 - Bir özelliği genel olarak yeniden adlandırmak için sağ tıklama.

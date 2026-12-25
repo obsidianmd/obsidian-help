@@ -66,7 +66,7 @@ Os filtros podem ser aplicados a todas as vistas numa base, ou apenas a uma úni
 
 Os filtros têm três componentes:
 
-1. **Propriedade** — permite escolher uma [[Propriedades|propriedade]] no seu cofre, incluindo [[Sintaxe de Bases#Propriedades do ficheiro|propriedades do ficheiro]].
+1. **Propriedade** — permite escolher uma [[Propriedades|propriedade]] no seu cofre, incluindo [[Sintaxe de Bases#Propriedades de ficheiro|propriedades do ficheiro]].
 2. **Operador** — permite escolher como comparar as condições. A lista de operadores disponíveis depende do tipo de propriedade (texto, data, número, etc.)
 3. **Valor** — permite escolher o valor com o qual está a comparar. Os valores podem incluir matemática e [[Funções|funções]].
 

@@ -50,7 +50,7 @@ Si le service cloud dispose d'une synchronisation en arrière-plan, certains de 
 
 Obsidian Sync vous permet de créer un coffre distant qui sert de stockage centralisé via son service [[Introduction à Obsidian Sync|Obsidian Sync]]. Cela vous permet de choisir presque n'importe quel dossier sur n'importe lequel de vos appareils pour stocker vos fichiers — que ce soit sur un disque dur externe, dans `C:\`, ou dans le stockage de l'application sur Android.
 
-Cependant, nous avons une liste d'emplacements recommandés pour votre coffre local si vous utilisez également des [[#Services de synchronisation basés sur les fichiers]] sur le même appareil — principalement, n'importe quel emplacement qui ne se trouve pas dans un [[Passer à Obsidian Sync#Déplacez votre coffre hors de votre service de synchronisation tiers ou de votre stockage cloud|service de synchronisation tiers]].
+Cependant, nous avons une liste d'emplacements recommandés pour votre coffre local si vous utilisez également des [[#Services de synchronisation basés sur les fichiers]] sur le même appareil — principalement, n'importe quel emplacement qui ne se trouve pas dans un [[Passer à Obsidian Sync#Déplacer votre coffre hors de votre service de synchronisation tiers ou de stockage en nuage|service de synchronisation tiers]].
 
 Le diagramme ci-dessous montre une version simplifiée du fonctionnement d'Obsidian Sync :
 

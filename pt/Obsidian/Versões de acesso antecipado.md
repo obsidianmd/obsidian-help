@@ -28,7 +28,7 @@ Para encontrar instruções sobre como instalar versões de acesso antecipado no
 
 1. Transfira e instale o [Discord](<https://discord.com>).
 2. Junte-se ao [servidor Discord do Obsidian](https://discord.gg/obsidianmd).
-3. [[Licença Catalyst#Obtenha o seu crachá Discord|Obtenha o seu crachá Discord]] para aceder aos canais insider.
+3. [[Licença Catalyst#Obter o seu emblema no Discord|Obtenha o seu crachá Discord]] para aceder aos canais insider.
 4. No canal `#insider-welcome`, encontrará instruções para aceder à sua transferência com base no tipo de dispositivo.
 
 ## Reportar problemas e outro feedback

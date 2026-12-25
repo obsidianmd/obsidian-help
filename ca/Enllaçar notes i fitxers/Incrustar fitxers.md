@@ -18,7 +18,7 @@ Per incrustar una nota:
 ![[Enllaços interns]]
 ```
 
-També podeu incrustar [[Enllaços interns#Enllaçar a un encapçalament en una nota|encapçalaments]] i [[Enllaços interns#Enllaçar a un bloc en una nota|blocs]] específics.
+També podeu incrustar [[Enllaços interns#Enllaçar a un encapçalament d'una nota|encapçalaments]] i [[Enllaços interns#Enllaçar a un bloc d'una nota|blocs]] específics.
 
 ```md
 ![[Enllaços interns#^b15695]]
@@ -117,7 +117,7 @@ Per incrustar un [[Canvas|canvas]]:
 
 ## Incrustar una llista en una nota
 
-Per incrustar una llista d'una nota diferent, primer afegiu un [[Enllaços interns#Enllaçar a un bloc en una nota|identificador de bloc]] a la vostra llista:
+Per incrustar una llista d'una nota diferent, primer afegiu un [[Enllaços interns#Enllaçar a un bloc d'una nota|identificador de bloc]] a la vostra llista:
 
 ```md
 

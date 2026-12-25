@@ -101,7 +101,7 @@ Para mover um arquivo ou pasta, você pode usar arrastar e soltar ou o menu de c
 
 ## Usar o menu de contexto
 
-O menu de contexto lista as ações disponíveis para um arquivo ou pasta. Muitos dos itens de arquivo também aparecem no [[Menu Mais opções]].
+O menu de contexto lista as ações disponíveis para um arquivo ou pasta. Muitos dos itens de arquivo também aparecem no [[Menu de mais opções|Menu Mais opções]].
 
 ### Desktop
 
@@ -110,10 +110,10 @@ Clique com o botão direito em um arquivo ou pasta no Explorador de arquivos.
 **Arquivos**
 
 - **Abrir em nova aba** e **Abrir à direita** abrem o arquivo em uma nova aba ou em um painel à direita.
-- **Abrir em nova janela** abre o arquivo em sua própria janela. Veja [[Janelas pop-out]].
+- **Abrir em nova janela** abre o arquivo em sua própria janela. Veja [[Janelas destacáveis|Janelas pop-out]].
 - **Duplicar** cria uma cópia do arquivo.
 - **Mover arquivo para...** move o arquivo para outra pasta. Veja [[#Mover um arquivo ou pasta]].
-- **Favoritar...** adiciona o arquivo aos seus favoritos. Requer o plugin Favoritos. Veja [[Favoritos#Adicionar um favorito]].
+- **Favoritar...** adiciona o arquivo aos seus favoritos. Requer o plugin Favoritos. Veja [[Favoritos#Adicionar um marcador]].
 - **Mesclar arquivo com...** combina a nota com outra. Requer o plugin Compositor de notas. Veja [[Compositor de notas#Mesclar notas]].
 - **Publicar arquivo atual** publica a nota no seu site. Requer o Obsidian Publish. Veja [[Introdução ao Obsidian Publish|Publish]].
 - **Copiar caminho** copia a localização do arquivo como uma URL do Obsidian, a partir da pasta do cofre ou a partir da raiz do sistema.
@@ -127,7 +127,7 @@ Clique com o botão direito em um arquivo ou pasta no Explorador de arquivos.
 
 - **Nova nota** e **Nova pasta** criam uma nota ou uma pasta dentro da pasta. Veja [[#Criar uma nova nota]] e [[#Criar uma nova pasta]].
 - **Novo canvas** cria um canvas na pasta. Veja [[Canvas]].
-- **Nova base** cria uma base na pasta. Veja [[Introdução às Bases]].
+- **Nova base** cria uma base na pasta. Veja [[Introdução ao Bases|Introdução às Bases]].
 - **Duplicar** cria uma cópia da pasta.
 - **Mover pasta para...** move a pasta para dentro de outra pasta.
 - **Pesquisar na pasta** pesquisa apenas os arquivos na pasta. Veja [[Pesquisa]].

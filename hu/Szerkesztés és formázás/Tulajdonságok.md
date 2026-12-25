@@ -43,7 +43,7 @@ Miután egy tulajdonságtípust hozzárendeltek egy tulajdonságnévhez, az adot
 
 ### Tulajdonságok keresése
 
-A tulajdonságoknak saját [[Keresés|keresési szintaxisuk]] van, amelyet más keresési kifejezésekkel és operátorokkal együtt használhat. [[Keresés#Tulajdonságok keresése|Lásd a tulajdonságok keresési szintaxisát]].
+A tulajdonságoknak saját [[Keresés|keresési szintaxisuk]] van, amelyet más keresési kifejezésekkel és operátorokkal együtt használhat. [[Keresés#Keresés tulajdonságokban|Lásd a tulajdonságok keresési szintaxisát]].
 
 ### Sablonok
 
@@ -272,11 +272,11 @@ A következő alapértelmezett tulajdonságok használhatók az [[Bevezetés az 
 
 | Tulajdonság   | Leírás                                                                                                     |
 | ------------- | ---------------------------------------------------------------------------------------------------------- |
-| `publish`     | Lásd: [[Tartalom publikálása#Adatok automatikus kiválasztása publikáláshoz\|Adatok automatikus kiválasztása publikáláshoz]]. |
+| `publish`     | Lásd: [[Tartalom publikálása#Adatok automatikus kijelölése publikáláshoz\|Adatok automatikus kiválasztása publikáláshoz]]. |
 | `permalink`   | Lásd: [[Állandó hivatkozások\|Állandó hivatkozások]].                                                      |
-| `description` | Lásd: [[Közösségi média hivatkozás-előnézetek#Description\|Leírás]].                                       |
-| `image`       | Lásd: [[Közösségi média hivatkozás-előnézetek#Image\|Kép]].                                                |
-| `cover`       | Lásd: [[Közösségi média hivatkozás-előnézetek#Image\|Kép]].                                                |
+| `description` | Lásd: [[Közösségi média hivatkozás-előnézetek#Leírás\|Leírás]].                                       |
+| `image`       | Lásd: [[Közösségi média hivatkozás-előnézetek#Kép\|Kép]].                                                |
+| `cover`       | Lásd: [[Közösségi média hivatkozás-előnézetek#Kép\|Kép]].                                                |
 
 ### Elavult tulajdonságok
 

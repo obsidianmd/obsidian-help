@@ -24,11 +24,11 @@ Du skal bruge det officielle Obsidian [[Importér]]-plugin, som du kan [installe
 1. Åbn **[[Indstillinger]]**.
 2. Gå til **Fællesskabsplugins** og [installér Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Aktivér Importer-pluginet.
-4. Åbn **Importer**-pluginet ved hjælp af kommandopaletten eller værktøjslinjeikonet.
-5. Under **Filformat** vælg **Samsung Notes (.sdocx)**.
-6. Vælg dine `.sdocx`-filer eller en `.zip`-fil, der indeholder dem.
-7. Vælg **Importér** for at gennemse den genererede skabelon og forhåndsvise eksempler fra dine noter.
-8. Vælg **Importér** igen, og vent på, at importen er færdig.
+4. Åbn Importer i Indstillinger eller via [[Fastgjorte kommandoer|kommandopaletten]].
+5. Vælg **Samsung Notes (.sdocx)** under **Filformat**.
+6. Markér dine `.sdocx`-filer eller en `.zip`-fil, der indeholder dem.
+7. Markér **Importér** for at gennemse den genererede skabelon og forhåndsvise eksempler fra dine noter.
+8. Markér **Importér** igen, og vent på, at importen er færdig.
 
 ## Begrænsninger
 

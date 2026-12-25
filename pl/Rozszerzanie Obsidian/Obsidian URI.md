@@ -51,9 +51,9 @@ Obsidian może wygenerować URI `open` dla aktywnej notatki, dzięki czemu nie m
 
 Adres URL Obsidian można skopiować na dowolny z poniższych sposobów.
 
-- W [[Paleta poleceń|palecie poleceń]] wybierz **Skopiuj URL Obsidian**.
+- W [[Lista poleceń|palecie poleceń]] wybierz **Skopiuj URL Obsidian**.
 - W notatce wybierz **Więcej opcji** ![[lucide-more-horizontal.svg#icon]], a następnie wybierz **Skopiuj ścieżkę → jako adres URL Obsidian**. Zobacz [[Menu więcej opcji]].
-- Na komputerze kliknij prawym przyciskiem myszy plik w [[Eksplorator plików|eksploratorze plików]], a następnie wybierz **Skopiuj ścieżkę → jako adres URL Obsidian**.
+- Na komputerze kliknij prawym przyciskiem myszy plik w [[Przeglądarka plików|eksploratorze plików]], a następnie wybierz **Skopiuj ścieżkę → jako adres URL Obsidian**.
 
 ### Parametry
 

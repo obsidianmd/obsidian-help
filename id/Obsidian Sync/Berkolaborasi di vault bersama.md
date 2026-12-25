@@ -6,7 +6,7 @@ description: Halaman ini merinci bagaimana Anda dapat berkolaborasi dengan pengg
 ---
 Dengan [[Pengantar Obsidian Sync|Obsidian Sync]] Anda dapat berkolaborasi di brankas bersama dengan tim Anda.
 
-Semua kolaborator harus memiliki langganan Sync yang aktif untuk mengakses brankas bersama. Bergabung ke brankas bersama tidak dihitung terhadap [[Pertanyaan yang sering diajukan#Berapa banyak brankas jarak jauh yang bisa saya miliki?|batas brankas]] Anda.
+Semua kolaborator harus memiliki langganan Sync yang aktif untuk mengakses brankas bersama. Bergabung ke brankas bersama tidak dihitung terhadap [[Pertanyaan yang sering diajukan#Berapa banyak brankas jarak jauh yang dapat saya miliki?|batas brankas]] Anda.
 
 Jika brankas jarak jauh [[Obsidian Sync/Keamanan dan privasi|dienkripsi ujung-ke-ujung]], kolaborator harus memasukkan kata sandi enkripsi saat mereka menyiapkan brankas.
 

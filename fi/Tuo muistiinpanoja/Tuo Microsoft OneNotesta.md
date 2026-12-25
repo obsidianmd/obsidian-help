@@ -20,14 +20,14 @@ Tarvitset virallisen Obsidianin [[Tuontityökalu]]-lisäosan, jonka voit [asenta
 1. Avaa **[[Asetukset]]**.
 2. Siirry kohtaan **Yhteisön lisäosat** ja [asenna Tuontityökalu](obsidian://show-plugin?id=obsidian-importer).
 3. Ota Tuontityökalu-lisäosa käyttöön.
-4. Avaa **Tuontityökalu**-lisäosa komentovalikon tai nauhavalikossa olevan kuvakkeen kautta.
+4. Avaa Tuontityökalu asetuksista tai [[Komentovalikko|komentovalikosta]].
 5. Valitse kohdasta **Tiedostomuoto** vaihtoehto **Microsoft OneNote**.
 6. Napsauta **Kirjaudu** avataksesi verkkoselaimesi Microsoftin kirjautumissivulle. Syötä sen Microsoft-tilin tunnukset, joka sisältää OneNote-muistikirjasi. Lisätietoa Microsoftin kirjautumisprosessista on alla.
 7. Napsauta **Hyväksy** myöntääksesi Obsidianille luvan tarkastella OneNote-muistikirjojasi.
 8. Napsauta **Avaa linkki** salliaksesi selaimesi ohjata sinut Obsidian-sovellukseen.
 9. Obsidian-sovelluksessa Tuontityökalu-valintaikkuna näyttää nyt, että olet kirjautunut sisään, ja luettelee OneNote-muistikirjasi ja -osiot. Valitse osiot, jotka haluat tuoda.
-10. Napsauta **Tuo** ja odota, kunnes tuonti on valmis.
-11. Valmis!
+10. Valitse **Tuo**, niin voit tarkastella luotua mallinetta ja esikatsella esimerkkejä sivuistasi.
+11. Valitse uudelleen **Tuo** ja odota, kunnes tuonti on valmis.
 
 Jos muistikirjasi kuuluvat työ- tai koulutiliin, OneNote saattaa estää lisäosan pääsyn niihin kirjautumisen jälkeen. Tällöin **Kirjaudu ulos** -painikkeen viereen ilmestyy **Käytä työ- tai koulutiliä** -painike. Käytä sitä kirjautuaksesi uudelleen laajemmilla käyttöoikeuksilla, joita kyseiset tilit tarvitsevat. Organisaatiosi saattaa joutua hyväksymään käyttöoikeuden ennen kuin se toimii.
 
@@ -85,13 +85,13 @@ Tarvitset virallisen Obsidianin [[Tuontityökalu]]-lisäosan, jonka voit [asenta
 1. Avaa **[[Asetukset]]**.
 2. Siirry kohtaan **Yhteisön lisäosat** ja [asenna Tuontityökalu](obsidian://show-plugin?id=obsidian-importer).
 3. Ota Tuontityökalu-lisäosa käyttöön.
-4. Avaa **Tuontityökalu**-lisäosa komentovalikon tai nauhavalikossa olevan kuvakkeen kautta.
+4. Avaa Tuontityökalu asetuksista tai [[Komentovalikko|komentovalikosta]].
 5. Valitse kohdasta **Tiedostomuoto** vaihtoehto **Microsoft OneNote (.one, .onepkg)**.
 6. Valitse tuotavat `.onepkg`- ja `.one`-tiedostot. Voit valita useita tiedostoja kerralla, joten kaikki muistikirjasi voidaan tuoda yhdellä kertaa.
 7. Kohdassa **Tuotavat osiot** listataan tiedostoista löydetyt osiot, ja kaikki on valittu. Poista valinta niistä, joita et halua tuoda.
 8. Voit halutessasi valita **Tulostekansion** tuonnille, liitteiden tallennuspaikan ja sen, mitä tehdään **olemassa oleville muistiinpanoille**, jos tuot saman muistikirjan uudelleen.
-9. Napsauta **Tuo** ja odota, kunnes tuonti on valmis.
-10. Valmis!
+9. Valitse **Tuo**, niin voit tarkastella luotua mallinetta ja esikatsella esimerkkejä sivuistasi.
+10. Valitse uudelleen **Tuo** ja odota, kunnes tuonti on valmis.
 
 Jokaisesta osiosta tulee kansio ja jokaisesta sivusta muistiinpano. Alasivu tallennetaan kansioon, joka on nimetty yläpuolella olevan sivun mukaan — tämä säilyttää OneNoten rakenteen ja estää samannimisten alasivujen sekoittumisen. Muistikirjan roskakorissa olevia sivuja ei tuoda.
 
@@ -99,6 +99,12 @@ Jokaisesta osiosta tulee kansio ja jokaisesta sivusta muistiinpano. Alasivu tall
 
 - Salasanalla suojatut osiot on tallennettu salattuina, ja niiden sivut ohitetaan. Poista salasana OneNotessa ja vie uudelleen tuodaksesi ne.
 - Käyttöoikeuksilla suojattuja tiedostoja voi avata vain tili, jolle käytäntö sallii pääsyn, eikä Tuontityökalu voi lukea niitä.
+
+## Mallineet
+
+[[Tuontimallineet|Tuontimallineilla]] voit määrittää tarkasti, miten OneNote-tietosi tuodaan.
+
+![[Tuontimallineet#Muuttujat]]
 
 ## Tietosuoja
 

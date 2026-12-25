@@ -19,7 +19,7 @@ Clicar ou tocar no ícone abre um menu de contexto com as seguintes opções:
 - ![[obsidian-icon-sync-paused.svg#icon]] Pausar (ou ![[lucide-circle-play.svg#icon]] Retomar se pausado)
 - ![[lucide-history.svg#icon]] [[Histórico de versões]] (Esmaecido se não estiver visualizando uma nota)
 - ![[lucide-align-left.svg#icon]] Abrir [[#Registro de atividades do Sync|Log de sincronização]]
-- ![[lucide-trash-2.svg#icon]] [[Histórico de versões#Restaurar um arquivo deletado|Arquivos deletados]]
+- ![[lucide-trash-2.svg#icon]] [[Histórico de versões#Restaurar um arquivo excluído|Arquivos deletados]]
 - ![[lucide-cog.svg#icon]] [[Configurações do Sync e sincronização seletiva|Configurações de sincronização]]
 
 ## Registro de atividades do Sync

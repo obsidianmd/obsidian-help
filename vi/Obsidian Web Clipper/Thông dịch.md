@@ -37,7 +37,7 @@ Thông dịch hoạt động với hầu hết mọi nhà cung cấp mô hình n
 
 ## Cách hoạt động
 
-Khi Thông dịch được bật *và* mẫu của bạn chứa [[Biến#Biến câu lệnh|biến câu lệnh]], một phần Thông dịch mới sẽ hiển thị trong cửa sổ tiện ích mở rộng, phía trên nút **Thêm vào Obsidian**. Phần này cho phép bạn chọn một mô hình và chạy Thông dịch cho trang hiện tại.
+Khi Thông dịch được bật *và* mẫu của bạn chứa [[Biến#Biến gợi ý|biến câu lệnh]], một phần Thông dịch mới sẽ hiển thị trong cửa sổ tiện ích mở rộng, phía trên nút **Thêm vào Obsidian**. Phần này cho phép bạn chọn một mô hình và chạy Thông dịch cho trang hiện tại.
 
 Khi bạn nhấp **thông dịch**, Thông dịch gửi ngữ cảnh trang đến mô hình bạn đã chọn, cùng với *tất cả* các câu lệnh trong mẫu của bạn trong một yêu cầu duy nhất. Tùy thuộc vào nhà cung cấp mô hình bạn chọn, đây có thể là cuộc gọi bên ngoài hoặc cục bộ trên thiết bị của bạn. Mô hình đánh giá các câu lệnh của bạn dựa trên ngữ cảnh trang và trả về phản hồi. Thông dịch sau đó thay thế các biến câu lệnh bằng dữ liệu phản hồi.
 

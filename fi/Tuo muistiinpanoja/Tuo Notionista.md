@@ -3,7 +3,7 @@ permalink: import/notion
 cssclasses:
   - soft-embed
 ---
-Obsidian mahdollistaa muistiinpanojesi helpon siirtämisen Notionista [[Tuontityökalu|Tuontityökalu-lisäosan]] avulla. Tämä muuntaa Notion-tietosi kestävään Markdown-muotoon, jota voit käyttää offline-tilassa Obsidianissa ja monissa muissa sovelluksissa.
+Obsidian mahdollistaa tietojesi helpon siirtämisen Notionista [[Tuontityökalu|Tuontityökalu-lisäosan]] avulla. Tämä muuntaa Notion-työtilasi kestäviksi Markdown-tiedostoiksi, joita voit käyttää offline-tilassa Obsidianissa ja monissa muissa sovelluksissa.
 
 Obsidian tarjoaa kaksi tapaa tuoda Notion-tietosi:
 
@@ -12,7 +12,7 @@ Obsidian tarjoaa kaksi tapaa tuoda Notion-tietosi:
 
 ## Tuotujen sivujen mukauttaminen
 
-Molemmat tuontimenetelmät näyttävät esikatselun ennen tuonnin aloittamista. Voit muokata luotua pohjaa tai valita Markdown-pohjan holvistasi. Asetukset, kuten kansikuva ja tietokannan määreiden nimet, päivittävät esikatselussa näytettäviä luotuja määreitä. Katso [[Tuontimallineet|Tuontityökalun pohjat]].
+Molemmat tuontimenetelmät näyttävät esikatselun ennen tuonnin aloittamista. Voit muokata luotua mallinetta tai valita Markdown-mallineen holvistasi. Asetukset, kuten kansikuva ja tietokannan määreiden nimet, päivittävät esikatselussa näytettäviä luotuja määreitä. Katso [[Tuontimallineet]].
 
 ## Tuonti Notion-tililtä
 
@@ -23,23 +23,23 @@ Notion-tietojen käyttämiseksi API:n kautta tarvitset käyttötunnisteen. Täm�
 Tunniste on pitkä numero- ja kirjainjono, joka alkaa tyypillisesti `ntn_...` ja jonka avulla voit ladata tietosi Notionista.
 
 1. Kirjaudu sisään [Notion Connections](https://app.notion.com/developers/connections) -hallintapaneeliin.
-2. Valitse **New connection**.
-	1. Anna yhteydelle nimi, esim. "Personal". Mikä tahansa nimi käy.
-	2. Valitse todennusmenetelmäksi **Access token**.
-	3. Valitse vietävä työtila kohdassa **Installable in**.
+2. Valitse **Uusi yhteys**.
+	1. Anna yhteydelle nimi, esim. "Henkilökohtainen". Mikä tahansa nimi käy.
+	2. Valitse todennusmenetelmäksi **Käyttötunniste**.
+	3. Valitse vietävä työtila kohdassa **Asennettavissa työtilaan**.
 
 ![[notion-integration.png#interface]]
 
-3. Napsauta **Create connection**.
-4. **Configuration**-välilehdellä API-tunnisteesi on saatavilla **Access token** -kentässä.
-5. Valitse **Show** ja sitten **Copy**.
+3. Napsauta **Luo yhteys**.
+4. **Määritykset**-välilehdellä API-tunnisteesi on saatavilla **Käyttötunniste**-kentässä.
+5. Valitse **Näytä** ja sitten **Kopioi**.
 6. Tallenna tunniste turvalliseen paikkaan, kuten salasananhallintaohjelmaan.
 
 ![[notion-token.png#interface]]
 
 Seuraavaksi anna yhteydelle pääsy niihin Notion-sivuihin ja tietokantoihin, jotka haluat tuoda.
 
-1. Siirry juuri luomasi yhteyden **Content access** -välilehteen.
+1. Siirry juuri luomasi yhteyden **Sisällön käyttöoikeudet** -välilehdelle.
 2. Lisää sivut ja tietokannat, jotka haluat tuoda.
 
 ![[notion-content.png#interface]]
@@ -53,12 +53,12 @@ Tarvitset virallisen Obsidianin [[Tuontityökalu]]-lisäosan, jonka voit [asenta
 1. Avaa **[[Asetukset]]**.
 2. Siirry kohtaan **Yhteisön lisäosat** ja [asenna Tuontityökalu](obsidian://show-plugin?id=obsidian-importer).
 3. Ota Tuontityökalu-lisäosa käyttöön.
-4. Avaa **Tuontityökalu**-lisäosa komentovalikon tai nauhakuvakkeen kautta.
+4. Avaa Tuontityökalu asetuksista tai [[Komentovalikko|komentovalikon]] kautta.
 5. Valitse **Tiedostomuoto**-kohdasta **Notion (API)**
-6. Napsauta **API-tunniste** -kohdassa **Linkki...** lisätäksesi uuden sala-avaimen. Anna **tunnukseksi** nimi kuten `notion`, ja liitä **Sala-avain**-kenttään Notionin **Access token**.
+6. Napsauta **API-tunniste**-kohdassa **Linkitä...** lisätäksesi uuden sala-avaimen. Anna **Tunnus**-kenttään nimi, kuten `notion`, ja liitä **Sala-avain**-kenttään Notionin **Käyttötunniste**.
 7. Napsauta **Lataa** valitaksesi tietokannat ja sivut, jotka haluat tuoda.
 8. Tarkista ja muokkaa tuontiasetuksia.
-9. Valitse **Tuo** tarkastellaksesi luotua pohjaa ja esikatselua sivuistasi.
+9. Valitse **Tuo** tarkastellaksesi luotua mallinetta ja esikatsellaksesi esimerkkejä sivuistasi.
 10. Valitse **Tuo** uudelleen ja odota, kunnes tuonti on valmis.
 
 ### Rajoitukset
@@ -66,7 +66,7 @@ Tarvitset virallisen Obsidianin [[Tuontityökalu]]-lisäosan, jonka voit [asenta
 > [!info] API-tuonti on uusi
 > Notion API -tuontityökalu on uusi. Notion-työtilojen monimutkaisuuden vuoksi kaikkia erikoistapauksia ei ole välttämättä huomioitu. Jos kohtaat ongelmia muunnoksessa, [lähetä vikaraportti](https://github.com/obsidianmd/obsidian-importer/issues), jotta voimme parantaa sitä.
 
-Notionin API-rajaehdoista johtuen suurten työtilojen tuominen voi kestää huomattavan kauan. Ole kärsivällinen.
+Notionin API:n pyyntörajoitusten vuoksi suurten työtilojen tuominen voi kestää huomattavan kauan. Ole kärsivällinen.
 
 Notion API:n rajoitusten vuoksi kaikkia tietoja ei ole saatavilla tai niitä ei voida muuntaa:
 
@@ -89,12 +89,12 @@ Tiedostotuonti on vaihtoehtoinen tapa tuoda Notion-tietosi. Tämä menetelmä ei
 
 Tietojen valmistelemiseksi tuontia varten sinun täytyy viedä koko työtilasi Notionin HTML-vientimuodossa. Suosittelemme, ettet käytä Notionin Markdown-vientiä, sillä se jättää pois tärkeitä tietoja. Sinulla täytyy olla ylläpitäjän käyttöoikeudet Notion-työtilaan, jotta voit viedä kaiken työtilan sisällön.
 
-1. Siirry Notion-sivupalkin yläosassa kohtaan **Settings**.
-2. Valitse **Workspace**-kohdasta **General**.
-3. Etsi ja valitse **Export all workspace content**.
-4. Valitse **Export format** -kohdasta **HTML**.
-5. Valitse **Include everything**.
-6. Ota käyttöön **Create folders for subpages**.
+1. Siirry Notion-sivupalkin yläosassa kohtaan **Asetukset**.
+2. Valitse **Työtila**-kohdasta **Yleiset**.
+3. Etsi ja valitse **Vie työtilan koko sisältö**.
+4. Valitse **Vientimuoto**-kohdasta **HTML**.
+5. Valitse **Sisällytä kaikki**.
+6. Ota käyttöön **Luo kansiot alasivuille**.
 7. Saat `.zip`-tiedoston sähköpostitse tai suoraan selaimessa.
 
 ![[notion-export.png#interface]]
@@ -108,12 +108,12 @@ Tarvitset virallisen Obsidianin [[Tuontityökalu]]-lisäosan, jonka voit [asenta
 1. Avaa **[[Asetukset]]**.
 2. Siirry kohtaan **Yhteisön lisäosat** ja [asenna Tuontityökalu](obsidian://show-plugin?id=obsidian-importer).
 3. Ota Tuontityökalu-lisäosa käyttöön.
-4. Avaa **Tuontityökalu**-lisäosa komentovalikon tai nauhakuvakkeen kautta.
+4. Avaa Tuontityökalu asetuksista tai [[Komentovalikko|komentovalikon]] kautta.
 5. Valitse **Tiedostomuoto**-kohdasta **Notion (.zip)**
 6. Valitse `.zip`-tiedosto, joka sisältää tuotavat Notion-tiedostot. *On suositeltavaa tuoda kaikki Notion-tietosi kerralla, jotta sisäiset linkit voidaan yhdistää oikein.*
 7. _Valinnaisesti_ valitse kansio tuontia varten. Notion-sivusi ja tietokantasi sijoitetaan tämän kansion sisälle.
 8. Ota käyttöön **Tallenna ylätason sivut alikansioihin** säilyttääksesi Notion-rakenteen. *Huomaa, että Notionissa voit kirjoittaa sisältöä kansioihin, mutta tämä ei ole mahdollista Obsidianissa, ja nämä sivut lisätään kansion alasivuiksi.*
-9. Valitse **Tuo** tarkastellaksesi luotua pohjaa ja esikatselua sivuistasi.
+9. Valitse **Tuo** tarkastellaksesi luotua mallinetta ja esikatsellaksesi esimerkkejä sivuistasi.
 10. Valitse **Tuo** uudelleen ja odota, kunnes tuonti on valmis.
 
 ### Vianmääritys
@@ -135,8 +135,8 @@ Import failed {id}.zip/{id}-Part-1.zip undefined.
 
 Jos näet tämän virheen, voit purkaa Notionista saadun tiedoston ja tuoda sitten sisäkkäiset `Export-{id}-Part-1.zip`-tiedostot.
 
-## Pohjat
+## Mallineet
 
-Käytä [[Tuontimallineet|Tuontityökalun pohjia]] määrittääksesi tarkasti, miten Notion-tietosi tuodaan.
+Käytä [[Tuontimallineet|tuontimallineita]] määrittääksesi tarkasti, miten Notion-tietosi tuodaan.
 
-![[Tuontimallineet#Variables]]
+![[Tuontimallineet#Muuttujat]]

@@ -55,7 +55,7 @@ Anda dapat menyalin URL Obsidian dengan cara berikut.
 
 - Di [[Palet perintah]], pilih **Salin tautan Obsidian**.
 - Di catatan, pilih **Opsi lain** ![[lucide-more-horizontal.svg#icon]], lalu pilih **Salin path → sebagai URL Obsidian**. Lihat [[Menu opsi lain]].
-- Di desktop, klik kanan file di [[Penjelajah file]], lalu pilih **Salin path → sebagai URL Obsidian**.
+- Di desktop, klik kanan file di [[Penjelajah berkas|Penjelajah file]], lalu pilih **Salin path → sebagai URL Obsidian**.
 
 ### Parameter
 

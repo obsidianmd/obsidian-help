@@ -66,7 +66,7 @@ Els filtres es poden aplicar a totes les vistes d'una base, o només a una vista
 
 Els filtres tenen tres components:
 
-1. **Propietat** — us permet escollir una [[Propietats|propietat]] de la vostra cambra forta, incloent les [[Sintaxi de Bases#Propietats del fitxer|propietats del fitxer]].
+1. **Propietat** — us permet escollir una [[Propietats|propietat]] de la vostra cambra forta, incloent les [[Sintaxi de Bases#Propietats de fitxer|propietats del fitxer]].
 2. **Operador** — us permet escollir com comparar les condicions. La llista d'operadors disponibles depèn del tipus de propietat (text, data, número, etc.)
 3. **Valor** — us permet escollir el valor amb el qual esteu comparant. Els valors poden incloure matemàtiques i [[Funcions|funcions]].
 

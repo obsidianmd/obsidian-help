@@ -18,7 +18,7 @@ A mobil és operációs rendszer-specifikus funkciókhoz lásd az alábbi oldala
 - [[Android]]
 - [[Widgetek]]
 - [[Gyors rögzítés]]
-- [[Megosztási lap]]
+- [[Megosztás lap|Megosztási lap]]
 - [[Navigáció]]
 - [[Billentyűzet]]
 

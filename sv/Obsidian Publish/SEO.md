@@ -27,7 +27,7 @@ Sidmetadata kan anpassas med hjälp av [[Egenskaper#Egenskaper för Obsidian Pub
 
 | Egenskap      | Beskrivning                                                                                                       |
 | ------------- | ----------------------------------------------------------------------------------------------------------------- |
-| `publish`     | Se [[Publicera ditt innehåll#Välj automatiskt data att publicera\|Välj automatiskt data att publicera]]. |
+| `publish`     | Se [[Publicera ditt innehåll#Välj data att publicera automatiskt\|Välj automatiskt data att publicera]]. |
 | `permalink`   | Se [[Permalänkar\|Permalänkar]].                                                                                   |
 | `description` | Se [[Förhandsvisning av länkar på sociala medier#Beskrivning\|Beskrivning]].                                                      |
 | `image`       | Se [[Förhandsvisning av länkar på sociala medier#Bild\|Bild]].                                                                  |

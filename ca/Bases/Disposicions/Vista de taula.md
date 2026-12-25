@@ -27,7 +27,7 @@ Els resums estan lligats a la vista, no a la base. Cada vista pot mostrar resums
 2. Seleccioneu ![[lucide-calculator.svg#icon]] **Resumir…**.
 3. Escolliu una de les funcions de resum integrades, o seleccioneu ![[lucide-square-function.svg#icon]] **Afegeix un resum** per definir el vostre propi.
 
-El resum apareix a la part inferior de la columna. Quan els resultats estan [[Vistes#Ordena i agrupa resultats|agrupats]], el resum de cada grup es mostra a la part superior del grup.
+El resum apareix a la part inferior de la columna. Quan els resultats estan [[Vistes#Ordenar i agrupar resultats|agrupats]], el resum de cada grup es mostra a la part superior del grup.
 
 Un cop afegida la barra de resum, podeu afegir més resums per a altres columnes fent clic a la cel·la de resum. La barra de resum s'amaga si s'eliminen tots els resums.
 

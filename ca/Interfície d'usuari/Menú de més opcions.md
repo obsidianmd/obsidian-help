@@ -65,7 +65,7 @@ Fes clic dret a una pestanya per veure tot l'anterior, més aquests elements.
 Fes clic dret al marge buit al costat d'una nota per canviar com es mostra la nota.
 
 - **Longitud de línia llegible** i **Números de línia** canvien la configuració per a totes les notes. **Números de línia** només apareix durant l'edició.
-- **Títol en línia**, **Propietats** i **Retroenllaços** mostren o amaguen aquella part de la nota a la pestanya actual, sense canviar la teva configuració. **Propietats** no apareix en mode de codi font, i **Retroenllaços** necessita el connector Retroenllaços. Consulta [[Retroenllaços#Mostra els retroenllaços en una nota|Mostra els retroenllaços en una nota]].
+- **Títol en línia**, **Propietats** i **Retroenllaços** mostren o amaguen aquella part de la nota a la pestanya actual, sense canviar la teva configuració. **Propietats** no apareix en mode de codi font, i **Retroenllaços** necessita el connector Retroenllaços. Consulta [[Retroenllaços#Mostra els retroenllaços dins una nota|Mostra els retroenllaços en una nota]].
 
 ## Mòbil
 

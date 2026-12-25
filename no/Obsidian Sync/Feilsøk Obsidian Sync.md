@@ -55,7 +55,7 @@ Meeting notes (Conflicted copy MyMacBook2 202411281430).md
 Konfliktfilen inneholder endringene fra enheten der konflikten ble oppdaget. Den opprinnelige filen beholder den fjerne versjonen. Du kan sammenligne begge filene og manuelt slå sammen innholdet.
 
 > [!info]+ Sjekk Sync-loggen
-> For å sjekke når konflikter har oppstått, åpne [[Statusikon og meldinger#Sync activity-logg|Sync-loggen]]. Filtrer etter «Merge Conflicts» eller søk etter «Conflict».
+> For å sjekke når konflikter har oppstått, åpne [[Statusikon og meldinger#Sync-aktivitetslogg|Sync-loggen]]. Filtrer etter «Merge Conflicts» eller søk etter «Conflict».
 
 ### Sync slettet et notat jeg nettopp opprettet på to enheter
 
@@ -65,7 +65,7 @@ Hvis du oppretter et notat lokalt på én enhet og, innen et par minutter, Sync 
 
 ### Sync vil ikke synkronisere mine utvidelser og innstillingsoppdateringer
 
-Obsidian [[Ofte stilte spørsmål#Laster Obsidian Sync innstillingene mine i sanntid?|laster ikke inn alle innstillinger i sanntid]]. Etter at du har oppdatert innstillinger eller utvidelser, må du starte Obsidian på nytt på andre enheter for å se endringene. På mobile enheter kan det hende du må tvangslukke appen.
+Obsidian [[Ofte stilte spørsmål#Laster Obsidian Sync inn innstillingene mine på nytt automatisk?|laster ikke inn alle innstillinger i sanntid]]. Etter at du har oppdatert innstillinger eller utvidelser, må du starte Obsidian på nytt på andre enheter for å se endringene. På mobile enheter kan det hende du må tvangslukke appen.
 
 > [!example]- Endre et tema
 > - På din primære enhet (vanligvis en datamaskin) endrer du temaet tilbake til standard fra et egendefinert tema.
@@ -84,7 +84,7 @@ En annen vanlig årsak er dobbel synkronisering. Dette skjer når Obsidian Sync 
 
 ---
 
-Til slutt kan dette skje når du gjenoppretter en fil på én enhet, men den deretter fjernes fra en sekundær enhet. Dette skjer når filnavnet har [[Statusikon og meldinger#Meldinger om hoppet over|ugyldige tegn]].
+Til slutt kan dette skje når du gjenoppretter en fil på én enhet, men den deretter fjernes fra en sekundær enhet. Dette skjer når filnavnet har [[Statusikon og meldinger#Hoppet over-meldinger|ugyldige tegn]].
 
 ## Android
 

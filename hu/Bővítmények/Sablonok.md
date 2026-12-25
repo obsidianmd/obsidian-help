@@ -6,7 +6,7 @@ publish: true
 mobile: true
 description: 'A Sablonok egy alapbővítmény, amely lehetővé teszi előre meghatározott szövegrészletek beszúrását az aktív jegyzetedbe.'
 ---
-A [[Sablonok]] egy [[Alap bővítmények|alap bővítmény]], amely lehetővé teszi előre meghatározott szövegrészletek beszúrását az aktív jegyzetbe.
+A Sablonok egy [[Alap bővítmények|alap bővítmény]], amely lehetővé teszi előre meghatározott szövegrészletek beszúrását az aktív jegyzetbe.
 
 ## Sablonmappa beállítása
 
@@ -25,7 +25,7 @@ Dinamikus információkat adhat a sablonjaihoz _sablonváltozók_ használatáva
 
 A `{{date}}` és `{{time}}` egyaránt lehetővé teszi az alapértelmezett formátum megváltoztatását egy _formátumsztring_ segítségével.
 
-A formátumsztring beállításához adjon hozzá egy kettőspontot (`:`) és utána egy [Moment.js formátumtoken](https://momentjs.com/docs/#/displaying/format/) karakterláncot, például `{{date:YYYY-MM-DD}}`.
+A formátumsztring beállításához adjon hozzá egy kettőspontot (`:`) és utána egy [Moment.js formátumtokenekből](https://momentjs.com/docs/#/displaying/format/) álló karakterláncot, például `{{date:YYYY-MM-DD}}`.
 
 A `{{date}}` és `{{time}}` formátumsztringekkel ugyanúgy használható, például `{{time:YYYY-MM-DD}}`.
 
@@ -77,18 +77,18 @@ tags:
 
 ## Sablon beszúrása az aktív jegyzetbe
 
-> [!todo] Sablon beszúrása előtt [[#Sablonmappa beállítása|állítsa be a sablonmappát]]. A **Sablon beszúrása** parancs csak akkor jelenik meg, ha már beállította a sablonmappát, és éppen egy jegyzetet szerkeszt.
+> [!todo] Sablon beszúrása előtt kövesse a [[#Sablonmappa beállítása]] szakasz lépéseit. A **Sablon beszúrása** parancs csak akkor jelenik meg, ha már beállította a sablonmappát, és éppen egy jegyzetet szerkeszt.
 
-1. A szalagon válassza a **Sablon beszúrása** lehetőséget.
+1. Nyissa meg a [[Parancspaletta|Parancspalettát]], és futtassa a **Sablonok: Sablon beszúrása** parancsot.
 2. Válassza ki a sablont, amelyet az aktív jegyzet kurzorpozíciójába szeretne beszúrni.
 
-Sablon beszúrásához a [[Parancspaletta]] vagy [[Gyorsbillentyűk#Gyorsbillentyű beállítása|egyéni billentyűkombináció]] használatával alkalmazza a `Sablonok: Sablon beszúrása` parancsot.
+Ha billentyűkombinációval szeretne sablont beszúrni, [[Gyorsbillentyűk#Gyorsbillentyű beállítása|állítson be egy gyorsbillentyűt]] a `Sablonok: Sablon beszúrása` parancshoz.
 
 A sablon tartalma az aktuális kurzorpozícióba kerül beszúrásra. Ha a kurzor nem a jegyzet törzsében van, a tartalom az utolsó kurzorpozícióba kerül.
 
 Ha minden új jegyzetet ugyanabból a sablonból szeretne létrehozni, állítson be egy [[Beállítások#Alapértelmezett sablon az új jegyzetekhez|alapértelmezett sablont az új jegyzetekhez]].
 
-### Sablon tulajdonságok
+### Sablontulajdonságok
 
 ![[Tulajdonságok#^templates-properties]]
 

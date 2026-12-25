@@ -2,7 +2,7 @@
 permalink: plugins/canvas
 mobile: true
 ---
-Canvas er en [[Kjerneutvidelser|kjerneutvidelse]] for visuell notatskriving. Den gir deg uendelig plass til å legge ut notater og koble dem til andre notater, vedlegg og nettsider.
+Canvas er et [[Kjerneutvidelser|grunntillegg]] for visuell notatskriving. Den gir deg uendelig plass til å legge ut notater og koble dem til andre notater, vedlegg og nettsider.
 
 Å organisere notatene dine i et 2D-rom hjelper deg med å se og forstå sammenhengene mellom dem. Koble notater med linjer og grupper relaterte notater sammen.
 
@@ -12,9 +12,9 @@ Obsidian lagrer Canvas-filer som `.canvas`-filer ved bruk av det åpne [JSON Can
 
 For å begynne å bruke Canvas må du først opprette en fil som holder Canvas-innholdet ditt. Du kan opprette en ny Canvas ved hjelp av følgende metoder.
 
-**Kommandopalett:**
+**Kommandovelger:**
 
-1. Åpne [[Kommandovelger|kommandopaletten]].
+1. Åpne [[Kommandovelger|kommandovelgeren]].
 2. Velg **Canvas: Opprett ny Canvas** for å opprette en Canvas i samme mappe som den aktive filen.
 
 **Filutforsker:**
@@ -22,11 +22,7 @@ For å begynne å bruke Canvas må du først opprette en fil som holder Canvas-i
 - I [[Filutforsker|filutforskeren]], høyreklikk på mappen du vil opprette Canvas i.
 - Velg **Ny Canvas**.
 
-**Verktøylinje:**
-
-- I den vertikale verktøylinjen, velg **Opprett ny Canvas** ![[lucide-layout-dashboard.svg#icon]] for å opprette en Canvas i samme mappe som den aktive filen.
-
-> [!note] .canvas-filtypen
+> [!note] Filendelsen .canvas
 > Obsidian lagrer Canvas-dataene dine som `.canvas`-filer ved bruk av et åpent filformat kalt [JSON Canvas](https://jsoncanvas.org/).
 
 ## Legg til kort
@@ -60,23 +56,23 @@ For å legge til et notat fra hvelvet ditt i Canvas:
 
 Du kan også legge til notater fra Canvas-kontekstmenyen:
 
-1. Høyreklikk på Canvas og velg **Legg til notat fra vault**.
+1. Høyreklikk på Canvas og velg **Legg til notat fra hvelvet**.
 2. Velg notatet du vil legge til.
 
 Du kan også dra notater fra [[Filutforsker|filutforskeren]] inn i Canvas.
 
 For å bare vise en del av et notat i et kort, høyreklikk på kortet og velg **Avgrens til overskrift...** eller **Avgrens til blokk...**. Velg deretter overskriften eller blokken.
 
-### Legg til kort fra media
+### Legg til kort fra medier
 
-For å legge til media fra hvelvet ditt i Canvas:
+For å legge til medier fra hvelvet ditt i Canvas:
 
 1. Velg eller dra bildefilikonet nederst på Canvas.
 2. Velg mediefilen du vil legge til.
 
-Du kan også legge til media fra Canvas-kontekstmenyen:
+Du kan også legge til medier fra Canvas-kontekstmenyen:
 
-1. Høyreklikk på Canvas og velg **Legg till media fra vault**.
+1. Høyreklikk på Canvas og velg **Legg til medier fra hvelvet**.
 2. Velg mediefilen du vil legge til.
 
 Du kan også dra mediefiler fra [[Filutforsker|filutforskeren]] inn i Canvas.
@@ -85,7 +81,7 @@ Du kan også dra mediefiler fra [[Filutforsker|filutforskeren]] inn i Canvas.
 
 For å bygge inn en nettside i Canvas:
 
-1. Høyreklikk på Canvas og velg **Legg till hjemmeside**.
+1. Høyreklikk på Canvas og velg **Legg til nettside**.
 2. Skriv inn URL-en til nettsiden og velg **Lagre**.
 
 Du kan også velge en URL i nettleseren din og deretter dra den inn i Canvas for å bygge den inn i et kort.
@@ -127,7 +123,7 @@ Du kan også velge **Fjern** ![[lucide-trash-2.svg#icon]] i valgkontrollene over
 
 ### Bytt kort
 
-Du kan bytte et notat- eller mediakort med et annet kort av samme type.
+Du kan bytte et notat- eller mediekort med et annet kort av samme type.
 
 For å bytte et notatkort:
 
@@ -137,9 +133,9 @@ For å bytte et notatkort:
 
 ## Velg kort
 
-Velg individuelle kort, eller dra et utvalg rundt flere kort.
+Marker enkeltkort, eller dra en markering rundt flere kort.
 
-Du kan også legge til og fjerne kort fra et eksisterende utvalg ved å trykke `Shift` og velge dem.
+Du kan også legge til og fjerne kort fra en eksisterende markering ved å holde inne `Shift` og markere kortene.
 
 Trykk `Ctrl+a` (eller `Cmd+a` på macOS) for å velge alle kort i Canvas.
 
@@ -153,15 +149,15 @@ Trykk `Alt` (eller `Option` på macOS) og dra for å duplisere utvalget.
 
 Du kan trykke `Shift` mens du drar for å bare flytte i én retning.
 
-Trykk `Space` mens du flytter et utvalg for å deaktivere snapping.
+Trykk `Space` mens du flytter et utvalg for å deaktivere festing.
 
-Å velge et kort flytter det til forsiden.
+Når du markerer et kort, flyttes det fremst.
 
 ### Endre størrelse på et kort
 
 Dra en av kortets kanter for å endre størrelsen.
 
-Du kan trykke `Space` mens du endrer størrelse for å deaktivere snapping.
+Du kan trykke `Space` mens du endrer størrelse for å deaktivere festing.
 
 For å beholde sideforholdet mens du endrer størrelse, trykk `Shift` mens du endrer størrelse.
 
@@ -169,8 +165,8 @@ For å beholde sideforholdet mens du endrer størrelse, trykk `Shift` mens du en
 
 For å stille opp flere kort, velg to eller flere kort. I valgkontrollene, velg **Juster**, og velg deretter et alternativ.
 
-- **Align venstre**, **Align senter** og **Align høyre** stiller kortene opp på en vertikal linje.
-- **Align opp**, **Align midt** og **Align nede** stiller kortene opp på en horisontal linje.
+- **Juster til venstre**, **Midtstill** og **Juster til høyre** stiller kortene opp på en vertikal linje.
+- **Juster til toppen**, **Midtstill vertikalt** og **Juster til bunnen** stiller kortene opp på en horisontal linje.
 - **Ordne i en rad**, **Ordne i en kolonne** og **Ordne i et rutenett** flytter kortene til det oppsettet.
 - **Fordel horisontalt** og **Fordel vertikalt** fordeler kortene jevnt.
 - **Blokkjuster horisontalt** og **Blokkjuster vertikalt** endrer størrelsen på hvert kort slik at det fyller hele bredden eller høyden av utvalget.
@@ -218,11 +214,11 @@ For å sette etikett på en forbindelse:
 1. Dobbeltklikk på linjen.
 2. Skriv inn etiketten og trykk deretter `Escape` eller velg hvor som helst på Canvas.
 
-Du kan også sette etikett på en forbindelse ved å velge den og deretter velge **Rediger label** fra valgkontrollene.
+Du kan også sette etikett på en forbindelse ved å velge den og deretter velge **Rediger etikett** fra valgkontrollene.
 
-For å redigere en forbindelsesetikett, dobbeltklikk på linjen, eller høyreklikk på linjen og velg **Rediger label**.
+For å redigere en forbindelsesetikett, dobbeltklikk på linjen, eller høyreklikk på linjen og velg **Rediger etikett**.
 
-For å fjerne en etikett, velg forbindelsen og velg deretter **Fjern label** i valgkontrollene.
+For å fjerne en etikett, velg forbindelsen og velg deretter **Fjern etikett** i valgkontrollene.
 
 ### Endre retningen på en forbindelse
 
@@ -265,9 +261,9 @@ For å endre bakgrunnen, velg gruppen og velg deretter **Rediger bakgrunn**.
 
 - **Erstatt bakgrunn** velger et annet bilde.
 - **Fjern bakgrunn** fjerner bildet.
-- **Dekk** gjør at bildet fyller gruppen.
+- **Fyll** gjør at bildet fyller gruppen.
 - **Behold størrelsesforhold** beholder proporsjonene til bildet.
-- **Gjenta** legger bildet side ved side over gruppen.
+- **Gjenta** gjentar bildet som fliser over hele gruppen.
 
 ## Naviger i Canvas
 
@@ -300,7 +296,7 @@ For å endre zoomnivået tilbake til standard, velg **Tilbakestill zoom** i zoom
 
 ### Hopp til en gruppe
 
-For å flytte rett til en gruppe i en stor Canvas, åpne kommandopaletten og velg **Canvas: Hopp til gruppe**. En liste over gruppene i Canvas vises. Velg gruppen du vil gå til, og Canvas flytter seg for å sentrere på den.
+For å flytte rett til en gruppe i en stor Canvas, åpne kommandovelgeren og velg **Canvas: Hopp til gruppe**. En liste over gruppene i Canvas vises. Velg gruppen du vil gå til, så flyttes visningen slik at gruppen blir midtstilt.
 
 ## Canvas-innstillinger
 
@@ -315,7 +311,7 @@ Velg **Canvas-innstillinger** ![[lucide-settings.svg#icon]] over Canvas-kontroll
 Du kan eksportere en Canvas som et PNG-bilde på skrivebord. Eksportering av bilde er ikke tilgjengelig i Obsidian-appen på mobil.
 
 1. Åpne Canvas-en du vil eksportere.
-2. Åpne kommandopaletten og velg **Canvas: Eksporter som bilde**.
+2. Åpne kommandovelgeren og velg **Canvas: Eksporter som bilde**.
 3. Velg innstillingene dine.
     - **Visningsområde** angir hva som skal eksporteres. Velg **Hele Canvas** for hele Canvas, eller **Kun visningsområde** for den delen du kan se nå.
     - **Zoom** angir bildekvaliteten. Høyere zoom gir et større, skarpere bilde. Dialogboksen viser den estimerte bildestørrelsen.
@@ -338,11 +334,11 @@ På skrivebord, velg **Canvas-hjelp** ![[lucide-help-circle.svg#icon]] under Can
 
 ## Bygg inn en Canvas
 
-Du kan bygge inn en Canvas i et notat ved hjelp av standard innebyggingssyntaks. For mer informasjon, se [[Bygge inn filer#Embed a canvas in a note|Bygg inn en Canvas i et notat]].
+Du kan bygge inn en Canvas i et notat ved hjelp av standard innebyggingssyntaks. For mer informasjon, se [[Bygge inn filer#Bygg inn en Canvas i et notat|Bygg inn en Canvas i et notat]].
 
 ## Bruke Canvas på mobil
 
-Når du åpner en Canvas på en telefon eller nettbrett, viser Obsidian tre hint.
+Når du åpner en Canvas på en telefon eller et nettbrett, viser Obsidian tre hint.
 
 - **Dra for å panorere**
 - **Knip for å zoome**
@@ -353,9 +349,9 @@ Når du åpner en Canvas på en telefon eller nettbrett, viser Obsidian tre hint
 Trykk og hold på et tomt område av Canvas. Menyen har disse elementene.
 
 - **Legg til kort** legger til et tekstkort.
-- **Legg til notat fra vault** legger til et notat fra hvelvet ditt.
-- **Legg till media fra vault** legger til media fra hvelvet ditt.
-- **Legg till hjemmeside** bygger inn en nettside.
+- **Legg til notat fra hvelvet** legger til et notat fra hvelvet ditt.
+- **Legg til medier fra hvelvet** legger til medier fra hvelvet ditt.
+- **Legg til nettside** bygger inn en nettside.
 - **Opprett gruppe** oppretter en tom gruppe.
 - **Fest til rutenett**, **Fest til objekter** og **Skrivebeskyttet** er de samme alternativene som i **Canvas-innstillinger**.
 
@@ -365,7 +361,7 @@ Du kan legge til kort fra Canvas-menyen. Du kan også velge et ikon nederst på 
 
 - Det tomme filikonet legger til et tekstkort.
 - Dokumentikonet legger til et notat fra hvelvet ditt.
-- Bildeikonet legger til media fra hvelvet ditt.
+- Bildeikonet legger til medier fra hvelvet ditt.
 
 ### Arbeid med et valgt kort
 
@@ -406,10 +402,10 @@ For å redigere et tekstkort eller et notatkort, bruk en av metodene.
 ### Sett etikett på en forbindelse
 
 1. Trykk på linjen for å velge den.
-2. I verktøylinjen, velg **Rediger label** ![[lucide-square-pen.svg#icon]]. Tastaturet åpnes.
+2. I verktøylinjen, velg **Rediger etikett** ![[lucide-square-pen.svg#icon]]. Tastaturet åpnes.
 3. Skriv inn etiketten.
 
-For å fjerne en etikett, trykk på linjen og velg deretter **Fjern label** i verktøylinjen.
+For å fjerne en etikett, trykk på linjen og velg deretter **Fjern etikett** i verktøylinjen.
 
 ### Endre retningen på en forbindelse
 
@@ -421,7 +417,7 @@ For å fjerne en etikett, trykk på linjen og velg deretter **Fjern label** i ve
 
 Trykk og hold på en linje som forbinder to kort. Menyen har disse elementene.
 
-- **Rediger label** legger til eller endrer etiketten på linjen.
+- **Rediger etikett** legger til eller endrer etiketten på linjen.
 - **Følg forbindelse** flytter Canvas til kortet i den motsatte enden av linjen.
 - **Fjern** sletter forbindelsen.
 
@@ -430,7 +426,7 @@ Trykk og hold på en linje som forbinder to kort. Menyen har disse elementene.
 1. Trykk på et kort for å velge det.
 2. Dra en av sirklene på kantene til et annet kort.
 
-Hvis du drar linjen og slipper den i et tomt område, åpnes en meny med **Legg til kort** og **Legg til notat fra vault**. Velg et alternativ for å legge til et kort i enden av linjen.
+Hvis du drar linjen og slipper den i et tomt område, åpnes en meny med **Legg til kort** og **Legg til notat fra hvelvet**. Velg et alternativ for å legge til et kort i enden av linjen.
 
 ### Koble fra kort
 

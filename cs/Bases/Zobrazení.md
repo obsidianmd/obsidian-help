@@ -47,7 +47,7 @@ Zobrazení mohou být zobrazena s různými rozvrženími, včetně ![[lucide-ta
 | [[Zobrazení Tabulka\|Tabulka]]     | Zobrazení souborů jako řádků v tabulce. Sloupce jsou naplněny z [[Vlastnosti\|vlastností]] ve vašich poznámkách.              | 1.9                 |
 | [[Zobrazení Karty\|Karty]]         | Zobrazení souborů jako mřížky karet. Umožňuje vytvářet zobrazení podobná galerii s obrázky.                                  | 1.9                 |
 | [[Zobrazení Seznam\|Seznam]]       | Zobrazení souborů jako [[Základní syntaxe formátování#Seznamy\|seznam]] s odrážkami nebo čísly.                               | 1.10                |
-| [[Zobrazení Kanban\|Kanban]]       | Zobrazení souborů jako karet uspořádaných do sloupců na základě seskupené vlastnosti.                                         | 1.14                |
+| [[Kanban zobrazení\|Kanban]]       | Zobrazení souborů jako karet uspořádaných do sloupců na základě seskupené vlastnosti.                                         | 1.14                |
 | [[Zobrazení Mapa\|Mapa]]           | Zobrazení souborů jako špendlíků na interaktivní mapě. Vyžaduje plugin Mapy.                                                 | 1.10                |
 
 

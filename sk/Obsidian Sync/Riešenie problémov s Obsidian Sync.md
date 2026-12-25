@@ -55,7 +55,7 @@ Meeting notes (Conflicted copy MyMacBook2 202411281430).md
 Konfliktný súbor obsahuje zmeny zo zariadenia, na ktorom bol konflikt zistený. Pôvodný súbor si ponechá vzdialenú verziu. Môžete porovnať oba súbory a manuálne zlúčiť obsah.
 
 > [!info]+ Skontrolujte záznam synchronizácií
-> Ak chcete skontrolovať, kedy nastali konflikty, otvorte [[Ikona stavu a správy#Synchronizovať aktivitu|záznam synchronizácií]]. Filtrujte podľa „Merge Conflicts" alebo hľadajte „Conflict".
+> Ak chcete skontrolovať, kedy nastali konflikty, otvorte [[Ikona stavu a správy#Záznam aktivity synchronizácie|záznam synchronizácií]]. Filtrujte podľa „Merge Conflicts" alebo hľadajte „Conflict".
 
 ### Sync odstránil poznámku, ktorú som práve vytvoril na dvoch zariadeniach
 
@@ -65,7 +65,7 @@ Ak vytvoríte poznámku lokálne na jednom zariadení a v priebehu niekoľkých 
 
 ### Sync nesynchronizuje moje aktualizácie pluginov a nastavení
 
-Obsidian [[Často kladené otázky#Načítava Obsidian Sync moje nastavenia živým obnovením?|nenačítava všetky nastavenia v reálnom čase]]. Po aktualizácii nastavení alebo pluginov musíte Obsidian na ostatných zariadeniach reštartovať, aby sa zmeny prejavili. Na mobilných zariadeniach možno budete musieť aplikáciu vynútene ukončiť.
+Obsidian [[Často kladené otázky#Načítava Obsidian Sync moje nastavenia v reálnom čase?|nenačítava všetky nastavenia v reálnom čase]]. Po aktualizácii nastavení alebo pluginov musíte Obsidian na ostatných zariadeniach reštartovať, aby sa zmeny prejavili. Na mobilných zariadeniach možno budete musieť aplikáciu vynútene ukončiť.
 
 > [!example]- Zmena témy
 > - Na primárnom zariadení (zvyčajne počítač) zmeníte tému späť na predvolenú z vlastnej témy.

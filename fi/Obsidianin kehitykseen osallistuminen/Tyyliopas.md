@@ -4,12 +4,12 @@ publish: true
 mobile: true
 description: Tämä sivu selittää tukidokumentaatiomme kirjoittamisessa käytettävän tyylioppaan.
 ---
-Obsidianin dokumentaatio noudattaa tällä sivulla lueteltuja tyylioppaita. Nämä ohjeet perustuvat alan parhaisiin käytäntöihin, erityisesti [Googlen kehittäjädokumentaation tyylioppaaseen](<https://developers.google.com/style>) ja [Microsoftin tyylioppaaseen](https://learn.microsoft.com/en-us/style-guide/). Tapauksissa, joita ei käsitellä alla, voit hyödyntää näitä ulkoisia oppaita toissijaisina lähteinä.
+Obsidianin dokumentaatio noudattaa tällä sivulla lueteltuja tyyliohjeita. Nämä ohjeet perustuvat alan parhaisiin käytäntöihin, erityisesti [Googlen kehittäjädokumentaation tyylioppaaseen](<https://developers.google.com/style>) ja [Microsoftin tyylioppaaseen](https://learn.microsoft.com/en-us/style-guide/). Tapauksissa, joita ei käsitellä alla, voit hyödyntää näitä ulkoisia oppaita toissijaisina lähteinä.
 
 > [!tip]- Osallistu
-> Suurin osa dokumentaatiosta oli olemassa ennen tämän tyylioppaiden luomista.
+> Suurin osa dokumentaatiosta oli olemassa ennen tämän tyylioppaan luomista.
 > 
-> Jos löydät tämän tyylioppaiden vastaisia kohtia, [luo ongelmaraportti](https://github.com/obsidianmd/obsidian-docs/issues/new) ja lähetä pull request osoitteeseen [obsidianmd/obsidian-docs](https://github.com/obsidianmd/obsidian-docs).
+> Jos löydät tämän tyylioppaan vastaisia kohtia, [luo ongelmaraportti](https://github.com/obsidianmd/obsidian-docs/issues/new) ja lähetä muutospyyntö repositorioon [obsidianmd/obsidian-docs](https://github.com/obsidianmd/obsidian-docs).
 
 ## Termistö ja kielioppi
 
@@ -20,17 +20,17 @@ Englanninkielisessä dokumentaatiossamme suositellaan käyttämään [Global Eng
 - Idiomien ja kulttuurisidonnaisten ilmausten välttämistä
 - Aktiivimuodon ja suoran lauserakenteen käyttämistä
 - Yksinkertaisten, yleisten sanojen suosimista monimutkaisen termistön sijaan
-- Selkeää ilmaisua vihjailun sijaan
+- Asioiden sanomista suoraan sen sijaan, että ne jätettäisiin pääteltäviksi
 - Oikeinkirjoituskäytännöissä käytetään amerikkalaista englantia (esim. 'organize' eikä 'organise').
 
 ### Termit
 
-- Suosi "keyboard shortcut" sijaan "hotkey". Käytä Hotkey-termiä, kun viitataan nimenomaiseen ominaisuuteen.
+- Suosi ilmausta "keyboard shortcut" ilmauksen "hotkey" sijaan. Käytä Hotkey-termiä, kun viitataan nimenomaiseen ominaisuuteen.
 - Suosi "the Obsidian app" mobiilissa ja "the Obsidian application" työpöydällä.
-- Suosi "sync" tai "syncing" sijaan "synchronise" tai "synchronising".
-- Suosi "search term" sijaan "search query".
-- Suosi "heading" sijaan "header", kun viitataan osion esittelytekstiin.
-- Suosi "maximum" sijaan "max" ja "minimum" sijaan "min".
+- Suosi muotoja "sync" ja "syncing" muotojen "synchronise" ja "synchronising" sijaan.
+- Suosi ilmausta "search term" ilmauksen "search query" sijaan.
+- Suosi sanaa "heading" sanan "header" sijaan, kun viitataan osion esittelytekstiin.
+- Suosi muotoja "maximum" ja "minimum" lyhenteiden "max" ja "min" sijaan.
 
 ### Tuotteiden nimet
 
@@ -45,23 +45,23 @@ _Laitekohtaisen kokoonpanon mahdollistamiseksi Obsidian Sync ei synkronoi omia a
 ### Käyttöliittymä ja vuorovaikutus
 
 - Käytä **lihavointia** ilmaisemaan painikkeen tekstiä
-- Suosi "select" sijaan "tap" tai "click".
+- Suosi sanaa "select" sanojen "tap" ja "click" sijaan.
 	- Mobiilikohtaisissa ohjeissa "tap" on hyväksyttävä kuvattaessa kosketusvuorovaikutuksia, koska "click" ei ole käytettävissä.
-- Suosi "sidebar" sijaan "side bar".
-- Suosi "perform" sijaan "invoke" ja "execute", kun viitataan komentoihin tai toimintoihin.
+- Suosi muotoa "sidebar" muodon "side bar" sijaan.
+- Suosi sanaa "perform" sanojen "invoke" ja "execute" sijaan, kun viitataan komentoihin tai toimintoihin.
 
 Kun viitataan useisiin peräkkäisiin käyttöliittymätoimintoihin, käytä → (U+2192) -symbolia. Esimerkiksi "**[[Asetukset]] → Yhteisön lisäosat**".
 
 ### Muistiinpanot, tiedostot ja kansiot
 
-- Käytä "muistiinpano", kun viitataan Markdown-tiedostoon holvissa.
-- Käytä "tiedosto", kun viitataan muihin tiedostopäätteisiin kuin Markdown.
-- Suosi "muistiinpanon nimi" sijaan "muistiinpanon otsikko".
-- Suosi "aktiivinen muistiinpano" sijaan "nykyinen muistiinpano".
-- Suosi "kansio" sijaan "hakemisto".
-- Suosi "tiedostotyyppi" sijaan "tiedostomuoto", ellei nimenomaisesti viitata tiedoston sisällön dataformaattiin.
+- Käytä sanaa "muistiinpano", kun viitataan Markdown-tiedostoon holvissa.
+- Käytä sanaa "tiedosto", kun viitataan tiedostoihin, joiden tiedostopääte on muu kuin Markdown-tiedoston pääte.
+- Suosi ilmausta "muistiinpanon nimi" ilmauksen "muistiinpanon otsikko" sijaan.
+- Suosi ilmausta "aktiivinen muistiinpano" ilmauksen "nykyinen muistiinpano" sijaan.
+- Suosi sanaa "kansio" sanan "hakemisto" sijaan.
+- Suosi sanaa "tiedostotyyppi" sanan "tiedostomuoto" sijaan, ellei nimenomaisesti viitata tiedoston sisällön dataformaattiin.
 
-Kun siirrytään muistiinpanojen välillä, käytä "avaa" jos kohde on piilotettu, ja "vaihda" jos sekä lähde- että kohdemuistiinpanot ovat auki erillisissä jakaumissa.
+Kun siirrytään muistiinpanojen välillä, käytä sanaa "avaa", jos kohde on piilotettu, ja sanaa "vaihda", jos sekä lähde- että kohdemuistiinpano ovat auki eri ruuduissa.
 
 ### Asetusten viitedokumentaatio
 
@@ -75,16 +75,19 @@ Harkitse vinkki-nostolaatikon käyttämistä, jos haluat kiinnittää huomion ti
 
 ### Suuntaa ilmaisevat termit
 
-Yhdistä suuntaa ilmaisevat termit yhdysmerkillä, kun käytät niitä adjektiiveina. Vältä yhdysmerkkiä, kun suuntaa käytetään substantiivina.
+Yhdistä englannin suuntaa ilmaisevat termit yhdysmerkillä, kun käytät niitä adjektiiveina. Vältä yhdysmerkkiä, kun suuntaa käytetään substantiivina.
 
 **Suositeltu:**
 
-- Valitse **[[Asetukset]]** vasemmasta alakulmasta.
-- Valitse **[[Asetukset]]** vasemmasta alareunasta.
+- Valitse **[[Asetukset]]** vasemmasta alakulmasta (englanniksi "in the bottom-left corner").
+- Valitse **[[Asetukset]]** vasemmasta alareunasta (englanniksi "in the bottom left").
 
 **Ei suositeltu:**
 
-- Valitse **[[Asetukset]]** vasemman alakulman kohdalta (virheellinen muoto).
+- Valitse **[[Asetukset]]** vasemmasta alakulmasta (englanniksi "in the bottom left corner").
+- Valitse **[[Asetukset]]** vasemmasta alareunasta (englanniksi "in the bottom-left").
+
+Suosi muotoja "upper-left" ja "upper-right" muotojen "top-left" ja "top-right" sijaan.
 
 Älä ilmaise suuntaa viitatessasi asetuksiin. Asetusvalitsimen sijainti riippuu laitteesta.
 
@@ -96,7 +99,7 @@ Yhdistä suuntaa ilmaisevat termit yhdysmerkillä, kun käytät niitä adjektiiv
 
 - Valitse **Valitse** kohdan **Valitse etäholvi** oikealta puolelta.
 
-Käytä "yläpuolella" ja "alapuolella" kuvattaessa pystysuuntaisia suhteita käyttöliittymäelementeissä. Vältä epämääräisiä ilmauksia.
+Käytä "yläpuolella" ja "alapuolella" kuvattaessa pystysuuntaisia suhteita käyttöliittymäelementeissä. Vältä ilmauksia "ylhäällä" ja "alhaalla", sillä niiden merkitys riippuu asiayhteydestä.
 
 **Suositeltu:**
 
@@ -105,16 +108,16 @@ Käytä "yläpuolella" ja "alapuolella" kuvattaessa pystysuuntaisia suhteita kä
 
 **Ei suositeltu:**
 
-- Hakukenttä on ylhäällä tiedostoluettelosta.
+- Hakukenttä on ylhäällä tiedostoluetteloon nähden.
 - Lisää vaihtoehtoja on alhaalla.
 
 ### Ohjeet
 
 Käytä imperatiivimuotoa oppaiden nimissä, osio-otsikoissa ja vaiheittaisissa ohjeissa. Imperatiivimuoto on tiivis ja toimintaan suuntautunut, mikä on suoraviivaisempaa ohjeita seuraaville käyttäjille.
 
-- Suosi "Ota käyttöön" sijaan "Käyttöönotto"
-- Suosi "Siirrä tiedosto" sijaan "Tiedoston siirtäminen"
-- Suosi "Tuo muistiinpanosi" sijaan "Muistiinpanojen tuominen"
+- Suosi muotoa "Määritä" muodon "Määrittäminen" sijaan
+- Suosi muotoa "Siirrä tiedosto" muodon "Tiedoston siirtäminen" sijaan
+- Suosi muotoa "Tuo muistiinpanosi" muodon "Muistiinpanojen tuominen" sijaan
 
 ### Virkemuoto
 
@@ -214,7 +217,7 @@ Käytä ajatusviivoja (—) erottamaan lihavoidut termit kuvauksistaan luetteloi
 
 **Ei suositeltu:**
 
-- [[Luo kanta]] — Opi luomaan ja upottamaan tietokanta.
+- [[Luo kanta]] — Opi luomaan ja upottamaan kanta.
 
 ### Kuvat
 
@@ -302,13 +305,13 @@ Käytä `Työpöytä` ja `Mobiili` alaotsikkoina alustakohtaisten ohjeiden tai o
 
 **Suositeltu:**
 ```md
-## Nauhavalikko mukauttaminen
+## Nauhavalikon mukauttaminen
 
 ### Työpöytä
 
 Työpöytäversiossa voit mukauttaa nauhaa seuraavasti:
 
-- Järjestä nauhatoimintojen järjestys raahaamalla ja pudottamalla kuvakkeita.
+- Muuta nauhavalikon toimintojen järjestystä raahaamalla ja pudottamalla kuvakkeita.
 - Piilota tietyt toiminnot napsauttamalla hiiren oikealla painikkeella tyhjää tilaa ja poistamalla valinta piilotettavien toimintojen kohdalta.
 
 ### Mobiili
@@ -317,7 +320,7 @@ Mobiiliversiossa voit mukauttaa nauhaa asetusten kautta:
 
 1. Avaa **[[Asetukset]]**.
 2. Siirry kohtaan **Käyttöliittymä**.
-3. Valitse **Nauhavalikko**.
+3. Valitse **Nauhavalikon asetukset**.
 ```
 
 > [!info]+ Milloin luoda erilliset osiot?
@@ -329,14 +332,14 @@ Sisällytä kuvakkeita ja kuvia silloin, kun ne helpottavat sellaisten asioiden 
 
 - Kuvan tulisi helpottaa sen ohessa olevan tekstin ymmärtämistä.
 
- **Esimerkki**: Kun [[Sanamäärä]]-lisäosa on käytössä, se luo uuden merkinnän alareunan tilariville.
+ **Esimerkki**: Kun [[Sanamäärä]]-lisäosa on käytössä, se luo uuden merkinnän alareunan tilapalkkiin.
  
 ![[Style-guide-zoomed-example.png#interface|300]]
 
 - Kuvien tulisi olla joko `.png`- tai `.svg`-muodossa.
-- Jos kuva näyttää liian suurelta muistiinpanossa, pienennä sitä Obsidianin ulkopuolella tai säädä sen mittoja, kuten kohdassa [[Upota tiedostoja#Upota kuva muistiinpanoon|kuvan upottaminen muistiinpanoon]] selitetään.
+- Jos kuva näyttää liian suurelta muistiinpanossa, pienennä sitä Obsidianin ulkopuolella tai säädä sen mittoja, kuten kohdassa [[Upota tiedostoja#Kuvan upottaminen muistiinpanoon|kuvan upottaminen muistiinpanoon]] selitetään.
 - Harvinaisissa tapauksissa erityisen suuret tai monimutkaiset kuvat voidaan sijoittaa [[Nostolaatikot#Kutistettavat nostolaatikot|kutistettavaan nostolaatikkoon]].
-- Ponnahdusikkunoissa tai modeissa kuvan tulisi näyttää koko Obsidian-sovellusikkuna.
+- Ponnahdusikkunoita tai modaalisia ikkunoita esiteltäessä kuvan tulisi näyttää koko Obsidian-sovellusikkuna.
  ![[Style-guide-modal-example.png#interface]]
 
 ### Kuvakkeet
@@ -358,7 +361,7 @@ Sisällytä kuvakkeita ja kuvia silloin, kun ne helpottavat sellaisten asioiden 
 
 > [!info]- Koon ja viivan leveyden säätäminen SVG:ssä
 > ```html
-> <svg xmlns="http://www.w3.org/2000/svg" width="LEVEYS" height="KORKEUS" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="VIIVAN-LEVEYS" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layout-dashboard"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
+> <svg xmlns="http://www.w3.org/2000/svg" width="WIDTH" height="HEIGHT" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="STROKE-WIDTH" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layout-dashboard"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
 >```
 
 - Käytä upotetuissa kuvissa `icon`-ankkuria säätääksesi kuvakkeen ympärillä olevaa välistystä niin, että se kohdistuu siististi ympäröivän tekstin kanssa.
@@ -373,29 +376,29 @@ Kuvien ankkuritunnisteita on käytettävissä koristeellisten muutosten lisääm
 > [!warning] Visuaalisen muokkauksen varoitus
 > Kuvakkeiden ankkuritunnisteet eivät näy oikein **visuaalisessa muokkauksessa.** Käytä **lukutilaa** varmistaaksesi, että ankkuritunniste on otettu käyttöön.
 
-**Icon**
+**Kuvake**
 
 `![[lucide-menu.svg#icon]]`
 
-Icon-ankkuritunniste varmistaa oikean pystysuoran kohdistuksen kuvakkeille, joita käytetään osoittamaan käyttöliittymäelementtejä.
+`icon`-ankkuritunniste varmistaa oikean pystysuoran kohdistuksen kuvakkeille, joita käytetään osoittamaan käyttöliittymäelementtejä.
 
 Ensimmäinen valikkokuvake käyttää ankkuritunnistetta ![[lucide-menu.svg#icon]], kun taas toinen valikkokuvake ( ![[lucide-menu.svg]] ) ei käytä.
 
-**Interface**
+**Käyttöliittymä**
 
 `![[Vault picker.png#interface]]`
 
-Interface-ankkuritunniste lisää kuvan ympärille koristeellisen varjon. Ensimmäisessä kuvassa interface-ankkuritunniste on käytössä.
+`interface`-ankkuritunniste lisää kuvan ympärille koristeellisen varjon. Ensimmäisessä kuvassa interface-ankkuritunniste on käytössä.
 ![[Vault picker.png#interface]]
 Sen sijaan toisessa kuvassa interface-ankkuritunnistetta ei ole käytetty.
 
 ![[Vault picker.png]]
 
-**Outline**
+**Reunus**
 
 `![[Backlinks.png#outline]]`
 
-Outline-ankkuritunniste lisää kuvan ympärille hienovaraisen reunan. Ensimmäisessä kuvassa outline-ankkuritunniste on käytössä.
+`outline`-ankkuritunniste lisää kuvan ympärille hienovaraisen reunan. Ensimmäisessä kuvassa outline-ankkuritunniste on käytössä.
 
 > [!tip] Tarkkaile kuvan vasenta alareunaa nähdäksesi eron.
 
@@ -407,7 +410,7 @@ Toisessa kuvassa outline-ankkuritunnistetta ei ole käytetty.
 
 ### Optimointi
 
-Kuvat hidastavat sivun latausaikaa ja vievät arvokasta [[Johdanto Obsidian Publishiin|Publishin]] tallennustilaa. Kuvien optimointi mahdollistaa tiedostokoon pienentämisen säilyttäen samalla kuvan visuaalisen eheyden.
+Kuvat pidentävät sivun latausaikaa ja vievät arvokasta [[Johdanto Obsidian Publishiin|Publishin]] tallennustilaa. Kuvien optimointi mahdollistaa tiedostokoon pienentämisen säilyttäen samalla kuvan visuaalisen eheyden.
 
 Sekä kuvat että kuvakkeet tulisi optimoida.
 
@@ -423,24 +426,24 @@ Sekä kuvat että kuvakkeet tulisi optimoida.
 
 ### Rikkinäiset linkit
 
-Ennen pull requestin lähettämistä tarkista, ettei dokumentaatiossa ole rikkinäisiä linkkejä käännöksessä, jonka parissa työskentelet, ja korjaa ne. Rikkinäisiä linkkejä voi syntyä luonnollisesti ajan myötä, joten niiden tarkkuuden varmistaminen auttaa ylläpitämään dokumentaation laatua.
+Tarkista työstämästäsi dokumentaation käännöksestä rikkinäiset linkit ja korjaa ne ennen muutospyynnön lähettämistä. Linkit voivat rikkoutua ajan myötä, joten niiden toimivuuden tarkistaminen auttaa ylläpitämään dokumentaation laatua.
 
 Voit tarkistaa rikkinäiset linkit [[Yhteisön lisäosat|yhteisön lisäosilla]] tai IDE:ssäsi saatavilla olevilla työkaluilla.
 
 ### Kuvaukset
 
-Tämä dokumentaatio muokataan GitHubissa ja isännöidään verkossa [[Johdanto Obsidian Publishiin|Obsidian Publishin]] kautta, joka sisältää [[Sosiaalisen median linkkien esikatselut#Kuvaus|kuvauksia]] sosiaalisen median korteille ja muille SEO-elementeille.
+Tätä dokumentaatiota muokataan GitHubissa ja se julkaistaan verkossa [[Johdanto Obsidian Publishiin|Obsidian Publishin]] kautta. Obsidian Publish sisältää sosiaalisen median korttien [[Sosiaalisen median linkkien esikatselut#Kuvaus|kuvaukset]] ja muita [[SEO]]-elementtejä.
 
 Jos sivulla, jonka parissa työskentelet, ei ole `description`-[[Määreet|määrettä]], lisää sellainen. Kuvauksen tulisi olla enintään 150 merkkiä ja tarjota objektiivinen yhteenveto sivun sisällöstä.
 
-**Hyvä**: Opi luomaan pohjia, jotka tallentavat ja järjestävät verkkosivujen metatietoja automaattisesti Web Clipperilla.
-**Voisi parantaa**: Opi luomaan pohjia, jotka automaattisesti tallentavat ja järjestävät metatietoja verkkosivuilta Web Clipperilla.
+**Hyvä**: Opi luomaan mallineita, jotka tallentavat ja järjestävät verkkosivujen metatietoja automaattisesti Web Clipperilla.
+**Voisi parantaa**: Opi luomaan mallineita, jotka automaattisesti tallentavat ja järjestävät metatietoja verkkosivuilta Web Clipperilla.
 
 ### Suunnat
 
 Kun kirjoitat tai muokkaat [[#Ohjeet|ohjeita]] toiminnon suorittamiseen sovelluksessa, sisällytä vaiheet sekä mobiili- että työpöytäversioille.
 
-Jos sinulla ei ole pääsyä mobiili- tai työpöytälaitteeseen, mainitse tämä pull requestin lähettämisen yhteydessä.
+Jos sinulla ei ole käytettävissä mobiili- tai työpöytälaitetta, mainitse tämä muutospyyntöä lähettäessäsi.
 
 ## Käännökset
 

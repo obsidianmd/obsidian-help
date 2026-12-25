@@ -44,8 +44,8 @@ Az alábbi lépések a CloudFlare segítségével konfigurálnak egyedi tartomá
 **Obsidian:**
 
 1. Nyissa meg az Obsidiant a számítógépén.
-2. A bal oldali [[Szalag|szalagon]] kattintson a **Módosítások publikálása** ![[lucide-send.svg#icon]] gombra.
-3. A **Módosítások publikálása** alatt válassza a **Webhely beállításainak módosítása** ![[lucide-cog.svg#icon]] lehetőséget.
+2. Nyissa meg a [[Parancspaletta|parancspalettát]], és futtassa a **Publikálás: Változtatások publikálása...** parancsot.
+3. A **Változtatások publikálása** alatt válassza a **Webhely beállításainak módosítása** ![[lucide-cog.svg#icon]] lehetőséget.
 4. Az **Egyedi tartomány** mellett válassza a **Konfigurálás** lehetőséget.
 5. Az **Egyedi URL** mezőbe írja be a tartomány vagy altartomány URL-jét. Ügyeljen arra, hogy ne írjon `www.`-t az egyedi URL mezőbe.
 
@@ -58,7 +58,7 @@ SSL/TLS-t is beállíthat az egyedi tartományához saját webszerver használat
 
 Ha már üzemeltet egy webhelyet a tartománya vagy altartománya alatt, ezt a lehetőséget is használhatja, és beállíthatja webhelyét úgy, hogy az Obsidian Publish webhelyét egy adott URL-útvonalon töltse be, a teljes webhely üzemeltetése helyett.
 
-Proxyzzuk az összes kérést az adott URL-útvonalon a `https://publish.obsidian.md/serve?url=mysite.com/my-notes/...` címre, és konfigurálja a webhely beállításait az Obsidianban ugyanarra az URL-útvonalra, az **Egyedi URL** beállítását `mysite.com/my-notes` értékre állítva.
+Továbbítsa proxyn keresztül az adott URL-útvonal alá tartozó összes kérést a `https://publish.obsidian.md/serve?url=mysite.com/my-notes/...` címre, és konfigurálja a webhely beállításait az Obsidianban ugyanarra az URL-útvonalra, az **Egyedi URL** beállítását `mysite.com/my-notes` értékre állítva.
 
 Az Obsidian Publish-t egy saját tulajdonú webhely al-URL-jeként is beállíthatja. Például: `https://mysite.com/my-notes/`. Ehhez saját szervert kell üzemeltetnie, és az összes kérést a szerverünkre kell proxyáznia a `https://publish.obsidian.md/` címen.
 
@@ -77,7 +77,7 @@ location /my-notes {
 ```
 
 
-Egyes felhasználók arról számoltak be, hogy szükség lehet a `$request_uri` hozzáadására a proxy pass-hoz:
+Egyes felhasználók arról számoltak be, hogy szükség lehet a `$request_uri` hozzáadására a `proxy_pass` direktívához:
 
 ```nginx
 location /my-notes {

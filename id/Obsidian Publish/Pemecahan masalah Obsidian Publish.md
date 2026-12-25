@@ -18,7 +18,7 @@ Apakah Anda menggunakan [[Plugin komunitas|plugin komunitas]] yang mengubah wakt
 
 **Saya menerima kesalahan jaringan yang aneh, dan situs Publish saya sangat besar.**
 
-Kemungkinan kami perlu memeriksa basis data Anda. Silakan [[Bantuan dan dukungan#Menghubungi dukungan Obsidian|hubungi dukungan Obsidian]] untuk bantuan.
+Kemungkinan kami perlu memeriksa basis data Anda. Silakan [[Bantuan dan dukungan#Hubungi dukungan Obsidian|hubungi dukungan Obsidian]] untuk bantuan.
 
 ## CSS dan tema
 

@@ -17,7 +17,7 @@ Com o [[Introdução ao Obsidian Sync|Obsidian Sync]] você pode colaborar em um
 
 Todos os colaboradores **devem ter uma assinatura ativa do Sync** para acessar um cofre compartilhado. Fazer parte de um cofre compartilhado não conta para o seu [[Planos e limites de armazenamento#Planos|limite de cofres remotos]]. Observe que o Obsidian Sync não está incluído na [[Licença comercial]] e deve ser comprado separadamente.
 
-Se o cofre remoto for [[Segurança e privacidade#Criptografia|criptografado de ponta a ponta]], os colaboradores devem inserir a senha de criptografia quando acessarem o cofre remoto compartilhado pela primeira vez.
+Se o cofre remoto for [[Obsidian Sync/Segurança e privacidade#Criptografia|criptografado de ponta a ponta]], os colaboradores devem inserir a senha de criptografia quando acessarem o cofre remoto compartilhado pela primeira vez.
 
 
 ![[Colaborar em um cofre compartilhado#Administrar usuários|Collaboration]]

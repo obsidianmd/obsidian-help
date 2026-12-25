@@ -8,18 +8,20 @@ Haku on [[Sisäänrakennetut lisäosat|sisäänrakennettu lisäosa]], joka autta
 
 Oletuksena Haku löytyy vasemmasta sivupalkista ![[lucide-search.svg#icon]]. Voit myös avata Haun painamalla `Ctrl+Shift+F` (Windows/Linux) tai `Command+Shift+F` (macOS).
 
+Jos haluat hakea vain aktiivisen muistiinpanon sisältä, käytä toimintoa [[Etsi ja korvaa]].
+
 - **Hae valittua tekstiä**: Jos valitset tekstiä muokkaimessa ja avaat Haun pikanäppäimellä, Haku näyttää hakutulokset valitulle tekstille.
 - **Hae viimeaikaisilla hakutermeillä**: Avaa Haku tyhjällä hakutermillä nähdäksesi viimeaikaiset hakutermit. Napsauta mitä tahansa niistä käyttääksesi hakutermiä uudelleen.
 
 > [!info] Pois jätettävät tiedostot
-> Tiedostot, jotka vastaavat [[Asetukset#Pois jätettävät tiedostot|Pois jätettävät tiedostot]] -asetuksiasi, eivät näy hakutuloksissa.
+> Tiedostot, jotka vastaavat [[Asetukset#Pois jätettävät tiedostot|Pois jätettävät tiedostot]] -asetuksessa määrittämiäsi hakukuvioita, eivät näy hakutuloksissa.
 
 ## Hakutermit
 
-Hakutermi on sana tai lause, jonka kirjoitat hakukenttään. Hakutermien tehokkaan kirjoittamisen oppiminen voi auttaa sinua löytämään nopeasti etsimäsi, jopa suurissa holveissa. Obsidian hakee vain muistiinpanojen ja valkotaulujen sisällöstä.
+Hakutermi on sana tai lause, jonka kirjoitat hakukenttään. Hakutermien tehokkaan kirjoittamisen oppiminen voi auttaa sinua löytämään nopeasti etsimäsi, jopa suurissa holveissa. Obsidian hakee vain muistiinpanojen ja Canvas-tiedostojen sisällöstä.
 
 > [!tip]- Polkujen ja tiedostonimien hakeminen
-> Oletuksena voit hakea vain muistiinpanojen ja valkotaulujen polkuja ja tiedostonimiä. Hakeaksesi minkä tahansa holvin tiedoston polkua tai tiedostonimeä, käytä `path`- tai `file`-operaattoria.
+> Oletuksena voit hakea vain muistiinpanojen ja Canvas-tiedostojen polkuja ja tiedostonimiä. Hakeaksesi minkä tahansa holvin tiedoston polkua tai tiedostonimeä, käytä `path`- tai `file`-operaattoria.
 
 Jokainen hakutermin sana täsmäytetään itsenäisesti jokaisessa tiedostossa. Hakeaksesi tarkkaa lausetta, ympäröi se lainausmerkeillä, esimerkiksi `"star wars"`. Hakeaksesi lainausmerkkejä sisältävää tekstiä tarkan lauseen sisällä, voit _suojata_ lainausmerkit lisäämällä kenoviivan (`\`) lainausmerkin eteen, esimerkiksi `"they said \"hello\" to each other"`.
 
@@ -69,9 +71,9 @@ Jotkin operaattorit sallivat jopa sisäkkäisen hakutermin lisäämisen sulkeisi
 | `content:`      | Etsi tekstiä tiedoston sisällöstä.<p/>Esimerkki: `content:"happy cat"`.                                                                                                                                                                                                                                             |
 | `match-case:`   | Kirjainkoon huomioiva haku.<p/>Esimerkki: `match-case:HappyCat`.                                                                                                                                                                                                                                                    |
 | `ignore-case:`  | Kirjainkoon ohittava haku.<p/>Esimerkki: `ignore-case:ikea`.                                                                                                                                                                                                                                                        |
-| `tag:`          | Etsi tunniste tiedostosta.<p/>Esimerkki: `tag:#work`.<p/>Huomaa, että `tag:#work` -haku ei palauta tuloksia tunnisteelle `#myjob/work`.<br /><br />**Huom:** Koska `tag:` ohittaa osumat koodilohkoissa ja muussa kuin Markdown-sisällössä, se on usein nopeampi ja tarkempi kuin tavallinen kokotekstihaku `#work`. |
-| `line:`         | Etsi tiedostoja, jotka sisältävät vähintään yhden rivin, joka täsmää `x`:ään.<p/>Esimerkki: `line:(mix flour)`.<p/><br>**Huom:** `-line`-käyttö kääntää haun, eli se löytää tiedostot, joissa mikään rivi ei täsmää `x`:ään.                                                                                        |
-| `block:`        | Etsi osumat samasta lohkosta.<p/>Esimerkki: `block:(dog cat)`.<p/>**Huom:** Koska `block:` vaatii Haun jäsentämään jokaisen tiedoston Markdown-sisällön, hakutermin käsittely voi kestää kauemmin.                                                                                                                   |
+| `tag:`          | Etsi tunniste tiedostosta.<p/>Esimerkki: `tag:#work`.<p/>Huomaa, että `tag:#work` -haku ei palauta tuloksia tunnisteelle `#myjob/work`.<br /><br />**Huomautus**: Koska `tag:` ohittaa osumat koodilohkoissa ja muussa kuin Markdown-sisällössä, se on usein nopeampi ja tarkempi kuin tavallinen kokotekstihaku `#work`. |
+| `line:`         | Etsi tiedostoja, jotka sisältävät vähintään yhden rivin, joka täsmää `x`:ään.<p/>Esimerkki: `line:(mix flour)`.<p/><br>**Huomautus:** `-line`-operaattori kääntää haun, eli se löytää tiedostot, joissa mikään rivi ei täsmää `x`:ään. |
+| `block:`        | Etsi osumat samasta lohkosta.<p/>Esimerkki: `block:(dog cat)`.<p/>**Huomautus**: Koska `block:` vaatii Haun jäsentämään jokaisen tiedoston Markdown-sisällön, hakutermin käsittely voi kestää kauemmin. |
 | `section:`      | Etsi osumat samasta osiosta (teksti kahden otsikon välillä).<p/>Esimerkki: `section:(dog cat)`.                                                                                                                                                                                                                     |
 | `task:`         | Etsi osumat [[Muotoilun perussyntaksi#Tehtäväluettelot\|tehtävästä]] lohko kerrallaan.<p/>Esimerkki: `task:call`.                                                                                                                                                                                                   |
 | `task-todo:`    | Etsi osumat *tekemättömästä* [[Muotoilun perussyntaksi#Tehtäväluettelot\|tehtävästä]] lohko kerrallaan.<p/>Esimerkki: `task-todo:call`.                                                                                                                                                                             |
@@ -81,7 +83,7 @@ Jotkin operaattorit sallivat jopa sisäkkäisen hakutermin lisäämisen sulkeisi
 
 Voit käyttää [[Määreet|määreisiin]] tallennettua tietoa hakutermeissäsi.
 
-Käytä hakasulkeita ominaisuuden nimen ympärillä `[property]` palauttaaksesi tiedostot, joilla on kyseinen määre:
+Käytä hakasulkeita määreen nimen ympärillä `[property]` palauttaaksesi tiedostot, joilla on kyseinen määre:
 
 - `[aliases]` palauttaa tiedostot, jotka sisältävät `aliases`-määreen
 
@@ -150,7 +152,7 @@ Voit määrittää Haun asetuksia valitsemalla hakukentän vierestä **Lisää v
 | Asetus | Kuvaus |
 | ------ | ------ |
 | **Kirjainkoolla on väliä** | Löytää vain tekstin, jonka kirjainkoko vastaa hakutermiä. |
-| **Kutista tulokset** | Piilottaa osumat kunkin tiedostonimen alta. |
+| **Kutista tulokset** | Piilottaa osumia vastaavan tekstin kunkin tiedostonimen alta. |
 | **Näytä enemmän kontekstia** | Näyttää enemmän tekstiä kunkin osuman ympäriltä. |
 | **Selitä hakusyntaksi** | Selittää hakutermisi tekstinä ilman muotoilua. |
 | **Järjestä** | Muuttaa [[#Tulosten järjestyksen muuttaminen\|tulosten järjestystä]]. |
@@ -165,6 +167,6 @@ embed OR search
 ```
 ````
 
-[[Johdanto Obsidian Publishiin|Obsidian Publish]] ei tue upotettuja [[Publish-rajoitukset#Hae|hakutuloksia]]. Nähdäksesi reaaliaikaisen renderöidyn esimerkin, käytä yllä olevaa koodilohkoa holvissasi.
+[[Johdanto Obsidian Publishiin|Obsidian Publish]] ei tue upotettuja [[Publish-rajoitukset#Haku|hakutuloksia]]. Jos haluat nähdä esimerkin toiminnassa, käytä yllä olevaa koodilohkoa holvissasi.
 
 ![[search-query-rendered.png]]

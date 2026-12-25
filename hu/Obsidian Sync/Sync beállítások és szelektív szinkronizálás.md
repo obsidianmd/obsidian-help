@@ -4,7 +4,7 @@ publish: true
 mobile: true
 description: 'Ez az oldal a Sync beállításait ismerteti, és útmutatást nyújt a szinkronizálandó fájlok kiválasztásához.'
 ---
-Amikor [[Csomagok és tárhelykorlátok#Új távoli trezor létrehozása|létrehozol egy távoli trezort]] és [[Az Obsidian Sync beállítása#Csatlakozás távoli trezorhoz|csatlakozol hozzá]], a Sync alap bővítmény lesz a távoli trezor kezelésének központja.
+Amikor [[Csomagok és tárhelykorlátok#Új távoli trezor létrehozása|létrehozol egy távoli trezort]] és [[Az Obsidian Sync beállítása#Csatlakozás távoli széfhez|csatlakozol hozzá]], a Sync alap bővítmény lesz a távoli trezor kezelésének központja.
 
 ## Sync beállítások
 
@@ -18,7 +18,7 @@ Ez a szakasz a jelenleg csatlakoztatott távoli trezort mutatja. Tartalmaz egy *
 A távoli trezor aktuális szinkronizálási állapotát jeleníti meg. Ez a szakasz az állapottól függően egy **Szüneteltetés** vagy **Folytatás** gombot tartalmaz.
 
 **Eszköz neve**
-Adj egyedi nevet a jelenleg szinkronizáló eszköznek. Ez segít nyomon követni a tevékenységet a [[Állapotikon és üzenetek#Szinkronizálási tevékenység napló|szinkronizálási naplóban]]. Ez a beállítás eszközspecifikus, akárcsak a [[#Szelektív szinkronizálás]].
+Adj egyedi nevet a jelenleg szinkronizáló eszköznek. Ez segít nyomon követni a tevékenységet a [[Állapotikon és üzenetek#Szinkronizálási tevékenységnapló|szinkronizálási naplóban]]. Ez a beállítás eszközspecifikus, akárcsak a [[#Szelektív szinkronizálás]].
 
 **[[#Ütközések feloldása]]**
 Válaszd ki, hogyan oldódjanak fel az ütközések, amikor egy fájlt több eszközön módosítasz. Ez a beállítás eszközspecifikus, akárcsak a [[#Szelektív szinkronizálás]].

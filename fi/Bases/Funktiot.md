@@ -4,7 +4,7 @@ publish: true
 mobile: true
 description: 'Tällä sivulla kuvataan Obsidian Basesissa käytettävät funktiot, joilla käsitellään ominaisuuksien tietoja suodattimissa ja kaavoissa.'
 ---
-Funktioita käytetään [[Johdanto kantoihin|kannoissa]] [[määreet|määreiden]] tietojen käsittelemiseen [[Näkymät#Suodattimet|suodattimissa]] ja [[Kaavat|kaavoissa]]. Katso [[Kantojen syntaksi|kantojen syntaksiviite]] saadaksesi lisätietoja funktioiden käytöstä.
+Funktioita käytetään [[Johdanto kantoihin|kannoissa]] [[Määreet|määreiden]] tietojen käsittelemiseen [[Näkymät#Suodattimet|suodattimissa]] ja [[Kaavat|kaavoissa]]. Katso [[Kantojen syntaksi|kantojen syntaksiviite]] saadaksesi lisätietoja funktioiden käytöstä.
 
 Kantojen funktiot noudattavat JavaScriptin toimintaa. Täydelliset viitedokumentit löytyvät [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference) -sivustolta.
 
@@ -16,6 +16,7 @@ Kantojen funktiot noudattavat JavaScriptin toimintaa. Täydelliset viitedokument
 - [[Funktiot#Numero-tyyppi|Numero]]
 - [[Funktiot#Luettelo-tyyppi|Luettelo]]
 - [[Funktiot#Linkki-tyyppi|Linkki]]
+- [[Funktiot#URL-tyyppi|URL]]
 - [[Funktiot#Tiedosto-tyyppi|Tiedosto]]
 - [[Funktiot#Objekti-tyyppi|Objekti]]
 - [[Funktiot#Säännöllinen lauseke -tyyppi|Säännöllinen lauseke]]
@@ -35,13 +36,13 @@ Yleisiä funktioita käytetään ilman tyyppiä.
 `date(date: string): date`
 
 - `date(string): date` jäsentää annetun merkkijonon ja palauttaa päiväysobjektin.
-- `date`-merkkijonon tulee olla muodossa `VVVV-KK-PP HH:mm:ss`.
+- `date`-merkkijonon tulee olla muodossa `YYYY-MM-DD HH:mm:ss`.
 
 ### `duration()`
 
 `duration(value: string): duration`
 
-- Jäsentää merkkijonon kestoksi. Katso [[Kantojen syntaksi#Päiväysaritmetiikka|päiväysaritmetiikan osio]] `value`-merkkijonon muodon osalta.
+- Jäsentää merkkijonon kestoksi. Katso [[Kantojen syntaksi#Päivämääräaritmetiikka|päiväysaritmetiikan osio]] `value`-merkkijonon muodon osalta.
 - Erikseen jäsentämistä ei tarvita päiväysaritmetiikassa (esimerkiksi `now() + '1d'`), mutta se on tarpeen suoritettaessa aritmeettisia operaatioita kestoille (esimerkiksi `now() + (duration('1d') * 2)`).
 - Suoritettaessa aritmeettisia operaatioita kestoille skalaarien kanssa, keston on oltava vasemmalla puolella. Esimerkiksi `duration('5h') * 2`, eikä `2 * duration('5h')`.
 
@@ -65,7 +66,7 @@ Yleisiä funktioita käytetään ilman tyyppiä.
 - `condition` on arvioitava lauseke.
 - `trueResult` on tulos, jos `condition` on tosi.
 - `falseResult` on valinnainen tulos, jos `condition` on epätosi. Jos jätetään pois, oletusarvo on `null`.
-- Palauttaa `trueResult`-arvon, jos `condition` on tosi tai totuudenmukainen arvo, muuten palauttaa `falseResult`.
+- Palauttaa `trueResult`-arvon, jos `condition` on tosi tai tulkitaan todeksi. Muuten palauttaa `falseResult`-arvon.
 - Esimerkki: `if(isModified, "Muokattu", "Muokkaamaton")`
 
 ### `image()`
@@ -84,9 +85,10 @@ Yleisiä funktioita käytetään ilman tyyppiä.
 
 ### `link()`
 
-`link(path: string | file, display?: value): Link`
+`link(path: string | file, display?: value): Link | URL`
 
 - Jäsentää merkkijonon `path` ja palauttaa Link-objektin, joka renderöityy linkkinä annettuun polkuun.
+- Jos `path` on URL-osoite, palauttaa URL-objektin.
 - Voit halutessasi antaa `display`-parametrin asettaaksesi linkin näytettävän tekstin.
 
 ### `list()`
@@ -166,7 +168,7 @@ Funktioita, joita voit käyttää minkä tahansa arvon kanssa. Tämä sisältä�
 
 ## Päiväys-tyyppi
 
-Funktioita, joita voit käyttää päiväyksen ja kellonajan kanssa, kuten `date("2025-05-27")`. Päiväysvertailuja voidaan tehdä [[Kantojen syntaksi#Päiväysaritmetiikka|päiväysaritmetiikan]] avulla.
+Funktioita, joita voit käyttää päiväyksen ja kellonajan kanssa, kuten `date("2025-05-27")`. Päiväysvertailuja voidaan tehdä [[Kantojen syntaksi#Päivämääräaritmetiikka|päiväysaritmetiikan]] avulla.
 
 ### Kentät
 
@@ -280,7 +282,7 @@ Funktioita, joita voit käyttää merkkijonojen kanssa, kuten `"hello"`.
 - `pattern` on kohdemerkkijonosta haettava arvo.
 - `replacement` on arvo, jolla löydetyt osumat korvataan. Kun `pattern` on säännöllinen lauseke, voit viitata kaappausryhmiin `replacement`-arvossa käyttämällä `$1`, `$2` ja niin edelleen.
 - Jos `pattern` on merkkijono, kaikki esiintymät korvataan.
-- Jos `pattern` on säännöllinen lauseke, `g`-lippu määrittää, korvaako vain ensimmäisen vai kaikki esiintymät.
+- Jos `pattern` on säännöllinen lauseke, `g`-lippu määrittää, korvataanko vain ensimmäinen esiintymä vai kaikki esiintymät.
 - Esimerkki: `"a:b:c:d".replace(/:/, "-")` palauttaa `"a-b:c:d"`, kun taas `"a:b:c:d".replace(/:/g, "-")` palauttaa `"a-b-c-d"`.
 - Esimerkki kaappausryhmillä: `"John Smith".replace(/(\w+) (\w+)/, "$2, $1")` palauttaa `"Smith, John"`.
 
@@ -477,7 +479,7 @@ Funktioita, joita voit käyttää järjestetyn elementtilistan kanssa, kuten `[1
 
 `list.reverse(): list`
 
-- Kääntää luettelon paikalleen.
+- Kääntää elementtien järjestyksen samassa luettelossa.
 - Esimerkki: `[1,2,3].reverse()` palauttaa `[3,2,1]`.
 
 ### `slice()`
@@ -486,7 +488,7 @@ Funktioita, joita voit käyttää järjestetyn elementtilistan kanssa, kuten `[1
 
 - `start` on sisällyttävä aloitusindeksi.
 - `end` on valinnainen poissulkeva lopetusindeksi.
-- Palauttaa matalan kopion luettelon osasta kohdasta `start` (sisällyttävä) kohtaan `end` (poissulkeva).
+- Palauttaa pinnallisen kopion luettelon osasta kohdasta `start` (sisällyttävä) kohtaan `end` (poissulkeva).
 - Esimerkki: `[1,2,3,4].slice(1,3)` palauttaa `[2,3]`.
 - Jos `end` jätetään pois, leikkaa luettelon loppuun asti.
 
@@ -521,6 +523,10 @@ Funktioita, joita voit käyttää linkin kanssa. Linkkejä voidaan luoda tiedost
 `link.linksTo(file): boolean`
 
 - Palauttaa `true`, jos `link`-linkin edustamalla tiedostolla on linkki `file`-tiedostoon.
+
+## URL-tyyppi
+
+Funktioita, joita voit käyttää URL-osoitteen kanssa, kuten `link("https://obsidian.md")`. URL-osoitteiden kanssa voi käyttää kaikkia [[Funktiot#Merkkijono-tyyppi|Merkkijono-tyypin]] funktioita. [[Funktiot#Linkki-tyyppi|Linkki-tyypin]] funktioita ei voi käyttää URL-osoitteiden kanssa.
 
 ## Tiedosto-tyyppi
 
@@ -584,7 +590,7 @@ Seuraavat kentät ovat käytettävissä tiedostoille:
 
 ## Objekti-tyyppi
 
-Funktioita, joita voit käyttää objektiarvojen kanssa, kuten `file.properties`, jotka sisältävät avain-arvo-parien kokoelman.
+Funktioita, joita voit käyttää objektiarvojen, kuten `file.properties`-arvon, kanssa. Objektiarvot sisältävät kokoelman avain–arvo-pareja.
 
 ### `isEmpty()`
 

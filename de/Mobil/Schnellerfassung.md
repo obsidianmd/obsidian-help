@@ -118,7 +118,7 @@ Die Sprachaufnahme kann Sprache in den folgenden Sprachen transkribieren. Einige
 
 Um Text zu erfassen:
 
-1. Füge das **Schnellerfassung**-Widget zu deinem Startbildschirm hinzu oder füge eine der **Schnellerfassung**-[[Android#Schnelleinstellungskacheln|Schnelleinstellungskacheln]] (**Schnellerfassung 1** bis **Schnellerfassung 4**) zu deiner Benachrichtigungsleiste hinzu.
+1. Füge das **Schnellerfassung**-Widget zu deinem Startbildschirm hinzu oder füge eine der **Schnellerfassung**-[[Android#Quick-Settings-Kacheln|Schnelleinstellungskacheln]] (**Schnellerfassung 1** bis **Schnellerfassung 4**) zu deiner Benachrichtigungsleiste hinzu.
 2. Tippe auf das Widget oder die Schnelleinstellungskachel, um die Schnellerfassung zu öffnen.
 3. Gib deinen Text ein.
 4. Um zu ändern, wo der Text gespeichert wird, tippe auf den Erfassungsort oben auf dem Bildschirm und wähle einen anderen Ort aus.

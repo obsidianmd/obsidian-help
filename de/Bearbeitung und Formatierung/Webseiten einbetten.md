@@ -13,7 +13,7 @@ Um eine Webseite einzubetten, füge Folgendes in deine Notiz ein und ersetze den
 > Einige Websites erlauben es nicht, sie einzubetten. Stattdessen stellen sie möglicherweise URLs bereit, die speziell zum Einbetten gedacht sind. Wenn die Website das Einbetten nicht unterstützt, suche nach dem Namen der Website gefolgt von „embed iframe". Zum Beispiel „youtube embed iframe".
 
 > [!tip] Tipp
-> Wenn du [[Canvas]] verwendest, kannst du eine Webseite in einer Karte einbetten. Weitere Informationen findest du unter [[Canvas#Karten von Webseiten hinzufügen]].
+> Wenn du [[Canvas]] verwendest, kannst du eine Webseite in einer Karte einbetten. Weitere Informationen findest du unter [[Canvas#Karten aus Webseiten hinzufügen]].
 
 ## Ein YouTube-Video einbetten
 

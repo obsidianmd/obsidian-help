@@ -65,7 +65,7 @@ Haz clic derecho en una pestaña para ver todo lo anterior, más estos elementos
 Haz clic derecho en el margen vacío junto a una nota para cambiar cómo se muestra la nota.
 
 - **Longitud de línea legible** y **Números de línea** cambian el ajuste para todas las notas. **Números de línea** solo aparece mientras editas.
-- **Título en línea**, **Propiedades** y **Enlaces entrantes** muestran u ocultan esa parte de la nota en la pestaña actual, sin cambiar tus ajustes. **Propiedades** no aparece en el modo de código fuente, y **Enlaces entrantes** necesita el complemento de Enlaces entrantes. Ver [[Enlaces entrantes#Mostrar enlaces entrantes en una nota|Mostrar enlaces entrantes en una nota]].
+- **Título en línea**, **Propiedades** y **Enlaces entrantes** muestran u ocultan esa parte de la nota en la pestaña actual, sin cambiar tus ajustes. **Propiedades** no aparece en el modo de código fuente, y **Enlaces entrantes** necesita el complemento de Enlaces entrantes. Ver [[Enlace de retorno#Mostrar enlaces de retorno en una nota|Mostrar enlaces entrantes en una nota]].
 
 ## Móvil
 

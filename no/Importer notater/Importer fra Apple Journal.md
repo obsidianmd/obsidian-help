@@ -3,8 +3,7 @@ permalink: import/apple-journal
 cssclasses:
   - soft-embed
 ---
-Obsidian lar deg enkelt migrere journaloppføringene dine fra Apple Journal ved hjelp av [[Markdown-importør|Importer-utvidelsen]]. 
-Dette vil konvertere journalene dine til holdbare Markdown-filer som du kan bruke med Obsidian og mange andre apper.
+Obsidian lar deg enkelt migrere journaloppføringene dine fra Apple Journal ved hjelp av [[Importer|Importer-tillegget]]. Dette konverterer journalene dine til holdbare Markdown-filer som du kan bruke med Obsidian og mange andre apper.
 
 ## Eksporter dataene dine fra Apple Journal
 
@@ -25,22 +24,24 @@ Følg instruksjonene for [Skriv ut og eksporter oppføringer i Journal på Mac](
 
 ## Importer Apple Journal-data til Obsidian
 
-Du trenger den offisielle Obsidian [[Markdown-importør|Importer]]-utvidelsen, som du kan [installere her](obsidian://show-plugin?id=obsidian-importer).
+Du trenger det offisielle [[Importer]]-tillegget for Obsidian, som du kan [installere her](obsidian://show-plugin?id=obsidian-importer).
 
 1. Åpne **[[Innstillinger]]**.
-2. Gå til **Community-utvidelser** og [installer Importer](obsidian://show-plugin?id=obsidian-importer).
-3. Aktiver Importer-utvidelsen.
-4. Åpne **Importer**-utvidelsen ved hjelp av kommandopaletten eller verktøylinjeikonet.
+2. Gå til **Brukertillegg** og [installer Importer](obsidian://show-plugin?id=obsidian-importer).
+3. Aktiver Importer-tillegget.
+4. Åpne Importer i Innstillinger eller via [[Kommandovelger|kommandovelgeren]].
 5. Under **Filformat**, velg **Apple Journal (HTML Export)**.
 6. I **Filer som skal importeres**, velg mappen med eksporterte data, vanligvis _AppleJournalEntries_, eller individuelle filer fra _Entries_.
 7. Gjennomgå og rediger de andre importalternativene.
-8. Velg Importer og vent til importen er fullført.
-9. Du er ferdig!
+8. Velg **Importer** for å gjennomgå den genererte malen og forhåndsvise eksempler fra oppføringene dine.
+9. Velg **Importer** igjen og vent til importen er fullført.
 
+## Maler
 
-## Støttet innhold
+Bruk [[Importer-maler]] for å konfigurere alle detaljer om hvordan Apple Journal-dataene dine importeres.
 
-Utvidelsen kan importere Journal-metadata som startmetadata, for eksempel _state-of-mind_, _contacts_, _location_ og _workout-route_.
+![[Importer-maler#Variabler]]
 
-> [!note] Merknad
-> Utvidelsen importerer ikke ressurser. Vedlegg som bilder, videoer og lydopptak ignoreres.
+Når **Legg til metadata som frontmatter** er aktivert, konverteres metadata fra Apple Journal til [[Egenskaper|egenskaper]]. Avhengig av oppføringen kan disse omfatte `state-of-mind`, `contact`, `location`, `motion-activity`, `third-party-media` og `workout-route`.
+
+Bruk variabelen `properties` for å få tilgang til disse metadataene. Bruk for eksempel `{{properties.location}}` for en plassering eller `{{properties["state-of-mind"]}}` for en sinnstilstand.

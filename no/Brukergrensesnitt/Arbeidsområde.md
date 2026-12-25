@@ -14,7 +14,7 @@ I Obsidian-skrivebordsappen inkluderer arbeidsområdet:
 - [[Sidefelt|Sidefelt]] på venstre og høyre side (kan lukkes)
     - [[Sidefelt#Fanegrupper|Sidefeltets fanegrupper]] (kan deles vertikalt)
     - [[Sidefelt#Faner|Sidefeltets faner]]
-- [[Faner#Organiser fanene og vinduene dine|Fanegrupper]] i det sentrale innholdsområdet (kan deles vertikalt eller horisontalt)
+- [[Faner#Organiser faner og vinduer|Fanegrupper]] i det sentrale innholdsområdet (kan deles vertikalt eller horisontalt)
     - [[Faner]]
     - [[Flere valg-meny]] i øvre høyre hjørne av hvert notat
 - [[Statuslinje]] i nedre høyre hjørne

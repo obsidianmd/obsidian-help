@@ -12,8 +12,8 @@ Aby korzystać z analityki na swojej stronie [[Wprowadzenie do Obsidian Publish|
 
 Aby włączyć Google Analytics na stronie Obsidian Publish:
 
-1. Na wstążce, po lewej stronie okna aplikacji, kliknij **Opublikuj zmiany** ![[lucide-send.svg#icon]].
-2. W oknie dialogowym **Opublikuj zmiany** kliknij **Zmień ustawienia strony** ![[lucide-cog.svg#icon]].
+1. Otwórz [[Lista poleceń|paletę poleceń]] i uruchom polecenie **Opublikuj: Opublikuj zmiany...**.
+2. W oknie dialogowym **Opublikuj zmiany** kliknij **Zmień ustawienia witryny** ![[lucide-cog.svg#icon]].
 3. W polu **Kod śledzenia Google Analytics** wprowadź swój kod śledzenia.
 
 Aby użyć Google Tag Manager zamiast Google Analytics, użyj niestandardowego kodu JavaScript, aby dodać własne skrypty.

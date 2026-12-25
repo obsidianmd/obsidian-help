@@ -16,6 +16,7 @@ Além das funções [[Funções#Global|Globais]], a maioria das funções depend
 - [[Funções#Tipo número|Número]]
 - [[Funções#Tipo lista|Lista]]
 - [[Funções#Tipo link|Link]]
+- [[Funções#Tipo URL|URL]]
 - [[Funções#Tipo arquivo|Arquivo]]
 - [[Funções#Tipo objeto|Objeto]]
 - [[Funções#Tipo expressão regular|Expressão regular]]
@@ -65,7 +66,7 @@ Funções globais são usadas sem um tipo.
 - `condition` é a expressão a ser avaliada.
 - `trueResult` é a saída se `condition` for verdadeira.
 - `falseResult` é a saída opcional se `condition` for falsa. Se omitido, assume o valor `null`.
-- Retorna `trueResult` se `condition` for verdadeira ou truthy, caso contrário retorna `falseResult`.
+- Retorna `trueResult` se `condition` for verdadeira ou for avaliada como verdadeira em um contexto booleano. Caso contrário, retorna `falseResult`.
 - Exemplo: `if(isModified, "Modified", "Unmodified")`
 
 ### `image()`
@@ -84,9 +85,10 @@ Funções globais são usadas sem um tipo.
 
 ### `link()`
 
-`link(path: string | file, display?: value): Link`
+`link(path: string | file, display?: value): Link | URL`
 
 - Analisa uma string `path` e retorna um objeto Link que é renderizado como um link para o caminho fornecido.
+- Se `path` for uma URL, retorna um objeto URL.
 - Opcionalmente, forneça o parâmetro `display` para definir o texto de exibição do link.
 
 ### `list()`
@@ -477,7 +479,7 @@ Funções que você pode usar com uma lista ordenada de elementos como `[1, 2, 3
 
 `list.reverse(): list`
 
-- Inverte a lista.
+- Inverte a lista no próprio lugar.
 - Exemplo: `[1,2,3].reverse()` retorna `[3,2,1]`.
 
 ### `slice()`
@@ -522,6 +524,10 @@ Funções que você pode usar em um link. Links podem ser criados a partir de um
 
 - Retorna `true` se o arquivo representado pelo `link` possuir um link para `file`.
 
+## Tipo URL
+
+Funções que você pode usar com uma URL como `link("https://obsidian.md")`. URLs podem usar todas as funções do [[Funções#Tipo string|tipo string]], mas não as funções do [[Funções#Tipo link|tipo link]].
+
 ## Tipo arquivo
 
 Funções que você pode usar com um arquivo no cofre.
@@ -539,10 +545,10 @@ Os seguintes campos estão disponíveis para arquivos:
 | `file.ext`        | `string` | A extensão deste arquivo.                                    |
 | `file.size`       | `number` | O tamanho deste arquivo, em bytes.                           |
 | `file.properties` | `object` | As propriedades da nota deste arquivo.                       |
-| `file.tags`       | `list`   | As tags deste arquivo. Inclui tags inline.                   |
+| `file.tags`       | `list`   | As etiquetas deste arquivo. Inclui etiquetas no texto.       |
 | `file.links`      | `list`   | Os links internos dentro deste arquivo.                      |
-| `file.ctime`      | `date`   | Timestamp de quando este arquivo foi criado.                 |
-| `file.mtime`      | `date`   | Timestamp de quando este arquivo foi modificado pela última vez. |
+| `file.ctime`      | `date`   | Data e hora de criação deste arquivo.                        |
+| `file.mtime`      | `date`   | Data e hora da última modificação deste arquivo.              |
 
 ### `asLink()`
 
@@ -570,9 +576,9 @@ Os seguintes campos estão disponíveis para arquivos:
 
 `file.hasTag(...values: string): boolean`
 
-- `values` são um ou mais nomes de tags.
-- Retorna verdadeiro se o arquivo tiver alguma das tags em `values`.
-- Exemplo: `file.hasTag("tag1", "tag2")` retorna `true` se o arquivo tiver a tag `#tag1` ou `#tag2`. Também inclui quaisquer [[Etiquetas#Tags aninhadas|tags aninhadas]], como `#tag1/a` ou `#tag2/b`.
+- `values` são um ou mais nomes de etiquetas.
+- Retorna verdadeiro se o arquivo tiver alguma das etiquetas em `values`.
+- Exemplo: `file.hasTag("tag1", "tag2")` retorna `true` se o arquivo tiver a etiqueta `#tag1` ou `#tag2`. Também inclui quaisquer [[Etiquetas#Etiquetas aninhadas|etiquetas aninhadas]], como `#tag1/a` ou `#tag2/b`.
 
 ### `inFolder()`
 

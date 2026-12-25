@@ -1,7 +1,7 @@
 ---
 permalink: symlinks
 ---
-អ្នកអាចប្រើ [តំណភ្ជាប់និមិត្តសញ្ញា](https://en.wikipedia.org/wiki/Symbolic_link) (symlinks) និង [junctions](https://learn.microsoft.com/en-us/windows/win32/fileio/hard-links-and-junctions#junctions) នៅក្នុង vault របស់អ្នក ដើម្បីរក្សាទុកឯកសារនៅក្រៅ vault និង [[របៀបដែល Obsidian រក្សាទុកទិន្នន័យ#Global settings|ថតប្រព័ន្ធ]]។
+អ្នកអាចប្រើ [តំណភ្ជាប់និមិត្តសញ្ញា](https://en.wikipedia.org/wiki/Symbolic_link) (symlinks) និង [junctions](https://learn.microsoft.com/en-us/windows/win32/fileio/hard-links-and-junctions#junctions) នៅក្នុង vault របស់អ្នក ដើម្បីរក្សាទុកឯកសារនៅក្រៅ vault និង [[របៀបដែល Obsidian រក្សាទុកទិន្នន័យ#ការកំណត់សកល|ថតប្រព័ន្ធ]]។
 
 > [!danger] ប្រើប្រាស់ដោយទទួលខុសត្រូវផ្ទាល់ខ្លួន
 > យើងណែនាំយ៉ាងខ្លាំងប្រឆាំងនឹងការប្រើ symbolic links។ ការប្រើ symbolic links និង junctions នៅក្នុង vault របស់អ្នក អាចបណ្ដាលឱ្យបាត់បង់ ឬខូចទិន្នន័យ ឬ Obsidian បញ្ឈប់ការដំណើរការ។ ត្រូវប្រាកដថាអ្នកធ្វើការបម្រុងទុក vault និងការកំណត់ជាប្រចាំ។

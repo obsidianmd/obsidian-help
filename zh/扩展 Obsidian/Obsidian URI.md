@@ -56,7 +56,7 @@ Obsidian 可以为当前活动笔记生成一个 `open` URI，这样你就不必
 
 - 在[[命令面板]]中，选择**复制 Obsidian URI**。
 - 在笔记中，选择**更多选项** ![[lucide-more-horizontal.svg#icon]]，然后选择**复制路径 → Obsidian URL**。参见[[更多选项菜单]]。
-- 在桌面端，右键点击[[文件浏览器]]中的文件，然后选择**复制路径 → Obsidian URL**。
+- 在桌面端，右键点击[[文件列表|文件浏览器]]中的文件，然后选择**复制路径 → Obsidian URL**。
 
 ### 参数
 

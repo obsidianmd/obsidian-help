@@ -38,5 +38,5 @@ Wszystkie wtyczki społeczności muszą być zgodne z [Zasadami dla deweloperów
 
 Ręczne recenzje są nadal przeprowadzane dla popularnych, wyróżnionych i oznaczonych wtyczek.
 
-- Jeśli odkryjesz lukę bezpieczeństwa we wtyczce społeczności, sprawdź plik `security.md` lub `readme.md` autora wtyczki, aby dowiedzieć się, jak ją zgłosić. W przypadku krytycznych błędów zgłoś problem również do [[Pomoc i wsparcie#Kontakt z pomocą techniczną Obsidian|pomocy technicznej Obsidian]].
-- Jeśli podejrzewasz, że wtyczka społeczności jest złośliwa, możesz ją oznaczyć bezpośrednio na stronie katalogu wtyczek, zgłosić to do [[Pomoc i wsparcie#Kontakt z pomocą techniczną Obsidian|pomocy technicznej Obsidian]] lub wysłać prywatną wiadomość do naszych moderatorów.
+- Jeśli odkryjesz lukę bezpieczeństwa we wtyczce społeczności, sprawdź plik `security.md` lub `readme.md` autora wtyczki, aby dowiedzieć się, jak ją zgłosić. W przypadku krytycznych błędów zgłoś problem również do [[Pomoc i wsparcie#Kontakt ze wsparciem Obsidian|pomocy technicznej Obsidian]].
+- Jeśli podejrzewasz, że wtyczka społeczności jest złośliwa, możesz ją oznaczyć bezpośrednio na stronie katalogu wtyczek, zgłosić to do [[Pomoc i wsparcie#Kontakt ze wsparciem Obsidian|pomocy technicznej Obsidian]] lub wysłać prywatną wiadomość do naszych moderatorów.

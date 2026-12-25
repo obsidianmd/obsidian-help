@@ -6,7 +6,7 @@ aliases:
 Mobilní aplikace Obsidian pro Android přináší výkonné možnosti pro psaní poznámek na vaše zařízení s Androidem. Můžete ji stáhnout z [Google Play](https://play.google.com/store/apps/details?id=md.obsidian) nebo jako [soubor APK](https://obsidian.md/download).
 Podporuje Android verze 6.0 a vyšší.
 
-Tato stránka popisuje funkce specifické pro Android, včetně widgetů, dlaždic Rychlých nastavení a zkratek.
+Tato stránka popisuje funkce specifické pro Android, včetně možností uložení trezoru, dlaždic Rychlých nastavení a zkratek aplikace. Viz také [[Widgety]] a [[Rychlé zachycení]].
 
 ## Synchronizace
 
@@ -14,7 +14,7 @@ Pro synchronizaci poznámek s Obsidian na Androidu viz [[Synchronizace poznámek
 
 ## Umístění trezoru
 
-Při prvním spuštění Obsidian na Androidu budete požádáni o výběr místa pro uložení dat trezoru. Můžete zvolit **úložiště zařízení** (doporučeno) nebo **úložiště aplikace**.
+Při spuštění Obsidian na Androidu budete požádáni o výběr místa pro uložení dat trezoru. Můžete zvolit **úložiště zařízení** (doporučeno) nebo **úložiště aplikace**.
 
 ### Úložiště zařízení
 
@@ -37,63 +37,13 @@ S touto volbou můžete používat [[Úvod do Obsidian Sync|Obsidian Sync]] a sy
 > [!warning] Odinstalování Obsidian smaže vaše místní poznámky, pokud používáte úložiště aplikace
 > Pokud používáte volbu **Úložiště aplikace**, vaše místní data trezoru budou při odinstalování aplikace smazána. Data vašeho trezoru Obsidian na jiných zařízeních nebudou smazána.
 
-## Widgety
-
-Obsidian pro Android nabízí několik možností widgetů pro rychlý přístup k vašim trezorům a poznámkám z domovské obrazovky. Dostupné widgety zahrnují:
-
-- **Zobrazit poznámku** — Zobrazí poznámku a její obsah na domovské obrazovce. Widget vykresluje běžné formátování Markdownu, skrývá úvodní metadata a omezuje se na 500 řádků. Klepnutím na widget otevřete vybranou poznámku.
-- **Nová poznámka** — Vytvoří novou poznámku v trezoru.
-- **Denní poznámka** — Otevře dnešní denní poznámku.
-- **Hledat** — Otevře vyhledávání v trezoru.
-- **Otevřít Obsidian** — Spustí aplikaci Obsidian.
-
-### Přidání widgetu
-
-1. Klepněte a podržte prázdné místo na domovské obrazovce.
-2. Vyberte **Widgety**.
-3. Najděte Obsidian a poté vyberte widget, který chcete přidat.
-
-> [!note] Poznámka
-> Widgety Obsidian lze měnit velikost a výchozí velikost je 2x1. Pro změnu velikosti widgetu na něj klepněte a podržte, poté přetáhněte úchyty pro změnu velikosti.
-
-Můžete přidat více widgetů stejného typu pro otevírání různých poznámek nebo spouštění různých vyhledávání.
-
-### Přizpůsobení widgetů
-
-Pro konfiguraci widgetu na něj na domovské obrazovce klepněte a podržte, poté vyberte **Upravit** nebo **Nastavit**.
-
-> [!note] Poznámka
-> Při výběru trezoru vyberte jeden ze seznamu, nebo zvolte **Aktuálně otevřený trezor** pro použití trezoru, který je otevřený v okamžiku použití widgetu.
->
-> **Aktuálně otevřený trezor** je k dispozici pro widgety Nová poznámka, Denní poznámka a Hledat.
->
-> ![[android-currently-open-vault-selection.png|400]]
-
-Možnosti konfigurace widgetu **Zobrazit poznámku**:
-
-![[android-view-note-configuration.png|400]]
-
-Možnosti konfigurace widgetu **Nová poznámka**:
-
-![[android-new-note-configuration.png|400]]
-
-Možnosti konfigurace widgetu **Denní poznámka**:
-
-![[android-daily-note-configuration.png|400]]
-
-Možnosti konfigurace widgetu **Hledat**:
-
-![[android-search-configuration.png|400]]
-
-> [!note] Upgrade z dřívější verze
-> Widgety vytvořené v dřívější verzi mohou zobrazovat **Klepněte pro otevření Obsidian a aktualizaci**. Otevřete Obsidian pro dokončení jejich aktualizace.
-
 ## Dlaždice Rychlých nastavení
 
 Vyžaduje Android 7.0 nebo vyšší.
 
 Přidejte dlaždici Rychlých nastavení Obsidian pro rychlý přístup k aplikaci z oznamovací lišty.
 
+- **Rychlé zachycení 1–4** — Otevře [[Rychlé zachycení]] s nastaveným umístěním nebo typem zachycení.
 - **Otevřít poznámku** — Otevře konkrétní poznámku.
 - **Nová poznámka** — Vytvoří novou poznámku.
 - **Denní poznámka** — Otevře dnešní denní poznámku.
@@ -103,12 +53,12 @@ Přidejte dlaždici Rychlých nastavení Obsidian pro rychlý přístup k aplika
 > [!note] Poznámka
 > Můžete přidat pouze jednu dlaždici Rychlých nastavení každého typu.
 
-Dlaždice používají stejné možnosti jako odpovídající widgety. Dlaždice **Otevřít poznámku** zahrnuje **Trezor**, **Poznámku** a **Otevřít v**, ale ne možnosti zobrazení widgetu Zobrazit poznámku.
+Dlaždice používají stejné možnosti jako odpovídající widgety. Dlaždice **Otevřít poznámku** zahrnuje položky **Trezor**, **Poznámka** a **Otevřít v**, ale ne možnosti zobrazení widgetu Zobrazit poznámku.
 
 ### Přidání dlaždice
 
 1. Otevřete oznamovací lištu, obvykle potažením dolů ze stavového řádku. Pro zobrazení dalších možností může být nutné potáhnout ještě jednou.
-2. V dlaždicích Rychlých nastavení vyberte **Upravit**.
+2. V dlaždicích Rychlých nastavení vyberte **Úpravy**.
 3. Najděte dlaždici Obsidian a přetáhněte ji na požadované místo.
 4. Pro konfiguraci dlaždice na ni klepněte a podržte.
 
@@ -122,16 +72,16 @@ Vyžaduje Android 7.1 nebo vyšší.
 
 Obsidian poskytuje zkratky aplikace, ke kterým lze přistupovat několika způsoby:
 
-- Klepnutím a podržením ikony aplikace Obsidian
-- Přetažením zkratky na domovskou obrazovku
-- Vyhledáním Obsidian ve vašem launcheru
+- Klepnutím a podržením ikony aplikace Obsidian.
+- Přetažením zkratky na domovskou obrazovku.
+- Vyhledáním Obsidian ve vašem spouštěči aplikací.
 
 Dostupné zkratky:
 
 - **Nová poznámka** — Vytvoří novou poznámku ve vašem trezoru.
 - **Spravovat trezory** — Otevře výběr trezoru pro přepínání mezi trezory.
-- **Dnes** — Otevře dnešní denní poznámku. (Vyžaduje základní plugin Denní poznámky)
-- **Nová jedinečná poznámka** — Vytvoří novou jedinečnou poznámku. (Vyžaduje základní plugin Tvůrce jedinečných poznámek)
+- **Dnes** — Otevře dnešní denní poznámku. (Vyžaduje vestavěný plugin Denní poznámky)
+- **Nová jedinečná poznámka** — Vytvoří novou jedinečnou poznámku. (Vyžaduje vestavěný plugin Tvůrce unikátních poznámek)
 
 ![[android-app-shortcuts.png|400]]
 

@@ -30,7 +30,7 @@ Obsidian CLI podporuje jak jednotlivé příkazy, tak terminálové uživatelsk�
 > [!info] Aplikace Obsidian musí být spuštěna
 > Obsidian CLI vyžaduje, aby aplikace Obsidian byla spuštěna. Pokud Obsidian neběží, první příkaz, který spustíte, Obsidian spustí.
 >
-> Hledáte synchronizaci bez desktopové aplikace? Viz [[Bezobslužný Sync|Obsidian Headless]].
+> Hledáte synchronizaci bez desktopové aplikace? Viz [[Obsidian Headless]].
 
 ### Spuštění příkazu
 
@@ -534,7 +534,7 @@ inline             # vložit bez nového řádku
 
 ### `move`
 
-Přesunutí nebo přejmenování souboru (výchozí: aktivní soubor). Automaticky aktualizuje [[Interní odkazy|interní odkazy]], pokud je tato funkce zapnutá v [[Nastavení#Vždy aktualizovat interní odkazy|nastavení trezoru]].
+Přesunutí nebo přejmenování souboru (výchozí: aktivní soubor). Automaticky aktualizuje [[Interní odkazy|interní odkazy]], pokud je tato funkce zapnutá v [[Nastavení#Automaticky aktualizovat interní odkazy|nastavení trezoru]].
 
 ```bash
 file=<název>       # název souboru
@@ -544,7 +544,7 @@ to=<cesta>         # (povinné) cílová složka nebo cesta
 
 ### `rename`
 
-Přejmenování souboru (výchozí: aktivní soubor). Přípona souboru je automaticky zachována, pokud není v novém názvu uvedena. Použijte [[#`move`|move]] pro současné přejmenování a přesunutí souboru. Automaticky aktualizuje [[Interní odkazy|interní odkazy]], pokud je tato funkce zapnutá v [[Nastavení#Vždy aktualizovat interní odkazy|nastavení trezoru]].
+Přejmenování souboru (výchozí: aktivní soubor). Přípona souboru je automaticky zachována, pokud není v novém názvu uvedena. Použijte [[#`move`|move]] pro současné přejmenování a přesunutí souboru. Automaticky aktualizuje [[Interní odkazy|interní odkazy]], pokud je tato funkce zapnutá v [[Nastavení#Automaticky aktualizovat interní odkazy|nastavení trezoru]].
 
 ```bash
 file=<název>       # název souboru
@@ -1088,7 +1088,7 @@ task daily line=3 done            # Označit úkol v denní poznámce jako dokon
 
 ## Šablony
 
-Příkazy pro [[Šablony]].
+Příkazy pro [[Pluginy/Šablony|Šablony]].
 
 ### `templates`
 

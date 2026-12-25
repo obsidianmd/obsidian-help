@@ -12,16 +12,16 @@ Pouze vlastník stránky potřebuje aktivní předplatné Obsidian Publish. Spol
 
 ## Přidání spolupracovníka na web
 
-1. V [[Postranní panel nástrojů|postranním panelu nástrojů]] vyberte **Publish changes** ![[lucide-send.svg#icon]] nebo otevřete [[Paleta příkazů|paletu příkazů]] a napište **Publish: Publish changes...**
-2. V dialogu **Publish changes** klikněte na **Změna nastavení stránky** ![[lucide-cog.svg#icon]].
+1. Otevřete [[Paleta příkazů|paletu příkazů]] a spusťte příkaz **Publikovat: Publikovat změny...**.
+2. V dialogu **Publikovat změny** klikněte na **Změna nastavení webu** ![[lucide-cog.svg#icon]].
 3. Vedle **Spolupráce na webu** vyberte **Spravovat**.
 4. Do pole **Pozvat uživatele** zadejte e-mail spolupracovníka.
 5. Vyberte **Přidat**.
 
 ## Odebrání spolupracovníka z webu
 
-1. V [[Postranní panel nástrojů|postranním panelu nástrojů]] vyberte **Publish changes** ![[lucide-send.svg#icon]] nebo otevřete [[Paleta příkazů|paletu příkazů]] a napište **Publish: Publish changes...**
-2. V dialogu **Publish changes** klikněte na **Změna nastavení stránky** ![[lucide-cog.svg#icon]].
+1. Otevřete [[Paleta příkazů|paletu příkazů]] a spusťte příkaz **Publikovat: Publikovat změny...**.
+2. V dialogu **Publikovat změny** klikněte na **Změna nastavení webu** ![[lucide-cog.svg#icon]].
 3. Vedle **Spolupráce na webu** vyberte **Spravovat**.
 4. Vedle spolupracovníka, kterého chcete odebrat, vyberte **Odebrat uživatele** ![[lucide-x.svg#icon]].
 
@@ -31,7 +31,7 @@ Obsidian Publish automaticky nesynchronizuje publikované změny mezi místními
 
 Aktualizace místní poznámky změnami z živého webu:
 
-1. V [[Postranní panel nástrojů|postranním panelu nástrojů]] vyberte **Publish changes** ![[lucide-send.svg#icon]] nebo otevřete [[Paleta příkazů|paletu příkazů]] a napište **Publish: Publish changes...**
+1. Otevřete [[Paleta příkazů|paletu příkazů]] a spusťte příkaz **Publikovat: Publikovat změny...**.
 2. Klikněte pravým tlačítkem nebo dlouze stiskněte změnu, kterou chcete synchronizovat, a poté vyberte **Použít živou verzi**. **Tím se přepíše poznámka ve vašem místním trezoru.**
 
 > [!tip] Doporučujeme používat jiný nástroj pro synchronizaci změn mezi trezory, například [[Úvod do Obsidian Sync|Obsidian Sync]] nebo [git](https://git-scm.com/).
@@ -45,5 +45,5 @@ Následující tabulka uvádí dostupná oprávnění webu pro vlastníky a spol
 | Publikování nových stránek                   | ✓              | ✓        |
 | Publikování změn na publikovaných stránkách  | ✓              | ✓        |
 | Zrušení publikace stránek                    | ✓              | ✓        |
-| Nastavit nastavení stránky                   |                | ✓        |
+| Změnit nastavení webu                        |                | ✓        |
 | Spravovat oprávnění                          |                | ✓        |

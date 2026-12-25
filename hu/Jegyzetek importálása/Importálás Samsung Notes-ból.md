@@ -24,17 +24,17 @@ Szükséged lesz a hivatalos Obsidian [[Importáló]] bővítményre, amelyet [i
 1. Nyisd meg a **[[Beállítások]]** menüt.
 2. Lépj a **Közösségi bővítmények** menüpontra, és [telepítsd az Importálót](obsidian://show-plugin?id=obsidian-importer).
 3. Engedélyezd az Importáló bővítményt.
-4. Nyisd meg az **Importáló** bővítményt a parancspaletta vagy a szalag ikon segítségével.
+4. Nyisd meg az Importálót a Beállításokban vagy a [[Parancspaletta]] segítségével.
 5. A **Fájlformátum** alatt válaszd a **Samsung Notes (.sdocx)** lehetőséget.
 6. Válaszd ki az `.sdocx` fájlokat, vagy egy `.zip` fájlt, amely tartalmazza őket.
-7. Válaszd az **Importálás** lehetőséget a generált sablon áttekintéséhez és a jegyzetek előnézetéhez.
+7. Válaszd az **Importálás** lehetőséget a generált sablon áttekintéséhez és a jegyzeteidből vett példák előnézetéhez.
 8. Válaszd ismét az **Importálás** lehetőséget, és várd meg, amíg az importálás befejeződik.
 
 ## Korlátozások
 
-- A kézírás és a rajzolt alakzatok SVG képként importálódnak a jegyzet végén. A vonások megőrzik alakjukat és színüket, de nem az érzékenységi tollal készült változó szélességet. Az alakzatok és vonalak feketén importálódnak.
+- A kézírás és a rajzolt alakzatok SVG képként importálódnak a jegyzet végén. A vonások megőrzik alakjukat és színüket, de a nyomásérzékeny tollal rajzolt vonások változó szélessége elvész. Az alakzatok és vonalak feketén importálódnak.
 - A szövegdobozok, az oldalra elhelyezett képek és az annotált PDF-ek egyelőre nem importálódnak.
-- Az ellenőrzőlista elemek nem bejelöltként importálódnak.
+- Az ellenőrzőlista elemei bejelölés nélkül importálódnak.
 - A szövegszínek, betűtípusok és betűméretek nem őrződnek meg.
 - A zárolt jegyzeteket a Samsung Notes-ban oldd fel az exportálás előtt.
 

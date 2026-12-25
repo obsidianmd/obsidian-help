@@ -21,7 +21,7 @@ Om een nieuwe notitie aan te maken op de standaardlocatie voor nieuwe notities:
 2. Typ de naam van de notitie en druk op `Enter`.
 
 > [!tip]- Standaardlocatie wijzigen
-> Je kunt de standaardlocatie voor nieuwe notities wijzigen via **[[Instellingen]] → [[Instellingen#Bestanden & Links|Bestanden & Links]] → [[Instellingen#Standaardlocatie voor nieuwe notitie|Standaardlocatie voor nieuwe notitie]]**.
+> Je kunt de standaardlocatie voor nieuwe notities wijzigen via **[[Instellingen]] → [[Instellingen#Bestanden & Links|Bestanden & Links]] → [[Instellingen#Standaardlocatie voor nieuwe notities|Standaardlocatie voor nieuwe notitie]]**.
 
 Om een nieuwe notitie in een specifieke map aan te maken:
 
@@ -81,7 +81,7 @@ Raadpleeg voor meer informatie [[Notities beheren#Een notitie verwijderen|Een no
 1. Klik met de rechtermuisknop op het bestand waarvan je de naam wilt wijzigen en selecteer **Naam wijzigen**.
 2. Typ de nieuwe naam en druk op `Enter`.
 
-Raadpleeg voor meer informatie [[Notities beheren#Een notitie hernoemen|Een notitie hernoemen]].
+Raadpleeg voor meer informatie [[Notities beheren#Naam van een notitie wijzigen|Een notitie hernoemen]].
 
 ## Een bestand of map verplaatsen
 
@@ -99,7 +99,7 @@ Om een bestand of map te verplaatsen kun je slepen en neerzetten of het contextm
 
 ## Het contextmenu gebruiken
 
-Het contextmenu toont de beschikbare acties voor een bestand of map. Veel van de bestandsitems verschijnen ook in het [[Meer opties-menu]].
+Het contextmenu toont de beschikbare acties voor een bestand of map. Veel van de bestandsitems verschijnen ook in het [[Meer opties menu|Meer opties-menu]].
 
 ### Desktop
 
@@ -108,12 +108,12 @@ Klik met de rechtermuisknop op een bestand of map in de verkenner.
 **Bestanden**
 
 - **Open in nieuw tabblad** en **Open aan de rechterkant** openen het bestand in een nieuw tabblad of in een paneel aan de rechterkant.
-- **Open in nieuw venster** opent het bestand in een eigen venster. Zie [[Pop-outvensters]].
+- **Open in nieuw venster** opent het bestand in een eigen venster. Zie [[Losstaande vensters|Pop-outvensters]].
 - **Dupliceren** maakt een kopie van het bestand.
 - **Verplaats bestand naar...** verplaatst het bestand naar een andere map. Zie [[#Een bestand of map verplaatsen]].
 - **Bladwijzer...** voegt het bestand toe aan je bladwijzers. Hiervoor is de Bladwijzers-plug-in nodig. Zie [[Bladwijzers#Een bladwijzer toevoegen]].
 - **Bestand samenvoegen met...** combineert de notitie met een andere. Hiervoor is de Notitiesamensteller-plug-in nodig. Zie [[Notitiesamensteller#Notities samenvoegen]].
-- **Huidig bestand publiceren** publiceert de notitie naar je site. Hiervoor is Obsidian Publish nodig. Zie [[Introductie tot Obsidian Publish|Publish]].
+- **Huidig bestand publiceren** publiceert de notitie naar je site. Hiervoor is Obsidian Publish nodig. Zie [[Inleiding tot Obsidian Publish|Publish]].
 - **Pad kopiëren** kopieert de locatie van het bestand als een Obsidian-URL, vanaf de kluismap of vanaf de systeemroot.
 - **Open versiegeschiedenis** toont eerdere versies van het bestand. Hiervoor is een actief Obsidian Sync-abonnement nodig. Zie [[Versiegeschiedenis]].
 - **Open in standaard app** opent het bestand in de app die je computer voor dat bestandstype gebruikt.

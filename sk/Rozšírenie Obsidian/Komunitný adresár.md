@@ -2,7 +2,7 @@
 permalink: community-directory
 description: Čo zobrazuje verejná stránka pluginu alebo témy v adresári komunity Obsidian.
 ---
-Každý plugin a téma má verejnú stránku v [komunitnom adresári Obsidian](https://community.obsidian.md). Vyberte plugin z [[Komunitné pluginy#Prehľadávanie komunitných pluginov|Prehľadávania]], alebo tému z [[Témy#Prehľadávanie tém|Prehľadávania]], v Obsidian, alebo navštívte priamo [community.obsidian.md](https://community.obsidian.md), aby ste otvorili jeho stránku.
+Každý plugin a téma má verejnú stránku v [komunitnom adresári Obsidian](https://community.obsidian.md). Vyberte plugin z [[Komunitné pluginy#Prehliadanie komunitných pluginov|Prehľadávania]], alebo tému z [[Témy#Prehľadávanie tém|Prehľadávania]], v Obsidian, alebo navštívte priamo [community.obsidian.md](https://community.obsidian.md), aby ste otvorili jeho stránku.
 
 Táto stránka vám pomôže pochopiť, čo každá sekcia robí, z pohľadu používateľa Obsidian.
 

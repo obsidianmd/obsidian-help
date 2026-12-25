@@ -222,7 +222,7 @@ Jos määrität vain leveyden, kuva skaalautuu alkuperäisen kuvasuhteensa mukai
 ```
 
 > [!tip]- Vinkki
-> Jos haluat lisätä kuvan holvisi sisältä, voit myös [[Upota tiedostoja#Upota kuva muistiinpanoon|upottaa kuvan muistiinpanoon]].
+> Jos haluat lisätä kuvan holvisi sisältä, voit myös [[Upota tiedostoja#Kuvan upottaminen muistiinpanoon|upottaa kuvan muistiinpanoon]].
 
 ## Lainaukset
 

@@ -1,15 +1,14 @@
 ---
 permalink: plugins/daily-notes
 ---
-Notes diàries és un [[Connectors principals|connector principal]] que obre una nota basada en la data d'avui, o la crea si no existeix. Utilitza les notes diàries per crear diaris, llistes de tasques o registres diaris de coses que has descobert durant el dia.
+Notes diàries és un [[Connectors principals|connector bàsic]] que obre una nota basada en la data d'avui, o la crea si no existeix. Utilitza les notes diàries per crear diaris, llistes de tasques o registres diaris de coses que has descobert durant el dia.
 
 Per obrir la nota diària d'avui, pots:
 
-- Fer clic a **Obre la nota d'avui** ![[lucide-calendar.svg#icon]] a la [[Cinta|barra d'eines]].
-- Executar **Obre la nota d'avui** des de la [[Paleta d'ordres]].
-- [[Tecles d'accés ràpid#Establir una drecera de teclat|Utilitzar una drecera de teclat]] per a l'ordre **Obre la nota d'avui**.
+- Executar **Obre la nota diària d'avui** des de la [[Paleta d'ordres]].
+- [[Tecles d'accés ràpid#Configurar una drecera de teclat|Utilitzar una drecera de teclat]] per a l'ordre **Obre la nota diària d'avui**.
 
-Per defecte, Obsidian crea una nota buida nova amb el nom de la data d'avui en format AAAA-MM-DD.
+Per defecte, Obsidian crea una nota buida nova amb el nom de la data d'avui en format YYYY-MM-DD.
 
 > [!tip] Si prefereixes tenir les teves notes diàries en una carpeta separada, pots configurar la <u>Ubicació del fitxer nou</u> a les opcions del connector per canviar on Obsidian crea les noves notes diàries.
 

@@ -44,7 +44,7 @@ Pasek narzędzi edytora to rząd przycisków nad klawiaturą. Otwiera również 
 
 ## Polecenie po pociągnięciu w dół
 
-Pociągnij w dół od góry notatki, aby uruchomić polecenie. Domyślnie otwiera to [[Paleta poleceń|paletę poleceń]].
+Pociągnij w dół od góry notatki, aby uruchomić polecenie. Domyślnie otwiera to [[Lista poleceń|paletę poleceń]].
 
 Aby wybrać inne polecenie:
 

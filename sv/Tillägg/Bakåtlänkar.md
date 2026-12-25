@@ -4,7 +4,7 @@ publish: true
 mobile: false
 description: Med tillägget Bakåtlänkar kan du se alla bakåtlänkar för den aktiva anteckningen.
 ---
-Med kärntillägget [[Bakåtlänkar|Bakåtlänkar]] kan du se alla _bakåtlänkar_ för den aktiva anteckningen.
+Med kärntillägget [[Kärntillägg|Bakåtlänkar]] kan du se alla _bakåtlänkar_ för den aktiva anteckningen.
 
 En bakåtlänk för en anteckning är en länk från en annan anteckning till den anteckningen. I följande exempel innehåller anteckningen "Tre rörelselagar" en länk till anteckningen "Isaac Newton". Motsvarande bakåtlänk skulle länka från "Isaac Newton" tillbaka till "Tre rörelselagar".
 

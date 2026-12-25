@@ -37,7 +37,7 @@ Puedes abrir la nota seleccionada en una nueva pestaña presionando `Ctrl+Enter`
 Puedes ejecutar una acción sobre un archivo, como renombrarlo o moverlo, sin abrirlo primero.
 
 1. [[#Abrir el Selector rápido]] y busca el archivo.
-2. Presiona la flecha `Derecha` para buscar en el menú del archivo. En iPhone con la [[Aplicación móvil#Native interface|interfaz nativa]], desliza hacia la izquierda sobre el archivo.
+2. Presiona la flecha `Derecha` para buscar en el menú del archivo. En iPhone con la [[Aplicación móvil#Interfaz nativa|interfaz nativa]], desliza hacia la izquierda sobre el archivo.
 3. Escribe para encontrar una acción, y luego selecciónala o presiona `Enter`.
 
 Para buscar en el menú del archivo activo, ejecuta **Selector rápido: Buscar en el menú del archivo actual** desde la [[Paleta de comandos|paleta de comandos]].

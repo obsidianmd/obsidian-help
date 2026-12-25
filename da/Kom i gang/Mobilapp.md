@@ -21,7 +21,7 @@ For mobil- og OS-specifikke funktioner, se følgende sider:
 - [[Android]]
 - [[Widgets]]
 - [[Hurtig indfangning]]
-- [[Delingsark]]
+- [[Deleark|Delingsark]]
 - [[Navigation]]
 - [[Tastatur]]
 

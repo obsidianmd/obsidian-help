@@ -26,12 +26,12 @@ Trên máy tính, bạn cũng có thể nhấp chuột phải vào thẻ của g
 
 - **Đổi tên** thay đổi tên ghi chú. Xem [[Quản lý ghi chú#Đổi tên ghi chú|Đổi tên ghi chú]].
 - **Di chuyển tệp đến...** di chuyển ghi chú đến thư mục khác. Xem [[Trình quản lý tệp]].
-- **Đánh dấu...** thêm ghi chú vào danh sách dấu trang. Cần plugin Đánh dấu. Xem [[Đánh dấu#Thêm dấu trang|Thêm dấu trang]].
+- **Đánh dấu...** thêm ghi chú vào danh sách dấu trang. Cần plugin Đánh dấu. Xem [[Plugin/Đánh dấu#Thêm dấu trang|Thêm dấu trang]].
 - **Hợp nhất tệp với...** kết hợp ghi chú với một ghi chú khác. Cần plugin Trình soạn thảo ghi chú. Xem [[Trình soạn thảo ghi chú#Hợp nhất ghi chú|Hợp nhất ghi chú]].
 - **Xuất bản tệp hiện tại** xuất bản ghi chú lên trang web của bạn. Cần Obsidian Publish.
 - **Sao chép URL Publish** sao chép địa chỉ của ghi chú đã xuất bản. Cần Obsidian Publish.
 - **Thêm thuộc tính tệp** thêm thuộc tính vào ghi chú. Xem [[Thuộc tính]].
-- **Xuất PDF** lưu ghi chú dưới dạng PDF. Xem [[PDF#Xuất ghi chú sang PDF|Xuất ghi chú sang PDF]].
+- **Xuất PDF** lưu ghi chú dưới dạng PDF. Xem [[Tệp PDF#Xuất ghi chú sang PDF|Xuất ghi chú sang PDF]].
 - **Xóa tệp** xóa ghi chú. Xem [[Quản lý ghi chú#Xóa ghi chú|Xóa ghi chú]].
 
 ### Tìm kiếm
@@ -55,7 +55,7 @@ Trên máy tính, bạn cũng có thể nhấp chuột phải vào thẻ của g
 Nhấp chuột phải vào một thẻ để xem tất cả các mục ở trên, cộng thêm các mục sau.
 
 - **Đóng** đóng thẻ.
-- **Chia 2 Bên Phải** và **Chia 2 Xuống Dưới** mở ghi chú trong một khung mới. Xem [[Thẻ#Chia nhóm tab|Chia nhóm tab]].
+- **Chia 2 Bên Phải** và **Chia 2 Xuống Dưới** mở ghi chú trong một khung mới. Xem [[Thẻ#Chia nhóm thẻ|Chia nhóm tab]].
 - **Ghim** ghim thẻ. Xem [[Thẻ#Ghim thẻ|Ghim thẻ]].
 - **Liên kết với tab...** liên kết thẻ với một chế độ xem như đồ thị cục bộ hoặc dàn ý, để chế độ xem đó theo dõi thẻ này.
 - **Chuyển sang cửa sổ mới** chuyển thẻ sang cửa sổ riêng.

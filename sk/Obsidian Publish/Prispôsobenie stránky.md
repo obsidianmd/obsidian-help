@@ -72,7 +72,7 @@ V rámci Obsidian Publish máte možnosť prispôsobiť poradie navigácie a zob
 
 #### Prístup k možnostiam prispôsobenia navigácie
 
-1. Na [[Panel nástrojov|paneli nástrojov]] vyberte **Publikovať zmeny** ![[lucide-send.svg#icon]] alebo otvorte [[Paleta príkazov|paletu príkazov]] a napíšte **Publish: Publish changes...**
+1. Otvorte [[Paleta príkazov|paletu príkazov]] a spustite príkaz **Publikovať: Publikovať zmeny**.
 2. V dialógovom okne **Publikovať zmeny** vyberte **Zmeniť možnosti stránky** ![[lucide-cog.svg#icon]].
 3. V časti **Nastavenia komponentov** vedľa **Prispôsobiť navigáciu** vyberte tlačidlo **Spravovať**.
 
@@ -93,12 +93,12 @@ Publish odošle vaše zmeny navigácie na vašu stránku.
 Ak máte publikované poznámky alebo priečinky, ktoré nechcete mať viditeľné v navigácii, môžete tieto položky skryť.
 
 1. Vyberte priečinok alebo poznámku, ktorú chcete upraviť.
-2. Kliknite pravým tlačidlom a vyberte **Skryť v navigácií**. Položka by teraz mala zmiznúť z **Náhľadu navigácie**.
+2. Kliknite pravým tlačidlom a vyberte **Skryť v navigácii**. Položka by teraz mala zmiznúť z **Náhľadu navigácie**.
 3. V pravom dolnom rohu okna **Navigácia** vyberte **Hotovo**.
 
 Publish odošle vaše zmeny navigácie na vašu stránku.
 
-> [!tip] Skryté súbory môžete **Zobraziť skryté** zaškrtnutím políčka napravo od nadpisu **Náhľad navigácie**
+> [!tip] Skryté súbory môžete zobraziť zaškrtnutím políčka **Zobraziť skryté** napravo od nadpisu **Náhľad navigácie**
 
 ## Často kladené otázky
 

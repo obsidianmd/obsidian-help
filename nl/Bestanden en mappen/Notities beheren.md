@@ -24,7 +24,7 @@ Je kunt ook notities aanmaken met de [[Bestandsverkenner#Een nieuwe notitie aanm
 Op desktop kun je individuele Markdown-bestanden buiten je kluis openen en bewerken. Bestanden worden geopend in je huidige venster en blijven op hun oorspronkelijke locatie.
 
 > [!note] Vereist Obsidian 1.14 en het nieuwste installatieprogramma
-> [[Obsidian bijwerken#Updates van het installatieprogramma|Werk je installatieprogramma bij]] door Obsidian te downloaden van [obsidian.md/download](https://obsidian.md/download) en de applicatie opnieuw te installeren.
+> [[Obsidian bijwerken#Installatieprogramma-updates|Werk je installatieprogramma bij]] door Obsidian te downloaden van [obsidian.md/download](https://obsidian.md/download) en de applicatie opnieuw te installeren.
 
 Om een Markdown-bestand te openen:
 
@@ -34,7 +34,7 @@ Om een Markdown-bestand te openen:
 
 Je kunt ook het **Openen met**-menu van je besturingssysteem gebruiken en **Obsidian** selecteren. Om Markdown-bestanden standaard in Obsidian te openen, stel je het in als de standaardapplicatie voor `.md`-bestanden.
 
-Afbeeldingsinsluitingen en koppelingen naar andere lokale bestanden worden relatief aan de map van het Markdown-bestand opgelost. Gebruik [[Overzicht]] om door koppen te navigeren en [[Uitgaande koppelingen]] om gekoppelde bestanden te bekijken.
+Afbeeldingsinsluitingen en koppelingen naar andere lokale bestanden worden relatief aan de map van het Markdown-bestand opgelost. Gebruik [[Overzicht]] om door koppen te navigeren en [[Uitgaande verwijzingen|Uitgaande koppelingen]] om gekoppelde bestanden te bekijken.
 
 ### Bestanden vooraf bekijken met Quick Look
 
@@ -49,7 +49,7 @@ Om de naam van een actieve notitie te wijzigen:
 
 Wanneer je de naam van een bestand wijzigt, werkt Obsidian automatisch alle koppelingen naar dat bestand bij.
 
-Je kunt de naam van een notitie of map ook wijzigen zonder deze te openen, via de [[Bestandsverkenner#Naam van een bestand of map wijzigen|Bestandsverkenner]].
+Je kunt de naam van een notitie of map ook wijzigen zonder deze te openen, via de [[Bestandsverkenner#De naam van een bestand of map wijzigen|Bestandsverkenner]].
 
 ## Een notitie verwijderen
 

@@ -25,12 +25,12 @@ Obsidian tukee seuraavia: [CommonMark](https://commonmark.org/), [GitHub Flavore
 | --------------- | --------------------------------------------------------------------- |
 | `[[Linkki]]`    | [[Sisäiset linkit]]                                                   |
 | `![[Linkki]]`   | [[Upota tiedostoja]]                                                  |
-| `![[Linkki#^id]]` | [[Sisäiset linkit#Linkitä lohkoon muistiinpanossa\|Lohkoviittaukset]] |
-| `^id`           | [[Sisäiset linkit#Linkitä lohkoon muistiinpanossa\|Lohkon määrittely]] |
+| `![[Linkki#^id]]` | [[Sisäiset linkit#Linkitä muistiinpanon lohkoon\|Lohkoviittaukset]] |
+| `^id`           | [[Sisäiset linkit#Linkitä muistiinpanon lohkoon\|Lohkon määrittely]] |
 | `[^id]`         | [[Muotoilun perussyntaksi#Alaviitteet\|Alaviitteet]]                  |
 | `%%Teksti%%`    | [[Muotoilun perussyntaksi#Kommentit\|Kommentit]]                      |
-| `~~Teksti~~`    | [[Muotoilun perussyntaksi#Lihavointi, kursivointi, korostukset\|Yliviivaukset]] |
-| `==Teksti==`    | [[Muotoilun perussyntaksi#Lihavointi, kursivointi, korostukset\|Korostukset]] |
+| `~~Teksti~~`    | [[Muotoilun perussyntaksi#Lihavointi, kursivointi ja korostukset\|Yliviivaukset]] |
+| `==Teksti==`    | [[Muotoilun perussyntaksi#Lihavointi, kursivointi ja korostukset\|Korostukset]] |
 | `` ``` ``       | [[Muotoilun perussyntaksi#Koodilohkot\|Koodilohkot]]                 |
 | `- [ ]`         | [[Muotoilun perussyntaksi#Tehtäväluettelot\|Keskeneräinen tehtävä]]   |
 | `- [x]`         | [[Muotoilun perussyntaksi#Tehtäväluettelot\|Valmis tehtävä]]          |

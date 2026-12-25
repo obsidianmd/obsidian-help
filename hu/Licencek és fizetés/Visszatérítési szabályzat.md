@@ -15,7 +15,7 @@ Teljes visszatérítést kínálunk a vásárlást követő 7 napon belül, kér
 > - Az [[Obsidian kredit]] nem téríthető vissza, mivel a kredit átvihető egy másik fiókba.
 
 > [!tip] Beszéljen egy emberrel
-> Ha bármilyen problémája van egy tranzakcióval kapcsolatban, vagy rendkívüli körülmények miatt a vásárlás után 7 napon túl van szüksége visszatérítésre, [[Súgó és támogatás#Kapcsolatfelvétel az Obsidian ügyfélszolgálatával|lépjen kapcsolatba az Obsidian ügyfélszolgálatával]].
+> Ha bármilyen problémája van egy tranzakcióval kapcsolatban, vagy rendkívüli körülmények miatt a vásárlás után 7 napon túl van szüksége visszatérítésre, [[Súgó és támogatás#Kapcsolatfelvétel az Obsidian támogatással|lépjen kapcsolatba az Obsidian ügyfélszolgálatával]].
 
 ## Visszatérítés igénylése
 
@@ -33,7 +33,7 @@ Az Obsidian Sync vagy Obsidian Publish előfizetés visszatérítése a távoli 
 Nem, ilyen esetekben az adatokat 30 napig megőrizzük. Ha ezen időszakon belül nem újítja meg az előfizetését, a távoli trezor vagy a Publish webhely adatai törlésre kerülnek. A helyi adatok érintetlenek maradnak.
 
 **Ha jogosult vagyok kedvezményre, de az elmúlt 7 napban fizettem az előfizetésemért, mit tegyek?**
-Kérjük, lépjen kapcsolatba az [[Súgó és támogatás#Kapcsolatfelvétel az Obsidian ügyfélszolgálatával|Obsidian ügyfélszolgálatával]], hogy felmérhessük a lehetőségeit.
+Kérjük, lépjen kapcsolatba az [[Súgó és támogatás#Kapcsolatfelvétel az Obsidian támogatással|Obsidian ügyfélszolgálatával]], hogy felmérhessük a lehetőségeit.
 ^discount-then-refund
 
 **Néhány hete vásároltam az előfizetésemet, és most jogosulttá váltam kedvezményre. Kaphatok részleges visszatérítést?**

@@ -243,6 +243,6 @@ Betingelser og løkker kan kombineres:
 Skabelonlogik behandles i følgende rækkefølge:
 
 1. **Skabelonlogik** — `{% if %}`, `{% for %}`, `{% set %}` og `{{variabler}}` evalueres først
-2. **Promptvariabler** — [[Variabler#Promptvariabler|Promptvariabler]] som `{{"summarize this"|prompt}}` sendes til fortolkeren efter skabelonlogikken er færdig
+2. **Promptvariabler** — [[Variabler#Prompt-variabler|Promptvariabler]] som `{{"summarize this"|prompt}}` sendes til fortolkeren efter skabelonlogikken er færdig
 
 Det betyder, at du kan bruge skabelonlogik til at konstruere prompts dynamisk, men promptresultater er ikke tilgængelige til brug i betingelser eller løkker.

@@ -25,7 +25,7 @@ Jika Anda memerlukan faktur untuk transaksi ini, Anda dapat [[Pengantar lisensi 
 
 **Membeli menggunakan pesanan pembelian**
 
-Untuk pembelian menggunakan pesanan pembelian (PO), hubungi [[Bantuan dan dukungan#Menghubungi dukungan Obsidian|dukungan Obsidian]].
+Untuk pembelian menggunakan pesanan pembelian (PO), hubungi [[Bantuan dan dukungan#Hubungi dukungan Obsidian|dukungan Obsidian]].
 
 PO Anda harus mencantumkan:
 
@@ -51,7 +51,7 @@ Untuk menerapkan lisensi komersial secara opsional ke instalasi Obsidian Anda, i
 
 ## Organisasi pendukung
 
-Jika organisasi Anda telah membeli setidaknya 25 lisensi komersial, Anda dapat meminta untuk ditampilkan sebagai [organisasi pendukung](https://obsidian.md/enterprise/). Jika Anda ingin organisasi Anda ditambahkan atau dihapus dari halaman tersebut, silakan [[Bantuan dan dukungan#Menghubungi dukungan Obsidian|hubungi dukungan Obsidian]].
+Jika organisasi Anda telah membeli setidaknya 25 lisensi komersial, Anda dapat meminta untuk ditampilkan sebagai [organisasi pendukung](https://obsidian.md/enterprise/). Jika Anda ingin organisasi Anda ditambahkan atau dihapus dari halaman tersebut, silakan [[Bantuan dan dukungan#Hubungi dukungan Obsidian|hubungi dukungan Obsidian]].
 
 Logo Anda harus disediakan sebagai file SVG, mengisi kotak 32 kali 32 piksel, dan hanya menggunakan warna putih, tanpa warna latar belakang.
 

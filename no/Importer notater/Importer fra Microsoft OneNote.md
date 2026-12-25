@@ -3,7 +3,7 @@ permalink: import/onenote
 cssclasses:
   - soft-embed
 ---
-Obsidian lar deg enkelt migrere notatene dine fra Microsoft OneNote ved hjelp av [[Markdown-importør|Importer-tillegget]]. Dette vil konvertere OneNote-dataene dine til varige Markdown-filer som du kan bruke med Obsidian og mange andre apper.
+Obsidian lar deg enkelt migrere notatene dine fra Microsoft OneNote ved hjelp av [[Importer|Importer-tillegget]]. Dette vil konvertere OneNote-dataene dine til varige Markdown-filer som du kan bruke med Obsidian og mange andre apper.
 
 Obsidian tilbyr to måter å importere OneNote-dataene dine på:
 
@@ -15,19 +15,19 @@ Obsidian tilbyr to måter å importere OneNote-dataene dine på:
 > [!Warning]
 > Bare notatbøker som eies av kontoen din kan importeres. Notatbøker som andre har delt med deg støttes ikke, og en jobb- eller skolekonto kan kreve at organisasjonen din godkjenner tilgang.
 
-Du trenger det offisielle Obsidian [[Markdown-importør]]-tillegget, som du kan [installere her](obsidian://show-plugin?id=obsidian-importer).
+Du trenger det offisielle Obsidian [[Importer]]-tillegget, som du kan [installere her](obsidian://show-plugin?id=obsidian-importer).
 
 1. Åpne **[[Innstillinger]]**.
-2. Gå til **Community-utvidelser** og [installer Importer](obsidian://show-plugin?id=obsidian-importer).
+2. Gå til **Brukertillegg** og [installer Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Aktiver Importer-tillegget.
-4. Åpne **Importer**-tillegget ved hjelp av kommandopaletten eller verktøylinjeikonet.
+4. Åpne Importer i Innstillinger eller via [[Kommandovelger|kommandovelgeren]].
 5. Under **Filformat** velg **Microsoft OneNote**.
 6. Klikk **Logg inn** for å åpne nettleseren din til Microsofts påloggingsside. Skriv inn legitimasjonen for Microsoft-kontoen din som inneholder OneNote-notatbøkene dine. Mer informasjon om Microsofts påloggingsprosess er tilgjengelig nedenfor.
 7. Klikk **Godta** for å gi Obsidian tillatelse til å se OneNote-notatbøkene dine.
 8. Klikk **Åpne lenke** for å la nettleseren omdirigere deg til Obsidian-appen.
 9. I Obsidian-appen vil Importer-dialogen nå vise at du er logget inn og liste opp OneNote-notatbøkene og -seksjonene dine. Merk av seksjonene du ønsker å importere.
-10. Klikk **Importer** og vent til importen er fullført.
-11. Du er ferdig!
+10. Velg **Importer** for å se gjennom den genererte malen og forhåndsvise eksempler fra sidene dine.
+11. Velg **Importer** på nytt og vent til importen er fullført.
 
 Hvis notatbøkene dine tilhører en jobb- eller skolekonto, kan OneNote nekte tillegget tilgang til dem etter at du logger inn. Når det skjer, vises en **Bruk jobb- eller skoletilgang**-knapp ved siden av **Logg ut**. Bruk den til å logge inn igjen med den utvidede tillatelsen disse kontoene trenger. Organisasjonen din må kanskje godkjenne den tillatelsen før den fungerer.
 
@@ -80,18 +80,18 @@ Du kan også importere seksjonsfilene som OneNote allerede har på disken, uten 
 
 ### Importer OneNote-filene dine
 
-Du trenger det offisielle Obsidian [[Markdown-importør]]-tillegget, som du kan [installere her](obsidian://show-plugin?id=obsidian-importer).
+Du trenger det offisielle Obsidian [[Importer]]-tillegget, som du kan [installere her](obsidian://show-plugin?id=obsidian-importer).
 
 1. Åpne **[[Innstillinger]]**.
-2. Gå til **Community-utvidelser** og [installer Importer](obsidian://show-plugin?id=obsidian-importer).
+2. Gå til **Brukertillegg** og [installer Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Aktiver Importer-tillegget.
-4. Åpne **Importer**-tillegget ved hjelp av kommandopaletten eller verktøylinjeikonet.
+4. Åpne Importer i Innstillinger eller via [[Kommandovelger|kommandovelgeren]].
 5. Under **Filformat** velg **Microsoft OneNote (.one, .onepkg)**.
 6. Velg `.onepkg`- og `.one`-filene du vil importere. Du kan velge mer enn én fil om gangen, slik at alle notatbøkene dine kan importeres sammen.
 7. Under **Seksjoner å importere** listes seksjonene som finnes i disse filene, med alt avmerket. Fjern avmerkingen for alt du ikke ønsker.
 8. Velg eventuelt en **Utdatamappe** for importen, hvor vedleggene skal lagres, og hva som skal skje med **Eksisterende notater** hvis du importerer samme notatbok igjen.
-9. Klikk **Importer** og vent til importen er fullført.
-10. Du er ferdig!
+9. Velg **Importer** for å se gjennom den genererte malen og forhåndsvise eksempler fra sidene dine.
+10. Velg **Importer** på nytt og vent til importen er fullført.
 
 Hver seksjon blir en mappe, og hver side i den blir et notat. En underside lagres i en mappe oppkalt etter siden over den, noe som beholder strukturen OneNote viste og hindrer at to undersider med samme navn kolliderer. Sider i notatbokens papirkurv importeres ikke.
 
@@ -99,6 +99,12 @@ Hver seksjon blir en mappe, og hver side i den blir et notat. En underside lagre
 
 - Passordbeskyttede seksjoner er lagret kryptert, og sidene deres hoppes over. Fjern passordet i OneNote og eksporter på nytt for å importere dem.
 - Rettighetsbeskyttede filer kan bare åpnes av en konto som policyen tillater, og kan ikke leses av Importer.
+
+## Maler
+
+Bruk [[Importer-maler]] for å konfigurere alle detaljer for hvordan OneNote-dataene dine importeres.
+
+![[Importer-maler#Variabler]]
 
 ## Personvern
 

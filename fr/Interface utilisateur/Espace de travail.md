@@ -13,7 +13,7 @@ L'espace de travail est le conteneur principal de tous les composants qui consti
 
 Dans l'application de bureau Obsidian, l'espace de travail comprend :
 
-- Le [[Ruban]] disposé verticalement sur le côté gauche de l'application
+- Le [[Ruban]] disposé verticalement sur le côté gauche de l'application, lorsqu'il est activé
 - Les [[Barre latérale|barres latérales]] à gauche et à droite (peuvent être repliées)
     - Les [[Barre latérale#Groupes d'onglets|groupes d'onglets de la barre latérale]] (peuvent être divisés verticalement)
     - Les [[Barre latérale#Onglets|onglets de la barre latérale]]

@@ -42,7 +42,7 @@ Na zmenu oblasti vášho vzdialeného trezora budete musieť znovu vytvoriť tre
 
 ![[Nastavenie Obsidian Sync#Odpojenie od vzdialeného trezora]]
 
-Ak máte [[Plány a limity úložiska|Štandardný plán]], budete tiež musieť [[Nastavenie Obsidian Sync#Odstránenie vzdialeného trezora|odstrániť svoj vzdialený trezor]] pred pokračovaním.
+Ak máte [[Plány a limity úložiska|Štandardný plán]], budete tiež musieť [[Nastavenie Obsidian Sync#Odstránenie vzdialeného trezoru|odstrániť svoj vzdialený trezor]] pred pokračovaním.
 
 ![[Nastavenie Obsidian Sync#Vytvorenie nového vzdialeného trezora]]
 
@@ -50,10 +50,10 @@ Ak máte [[Plány a limity úložiska|Štandardný plán]], budete tiež musieť
 
 Po dokončení synchronizácie nového vzdialeného trezora na vašom prvom zariadení prepnite každé ďalšie zariadenie, ktoré používalo starý vzdialený trezor. Pracujte na jednom zariadení naraz.
 
-1. Na zariadení sa [[Nastavenie Obsidian Sync#Odpojenie od vzdialeného trezora|odpojte od starého vzdialeného trezora]].
-2. [[Nastavenie Obsidian Sync#Synchronizácia vzdialeného trezora na inom zariadení|Pripojte sa k novému vzdialenému trezoru]]. Zatiaľ nevyberajte **Spustiť synchronizáciu**.
+1. Na zariadení sa [[Nastavenie Obsidian Sync#Odpojenie od vzdialeného trezoru|odpojte od starého vzdialeného trezora]].
+2. [[Nastavenie Obsidian Sync#Synchronizácia vzdialeného trezoru na inom zariadení|Pripojte sa k novému vzdialenému trezoru]]. Zatiaľ nevyberajte **Spustiť synchronizáciu**.
 3. Nastavte **Selektívnu synchronizáciu**, **Synchronizáciu konfigurácie trezoru** a **Vylúčené priečinky** tak, aby zodpovedali nastaveniam, ktoré ste si zaznamenali pre toto zariadenie.
 4. Reštartujte Obsidian. Na mobilnom zariadení alebo tablete možno budete musieť aplikáciu vynútene ukončiť.
 5. Vyberte **Spustiť synchronizáciu** alebo **Pokračovať** a počkajte, kým sa Sync dokončí, predtým než prejdete na ďalšie zariadenie.
 
-Okrem toho môžete [[Nastavenie Obsidian Sync#Odstránenie vzdialeného trezora|odstrániť svoj starý vzdialený trezor]] po potvrdení prechodu na váš nový vzdialený trezor a jeho oblasť.
+Okrem toho môžete [[Nastavenie Obsidian Sync#Odstránenie vzdialeného trezoru|odstrániť svoj starý vzdialený trezor]] po potvrdení prechodu na váš nový vzdialený trezor a jeho oblasť.

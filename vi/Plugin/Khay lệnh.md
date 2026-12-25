@@ -7,7 +7,7 @@ aliases:
 
 Để chạy một lệnh từ Bảng lệnh:
 
-1. Nhấn `Ctrl+P` (hoặc `Cmd+P` trên macOS) để mở Bảng lệnh. Bạn cũng có thể mở nó từ [[Thanh công cụ]] với biểu tượng Bảng lệnh ![[lucide-terminal.svg#icon]].
+1. Nhấn `Ctrl+P` (hoặc `Cmd+P` trên macOS) để mở Bảng lệnh.
 2. Nhập tên lệnh bạn muốn chạy.
 3. Điều hướng đến lệnh bằng các phím mũi tên.
 4. Nhấn `Enter`.
@@ -24,7 +24,7 @@ Kể từ **phiên bản 1.8.3**, các lệnh được sử dụng gần đây s
 Bạn có thể ghim các lệnh thường dùng ở đầu Bảng lệnh để truy cập nhanh mà không cần phải nhập tên của chúng.
 
 > [!tip] Mẹo
-> Nếu bạn muốn chạy nhanh các lệnh thường dùng, bạn cũng có thể [[Phím tắt#Đặt phím tắt|đặt phím tắt]] cho chúng.
+> Nếu bạn muốn chạy nhanh các lệnh thường dùng, bạn cũng có thể [[Phím tắt#Thiết lập phím tắt|đặt phím tắt]] cho chúng.
 
 ### Ghim một lệnh
 

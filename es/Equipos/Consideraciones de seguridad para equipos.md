@@ -68,7 +68,7 @@ Obsidian soporta [[Autenticación de 2 factores|autenticación de 2 factores]] (
 **¿Aceptarán evaluaciones de seguridad de nuestra empresa?**
 Requerimos un monto mínimo de orden de compra cotizado antes de considerar completar una evaluación de seguridad. Estas evaluaciones a menudo requieren mucho tiempo y pueden no ser aplicables a aplicaciones sin conexión como Obsidian, ya que generalmente están orientadas a servicios basados en la nube.
 
-Sin embargo, puedes eximir este monto de orden de compra cotizado aceptando pagar una tarifa de anticipo. Por favor, contacta al [[Ayuda y soporte#Contactar con el soporte de Obsidian|soporte de Obsidian]] para consultar sobre esta opción.
+Sin embargo, puedes eximir este monto de orden de compra cotizado aceptando pagar una tarifa de anticipo. Por favor, contacta al [[Ayuda y soporte#Contactar al soporte de Obsidian|soporte de Obsidian]] para consultar sobre esta opción.
 
 **¿Tienen alguna certificación reconocida relacionada con la Seguridad de la Información o estándares de calidad, como ISO27001, NIST, COBIT, u otras certificaciones ISO o CSA?**
 No en este momento. Es algo que podríamos explorar en el futuro, pero por ahora, nuestro enfoque está en nuestras [auditorías de seguridad](https://obsidian.md/es/security).

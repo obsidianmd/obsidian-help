@@ -99,7 +99,7 @@ Per moure un fitxer o carpeta, pots utilitzar arrossegar i deixar anar o el men�
 
 ## Utilitzar el menú contextual
 
-El menú contextual llista les accions disponibles per a un fitxer o carpeta. Molts dels elements de fitxer també apareixen al [[Menú Més opcions]].
+El menú contextual llista les accions disponibles per a un fitxer o carpeta. Molts dels elements de fitxer també apareixen al [[Menú de més opcions|Menú Més opcions]].
 
 ### Escriptori
 

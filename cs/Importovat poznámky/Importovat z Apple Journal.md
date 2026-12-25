@@ -3,8 +3,7 @@ permalink: import/apple-journal
 cssclasses:
   - soft-embed
 ---
-Obsidian vám umožňuje snadno migrovat záznamy z deníku Apple Journal pomocí [[Importér|pluginu Importér]].
-Tím se vaše deníkové záznamy převedou na trvalé Markdown soubory, které můžete používat s Obsidian a mnoha dalšími aplikacemi.
+Obsidian vám umožňuje snadno migrovat záznamy z deníku Apple Journal pomocí [[Importér|pluginu Importér]]. Tím se vaše deníkové záznamy převedou na trvalé Markdown soubory, které můžete používat s Obsidian a mnoha dalšími aplikacemi.
 
 ## Export dat z Apple Journal
 
@@ -30,17 +29,19 @@ Budete potřebovat oficiální plugin Obsidian [[Importér]], který můžete [n
 1. Otevřete **[[Nastavení]]**.
 2. Přejděte na **Komunitní pluginy** a [nainstalujte Importér](obsidian://show-plugin?id=obsidian-importer).
 3. Zapněte plugin Importér.
-4. Otevřete plugin **Importér** pomocí palety příkazů nebo ikony na postranním panelu nástrojů.
+4. Otevřete Importér v nastavení nebo pomocí [[Paleta příkazů|palety příkazů]].
 5. V poli **Formát souboru** vyberte **Apple Journal (HTML Export)**.
 6. V poli **Soubory k importu** vyberte složku s exportovanými daty, obvykle _AppleJournalEntries_, nebo jednotlivé soubory ze složky _Entries_.
 7. Zkontrolujte a upravte ostatní možnosti importu.
-8. Vyberte Importovat a počkejte, až se import dokončí.
-9. Hotovo!
+8. Vyberte **Importovat** a zkontrolujte vygenerovanou šablonu a náhled ukázek ze svých záznamů.
+9. Znovu vyberte **Importovat** a počkejte, až se import dokončí.
 
+## Šablony
 
-## Podporovaný obsah
+Pomocí [[Šablony importéru|šablon importéru]] můžete plně nastavit způsob importu dat z Apple Journal.
 
-Plugin dokáže importovat metadata deníku jako úvodní metadata, například _state-of-mind_, _contacts_, _location_ a _workout-route_.
+![[Šablony importéru#Proměnné]]
 
-> [!note] Poznámka
-> Plugin neimportuje prostředky. Přílohy jako fotografie, videa a zvukové nahrávky jsou ignorovány.
+Pokud je zapnutá možnost **Přidat metadata jako úvodní metadata**, metadata z Apple Journal se převedou na [[Vlastnosti|vlastnosti]]. V závislosti na záznamu mohou zahrnovat `state-of-mind`, `contact`, `location`, `motion-activity`, `third-party-media` a `workout-route`.
+
+K těmto metadatům získáte přístup pomocí proměnné `properties`. Například pro umístění použijte `{{properties.location}}` a pro rozpoložení `{{properties["state-of-mind"]}}`.

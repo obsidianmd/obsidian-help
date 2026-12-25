@@ -5,13 +5,13 @@ permalink: plugins/command-palette
 
 Spuštění příkazu z palety příkazů:
 
-1. Stiskněte `Ctrl+P` (nebo `Cmd+P` na macOS) pro otevření palety příkazů. Můžete ji také otevřít z [[Postranní panel nástrojů|postranního panelu nástrojů]] pomocí ikony palety příkazů ![[lucide-terminal.svg#icon]].
+1. Stiskněte `Ctrl+P` (nebo `Cmd+P` na macOS) pro otevření palety příkazů.
 2. Zadejte název příkazu, který chcete spustit.
 3. Přejděte na příkaz pomocí šipek.
 4. Stiskněte `Enter`.
 
 > [!tip] Tip
-> Paleta příkazů podporuje _přibližné vyhledávání_, které umožňuje hledat příkazy, i když neznáte jejich přesný název. Například zadáním „scf" najdete příkaz **S**ave **c**urrent **f**ile (Uložit aktuální soubor).
+> Paleta příkazů podporuje _přibližné vyhledávání_, které umožňuje hledat příkazy, i když neznáte jejich přesný název. Například zadáním „scf“ najdete příkaz **S**ave **c**urrent **f**ile (Uložit aktuální soubor).
 
 Některé příkazy můžete najít i pomocí jiných slov se stejným významem. Například zadáním „preferences“ najdete příkaz **Otevřít nastavení**. I když Obsidian používáte v jiném jazyce, vestavěné příkazy můžete vyhledat podle jejich anglických názvů.
 
@@ -34,7 +34,7 @@ Připnutí příkazu v nastavení:
 
 1. Otevřete **[[Nastavení]]**.
 2. V postranním panelu klikněte na **Paleta příkazů** v části **Nastavení pluginů**.
-3. Vedle **Nové připnutý příkaz** klikněte na **Vybrat příkaz**.
+3. Vedle **Nový připnutý příkaz** klikněte na **Vybrat příkaz**.
 4. Vyberte příkaz, který chcete připnout, ze seznamu.
 5. Stiskněte `Enter`.
 

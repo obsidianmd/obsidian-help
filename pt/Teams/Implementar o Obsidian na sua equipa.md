@@ -23,7 +23,7 @@ Para questões relacionadas com a segurança sobre estes tópicos, consulte [[Co
 
 ### Pastas de configuração
 
-A [[Pasta de configuração]] é onde um [[Glossário#Cofre|cofre]] do Obsidian armazena as suas definições da aplicação. Por predefinição, esta pasta chama-se `.obsidian`, mas tem a flexibilidade de [[Pasta de configuração#Alterar a sua pasta de configuração|alterar a pasta de configuração]] de acordo com a sua preferência.
+A [[Pasta de configuração]] é onde um [[Glossário#Cofre|cofre]] do Obsidian armazena as suas definições da aplicação. Por predefinição, esta pasta chama-se `.obsidian`, mas tem a flexibilidade de [[Pasta de configuração#Alterar a pasta de configuração|alterar a pasta de configuração]] de acordo com a sua preferência.
 
 Recomendamos criar um modelo padronizado da pasta de configuração para ser implementado nos dispositivos da sua equipa.
 

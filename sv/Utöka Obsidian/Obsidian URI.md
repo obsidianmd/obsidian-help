@@ -162,7 +162,7 @@ Du kan kopiera Obsidian-URL:en på något av följande sätt.
 
 ## Snabbinfångning
 
-Åtgärden `capture` öppnar [[Snabbinfångning]] på mobil. Kräver iOS eller iPadOS 26 eller senare, eller Android 8.0 eller senare.
+Åtgärden `capture` öppnar [[Snabbfångst|Snabbinfångning]] på mobil. Kräver iOS eller iPadOS 26 eller senare, eller Android 8.0 eller senare.
 
 ### Exempel
 

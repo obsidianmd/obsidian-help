@@ -99,7 +99,7 @@ Na presunutie súboru alebo priečinka môžete použiť ťahanie a pustenie ale
 
 ## Použitie kontextovej ponuky
 
-Kontextová ponuka zobrazuje akcie dostupné pre súbor alebo priečinok. Mnohé položky pre súbory sa zobrazujú aj v [[Ponuka ďalších možností]].
+Kontextová ponuka zobrazuje akcie dostupné pre súbor alebo priečinok. Mnohé položky pre súbory sa zobrazujú aj v [[Menu viac možností|Ponuka ďalších možností]].
 
 ### Počítač
 
@@ -128,7 +128,7 @@ Kliknite pravým tlačidlom na súbor alebo priečinok v Prieskumníku súborov.
 - **Nová databáza** vytvorí databázu v priečinku. Pozri [[Úvod do databáz]].
 - **Duplikovať** vytvorí kópiu priečinka.
 - **Presunúť priečinok do...** presunie priečinok do iného priečinka.
-- **Hľadať v priečinku** hľadá iba v súboroch daného priečinka. Pozri [[Hľadanie]].
+- **Hľadať v priečinku** hľadá iba v súboroch daného priečinka. Pozri [[Hľadať|Hľadanie]].
 - **Záložka...** pridá priečinok do vašich záložiek.
 - **Kopírovať cestu** skopíruje umiestnenie priečinka z priečinka trezora alebo zo systémového koreňa.
 - **Zobraziť v súborovom systéme** zobrazí priečinok vo vašom správcovi súborov, rovnako ako pri súboroch.

@@ -26,12 +26,12 @@ På skrivebord kan du også høyreklikke på notatets fane. Den menyen har de sa
 
 - **Endre navn** endrer notatnavnet. Se [[Administrer notater#Gi nytt navn til et notat|Gi nytt navn til et notat]].
 - **Flytt fil til...** flytter notatet til en annen mappe. Se [[Filutforsker]].
-- **Bokmerke...** legger notatet til i bokmerkene dine. Det krever Bokmerker-utvidelsen. Se [[Bokmerker#Legg til et bokmerke|Legg til et bokmerke]].
+- **Bokmerke...** legger notatet til i bokmerkene dine. Det krever Bokmerker-utvidelsen. Se [[Bokmerker#Legg til bokmerke|Legg til et bokmerke]].
 - **Slå sammen filen med...** kombinerer notatet med et annet. Det krever Notatkomponist-utvidelsen. Se [[Notatkomponist#Slå sammen notater|Slå sammen notater]].
 - **Publiser gjeldende fil** publiserer notatet til nettstedet ditt. Det krever Obsidian Publish.
 - **Kopier Publish-URL** kopierer adressen til det publiserte notatet. Det krever Obsidian Publish.
 - **Legg til filegenskap** legger til en egenskap i notatet. Se [[Egenskaper]].
-- **Eksporter til PDF...** lagrer notatet som en PDF. Se [[PDF-er#Eksporter et notat til PDF|Eksporter et notat til PDF]].
+- **Eksporter til PDF...** lagrer notatet som en PDF. Se [[PDF-filer#Eksportere et notat til PDF|Eksporter et notat til PDF]].
 - **Slett fil** sletter notatet. Se [[Administrer notater#Slett et notat|Slett et notat]].
 
 ### Finn

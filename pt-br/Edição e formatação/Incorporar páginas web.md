@@ -13,7 +13,7 @@ Para incorporar uma página web, adicione o seguinte em sua nota e substitua o t
 > Alguns sites não permitem que você os incorpore. Em vez disso, eles podem fornecer URLs destinadas a incorporá-los. Se o site não suportar incorporação, tente pesquisar o nome do site seguido de "embed iframe". Por exemplo, "youtube embed iframe".
 
 > [!tip] Dica
-> Se você estiver usando [[Canvas]], pode incorporar uma página web em um cartão. Para mais informações, consulte [[Canvas#Adicionar cartões a partir de páginas web]].
+> Se você estiver usando [[Canvas]], pode incorporar uma página web em um cartão. Para mais informações, consulte [[Canvas#Adicionar cartões de páginas web]].
 
 ## Incorporar um vídeo do YouTube
 

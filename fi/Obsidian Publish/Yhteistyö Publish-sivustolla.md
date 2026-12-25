@@ -12,7 +12,7 @@ Vain sivuston omistaja tarvitsee aktiivisen Obsidian Publish -tilauksen. Toimitt
 
 ## Lisää toimittaja sivustolle
 
-1. Valitse [[Nauha|nauhavalikosta]] **Julkaise muutokset** ![[lucide-send.svg#icon]] tai avaa [[Komentovalikko]] ja kirjoita **Publish: Julkaise muutokset...**
+1. Avaa [[Komentovalikko]] ja suorita komento **Julkaise: Julkaise muutokset...**.
 2. Napsauta **Julkaise muutokset** -valintaikkunassa **Muuta sivuston asetuksia** ![[lucide-cog.svg#icon]].
 3. Valitse **Sivuston toimittajat** -kohdan vierestä **Hallinnoi**.
 4. Syötä **Kutsu käyttäjä** -kenttään toimittajan sähköposti.
@@ -20,7 +20,7 @@ Vain sivuston omistaja tarvitsee aktiivisen Obsidian Publish -tilauksen. Toimitt
 
 ## Poista toimittaja sivustolta
 
-1. Valitse [[Nauha|nauhavalikosta]] **Julkaise muutokset** ![[lucide-send.svg#icon]] tai avaa [[Komentovalikko]] ja kirjoita **Publish: Julkaise muutokset...**
+1. Avaa [[Komentovalikko]] ja suorita komento **Julkaise: Julkaise muutokset...**.
 2. Napsauta **Julkaise muutokset** -valintaikkunassa **Muuta sivuston asetuksia** ![[lucide-cog.svg#icon]].
 3. Valitse **Sivuston toimittajat** -kohdan vierestä **Hallinnoi**.
 4. Valitse poistettavan toimittajan vierestä **Poista käyttäjä** ![[lucide-x.svg#icon]].
@@ -31,7 +31,7 @@ Obsidian Publish ei synkronoi julkaistuja muutoksia paikallisten holvien välill
 
 Päivittääksesi paikallisen muistiinpanon sivuston muutoksilla:
 
-1. Valitse [[Nauha|nauhavalikosta]] **Julkaise muutokset** ![[lucide-send.svg#icon]] tai avaa [[Komentovalikko]] ja kirjoita **Publish: Julkaise muutokset...**
+1. Avaa [[Komentovalikko]] ja suorita komento **Julkaise: Julkaise muutokset...**.
 2. Napsauta hiiren oikealla painikkeella tai paina pitkään synkronoitavaa muutosta ja valitse **Käytä sivuston versiota**. **Tämä korvaa muistiinpanon paikallisessa holvissasi.**
 
 > [!tip] Suosittelemme käyttämään toista työkalua muutosten synkronointiin holvien välillä, kuten [[Johdanto Obsidian Synciin|Obsidian Sync]] tai [git](https://git-scm.com/).

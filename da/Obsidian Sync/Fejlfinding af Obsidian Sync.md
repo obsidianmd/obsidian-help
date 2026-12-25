@@ -33,7 +33,7 @@ Fra Obsidian 1.9.7 kan du vælge, hvordan konflikter skal håndteres. Sådan kon
 
 1. Åbn **[[Indstillinger|Indstillinger]]**.
 2. Vælg **Sync** i sidebjælken.
-3. Under **[[Sync indstillinger og selektiv synkronisering#Conflict resolution|Konfliktløsning]]** vælger du din foretrukne mulighed:
+3. Under **[[Sync indstillinger og selektiv synkronisering#Konfliktløsning|Konfliktløsning]]** vælger du din foretrukne mulighed:
    - **Flet automatisk** (standard): Obsidian Sync kombinerer alle ændringer fra forskellige enheder til en enkelt fil. Dette gemmer alle redigeringer, men det kan nogle gange skabe duplikeret tekst eller formateringsproblemer. Du skal rette disse manuelt.
    - **Opret konfliktfil**: Når Obsidian finder modstridende ændringer, opretter den en separat konfliktfil i stedet for at flette automatisk. Du kan derefter gennemgå begge versioner og flette dem selv. Dette giver dig fuld kontrol over det endelige resultat.
 
@@ -57,7 +57,7 @@ Meeting notes (Conflicted copy MyMacBook2 202411281430).md
 Konfliktfilen indeholder ændringerne fra den enhed, hvor konflikten blev opdaget. Den originale fil beholder fjernversionen. Du kan sammenligne begge filer og manuelt flette indholdet.
 
 > [!info]+ Tjek Sync-loggen
-> For at tjekke, hvornår konflikter opstod, kan du åbne [[Statusikon og meddelelser#Sync activity log|Sync-loggen]]. Filtrér efter "Merge Conflicts" eller søg efter "Conflict".
+> For at tjekke, hvornår konflikter opstod, kan du åbne [[Statusikon og meddelelser#Synkroniseringsaktivitetslog|Sync-loggen]]. Filtrér efter "Merge Conflicts" eller søg efter "Conflict".
 
 ### Sync slettede en note, som jeg netop havde oprettet på to enheder
 
@@ -67,7 +67,7 @@ Hvis du opretter en note lokalt på én enhed, og Sync inden for et par minutter
 
 ### Sync synkroniserer ikke mine plugin- og indstillingsopdateringer
 
-Obsidian [[Ofte stillede spørgsmål#Does Obsidian Sync live-reload my settings?|genindlæser ikke alle indstillinger live]]. Når du opdaterer indstillinger eller plugins, skal du genstarte Obsidian på andre enheder for at se ændringerne. På mobile enheder kan det være nødvendigt at tvangslukke appen.
+Obsidian [[Ofte stillede spørgsmål#Genindlæser Obsidian Sync mine indstillinger automatisk?|genindlæser ikke alle indstillinger live]]. Når du opdaterer indstillinger eller plugins, skal du genstarte Obsidian på andre enheder for at se ændringerne. På mobile enheder kan det være nødvendigt at tvangslukke appen.
 
 > [!example]- Ændring af tema
 > - På din primære enhed (normalt en computer) skifter du dit tema tilbage til standarden fra et brugerdefineret tema.
@@ -86,7 +86,7 @@ En anden almindelig årsag er dobbelt synkronisering. Dette sker, når Obsidian 
 
 ---
 
-Endelig kan dette ske, når du gendanner en fil på én enhed, men den derefter fjernes fra en sekundær enhed. Dette sker, når filnavnet har [[Statusikon og meddelelser#Skipped messages|ugyldige tegn]].
+Endelig kan dette ske, når du gendanner en fil på én enhed, men den derefter fjernes fra en sekundær enhed. Dette sker, når filnavnet har [[Statusikon og meddelelser#Sprunget over-meddelelser|ugyldige tegn]].
 
 ## Android
 

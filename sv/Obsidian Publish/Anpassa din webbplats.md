@@ -72,7 +72,7 @@ Inom Obsidian Publish har du möjlighet att anpassa navigeringsordningen och vis
 
 #### Åtkomst till navigeringsanpassningsalternativ
 
-1. I [[Ribbon]], välj **Publicera ändringar** ![[lucide-send.svg#icon]] eller öppna [[Kommandopalett|kommandopaletten]] och skriv **Publish: Publish changes...**
+1. Öppna [[Kommandopalett|kommandopaletten]] och kör **Publicera: Publicera ändringar ...**.
 2. I dialogen **Publicera ändringar**, välj **Ändra webbplatsalternativ** ![[lucide-cog.svg#icon]].
 3. Under **Komponentinställningar**, bredvid **Anpassa navigering**, välj knappen **Hantera**.
 
@@ -82,7 +82,7 @@ Ett nytt popup-fönster med titeln **Navigering** visas ovanför fönstret **Än
 
 I avsnittet märkt **Navigeringsförhandsvisning** kan du justera visningsordningen för ditt publicerade innehåll.
 
-1. Välj den mapp eller anteckning du vill justera.
+1. Markera den mapp eller anteckning du vill justera.
 2. Dra anteckningen eller mappen uppåt eller nedåt tills den är på önskad plats.
 3. I det nedre högra hörnet av fönstret **Navigering**, välj **Klar**.
 
@@ -92,7 +92,7 @@ Publish skickar dina navigeringsändringar till din webbplats.
 
 Om det finns anteckningar eller mappar du har publicerat, men inte vill att de ska vara synliga i din navigering, kan du välja att dölja dessa objekt istället.
 
-1. Välj den mapp eller anteckning du vill justera.
+1. Markera den mapp eller anteckning du vill justera.
 2. Högerklicka och välj **Dölj i navigering**. Objektet bör nu försvinna från **Navigeringsförhandsvisning**.
 3. I det nedre högra hörnet av fönstret **Navigering**, välj **Klar**.
 

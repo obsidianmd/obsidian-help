@@ -5,28 +5,34 @@ aliases:
 cssclasses:
   - soft-embed
 ---
-Obsidian ti permette di migrare facilmente le tue note da Roam Research utilizzando il [[Importatore|plugin Importer]]. Questo convertirà i tuoi dati di Roam in file Markdown durevoli, che puoi utilizzare con Obsidian e molte altre app.
+Obsidian ti permette di migrare facilmente le tue note da Roam Research utilizzando il [[Importatore|plugin Importatore]]. Questo converte i tuoi dati di Roam in file Markdown durevoli, che puoi utilizzare con Obsidian e molte altre app.
 
 ## Esporta i tuoi dati da Roam Research
 
-1. In Roam Research, fai clic su **Altre azioni** ( `•••` ) nell'angolo in alto a destra, quindi seleziona **Export All**.
+1. In Roam Research, fai clic su **Altre azioni** ( `•••` ) nell'angolo in alto a destra, quindi seleziona **Esporta tutto**.
    
    ![[Roam-exporting.png#interface]]
-2. In **Export Format**, seleziona "JSON", quindi seleziona **Export All** per scaricare un archivio con le tue note.
+2. In **Formato di esportazione**, seleziona "JSON", quindi seleziona **Esporta tutto** per scaricare un archivio con le tue note.
 
 ## Importa i tuoi dati di Roam Research in Obsidian
 
 Avrai bisogno del plugin ufficiale di Obsidian [[Importatore]], che puoi [installare qui](obsidian://show-plugin?id=obsidian-importer).
 
-1. Apri le **[[Impostazioni|Impostazioni]]**.
-2. Vai su **Plugin della comunità** e [installa Importer](obsidian://show-plugin?id=obsidian-importer).
-3. Abilita il plugin Importer.
-4. Apri il plugin **Importer** utilizzando la tavolozza dei comandi o l'icona nella barra degli strumenti.
-5. In **File format** scegli **Roam Research (.json).**
+1. Apri le **[[Impostazioni]]**.
+2. Vai su **Plugin della comunità** e [installa Importatore](obsidian://show-plugin?id=obsidian-importer).
+3. Abilita il plugin Importatore.
+4. Apri Importatore dalle impostazioni o usando il [[Riquadro comandi]].
+5. In **Formato del file** scegli **Roam Research (.json).**
 6. Seleziona la posizione del tuo file `.json`.
-7. In **Output folder**, scegli dove importare i tuoi file.
-8. Se vuoi importare anche gli allegati, attiva **Download all attachments**.
-9. Fai clic su **Import** e attendi il completamento dell'importazione.
-10. Fatto!
+7. In **Cartella di destinazione**, scegli dove importare i tuoi file.
+8. Se vuoi importare anche gli allegati, attiva **Scarica tutti gli allegati**.
+9. Seleziona **Importa** per esaminare il modello generato e vedere in anteprima alcuni esempi tratti dalle tue pagine.
+10. Seleziona di nuovo **Importa** e attendi il completamento dell'importazione.
 
 ![[Roam-Importer-importing.png]]
+
+## Modelli
+
+Usa i [[Modelli per l'importazione|modelli per l'importazione]] per configurare completamente il modo in cui vengono importati i tuoi dati di Roam Research.
+
+![[Modelli per l'importazione#Variabili]]

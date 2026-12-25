@@ -6,7 +6,9 @@ description: 'A Keresés egy alapbővítmény, amely segít adatokat találni az
 ---
 A Keresés egy [[Alap bővítmények|alap bővítmény]], amely keresőkifejezések és operátorok segítségével segít megtalálni az adatokat az Obsidian széfben, szűkítve a találatokat.
 
-Alapértelmezés szerint a Keresés a bal oldali oldalsávban ![[lucide-search.svg#icon]] található. A Keresést a `Ctrl+Shift+F` (Windows/Linux) vagy a `Command+Shift+F` (macOS) billentyűkombinációval is megnyithatja.
+Alapértelmezés szerint a Keresés a bal oldalsávban ![[lucide-search.svg#icon]] található. A Keresést a `Ctrl+Shift+F` (Windows/Linux) vagy a `Command+Shift+F` (macOS) billentyűkombinációval is megnyithatja.
+
+Ha csak az aktív jegyzetben szeretne keresni, használja a [[Keresés és Csere]] funkciót.
 
 - **Kijelölt szöveg keresése**: Ha kijelöl egy szöveget a szerkesztőben, és a gyorsbillentyűvel nyitja meg a Keresést, az megjeleníti a kijelölt szöveg keresési találatait.
 - **Korábbi keresőkifejezések keresése**: Nyissa meg a Keresést üres keresőkifejezéssel a korábbi keresőkifejezések listázásához. Kattintson bármelyikre a keresőkifejezés újbóli használatához.

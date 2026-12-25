@@ -9,13 +9,12 @@ Notes quotidiennes est un [[Modules principaux|module principal]] qui ouvre une 
 
 Pour ouvrir la note quotidienne du jour, vous pouvez :
 
-- Cliquer sur **Ouvrir la note quotidienne** ![[lucide-calendar.svg#icon]] dans le [[Ruban|ruban]].
-- Exécuter **Ouvrir la note quotidienne** depuis la [[Palette de commandes]].
-- [[Raccourcis clavier#Définir des raccourcis clavier|Utiliser un raccourci clavier]] pour la commande **Ouvrir la note quotidienne**.
+- Exécuter **Ouvrir la note quotidienne du jour** depuis la [[Palette de commandes]].
+- [[Raccourcis clavier#Définir un raccourci clavier|Utiliser un raccourci clavier]] pour la commande **Ouvrir la note quotidienne du jour**.
 
 Par défaut, Obsidian crée une nouvelle note vide nommée d'après la date du jour au format AAAA-MM-JJ.
 
-> [!tip] Si vous préférez que vos notes quotidiennes soient dans un dossier séparé, vous pouvez définir l'<u>emplacement des nouveaux fichiers</u> dans les options du module pour changer l'endroit où Obsidian crée les nouvelles notes quotidiennes.
+> [!tip] Si vous préférez que vos notes quotidiennes soient dans un dossier séparé, vous pouvez définir l'<u>Emplacement des nouveaux fichiers</u> dans les options du module pour changer l'endroit où Obsidian crée les nouvelles notes quotidiennes.
 
 > [!example]- Sous-dossiers automatiques
 > Vous pouvez organiser automatiquement vos notes quotidiennes dans des dossiers en utilisant la fonctionnalité **Format de date**.
@@ -26,7 +25,7 @@ Par défaut, Obsidian crée une nouvelle note vide nommée d'après la date du j
 
 ## Créer une note quotidienne à partir d'un modèle
 
-Si vos notes quotidiennes ont la même structure, vous pouvez utiliser un [[Modules/Modèles|modèle]] pour ajouter du contenu prédéfini à vos notes quotidiennes lors de leur création.
+Si vos notes quotidiennes ont la même structure, vous pouvez utiliser un [[Modèles|modèle]] pour ajouter du contenu prédéfini à vos notes quotidiennes lors de leur création.
 
 1. Créez une nouvelle note nommée « Modèle quotidien » avec le texte suivant (ou tout ce qui vous convient !) :
 
@@ -40,7 +39,7 @@ Si vos notes quotidiennes ont la même structure, vous pouvez utiliser un [[Modu
 
 2. Ouvrez les **[[Paramètres]]**.
 3. Dans la barre latérale, cliquez sur **Notes quotidiennes** sous **Options des modules**.
-4. Dans le champ texte à côté de **Emplacement du fichier modèle**, sélectionnez la note « Modèle quotidien ».
+4. Dans le champ texte à côté de **Emplacement du fichier de modèle**, sélectionnez la note « Modèle quotidien ».
 
 Obsidian utilisera le modèle la prochaine fois que vous créerez une nouvelle note quotidienne.
 

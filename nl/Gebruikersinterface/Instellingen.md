@@ -20,8 +20,8 @@ Selecteer in de zijbalk **[[Instellingen]]** ![[lucide-cog.svg#icon]]. Instellin
 
 Instellingen zijn onderverdeeld in de volgende categorieën:
 
-- **Opties** — Kerninstellingen van de applicatie, waaronder [[#Algemeen]], [[#Editor]], [[#Bestanden en koppelingen]], [[#Vormgeving]] en [[#Sneltoetsen]].
-- **[[Ingebouwde plug-ins]]** — Ingebouwde plug-ins die standaard bij Obsidian worden geleverd.
+- **Opties** — Kerninstellingen van de applicatie, waaronder [[#Algemeen]], [[#Editor]], [[#Bestanden & Links]], [[#Uiterlijk]], [[#Interface]] en [[#Sneltoetsen]].
+- **[[Ingebouwde plug-ins|Kernplug-ins]]** — Ingebouwde plug-ins die standaard bij Obsidian worden geleverd.
 - **[[Communityplug-ins]]** — Plug-ins van derden, geïnstalleerd vanuit de community.
 
 ## Algemeen
@@ -36,18 +36,18 @@ Bekijk je huidige Obsidian-versie en installatieversie bovenaan de pagina. Selec
 
 Wanneer ingeschakeld controleert Obsidian automatisch op nieuwe versies en waarschuwt je wanneer updates beschikbaar zijn.
 
-**Ontvang insider-builds**
+**Ontvang early-accessversies**
 
 Automatisch bijwerken naar de nieuwste [[Vroege-toegangsversies]]. Deze versies bevatten nieuwe functies, maar kunnen minder stabiel zijn.
 
-> [!info]+ Catalyst-licentie vereist
+> [!info]+ Catalystlicentie vereist
 > Deze optie is alleen beschikbaar voor gebruikers met een [[Catalystlicentie]].
 
 ### Taal
 
 Selecteer je voorkeurstaal voor de Obsidian-interface. Selecteer **[[Vertalingen|Leer hoe je een nieuwe taal kunt toevoegen aan Obsidian]]** om een vertaling bij te dragen.
 
-### Help
+### Hulp
 
 Selecteer **[[Start|Openen]]** om hulpbronnen te openen, waaronder documentatie, communityforums en handleidingen voor probleemoplossing.
 
@@ -55,13 +55,13 @@ Selecteer **[[Start|Openen]]** om hulpbronnen te openen, waaronder documentatie,
 
 Beheer je Obsidian-account en licenties.
 
-**Uw account**
+**Je account**
 
-Bekijk je accountinformatie, inclusief gebruikersnaam en e-mail. Selecteer **[Beheren](https://obsidian.md/account)** om accountinstellingen te openen, of selecteer **Log Out** om uit te loggen in de app.
+Bekijk je accountinformatie, inclusief gebruikersnaam en e-mail. Selecteer **[Beheren](https://obsidian.md/account)** om accountinstellingen te openen, of selecteer **Uitloggen** om uit te loggen in de app.
 
-**Catalyst-licentie**
+**Catalystlicentie**
 
-Bekijk de status van je Catalyst-licentie. Als je een actieve [[Catalystlicentie]] hebt, verschijnt je licentieniveau hier.
+Bekijk de status van je Catalystlicentie. Als je een actieve [[Catalystlicentie]] hebt, verschijnt je licentieniveau hier.
 
 **Commerciële licentie**
 
@@ -69,9 +69,9 @@ Als je [Obsidian voor werk](<https://obsidian.md/blog/free-for-work/>) ondersteu
 
 ### Notaties
 
-Kies hoe datums en tijden in de app worden weergegeven, bijvoorbeeld in datum[[Eigenschappen|eigenschappen]].
+Kies hoe datums en tijden in de app worden weergegeven, bijvoorbeeld in [[Eigenschappen|eigenschappen]] van het type Datum.
 
-- **Datumnotatie** — Bepaalt hoe datums worden weergegeven. Standaard wordt de regio-instelling van je systeem gebruikt.
+- **Datumindeling** — Bepaalt hoe datums worden weergegeven. Standaard wordt de regio-instelling van je systeem gebruikt.
 - **Eerste dag van de week** — Bepaalt op welke dag de week in kalenders begint. Alleen op desktop, omdat de mobiele app de datumkiezer van het systeem gebruikt.
 - **24-uursnotatie** — Geeft tijden weer als `14:00` in plaats van `2:00 PM`.
 - **Cijfers** — Bepaalt welke cijfers worden gebruikt in namen van dagnotities, sjablonen en andere opgemaakte datums. Deze instelling verschijnt als je taal eigen cijfers heeft, zoals Arabisch of Bengaals.
@@ -80,7 +80,11 @@ Kies hoe datums en tijden in de app worden weergegeven, bijvoorbeeld in datum[[E
 
 #### Waarschuwen bij trage start
 
-Wanneer ingeschakeld toont Obsidian een melding als het opstarten ongebruikelijk traag verloopt. De melding bevat diagnostische informatie over de oorzaak van de vertraging. Selecteer het timerpictogram ![[lucide-timer.svg#icon]] naast deze instelling om [[Hulp en ondersteuning#Check startup time|je opstarttijd te controleren]].
+Wanneer ingeschakeld toont Obsidian een melding als het opstarten ongebruikelijk traag verloopt. De melding bevat diagnostische informatie over de oorzaak van de vertraging. Selecteer het timerpictogram ![[lucide-timer.svg#icon]] naast deze instelling om [[Hulp en ondersteuning#Opstarttijd controleren|je opstarttijd te controleren]].
+
+#### Hardwareversnelling
+
+Schakelt hardwareversnelling in. Dit gebruikt je grafische kaart om Obsidian vloeiender te laten werken. Als je dit uitschakelt, kunnen de prestaties van de app ernstig verslechteren, maar het kan sommige zeldzame problemen oplossen.
 
 ## Editor
 
@@ -98,13 +102,17 @@ De standaardweergave waarin een nieuw Markdown-bestandstabblad wordt geopend. Op
 - **Bewerken** — Maakt Markdown op terwijl je typt. Zie [[Weergaven en bewerkingsmodus#Live voorbeeld|Live voorbeeld]].
 - **Bron** — Toont alle Markdownsyntaxis. Zie [[Weergaven en bewerkingsmodus#Bronmodus|Bronmodus]].
 
-### Editorstatus
+### Toon bewerkingsmodus in statusbalk
 
 Toon de bewerkingsmoduswisselaar in de [[Statusbalk|statusbalk]].
 
 ### Weergave
 
-#### Leesbaare regellengte
+#### Titelregel
+
+Toont de bestandsnaam als een bewerkbare titel bij de bestandsinhoud. De titelregel fungeert als een kop binnen Obsidian, maar voegt geen kop toe aan je notitie.
+
+#### Leesbare regellengte
 
 Beperk maximale regellengte. Hierdoor past er minder op het scherm, maar het maakt langere alinea's leesbaarder.
 
@@ -116,25 +124,25 @@ Markdown-specificaties negeren enkele [[Basis opmaaksyntaxis#Regeleinden|regelei
 
 Kies hoe [[Eigenschappen|eigenschappen]] worden weergegeven bovenaan notities. Selecteer **Bron** om eigenschappen als ruwe YAML weer te geven.
 
-#### Koppen opvouwen
+#### Koppen invouwen
 
 [[Vouwen|Vouw]] alle inhoud onder een kop in door het inklappictogram ernaast te selecteren.
 
-### Opvouwen van inspringing
+### Inspringing invouwen
 
 [[Vouwen|Vouw]] een deel van een inspringing in, zoals lijsten, door het inklappictogram te selecteren.
 
 #### Regelnummers
 
-Toon regelnummer in de kantlijn.
+Toon regelnummers in de kantlijn.
 
 #### Inspringingshulplijnen
 
-Toon verticale verbindingslijnen tussen opsommingstekens voor visuele ondersteuning.
+Toon verticale verbindingslijnen tussen lijstitems.
 
 #### Rechts-naar-links
 
-Stelt de tekstrichting van de te tonen notities in van rechts naar links.
+Stelt de standaardtekstrichting van notities in op van rechts naar links.
 
 #### Automatisch haakjes toevoegen
 
@@ -142,17 +150,17 @@ Haakjes en aanhalingstekens automatisch toevoegen.
 
 #### Automatisch Markdownsyntaxis toevoegen
 
-Automatisch symbolen voor vet- en cursief drukken toevoegen.
+Automatisch symbolenparen toevoegen voor vet, cursief, code en meer.
 
-#### Slim lijsten inspringen
+#### Slimme lijsten
 
 Automatisch inspringen en opmaken van lijsten.
 
-#### Gebruik inspringen
+#### Inspringen met tabs
 
 Gebruik tabs om in te springen door op de Tab-toets te drukken. Schakel dit uit om met 4 spaties in te springen.
 
-#### Automatisch HTML omzetten
+#### Geplakte HTML omzetten naar Markdown
 
 Automatisch HTML naar Markdown converteren bij plakken en slepen en neerzetten vanaf webpagina's.
 
@@ -162,7 +170,7 @@ Gebruik `Ctrl/Cmd+Shift+V` om HTML te plakken zonder te converteren.
 
 #### Spellingscontrole
 
-Activeert spellingscontrole. Selecteer het tandwielpictogram om opgeslagen items uit het aangepaste woordenboek te verwijderen.
+Schakel de spellingscontrole in. Selecteer het tandwielpictogram om opgeslagen items uit het aangepaste woordenboek te verwijderen.
 
 #### Spellingscontroletalen
 
@@ -174,7 +182,7 @@ Kies de talen die de spellingscontrole controleert. Selecteer het pluspictogram 
 
 De ingebouwde spellingscontrole detecteert automatisch de taal die door het besturingssysteem wordt gebruikt.
 
-#### Tab-breedte
+#### Visuele inspringbreedte
 
 Het aantal spaties dat een tab breed is.
 
@@ -182,17 +190,17 @@ Het aantal spaties dat een tab breed is.
 
 #### Vim-sneltoetsen
 
-Hiermee gebruikt u Vim-sneltoetsen bij het bewerken van het bronbestand.
+Gebruik Vim-sneltoetsen bij het bewerken.
 
-## Bestanden en koppelingen
+## Bestanden & Links
 
-De pagina Bestanden en koppelingen bevat instellingen voor bestandsbeheer, koppelingen en kluisgedrag.
+De pagina Bestanden & Links bevat instellingen voor bestandsbeheer, koppelingen en kluisgedrag.
 
-### Standaardlocatie voor nieuwe notitie
+### Standaardlocatie voor nieuwe notities
 
-Locatie waar nieuwe notities moeten bewaard. Opties zijn onder meer:
+Locatie waar nieuwe notities worden geplaatst. Opties zijn onder meer:
 
-- **Kluis root** — Notities worden aangemaakt in de hoofdmap van je kluis.
+- **Kluismap** — Notities worden aangemaakt in de hoofdmap van je kluis.
 - **Dezelfde map waarin het bestand zich bevindt** — Notities worden aangemaakt in dezelfde map als de huidige actieve notitie.
 - **In de onderstaande map** — Notities worden aangemaakt in een specifieke map die je kiest.
 
@@ -200,18 +208,18 @@ Deze instelling is niet van toepassing wanneer een [[Interne koppelingen|interne
 
 ### Standaardsjabloon voor nieuwe notities
 
-Kies een notitie waarvan de inhoud wordt toegevoegd aan elke lege notitie die je aanmaakt, bijvoorbeeld via **Nieuwe notitie**, de verkenner, Doek of een link naar een notitie die nog niet bestaat. [[Dagnotities]] en [[Uniekenotitiesmaker|unieke notities]] gebruiken hun eigen sjablonen.
+Kies een notitie waarvan de inhoud wordt toegevoegd aan elke lege notitie die je aanmaakt, bijvoorbeeld via **Nieuwe notitie**, de verkenner, Canvas of een link naar een notitie die nog niet bestaat. [[Dagnotities]] en [[Uniekenotitiesmaker|unieke notities]] gebruiken hun eigen sjablonen.
 
-### Standaard locatie voor nieuwe bijlagen
+### Standaardlocatie voor nieuwe bijlagen
 
 Waar nieuw toegevoegde [[Bijlagen|bijlagen]] worden geplaatst. Opties zijn onder meer:
 
-- **Kluis root** — Bijlagen worden geplaatst in de hoofdmap van je kluis.
+- **Kluismap** — Bijlagen worden geplaatst in de hoofdmap van je kluis.
 - **In de onderstaande map** — Bijlagen worden geplaatst in een specifieke map die je kiest.
 - **Dezelfde map waarin het bestand zich bevindt** — Bijlagen worden geplaatst in dezelfde map als de huidige actieve notitie.
 - **In een submap in de huidige map** — Bijlagen worden geplaatst in een submap binnen de map van de huidige notitie.
 
-### Koppelingen
+### Links
 
 #### Notatie van een nieuwe link
 
@@ -221,7 +229,7 @@ Welke koppelingen worden ingevoegd bij het automatisch genereren van [[Interne k
 - **Relatief pad naar bestand** — Gebruikt een pad relatief ten opzichte van het huidige bestand.
 - **Absoluut pad in kluis** — Gebruikt het volledige pad vanaf de kluishoofdmap.
 
-#### Altijd interne links bijwerken
+#### Interne links automatisch bijwerken
 
 Wanneer ingeschakeld werkt Obsidian automatisch interne koppelingen bij wanneer je een bestand hernoemt. Schakel dit uit om gevraagd te worden koppelingen bij te werken na het hernoemen.
 
@@ -229,9 +237,9 @@ Wanneer ingeschakeld werkt Obsidian automatisch interne koppelingen bij wanneer 
 
 Automatisch wiki-links genereren voor `[[koppelingen]]` en `![[afbeeldingen]]` in plaats van Markdown-koppelingen en -afbeeldingen. Schakel deze optie uit om in plaats daarvan Markdown-koppelingen te genereren.
 
-#### Toon alle bestandsextenties
+#### Toon alle bestandstypen
 
-Toon bestanden met alle extensies zelfs als Obsidian ze niet standaard ondersteund, zodat je er een link naar kunt maken en kunt openen in Verkenner en Snel wisselen.
+Toon bestanden met alle extensies, zelfs als Obsidian ze niet zelf kan openen, zodat je ernaar kunt linken en ze kunt zien in de verkenner en Snel wisselen.
 
 ### Prullenbak
 
@@ -265,11 +273,11 @@ Schakel het gebruik van x-callback-url in via x-success of x-error bij het verwe
 
 Bouwt de [[Hoe Obsidian gegevens opslaat#Metadatacache|metadatacache]] van de kluis opnieuw op. Het opnieuw opbouwen van de cache kan enkele seconden tot enkele minuten duren, afhankelijk van de grootte van uw kluis. Selecteer **Opnieuw opbouwen** om het proces te starten.
 
-## Vormgeving
+## Uiterlijk
 
-De pagina Vormgeving bevat instellingen voor het aanpassen van hoe Obsidian eruitziet.
+De pagina Uiterlijk bevat instellingen voor het aanpassen van hoe Obsidian eruitziet.
 
-### Basisthema
+### Basiskleurenschema
 
 Kies het standaard kleurenschema voor Obsidian. Opties zijn onder meer:
 
@@ -285,7 +293,7 @@ Kies de accentkleur die de app gebruikt. Selecteer de kleurkiezer of het resetpi
 
 Beheer geïnstalleerde [[Thema's|thema's]] en blader door community-thema's. Selecteer **Beheren** om thema's te bekijken en te installeren. Het vervolgkeuzemenu toont je huidige actieve thema. Het mappictogram ![[lucide-folder-open.svg#icon]] opent de themamap in je [[Configuratiemap|configuratiemap]].
 
-### Huidige community thema's
+### Huidige communitythema's
 
 Toont het aantal community-thema's dat je hebt geïnstalleerd.
 
@@ -301,62 +309,81 @@ Stel het lettertype in voor de bewerkings- en leesweergave. Selecteer **Beheren*
 
 #### Monospacelettertype
 
-Stel het lettertype in voor codesecties en voorwerk. Selecteer **Beheren** om een aangepast lettertype te kiezen of voer een lettertypenaam in.
+Stel het lettertype in voor onder andere codeblokken en frontmatter. Selecteer **Beheren** om een aangepast lettertype te kiezen of voer een lettertypenaam in.
 
 #### Lettertypegrootte
 
-Lettertypegrootte in pixels voor de bewerk- en voorbeeldmodus. Selecteer **−** of **+** om de grootte aan te passen.
+Lettertypegrootte in pixels voor de bewerkings- en leesweergave. Selecteer **−** of **+** om de grootte aan te passen.
 
 Lettertypegrootte wordt apart opgeslagen op elk apparaat en wordt niet gesynchroniseerd via [[Introductie tot Obsidian Sync|Obsidian Sync]]. Op mobiel schalen tekst- en interface-elementen ook mee met de gewenste tekstgrootte van je systeem, inclusief toegankelijkheidsgroottes.
 
-#### Snelle lettertypegrootte aanpassing
+#### Lettertypegrootte snel aanpassen
 
 Pas de lettertypegrootte aan met `Ctrl+Scroll` (Windows/Linux) of `Cmd+Scroll` (macOS), of met het knijpzoomgebaar op het trackpad. Je kunt ook **Lettergrootte vergroten** en **Lettergrootte verkleinen** gebruiken in het [[Opdrachtenpaneel]], of er [[Sneltoetsen|sneltoetsen]] aan toewijzen.
 
-### Interface
+### Geavanceerd
 
-#### Inline titel
+#### Eigen appicoon
 
-Toont de bestandsnaam als een bewerkbare titel inline met de bestandsinhoud. De inline titel fungeert als een kop binnen Obsidian, maar voegt geen kop toe aan je notitie.
+Stel een eigen appicoon in. Selecteer **Kiezen** om een pictogrambestand te kiezen (`.icns`, `.ico`, `.png` of `.svg`). Meer informatie over [[Uiterlijk#Eigen appicoon|eigen appiconen]].
 
-#### Toon titelbalk van tabblad
+#### Doorzichtig venster
+
+Schakel een doorzichtig effect in om het gevoel van diepte te verbeteren. Werkt het best in de donkere modus. Niet ondersteund op Linux.
+
+> [!info]+ Alleen macOS
+> Deze functie is voornamelijk ontworpen voor macOS. Meer informatie over [[Uiterlijk#Doorschijnendheid|doorschijnendheid]].
+
+### CSS-fragmenten
+
+Beheer en bekijk [[CSS-fragmenten|CSS-fragmenten]] die in je kluis zijn opgeslagen. CSS-fragmenten worden opgeslagen in `/vault/.obsidian/snippets/`. Selecteer het vernieuwingspictogram om fragmenten opnieuw te laden, of het mappictogram ![[lucide-folder-open.svg#icon]] om de fragmentenmap te openen.
+
+## Interface
+
+De pagina Interface bevat instellingen voor de onderdelen van de app rond je notities.
+
+### Toon titelbalk van tabblad
 
 Toon de kop bovenaan elk tabblad.
 
-#### Lint tonen
+### Lint tonen
 
-Toon een verticale werkbalk aan de zijkant van het venster. Meer informatie over de [[Werkbalk|werkbalk]].
+Toon een verticale werkbalk aan de zijkant van het venster. In nieuwe kluizen is het lint verborgen. Meer informatie over de [[Werkbalk|werkbalk]].
 
-#### Lintmenu
+### Configuratie van lintmenu
 
-Configureer welke opdrachten verschijnen in het lintmenu. Selecteer **Beheren** om aan te passen. Op desktop verschijnt deze instelling wanneer **Lint tonen** is ingeschakeld. Op mobiel verschijnt deze instelling op tablets en op telefoons waarop **Systeeminterface** is uitgeschakeld.
+Configureer welke opdrachten verschijnen in het lintmenu. Op desktop verschijnt deze instelling wanneer **Lint tonen** is ingeschakeld. Op mobiel verschijnt deze instelling op tablets en op telefoons waarop **Systeeminterface** is uitgeschakeld.
 
 > [!info]+ Lintconfiguratie op mobiel
 > Op mobiel werkt lintaanpassing anders. Zie [[Werkbalk#Mobiel|Lintaanpassing op mobiel]] voor details.
 
-#### Mobiel
+### Mobiel
 
-##### Systeeminterface
+#### Systeeminterface
 
 Gebruik de knoppen, menu's en dialoogvensters van je systeem. Standaard ingeschakeld op telefoons met iOS 26 of hoger of Android 12 of hoger. Meer informatie over de [[Mobiele app#Systeeminterface|systeeminterface]].
 
-##### Zwevende navigatie
+#### Volledig scherm
+
+Verberg interface-elementen automatisch tijdens het lezen. Alleen op telefoons.
+
+#### Zwevende navigatie
 
 Navigatieknoppen zweven boven de inhoud in plaats van vast te staan. Met de systeeminterface zweven ze altijd, waardoor deze instelling verborgen is.
 
-##### Navigatie
+#### Navigatie
 
 Kies de knoppen onderaan het scherm. Beschikbaar op telefoons waarop **Systeeminterface** is ingeschakeld, met uitzondering van iPhone Duo. Lees hoe je de [[Navigatie#Navigatiebalk|navigatiebalk aanpast]].
 
-##### Editorwerkbalk
+#### Editorwerkbalk
 
 Kies de knoppen boven het toetsenbord. Lees hoe je de [[Toetsenbord#De editorwerkbalk aanpassen|editorwerkbalk aanpast]].
 
-##### Editoropdrachten
+#### Editoropdrachten
 
 Kies welke opdrachten bovenaan staan onder **Opdrachten** in de editorwerkbalk. Lees hoe je de [[Toetsenbord#De opdrachtenlijst aanpassen|opdrachtenlijst aanpast]].
 
-##### Omlaagtrekopdracht
+#### Omlaagtrekopdracht
 
 Kies welke opdracht wordt uitgevoerd wanneer je vanaf de bovenkant van het scherm omlaag trekt. Meer informatie over de [[Mobiele app#Naar-beneden-trek-opdracht|omlaagtrekopdracht]].
 
@@ -370,32 +397,17 @@ Bepaalt het zoomniveau van de app. Pas aan met de schuifregelaar.
 
 Appmenu's worden aangepast aan het besturingssysteem. Ze worden niet aangepast door het thema dat je selecteert.
 
-#### Titelbalk stijl
+#### Titelbalkstijl
 
-Bepaalt de vormgeving van de titelbalk van Obsidian Vensters. Vereist een volledige herstart om van kracht te worden. Opties zijn onder meer:
+Bepaalt de vormgeving van de titelbalk van Obsidian-vensters. Vereist een volledige herstart om van kracht te worden. Opties zijn onder meer:
 
 - **Obsidian titelbalk** — Gebruikt Obsidians aangepaste vensterframe.
-- **Oorspronkelijk frame** — Gebruikt het standaard vensterframe van je besturingssysteem.
+- **Systeemtitelbalk** — Gebruikt het standaard vensterframe van je besturingssysteem.
 - **Verborgen frame** — Verbergt de titelbalk volledig.
 
-#### Eigen appicoon
+#### Instellingen openen in nieuw venster
 
-Stel een eigen appicoon in. Selecteer **Kiezen** om een pictogrambestand te kiezen (`.icns`, `.ico`, `.png` of `.svg`). Meer informatie over [[Uiterlijk#Aangepast appicoon|aangepaste appiconen]].
-
-#### Doorzichtig venster
-
-Schakel een doorzichtig effect in om het gevoel van diepte te verbeteren. Werkt het best in de donkere modus. Niet ondersteund op Linux.
-
-> [!info]+ Alleen macOS
-> Deze functie is voornamelijk ontworpen voor macOS. Meer informatie over [[Uiterlijk#Doorzichtigheid|doorzichtigheid]].
-
-#### Hardwareversnelling
-
-Schakelt harwardversnelling in, dit gebruikt je grafische kaart om Obsidian een gladder uiterlijk te geven. Als je dit uitschakelt, kan de appprestatie ernstig verslechteren, maar het kan sommige zeldzame problemen oplossen.
-
-### CSS-fragmenten
-
-Beheer en bekijk [[CSS-fragmenten|CSS-fragmenten]] die in je kluis zijn opgeslagen. CSS-fragmenten worden opgeslagen in `/vault/.obsidian/snippets/`. Selecteer het vernieuwingspictogram om fragmenten opnieuw te laden, of het mappictogram ![[lucide-folder-open.svg#icon]] om de fragmentenmap te openen.
+Open instellingen in een eigen venster in plaats van ingebed in de app.
 
 ## Sneltoetsen
 
@@ -403,9 +415,9 @@ De pagina [[Sneltoetsen]] stelt je in staat om [[Sneltoetsen voor bewerken|snelt
 
 Gebruik de zoekbalk om opdrachten te filteren en selecteer het filterpictogram om alleen opdrachten met toegewezen sneltoetsen weer te geven. Om een sneltoets toe te voegen, selecteer het pluspictogram (+) naast een opdracht. Om een sneltoets te verwijderen, selecteer het X-pictogram naast de toetscombinatie.
 
-## Ingebouwde plug-ins
+## Kernplug-ins
 
-[[Ingebouwde plug-ins]] zijn ingebouwde plug-ins die standaard bij Obsidian worden geleverd. Elke plug-in voegt specifieke functionaliteit toe aan de app.
+[[Ingebouwde plug-ins|Kernplug-ins]] zijn ingebouwde plug-ins die standaard bij Obsidian worden geleverd. Elke plug-in voegt specifieke functionaliteit toe aan de app.
 
 Om een kernplug-in in of uit te schakelen, selecteer de schakelaar naast de plug-innaam. Selecteer het pluspictogram ![[lucide-plus-circle.svg#icon]] om de [[Sneltoetsen]] voor de plug-in te bekijken. Selecteer het instellingenpictogram ![[lucide-settings.svg#icon]] om de instellingenpagina van de plug-in te openen.
 
@@ -417,7 +429,7 @@ Gebruik de zoekbalk om plug-ins op naam te filteren.
 
 ### Beperkte modus
 
-[[Plug-inbeveiliging#Beperkte modus|Beperkte modus]] schakelt alle communityplug-ins uit voor de veiligheid. Selecteer **Aanzetten** om de beperkte modus in te schakelen.
+[[Plug-inbeveiliging#Beperkte modus|Beperkte modus]] schakelt alle communityplug-ins uit voor de veiligheid. Selecteer **Aanzetten en herladen** om de beperkte modus in te schakelen.
 
 ### Huidige plug-ins
 

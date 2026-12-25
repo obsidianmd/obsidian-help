@@ -25,4 +25,4 @@ Ak používate pluginy Obsidian tretích strán, odporúčame pre citlivé úloh
 
 Webový prehliadač je založený na rovnakej funkcii [Chromium](https://developer.chrome.com/docs/apps/reference/webviewTag), ktorá umožňuje vkladať webové stránky do [[Canvas]]. Webový prehliadač bol [nezávisle auditovaný](https://obsidian.md/blog/cure53-second-client-audit/), aby sa overilo, že bol bezpečne implementovaný.
 
-Pluginy Obsidian [[Bezpečnosť pluginov#Možnosti pluginov|nie sú izolované v sandboxe]] a majú hlbokú kontrolu nad aplikáciou. Tento dizajn umožňuje výkonnú funkcionalitu, ale prináša aj bezpečnostné kompromisy. Počas behu Obsidian majú pluginy tretích strán plný prístup ku cookies vo webovom prehliadači.
+Pluginy Obsidian [[Bezpečnosť pluginov#Schopnosti pluginov|nie sú izolované v sandboxe]] a majú hlbokú kontrolu nad aplikáciou. Tento dizajn umožňuje výkonnú funkcionalitu, ale prináša aj bezpečnostné kompromisy. Počas behu Obsidian majú pluginy tretích strán plný prístup ku cookies vo webovom prehliadači.

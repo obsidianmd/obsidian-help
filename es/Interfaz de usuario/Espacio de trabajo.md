@@ -12,11 +12,11 @@ El espacio de trabajo es el contenedor principal de todos los componentes que co
 
 En la aplicación de escritorio de Obsidian, el espacio de trabajo incluye:
 
-- [[Menú de cinta]] ubicada verticalmente en el lado izquierdo de la aplicación
+- [[Menú de cinta]] ubicado verticalmente en el lado izquierdo de la aplicación, cuando está activado
 - [[Barra lateral|Barras laterales]] en el lado izquierdo y derecho (se pueden contraer)
     - [[Barra lateral#Grupos de pestañas|Grupos de pestañas de la barra lateral]] (se pueden dividir verticalmente)
     - [[Barra lateral#Pestañas|Pestañas de la barra lateral]]
-- [[Pestañas#Organiza tus pestañas y ventanas|Grupos de pestañas]] en el área de contenido central (se pueden dividir vertical u horizontalmente)
+- [[Pestañas#Organizar tus pestañas y ventanas|Grupos de pestañas]] en el área de contenido central (se pueden dividir vertical u horizontalmente)
     - [[Pestañas]]
     - [[Menú de más opciones]] en la esquina superior derecha de cada nota
 - [[Barra de estado]] en la esquina inferior derecha

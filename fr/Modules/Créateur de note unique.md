@@ -11,12 +11,6 @@ Par exemple, si vous créez une nouvelle note à 09:45 le 1er janvier 2024, le C
 
 ## Créer une note unique
 
-**Ruban :**
-
-- Dans le ruban, cliquez sur **Créer une nouvelle note unique** ![[obsidian-icon-sheets-in-box.svg#icon]].
-
-**Palette de commandes :**
-
 1. Appuyez sur `Ctrl+P` (ou `Cmd+P` sur macOS) pour ouvrir la [[Palette de commandes]].
 2. Recherchez la commande **Créer une nouvelle note unique**.
 3. Appuyez sur `Entrée` lorsque la commande est sélectionnée.
@@ -27,6 +21,6 @@ Par défaut, les nouvelles notes uniques sont vides. Pour utiliser un autre fich
 
 - Ouvrez les **[[Paramètres]]**.
 - Dans la barre latérale, cliquez sur **Modules principaux → Créateur de note unique**.
-- Dans **Emplacement du fichier modèle**, entrez le fichier que vous souhaitez utiliser comme modèle.
+- Dans **Emplacement du fichier de modèle**, entrez le fichier que vous souhaitez utiliser comme modèle.
 
 Pour plus d'informations sur la rédaction de modèles, consultez [[Modèles]].

@@ -23,11 +23,11 @@ Trong hướng dẫn này, bạn sẽ kích hoạt [[Giới thiệu về Obsidia
 
 1. Mở **[[Cài đặt]]**.
 2. Trong thanh bên, chọn **Plugin cốt lõi**.
-3. Kích hoạt **Publish**.
+3. Kích hoạt **Xuất bản**.
 
-### Mở Publish
+### Mở Xuất bản
 
-Bạn có thể truy cập Publish thông qua các tùy chọn sau: bảng lệnh, phím tắt hoặc thanh công cụ.
+Bạn có thể mở Xuất bản từ bảng lệnh hoặc bằng phím tắt. Trên thiết bị di động, bạn cũng có thể dùng menu Ribbon.
 
 #### Mở qua Bảng lệnh
 
@@ -36,8 +36,8 @@ Bạn có thể truy cập Publish thông qua các tùy chọn sau: bảng lện
 **Máy tính/Máy tính bảng** ![[lucide-monitor-check.svg#icon]]
 
 1. Mở **Bảng lệnh** ![[lucide-terminal.svg#icon]].
-2. Gõ "Publish".
-3. Chọn tùy chọn **Publish: Xuất bản các thay đổi...**.
+2. Gõ "Xuất bản".
+3. Chọn tùy chọn **Xuất bản: Xuất bản các thay đổi...**.
 
 Cửa sổ **Xuất bản các thay đổi** sẽ xuất hiện trong một cửa sổ bật lên mới.
 
@@ -45,8 +45,8 @@ Cửa sổ **Xuất bản các thay đổi** sẽ xuất hiện trong một cử
 
 1. Mở [[Thanh công cụ]] ![[lucide-menu.svg#icon]].
 2. Mở **Bảng lệnh** ![[lucide-terminal.svg#icon]].
-3. Gõ "Publish".
-4. Chọn tùy chọn **Publish: Xuất bản các thay đổi...**.
+3. Gõ "Xuất bản".
+4. Chọn tùy chọn **Xuất bản: Xuất bản các thay đổi...**.
 
 Menu **Xuất bản các thay đổi** sẽ xuất hiện dưới dạng trượt lên.
 
@@ -54,23 +54,12 @@ Menu **Xuất bản các thay đổi** sẽ xuất hiện dưới dạng trượ
 
 1. Mở **[[Cài đặt]]**.
 2. Trong danh mục **Tùy chọn**, chọn **Phím tắt**.
-3. Trong thanh tìm kiếm phím tắt, gõ "Publish".
-4. Bên cạnh **Publish: Xuất bản các thay đổi...**, gán phím tắt bạn muốn.
+3. Trong thanh tìm kiếm phím tắt, gõ "Xuất bản".
+4. Bên cạnh **Xuất bản: Xuất bản các thay đổi...**, gán phím tắt bạn muốn.
 5. Đóng **[[Cài đặt]]**.
 6. Sử dụng phím tắt của bạn để mở **Xuất bản các thay đổi**.
 
-#### Mở qua thanh công cụ
-
-Bạn cũng có thể truy cập Obsidian Publish qua [[Thanh công cụ|thanh công cụ]].
-
-**Máy tính/Máy tính bảng** ![[lucide-monitor-check.svg#icon]]
-
-1. Mở [[Thanh bên]] bên trái ![[obsidian-icon-side-bar-left.svg#icon]].
-2. Chọn biểu tượng **Xuất bản các thay đổi** ![[lucide-send.svg#icon]].
-
-Cửa sổ **Xuất bản các thay đổi** sẽ xuất hiện trong một cửa sổ bật lên mới.
-
-**Di động** ![[obsidian-icon-smartphone.svg#icon]]
+#### Mở qua menu Ribbon trên thiết bị di động
 
 1. Mở [[Thanh công cụ]] ![[lucide-menu.svg#icon]].
 2. Chọn biểu tượng **Xuất bản các thay đổi** ![[lucide-send.svg#icon]].
@@ -79,12 +68,12 @@ Menu **Xuất bản các thay đổi** sẽ xuất hiện dưới dạng trượ
 
 ## Tạo trang web mới
 
-1. [[#Mở Publish]]
+1. [[#Mở Xuất bản]]
 2. Trong **ID trang web**, nhập đường dẫn bạn muốn cho trang web của mình. Ví dụ, một trang web với ID `my-amazing-site` sẽ có sẵn tại `publish.obsidian.md/my-amazing-site`.
 3. Chọn **Tạo mới**.
 ### Đặt tên trang web
 
-1. [[#Mở Publish]]
+1. [[#Mở Xuất bản]]
 2. Chọn **Thay đổi cài đặt trang web** ![[lucide-cog.svg#icon]].
 3. Trong **Tên trang web**, dưới **Chung**, nhập tên trang web của bạn.
 4. Chọn **Lưu cài đặt trang web**.
@@ -93,8 +82,8 @@ Menu **Xuất bản các thay đổi** sẽ xuất hiện dưới dạng trượ
  
 ## Chọn ghi chú để xuất bản
 
-1. [[#Mở Publish]]
-2. Chọn **Mới** để xem tất cả ghi chú bạn chưa xuất bản.
+1. [[#Mở Xuất bản]]
+2. Chọn **MỚI** để xem tất cả ghi chú bạn chưa xuất bản.
 3. Chọn các ghi chú bạn muốn xuất bản.
 4. Chọn **Xuất bản**.
 

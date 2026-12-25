@@ -6,23 +6,24 @@ description: 'Această pagină detaliază funcțiile folosite în Obsidian Bases
 aliases:
   - Functions
 ---
-Funcțiile sunt folosite în [[Introducere în Baze|Baze]] pentru a manipula date din [[Proprietăți|proprietăți]] în [[Afișaje#Filters|filtre]] și [[Formule|formule]]. Consultă referința [[Sintaxă Baze|sintaxa bases]] pentru a afla mai multe despre cum poți folosi funcțiile.
+Funcțiile sunt folosite în [[Introducere în Baze|Baze]] pentru a manipula date din [[Proprietăți|proprietăți]] în [[Afișaje#Filtre|filtre]] și [[Formule|formule]]. Consultă referința [[Sintaxă Baze|sintaxa Bazelor]] pentru a afla mai multe despre cum poți folosi funcțiile.
 
-Funcțiile Bases urmează comportamentul JavaScript. Pentru documentație de referință completă, consultă [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference).
+Funcțiile din Baze urmează comportamentul JavaScript. Pentru documentație de referință completă, consultă [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference).
 
-Pe lângă funcțiile [[Funcții#Global|Global]], majoritatea funcțiilor depind de tipul valorii pe care vrei să o modifici:
+Pe lângă funcțiile [[Funcții#Funcții globale|globale]], majoritatea funcțiilor depind de tipul valorii pe care vrei să o modifici:
 
-- [[Funcții#Any type|Any]]
-- [[Funcții#Date type|Date]]
-- [[Funcții#String type|String]]
-- [[Funcții#Number type|Number]]
-- [[Funcții#List type|List]]
-- [[Funcții#Link type|Link]]
-- [[Funcții#File type|File]]
-- [[Funcții#Object type|Object]]
-- [[Funcții#Regular expression type|Regular expression]]
+- [[Funcții#Orice tip|Orice tip]]
+- [[Funcții#Tipul Dată|Dată]]
+- [[Funcții#Tipul Șir de caractere|Șir de caractere]]
+- [[Funcții#Tipul Număr|Număr]]
+- [[Funcții#Tipul Listă|Listă]]
+- [[Funcții#Tipul Legătură|Legătură]]
+- [[Funcții#Tipul URL|URL]]
+- [[Funcții#Tipul Fișier|Fișier]]
+- [[Funcții#Tipul Obiect|Obiect]]
+- [[Funcții#Tipul Expresie regulată|Expresie regulată]]
 
-## Global
+## Funcții globale
 
 Funcțiile globale sunt folosite fără un tip.
 
@@ -43,7 +44,7 @@ Funcțiile globale sunt folosite fără un tip.
 
 `duration(value: string): duration`
 
-- Analizează un string ca o durată. Consultă secțiunea [[Sintaxă Baze#Date arithmetic|aritmetica datelor calendaristice]] pentru formatul stringului `value`.
+- Analizează un string ca o durată. Consultă secțiunea [[Sintaxă Baze#Aritmetica datelor calendaristice|aritmetica datelor calendaristice]] pentru formatul stringului `value`.
 - Analizarea explicită nu este necesară pentru aritmetica datelor calendaristice (de exemplu, `now() + '1d'`), dar este necesară atunci când efectuezi operații aritmetice pe durate (de exemplu, `now() + (duration('1d') * 2)`).
 - Când efectuezi operații aritmetice pe durate cu scalari, durata trebuie să fie în stânga. De exemplu `duration('5h') * 2`, în loc de `2 * duration('5h')`.
 
@@ -67,7 +68,7 @@ Funcțiile globale sunt folosite fără un tip.
 - `condition` este expresia de evaluat.
 - `trueResult` este rezultatul dacă `condition` este adevărată.
 - `falseResult` este rezultatul opțional dacă `condition` este falsă. Dacă este omis, valoarea implicită este `null`.
-- Returnează `trueResult` dacă `condition` este adevărată (true) sau truthy, altfel returnează `falseResult`.
+- Returnează `trueResult` dacă `condition` este `true` sau dacă valoarea ei este interpretată ca adevărată, altfel returnează `falseResult`.
 - Exemplu: `if(isModified, "Modified", "Unmodified")`
 
 ### `image()`
@@ -81,15 +82,16 @@ Funcțiile globale sunt folosite fără un tip.
 
 `icon(name: string): icon`
 
-- Returnează o valoare care se va afișa ca o iconiță într-o vizualizare. Numele iconiței trebuie să corespundă unei iconițe Lucide acceptate.
+- Returnează o valoare care se va afișa ca o pictogramă într-o vizualizare. Numele pictogramei trebuie să corespundă unei pictograme Lucide acceptate.
 - Exemplu: `icon("arrow-right")`.
 
 ### `link()`
 
-`link(path: string | file, display?: value): Link`
+`link(path: string | file, display?: value): Link | URL`
 
 - Analizează un string `path` și returnează un obiect Link care se afișează ca o legătură către calea dată.
-- Opțional, furnizează parametrul `display` pentru a stabili textul de afișare al legăturii.
+- Dacă `path` este un URL, returnează un obiect URL.
+- Opțional, furnizează parametrul `display` pentru a stabili textul afișat al legăturii.
 
 ### `list()`
 
@@ -141,7 +143,7 @@ Funcțiile globale sunt folosite fără un tip.
 - Returnează un număr aleatoriu între 0 și 1.
 - Generarea numărului se reîmprospătează de fiecare dată când o vizualizare este încărcată. Navigarea între vizualizări schimbă numărul aleatoriu.
 
-## Any type
+## Orice tip
 
 Funcții pe care le poți folosi cu orice valoare. Aceasta include stringuri (de exemplu, `"hello"`), numere (de exemplu, `42`), liste (de exemplu, `[1,2,3]`), obiecte și multe altele.
 
@@ -156,8 +158,8 @@ Funcții pe care le poți folosi cu orice valoare. Aceasta include stringuri (de
 
 `any.isType(type: string): boolean`
 
-- Returnează true dacă valoarea este de tipul furnizat.
-- Exemplu: `"example".isType("string")` și `true.isType("boolean")` returnează amândouă true.
+- Returnează `true` dacă valoarea este de tipul furnizat.
+- Exemplu: `"example".isType("string")` și `true.isType("boolean")` returnează amândouă `true`.
 
 ### `toString()`
 
@@ -166,9 +168,9 @@ Funcții pe care le poți folosi cu orice valoare. Aceasta include stringuri (de
 - Returnează reprezentarea sub formă de string a oricărei valori.
 - Exemplu: `(123).toString()` returnează `"123"`.
 
-## Date type
+## Tipul Dată
 
-Funcții pe care le poți folosi cu o dată și oră, precum `date("2025-05-27")`. Comparațiile de date pot fi efectuate folosind [[Sintaxă Baze#Date arithmetic|aritmetica datelor calendaristice]].
+Funcții pe care le poți folosi cu o dată și oră, precum `date("2025-05-27")`. Comparațiile de date pot fi efectuate folosind [[Sintaxă Baze#Aritmetica datelor calendaristice|aritmetica datelor calendaristice]].
 
 ### Câmpuri
 
@@ -217,9 +219,9 @@ Următoarele câmpuri sunt disponibile pentru datele calendaristice:
 
 `date.isEmpty(): boolean`
 
-- Returnează false.
+- Returnează `false`.
 
-## String type
+## Tipul Șir de caractere
 
 Funcții pe care le poți folosi cu o secvență de caractere, precum `"hello"`.
 
@@ -234,7 +236,7 @@ Funcții pe care le poți folosi cu o secvență de caractere, precum `"hello"`.
 `string.contains(value: string): boolean`
 
 - `value` este substringul căutat.
-- Returnează true dacă stringul conține `value`.
+- Returnează `true` dacă stringul conține `value`.
 - Exemplu: `"hello".contains("ell")` returnează `true`.
 
 ### `containsAll()`
@@ -242,7 +244,7 @@ Funcții pe care le poți folosi cu o secvență de caractere, precum `"hello"`.
 `string.containsAll(...values: string): boolean`
 
 - `values` sunt unul sau mai multe substringuri căutate.
-- Returnează true dacă stringul conține toate valorile `values`.
+- Returnează `true` dacă stringul conține toate valorile `values`.
 - Exemplu: `"hello".containsAll("h", "e")` returnează `true`.
 
 ### `containsAny()`
@@ -250,7 +252,7 @@ Funcții pe care le poți folosi cu o secvență de caractere, precum `"hello"`.
 `string.containsAny(...values: string): boolean`
 
 - `values` sunt unul sau mai multe substringuri căutate.
-- Returnează true dacă stringul conține cel puțin una dintre valorile `values`.
+- Returnează `true` dacă stringul conține cel puțin una dintre valorile `values`.
 - Exemplu: `"hello".containsAny("x", "y", "e")` returnează `true`.
 
 ### `endsWith()`
@@ -258,14 +260,14 @@ Funcții pe care le poți folosi cu o secvență de caractere, precum `"hello"`.
 `string.endsWith(query: string): boolean`
 
 - `query` este stringul de verificat la final.
-- Returnează true dacă acest string se termină cu `query`.
+- Returnează `true` dacă acest string se termină cu `query`.
 - Exemplu: `"hello".endsWith("lo")` returnează `true`.
 
 ### `isEmpty()`
 
 `string.isEmpty(): boolean`
 
-- Returnează true dacă stringul nu are caractere sau nu este prezent.
+- Returnează `true` dacă stringul nu are caractere sau nu este prezent.
 - Exemplu: `"Hello world".isEmpty()` returnează `false`.
 - Exemplu: `"".isEmpty()` returnează `true`.
 
@@ -324,14 +326,14 @@ Funcții pe care le poți folosi cu o secvență de caractere, precum `"hello"`.
 `string.startsWith(query: string): boolean`
 
 - `query` este stringul de verificat la început.
-- Returnează true dacă acest string începe cu `query`.
+- Returnează `true` dacă acest string începe cu `query`.
 - Exemplu: `"hello".startsWith("he")` returnează `true`.
 
 ### `title()`
 
 `string.title(): string`
 
-- Convertește stringul la formatul „Title Case" (prima literă a fiecărui cuvânt scrisă cu majusculă).
+- Convertește stringul la formatul de titlu (prima literă a fiecărui cuvânt scrisă cu majusculă).
 - Exemplu: `"hello world".title()` returnează `"Hello World"`.
 
 ### `trim()`
@@ -341,7 +343,7 @@ Funcții pe care le poți folosi cu o secvență de caractere, precum `"hello"`.
 - Elimină spațiile albe de la ambele capete ale stringului.
 - Exemplu: `"  hi  ".trim()` returnează `"hi"`.
 
-## Number type
+## Tipul Număr
 
 Funcții pe care le poți folosi cu valori numerice, precum `42`, `3.14`.
 
@@ -370,7 +372,7 @@ Funcții pe care le poți folosi cu valori numerice, precum `42`, `3.14`.
 
 `number.isEmpty(): boolean`
 
-- Returnează true dacă numărul nu este prezent.
+- Returnează `true` dacă numărul nu este prezent.
 - Exemplu: `(5).isEmpty()` returnează `false`.
 
 ### `round()`
@@ -389,7 +391,7 @@ Funcții pe care le poți folosi cu valori numerice, precum `42`, `3.14`.
 - Returnează un string cu numărul în notație cu punct fix.
 - Exemplu: `(3.14159).toFixed(2)` returnează `"3.14"`.
 
-## List type
+## Tipul Listă
 
 Funcții pe care le poți folosi cu o listă ordonată de elemente, precum `[1, 2, 3]`.
 
@@ -404,7 +406,7 @@ Funcții pe care le poți folosi cu o listă ordonată de elemente, precum `[1, 
 `list.contains(value: any): boolean`
 
 - `value` este elementul căutat.
-- Returnează true dacă lista conține `value`.
+- Returnează `true` dacă lista conține `value`.
 - Exemplu: `[1,2,3].contains(2)` returnează `true`.
 
 ### `containsAll()`
@@ -412,7 +414,7 @@ Funcții pe care le poți folosi cu o listă ordonată de elemente, precum `[1, 
 `list.containsAll(...values: any): boolean`
 
 - `values` sunt unul sau mai multe elemente căutate.
-- Returnează true dacă lista conține toate valorile `values`.
+- Returnează `true` dacă lista conține toate valorile `values`.
 - Exemplu: `[1,2,3].containsAll(2,3)` returnează `true`.
 
 ### `containsAny()`
@@ -420,7 +422,7 @@ Funcții pe care le poți folosi cu o listă ordonată de elemente, precum `[1, 
 `list.containsAny(...values: any): boolean`
 
 - `values` sunt unul sau mai multe elemente căutate.
-- Returnează true dacă lista conține cel puțin una dintre valorile `values`.
+- Returnează `true` dacă lista conține cel puțin una dintre valorile `values`.
 - Exemplu: `[1,2,3].containsAny(3,4)` returnează `true`.
 
 ### `filter()`
@@ -443,7 +445,7 @@ Funcții pe care le poți folosi cu o listă ordonată de elemente, precum `[1, 
 
 `list.isEmpty(): boolean`
 
-- Returnează true dacă lista nu are elemente.
+- Returnează `true` dacă lista nu are elemente.
 - Exemplu: `[1,2,3].isEmpty()` returnează `false`.
 
 ### `join()`
@@ -479,7 +481,7 @@ Funcții pe care le poți folosi cu o listă ordonată de elemente, precum `[1, 
 
 `list.reverse(): list`
 
-- Inversează lista în același loc.
+- Inversează ordinea elementelor direct în lista existentă.
 - Exemplu: `[1,2,3].reverse()` returnează `[3,2,1]`.
 
 ### `slice()`
@@ -507,7 +509,7 @@ Funcții pe care le poți folosi cu o listă ordonată de elemente, precum `[1, 
 - Elimină elementele duplicate.
 - Exemplu: `[1,2,2,3].unique()` returnează `[1,2,3]`.
 
-## Link type
+## Tipul Legătură
 
 Funcții pe care le poți folosi pe o legătură. Legăturile pot fi create dintr-un fișier (`file.asLink()`) sau dintr-o cale (`link("path")`).
 
@@ -524,7 +526,11 @@ Funcții pe care le poți folosi pe o legătură. Legăturile pot fi create dint
 
 - Returnează `true` dacă fișierul reprezentat de `link` are o legătură către `file`.
 
-## File type
+## Tipul URL
+
+Funcții pe care le poți folosi cu un URL, precum `link("https://obsidian.md")`. Pentru URL-uri poți folosi toate funcțiile de la [[Funcții#Tipul Șir de caractere|Tipul Șir de caractere]], dar nu și funcțiile de la [[Funcții#Tipul Legătură|Tipul Legătură]].
+
+## Tipul Fișier
 
 Funcții pe care le poți folosi cu un fișier din seif.
 
@@ -550,7 +556,7 @@ Următoarele câmpuri sunt disponibile pentru fișiere:
 
 `file.asLink(display?: string): Link`
 
-- `display` este textul de afișare opțional pentru legătură.
+- `display` este textul opțional afișat pentru legătură.
 - Returnează un obiect Link care se afișează ca o legătură funcțională.
 - Exemplu: `file.asLink()`
 
@@ -559,7 +565,7 @@ Următoarele câmpuri sunt disponibile pentru fișiere:
 `file.hasLink(otherFile: file | string): boolean`
 
 - `otherFile` este un alt obiect de tip fișier sau cale de tip string de verificat.
-- Returnează true dacă `file` face legătura către `otherFile`.
+- Returnează `true` dacă `file` face legătura către `otherFile`.
 - Exemplu: `file.hasLink(otherFile)` returnează `true` dacă există o legătură de la `file` la `otherFile`.
 
 ### `hasProperty()`
@@ -573,18 +579,18 @@ Următoarele câmpuri sunt disponibile pentru fișiere:
 `file.hasTag(...values: string): boolean`
 
 - `values` sunt unul sau mai multe nume de etichete.
-- Returnează true dacă fișierul are oricare dintre etichetele din `values`.
-- Exemplu: `file.hasTag("tag1", "tag2")` returnează `true` dacă fișierul are eticheta `#tag1` sau `#tag2`. Include și orice [[Etichete#Nested tags|etichete imbricate]], precum `#tag1/a` sau `#tag2/b`.
+- Returnează `true` dacă fișierul are oricare dintre etichetele din `values`.
+- Exemplu: `file.hasTag("tag1", "tag2")` returnează `true` dacă fișierul are eticheta `#tag1` sau `#tag2`. Include și orice [[Etichete#Etichete imbricate|etichete imbricate]], precum `#tag1/a` sau `#tag2/b`.
 
 ### `inFolder()`
 
 `file.inFolder(folder: string): boolean`
 
 - `folder` este numele directorului de verificat.
-- Returnează true dacă fișierul se află în directorul specificat sau într-unul dintre subdirectoarele sale.
+- Returnează `true` dacă fișierul se află în directorul specificat sau într-unul dintre subdirectoarele sale.
 - Exemplu: `file.inFolder("notes")` returnează `true`.
 
-## Object type
+## Tipul Obiect
 
 Funcții pe care le poți folosi cu valori de tip obiect, precum `file.properties`, care conțin o colecție de perechi cheie-valoare.
 
@@ -592,7 +598,7 @@ Funcții pe care le poți folosi cu valori de tip obiect, precum `file.propertie
 
 `object.isEmpty(): boolean`
 
-- Returnează true dacă obiectul nu are proprietăți proprii.
+- Returnează `true` dacă obiectul nu are proprietăți proprii.
 - Exemplu: `file.properties.isEmpty()` returnează `true` dacă fișierul nu are proprietăți.
 
 ### `keys()`
@@ -607,7 +613,7 @@ Funcții pe care le poți folosi cu valori de tip obiect, precum `file.propertie
 
 - Returnează o listă care conține valorile obiectului.
 
-## Regular expression type
+## Tipul Expresie regulată
 
 Funcții pe care le poți folosi cu un tipar de expresie regulată. Exemplu: `/abc/`.
 
@@ -616,5 +622,5 @@ Funcții pe care le poți folosi cu un tipar de expresie regulată. Exemplu: `/a
 `regexp.matches(value: string): boolean`
 
 - `value` este stringul de testat.
-- Returnează true dacă expresia regulată se potrivește cu `value`.
+- Returnează `true` dacă expresia regulată se potrivește cu `value`.
 - Exemplu: `/abc/.matches("abcde")` returnează `true`.

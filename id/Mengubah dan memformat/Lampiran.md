@@ -32,7 +32,7 @@ Obsidian menyimpan file ke lokasi lampiran bawaan Anda dan menyematkannya di cat
 
 ### Menggambar
 
-Gambar disimpan sebagai file gambar. Obsidian menambahkan `#invert` ke sematan, sehingga tinta hitam tetap terbaca dalam mode gelap. Lihat [[Sematkan file#Invert an image in dark mode|Membalikkan gambar dalam mode gelap]].
+Gambar disimpan sebagai file gambar. Obsidian menambahkan `#invert` ke sematan, sehingga tinta hitam tetap terbaca dalam mode gelap. Lihat [[Sematkan file#Membalikkan warna gambar dalam mode gelap|Membalikkan gambar dalam mode gelap]].
 
 ### Memindai dokumen
 

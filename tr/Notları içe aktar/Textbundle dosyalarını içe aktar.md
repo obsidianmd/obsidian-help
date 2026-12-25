@@ -16,8 +16,8 @@ Resmi Obsidian [[İçe aktarıcı]] eklentisine ihtiyacınız olacak, [buradan y
 1. **[[Ayarlar]]**'ı açın.
 2. **Topluluk Eklentileri**'ne gidin ve [İçe Aktarıcı'yı yükleyin](obsidian://show-plugin?id=obsidian-importer).
 3. İçe Aktarıcı eklentisini etkinleştirin.
-4. Komut paleti veya araç çubuğu simgesini kullanarak **İçe Aktarıcı** eklentisini açın.
-5. **Dosya biçimi** altında **Textbundle (.textbundle, .textpack)** seçeneğini seçin.
+4. İçe Aktarıcı'yı Ayarlar'dan veya [[Komut Paleti]]'ni kullanarak açın.
+5. **Dosya biçimlendirme** altında **Textbundle (.textbundle, .textpack)** seçeneğini seçin.
 6. Textbundle veya Textpack dosyalarınızın konumunu seçin. Zip dosyaları da desteklenmektedir.
 7. Oluşturulan şablonu incelemek ve notlarınızdan önizleme örneklerini görmek için **İçe Aktar**'ı seçin.
 8. Tekrar **İçe Aktar**'ı seçin ve içe aktarma işleminin tamamlanmasını bekleyin.
@@ -36,4 +36,4 @@ Textbundle içe aktarma işlemi aynı anda yalnızca bir Textbundle dosyasını 
 
 Verilerinizin nasıl içe aktarılacağını tamamen yapılandırmak için [[İçe aktarıcı şablonları|İçe Aktarıcı şablonlarını]] kullanın.
 
-![[İçe aktarıcı şablonları#Variables]]
+![[İçe aktarıcı şablonları#Değişkenler]]

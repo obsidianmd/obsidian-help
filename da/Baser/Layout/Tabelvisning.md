@@ -7,7 +7,7 @@ aliases:
 ---
 Tabeller er en [[Visninger|viewtype]], som du kan anvende i [[Introduktion til Baser|Baser]].
 
-Vælg ![[lucide-table.svg#icon]]  **Tabel** fra view menuen for at viser filer som en tabel med rækekr for hver fil, og kolonner for filens [[Egenskaber|egenskaber]].
+Vælg ![[lucide-table.svg#icon]]  **Tabel** fra view menuen for at viser filer som en tabel med rækekr for hver fil, og kolonner for filens [[Redigering og formatering/Egenskaber|egenskaber]].
 
 ![Eksempel på en base, som viser et tebelview med en liste af bøger](bases-noshadow.png#interface)
 

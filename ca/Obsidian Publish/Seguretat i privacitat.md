@@ -1,7 +1,7 @@
 ---
 permalink: publish/security
 ---
-Pots triar les notes que vols publicar a [[Introducció a Obsidian Publish|Obsidian Publish]]. La resta de les teves notes es mantenen segures a la teva cambra forta.
+Pots triar les notes que vols publicar a [[Introducció a Obsidian Publish|Obsidian Publish]]. La resta de les teves notes es mantenen segures a la teva arca.
 
 Només les notes que tries publicar s'envien als servidors d'Obsidian, i qualsevol nota que deixis de publicar s'elimina.
 
@@ -13,7 +13,7 @@ Per millorar el control d'accés al teu lloc de publicació, aplica una contrase
 
 ### Afegir una contrasenya de lloc
 
-1. A la barra d'eines, a l'esquerra de la finestra de l'aplicació, fes clic a **Publica els canvis** ![[lucide-send.svg#icon]].
+1. Obre la [[Paleta d'ordres]] i executa **Publica: Publica els canvis...**.
 2. Al diàleg de **Publica els canvis**, fes clic a **Canvia les opcions del lloc** ![[lucide-cog.svg#icon]].
 3. Sota **Altres configuracions del lloc**, al costat de **Contrasenyes**, fes clic a **Gestionar**.
 4. Fes clic a **Nova contrasenya**.
@@ -23,7 +23,7 @@ Per millorar el control d'accés al teu lloc de publicació, aplica una contrase
 
 ### Eliminar una contrasenya de lloc
 
-1. A la barra d'eines, a l'esquerra de la finestra de l'aplicació, fes clic a **Publica els canvis** ![[lucide-send.svg#icon]].
+1. Obre la [[Paleta d'ordres]] i executa **Publica: Publica els canvis...**.
 2. Al diàleg de **Publica els canvis**, fes clic a **Canvia les opcions del lloc** ![[lucide-cog.svg#icon]].
 3. Sota **Altres configuracions del lloc**, al costat de **Contrasenyes**, fes clic a **Gestionar**.
 5. Fes clic a la icona de creu al costat de la contrasenya que vols suprimir.
@@ -46,6 +46,6 @@ Per regular l'accés a Obsidian Publish a la teva xarxa, has de gestionar els do
 - Frontend: `publish.obsidian.md`
 - Backend: `publish-main.obsidian.md`
 
-A més, els serveis de backend utilitzen els subdominis següents: `publish-xx.obsidian.md`, on `xx` és un número que va de l'`1` al `100`.
+A més, els serveis de backend utilitzen els subdominis següents: `publish-xx.obsidian.md`, on `xx` és un número dins de l'interval `1 - 100`.
 
 > [!tip] Si el teu sistema de tallafocs ho permet, recomanem afegir a la llista blanca `publish-*.obsidian.md` per acomodar la nostra expansió contínua de subdominis.

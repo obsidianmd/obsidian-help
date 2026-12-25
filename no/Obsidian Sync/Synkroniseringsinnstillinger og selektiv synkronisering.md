@@ -18,7 +18,7 @@ Denne seksjonen viser fjernhvelvet du er tilkoblet for øyeblikket. Den inkluder
 Viser gjeldende synkroniseringsstatus for fjernhvelvet. Denne seksjonen inkluderer enten en **Pause**- eller **Fortsett**-knapp, avhengig av statusen.
 
 **Enhetsnavn**
-Gi et unikt navn til enheten som synkroniserer for øyeblikket. Dette hjelper med å spore aktivitet i [[Statusikon og meldinger#Sync activity|sync-loggen]]. Denne innstillingen er enhetsspesifikk, akkurat som [[#Selektiv synkronisering]].
+Gi et unikt navn til enheten som synkroniserer for øyeblikket. Dette hjelper med å spore aktivitet i [[Statusikon og meldinger#Sync-aktivitetslogg|sync-loggen]]. Denne innstillingen er enhetsspesifikk, akkurat som [[#Selektiv synkronisering]].
 
 **[[#Konfliktløsning]]**
 Velg hvordan konflikter skal løses når du endrer en fil på flere enheter. Denne innstillingen er enhetsspesifikk, akkurat som [[#Selektiv synkronisering]].

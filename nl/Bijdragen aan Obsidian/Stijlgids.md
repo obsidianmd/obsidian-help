@@ -338,7 +338,7 @@ Voeg pictogrammen en afbeeldingen toe wanneer ze het gemakkelijker maken om zake
 
 - Afbeeldingen moeten in `.png`- of `.svg`-formaat zijn.
 - Als een afbeelding te groot is in de notitie, maak deze dan kleiner buiten Obsidian, of pas de afmetingen aan zoals uitgelegd in [[Bestanden insluiten#Een afbeelding insluiten in een notitie|een afbeelding insluiten in een notitie]].
-- In zeldzame gevallen kun je bijzonder grote of complexe afbeeldingen in een [[Bijschriften#Inklapbare infoblokken|ingeklapt infoblok]] plaatsen.
+- In zeldzame gevallen kun je bijzonder grote of complexe afbeeldingen in een [[Bijschriften#Invouwbare infoblokken|ingeklapt infoblok]] plaatsen.
 - Voor pop-upvensters of dialoogvensters moet de afbeelding het volledige Obsidian-applicatievenster tonen.
  ![[Style-guide-modal-example.png#interface]]
 
@@ -346,7 +346,7 @@ Voeg pictogrammen en afbeeldingen toe wanneer ze het gemakkelijker maken om zake
 
 [Lucide](https://lucide.dev/icons/)-pictogrammen en aangepaste Obsidian-pictogrammen kunnen naast gedetailleerde elementen worden gebruikt om een visuele weergave van een functie te bieden.
 
-**Voorbeeld:** Selecteer in de [[Verkenner]] **Nieuwe map** ![[lucide-folder-plus.svg#icon]] om een map aan te maken.
+**Voorbeeld:** Selecteer in de [[Bestandsverkenner|Verkenner]] **Nieuwe map** ![[lucide-folder-plus.svg#icon]] om een map aan te maken.
 
 **Richtlijnen voor pictogrammen**
 

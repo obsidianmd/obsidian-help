@@ -32,14 +32,14 @@ I skrivbordsversionen kan du anpassa ribbon på följande sätt:
 Du kan dölja ribbon på något av dessa sätt:
 
 - Högerklicka på ribbon och välj **Dölj ribbon**.
-- I appmenyn, välj **Visa** → **Ribbon**.
+- I appmenyn, välj **Vy** → **Ribbon**.
 - Öppna **[[Inställningar]]** → **Gränssnitt** och inaktivera **Visa ribbon**.
 
 #### Visa ribbon
 
 För att visa ribbon på vänstra sidan av fönstret, använd något av dessa:
 
-- I appmenyn, välj **Visa** → **Ribbon**.
+- I appmenyn, välj **Vy** → **Ribbon**.
 - Högerklicka på knappen för att växla vänster sidofält ![[obsidian-icon-side-bar-left.svg#icon]] och välj **Ribbon**.
 - Öppna **[[Inställningar]]** → **Gränssnitt** och aktivera **Visa ribbon**.
 

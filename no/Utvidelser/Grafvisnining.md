@@ -6,7 +6,7 @@ description: Grafvisning er et innebygd programtillegg som lar deg visualisere r
 ---
 Grafvisning er en [[Kjerneutvidelser|kjerneutvidelse]] som lar deg visualisere relasjonene mellom notatene i hvelvet ditt.
 
-For å åpne grafvisningen, klikk **Åpne grafvisning** i [[Verktøylinje|verktøylinjen]].
+For å åpne grafvisningen, åpne [[Kommandovelger|kommandovelgeren]] og kjør **Grafvisning: Åpne grafvisning**.
 
 - Sirkler representerer notater, eller _noder_.
 - Linjer representerer [[Interne lenker]] mellom to noder.

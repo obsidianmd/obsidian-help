@@ -14,7 +14,7 @@ Muistiinpanoon voi lisätä määreen usealla tavalla:
 
 - Käytä **Lisää tiedostolle määre** -[[Komentovalikko|komentoa]].
 - Käytä **`Cmd/Ctrl+;`** -[[Pikanäppäimet|pikanäppäintä]].
-- Valitse **Lisää tiedostolle määre** [[Lisäasetukset-valikko|lisäasetukset-valikosta]] (kolme pistettä -kuvake tai välilehden oikea napsautus).
+- Valitse **Lisää tiedostolle määre** [[Lisää vaihtoehtoja -valikko|lisäasetukset-valikosta]] (kolme pistettä -kuvake tai välilehden oikea napsautus).
 - Kirjoita `---` tiedoston alkuun.
 
 Kun lisäät määreen, tiedoston yläosaan ilmestyy rivi, jossa on kaksi kenttää: määreen _nimi_ ja määreen _arvo_.
@@ -43,7 +43,7 @@ Kun määretyyppi on asetettu määreen nimelle, kaikki samannimiset määreet k
 
 ### Määreiden hakeminen
 
-Määreillä on oma [[Hae|hakusyntaksinsa]], jota voit käyttää yhdessä muiden hakutermien ja operaattorien kanssa. [[Hae#Hae määreitä|Katso määreiden hakusyntaksi]].
+Määreillä on oma [[Hae|hakusyntaksinsa]], jota voit käyttää yhdessä muiden hakutermien ja operaattorien kanssa. [[Hae#Hakumääreet|Katso määreiden hakusyntaksi]].
 
 ### Mallineet
 
@@ -272,11 +272,11 @@ Seuraavia oletusmääreitä voidaan käyttää [[Johdanto Obsidian Publishiin|Ob
 
 | Määre         | Kuvaus                                                                                                     |
 | ------------- | ---------------------------------------------------------------------------------------------------------- |
-| `publish`     | Katso [[Julkaise sisältösi#Automatically select data to publish\|Julkaistavan sisällön automaattinen valinta]]. |
+| `publish`     | Katso [[Julkaise sisältösi#Julkaistavien tietojen automaattinen valinta\|Julkaistavan sisällön automaattinen valinta]]. |
 | `permalink`   | Katso [[Pysyvät linkit\|Pysyvät linkit]].                                                                  |
-| `description` | Katso [[Sosiaalisen median linkkien esikatselut#Description\|Kuvaus]].                                     |
-| `image`       | Katso [[Sosiaalisen median linkkien esikatselut#Image\|Kuva]].                                             |
-| `cover`       | Katso [[Sosiaalisen median linkkien esikatselut#Image\|Kuva]].                                             |
+| `description` | Katso [[Sosiaalisen median linkkien esikatselut#Kuvaus\|Kuvaus]].                                     |
+| `image`       | Katso [[Sosiaalisen median linkkien esikatselut#Kuva\|Kuva]].                                             |
+| `cover`       | Katso [[Sosiaalisen median linkkien esikatselut#Kuva\|Kuva]].                                             |
 
 ### Vanhentuneet määreet
 

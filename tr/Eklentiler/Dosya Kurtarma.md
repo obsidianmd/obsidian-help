@@ -44,4 +44,4 @@ Dosya Kurtarma anlık görüntüleri, yalnızca değişen dosyaları sakladıkla
 
 - **Apple kilitleme modu**: Bu özellik, Obsidian muaf tutulmadığı sürece [Kilitleme modu](https://support.apple.com/en-us/105120) etkinleştirilmiş Apple cihazlarında kullanılamaz.
 - **Dosya türleri**: Dosya Kurtarma kullanılarak yalnızca `.md` ve `.canvas` dosyaları geri yüklenebilir.
-- **Kasa konumu**: Kasanızı [[Kasaları yönet#Kasayı farklı bir klasöre taşıma|kasa değiştirici]] kullanmadan farklı bir konuma taşırsanız, mevcut anlık görüntülere erişilemeyebilir.
+- **Kasa konumu**: Kasanızı [[Kasaları yönet#Kasayı farklı bir klasöre taşı|kasa değiştirici]] kullanmadan farklı bir konuma taşırsanız, mevcut anlık görüntülere erişilemeyebilir.

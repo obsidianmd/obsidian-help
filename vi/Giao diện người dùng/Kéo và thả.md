@@ -19,7 +19,7 @@ Có nhiều cách để kéo và thả các phần tử trong Obsidian. Bao gồ
 - Bạn có thể thả một tệp vào tiêu đề thẻ để mở tệp ở đó. Giữ `Alt` (hoặc `Shift` trên macOS) để thả vào bất kỳ đâu trong thẻ.
 - Bạn có thể thả một tệp vào một thư mục trong [[Trình quản lý tệp|trình khám phá tệp]] để di chuyển tệp đến đó.
 - Bạn có thể thả một tệp vào trình chỉnh sửa để chèn nó dưới dạng liên kết. Liên kết được tạo cũng tuân theo tùy chọn của bạn, chẳng hạn như đường dẫn tương đối hoặc sử dụng liên kết Markdown.
-- Bạn có thể thả một tệp vào thẻ [[Đánh dấu]] để đánh dấu nó.
+- Bạn có thể thả một tệp vào thẻ [[Plugin/Đánh dấu|Đánh dấu]] để đánh dấu nó.
 
 ### Kéo từ bên ngoài Obsidian
 

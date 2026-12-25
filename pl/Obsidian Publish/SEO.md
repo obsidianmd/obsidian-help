@@ -27,7 +27,7 @@ Metadane strony można dostosować za pomocą [[Atrybuty#Atrybuty dla Obsidian P
 
 | Właściwość    | Opis                                                                                                              |
 | ------------- | ----------------------------------------------------------------------------------------------------------------- |
-| `publish`     | Zobacz [[Opublikuj swoją zawartość#Automatyczny wybór danych do publikacji\|Automatyczny wybór danych do publikacji]]. |
+| `publish`     | Zobacz [[Opublikuj swoją zawartość#Automatyczne zaznaczanie danych do publikacji\|Automatyczny wybór danych do publikacji]]. |
 | `permalink`   | Zobacz [[Łącza stałe\|Łącza stałe]].                                                                             |
 | `description` | Zobacz [[Podglądy linków w mediach społecznościowych#Opis\|Opis]].                                                |
 | `image`       | Zobacz [[Podglądy linków w mediach społecznościowych#Obraz\|Obraz]].                                              |

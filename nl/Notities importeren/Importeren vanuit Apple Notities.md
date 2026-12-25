@@ -14,12 +14,16 @@ Je hebt de officiële Obsidian [[Importeren]]-plug-in nodig, die je [hier kunt i
 1. Open **[[Instellingen]]**.
 2. Ga naar **Communityplug-ins** en [installeer Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Activeer de Importer-plug-in.
-4. Open de **Importer**-plug-in via het opdrachtenpalet of het werkbalkpictogram.
-5. Kies onder **Bestandsformaat** de optie **Apple Notes**.
-6. Klik op **Importeren**.
-7. Klik op **Openen** in de pop-up die verschijnt met de titel `Select the "group.com.apple.notes" folder to allow Obsidian to read Apple Notes data`.
-8. Wacht tot het importeren is voltooid.
-9. Je bent klaar!
+4. Open Importer via Instellingen of het [[Opdrachtenpaneel]].
+5. Kies onder **Bestandsopmaak** de optie **Apple Notes**.
+6. Selecteer **Importeren**.
+7. Selecteer **Openen** in de pop-up die verschijnt met de titel `Select the "group.com.apple.notes" folder to allow Obsidian to read Apple Notes data`.
+8. Controleer het gegenereerde sjabloon en bekijk voorbeelden uit je notities.
+9. Selecteer **Importeren** en wacht tot het importeren is voltooid.
+
+## Geïmporteerde notities aanpassen
+
+Voordat het importeren begint, toont Importer een voorbeeld op basis van je selectie in Apple Notities. Je kunt het gegenereerde sjabloon, de eigenschappen en de naam van de notitie bewerken of een Markdown-sjabloon uit je kluis kiezen. Zie [[Importeur-sjablonen]].
 
 ## Ondersteunde inhoud
 
@@ -36,11 +40,14 @@ Apple slaat scans op in verschillende formaten, afhankelijk van hoe ze zijn gema
 * Scans die zijn gemaakt of bekeken op nieuwere versies van macOS of iOS worden meestal geëxporteerd als bijgesneden afbeeldingen.
 * Scans die zijn bewerkt met de functies die in iOS 17 zijn geïntroduceerd, worden meestal geëxporteerd als PDF's.
 
-## Alternatieve exportmethoden
+## Sjablonen
 
-Apple biedt geen ingebouwde optie om je notities te exporteren. Er bestaan echter verschillende tools van derden, zoals [Exporter](https://apps.apple.com/us/app/exporter/id1099120373) van Chintan Ghate. Houd er rekening mee dat de meeste tools beperkt zijn in welke gegevens ze uit Apple Notities exporteren en mogelijk niet de meest compatibele uitvoergegevens leveren. Deze tools werken het beste als je Apple Notities voornamelijk uit tekst bestaan en weinig bijlagen of speciale functies zoals tekeningen en scans bevatten.
+Gebruik [[Importeur-sjablonen|Importeur-sjablonen]] om volledig te configureren hoe je Apple Notities-gegevens worden geïmporteerd.
 
-Afhankelijk van de tool die je hebt gebruikt, kan de export in Markdown-formaat of HTML-formaat zijn. Volg de instructies op basis van het bestandsformaat waarnaar je hebt geëxporteerd:
+![[Importeur-sjablonen#Variabelen]]
 
-- [[HTML-bestanden importeren]]
-- [[Markdown-bestanden importeren]]
+Apple Notities biedt daarnaast de volgende variabele.
+
+| Variabele      | Beschrijving                      |
+| -------------- | --------------------------------- |
+| `{{isPinned}}` | Of de notitie is vastgemaakt.     |

@@ -18,7 +18,7 @@ Használsz olyan [[Közösségi bővítmények|közösségi bővítményt]], ame
 
 **Furcsa hálózati hibát kapok, és nagyon nagy a Publish webhelyem.**
 
-Valószínűleg meg kell vizsgálnunk az adatbázisodat. Kérjük, [[Súgó és támogatás#Kapcsolatfelvétel az Obsidian ügyfélszolgálatával|vedd fel a kapcsolatot az Obsidian ügyfélszolgálatával]] segítségért.
+Valószínűleg meg kell vizsgálnunk az adatbázisodat. Kérjük, [[Súgó és támogatás#Kapcsolatfelvétel az Obsidian támogatással|vedd fel a kapcsolatot az Obsidian ügyfélszolgálatával]] segítségért.
 
 ## CSS és témák
 

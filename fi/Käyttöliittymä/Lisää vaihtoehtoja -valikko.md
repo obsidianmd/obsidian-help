@@ -27,11 +27,11 @@ Työpöytäversiossa voit myös napsauttaa muistiinpanon välilehteä hiiren oik
 - **Muuta nimeä...** muuttaa muistiinpanon nimen. Katso [[Muistiinpanojen hallinta#Muuta muistiinpanon nimeä|Muuta muistiinpanon nimeä]].
 - **Siirrä tiedosto...** siirtää muistiinpanon toiseen kansioon. Katso [[Tiedostoselain]].
 - **Kirjanmerkki...** lisää muistiinpanon kirjanmerkkeihin. Vaatii Kirjanmerkit-lisäosan. Katso [[Kirjanmerkit#Lisää kirjanmerkki|Lisää kirjanmerkki]].
-- **Yhdistä tiedostoon...** yhdistää muistiinpanon toiseen muistiinpanoon. Vaatii Muistiinpanojen koostin -lisäosan. Katso [[Muistiinpanojen koostin#Yhdistä muistiinpanoja|Yhdistä muistiinpanoja]].
+- **Yhdistä tiedostoon...** yhdistää muistiinpanon toiseen muistiinpanoon. Vaatii Muistiinpanojen koostin -lisäosan. Katso [[Muistiinpanojen koostin#Muistiinpanojen yhdistäminen|Yhdistä muistiinpanoja]].
 - **Julkaise nykyinen tiedosto** julkaisee muistiinpanon sivustollesi. Vaatii Obsidian Publishin.
 - **Kopioi Publish-osoite** kopioi julkaistun muistiinpanon osoitteen. Vaatii Obsidian Publishin.
 - **Lisää tiedostolle määre** lisää määreen muistiinpanoon. Katso [[Määreet]].
-- **Vie PDF...** tallentaa muistiinpanon PDF-tiedostona. Katso [[PDF-tiedostot#Vie muistiinpano PDF-tiedostoksi|Vie muistiinpano PDF-tiedostoksi]].
+- **Vie PDF...** tallentaa muistiinpanon PDF-tiedostona. Katso [[PDF-tiedostot#Muistiinpanon vieminen PDF-muotoon|Vie muistiinpano PDF-tiedostoksi]].
 - **Poista tiedosto** poistaa muistiinpanon. Katso [[Muistiinpanojen hallinta#Poista muistiinpano|Poista muistiinpano]].
 
 ### Etsi
@@ -65,7 +65,7 @@ Napsauta välilehteä hiiren oikealla painikkeella nähdäksesi kaikki yllä ole
 Napsauta muistiinpanon vieressä olevaa tyhjää marginaalia hiiren oikealla painikkeella muuttaaksesi muistiinpanon näyttötapaa.
 
 - **Luettava rivin pituus** ja **Rivinumerot** muuttavat asetuksen jokaiselle muistiinpanolle. **Rivinumerot** näkyy vain muokatessa.
-- **Otsikko asiakirjassa**, **Määreet** ja **Paluulinkit** näyttävät tai piilottavat kyseisen osan muistiinpanosta nykyisessä välilehdessä muuttamatta asetuksiasi. **Määreet** ei näy lähdekooditilassa, ja **Paluulinkit** vaatii Paluulinkit-lisäosan. Katso [[Paluulinkit#Näytä paluulinkit muistiinpanossa|Näytä paluulinkit muistiinpanossa]].
+- **Otsikko asiakirjassa**, **Määreet** ja **Paluulinkit** näyttävät tai piilottavat kyseisen osan muistiinpanosta nykyisessä välilehdessä muuttamatta asetuksiasi. **Määreet** ei näy lähdekooditilassa, ja **Paluulinkit** vaatii Paluulinkit-lisäosan. Katso [[Paluulinkit#Paluulinkkien näyttäminen muistiinpanossa|Näytä paluulinkit muistiinpanossa]].
 
 ## Mobiili
 

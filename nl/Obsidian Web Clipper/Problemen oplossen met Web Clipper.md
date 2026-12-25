@@ -21,7 +21,7 @@ Om Defuddle in Web Clipper te omzeilen, gebruik je de volgende methoden:
 
 Als je geen inhoud ziet in Obsidian wanneer je op **Toevoegen aan Obsidian** klikt:
 
-- Controleer op fouten in de Obsidian [[Hulp en ondersteuning#Capture console logs|ontwikkelaarsconsole]].
+- Controleer op fouten in de Obsidian [[Hulp en ondersteuning#Consolelogboeken vastleggen|ontwikkelaarsconsole]].
 - Controleer of je kluisnaam in de Web Clipper-instellingen exact overeenkomt met je *kluisnaam* in Obsidian, *niet het kluispad*.
 - Controleer of de mapnaam correct is opgemaakt.
 
@@ -29,7 +29,7 @@ Als je geen inhoud ziet in Obsidian wanneer je op **Toevoegen aan Obsidian** kli
 
 #### Obsidian opent niet
 
-- Zorg ervoor dat het [[Obsidian URI]]-protocol [[Obsidian URI#Register Obsidian URI|is geregistreerd]].
+- Zorg ervoor dat het [[Obsidian URI]]-protocol [[Obsidian URI#Obsidian URI registreren|is geregistreerd]].
 - Als je Firefox gebruikt, moet je het mogelijk [registreren in de browserinstellingen](https://kb.mozillazine.org/Register_protocol).
 - Als je de Flatpak gebruikt, moet je mogelijk de `x-scheme-handler/obsidian`-waarde in je `.config/mimeapps.list` bijwerken van `obsidian.desktop` naar `md.obsidian.Obsidian.desktop`.
 

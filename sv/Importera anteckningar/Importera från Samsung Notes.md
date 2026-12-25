@@ -24,7 +24,7 @@ Du behöver det officiella Obsidian-tillägget [[Importerare]], som du kan [inst
 1. Öppna **[[Inställningar]]**.
 2. Gå till **Användartillägg** och [installera Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Aktivera Importer-tillägget.
-4. Öppna **Importer**-tillägget med kommandopaletten eller ribbon-ikonen.
+4. Öppna Importer i Inställningar eller via [[Kommandopalett|kommandopaletten]].
 5. Under **Filformat** väljer du **Samsung Notes (.sdocx)**.
 6. Välj dina `.sdocx`-filer, eller en `.zip`-fil som innehåller dem.
 7. Välj **Importera** för att granska den genererade mallen och förhandsgranska exempel från dina anteckningar.

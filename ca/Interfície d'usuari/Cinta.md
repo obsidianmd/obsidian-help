@@ -6,15 +6,15 @@ description: 'Aprèn com utilitzar la cinta, un espai per a ordres habituals a O
 ---
 La cinta funciona com un espai per a ordres comunes dins d'Obsidian.
 
-A l'escriptori, es troba a la [[Barra lateral#Obrir barres laterals amagades|barra lateral esquerra]] i roman visible fins i tot quan la barra lateral esquerra està tancada. Les arques noves amaguen la cinta a l'escriptori. Per activar-la, consulta [[#Mostrar la cinta]].
+A l'escriptori, es troba a la [[Barra lateral#Obrir barres laterals ocultes|barra lateral esquerra]] i roman visible fins i tot quan la barra lateral esquerra està tancada. Les arques noves amaguen la cinta a l'escriptori. Per activar-la, consulta [[#Mostrar la cinta]].
 
 A les tauletes, es troba a l'esquerra, com a l'escriptori, quan **Mostra la cinta** està activat. Els telèfons no tenen cinta per defecte. Executa les seves accions des de la [[Paleta d'ordres]], o afegeix-les a la [[Navegació#Barra de navegació|barra de navegació]].
 
 ## Accions
 
-Cada acció està representada per una icona a la cinta. En passar el cursor per sobre d'aquestes icones es mostrarà un consell, mentre que seleccionar-les activarà l'acció associada. Al mòbil, pots tocar aquestes icones per activar-les.
+Cada acció està representada per una icona a la cinta. En passar el cursor per sobre d'aquestes icones es mostrarà una indicació emergent, mentre que seleccionar-les activarà l'acció associada. Al mòbil, pots tocar aquestes icones per activar-les.
 
-Quan la cinta està amagada, pots executar la majoria de les seves accions des de la [[Paleta d'ordres]]. El commutador d'arques, l'ajuda i la [[Configuració]] es troben al [[Gestiona les arques|Perfil de l'arca]] a la part inferior de la barra lateral esquerra.
+Quan la cinta està amagada, pots executar la majoria de les seves accions des de la [[Paleta d'ordres]]. El selector d'arques, l'ajuda i la [[Configuració]] es troben al [[Gestiona les cambres fortes|Perfil de l'arca]] a la part inferior de la barra lateral esquerra.
 
 ## Personalitzar la cinta
 
@@ -32,14 +32,14 @@ A la versió d'escriptori, pots personalitzar la cinta de la manera següent:
 Pots amagar la cinta de qualsevol d'aquestes maneres:
 
 - Fes clic dret a la cinta i selecciona **Amaga la cinta**.
-- Al menú de l'aplicació, selecciona **Mostra** → **Cinta**.
+- Al menú de l'aplicació, selecciona **Vista** → **Cinta**.
 - Obre la **[[Configuració]]** → **Interfície** i desactiva **Mostra la cinta**.
 
 #### Mostrar la cinta
 
 Per mostrar la cinta al costat esquerre de la finestra, utilitza qualsevol d'aquestes opcions:
 
-- Al menú de l'aplicació, selecciona **Mostra** → **Cinta**.
+- Al menú de l'aplicació, selecciona **Vista** → **Cinta**.
 - Fes clic dret al commutador de la barra lateral esquerra ![[obsidian-icon-side-bar-left.svg#icon]] i selecciona **Cinta**.
 - Obre la **[[Configuració]]** → **Interfície** i activa **Mostra la cinta**.
 
@@ -70,6 +70,6 @@ Per defecte, l'opció d'accés ràpid està configurada com a "Obre el menú de 
 
 Per canviar l'ordre dels elements al menú de la cinta, mantén premut el botó d'**arrossegar i deixar anar** ![[lucide-menu.svg#icon]] i mou l'element seleccionat amunt o avall.
 
-Pots mostrar o amagar elements al menú de la cinta utilitzant els botons vermell d'**eliminar** ![[lucide-minus-circle.svg#icon]] o verd d'**afegir** ![[lucide-plus-circle.svg#icon]] per alternar la seva visibilitat.
+Pots mostrar o amagar elements al menú de la cinta utilitzant el botó vermell **Elimina** ![[lucide-minus-circle.svg#icon]] o el botó verd **Afegir** ![[lucide-plus-circle.svg#icon]] per alternar la seva visibilitat.
 
  ![[ribbon-rearrange-visibility.jpeg#interface]]

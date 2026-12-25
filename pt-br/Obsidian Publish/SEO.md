@@ -23,11 +23,11 @@ Considere usar [[Links permanentes]] para definir URLs permanentes no seu site.
 
 ### Metadados
 
-Os metadados da página podem ser personalizados usando [[Propriedades#Propriedades para o Obsidian Publish|Propriedades]], o que pode ser útil para [[Prévias de links em redes sociais|cartões de compartilhamento social]].
+Os metadados da página podem ser personalizados usando [[Propriedades#Propriedades para Obsidian Publish|Propriedades]], o que pode ser útil para [[Prévias de links em redes sociais|cartões de compartilhamento social]].
 
 | Propriedade   | Descrição                                                                                                         |
 | ------------- | ----------------------------------------------------------------------------------------------------------------- |
-| `publish`     | Veja [[Publicar seu conteúdo#Selecionar automaticamente notas para publicar\|Selecionar automaticamente notas para publicar]]. |
+| `publish`     | Veja [[Publicar seu conteúdo#Selecionar dados automaticamente para publicação\|Selecionar automaticamente notas para publicar]]. |
 | `permalink`   | Veja [[Permalinks\|Permalinks]].                                                                                  |
 | `description` | Veja [[Prévias de links em redes sociais#Descrição\|Descrição]].                                                  |
 | `image`       | Veja [[Prévias de links em redes sociais#Imagem\|Imagem]].                                                        |

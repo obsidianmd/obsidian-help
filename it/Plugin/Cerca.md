@@ -6,22 +6,24 @@ description: La Ricerca è un plugin principale che ti aiuta a trovare dati nell
 aliases:
   - Search
 ---
-La Ricerca è un [[Plugin principali|plugin principale]] che ti aiuta a trovare dati nella tua cassaforte Obsidian utilizzando termini di ricerca e operatori per restringere i risultati.
+Cerca è un [[Plugin principali|plugin principale]] che ti aiuta a trovare dati nel tuo vault di Obsidian utilizzando termini di ricerca e operatori per restringere i risultati.
 
-Per impostazione predefinita, puoi trovare la Ricerca nella barra laterale sinistra ![[lucide-search.svg#icon]]. Puoi anche aprire la Ricerca premendo `Ctrl+Shift+F` (Windows/Linux) o `Command+Shift+F` (macOS).
+Per impostazione predefinita, puoi trovare Cerca nella barra laterale sinistra ![[lucide-search.svg#icon]]. Puoi anche aprire Cerca premendo `Ctrl+Shift+F` (Windows/Linux) o `Command+Shift+F` (macOS).
 
-- **Cerca il testo selezionato**: Se selezioni del testo nell'editor e apri la Ricerca con la scorciatoia da tastiera, la Ricerca ti mostra i risultati per il testo selezionato.
-- **Cerca termini di ricerca recenti**: Apri la Ricerca con un termine di ricerca vuoto per elencare i termini di ricerca recenti. Fai clic su uno qualsiasi di essi per utilizzare nuovamente il termine di ricerca.
+Per cercare solo all'interno della nota attiva, usa [[Trova e sostituisci]].
+
+- **Cerca il testo selezionato**: Se selezioni del testo nell'editor e apri Cerca con la scorciatoia da tastiera, Cerca ti mostra i risultati per il testo selezionato.
+- **Cerca termini di ricerca recenti**: Apri Cerca con un termine di ricerca vuoto per elencare i termini di ricerca recenti. Fai clic su uno qualsiasi di essi per utilizzare nuovamente il termine di ricerca.
 
 > [!info] File esclusi
-> I file che corrispondono ai tuoi pattern [[Impostazioni#File esclusi|File esclusi]] non appariranno nei risultati della Ricerca.
+> I file che corrispondono ai tuoi pattern [[Impostazioni#File esclusi|File esclusi]] non appariranno nei risultati di Cerca.
 
 ## Termini di ricerca
 
-Un termine di ricerca è la parola o la frase che inserisci nel campo di ricerca. Imparare a scrivere termini di ricerca in modo efficace può aiutarti a trovare rapidamente ciò che stai cercando, anche in cassaforti di grandi dimensioni. Obsidian cerca solo nei contenuti delle note e dei canvas.
+Un termine di ricerca è la parola o la frase che inserisci nel campo di ricerca. Imparare a scrivere termini di ricerca in modo efficace può aiutarti a trovare rapidamente ciò che stai cercando, anche in vault di grandi dimensioni. Obsidian cerca solo nei contenuti delle note e dei file Canvas.
 
 > [!tip]- Ricerca di percorsi e nomi di file
-> Per impostazione predefinita, puoi cercare solo nei percorsi e nei nomi di file delle note e dei canvas. Per cercare un percorso o un nome di file di qualsiasi file nella cassaforte, usa l'operatore `path` o `file`.
+> Per impostazione predefinita, puoi cercare solo nei percorsi e nei nomi di file delle note e dei file Canvas. Per cercare un percorso o un nome di file di qualsiasi file nel vault, usa l'operatore `path` o `file`.
 
 Ogni parola nel termine di ricerca viene confrontata indipendentemente all'interno di ciascun file. Per cercare una frase esatta, racchiudila tra virgolette, ad esempio `"star wars"`. Per cercare testo tra virgolette all'interno di una frase esatta, puoi _fare l'escape_ delle virgolette aggiungendo una barra rovesciata (`\`) davanti alla virgoletta, ad esempio `"they said \"hello\" to each other"`.
 
@@ -36,7 +38,7 @@ Puoi anche combinare le due modalità nello stesso termine di ricerca.
 
 Puoi usare le parentesi per controllare la priorità di ogni espressione.
 
-- `meeting (work OR meetup) personal` restituisce file che contengono `meeting`, `personal`, e `work` o `meetup`.
+- `meeting (work OR meetup) personal` restituisce file che contengono `meeting` e `personal`, oltre a `work` o `meetup`.
 
 Per escludere, o negare, una parola dai risultati di ricerca, aggiungi un trattino (`-`) davanti ad essa:
 
@@ -66,22 +68,22 @@ Alcuni operatori consentono anche di aggiungere un termine di ricerca annidato t
 
 | Operatore di ricerca | Descrizione                                                                                                                                                                                                                                                                                                        |
 | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `file:`              | Trova testo nel nome del file. Corrisponde a qualsiasi file nella cassaforte.<p/>Esempio: `file:.jpg` o `file:202209`.                                                                                                                                                                                             |
-| `path:`              | Trova testo nel percorso del file. Corrisponde a qualsiasi file nella cassaforte.<p/>Esempio: `path:"Daily notes/2022-07"`.                                                                                                                                                                                        |
+| `file:`              | Trova testo nel nome del file. Corrisponde a qualsiasi file nel vault.<p/>Esempio: `file:.jpg` o `file:202209`. |
+| `path:`              | Trova testo nel percorso del file. Corrisponde a qualsiasi file nel vault.<p/>Esempio: `path:"Daily notes/2022-07"`. |
 | `content:`           | Trova testo nel contenuto del file.<p/>Esempio: `content:"happy cat"`.                                                                                                                                                                                                                                             |
 | `match-case:`        | Corrispondenza con distinzione maiuscole/minuscole.<p/>Esempio: `match-case:HappyCat`.                                                                                                                                                                                                                            |
 | `ignore-case:`       | Corrispondenza senza distinzione maiuscole/minuscole.<p/>Esempio: `ignore-case:ikea`.                                                                                                                                                                                                                             |
 | `tag:`               | Trova etichetta nel file.<p/>Esempio: `tag:#work`.<p/>Tieni presente che cercare `tag:#work` non restituirà risultati per `#myjob/work`.<br /><br />**Nota**: Poiché `tag:` ignora le corrispondenze nei blocchi di codice e nel contenuto non-Markdown, è spesso più veloce e preciso di una normale ricerca a testo completo per `#work`. |
 | `line:`              | Trova file che contengono almeno una riga corrispondente a `x`.<p/>Esempio: `line:(mix flour)`.<p/><br>**Nota:** Usare `-line` nega la ricerca, il che significa che troverà file dove nessuna riga corrisponde a `x`.                                                                                             |
-| `block:`             | Trova corrispondenze nello stesso blocco.<p/>Esempio: `block:(dog cat)`.<p/>**Nota**: Poiché `block:` richiede alla Ricerca di analizzare il contenuto Markdown in ogni file, può far richiedere più tempo al termine di ricerca per completarsi.                                                                   |
+| `block:`             | Trova corrispondenze nello stesso blocco.<p/>Esempio: `block:(dog cat)`.<p/>**Nota**: Poiché `block:` richiede a Cerca di analizzare il contenuto Markdown in ogni file, la ricerca può richiedere più tempo. |
 | `section:`           | Trova corrispondenze nella stessa sezione (testo tra due intestazioni).<p/>Esempio: `section:(dog cat)`.                                                                                                                                                                                                           |
-| `task:`              | Trova corrispondenze in un'[[Sintassi di formattazione di base#Task lists\|attività]] blocco per blocco.<p/>Esempio: `task:call`.                                                                                                                                                                                            |
-| `task-todo:`         | Trova corrispondenze in un'[[Sintassi di formattazione di base#Task lists\|attività]] *non completata* blocco per blocco.<p/>Esempio: `task-todo:call`.                                                                                                                                                                      |
-| `task-done:`         | Trova corrispondenze in un'[[Sintassi di formattazione di base#Task lists\|attività]] *completata* blocco per blocco.<p/>Esempio: `task-done:call`.                                                                                                                                                                          |
+| `task:`              | Trova corrispondenze in un'[[Sintassi di formattazione di base#Elenchi di attività\|attività]] blocco per blocco.<p/>Esempio: `task:call`. |
+| `task-todo:`         | Trova corrispondenze in un'[[Sintassi di formattazione di base#Elenchi di attività\|attività]] *non completata* blocco per blocco.<p/>Esempio: `task-todo:call`. |
+| `task-done:`         | Trova corrispondenze in un'[[Sintassi di formattazione di base#Elenchi di attività\|attività]] *completata* blocco per blocco.<p/>Esempio: `task-done:call`. |
 
 ## Ricerca nelle proprietà
 
-Puoi usare i dati memorizzati nelle [[Proprietà|Proprietà]] nei tuoi termini di ricerca.
+Puoi usare i dati memorizzati nelle [[Proprietà]] nei tuoi termini di ricerca.
 
 Usa le parentesi quadre attorno al nome di una proprietà `[property]` per restituire file con quella proprietà:
 
@@ -147,7 +149,7 @@ Per maggiori informazioni su come scrivere espressioni regolari, consulta la [gu
 
 ## Configurare le impostazioni di ricerca
 
-Per configurare la Ricerca, seleziona **Altre opzioni** ![[lucide-more-horizontal.svg#icon]] accanto al campo di ricerca. Su mobile, il menu si trova accanto al selettore della vista nella barra laterale.
+Per configurare Cerca, seleziona **Altre opzioni** ![[lucide-more-horizontal.svg#icon]] accanto al campo di ricerca. Su mobile, il menu si trova accanto al selettore della vista nella barra laterale.
 
 | Impostazione             | Descrizione                                                          |
 |--------------------------|----------------------------------------------------------------------|
@@ -167,6 +169,6 @@ embed OR search
 ```
 ````
 
-[[Introduzione a Obsidian Publish|Obsidian Publish]] non supporta i [[Limitazioni di Publish#Cerca|risultati di ricerca]] incorporati. Per vedere un esempio renderizzato dal vivo, usa il blocco di codice sopra all'interno della tua cassaforte.
+[[Introduzione a Obsidian Publish|Obsidian Publish]] non supporta i [[Limitazioni di Publish#Cerca|risultati di ricerca]] incorporati. Per vedere un esempio renderizzato dal vivo, usa il blocco di codice sopra all'interno del tuo vault.
 
 ![[search-query-rendered.png]]

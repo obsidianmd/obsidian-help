@@ -31,7 +31,7 @@ Na komputerze możesz również kliknąć prawym przyciskiem myszy kartę notatk
 - **Opublikuj aktywny plik** publikuje notatkę na Twojej stronie. Wymaga Obsidian Publish.
 - **Skopiuj adres URL Publish** kopiuje adres opublikowanej notatki. Wymaga Obsidian Publish.
 - **Dodaj atrybut** dodaje atrybut do notatki. Zobacz [[Atrybuty]].
-- **Eksportuj do PDF...** zapisuje notatkę jako PDF. Zobacz [[Pliki PDF#Eksportuj notatkę do PDF|Eksportuj notatkę do PDF]].
+- **Eksportuj do PDF...** zapisuje notatkę jako PDF. Zobacz [[Pliki PDF#Eksport notatki do PDF|Eksportuj notatkę do PDF]].
 - **Usuń plik** usuwa notatkę. Zobacz [[Zarządzanie notatkami#Usuwanie notatki|Usuwanie notatki]].
 
 ### Znajdowanie
@@ -42,7 +42,7 @@ Na komputerze możesz również kliknąć prawym przyciskiem myszy kartę notatk
 
 - **Skopiuj ścieżkę** kopiuje lokalizację notatki jako adres URL Obsidian, z folderu sejfu lub z katalogu głównego systemu.
 - **Otwórz historię wersji** wyświetla wcześniejsze wersje notatki. Wymaga aktywnej subskrypcji Obsidian Sync. Zobacz [[Historia wersji]].
-- **Otwórz widok połączony** otwiera podgląd, który podąża za notatką, taki jak graf lokalny. Zobacz [[Karty#Połączone podglądy|Połączone podglądy]].
+- **Otwórz widok połączony** otwiera podgląd, który podąża za notatką, taki jak graf lokalny. Zobacz [[Karty#Widoki połączone|Połączone podglądy]].
 
 ### Twój komputer
 
@@ -55,7 +55,7 @@ Na komputerze możesz również kliknąć prawym przyciskiem myszy kartę notatk
 Kliknij prawym przyciskiem myszy kartę, aby zobaczyć wszystko powyższe, plus te elementy.
 
 - **Zamknij** zamyka kartę.
-- **Podziel w prawo** i **Podziel w dół** otwierają notatkę w nowym panelu. Zobacz [[Karty#Podział grupy kart|Podział grupy kart]].
+- **Podziel w prawo** i **Podziel w dół** otwierają notatkę w nowym panelu. Zobacz [[Karty#Dzielenie grupy kart|Podział grupy kart]].
 - **Przypnij** przypina kartę. Zobacz [[Karty#Przypinanie karty|Przypinanie karty]].
 - **Połącz kartę...** łączy kartę z podglądem, takim jak graf lokalny lub konspekt, aby ten podgląd podążał za tą kartą.
 - **Przenieś do nowego okna** przenosi kartę do osobnego okna.

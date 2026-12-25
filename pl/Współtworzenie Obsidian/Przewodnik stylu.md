@@ -338,7 +338,7 @@ Dołączaj ikony i obrazy, gdy ułatwiają wyjaśnianie rzeczy trudnych do opisa
 
 - Obrazy powinny być w formacie `.png` lub `.svg`.
 - Jeśli obraz wygląda na zbyt duży w notatce, zmniejsz go poza Obsidian lub dostosuj jego wymiary, jak wyjaśniono w [[Osadzanie plików#Osadzanie obrazu w notatce|osadzaniu obrazu w notatce]].
-- W rzadkich przypadkach możesz umieścić szczególnie duże lub złożone obrazy w [[Objaśnienia#Zwijalne bloki wyróżnień|zwiniętym bloku wyróżnienia]].
+- W rzadkich przypadkach możesz umieścić szczególnie duże lub złożone obrazy w [[Objaśnienia#Zwijalne bloki wyróżnienia|zwiniętym bloku wyróżnienia]].
 - W przypadku okien wyskakujących lub modali, obraz powinien pokazywać całe okno aplikacji Obsidian.
  ![[Style-guide-modal-example.png#interface]]
 
@@ -346,7 +346,7 @@ Dołączaj ikony i obrazy, gdy ułatwiają wyjaśnianie rzeczy trudnych do opisa
 
 Ikony [Lucide](https://lucide.dev/icons/) i niestandardowe ikony Obsidian mogą być używane obok szczegółowych elementów, aby zapewnić wizualną reprezentację funkcji.
 
-**Przykład:** W [[Eksplorator plików|eksploratorze plików]] wybierz **Stwórz nowy folder** ![[lucide-folder-plus.svg#icon]], aby utworzyć folder.
+**Przykład:** W [[Przeglądarka plików|eksploratorze plików]] wybierz **Stwórz nowy folder** ![[lucide-folder-plus.svg#icon]], aby utworzyć folder.
 
 **Wytyczne dotyczące ikon**
 

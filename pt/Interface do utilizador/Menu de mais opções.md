@@ -27,7 +27,7 @@ No computador, também pode clicar com o botão direito no separador da nota. Es
 - **Renomear...** altera o nome da nota. Consulte [[Gerir notas#Renomear uma nota|Renomear uma nota]].
 - **Mover ficheiro para...** move a nota para outra pasta. Consulte [[Explorador de ficheiros]].
 - **Marcar...** adiciona a nota aos seus marcadores. Necessita do plugin Marcadores. Consulte [[Marcadores#Adicionar um marcador|Adicionar um marcador]].
-- **Fundir o ficheiro com...** combina a nota com outra. Necessita do plugin Compositor de notas. Consulte [[Compositor de notas#Fundir notas|Fundir notas]].
+- **Fundir o ficheiro com...** combina a nota com outra. Necessita do plugin Compositor de notas. Consulte [[Compositor de notas#Mesclar notas|Fundir notas]].
 - **Publicar ficheiro atual** publica a nota no seu site. Necessita do Obsidian Publish.
 - **Copiar URL de publicação** copia o endereço da nota publicada. Necessita do Obsidian Publish.
 - **Adicionar propriedade do ficheiro** adiciona uma propriedade à nota. Consulte [[Propriedades]].
@@ -65,7 +65,7 @@ Clique com o botão direito num separador para ver tudo o que está acima, mais 
 Clique com o botão direito na margem vazia junto a uma nota para alterar a forma como a nota é apresentada.
 
 - **Linhas de tamanho legível** e **Números de linha** alteram a definição para todas as notas. **Números de linha** só aparece durante a edição.
-- **Título em linha**, **Propriedades** e **Backlinks** mostram ou ocultam essa parte da nota no separador atual, sem alterar as suas definições. **Propriedades** não aparece no modo de origem, e **Backlinks** necessita do plugin Backlinks. Consulte [[Links inversos#Mostrar backlinks numa nota|Mostrar backlinks numa nota]].
+- **Título em linha**, **Propriedades** e **Backlinks** mostram ou ocultam essa parte da nota no separador atual, sem alterar as suas definições. **Propriedades** não aparece no modo de origem, e **Backlinks** necessita do plugin Backlinks. Consulte [[Links inversos#Mostrar links inversos numa nota|Mostrar backlinks numa nota]].
 
 ## Móvel
 

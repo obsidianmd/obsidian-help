@@ -8,7 +8,7 @@ Funktionen werden in [[Einführung in Bases|Bases]] verwendet, um Daten aus [[Ei
 
 Bases-Funktionen folgen dem JavaScript-Verhalten. Eine vollständige Referenzdokumentation findest du in den [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference).
 
-Abgesehen von [[Funktionen#Global|Globalen]] Funktionen hängen die meisten Funktionen vom Typ des zu ändernden Wertes ab:
+Abgesehen von [[Funktionen#Global|globalen]] Funktionen hängen die meisten Funktionen vom Typ des zu ändernden Wertes ab:
 
 - [[Funktionen#Any-Typ|Any]]
 - [[Funktionen#Date-Typ|Date]]
@@ -16,6 +16,7 @@ Abgesehen von [[Funktionen#Global|Globalen]] Funktionen hängen die meisten Funk
 - [[Funktionen#Number-Typ|Number]]
 - [[Funktionen#List-Typ|List]]
 - [[Funktionen#Link-Typ|Link]]
+- [[Funktionen#URL-Typ|URL]]
 - [[Funktionen#File-Typ|File]]
 - [[Funktionen#Object-Typ|Object]]
 - [[Funktionen#Reguläre-Ausdrücke-Typ|Reguläre Ausdrücke]]
@@ -72,21 +73,22 @@ Globale Funktionen werden ohne einen Typ verwendet.
 
 `image(path: string | file | url): image`
 
-- Gibt ein Bildobjekt zurück, das das Bild in der Sicht rendert.
+- Gibt ein Bildobjekt zurück, das das Bild in der Ansicht rendert.
 - Beispiel: `image(image-property)` oder `image("https://obsidian.md/images/obsidian-logo-gradient.svg")`.
 
 ### `icon()`
 
 `icon(name: string): icon`
 
-- Gibt einen Wert zurück, der in einer Sicht als Symbol gerendert wird. Der Symbolname muss einem unterstützten Lucide-Symbol entsprechen.
+- Gibt einen Wert zurück, der in einer Ansicht als Symbol gerendert wird. Der Symbolname muss einem unterstützten Lucide-Symbol entsprechen.
 - Beispiel: `icon("arrow-right")`.
 
 ### `link()`
 
-`link(path: string | file, display?: value): Link`
+`link(path: string | file, display?: value): Link | URL`
 
 - Analysiert eine Zeichenkette `path` und gibt ein Link-Objekt zurück, das als Link zum angegebenen Pfad gerendert wird.
+- Wenn `path` eine URL ist, wird stattdessen ein URL-Objekt zurückgegeben.
 - Optional kann der Parameter `display` angegeben werden, um den Anzeigetext des Links festzulegen.
 
 ### `list()`
@@ -95,7 +97,7 @@ Globale Funktionen werden ohne einen Typ verwendet.
 
 - Wenn das übergebene Element eine Liste ist, wird es unverändert zurückgegeben.
 - Andernfalls wird das übergebene `element` in eine Liste verpackt, wodurch eine Liste mit einem einzelnen Element entsteht.
-- Verwende diese Funktion, wenn eine Eigenschaft im Vault eine Mischung aus Zeichenketten oder Listen enthält.
+- Verwende diese Funktion, wenn eine Eigenschaft im Vault teils Zeichenketten und teils Listen enthält.
 - Beispiel: `list("value")` gibt `["value"]` zurück.
 
 ### `max()`
@@ -137,7 +139,7 @@ Globale Funktionen werden ohne einen Typ verwendet.
 `random(): number`
 
 - Gibt eine Zufallszahl zwischen 0 und 1 zurück.
-- Die Zahlengenerierung wird bei jedem Laden einer Sicht aktualisiert. Das Navigieren zwischen Sichten ändert die Zufallszahl.
+- Die Zahlengenerierung wird bei jedem Laden einer Ansicht aktualisiert. Das Navigieren zwischen Ansichten ändert die Zufallszahl.
 
 ## Any-Typ
 
@@ -170,7 +172,7 @@ Funktionen, die mit einem Datum und einer Uhrzeit verwendet werden können, z. B
 
 ### Felder
 
-Die folgenden Felder sind für Daten verfügbar:
+Die folgenden Felder sind für Datumswerte verfügbar:
 
 | Feld               | Typ      | Beschreibung                        |
 | ------------------ | -------- | ----------------------------------- |
@@ -336,7 +338,7 @@ Funktionen, die mit einer Zeichenfolge verwendet werden können, z. B. `"hello"`
 
 `string.trim(): string`
 
-- Entfernt Leerzeichen an beiden Enden der Zeichenkette.
+- Entfernt Leerraumzeichen an beiden Enden der Zeichenkette.
 - Beispiel: `"  hi  ".trim()` gibt `"hi"` zurück.
 
 ## Number-Typ
@@ -477,7 +479,7 @@ Funktionen, die mit einer geordneten Liste von Elementen verwendet werden könne
 
 `list.reverse(): list`
 
-- Kehrt die Liste um.
+- Kehrt die Reihenfolge der Elemente in der Liste selbst um.
 - Beispiel: `[1,2,3].reverse()` gibt `[3,2,1]` zurück.
 
 ### `slice()`
@@ -521,6 +523,10 @@ Funktionen, die auf einen Link angewendet werden können. Links können aus eine
 `link.linksTo(file): boolean`
 
 - Gibt `true` zurück, wenn die durch `link` dargestellte Datei einen Link zu `file` hat.
+
+## URL-Typ
+
+Funktionen, die mit einer URL wie `link("https://obsidian.md")` verwendet werden können. URLs unterstützen alle Funktionen des [[Funktionen#String-Typ|String-Typs]], aber keine Funktionen des [[Funktionen#Link-Typ|Link-Typs]].
 
 ## File-Typ
 

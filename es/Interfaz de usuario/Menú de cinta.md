@@ -14,7 +14,7 @@ En tabletas, se encuentra a la izquierda, como en escritorio, cuando **Mostrar m
 
 Cada acción está representada por un icono en el menú de cinta. Al pasar el cursor sobre estos iconos se mostrará una descripción emergente, mientras que al seleccionarlos se activará la acción asociada. En móvil, puedes tocar estos iconos para activarlos.
 
-Cuando el menú de cinta está oculto, puedes ejecutar la mayoría de sus acciones desde la [[Paleta de comandos]]. El selector de bóvedas, la ayuda y los [[Ajustes]] se encuentran en el [[Gestionar bóvedas|Perfil de bóveda]] en la parte inferior de la barra lateral izquierda.
+Cuando el menú de cinta está oculto, puedes ejecutar la mayoría de sus acciones desde la [[Paleta de comandos]]. El selector de bóvedas, la ayuda y los [[Configuración|ajustes]] se encuentran en el [[Gestionar bóvedas|Perfil de bóveda]] en la parte inferior de la barra lateral izquierda.
 
 ## Personalizar el menú de cinta
 
@@ -32,16 +32,16 @@ En la versión de escritorio, puedes personalizar el menú de cinta de la siguie
 Puedes ocultar el menú de cinta de cualquiera de estas formas:
 
 - Haz clic derecho en el menú de cinta y selecciona **Ocultar menú de cinta**.
-- En el menú de la aplicación, selecciona **Ver** → **Menú de cinta**.
-- Abre **[[Ajustes]]** → **Interfaz** y desactiva **Mostrar menú de cinta**.
+- En el menú de la aplicación, selecciona **Vista** → **Menú de cinta**.
+- Abre **[[Configuración|Ajustes]]** → **Interfaz** y desactiva **Mostrar menú de cinta**.
 
 #### Mostrar el menú de cinta
 
 Para mostrar el menú de cinta en el lado izquierdo de la ventana, usa cualquiera de estas opciones:
 
-- En el menú de la aplicación, selecciona **Ver** → **Menú de cinta**.
+- En el menú de la aplicación, selecciona **Vista** → **Menú de cinta**.
 - Haz clic derecho en el botón de alternar la barra lateral izquierda ![[obsidian-icon-side-bar-left.svg#icon]] y selecciona **Menú de cinta**.
-- Abre **[[Ajustes]]** → **Interfaz** y activa **Mostrar menú de cinta**.
+- Abre **[[Configuración|Ajustes]]** → **Interfaz** y activa **Mostrar menú de cinta**.
 
 > [!tip] CSS personalizado
 > Si estás usando un tema de la comunidad o CSS personalizado, asegúrate de que no oculte el menú de cinta mediante reglas de estilo personalizadas.
@@ -53,7 +53,7 @@ Para mostrar el menú de cinta en el lado izquierdo de la ventana, usa cualquier
 
 En la versión móvil de Obsidian, puedes realizar acciones de acceso rápido, reordenar elementos y personalizar el menú de cinta. Para acceder a estas personalizaciones, sigue estos pasos:
 
-1. Abre los **[[Ajustes]]** de Obsidian ![[lucide-cog.svg#icon]].
+1. Abre los **[[Configuración|Ajustes]]** de Obsidian ![[lucide-cog.svg#icon]].
 2. Selecciona **Interfaz**.
 3. Selecciona **Configuración del menú de cinta**.
 

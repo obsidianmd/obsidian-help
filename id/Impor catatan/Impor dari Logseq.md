@@ -7,17 +7,17 @@ Obsidian memungkinkan Anda memigrasikan catatan dari graf Logseq berbasis file (
 
 ## Sebelum Anda memulai
 
-- Cadangkan graf Logseq dan brankas Obsidian Anda.
+- Cadangkan graf Logseq dan vault Obsidian Anda.
 - Temukan folder root dari graf Logseq Anda. Biasanya folder ini berisi folder bernama `pages`, `journals`, `assets`, dan `logseq`.
 - Pastikan Anda menggunakan graf Logseq berbasis file. Graf database Logseq belum didukung.
 
 ## Impor graf Logseq Anda
 
-Anda memerlukan plugin Obsidian [[Impor|Importer]] resmi, yang dapat Anda [pasang di sini](obsidian://show-plugin?id=obsidian-importer).
+Anda memerlukan plugin Obsidian [[Impor]] resmi, yang dapat Anda [pasang di sini](obsidian://show-plugin?id=obsidian-importer).
 
 1. Buka **[[Pengaturan]] → Plugin komunitas** dan [pasang Importer](obsidian://show-plugin?id=obsidian-importer).
 2. Aktifkan plugin Importer.
-3. Buka **Importer** menggunakan [[Palet perintah]] atau ikon bilah alat.
+3. Buka Importer di Pengaturan atau menggunakan [[Palet perintah]].
 4. Di bagian **Format file**, pilih **Logseq**.
 5. Di bagian **Pilih folder**, pilih folder root dari graf Anda. Pilih folder yang berisi `pages` dan `journals`, bukan salah satu dari folder tersebut secara individual.
 6. Tinjau folder yang terdeteksi dan kecualikan folder yang tidak ingin Anda impor.
@@ -27,7 +27,7 @@ Anda memerlukan plugin Obsidian [[Impor|Importer]] resmi, yang dapat Anda [pasan
 
 ## Batasan
 
-- Whiteboard tidak diimpor.
+- Papan tulis tidak diimpor.
 - Kueri dipertahankan sebagai blok kode jika Anda memilih untuk menyimpannya.
 - Makro template dinamis Logseq tetap sebagai teks literal.
 - Penjadwalan flashcard Logseq, anotasi PDF, dan data khusus aplikasi lainnya tidak dimigrasikan.
@@ -39,7 +39,7 @@ Importer mengonversi konvensi umum Logseq, termasuk:
 - Properti halaman menjadi [[Properti]] Obsidian.
 - Alias halaman, tag, namespace, dan tautan.
 - Status alur kerja menjadi penanda daftar kotak centang, dengan prioritas dan tanggal dipertahankan sebagai teks yang dapat dibaca.
-- ID blok, referensi blok, dan embed blok menjadi tautan dan sematan Obsidian.
+- ID blok, referensi blok, dan sematan blok menjadi tautan dan sematan Obsidian.
 - Nama file jurnal dan tautan tanggal.
 - Sorotan, daftar bernomor, blok Org, sematan media, dan file tertaut dari folder `assets` graf.
 

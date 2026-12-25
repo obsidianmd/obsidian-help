@@ -35,7 +35,7 @@ Crie etiquetas aninhadas usando barras (`/`) no nome da etiqueta, por exemplo `#
 - No [[Painel de tags]], as etiquetas aninhadas são mostradas como pertencentes à sua etiqueta principal.  
 - No [[Introdução ao Bases|Bases]], as etiquetas aninhadas são reconhecidas pela função [[Funções#hasTag|`hasTag`]], pelo que `file.hasTag("a")` corresponderá tanto a `#a` como a `#a/b`.  
 
-Para renomear uma etiqueta ou movê-la para dentro de outra, consulte [[Painel de tags#Rename a tag|Renomear uma etiqueta]] e [[Painel de tags#Nest a tag|Aninhar uma etiqueta]].
+Para renomear uma etiqueta ou movê-la para dentro de outra, consulte [[Painel de tags#Renomear uma etiqueta|Renomear uma etiqueta]] e [[Painel de tags#Aninhar uma etiqueta|Aninhar uma etiqueta]].
 
 ## Formato de etiquetas
 

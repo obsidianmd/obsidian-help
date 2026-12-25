@@ -17,9 +17,9 @@ Vous avez besoin du module officiel Obsidian [[Importer]], que vous pouvez [inst
 
 1. Ouvrez **[[Paramètres]] → Modules complémentaires** et [installez Importer](obsidian://show-plugin?id=obsidian-importer).
 2. Activez le module Importer.
-3. Ouvrez **Importer** en utilisant la [[Palette de commandes]] ou l'icône du ruban.
+3. Ouvrez Importer dans les paramètres ou en utilisant la [[Palette de commandes]].
 4. Sous **Format de fichier**, sélectionnez **Logseq**.
-5. Sous **Choisir un dossier**, sélectionnez le dossier racine de votre graphe. Sélectionnez le dossier qui contient `pages` et `journals`, et non l'un de ces dossiers individuellement.
+5. Sous **Choisir des dossiers**, sélectionnez le dossier racine de votre graphe. Sélectionnez le dossier qui contient `pages` et `journals`, et non l'un de ces dossiers individuellement.
 6. Passez en revue les dossiers détectés et excluez ceux que vous ne souhaitez pas importer.
 7. Choisissez un dossier de sortie et l'emplacement où les pièces jointes importées doivent être stockées.
 8. Passez en revue les options d'importation et prévisualisez des exemples de notes converties.
@@ -73,4 +73,4 @@ Si Importer ne trouve aucune note, assurez-vous d'avoir sélectionné le dossier
 
 Si une pièce jointe est signalée comme manquante, confirmez que le fichier référencé existe toujours dans le dossier `assets` du graphe.
 
-Pour d'autres problèmes, consultez le [suivi des problèmes d'Importer](https://github.com/obsidianmd/obsidian-importer/issues) ou soumettez un rapport de bogue avec un petit graphe d'exemple.
+Pour d'autres problèmes, effectuez une recherche dans le [suivi des problèmes d'Importer](https://github.com/obsidianmd/obsidian-importer/issues) ou soumettez un rapport de bogue avec un petit graphe d'exemple.

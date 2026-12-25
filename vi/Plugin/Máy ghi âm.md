@@ -11,8 +11,8 @@ Máy ghi âm là một [[Plugin cốt lõi|plugin cốt lõi]] cho phép bạn g
 ## Ghi âm trong một ghi chú
 
 1. Tạo ghi chú mới hoặc mở một ghi chú hiện có.
-2. Trên thanh công cụ, nhấp vào **Bắt đầu/Dừng ghi âm** ![[lucide-mic.svg#icon]] để bắt đầu ghi âm. Quá trình ghi âm bắt đầu ngay khi biểu tượng thay đổi màu.
-3. Nhấp vào biểu tượng một lần nữa để dừng ghi âm và thêm nó vào ghi chú của bạn.
+2. Mở [[Khay lệnh|Bảng lệnh]] và chạy lệnh **Máy ghi âm: Bắt đầu ghi âm**.
+3. Để dừng ghi âm và thêm bản ghi vào ghi chú của bạn, chạy lệnh **Máy ghi âm: Dừng ghi âm**.
 
 Obsidian lưu tệp âm thanh đã ghi vào kho của bạn và [[Nhúng tệp|nhúng]] nó vào cuối ghi chú đang hoạt động.
 

@@ -7,7 +7,7 @@ localized: '2026-03-18'
 ---
 Obsidian possède deux barres latérales : une barre latérale gauche et une barre latérale droite. Les barres latérales contiennent des onglets créés par des modules, tels que [[Rétroliens]], [[Liens sortants]] et l'[[Explorateur de fichiers]]. Sur ordinateur, vous pouvez également glisser des notes dans la barre latérale pour les garder visibles à côté de votre éditeur principal.
 
-Sur ordinateur et sur les grandes tablettes, la barre latérale gauche inclut le [[Ruban]]. Sur mobile et sur les tablettes plus petites, les barres latérales sont [[#Ouvrir les barres latérales masquées|réduites par défaut]].
+Sur ordinateur et sur les grandes tablettes, la barre latérale gauche peut également afficher le [[Ruban]]. Sur mobile et sur les tablettes plus petites, les barres latérales sont [[#Ouvrir les barres latérales masquées|réduites par défaut]].
 
 ## Ouvrir les barres latérales masquées
 

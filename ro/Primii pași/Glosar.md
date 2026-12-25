@@ -23,7 +23,7 @@ O **comandă** este o acțiune care poate fi efectuată fie selectând-o din [[P
 
 ## Frontmatter
 
-Frontmatter este o modalitate de a defini [[#proprietate|proprietăți]] prin adăugarea de [YAML](https://yaml.org/) sau [JSON](https://www.json.org/) în partea de sus a notei. Consultați și [[Proprietăți#Formatul proprietății|Formatul proprietății]].
+Frontmatter este o modalitate de a defini [[#proprietate|proprietăți]] prin adăugarea de [YAML](https://yaml.org/) sau [JSON](https://www.json.org/) în partea de sus a notei. Consultați și [[Proprietăți#Formatul proprietăților|Formatul proprietății]].
 
 ## Grafic
 
@@ -35,7 +35,7 @@ O **combinație de taste** este o comandă rapidă de tastatură pentru o [[#com
 
 ## Legătură
 
-O **legătură** face referire la o altă notă sau la un alt fișier. O [[Legături interne|legătură internă]] indică spre un fișier aflat în seiful curent. O [[Sintaxă de bază pentru formatare#External links|legătură externă]] indică spre o locație din afara seifului, de obicei o pagină web.
+O **legătură** face referire la o altă notă sau la un alt fișier. O [[Legături interne|legătură internă]] indică spre un fișier aflat în seiful curent. O [[Sintaxă de bază pentru formatare#Legături externe|legătură externă]] indică spre o locație din afara seifului, de obicei o pagină web.
 
 ## Zona principală
 
@@ -54,7 +54,7 @@ O **notă** este un fișier Markdown aflat într-un [[#seif]].
 Un **modul** extinde Obsidian cu funcții suplimentare.
 
 - [[Module de bază|Modulele integrate]] sunt scrise de echipa Obsidian și incluse implicit.
-- [[Module comunitare|Modulele comunitare]] sunt scrise de dezvoltatori terți și trebuie [[Module comunitare#Instalarea unui modul comunitar|instalate]] înainte de a le putea folosi.
+- [[Module comunitare|Modulele comunitare]] sunt scrise de dezvoltatori terți și trebuie [[Module comunitare#Instalați un modul al comunității|instalate]] înainte de a le putea folosi.
 
 Puteți [să vă creați propriul modul](https://docs.obsidian.md/Plugins/Getting+started/Build+a+plugin).
 

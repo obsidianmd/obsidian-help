@@ -6,11 +6,11 @@ description: Obsidian Publish ofereix un client headless per publicar magatzems 
 ---
 [[Introducció a Obsidian Publish|Obsidian Publish]] ofereix un client sense capçalera per publicar cambres fortes sense utilitzar l'aplicació d'escriptori. Útil per a pipelines de CI i fluxos de treball automatitzats. Publica els teus últims canvis segons una programació o com a part d'un pipeline de compilació.
 
-Instal·la [[Publish sense capçalera|Obsidian Headless]] **(beta oberta)** per interactuar amb [[Introducció a Obsidian Publish|Obsidian Publish]] des de la línia d'ordres sense l'aplicació d'escriptori d'Obsidian.
+Instal·la [[Obsidian Headless]] **(beta oberta)** per interactuar amb [[Introducció a Obsidian Publish|Obsidian Publish]] des de la línia d'ordres sense l'aplicació d'escriptori d'Obsidian.
 
 ## Inici ràpid
 
-Instal·la [[Publish sense capçalera|Obsidian Headless]] **(beta oberta)**:
+Instal·la [[Obsidian Headless]] **(beta oberta)**:
 
 ```shell
 npm install -g obsidian-headless

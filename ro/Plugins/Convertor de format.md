@@ -6,7 +6,7 @@ description: Format converter este un modul integrat care îți permite să conv
 aliases:
   - Format converter
 ---
-Format converter migrează [[Proprietăți#Deprecated properties|formatele de proprietăți depreciate]] la formatul curent utilizat de Obsidian.
+Format converter migrează [[Proprietăți#Proprietăți depreciate|formatele de proprietăți depreciate]] la formatul curent utilizat de Obsidian.
 
 > [!warning] Fă o copie de rezervă a seifului
 > Conversia se aplică întregului seif. Fă o [[Fă copii de rezervă ale fișierelor Obsidian|copie de siguranță]] înainte de a începe.

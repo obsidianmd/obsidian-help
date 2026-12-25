@@ -16,6 +16,7 @@ Afgezien van [[Functies#Globaal|Globale]] functies zijn de meeste functies afhan
 - [[Functies#Type Getal|Getal]]
 - [[Functies#Type Lijst|Lijst]]
 - [[Functies#Type Koppeling|Koppeling]]
+- [[Functies#Type URL|URL]]
 - [[Functies#Type Bestand|Bestand]]
 - [[Functies#Type Object|Object]]
 - [[Functies#Type Reguliere expressie|Reguliere expressie]]
@@ -41,7 +42,7 @@ Globale functies worden zonder type gebruikt.
 
 `duration(value: string): duration`
 
-- Ontleedt een tekenreeks als een duur. Zie de [[Bases-syntaxis#Datumberekeningen|sectie datumberekeningen]] voor de indeling van de `value`-tekenreeks.
+- Ontleedt een tekenreeks als een duur. Zie de [[Bases-syntaxis#Datumrekenkunde|sectie datumberekeningen]] voor de indeling van de `value`-tekenreeks.
 - Expliciet ontleden is niet nodig bij datumberekeningen (bijvoorbeeld `now() + '1d'`), maar wel bij berekeningen met duren (bijvoorbeeld `now() + (duration('1d') * 2)`).
 - Bij berekeningen van duren met scalaire waarden moet de duur links staan. Bijvoorbeeld `duration('5h') * 2`, in plaats van `2 * duration('5h')`.
 
@@ -84,9 +85,10 @@ Globale functies worden zonder type gebruikt.
 
 ### `link()`
 
-`link(path: string | file, display?: value): Link`
+`link(path: string | file, display?: value): Link | URL`
 
 - Ontleedt een tekenreeks `path` en retourneert een Link-object dat wordt weergegeven als een koppeling naar het opgegeven pad.
+- Als `path` een URL is, retourneert de functie een URL-object.
 - Geef optioneel de parameter `display` op om de weergavetekst van de koppeling in te stellen.
 
 ### `list()`
@@ -166,7 +168,7 @@ Functies die je met elke waarde kunt gebruiken. Dit omvat tekenreeksen (bijv. `"
 
 ## Type Datum
 
-Functies die je kunt gebruiken met een datum en tijd zoals `date("2025-05-27")`. Datumvergelijkingen kunnen worden uitgevoerd met [[Bases-syntaxis#Datumberekeningen|datumberekeningen]].
+Functies die je kunt gebruiken met een datum en tijd zoals `date("2025-05-27")`. Datumvergelijkingen kunnen worden uitgevoerd met [[Bases-syntaxis#Datumrekenkunde|datumberekeningen]].
 
 ### Velden
 
@@ -521,6 +523,10 @@ Functies die je kunt gebruiken op een koppeling. Koppelingen kunnen worden gemaa
 `link.linksTo(file): boolean`
 
 - Retourneert `true` als het bestand dat door `link` wordt vertegenwoordigd een koppeling naar `file` heeft.
+
+## Type URL
+
+Functies die je kunt gebruiken met een URL zoals `link("https://obsidian.md")`. Voor URL's kun je alle functies van het [[Functies#Type Tekenreeks|type Tekenreeks]] gebruiken, maar geen functies van het [[Functies#Type Koppeling|type Koppeling]].
 
 ## Type Bestand
 

@@ -24,13 +24,13 @@ Du kan tilføje yderligere synkroniseringsmuligheder for PDF'er, lydfiler, video
 
 ### Hvor meget lagerplads har jeg?
 
-Lagergrænsen afhænger af dit Obsidian [[Abonnementer og lagergrænser#Plans|Sync-abonnement]]. Den maksimale lagerplads er 100 GB. Denne lagergrænse inkluderer [[Versionshistorik|versionshistorik]].
+Lagergrænsen afhænger af dit Obsidian [[Abonnementer og lagergrænser#Abonnementer|Sync-abonnement]]. Den maksimale lagerplads er 100 GB. Denne lagergrænse inkluderer [[Versionshistorik|versionshistorik]].
 
 Du kan se **Boksstørrelse** i Obsidian-applikationen ved at gå til **[[Indstillinger]] → Sync**.
 
 ### Hvor mange fjernbokse kan jeg have?
 
-Antallet af fjernbokse, du kan have, bestemmes ud fra dit [[Abonnementer og lagergrænser#Plans|Sync-abonnement]]. Standard-abonnementet inkluderer 1 boks, Plus-abonnementet inkluderer 10 bokse. Bokse delt med dig tæller ikke med i din boksgrænse.
+Antallet af fjernbokse, du kan have, bestemmes ud fra dit [[Abonnementer og lagergrænser#Abonnementer|Sync-abonnement]]. Standard-abonnementet inkluderer 1 boks, Plus-abonnementet inkluderer 10 bokse. Bokse delt med dig tæller ikke med i din boksgrænse.
 
 ### Hvor stor kan hver fjernboks være?
 

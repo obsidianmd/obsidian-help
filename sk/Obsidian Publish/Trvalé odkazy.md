@@ -15,7 +15,7 @@ Na toto:
 https://publish.obsidian.md/username/about
 ```
 
-Ak chcete vytvoriť trvalý odkaz pre poznámku, pridajte vlastnosť `permalink` do vašich [[Vlastnosti|Vlastností]].
+Ak chcete vytvoriť trvalý odkaz pre poznámku, pridajte vlastnosť `permalink` do vašich [[Úprava a formátovanie/Vlastnosti|Vlastností]].
 
 ```yaml
 ---

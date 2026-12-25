@@ -16,7 +16,7 @@ Puteți adăuga atașamente în seiful dvs. în mai multe moduri. Doar [[Formate
 > Dacă trageți un fișier din sistemul dvs. de fișiere într-un editor deschis, Obsidian copiază fișierul în locația implicită pentru atașamente și îl [[Încorporează fișiere|încorporează]] în notă.
 
  > [!todo]- Descărcați atașamente în directorul seifului
- > Puteți descărca un atașament direct în seiful dvs., de exemplu dacă [[Importă notițe#More formats|importați din browser]], sau din alte aplicații care salvează fișiere direct în sistemul dvs. de fișiere.
+ > Puteți descărca un atașament direct în seiful dvs., de exemplu dacă [[Importă notițe#Mai multe formate|importați din browser]], sau din alte aplicații care salvează fișiere direct în sistemul dvs. de fișiere.
 
 ## Adăugați un atașament pe mobil
 
@@ -32,7 +32,7 @@ Obsidian salvează fișierul în locația implicită pentru atașamente și îl 
 
 ### Desen
 
-Desenele sunt salvate ca imagini. Obsidian adaugă `#invert` la încorporare, astfel încât cerneala neagră rămâne lizibilă în modul întunecat. Consultați [[Încorporează fișiere#Invert an image in dark mode|Inversarea unei imagini în modul întunecat]].
+Desenele sunt salvate ca imagini. Obsidian adaugă `#invert` la încorporare, astfel încât cerneala neagră rămâne lizibilă în modul întunecat. Consultați [[Încorporează fișiere#Inversează o imagine în modul întunecat|Inversarea unei imagini în modul întunecat]].
 
 ### Scanați un document
 

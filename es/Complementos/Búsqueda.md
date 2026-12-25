@@ -6,22 +6,24 @@ description: Búsqueda es un complemento principal que te ayuda a encontrar dato
 aliases:
   - Plugins/Buscar
 ---
-Búsqueda es un [[Complementos principales|complemento principal]] que te ayuda a encontrar datos en tu bóveda de Obsidian mediante el uso de términos de búsqueda y operadores para acotar resultados.
+Buscar es un [[Complementos principales|complemento principal]] que te ayuda a encontrar datos en tu bóveda de Obsidian mediante el uso de términos de búsqueda y operadores para acotar resultados.
 
-De forma predeterminada, puedes encontrar Búsqueda en la barra lateral izquierda ![[lucide-search.svg#icon]]. También puedes abrir Búsqueda presionando `Ctrl+Shift+F` (Windows/Linux) o `Command+Shift+F` (macOS).
+De forma predeterminada, puedes encontrar Buscar en la barra lateral izquierda ![[lucide-search.svg#icon]]. También puedes abrir Buscar presionando `Ctrl+Shift+F` (Windows/Linux) o `Command+Shift+F` (macOS).
 
-- **Buscar texto seleccionado**: Si seleccionas texto en el editor y abres Búsqueda con el atajo de teclado, Búsqueda te muestra los resultados para el texto seleccionado.
-- **Buscar términos recientes**: Abre Búsqueda con un término vacío para ver la lista de términos de búsqueda recientes. Haz clic en cualquiera de ellos para usar el término de búsqueda de nuevo.
+Para buscar solo dentro de la nota activa, usa [[Buscar y reemplazar]].
+
+- **Buscar texto seleccionado**: Si seleccionas texto en el editor y abres Buscar con el atajo de teclado, Buscar te muestra los resultados para el texto seleccionado.
+- **Buscar términos recientes**: Abre Buscar con un término vacío para ver la lista de términos de búsqueda recientes. Haz clic en cualquiera de ellos para usar el término de búsqueda de nuevo.
 
 > [!info] Archivos excluidos
-> Los archivos que coincidan con tus patrones de [[Configuración#Archivos excluidos|Archivos excluidos]] no aparecerán en los resultados de Búsqueda.
+> Los archivos que coincidan con tus patrones de [[Configuración#Archivos excluidos|Archivos excluidos]] no aparecerán en los resultados de Buscar.
 
 ## Términos de búsqueda
 
-Un término de búsqueda es la palabra o frase que introduces en el campo de búsqueda. Aprender a escribir términos de búsqueda de manera efectiva puede ayudarte a encontrar rápidamente lo que buscas, incluso en bóvedas grandes. Obsidian solo busca en el contenido de notas y canvas.
+Un término de búsqueda es la palabra o frase que introduces en el campo de búsqueda. Aprender a escribir términos de búsqueda de manera efectiva puede ayudarte a encontrar rápidamente lo que buscas, incluso en bóvedas grandes. Obsidian solo busca en el contenido de notas y Canvas.
 
 > [!tip]- Buscar rutas y nombres de archivo
-> De forma predeterminada, solo puedes buscar las rutas y nombres de archivo de notas y canvas. Para buscar una ruta o nombre de archivo de cualquier archivo en la bóveda, usa el operador `path` o `file`.
+> De forma predeterminada, solo puedes buscar las rutas y nombres de archivo de notas y Canvas. Para buscar una ruta o nombre de archivo de cualquier archivo en la bóveda, usa el operador `path` o `file`.
 
 Cada palabra del término de búsqueda se compara de forma independiente dentro de cada archivo. Para buscar una frase exacta, rodéala con comillas, por ejemplo `"star wars"`. Para buscar texto entre comillas dentro de una frase exacta, puedes _escapar_ las comillas añadiendo una barra invertida (`\`) delante de la comilla, por ejemplo `"they said \"hello\" to each other"`.
 
@@ -48,7 +50,7 @@ Puedes excluir múltiples expresiones:
 
 Puedes excluir una combinación de expresiones usando paréntesis:
 
-- `meeting -(work meetup)` devuelve archivos que contienen `meeting` pero no _ambos_ `work` y `meetup`.
+- `meeting -(work meetup)` devuelve archivos que contienen `meeting` pero que no contienen `work` y `meetup` _a la vez_.
 
 Para filtrar resultados usando los operadores menor que (`<`) y mayor que (`>`), rodéalos con corchetes (`[]`) o comillas (`""`):
 
@@ -73,7 +75,7 @@ Algunos operadores incluso te permiten añadir un término de búsqueda anidado 
 | `ignore-case:`        | Coincidencia insensible a mayúsculas y minúsculas.<p/>Ejemplo: `ignore-case:ikea`.                                                                                                                                                                                                                                 |
 | `tag:`                | Busca etiquetas en el archivo.<p/>Ejemplo: `tag:#work`.<p/>Ten en cuenta que buscar `tag:#work` no devolverá resultados para `#myjob/work`.<br /><br />**Nota**: Dado que `tag:` ignora coincidencias en bloques de código y en contenido que no es Markdown, a menudo es más rápido y preciso que una búsqueda normal de texto completo para `#work`. |
 | `line:`               | Busca archivos que contengan al menos una línea que coincida con `x`.<p/>Ejemplo: `line:(mix flour)`.<p/><br>**Nota:** Usar `-line` niega la búsqueda, lo que significa que encontrará archivos donde ninguna línea coincida con `x`.                                                                              |
-| `block:`              | Busca coincidencias en el mismo bloque.<p/>Ejemplo: `block:(dog cat)`.<p/>**Nota**: Dado que `block:` requiere que Búsqueda analice el contenido Markdown en cada archivo, puede hacer que tu término de búsqueda tarde más en completarse.                                                                        |
+| `block:`              | Busca coincidencias en el mismo bloque.<p/>Ejemplo: `block:(dog cat)`.<p/>**Nota**: Dado que `block:` requiere que Buscar analice el contenido Markdown en cada archivo, puede hacer que tu término de búsqueda tarde más en completarse.                                                                        |
 | `section:`            | Busca coincidencias en la misma sección (texto entre dos encabezados).<p/>Ejemplo: `section:(dog cat)`.                                                                                                                                                                                                           |
 | `task:`               | Busca coincidencias en una [[Sintaxis de formato básico#Listas de tareas\|tarea]] bloque por bloque.<p/>Ejemplo: `task:call`.                                                                                                                                                                                     |
 | `task-todo:`          | Busca coincidencias en una [[Sintaxis de formato básico#Listas de tareas\|tarea]] *no completada* bloque por bloque.<p/>Ejemplo: `task-todo:call`.                                                                                                                                                                 |
@@ -106,7 +108,7 @@ Tanto la propiedad como el valor admiten subconsultas, como paréntesis para agr
 
 De forma predeterminada, los términos de búsqueda no distinguen entre mayúsculas y minúsculas. Si deseas buscar con la capitalización exacta de tu término de búsqueda, selecciona **Coincidir mayúsculas y minúsculas** ![[obsidian-icon-upper-lowercase.svg#icon]] dentro del campo de búsqueda. También encontrarás esta opción en **Más opciones** ![[lucide-more-horizontal.svg#icon]].
 
-Esta configuración puede alternarse. Si el icono de **Coincidir mayúsculas y minúsculas** está resaltado, significa que actualmente estás realizando una búsqueda sensible a mayúsculas y minúsculas.
+Esta configuración puede alternarse. Si el ícono de **Coincidir mayúsculas y minúsculas** está resaltado, significa que actualmente estás realizando una búsqueda sensible a mayúsculas y minúsculas.
 
 ## Cambiar el orden de los resultados
 
@@ -117,17 +119,17 @@ Esta configuración puede alternarse. Si el icono de **Coincidir mayúsculas y m
 Las siguientes opciones están disponibles:
 
 - Relevancia
-- Ordenar por nombre de archivo (A-Z)
-- Ordenar por nombre de archivo (Z-A)
-- Ordenar por fecha de edición (más reciente)
-- Ordenar por fecha de edición (más antiguo)
+- Nombre de archivo (A-Z)
+- Nombre de archivo (Z-A)
+- Modificado (nuevo-antiguo)
+- Modificado (antiguo-nuevo)
 - Creado (nuevo-antiguo)
 - Creado (antiguo-nuevo)
 
 ## Copiar resultados de búsqueda
 
 1. Introduce un [[#Términos de búsqueda|término de búsqueda]].
-2. Debajo del campo de búsqueda, selecciona el icono de tres puntos junto al número de resultados.
+2. Debajo del campo de búsqueda, selecciona el ícono de tres puntos junto al número de resultados.
 3. Selecciona **Copiar resultados de búsqueda**.
 
 ## Usar expresiones regulares
@@ -140,14 +142,14 @@ Incluso puedes combinar expresiones regulares con operadores de búsqueda:
 
 - `path:/\d{4}-\d{2}-\d{2}/` devuelve archivos con una fecha en la ruta del archivo.
 
-Para más información sobre cómo escribir expresiones regulares, consulta la [guía práctica de Regex](https://www.freecodecamp.org/news/practical-regex-guide-with-real-life-examples/) de FreeCodeCamp o [Expresiones regulares](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) de Mozilla.
+Para más información sobre cómo escribir expresiones regulares, consulta la [guía práctica de expresiones regulares](https://www.freecodecamp.org/news/practical-regex-guide-with-real-life-examples/) de FreeCodeCamp o [Expresiones regulares](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) de Mozilla.
 
 > [!info]+ Expresiones regulares con sintaxis de JavaScript
 > Las expresiones regulares vienen en diferentes variantes que pueden verse diferentes entre sí. Obsidian usa expresiones regulares con sintaxis de JavaScript.
 
 ## Configurar ajustes de búsqueda
 
-Para configurar Búsqueda, selecciona **Más opciones** ![[lucide-more-horizontal.svg#icon]] junto al campo de búsqueda. En móvil, el menú está junto al selector de vistas de la barra lateral.
+Para configurar Buscar, selecciona **Más opciones** ![[lucide-more-horizontal.svg#icon]] junto al campo de búsqueda. En móvil, el menú está junto al selector de vistas de la barra lateral.
 
 | Ajuste                                 | Descripción                                                             |
 |----------------------------------------|-------------------------------------------------------------------------|

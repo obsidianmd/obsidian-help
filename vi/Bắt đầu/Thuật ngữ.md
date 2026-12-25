@@ -70,7 +70,7 @@ Xem thêm [[Cửa sổ bật ra]].
 
 **Thanh công cụ** hoạt động như một vùng chứa cho các biểu tượng hành động thường dùng.
 
-Trong phiên bản máy tính, đó là cột dọc các nút biểu tượng ở cạnh ứng dụng. Có thể bật hoặc tắt trong Cài đặt → Giao diện, hoặc sử dụng [[Bảng lệnh]].
+Trong phiên bản máy tính, đó là cột dọc các nút biểu tượng ở cạnh ứng dụng. Có thể bật hoặc tắt trong Cài đặt → Giao diện, hoặc sử dụng [[Khay lệnh|Bảng lệnh]].
 
 Trong phiên bản di động, nó được biểu thị bằng nút menu ![[lucide-menu.svg#icon]] trên [[#thanh trạng thái|thanh trạng thái]].
 
@@ -91,7 +91,7 @@ Obsidian trên máy tính có hai thanh bên, một ở mỗi bên của [[#khu 
 
 ## Thẻ
 
-Một **thẻ** chứa một [[#chế độ xem]]. Các thẻ có thể được sắp xếp lại trong [[#khu vực chính]] và các [[#thanh bên|thanh bên]]. Xem thêm [[Thẻ]].
+Một **thẻ** chứa một [[#chế độ xem]]. Các thẻ có thể được sắp xếp lại trong [[#khu vực chính]] và các [[#thanh bên|thanh bên]]. Xem thêm [[Giao diện người dùng/Thẻ|Thẻ]].
 
 ## Nhóm thẻ
 

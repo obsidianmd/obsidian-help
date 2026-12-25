@@ -2,7 +2,7 @@
 permalink: community-directory
 description: Wat de openbare vermeldingspagina van een plugin of thema in de Obsidian Community-catalogus toont.
 ---
-Elke plug-in en elk thema heeft een publieke vermeldingspagina in het [Obsidian Communityoverzicht](https://community.obsidian.md). Selecteer een plug-in via [[Communityplug-ins#Community-plug-ins zoeken|Bladeren]], of een thema via [[Thema's#Thema's zoeken|Bladeren]], in Obsidian, of blader rechtstreeks op [community.obsidian.md](https://community.obsidian.md) om de vermeldingspagina te openen.
+Elke plug-in en elk thema heeft een publieke vermeldingspagina in het [Obsidian Communityoverzicht](https://community.obsidian.md). Selecteer een plug-in via [[Communityplug-ins#Door communityplug-ins bladeren|Bladeren]], of een thema via [[Thema's#Thema's bladeren|Bladeren]], in Obsidian, of blader rechtstreeks op [community.obsidian.md](https://community.obsidian.md) om de vermeldingspagina te openen.
 
 Deze pagina helpt je begrijpen wat elk onderdeel doet, vanuit het perspectief van een Obsidian-gebruiker.
 

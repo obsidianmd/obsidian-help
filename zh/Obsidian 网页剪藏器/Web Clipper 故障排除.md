@@ -18,8 +18,8 @@ Web Clipper 使用 [Defuddle](https://github.com/kepano/defuddle) 来仅抓取�
 要在 Web Clipper 中绕过 Defuddle，请使用以下方法：
 
 - 选中文本，或使用 `Cmd/Ctrl+A` 选中所有文本。
-- [[荧光笔|高亮内容]]以精确选择你想要抓取的内容。
-- 为该网站使用[[Obsidian Web Clipper/模板|自定义模板]]。
+- [[高亮|高亮内容]]以精确选择你想要抓取的内容。
+- 为该网站使用[[Obsidian 网页剪藏器/模板|自定义模板]]。
 
 ### Obsidian 中没有出现任何内容
 
@@ -89,10 +89,10 @@ flatpak override --user --nosocket=wayland --socket=x11 md.obsidian.Obsidian
 
 要允许 Web Clipper 在所有网站上运行：
 
-1. 前往 iOS **[[设置文件夹|设置]]** → **App** → **Safari** → **扩展**。
+1. 前往 iOS **[[设置]]** → **App** → **Safari** → **扩展**。
 2. 在**权限**下允许它在所有网站上运行。
 
 要允许 Obsidian 始终接收 Web Clipper 内容：
 
-1. 前往 iOS **[[设置文件夹|设置]]** → **App** → **Obsidian**。
+1. 前往 iOS **[[设置]]** → **App** → **Obsidian**。
 2. 将**从其他 App 粘贴**设置为**允许**。

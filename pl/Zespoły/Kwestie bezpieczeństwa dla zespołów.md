@@ -68,7 +68,7 @@ Obsidian obsługuje [[Uwierzytelnianie dwuskładnikowe|uwierzytelnianie dwuskła
 **Czy akceptujecie oceny bezpieczeństwa od naszej firmy?**
 Wymagamy minimalnej kwoty zamówienia zakupu przed rozważeniem przeprowadzenia oceny bezpieczeństwa. Takie oceny są często czasochłonne i mogą nie mieć zastosowania do aplikacji offline, takich jak Obsidian, ponieważ są zazwyczaj skierowane do usług opartych na chmurze.
 
-Możesz jednak zrezygnować z tej minimalnej kwoty zamówienia, zgadzając się na opłatę zaliczkową. Skontaktuj się z [[Pomoc i wsparcie#Kontakt z pomocą techniczną Obsidian|pomocą techniczną Obsidian]], aby zapytać o tę opcję.
+Możesz jednak zrezygnować z tej minimalnej kwoty zamówienia, zgadzając się na opłatę zaliczkową. Skontaktuj się z [[Pomoc i wsparcie#Kontakt ze wsparciem Obsidian|pomocą techniczną Obsidian]], aby zapytać o tę opcję.
 
 **Czy posiadacie uznane certyfikaty związane z bezpieczeństwem informacji lub standardami jakości, takie jak ISO27001, NIST, COBIT lub inne certyfikaty ISO lub CSA?**
 Nie w tej chwili. Być może zbadamy to w przyszłości, ale na razie koncentrujemy się na naszych [audytach bezpieczeństwa](https://obsidian.md/security).

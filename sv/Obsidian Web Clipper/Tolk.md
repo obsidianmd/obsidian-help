@@ -37,7 +37,7 @@ Tolk fungerar med nästan alla leverantörer av språkmodeller, inklusive altern
 
 ## Hur det fungerar
 
-När Tolk är aktiverad *och* din mall innehåller [[Variabler#Promptvariabler|promptvariabler]], visas ett nytt Tolk-avsnitt i tilläggsfönstret, ovanför knappen **Lägg till i Obsidian**. Detta avsnitt låter dig välja en modell och köra Tolk för den aktuella sidan.
+När Tolk är aktiverad *och* din mall innehåller [[Variabler#Prompt-variabler|promptvariabler]], visas ett nytt Tolk-avsnitt i tilläggsfönstret, ovanför knappen **Lägg till i Obsidian**. Detta avsnitt låter dig välja en modell och köra Tolk för den aktuella sidan.
 
 När du klickar på **tolka** skickar Tolk sidkontexten till din valda modell, tillsammans med *alla* promptar i din mall i en enda förfrågan. Beroende på vilken modellleverantör du väljer kan detta vara ett externt anrop eller lokalt på din enhet. Modellen utvärderar dina promptar mot sidkontexten och returnerar sina svar. Tolk ersätter sedan promptvariablerna med svarsdata.
 
@@ -51,7 +51,7 @@ Som standard använder Tolk hela sidans HTML som kontext, men detta kan göra pr
 
 Du kan åsidosätta standardkontexten i Tolks **Avancerade inställningar** och definiera kontext per [[Obsidian Web Clipper/Mallar|mall]].
 
-För att definiera en mer riktad kontext, använd [[Variabler#Selektorvariabler|selektorvariabler]] (eller andra variabeltyper) för att tolka en del av sidan. Till exempel kan du använda följande selektorvariabel i din malls Tolkkontext:
+För att definiera en mer riktad kontext, använd [[Variabler#Selektor-variabler|selektorvariabler]] (eller andra variabeltyper) för att tolka en del av sidan. Till exempel kan du använda följande selektorvariabel i din malls Tolkkontext:
 
 ```
 {{selectorHtml:#main}}

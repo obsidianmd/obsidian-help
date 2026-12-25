@@ -3,7 +3,7 @@ permalink: import/evernote
 cssclasses:
   - soft-embed
 ---
-Obsidian ermöglicht es dir, deine Notizen ganz einfach aus Evernote zu migrieren, indem du das [[Importprogramm|Importprogramm-Plugin]] verwendest. Dieses konvertiert deine Evernote-Daten in langlebige Markdown-Dateien, die du mit Obsidian und vielen anderen Apps verwenden kannst.
+Obsidian ermöglicht es dir, deine Notizen ganz einfach aus Evernote zu migrieren, indem du die [[Importprogramm|Importprogramm-Erweiterung]] verwendest. Diese konvertiert deine Evernote-Daten in langlebige Markdown-Dateien, die du mit Obsidian und vielen anderen Apps verwenden kannst.
 
 ## Daten aus Evernote exportieren
 
@@ -18,22 +18,22 @@ Die Anweisungen von Evernote zum Exportieren deiner Daten findest du [auf der Ev
 
 ## Evernote-Daten in Obsidian importieren
 
-Du benötigst das offizielle Obsidian-[[Importprogramm]]-Plugin, das du [hier installieren](obsidian://show-plugin?id=obsidian-importer) kannst.
+Du benötigst die offizielle Obsidian-Erweiterung [[Importprogramm]], die du [hier installieren](obsidian://show-plugin?id=obsidian-importer) kannst.
 
 1. Öffne die **[[Einstellungen]]**.
 2. Gehe zu **Community-Erweiterungen** und [installiere das Importprogramm](obsidian://show-plugin?id=obsidian-importer).
-3. Aktiviere das Importprogramm-Plugin.
-4. Öffne das **Importprogramm**-Plugin über die Befehlspalette oder das Werkzeugleisten-Symbol.
+3. Aktiviere die Importprogramm-Erweiterung.
+4. Öffne das Importprogramm in den Einstellungen oder über die [[Befehlspalette]].
 5. Wähle unter **Dateiformat** die Option **Evernote (.enex)**.
 6. Wähle den Speicherort deiner Evernote-Sicherungsdatei.
-7. Klicke auf **Importieren** und warte, bis der Import abgeschlossen ist.
-8. Fertig!
+7. Wähle **Importieren**, um die erstellte Vorlage zu prüfen und Beispiele aus deinen Notizen in der Vorschau anzusehen.
+8. Wähle erneut **Importieren** und warte, bis der Import abgeschlossen ist.
 
-## Erweiterte Importoptionen
+## Importoptionen
 
 ### Tag-Hierarchie beibehalten
 
-Der Evernote-Export behält die Tag-Hierarchie nicht bei. Um deine Tag-Hierarchie zu erhalten, kannst du Tags mit „/" getrennt „abflachen". Angenommen, du hast die folgende Tag-Struktur:
+Der Evernote-Export behält die Tag-Hierarchie nicht bei. Um deine Tag-Hierarchie zu erhalten, kannst du Tags „abflachen“, indem du sie mit „/“ trennst. Angenommen, du hast zum Beispiel die folgende Tag-Struktur:
 
 ```
 ParentTag
@@ -43,7 +43,7 @@ ParentTag
 Um die Tags in Obsidian zusammenhängend zu halten, musst du Folgendes tun:
 
 1. Klicke mit der rechten Maustaste auf den ChildTag.
-2. Wähle „Umbenennen".
+2. Wähle „Umbenennen“.
 3. Benenne ihn in `ParentTag/ChildTag` um.
 
 ### Notizbuchstapel verarbeiten
@@ -54,6 +54,8 @@ Angenommen, du hast ein Notizbuch namens ```NotebookA``` in einem Stapel namens 
 
 Dies führt dazu, dass die konvertierten Notizen im Ordner Stack1/NotebookA erstellt werden.
 
-### Weitere Optionen
+## Vorlagen
 
-Für erweiterte Importoptionen aus Evernote kannst du auch den [Import über Yarle](https://github.com/akosbalasko/yarle) ausprobieren.
+Verwende [[Importer-Vorlagen|Importer-Vorlagen]], um genau festzulegen, wie deine Evernote-Daten importiert werden.
+
+![[Importer-Vorlagen#Variablen]]

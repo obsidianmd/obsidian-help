@@ -7,7 +7,7 @@ Selecione ![[lucide-list.svg#icon]]  **Lista** no menu de vista para apresentar 
 
 ## Definições
 
-As definições da vista de lista podem ser configuradas nas [[Vistas#Definições de vista|Definições de vista]].
+As definições da vista de lista podem ser configuradas nas [[Vistas#Definições da vista|Definições de vista]].
 
 - Marcadores: marcadores, números ou nenhum
 - Avançar propriedades

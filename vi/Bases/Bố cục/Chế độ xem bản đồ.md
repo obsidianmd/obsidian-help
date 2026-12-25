@@ -11,7 +11,7 @@ Chọn ![[lucide-map.svg#icon]]  **Map** từ menu chế độ xem để hiển 
 
 Chế độ xem bản đồ yêu cầu Obsidian 1.10. [Plugin Maps](obsidian://show-plugin?id=maps) là một [[Phần mở rộng từ cộng đồng|plugin cộng đồng]] chính thức mà bạn có thể tải xuống riêng.
 
-1. Làm theo hướng dẫn trong [[Phần mở rộng từ cộng đồng#Cài đặt một plugin cộng đồng]]
+1. Làm theo hướng dẫn trong [[Phần mở rộng từ cộng đồng#Cài đặt plugin cộng đồng]]
 2. Tải xuống và kích hoạt [Maps](obsidian://show-plugin?id=maps) từ danh sách
 
 ## Ví dụ

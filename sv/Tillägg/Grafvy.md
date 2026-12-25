@@ -4,9 +4,9 @@ publish: true
 mobile: true
 description: Grafvy är ett kärntillägg som låter dig visualisera relationerna mellan anteckningarna i ditt valv.
 ---
-Grafvy är ett [[Kärntillägg|kärntillägg]] som låter dig visualisera relationerna mellan anteckningarna i ditt valv.
+Grafvy är ett [[Kärntillägg|grundtillägg]] som låter dig visualisera relationerna mellan anteckningarna i ditt valv.
 
-För att öppna grafvyn, klicka på **Öppna grafvy** i [[Ribbon]].
+För att öppna grafvyn, öppna [[Kommandopalett|kommandopaletten]] och kör **Grafvy: Öppna grafvy**.
 
 - Cirklar representerar anteckningar, eller _noder_.
 - Linjer representerar [[Interna länkar]] mellan två noder.
@@ -57,7 +57,7 @@ För att skapa en ny grupp:
 
 För att lära dig hur du kan skriva mer avancerade söktermer, se [[Sök]].
 
-### Visa
+### Visning
 
 Det här avsnittet styr hur noder och länkar visualiseras i grafen.
 
@@ -86,4 +86,4 @@ Anteckningar och bilagor visas i kronologisk ordning baserat på deras skapelset
 
 För att öppna en lokal grafvy, använd kommandot **Öppna lokal graf**. Medan grafvyn visar alla anteckningar i ditt valv, visar en lokal grafvy anteckningar kopplade till den aktiva anteckningen.
 
-Den lokala grafvyn kan använda alla [[#Inställningar]] som är tillgängliga för den globala grafvyn. Dessutom kan du ändra djupet på den lokala grafen. Varje nivå av djup kommer att visa anteckningar kopplade till de anteckningar som avslöjades vid föregående djup. För att styra den lokala grafens djup, använd reglaget högst upp i den lokala grafens filterpanel.
+Den lokala grafvyn kan använda alla [[#Inställningar]] som är tillgängliga för den globala grafvyn. Dessutom kan du ändra djupet på den lokala grafen. Varje nivå av djup kommer att visa anteckningar kopplade till de anteckningar som visades vid föregående djup. För att styra den lokala grafens djup, använd reglaget högst upp i panelen för den lokala grafens filterinställningar.

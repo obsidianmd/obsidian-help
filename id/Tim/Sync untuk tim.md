@@ -17,7 +17,7 @@ Dengan [[Pengantar Obsidian Sync|Obsidian Sync]] Anda dapat berkolaborasi di bra
 
 Semua kolaborator **harus memiliki langganan Sync yang aktif** untuk mengakses brankas bersama. Bergabung ke brankas bersama tidak dihitung terhadap [[Paket dan batas penyimpanan#Paket|batas brankas jarak jauh]] Anda. Perlu diketahui bahwa Obsidian Sync tidak termasuk dalam [[Lisensi Komersial]] dan harus dibeli secara terpisah.
 
-Jika brankas jarak jauh [[Obsidian Sync/Keamanan dan privasi#Encryption|dienkripsi ujung-ke-ujung]], kolaborator harus memasukkan kata sandi enkripsi saat pertama kali mengakses brankas jarak jauh bersama.
+Jika brankas jarak jauh [[Obsidian Sync/Keamanan dan privasi#Enkripsi|dienkripsi ujung-ke-ujung]], kolaborator harus memasukkan kata sandi enkripsi saat pertama kali mengakses brankas jarak jauh bersama.
 
 
 ![[Berkolaborasi di vault bersama#Kelola pengguna|Kolaborasi]]

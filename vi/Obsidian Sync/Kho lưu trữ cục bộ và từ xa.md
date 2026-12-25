@@ -49,7 +49,7 @@ Nếu dịch vụ đám mây có đồng bộ nền, thì một số quy trình 
 
 Obsidian Sync cho phép bạn tạo một kho từ xa đóng vai trò bộ lưu trữ tập trung thông qua dịch vụ [[Giới thiệu về Obsidian Sync|Obsidian Sync]]. Điều này cho phép bạn chọn hầu hết bất kỳ thư mục nào trên bất kỳ thiết bị nào để lưu trữ tệp - cho dù trên ổ cứng ngoài, trong `C:\`, hay trong bộ nhớ ứng dụng trên Android.
 
-Tuy nhiên, chúng tôi có một danh sách các vị trí được đề xuất cho kho cục bộ của bạn nếu bạn cũng sử dụng [[#Dịch vụ đồng bộ dựa trên tệp]] trên cùng một thiết bị - chủ yếu là bất kỳ nơi nào không nằm trong [[Chuyển sang Obsidian Sync#Di chuyển kho của bạn ra khỏi dịch vụ đồng bộ bên thứ ba hoặc bộ lưu trữ đám mây|dịch vụ đồng bộ bên thứ ba]].
+Tuy nhiên, chúng tôi có một danh sách các vị trí được đề xuất cho kho cục bộ của bạn nếu bạn cũng sử dụng [[#Dịch vụ đồng bộ dựa trên tệp]] trên cùng một thiết bị - chủ yếu là bất kỳ nơi nào không nằm trong [[Chuyển sang Obsidian Sync#Di chuyển kho ra khỏi dịch vụ đồng bộ bên thứ ba hoặc lưu trữ đám mây|dịch vụ đồng bộ bên thứ ba]].
 
 Sơ đồ bên dưới cho thấy phiên bản đơn giản hóa về cách Obsidian Sync hoạt động:
 

@@ -38,5 +38,5 @@ Alle community-utvidelser må overholde [Obsidians utviklerpolicyer](https://doc
 
 Manuelle gjennomganger fortsetter for populære, fremhevede og flaggede utvidelser.
 
-- Hvis du oppdager en sikkerhetssårbarhet i en community-utvidelse, se utvidelsesforfatternes `security.md` eller `readme.md` for hvordan du rapporterer den. For kritiske feil, rapporter også problemet til [[Hjelp og støtte#Contact Obsidian support|Obsidian-støtte]].
-- Hvis du mistenker at en community-utvidelse er ondsinnet, kan du flagge den direkte fra utvidelseskatalogsiden, rapportere det til [[Hjelp og støtte#Contact Obsidian support|Obsidian-støtte]], eller sende en direktemelding til våre moderatorer.
+- Hvis du oppdager en sikkerhetssårbarhet i en community-utvidelse, se utvidelsesforfatternes `security.md` eller `readme.md` for hvordan du rapporterer den. For kritiske feil, rapporter også problemet til [[Hjelp og støtte#Kontakt Obsidian-støtte|Obsidian-støtte]].
+- Hvis du mistenker at en community-utvidelse er ondsinnet, kan du flagge den direkte fra utvidelseskatalogsiden, rapportere det til [[Hjelp og støtte#Kontakt Obsidian-støtte|Obsidian-støtte]], eller sende en direktemelding til våre moderatorer.

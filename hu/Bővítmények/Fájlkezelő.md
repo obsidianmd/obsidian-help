@@ -112,7 +112,7 @@ Kattintson jobb gombbal egy fájlra vagy mappára a Fájlkezelőben.
 - **Duplikálás** – másolatot készít a fájlról.
 - **Fájl áthelyezése ide...** – áthelyezi a fájlt egy másik mappába. Lásd: [[#Fájl vagy mappa áthelyezése]].
 - **Könyvjelző...** – hozzáadja a fájlt a könyvjelzőkhöz. A Könyvjelzők bővítmény szükséges hozzá. Lásd: [[Könyvjelzők#Könyvjelző hozzáadása]].
-- **Fájl összevonása ezzel...** – egyesíti a jegyzetet egy másikkal. A Jegyzet-szerkesztő bővítmény szükséges hozzá. Lásd: [[Jegyzet-szerkesztő#Jegyzetek egyesítése]].
+- **Fájl összevonása ezzel...** – egyesíti a jegyzetet egy másikkal. A Jegyzet-szerkesztő bővítmény szükséges hozzá. Lásd: [[Jegyzet-szerkesztő#Jegyzetek összevonása]].
 - **Aktuális fájl publikálása** – publikálja a jegyzetet a webhelyére. Az Obsidian Publish szükséges hozzá. Lásd: [[Bevezetés az Obsidian Publish-be|Publish]].
 - **Útvonal másolása** – másolja a fájl helyét Obsidian URL-ként, a széf mappájából vagy a rendszer gyökerétől.
 - **Verziótörténet megnyitása** – megjeleníti a fájl korábbi verzióit. Aktív Obsidian Sync előfizetés szükséges hozzá. Lásd: [[Verziótörténet]].
@@ -124,7 +124,7 @@ Kattintson jobb gombbal egy fájlra vagy mappára a Fájlkezelőben.
 **Mappák**
 
 - **Új jegyzet** és **Új mappa** – jegyzetet vagy mappát hoz létre a mappán belül. Lásd: [[#Új jegyzet létrehozása]] és [[#Új mappa létrehozása]].
-- **Új vászon** – vásznat hoz létre a mappában. Lásd: [[Vászon]].
+- **Új vászon** – vásznat hoz létre a mappában. Lásd: [[Canvas|Vászon]].
 - **Új bázis** – bázist hoz létre a mappában. Lásd: [[Bevezetés a Bázisokba]].
 - **Duplikálás** – másolatot készít a mappáról.
 - **Mappa áthelyezése ide...** – áthelyezi a mappát egy másik mappába.

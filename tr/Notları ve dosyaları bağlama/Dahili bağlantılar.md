@@ -10,7 +10,7 @@ _Dahili bağlantılar_ kullanarak notlarınızdan notlara, eklere ve diğer dosy
 
 Obsidian, bir dosyayı yeniden adlandırdığınızda kasanızdaki dahili bağlantıları otomatik olarak güncelleyebilir. Bunun yerine onay istenmesini tercih ediyorsanız, aşağıdaki ayarı devre dışı bırakabilirsiniz:
 
-**[[Ayarlar]]** → **[[Ayarlar#Dosyalar & Linkler|Dosyalar & Linkler]]** → **[[Ayarlar#Bağlantıları hep güncelle|Bağlantıları hep güncelle]]**.
+**[[Ayarlar]]** → **[[Ayarlar#Dosyalar ve bağlantılar|Dosyalar & Linkler]]** → **[[Ayarlar#Dahili bağlantıları otomatik olarak güncelle|Bağlantıları hep güncelle]]**.
 
 ## Dahili bağlantılar için desteklenen biçimler
 

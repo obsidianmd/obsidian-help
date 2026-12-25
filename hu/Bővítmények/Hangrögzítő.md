@@ -9,8 +9,8 @@ A Hangrögzítő egy [[Alap bővítmények|alap bővítmény]], amellyel hangfel
 ## Hangfelvétel készítése egy jegyzetben
 
 1. Hozzon létre egy új jegyzetet, vagy nyisson meg egy meglévőt.
-2. A szalagon kattintson a **Hangfelvétel indítása/leállítása** ![[lucide-mic.svg#icon]] gombra a felvétel elindításához. A felvétel azonnal elkezdődik, amint az ikon színe megváltozik.
-3. Kattintson ismét az ikonra a felvétel leállításához és a jegyzethez való hozzáadásához.
+2. Nyissa meg a [[Parancspaletta|parancspalettát]], és futtassa a **Hangrögzítő: Hangfelvétel indítása** parancsot.
+3. A felvétel leállításához és a jegyzethez való hozzáadásához futtassa a **Hangrögzítő: Hangfelvétel leállítása** parancsot.
 
 Az Obsidian a rögzített hangfájlt a széfbe menti, és az aktív jegyzet végére [[Fájlok beágyazása|beágyazza]] azt.
 

@@ -19,11 +19,11 @@ Přesné umístění se může lišit, pokud jste přesunuli datovou složku neb
 
 1. Otevřete **[[Nastavení]] → Komunitní pluginy** a [nainstalujte Importér](obsidian://show-plugin?id=obsidian-importer).
 2. Zapněte plugin Importér.
-3. Otevřete **Importér** pomocí [[Paleta příkazů|palety příkazů]] nebo ikony na postranním panelu nástrojů.
+3. Otevřete Importér v Nastavení nebo pomocí [[Paleta příkazů|palety příkazů]].
 4. V položce **Formát souboru** vyberte **Tomboy/Gnote (.note)**.
 5. Vyberte jednotlivé soubory `.note` nebo složku, která je obsahuje.
 6. Zkontrolujte možnosti importu, vygenerovanou šablonu a náhledy příkladů.
-7. Klikněte na **Import** a počkejte, až import skončí.
+7. Vyberte **Import** a počkejte, až import skončí.
 
 ## Šablony
 

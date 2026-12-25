@@ -3,8 +3,7 @@ permalink: import/apple-journal
 cssclasses:
   - soft-embed
 ---
-Obsidian vám umožňuje jednoducho migrovať záznamy z denníka Apple Journal pomocou [[Importér|pluginu Importér]].
-Tým sa vaše denníkové záznamy prevedú na odolné Markdown súbory, ktoré môžete používať s Obsidian a mnohými ďalšími aplikáciami.
+Obsidian vám umožňuje jednoducho migrovať záznamy z denníka Apple Journal pomocou [[Importér|pluginu Importér]]. Tým sa vaše denníkové záznamy prevedú na odolné Markdown súbory, ktoré môžete používať s Obsidian a mnohými ďalšími aplikáciami.
 
 ## Export dát z Apple Journal
 
@@ -30,17 +29,19 @@ Budete potrebovať oficiálny plugin Obsidian [[Importér]], ktorý môžete [na
 1. Otvorte **[[Nastavenia]]**.
 2. Prejdite na **Komunitné pluginy** a [nainštalujte Importér](obsidian://show-plugin?id=obsidian-importer).
 3. Zapnite plugin Importér.
-4. Otvorte plugin **Importér** pomocou palety príkazov alebo ikony na paneli nástrojov.
+4. Otvorte Importér v Nastaveniach alebo pomocou [[Paleta príkazov|palety príkazov]].
 5. V časti **Formát súboru** vyberte **Apple Journal (HTML Export)**.
 6. V časti **Súbory na import** vyberte priečinok s exportovanými dátami, zvyčajne _AppleJournalEntries_, alebo jednotlivé súbory z _Entries_.
 7. Skontrolujte a upravte ostatné možnosti importu.
-8. Vyberte Import a počkajte, kým sa import dokončí.
-9. Hotovo!
+8. Vyberte **Importovať** a skontrolujte vygenerovanú šablónu a náhľady ukážok z vašich záznamov.
+9. Znova vyberte **Importovať** a počkajte, kým sa import dokončí.
 
+## Šablóny
 
-## Podporovaný obsah
+Pomocou [[Šablóny importéra|šablón importéra]] môžete podrobne nastaviť, ako sa vaše dáta z Apple Journal importujú.
 
-Plugin dokáže importovať metadáta denníka ako úvodné metadáta, napríklad _nálada_, _kontakty_, _poloha_ a _tréningová trasa_.
+![[Šablóny importéra#Premenné]]
 
-> [!note] Poznámka
-> Plugin neimportuje zdroje. Prílohy ako fotografie, videá a zvukové nahrávky sú ignorované.
+Keď je zapnutá možnosť **Pridať metadáta ako frontmatter**, metadáta z Apple Journal sa prevedú na [[Úprava a formátovanie/Vlastnosti|vlastnosti]]. Podľa záznamu môžu zahŕňať `state-of-mind`, `contact`, `location`, `motion-activity`, `third-party-media` a `workout-route`.
+
+K týmto metadátam získate prístup pomocou premennej `properties`. Napríklad pre polohu použite `{{properties.location}}` a pre náladu `{{properties["state-of-mind"]}}`.

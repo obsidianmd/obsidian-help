@@ -13,7 +13,7 @@ Selectează ![[lucide-map.svg#icon]]  **Hartă** din meniul de vizualizare pentr
 
 Vizualizările de tip hartă necesită Obsidian 1.10. Modulul [Maps](obsidian://show-plugin?id=maps) este un [[Module comunitare|modul comunitar]] oficial pe care îl poți descărca separat.
 
-1. Urmează instrucțiunile din [[Module comunitare#Install a community plugin]]
+1. Urmează instrucțiunile din [[Module comunitare#Instalați un modul al comunității]]
 2. Descarcă și activează [Maps](obsidian://show-plugin?id=maps) din listă
 
 ## Exemplu
@@ -46,7 +46,7 @@ Poți deschide și aceste [fișiere exemplu](https://github.com/obsidianmd/obsid
 
 ## Setări
 
-Setările vizualizării de tip hartă pot fi configurate în [[Afișaje#View settings|Setările vizualizării]].
+Setările vizualizării de tip hartă pot fi configurate în [[Afișaje#Setările vizualizării|Setările vizualizării]].
 
 - Înălțimea încorporării
 - Coordonatele centrului
@@ -58,7 +58,7 @@ Setările vizualizării de tip hartă pot fi configurate în [[Afișaje#View set
 
 #### Coordonate
 
-Pentru a afișa pini pe hartă, mergi la [[Afișaje#View settings|setările vizualizării]] și selectează o proprietate pentru **coordonatele marcajului**. Proprietatea trebuie să conțină coordonate de latitudine și longitudine. Sunt acceptate următoarele formate:
+Pentru a afișa pini pe hartă, mergi la [[Afișaje#Setările vizualizării|setările vizualizării]] și selectează o proprietate pentru **coordonatele marcajului**. Proprietatea trebuie să conțină coordonate de latitudine și longitudine. Sunt acceptate următoarele formate:
 
 ```yaml
 # Proprietate de tip text
@@ -70,7 +70,7 @@ coordinates:
   - "lng"
 ```
 
-Dacă stochezi coordonatele ca proprietăți separate `latitude` și `longitude`, le poți combina cu o proprietate de tip [[Sintaxă Baze#Formulas|formulă]], definind-o ca un array de coordonate folosind următoarea formulă: `[latitude, longitude]`.
+Dacă stochezi coordonatele ca proprietăți separate `latitude` și `longitude`, le poți combina cu o proprietate de tip [[Sintaxă Baze#Formule|formulă]], definind-o ca un array de coordonate folosind următoarea formulă: `[latitude, longitude]`.
 
 #### Iconițe
 

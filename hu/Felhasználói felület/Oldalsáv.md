@@ -6,7 +6,7 @@ description: 'Ismerd meg az Obsidian bal és jobb oldalsávját, valamint a lapo
 ---
 Az Obsidianban két oldalsáv található: egy bal oldali oldalsáv és egy jobb oldali oldalsáv. Az oldalsávok bővítmények által létrehozott lapokat tartalmaznak, mint például a [[Visszahivatkozások]], [[Kimenő kapcsolatok]] és a [[Fájlkezelő]]. Asztali gépen jegyzeteket is húzhatsz az oldalsávba, hogy azok a fő szerkesztő mellett láthatóak maradjanak.
 
-Asztali gépen és nagyobb táblagépeken a bal oldali oldalsáv tartalmazza a [[Szalag|Szalagot]]. Mobilon és kisebb táblagépeken az oldalsávak [[#Rejtett oldalsávak megnyitása|alapértelmezetten össze vannak csukva]].
+Asztali gépen és nagyobb táblagépeken a bal oldali oldalsávban a [[Szalag]] is megjelenhet. Mobilon és kisebb táblagépeken az oldalsávak [[#Rejtett oldalsávok megnyitása|alapértelmezetten össze vannak csukva]].
 
 ## Rejtett oldalsávok megnyitása
 
@@ -20,7 +20,7 @@ Mobilon és kisebb táblagépeken a rejtett oldalsávakat az alábbi módokon ny
 
 - Húzd jobbra az ujjad a bal oldalsáv megnyitásához, vagy balra a jobb oldalsáv megnyitásához
 - Koppints a képernyő tetején a bal oldali kibontás ![[obsidian-icon-side-bar-left.svg#icon]] vagy a jobb oldali kibontás ![[obsidian-icon-side-bar-right.svg#icon]] ikonra
-- Használd a *Bal oldali oldalsáv ki/be* vagy *Jobb oldali oldalsáv ki/be* [[Parancspaletta]] opciókat.
+- Használd a [[Parancspaletta]] *Bal oldalsáv be/ki* vagy *Jobb oldalsáv be/ki* parancsát.
 
 ## Lapok
 
@@ -35,7 +35,7 @@ Minden panelen egyszerre csak egy lap látható. Egyes műveletek automatikusan 
 Több módon is hozzáadhatsz lapokat az oldalsávakhoz:
 
 - **Bővítmény engedélyezése**: Sok bővítmény automatikusan létrehoz oldalsáv-lapokat az engedélyezéskor. Menj a **Beállítások → Közösségi bővítmények** (vagy **Alap bővítmények**) menüpontba, és engedélyezd a kívánt laphoz tartozó bővítményt.
-- **Parancs futtatása**: A [[Parancspaletta]] segítségével kereshetsz parancsokat, amelyek megnyitnak adott lapokat. Például keress rá a „Visszahivatkozások" vagy „Kimenő kapcsolatok" kifejezésre az adott lapok megnyitásához.
+- **Parancs futtatása**: A [[Parancspaletta]] segítségével kereshetsz parancsokat, amelyek megnyitnak adott lapokat. Például keress rá a „Visszahivatkozások” vagy „Kimenő hivatkozások” kifejezésre az adott lapok megnyitásához.
 - **Jegyzet húzása** (csak asztali gépen): Asztali gépen a [[Fájlkezelő|Fájlkezelőből]] vagy egy szerkesztő lapról húzhatod a jegyzetet az oldalsávba, hogy ott nyisd meg.
 
 Ha bezártál egy lapot és szeretnéd visszakapni, ugyanezekkel a módszerekkel nyithatod meg újra.
@@ -46,7 +46,7 @@ Egyes lapok a jobb kattintás menüből bezárhatók, mások nem. Ha nem szeretn
 
 ### Lapok átrendezése
 
-A lap ikonok húzásával átrendezheted őket egy lapcsoport lapcsoporton belül.
+A lapokat az ikonjuk húzásával és ejtésével rendezheted át egy lapcsoporton belül.
 
 Asztali gépen az oldalsávból a fő szerkesztő területre is áthúzhatod a lapokat, hogy ott nyisd meg őket.
 
@@ -73,6 +73,6 @@ Az oldalsávban több lapcsoport is lehet.
 
 ### Lapcsoportok bezárása
 
-Egy lapcsoport bezárásához [[#Lapok bezárása|zárd be az összes lapot benne]], vagy húzd az összes lapot az ikonjuknál fogva meglévő lapcsoportokba.
+Egy lapcsoport bezárásához [[#Lapok bezárása|zárd be az összes lapot benne]], vagy húzd a csoport összes lapját az ikonjuknál fogva meglévő lapcsoportokba, és ejtsd őket oda.
 
 Ha csak egy lapcsoport lapterülete van kiemelve, a húzott lap összevonásra kerül a csoport többi lapjával.

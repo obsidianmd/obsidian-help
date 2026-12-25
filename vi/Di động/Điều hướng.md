@@ -65,4 +65,4 @@ Chọn ![[lucide-copy.svg#icon]] trên thanh điều hướng để xem tất c�
 
 Bạn cũng có thể nhấn và giữ ![[lucide-copy.svg#icon]] mà không cần mở bộ chuyển đổi tab. Menu cho phép bạn mở tab mới, hoàn tác việc đóng tab, đánh dấu các tab, hoặc đóng tab hiện tại hoặc tất cả. Các tab đã ghim sẽ vẫn mở khi bạn đóng tất cả tab.
 
-Để biết thêm về tab, xem [[Thẻ]].
+Để biết thêm về tab, xem [[Giao diện người dùng/Thẻ|Thẻ]].

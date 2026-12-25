@@ -7,18 +7,18 @@ aliases:
   - Publish your content
 ---
 
-Această pagină explică cum să-ți administrezi conținutul publicat. Pentru a afla cum să personalizezi stilul site-ului tău, vezi [[Personalizează-ți site-ul|Personalizează-ți site-ul]].
+Această pagină explică cum să-ți administrezi conținutul publicat. Pentru a afla cum să personalizezi stilul site-ului tău, vezi [[Personalizează-ți site-ul]].
 
 ## Cerințe prealabile
 
-- Un cont Obsidian. Dacă nu ai unul, [înscrie-te acum](https://obsidian.md/auth?returnto=%2Faccount%2Fpublish#signup).
+- Un cont Obsidian. Dacă nu ai unul, [înregistrează-te acum](https://obsidian.md/auth?returnto=%2Faccount%2Fpublish#signup).
 - Un abonament activ Obsidian Publish. Dacă nu ai unul, abonează-te din [tabloul de bord al contului tău](https://obsidian.md/account/publish).
-- Modulul integrat **Publish** este [[Configurează Obsidian Publish#Enable Obsidian Publish|activat]].
-- Un [[Gestionează site-urile#Create a new site|site Publish]] este creat.
+- Modulul integrat **Publică** este [[Configurează Obsidian Publish#Activează Obsidian Publish|activat]].
+- Un [[Gestionează site-urile#Creează un site nou|site Obsidian Publish]] este creat.
 
 ## Publică note
 
-1. În **Panglică**, selectează **Publică schimbările** ![[lucide-send.svg#icon]].
+1. Deschide [[Paleta de comenzi]] și execută comanda **Publică: Publică schimbările**.
 2. În fereastra de dialog **Publică schimbările**, selectează **NOU** pentru a vedea toate notele nepublicate.
 3. Selectează notele pe care vrei să le publici.
 4. Selectează **Publică**.
@@ -27,29 +27,29 @@ Această pagină explică cum să-ți administrezi conținutul publicat. Pentru 
 
 Notele rămân în seiful tău local chiar și după ce anulezi publicarea lor.
 
-1. În **Panglică**, selectează **Publică schimbările** ![[lucide-send.svg#icon]].
+1. Deschide [[Paleta de comenzi]] și execută comanda **Publică: Publică schimbările**.
 2. În fereastra de dialog **Publică schimbările**, selectează **NESCHIMBAT** pentru a vedea toate notele publicate.
 3. Selectează notele a căror publicare vrei să o anulezi.
 4. Selectează **Publică**.
 
 ## Actualizează o notă publicată
 
-1. În **Panglică**, selectează **Publică schimbările** ![[lucide-send.svg#icon]].
-2. În fereastra de dialog **Publică schimbările**, selectează **SCHIMBAT** pentru a vedea toate notele modificate de la ultima publicare.
+1. Deschide [[Paleta de comenzi]] și execută comanda **Publică: Publică schimbările**.
+2. În fereastra de dialog **Publică schimbările**, selectează **SCHIMBATE** pentru a vedea toate notele modificate de la ultima publicare.
 3. Selectează notele pe care vrei să le actualizezi.
 4. Selectează **Publică**.
 
-> [!hint] Ștergerea notelor și imaginilor redenumite sau eliminate din Publish se întâmplă la acest pas. Trebuie să bifezi manual căsuța pentru a șterge aceste date, deoarece nu este selectată automat din motive de siguranță.
+> [!hint] În acest pas se șterg din Obsidian Publish notele și imaginile redenumite sau eliminate. Trebuie să bifezi manual caseta de selectare pentru a șterge aceste date, deoarece nu este selectată automat din motive de siguranță.
 
 ## Publică date conectate
 
 Când publici note care conțin legături către alte note sau imagini încorporate, pot apărea legături întrerupte, cu excepția cazului în care sunt publicate și notele conectate. **Obsidian Publish** ajută la prevenirea acestui lucru, selectând automat fișierele media conectate la notele pe care le-ai ales deja.
 
-Pentru a include toate notele conectate, selectează **Adaugă legătură** în fereastra de dialog **Publică schimbările**.
+Pentru a include toate notele conectate, selectează **Adăugați fișierele legate** în fereastra de dialog **Publică schimbările**.
 
 Înainte de a publica, revizuiește selecția actualizată pentru a te asigura că nu include date pe care nu ești pregătit să le publici.
 
-> [!tip] Funcția **Adaugă legătură** respectă orice excludere definită în [[#Ignoră date]].
+> [!tip] Funcția **Adăugați fișierele legate** respectă orice excludere definită în [[#Ignoră date]].
 
 ## Selectează automat datele de publicat
 
@@ -57,7 +57,7 @@ Setează `publish: true` în [[Proprietăți|Proprietățile]] unei note pentru 
 
 Poți selecta automat și note și imagini conectate din directoare specifice, adăugându-le ca directoare **Incluse**:
 
-1. În **Panglică**, selectează **Publică schimbările** ![[lucide-send.svg#icon]] sau deschide [[Paleta de comenzi|Paleta de comenzi]] și scrie **Publish: Publish changes...**.
+1. Deschide [[Paleta de comenzi]] și execută comanda **Publică: Publică schimbările**.
 2. Selectează pictograma **Gestionează filtrele de publicare** ![[lucide-filter.svg#icon]].
 3. În secțiunea **Directoare incluse**, selectează **Gestionează**.
 4. Alege directoarele pe care vrei să le incluzi din sugestii.
@@ -70,7 +70,7 @@ Pentru a ignora o notă în Obsidian Publish, setează `publish: false` în [[Pr
 
 Poți ignora automat și note și imagini din directoare specifice, adăugându-le ca directoare **Excluse**:
 
-1. În **Panglică**, selectează **Publică schimbările** ![[lucide-send.svg#icon]] sau deschide [[Paleta de comenzi|Paleta de comenzi]] și scrie **Publish: Publish changes...**.
+1. Deschide [[Paleta de comenzi]] și execută comanda **Publică: Publică schimbările**.
 2. Selectează pictograma **Gestionează filtrele de publicare** ![[lucide-filter.svg#icon]].
 3. În secțiunea **Directoare excluse**, selectează **Gestionează**.
 4. Alege directoarele pe care vrei să le excluzi din sugestii.

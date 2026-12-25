@@ -44,7 +44,7 @@ Une fois qu'un type de propriété est attribué à un nom de propriété, toute
 
 ### Rechercher des propriétés
 
-Les propriétés disposent de leur propre [[Rechercher|syntaxe de recherche]] que vous pouvez utiliser avec d'autres termes et opérateurs de recherche. [[Rechercher#Rechercher des propriétés|Voir la syntaxe de recherche pour les propriétés]].
+Les propriétés disposent de leur propre [[Rechercher|syntaxe de recherche]] que vous pouvez utiliser avec d'autres termes et opérateurs de recherche. [[Rechercher#Rechercher dans les propriétés|Voir la syntaxe de recherche pour les propriétés]].
 
 ### Modèles
 
@@ -273,7 +273,7 @@ Les propriétés par défaut suivantes peuvent être utilisées avec [[Introduct
 
 | Propriété     | Description                                                                                                              |
 | ------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| `publish`     | Voir [[Publier votre contenu#Sélectionner automatiquement les notes à publier\|Sélectionner automatiquement les notes à publier]]. |
+| `publish`     | Voir [[Publier votre contenu#Sélectionner automatiquement les données à publier\|Sélectionner automatiquement les notes à publier]]. |
 | `permalink`   | Voir [[Permaliens\|Permaliens]].                                                                                        |
 | `description` | Voir [[Aperçus de liens sur les réseaux sociaux#Description\|Description]].                                              |
 | `image`       | Voir [[Aperçus de liens sur les réseaux sociaux#Image\|Image]].                                                          |

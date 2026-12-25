@@ -17,8 +17,8 @@ Precisa do plugin oficial [[Importador]] do Obsidian, que pode [instalar aqui](o
 
 1. Abra **[[Definições]] → Plugins da comunidade** e [instale o Importador](obsidian://show-plugin?id=obsidian-importer).
 2. Ative o plugin Importador.
-3. Abra o **Importador** usando a [[Paleta de comando]] ou o ícone na barra de ferramentas.
-4. Em **Formatação do ficheiro**, selecione **Logseq**.
+3. Abra o Importador nas Definições ou usando a [[Paleta de comando]].
+4. Em **Formato do ficheiro**, selecione **Logseq**.
 5. Em **Escolher pastas**, selecione a pasta raiz do seu grafo. Selecione a pasta que contém `pages` e `journals`, não qualquer uma dessas pastas individualmente.
 6. Reveja as pastas detetadas e exclua as que não pretende importar.
 7. Escolha uma pasta de destino e onde os anexos importados devem ser armazenados.
@@ -37,7 +37,7 @@ Precisa do plugin oficial [[Importador]] do Obsidian, que pode [instalar aqui](o
 O Importador converte convenções comuns do Logseq, incluindo:
 
 - Propriedades de página em [[Propriedades]] do Obsidian.
-- Alcunhas de página, etiquetas, espaços de nomes e ligações.
+- Nomes alternativos de página, etiquetas, espaços de nomes e ligações.
 - Estados de fluxo de trabalho em marcadores de lista com caixa de seleção, com prioridades e datas preservadas como texto legível.
 - IDs de bloco, referências de bloco e incorporações de bloco em ligações e incorporações do Obsidian.
 - Nomes de ficheiro de diário e ligações de data.
@@ -45,13 +45,13 @@ O Importador converte convenções comuns do Logseq, incluindo:
 
 ### Diários
 
-Por predefinição, **Usar definições de notas diárias** está ativado. Os diários importados usam a pasta e o formato de data configurados pelo plugin principal [[Notas diárias]]. Isto pode colocar os diários fora da pasta de destino selecionada no Importador.
+Por predefinição, **Usar definições de notas diárias** está ativado. Os diários importados usam a pasta e o formato de data configurados pelo plugin base [[Notas diárias]]. Isto pode colocar os diários fora da pasta de destino selecionada no Importador.
 
 Se desativar esta opção, os diários são escritos numa pasta `Journals` dentro da pasta de destino selecionada e usam o formato de nome de nota `YYYY-MM-DD`.
 
-### Aplanar esquemas
+### Aplanar índices
 
-O Logseq usa marcadores aninhados como estrutura de uma página. Por predefinição, o Importador preserva esta estrutura de esquema. Ative **Aplanar esquemas** para converter blocos de esquema numa combinação de parágrafos, cabeçalhos e listas convencionais. Tarefas e grupos de itens semelhantes a listas permanecem como itens de lista, mas a conversão é heurística. Reveja vários exemplos na pré-visualização antes de importar um grafo grande.
+O Logseq usa marcadores aninhados como estrutura de uma página. Por predefinição, o Importador preserva esta estrutura de índice. Ative **Aplanar índices** para converter blocos de índice numa combinação de parágrafos, cabeçalhos e listas convencionais. Tarefas e grupos de itens semelhantes a listas permanecem como itens de lista, mas a conversão é heurística. Reveja vários exemplos na visualização antes de importar um grafo grande.
 
 ### Preservar dados incompatíveis
 

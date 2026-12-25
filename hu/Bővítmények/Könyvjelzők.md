@@ -56,7 +56,7 @@ Amikor könyvjelzőz egy elemet, a **Könyvjelző hozzáadása** helyett **Köny
 >
 > **Keresés**:
 >
-> 1. Adjon meg egy [[Keresés#Keresési kifejezések|keresési kifejezést]].
+> 1. Adjon meg egy [[Keresés#Keresőkifejezések|keresési kifejezést]].
 > 2. A keresőmező alatt válassza a három pont ikont az eredmények száma mellett.
 > 3. Válassza a **Könyvjelző** lehetőséget.
 

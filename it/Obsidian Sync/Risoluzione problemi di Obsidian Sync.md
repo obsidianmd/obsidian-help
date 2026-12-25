@@ -57,7 +57,7 @@ Note riunione (Conflicted copy MyMacBook2 202411281430).md
 Il file di conflitto contiene le modifiche dal dispositivo in cui è stato rilevato il conflitto. Il file originale mantiene la versione remota. Puoi confrontare entrambi i file e unire manualmente il contenuto.
 
 > [!info]+ Controlla il Registro di Sync
-> Per verificare quando si sono verificati conflitti, apri il [[Icona di stato e messaggi#Attività di Sync|Registro di Sync]]. Filtra per "Unisci conflitti" o cerca "Conflitto".
+> Per verificare quando si sono verificati conflitti, apri il [[Icona di stato e messaggi#Registro attività di Sync|Registro di Sync]]. Filtra per "Unisci conflitti" o cerca "Conflitto".
 
 ### Sync ha eliminato una nota che ho appena creato su due dispositivi
 
@@ -67,7 +67,7 @@ Se crei una nota localmente su un dispositivo e, entro un paio di minuti, Sync s
 
 ### Sync non sincronizza gli aggiornamenti dei miei plugin e impostazioni
 
-Obsidian [[Domande frequenti#Obsidian Sync ricarica in tempo reale le mie impostazioni?|non ricarica in tempo reale tutte le impostazioni]]. Dopo aver aggiornato le impostazioni o i plugin, devi riavviare Obsidian sugli altri dispositivi per vedere le modifiche. Sui dispositivi mobile, potrebbe essere necessario forzare la chiusura dell'app.
+Obsidian [[Domande frequenti#Obsidian Sync ricarica le impostazioni in tempo reale?|non ricarica in tempo reale tutte le impostazioni]]. Dopo aver aggiornato le impostazioni o i plugin, devi riavviare Obsidian sugli altri dispositivi per vedere le modifiche. Sui dispositivi mobile, potrebbe essere necessario forzare la chiusura dell'app.
 
 > [!example]- Cambiare un tema
 > - Sul tuo dispositivo principale (solitamente un computer), cambi il tema tornando a quello predefinito da un tema personalizzato.
@@ -86,7 +86,7 @@ Un'altra causa comune è la doppia sincronizzazione. Questo accade quando Obsidi
 
 ---
 
-Infine, questo può accadere quando ripristini un file su un dispositivo, ma poi viene rimosso da un dispositivo secondario. Questo succede quando il nome del file contiene [[Icona di stato e messaggi#Messaggi saltati|caratteri non validi]].
+Infine, questo può accadere quando ripristini un file su un dispositivo, ma poi viene rimosso da un dispositivo secondario. Questo succede quando il nome del file contiene [[Icona di stato e messaggi#Messaggi di elementi saltati|caratteri non validi]].
 
 ## Android
 

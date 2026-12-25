@@ -12,7 +12,7 @@ permalink: publish/analytics
 
 Obsidian Publish siteniz için Google Analytics'i etkinleştirmek üzere:
 
-1. Uygulama penceresinin sol tarafındaki araç çubuğunda **Değişiklikleri yayınla** ![[lucide-send.svg#icon]] düğmesine tıklayın.
+1. [[Komut Paleti|Komut Paletini]] açın ve **Yayınla: Değişiklikleri yayınla** komutunu çalıştırın.
 2. **Değişiklikleri yayınla** iletişim kutusunda **Site seçeneklerini değiştir** ![[lucide-cog.svg#icon]] düğmesine tıklayın.
 3. **Google Analytics takip kodu** alanına takip kodunuzu girin.
 
@@ -20,7 +20,7 @@ Google Analytics yerine Google Tag Manager kullanmak için, kendi betiklerinizi 
 
 ## Plausible, Fathom ve diğer analitik hizmetleri
 
-Çoğu analitik hizmetini [[Sitenizi özelleştirin|publish.js]] dosyanız aracılığıyla sitenize ekleyebilirsiniz. `yourdomain.com` kısmını kendi alan adınızla ve `src` betiğini analitik sağlayıcınızdan aldığınız betikle değiştirdiğinizden emin olun.
+Çoğu analitik hizmetini [[Sitenizi özelleştirin|publish.js]] dosyanız aracılığıyla sitenize ekleyebilirsiniz. `yourdomain.com` kısmını kendi alan adınızla ve betiğin `src` değerini analitik sağlayıcınızdan aldığınız betiğin adresiyle değiştirdiğinizden emin olun.
 
 İşte [Plausible Analytics](https://plausible.io/) kullanan bir örnek
 

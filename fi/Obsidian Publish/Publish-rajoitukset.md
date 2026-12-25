@@ -43,4 +43,4 @@ Näiden vastaavuuksien haun jälkeen haku sisällyttää myös julkaistujen muis
 
 Parantaaksesi julkaistun sivustosi haettavuutta on suositeltavaa käyttää kuvaavia tiedostonimiä, sisällyttää useita aliaksia ja valita otsikoiden nimet, jotka kuvaavat sisältöä tarkasti.
 
-Lisäksi Publish ei tällä hetkellä tue sovelluksen [[Hae#Upota hakutuloksia muistiinpanoon|upotetut hakutulokset]] -ominaisuutta.
+Lisäksi Publish ei tällä hetkellä tue sovelluksen [[Hae#Hakutulosten upottaminen muistiinpanoon|upotetut hakutulokset]] -ominaisuutta.

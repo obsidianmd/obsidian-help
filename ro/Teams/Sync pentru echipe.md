@@ -17,9 +17,9 @@ Deoarece Obsidian stochează datele dumneavoastră în fișiere text simplu `.md
 
 Cu [[Introducere în Obsidian Sync|Obsidian Sync]] puteți colabora pe un seif partajat împreună cu echipa dumneavoastră.
 
-Toți colaboratorii **trebuie să aibă un abonament Sync activ** pentru a accesa un seif partajat. Alăturarea la un seif partajat nu contează în [[Planuri și limite de stocare#Plans|limita de seifuri la distanță]]. Rețineți că Obsidian Sync nu este inclus în [[Licență comercială|licența comercială]] și trebuie achiziționat separat.
+Toți colaboratorii **trebuie să aibă un abonament Sync activ** pentru a accesa un seif partajat. Alăturarea la un seif partajat nu contează în [[Planuri și limite de stocare#Planuri|limita de seifuri la distanță]]. Rețineți că Obsidian Sync nu este inclus în [[Licență comercială|licența comercială]] și trebuie achiziționat separat.
 
-Dacă seiful la distanță este [[Obsidian Sync/Securitate și confidențialitate#Encryption|criptat integral]], colaboratorii trebuie să introducă parola de criptare la prima accesare a seifului la distanță partajat.
+Dacă seiful la distanță este [[Obsidian Sync/Securitate și confidențialitate#Criptare|criptat integral]], colaboratorii trebuie să introducă parola de criptare la prima accesare a seifului la distanță partajat.
 
 
 ![[Colaborează într-un seif partajat#Manage users|Colaborare]]

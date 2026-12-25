@@ -16,7 +16,7 @@ Sui tablet, si trova a sinistra, come su desktop, quando **Mostra barra multifun
 
 Ogni azione è rappresentata da un'icona nella barra multifunzione. Passando il mouse su queste icone verrà visualizzato un suggerimento, mentre selezionandole si attiverà l'azione associata. Su mobile, è possibile toccare queste icone per attivarle.
 
-Quando la barra multifunzione è nascosta, è possibile eseguire la maggior parte delle sue azioni dal [[Riquadro comandi]]. Il selettore vault, l'aiuto e le [[Impostazioni]] si trovano nel [[Gestisci vault|Profilo vault]] nella parte inferiore della barra laterale sinistra.
+Quando la barra multifunzione è nascosta, è possibile eseguire la maggior parte delle sue azioni dal [[Riquadro comandi]]. Il selettore vault, l'aiuto e le [[Impostazioni]] si trovano nel [[Gestisci casseforti|Profilo vault]] nella parte inferiore della barra laterale sinistra.
 
 ## Personalizzare la barra multifunzione
 
@@ -34,14 +34,14 @@ Nella versione desktop, è possibile personalizzare la barra multifunzione come 
 È possibile nascondere la barra multifunzione in uno dei seguenti modi:
 
 - Fare clic con il tasto destro sulla barra multifunzione e selezionare **Nascondi barra multifunzione**.
-- Nel menu dell'app, selezionare **Visualizza** → **Barra multifunzione**.
+- Nel menu dell'app, selezionare **Vista** → **Barra multifunzione**.
 - Aprire **[[Impostazioni]]** → **Interfaccia** e disattivare **Mostra barra multifunzione**.
 
 #### Mostrare la barra multifunzione
 
 Per mostrare la barra multifunzione sul lato sinistro della finestra, utilizzare uno dei seguenti metodi:
 
-- Nel menu dell'app, selezionare **Visualizza** → **Barra multifunzione**.
+- Nel menu dell'app, selezionare **Vista** → **Barra multifunzione**.
 - Fare clic con il tasto destro sull'interruttore della barra laterale sinistra ![[obsidian-icon-side-bar-left.svg#icon]] e selezionare **Barra multifunzione**.
 - Aprire **[[Impostazioni]]** → **Interfaccia** e attivare **Mostra barra multifunzione**.
 

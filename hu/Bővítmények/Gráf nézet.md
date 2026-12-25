@@ -6,7 +6,7 @@ description: 'A Gráfnézet egy alapbővítmény, amely lehetővé teszi a széf
 ---
 A gráf nézet egy [[Alap bővítmények|alap bővítmény]], amely lehetővé teszi a széfedben lévő jegyzetek közötti kapcsolatok vizualizálását.
 
-A gráf nézet megnyitásához kattints a **Gráf nézet megnyitása** elemre a [[Szalag|szalagon]].
+A gráf nézet megnyitásához nyisd meg a [[Parancspaletta|parancspalettát]], és futtasd a **Gráf nézet: Gráf nézet megnyitása** parancsot.
 
 - A körök a jegyzeteket, más néven _csomópontokat_ jelölik.
 - A vonalak a két csomópont közötti [[Belső hivatkozások|belső hivatkozásokat]] jelölik.
@@ -38,7 +38,7 @@ Ez a szakasz szabályozza, hogy mely csomópontok jelenjenek meg a gráfban.
 
 - A **Fájlok keresése** lehetővé teszi a jegyzetek szűrését keresési kifejezés alapján. A haladó keresési kifejezések írásáról a [[Keresés]] oldalon olvashatsz bővebben.
 - A **Címkék** kapcsoló meghatározza, hogy megjelenjenek-e a címkék a gráfban.
-- A **Csatolmányok** kapcsoló meghatározza, hogy megjelenjenek-e a csatolmányok a gráfban.
+- A **Mellékletek** kapcsoló meghatározza, hogy megjelenjenek-e a mellékletek a gráfban.
 - A **Csak létező fájlok megjelenítése** kapcsoló meghatározza, hogy csak a széfedben létező jegyzetek jelenjenek-e meg. Mivel egy jegyzetnek nem kell léteznie ahhoz, hogy hivatkozz rá, ez segíthet a gráfot a ténylegesen meglévő jegyzetekre korlátozni.
 - Az **Árva fájlok** kapcsoló meghatározza, hogy megjelenjenek-e a hivatkozás nélküli jegyzetek.
 
@@ -51,7 +51,7 @@ Hozz létre jegyzetcsoportokat, hogy színek segítségével megkülönböztesd 
 
 Új csoport létrehozása:
 
-1. Kattints az **Új könyvjelző-csoport** gombra.
+1. Kattints az **Új csoport** gombra.
 2. A keresőmezőbe írd be a csoporthoz hozzáadni kívánt jegyzetekre vonatkozó keresési kifejezést.
 3. Kattints a színes körre a csoport színének kiválasztásához.
 
@@ -62,7 +62,7 @@ A haladó keresési kifejezések írásáról a [[Keresés]] oldalon olvashatsz 
 Ez a szakasz szabályozza a csomópontok és hivatkozások megjelenítését a gráfban.
 
 - A **Nyilak** kapcsoló meghatározza, hogy megjelenjen-e az egyes hivatkozások iránya.
-- A **Szöveg áttetszősége** szabályozza az egyes jegyzetnevek szövegének átlátszóságát.
+- A **Szöveg elhalványulásának küszöbértéke** szabályozza az egyes jegyzetnevek szövegének átlátszóságát.
 - A **Csomópont mérete** szabályozza az egyes jegyzeteket jelölő körök méretét.
 - A **Kapcsolat vastagsága** szabályozza az egyes hivatkozások vonalvastagságát.
 - Az **Animáció** elindít egy [[#Időlépéses animáció indítása|időlépéses animációt]].
@@ -78,7 +78,7 @@ Ez a szakasz szabályozza a gráfban az egyes csomópontokra ható erőket.
 
 ## Időlépéses animáció indítása
 
-A jegyzetek és csatolmányok létrehozási idejük alapján időrendi sorrendben jelennek meg.
+A jegyzetek és mellékletek létrehozási idejük alapján időrendi sorrendben jelennek meg.
 
 ![[obsidian-graph-view.png#interface]]
 

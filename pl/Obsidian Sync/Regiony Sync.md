@@ -25,7 +25,7 @@ Na każdym urządzeniu korzystającym ze zdalnego sejfu otwórz **[[Ustawienia]]
 - **Pominięte foldery**
 - Ustawienia specyficzne dla urządzenia, takie jak **Nazwa urządzenia** i **Rozwiązywanie konfliktów**
 
-Zapoznaj się z [[Ustawienia synchronizacji i synchronizacja selektywna]], aby dowiedzieć się, co robi każde ustawienie i które z nich są domyślnie włączone.
+Zapoznaj się z [[Opcje synchronizacji i synchronizacja selektywna|Ustawienia synchronizacji i synchronizacja selektywna]], aby dowiedzieć się, co robi każde ustawienie i które z nich są domyślnie włączone.
 
 ## Zmiana regionu Sync
 
@@ -42,7 +42,7 @@ Aby zmienić region zdalnego sejfu, musisz odtworzyć sejf na innym serwerze Syn
 
 ![[Konfiguracja Obsidian Sync#Rozłączanie ze zdalnym sejfem]]
 
-Jeśli korzystasz z [[Plany i limity przechowywania|planu Standard]], będziesz musiał również [[Konfiguracja Obsidian Sync#Usuwanie zdalnego sejfu|usunąć zdalny sejf]] przed kontynuacją.
+Jeśli korzystasz z [[Plany i limity przechowywania|planu Standard]], będziesz musiał również [[Konfiguracja Obsidian Sync#Usuń zdalny sejf|usunąć zdalny sejf]] przed kontynuacją.
 
 ![[Konfiguracja Obsidian Sync#Tworzenie nowego zdalnego sejfu]]
 
@@ -50,10 +50,10 @@ Jeśli korzystasz z [[Plany i limity przechowywania|planu Standard]], będziesz 
 
 Po zakończeniu synchronizacji nowego zdalnego sejfu na pierwszym urządzeniu przejdź do każdego innego urządzenia, które korzystało ze starego zdalnego sejfu. Pracuj nad jednym urządzeniem na raz.
 
-1. Na urządzeniu [[Konfiguracja Obsidian Sync#Rozłączanie ze zdalnym sejfem|rozłącz się ze starym zdalnym sejfem]].
+1. Na urządzeniu [[Konfiguracja Obsidian Sync#Rozłącz ze zdalnym sejfem|rozłącz się ze starym zdalnym sejfem]].
 2. [[Konfiguracja Obsidian Sync#Synchronizacja zdalnego sejfu na innym urządzeniu|Połącz się z nowym zdalnym sejfem]]. Nie wybieraj jeszcze opcji **Rozpocznij synchronizację**.
 3. Ustaw **Synchronizację selektywną**, **Synchronizację ustawień sejfu** i **Pominięte foldery** zgodnie z ustawieniami, które zapisałeś dla tego urządzenia.
 4. Uruchom ponownie Obsidian. Na urządzeniu mobilnym lub tablecie może być konieczne wymuszenie zamknięcia aplikacji.
 5. Wybierz **Rozpocznij synchronizację** lub **Wznów** i poczekaj, aż synchronizacja się zakończy, zanim przejdziesz do następnego urządzenia.
 
-Ponadto możesz [[Konfiguracja Obsidian Sync#Usuwanie zdalnego sejfu|usunąć stary zdalny sejf]] po potwierdzeniu przejścia na nowy zdalny sejf i jego region.
+Ponadto możesz [[Konfiguracja Obsidian Sync#Usuń zdalny sejf|usunąć stary zdalny sejf]] po potwierdzeniu przejścia na nowy zdalny sejf i jego region.

@@ -106,7 +106,7 @@ Pentru a instala manual, copiază directoarele din `plugins/obsidian/skills/` î
 
 ## Cerințe
 
-Abilitatea `obsidian-cli` necesită aplicația desktop Obsidian activă cu [[Obsidian CLI#Install Obsidian CLI|Obsidian CLI activat]] și un agent care poate rula comenzi pe computerul tău.
+Abilitatea `obsidian-cli` necesită aplicația desktop Obsidian activă cu [[Obsidian CLI#Instalați Obsidian CLI|Obsidian CLI activat]] și un agent care poate rula comenzi pe computerul tău.
 
 Abilitățile Markdown, Baze și Canvas descriu doar formate de fișiere, așa că funcționează în orice agent care poate citi și scrie fișiere în seiful tău.
 

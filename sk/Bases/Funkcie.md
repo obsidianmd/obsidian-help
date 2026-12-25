@@ -4,18 +4,19 @@ publish: true
 mobile: true
 description: Táto stránka podrobne opisuje funkcie používané v Obsidian Bases na manipuláciu s dátami z vlastností vo filtroch a vzorcoch.
 ---
-Funkcie sa používajú v [[Úvod do Databáz|Databázach]] na manipuláciu s dátami z [[Vlastnosti|vlastností]] vo [[Zobrazenia#Filtre|filtroch]] a [[Vzorce|vzorcoch]]. Pozrite si referenciu [[Syntax Databáz|syntaxe databáz]], kde sa dozviete viac o tom, ako môžete funkcie používať.
+Funkcie sa používajú v [[Úvod do Databáz|Databázach]] na manipuláciu s dátami z [[Úprava a formátovanie/Vlastnosti|vlastností]] vo [[Zobrazenia#Filtre|filtroch]] a [[Vzorce|vzorcoch]]. Pozrite si referenciu [[Syntax Databáz|syntaxe databáz]], kde sa dozviete viac o tom, ako môžete funkcie používať.
 
 Funkcie databáz sa riadia správaním JavaScriptu. Kompletnú referenčnú dokumentáciu nájdete na [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference).
 
 Okrem [[Funkcie#Globálne|globálnych]] funkcií väčšina funkcií závisí od typu hodnoty, ktorú chcete upraviť:
 
-- [[Funkcie#Typ Any|Any]]
+- [[Funkcie#Ľubovoľný typ|Ľubovoľný]]
 - [[Funkcie#Typ Dátum|Dátum]]
 - [[Funkcie#Typ Reťazec|Reťazec]]
 - [[Funkcie#Typ Číslo|Číslo]]
 - [[Funkcie#Typ Zoznam|Zoznam]]
 - [[Funkcie#Typ Odkaz|Odkaz]]
+- [[Funkcie#Typ URL|URL]]
 - [[Funkcie#Typ Súbor|Súbor]]
 - [[Funkcie#Typ Objekt|Objekt]]
 - [[Funkcie#Typ Regulárny výraz|Regulárny výraz]]
@@ -41,7 +42,7 @@ Globálne funkcie sa používajú bez typu.
 
 `duration(value: string): duration`
 
-- Parsuje reťazec ako trvanie. Pozrite si [[Syntax Databáz#Dátumová aritmetika|sekciu dátumovej aritmetiky]] pre formát reťazca `value`.
+- Parsuje reťazec ako trvanie. Pozrite si [[Syntax Databáz#Aritmetika s dátumami|sekciu dátumovej aritmetiky]] pre formát reťazca `value`.
 - Explicitné parsovanie nie je potrebné pri dátumovej aritmetike (napríklad `now() + '1d'`), ale je potrebné pri vykonávaní aritmetiky s trvaniami (napríklad `now() + (duration('1d') * 2)`).
 - Pri vykonávaní aritmetiky trvaní so skalármi musí byť trvanie na ľavej strane. Napríklad `duration('5h') * 2` namiesto `2 * duration('5h')`.
 
@@ -65,7 +66,7 @@ Globálne funkcie sa používajú bez typu.
 - `condition` je výraz na vyhodnotenie.
 - `trueResult` je výstup, ak je `condition` pravdivá.
 - `falseResult` je voliteľný výstup, ak je `condition` nepravdivá. Ak je vynechaný, predvolená hodnota je `null`.
-- Vráti `trueResult`, ak je `condition` pravdivá alebo je pravdivá hodnota, inak vráti `falseResult`.
+- Vráti `trueResult`, ak je hodnota `condition` pravdivá alebo sa pri prevode na logickú hodnotu vyhodnotí ako `true`. Inak vráti `falseResult`.
 - Príklad: `if(isModified, "Modified", "Unmodified")`
 
 ### `image()`
@@ -84,10 +85,11 @@ Globálne funkcie sa používajú bez typu.
 
 ### `link()`
 
-`link(path: string | file, display?: value): Link`
+`link(path: string | file, display?: value): Link | URL`
 
 - Parsuje reťazec `path` a vráti objekt Link, ktorý sa vykreslí ako odkaz na danú cestu.
-- Voliteľne zadajte parameter `display` na nastavenie zobrazeného textu odkazu.
+- Ak je `path` adresa URL, vráti objekt URL.
+- Voliteľne zadajte parameter `display` na nastavenie zobrazovaného textu odkazu.
 
 ### `list()`
 
@@ -139,7 +141,7 @@ Globálne funkcie sa používajú bez typu.
 - Vráti náhodné číslo medzi 0 a 1.
 - Generovanie čísla sa obnoví vždy, keď sa načíta zobrazenie. Navigácia medzi zobrazeniami zmení náhodné číslo.
 
-## Typ Any
+## Ľubovoľný typ
 
 Funkcie, ktoré môžete použiť s akoukoľvek hodnotou. To zahŕňa reťazce (napr. `"hello"`), čísla (napr. `42`), zoznamy (napr. `[1,2,3]`), objekty a ďalšie.
 
@@ -147,7 +149,7 @@ Funkcie, ktoré môžete použiť s akoukoľvek hodnotou. To zahŕňa reťazce (
 
 `any.isTruthy(): boolean`
 
-- Vráti hodnotu pretypovanú na boolean.
+- Vráti hodnotu prevedenú na logickú hodnotu.
 - Príklad: `(1).isTruthy()` vráti `true`.
 
 ### `isType()`
@@ -166,7 +168,7 @@ Funkcie, ktoré môžete použiť s akoukoľvek hodnotou. To zahŕňa reťazce (
 
 ## Typ Dátum
 
-Funkcie, ktoré môžete použiť s dátumom a časom, ako napríklad `date("2025-05-27")`. Porovnávanie dátumov je možné pomocou [[Syntax Databáz#Dátumová aritmetika|dátumovej aritmetiky]].
+Funkcie, ktoré môžete použiť s dátumom a časom, ako napríklad `date("2025-05-27")`. Porovnávanie dátumov je možné pomocou [[Syntax Databáz#Aritmetika s dátumami|dátumovej aritmetiky]].
 
 ### Polia
 
@@ -336,7 +338,7 @@ Funkcie, ktoré môžete použiť s postupnosťou znakov, ako napríklad `"hello
 
 `string.trim(): string`
 
-- Odstráni medzery z oboch koncov reťazca.
+- Odstráni biele znaky z oboch koncov reťazca.
 - Príklad: `"  hi  ".trim()` vráti `"hi"`.
 
 ## Typ Číslo
@@ -522,6 +524,10 @@ Funkcie, ktoré môžete použiť na odkaz. Odkazy je možné vytvoriť zo súbo
 
 - Vráti `true`, ak súbor reprezentovaný `link` má odkaz na `file`.
 
+## Typ URL
+
+Funkcie, ktoré môžete použiť s adresou URL, ako napríklad `link("https://obsidian.md")`. S adresami URL môžete použiť všetky funkcie [[Funkcie#Typ Reťazec|typu Reťazec]]. Funkcie [[Funkcie#Typ Odkaz|typu Odkaz]] s nimi použiť nemôžete.
+
 ## Typ Súbor
 
 Funkcie, ktoré môžete použiť so súborom v trezore.
@@ -539,7 +545,7 @@ Pre súbory sú dostupné nasledujúce polia:
 | `file.ext`        | `string` | Prípona tohto súboru.                                       |
 | `file.size`       | `number` | Veľkosť tohto súboru v bajtoch.                             |
 | `file.properties` | `object` | Vlastnosti poznámky tohto súboru.                           |
-| `file.tags`       | `list`   | Značky tohto súboru. Zahŕňa inline značky.                  |
+| `file.tags`       | `list`   | Značky tohto súboru vrátane značiek v texte.                |
 | `file.links`      | `list`   | Interné odkazy v tomto súbore.                              |
 | `file.ctime`      | `date`   | Časová pečiatka vytvorenia tohto súboru.                    |
 | `file.mtime`      | `date`   | Časová pečiatka poslednej úpravy tohto súboru.              |
@@ -548,7 +554,7 @@ Pre súbory sú dostupné nasledujúce polia:
 
 `file.asLink(display?: string): Link`
 
-- `display` je voliteľný zobrazený text pre odkaz.
+- `display` je voliteľný zobrazovaný text odkazu.
 - Vráti objekt Link, ktorý sa vykreslí ako funkčný odkaz.
 - Príklad: `file.asLink()`
 

@@ -1,11 +1,11 @@
 ---
 permalink: plugins/command-palette
 ---
-[[Komentovalikko]]-[[Sisäänrakennetut lisäosat|lisäosa]] antaa sinun suorittaa minkä tahansa komennon suoraan näppäimistöltäsi. Sen avulla voit myös selata kaikkia käytettävissä olevia komentoja ja niiden [[Pikanäppäimet|pikanäppäimiä]].
+Komentovalikko-[[Sisäänrakennetut lisäosat|lisäosa]] antaa sinun suorittaa minkä tahansa komennon suoraan näppäimistöltäsi. Sen avulla voit myös selata kaikkia käytettävissä olevia komentoja ja niiden [[Pikanäppäimet|pikanäppäimiä]].
 
 Komennon suorittaminen komentovalikosta:
 
-1. Paina `Ctrl+P` (tai `Cmd+P` macOS:ssä) avataksesi komentovalikon. Voit avata sen myös [[Nauha|nauhavalikosta]] komentovalikon kuvakkeella ![[lucide-terminal.svg#icon]].
+1. Paina `Ctrl+P` (tai `Cmd+P` macOS:ssä) avataksesi komentovalikon.
 2. Kirjoita suoritettavan komennon nimi.
 3. Siirry komentoon nuolinäppäimillä.
 4. Paina `Enter`.
@@ -22,7 +22,7 @@ Joitakin komentoja voi hakea myös samaa tarkoittavilla sanoilla. Esimerkiksi ha
 Voit kiinnittää usein käytettyjä komentoja komentovalikon yläosaan, jotta pääset niihin nopeasti käsiksi ilman niiden nimen kirjoittamista.
 
 > [!tip] Vinkki
-> Jos haluat suorittaa usein käytettyjä komentoja nopeasti, voit myös [[Pikanäppäimet#Aseta pikanäppäin|asettaa niille pikanäppäimiä]].
+> Jos haluat suorittaa usein käytettyjä komentoja nopeasti, voit myös [[Pikanäppäimet#Pikanäppäimen asettaminen|asettaa niille pikanäppäimiä]].
 
 ### Kiinnitä komento
 

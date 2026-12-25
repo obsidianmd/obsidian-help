@@ -10,7 +10,9 @@ Tìm kiếm là một [[Plugin cốt lõi|plugin cốt lõi]] giúp bạn tìm d
 
 Theo mặc định, bạn có thể tìm thấy Tìm kiếm ở thanh bên trái ![[lucide-search.svg#icon]]. Bạn cũng có thể mở Tìm kiếm bằng cách nhấn `Ctrl+Shift+F` (Windows/Linux) hoặc `Command+Shift+F` (macOS).
 
-- **Tìm kiếm văn bản đã chọn**: Nếu bạn chọn văn bản trong trình chỉnh sửa và mở Tìm kiếm bằng phím tắt, Tìm kiếm sẽ hiển thị kết quả tìm kiếm cho văn bản đã chọn.
+Để chỉ tìm kiếm trong ghi chú đang mở, hãy dùng [[Tìm Kiếm và Thay Thế]].
+
+- **Tìm kiếm văn bản đã chọn**: Nếu bạn chọn văn bản trong trình soạn thảo và mở Tìm kiếm bằng phím tắt, Tìm kiếm sẽ hiển thị kết quả tìm kiếm cho văn bản đã chọn.
 - **Tìm kiếm các từ khóa gần đây**: Mở Tìm kiếm với trường tìm kiếm trống để liệt kê các từ khóa tìm kiếm gần đây. Nhấp vào bất kỳ từ khóa nào để sử dụng lại.
 
 > [!info] Tệp bị loại trừ
@@ -18,10 +20,10 @@ Theo mặc định, bạn có thể tìm thấy Tìm kiếm ở thanh bên trái
 
 ## Từ khóa tìm kiếm
 
-Từ khóa tìm kiếm là từ hoặc cụm từ mà bạn nhập vào trường tìm kiếm. Học cách viết từ khóa tìm kiếm hiệu quả có thể giúp bạn nhanh chóng tìm thấy những gì bạn đang tìm, ngay cả trong các kho lớn. Obsidian chỉ tìm kiếm nội dung của ghi chú và canvas.
+Từ khóa tìm kiếm là từ hoặc cụm từ mà bạn nhập vào trường tìm kiếm. Học cách viết từ khóa tìm kiếm hiệu quả có thể giúp bạn nhanh chóng tìm thấy những gì bạn đang tìm, ngay cả trong các kho lớn. Obsidian chỉ tìm kiếm nội dung của ghi chú và Canvas.
 
 > [!tip]- Tìm kiếm đường dẫn và tên tệp
-> Theo mặc định, bạn chỉ có thể tìm kiếm đường dẫn và tên tệp của ghi chú và canvas. Để tìm kiếm đường dẫn hoặc tên tệp của bất kỳ tệp nào trong kho, hãy sử dụng toán tử `path` hoặc `file`.
+> Theo mặc định, bạn chỉ có thể tìm kiếm đường dẫn và tên tệp của ghi chú và Canvas. Để tìm kiếm đường dẫn hoặc tên tệp của bất kỳ tệp nào trong kho, hãy sử dụng toán tử `path` hoặc `file`.
 
 Mỗi từ trong từ khóa tìm kiếm được khớp độc lập trong mỗi tệp. Để tìm kiếm một cụm từ chính xác, hãy đặt nó trong dấu ngoặc kép, ví dụ `"star wars"`. Để tìm kiếm văn bản có dấu ngoặc kép trong một cụm từ chính xác, bạn có thể _thoát_ dấu ngoặc kép bằng cách thêm dấu gạch chéo ngược (`\`) trước dấu ngoặc kép, ví dụ `"they said \"hello\" to each other"`.
 
@@ -36,7 +38,7 @@ Bạn thậm chí có thể kết hợp cả hai trong cùng một từ khóa t�
 
 Bạn có thể sử dụng dấu ngoặc đơn để kiểm soát mức độ ưu tiên của mỗi biểu thức.
 
-- `meeting (work OR meetup) personal` trả về các tệp chứa `meeting`, `personal`, và `work` hoặc `meetup`.
+- `meeting (work OR meetup) personal` trả về các tệp chứa cả `meeting` và `personal`, đồng thời chứa `work` hoặc `meetup`.
 
 Để loại trừ, hoặc phủ định, một từ khỏi kết quả tìm kiếm, thêm dấu gạch ngang (`-`) trước nó:
 
@@ -117,10 +119,10 @@ Cài đặt này có thể bật/tắt. Nếu biểu tượng **Khớp chữ hoa
 Các tùy chọn có sẵn sau:
 
 - Mức độ liên quan
-- Sắp xếp theo tên tệp (A đến Z)
-- Sắp xếp theo tên tệp (Z đến A)
-- Sắp xếp theo thời gian chỉnh sửa (mới đến cũ)
-- Sắp xếp theo thời gian chỉnh sửa (cũ đến mới)
+- Tên tệp (A đến Z)
+- Tên tệp (Z đến A)
+- Thời gian chỉnh sửa (mới đến cũ)
+- Thời gian chỉnh sửa (cũ đến mới)
 - Thời gian tạo (mới đến cũ)
 - Thời gian tạo (cũ đến mới)
 
@@ -140,7 +142,7 @@ Bạn thậm chí có thể kết hợp biểu thức chính quy với các toá
 
 - `path:/\d{4}-\d{2}-\d{2}/` trả về các tệp có ngày trong đường dẫn tệp.
 
-Để biết thêm thông tin về cách viết biểu thức chính quy, hãy tham khảo [Hướng dẫn Regex thực hành](https://www.freecodecamp.org/news/practical-regex-guide-with-real-life-examples/) của FreeCodeCamp hoặc [Biểu thức chính quy](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) của Mozilla.
+Để biết thêm thông tin về cách viết biểu thức chính quy, hãy tham khảo [Hướng dẫn thực hành biểu thức chính quy](https://www.freecodecamp.org/news/practical-regex-guide-with-real-life-examples/) của FreeCodeCamp hoặc [Biểu thức chính quy](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) của Mozilla.
 
 > [!info]+ Biểu thức chính quy theo phong cách JavaScript
 > Biểu thức chính quy có nhiều phong cách khác nhau có thể trông khác nhau. Obsidian sử dụng biểu thức chính quy theo phong cách JavaScript.

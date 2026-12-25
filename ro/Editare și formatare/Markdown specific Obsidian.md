@@ -27,16 +27,16 @@ Obsidian acceptă [CommonMark](https://commonmark.org/), [GitHub Flavored Markdo
 | --------------- | --------------------------------------------------------------------- |
 | `[[Link]]`      | [[Legături interne\|Legături interne]]                                                    |
 | `![[Link]]`     | [[Încorporează fișiere\|Încorporarea fișierelor]]                                                       |
-| `![[Link#^id]]` | [[Legături interne#Link to a block in a note\|Referințe la blocuri]]        |
-| `^id`           | [[Legături interne#Link to a block in a note\|Definirea unui bloc]]        |
-| `[^id]`         | [[Sintaxă de bază pentru formatare#Footnotes\|Note de subsol]]                      |
-| `%%Text%%`      | [[Sintaxă de bază pentru formatare#Comments\|Comentarii]]                        |
-| `~~Text~~`      | [[Sintaxă de bază pentru formatare#Bold, italics, highlights\|Tăiere text]] |
-| `==Text==`      | [[Sintaxă de bază pentru formatare#Bold, italics, highlights\|Evidențieri]]     |
-| `` ``` ``       | [[Sintaxă de bază pentru formatare#Code blocks\|Blocuri de cod]]                  |
-| `- [ ]`         | [[Sintaxă de bază pentru formatare#Task lists\|Sarcină nefinalizată]]               |
-| `- [x]`         | [[Sintaxă de bază pentru formatare#Task lists\|Sarcină finalizată]]                |
+| `![[Link#^id]]` | [[Legături interne#Creează o legătură către un bloc dintr-o însemnare\|Referințe la blocuri]]        |
+| `^id`           | [[Legături interne#Creează o legătură către un bloc dintr-o însemnare\|Definirea unui bloc]]        |
+| `[^id]`         | [[Sintaxă de bază pentru formatare#Note de subsol\|Note de subsol]]                      |
+| `%%Text%%`      | [[Sintaxă de bază pentru formatare#Comentarii\|Comentarii]]                        |
+| `~~Text~~`      | [[Sintaxă de bază pentru formatare#Aldin, cursiv, evidențieri\|Tăiere text]] |
+| `==Text==`      | [[Sintaxă de bază pentru formatare#Aldin, cursiv, evidențieri\|Evidențieri]]     |
+| `` ``` ``       | [[Sintaxă de bază pentru formatare#Blocuri de cod\|Blocuri de cod]]                  |
+| `- [ ]`         | [[Sintaxă de bază pentru formatare#Liste de sarcini\|Sarcină nefinalizată]]               |
+| `- [x]`         | [[Sintaxă de bază pentru formatare#Liste de sarcini\|Sarcină finalizată]]                |
 | `> [!note]`     | [[Explicații\|Explicații]]                                                          |
-| (vezi legătura)      | [[Sintaxă avansată de formatare#Tables\|Tabele]]                         |
+| (vezi legătura)      | [[Sintaxă avansată de formatare#Tabele\|Tabele]]                         |
 
 Unele dintre acestea, precum legăturile interne, comentariile și evidențierile, sunt specifice Obsidian. Alte aplicații Markdown le pot afișa ca text simplu.

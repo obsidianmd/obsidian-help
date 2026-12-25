@@ -6,7 +6,7 @@ aliases:
 Obsidian-mobilappen for Android gir kraftige notatfunksjoner til Android-enheten din. Du kan laste den ned fra [Google Play](https://play.google.com/store/apps/details?id=md.obsidian) eller som en [APK-fil](https://obsidian.md/download).
 Den støtter Android versjon 6.0 og nyere.
 
-Denne siden dekker Android-spesifikke funksjoner, inkludert widgeter, hurtiginnstillingsfliser og snarveier.
+Denne siden dekker Android-spesifikke funksjoner, inkludert alternativer for hvelvlagring, hurtiginnstillingsfliser og app-snarveier. Se også [[Widgeter]] og [[Hurtignotat]].
 
 ## Sync
 
@@ -37,63 +37,13 @@ Med dette alternativet kan du bruke [[Introduksjon til Obsidian Sync|Obsidian Sy
 > [!warning] Avinstallering av Obsidian vil slette lokale notater hvis du bruker app-lagring
 > Hvis du bruker alternativet **App-lagring** vil lokale hvelvdata bli slettet hvis du avinstallerer appen. Obsidian-hvelv-dataene dine på andre enheter vil ikke bli slettet.
 
-## Widgeter
-
-Obsidian for Android tilbyr flere widget-alternativer for rask tilgang til hvelvene og notatene dine fra startskjermen. Tilgjengelige widgeter inkluderer:
-
-- **Vis notat** — Vis et notat og innholdet på startskjermen. Widgeten gjengir vanlig Markdown-formatering, skjuler startmetadata og begrenses til 500 linjer. Trykk på widgeten for å åpne det valgte notatet.
-- **Nytt notat** — Opprett et nytt notat i et hvelv.
-- **Daglig notat** — Åpne dagens daglige notat.
-- **Søk** — Åpne søk i et hvelv.
-- **Åpne Obsidian** — Start Obsidian-appen.
-
-### Legge til en widget
-
-1. Trykk og hold på et tomt område på startskjermen.
-2. Velg **Widgeter**.
-3. Finn Obsidian, og velg deretter widgeten du vil legge til.
-
-> [!note] Merk
-> Obsidian-widgeter kan endres i størrelse og har en standardstørrelse på 2x1. For å endre størrelsen på en widget, trykk og hold den, og dra deretter i håndtakene for størrelseendring.
-
-Du kan legge til flere widgeter av samme type for å åpne forskjellige notater eller kjøre forskjellige søk.
-
-### Tilpasse widgeter
-
-For å konfigurere en widget, trykk og hold den på startskjermen, og velg deretter **Rediger** eller **Konfigurer**.
-
-> [!note] Merk
-> Når du velger et hvelv, velg ett fra listen, eller velg **Gjeldende åpent hvelv** for å bruke det hvelvet som er åpent når du bruker widgeten.
->
-> **Gjeldende åpent hvelv** er tilgjengelig for widgetene Nytt notat, Daglig notat og Søk.
->
-> ![[android-currently-open-vault-selection.png|400]]
-
-Konfigurasjonsalternativer for **Vis notat**-widgeten:
-
-![[android-view-note-configuration.png|400]]
-
-Konfigurasjonsalternativer for **Nytt notat**-widgeten:
-
-![[android-new-note-configuration.png|400]]
-
-Konfigurasjonsalternativer for **Daglig notat**-widgeten:
-
-![[android-daily-note-configuration.png|400]]
-
-Konfigurasjonsalternativer for **Søk**-widgeten:
-
-![[android-search-configuration.png|400]]
-
-> [!note] Oppgradering fra en tidligere versjon
-> Widgeter opprettet i en tidligere versjon kan vise **Trykk for å åpne Obsidian én gang for å oppdatere**. Åpne Obsidian for å fullføre oppdateringen av dem.
-
 ## Hurtiginnstillingsfliser
 
 Krever Android 7.0 eller nyere.
 
 Legg til en Obsidian-hurtiginnstillingsflis for rask tilgang til appen fra varslingspanelet.
 
+- **Hurtignotat 1–4** — Åpne [[Hurtignotat]] med en konfigurert plassering eller type for hurtignotatet.
 - **Åpne notat** — Åpne et bestemt notat.
 - **Nytt notat** — Opprett et nytt notat.
 - **Daglig notat** — Åpne dagens daglige notat.
@@ -108,7 +58,7 @@ Flisene bruker de samme alternativene som de tilsvarende widgetene. **Åpne nota
 ### Legge til en flis
 
 1. Åpne varslingspanelet, vanligvis ved å sveipe ned fra statuslinjen. Du må kanskje sveipe en gang til for å se flere alternativer.
-2. Velg **Rediger** i hurtiginnstillingsflisene.
+2. Marker **Rediger** i hurtiginnstillingsflisene.
 3. Finn en Obsidian-flis, og dra den dit du vil ha den.
 4. For å konfigurere en flis, trykk og hold den.
 
@@ -130,8 +80,8 @@ Tilgjengelige snarveier:
 
 - **Nytt notat** — Opprett et nytt notat i hvelvet ditt.
 - **Administrer hvelv** — Åpne hvelvvelgeren for å bytte hvelv.
-- **I dag** — Åpne dagens daglige notat. (Krever kjerneutvidelsen Daglige notater)
-- **Nytt unikt notat** — Opprett et nytt unikt notat. (Krever kjerneutvidelsen Unik notatoppretter)
+- **I dag** — Åpne dagens daglige notat. (Krever grunntillegget Daglige notater)
+- **Nytt unikt notat** — Opprett et nytt unikt notat. (Krever grunntillegget Unike notater)
 
 ![[android-app-shortcuts.png|400]]
 

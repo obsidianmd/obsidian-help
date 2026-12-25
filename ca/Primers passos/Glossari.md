@@ -21,7 +21,7 @@ Una **ordre** és una acció que es pot realitzar seleccionant-la des de la [[Pa
 
 ## Metadades inicials
 
-Les metadades inicials són una manera de definir [[#propietat|propietats]] afegint [YAML](https://yaml.org/) o [JSON](https://www.json.org/) a la part superior de la nota. Consulta també [[Propietats#Format de propietat|Format de propietat]].
+Les metadades inicials són una manera de definir [[#propietat|propietats]] afegint [YAML](https://yaml.org/) o [JSON](https://www.json.org/) a la part superior de la nota. Consulta també [[Propietats#Format de les propietats|Format de propietat]].
 
 ## Gràfic
 

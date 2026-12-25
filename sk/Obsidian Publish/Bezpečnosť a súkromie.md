@@ -13,7 +13,7 @@ Pre lepšiu kontrolu prístupu k vašej publikovanej stránke nastavte heslo str
 
 ### Pridanie hesla stránky
 
-1. Na paneli nástrojov, naľavo od okna aplikácie, kliknite na **Publikovať zmeny** ![[lucide-send.svg#icon]].
+1. Otvorte [[Paleta príkazov|paletu príkazov]] a spustite príkaz **Publikovať: Publikovať zmeny**.
 2. V dialógovom okne **Publikovať zmeny** kliknite na **Zmeniť možnosti stránky** ![[lucide-cog.svg#icon]].
 3. V časti **Iné nastavenia stránky**, vedľa **Heslá**, kliknite na **Spravovať**.
 4. Kliknite na **Nové heslo**.
@@ -23,7 +23,7 @@ Pre lepšiu kontrolu prístupu k vašej publikovanej stránke nastavte heslo str
 
 ### Odstránenie hesla stránky
 
-1. Na paneli nástrojov, naľavo od okna aplikácie, kliknite na **Publikovať zmeny** ![[lucide-send.svg#icon]].
+1. Otvorte [[Paleta príkazov|paletu príkazov]] a spustite príkaz **Publikovať: Publikovať zmeny**.
 2. V dialógovom okne **Publikovať zmeny** kliknite na **Zmeniť možnosti stránky** ![[lucide-cog.svg#icon]].
 3. V časti **Iné nastavenia stránky**, vedľa **Heslá**, kliknite na **Spravovať**.
 5. Kliknite na ikonu krížika vedľa hesla, ktoré chcete odstrániť.
@@ -43,9 +43,9 @@ Obsidian má zmluvu so spoločnosťou [Cloudflare](https://www.cloudflare.com) n
 
 Na reguláciu prístupu k Obsidian Publish vo vašej sieti je potrebné spravovať nasledujúce domény:
 
-- Frontend: `publish.obsidian.md`
-- Backend: `publish-main.obsidian.md`
+- Klientska časť: `publish.obsidian.md`
+- Serverová časť: `publish-main.obsidian.md`
 
 Okrem toho backendové služby využívajú nasledujúce subdomény: `publish-xx.obsidian.md`, kde `xx` je číslo v rozsahu od `1 - 100`.
 
-> [!tip] Ak to váš firewallový systém podporuje, odporúčame pridať na whitelist `publish-*.obsidian.md`, aby sa zohľadnilo naše priebežné rozširovanie subdomén.
+> [!tip] Ak to váš firewallový systém podporuje, odporúčame pridať `publish-*.obsidian.md` do zoznamu povolených domén, aby sa zohľadnilo naše priebežné rozširovanie subdomén.

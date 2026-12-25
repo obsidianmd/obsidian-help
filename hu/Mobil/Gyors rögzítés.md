@@ -118,7 +118,7 @@ A Hangfelvétel a következő nyelveken képes átírni a beszédet. Egyes eszk�
 
 Szöveg rögzítéséhez:
 
-1. Adja hozzá a **Gyors rögzítés** widgetet a kezdőképernyőhöz, vagy adja hozzá a **Gyors rögzítés** [[Android#Gyorsbeállítás csempék|Gyorsbeállítás csempéinek]] (**Gyors rögzítés 1**-től **Gyors rögzítés 4**-ig) egyikét az értesítési panelhez.
+1. Adja hozzá a **Gyors rögzítés** widgetet a kezdőképernyőhöz, vagy adja hozzá a **Gyors rögzítés** [[Android#Gyorsbeállítások csempék|Gyorsbeállítás csempéinek]] (**Gyors rögzítés 1**-től **Gyors rögzítés 4**-ig) egyikét az értesítési panelhez.
 2. Koppintson a widgetre vagy a Gyorsbeállítás csempére a Gyors rögzítés megnyitásához.
 3. Írja be a szöveget.
 4. A szöveg mentési helyének módosításához koppintson a rögzítési helyre a képernyő tetején, és válasszon másik helyet.

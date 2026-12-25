@@ -18,7 +18,7 @@ Redigerarens verktygsfält är raden med knappar ovanför tangentbordet. Svep å
 
 Som standard har det dessa knappar:
 
-- ![[lucide-paperclip.svg#icon]] **Infoga bilaga** lägger till en fil, teckning, skanning eller bild. Se [[Bilagor#Lägg till en bilaga på mobilen|Lägg till en bilaga på mobilen]].
+- ![[lucide-paperclip.svg#icon]] **Infoga bilaga** lägger till en fil, teckning, skanning eller bild. Se [[Bilagor#Lägg till en bilaga på mobil|Lägg till en bilaga på mobilen]].
 - ![[lucide-command.svg#icon]] **Kommandon** öppnar en sökbar lista med kommandon.
 - ![[lucide-link.svg#icon]] **Lägg till länk** lägger till en [[Interna länkar|intern länk]]. Tryck och håll för att lägga till en inbäddning eller extern länk istället.
 - ![[lucide-undo-2.svg#icon]] **Ångra** och ![[lucide-redo-2.svg#icon]] **Gör om** stegar bakåt och framåt genom dina redigeringar.

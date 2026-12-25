@@ -51,7 +51,7 @@ Obsidian kan bygge en `open`-URI for det aktive notatet, slik at du ikke trenger
 
 Du kan kopiere Obsidian-URLen på en av disse måtene:
 
-- I [[Kommandopalett|kommandopaletten]], velg **Kopier Obsidian-URL for gjeldende fil**.
+- I [[Kommandovelger|kommandopaletten]], velg **Kopier Obsidian-URL for gjeldende fil**.
 - I notatet, velg **Flere valg** ![[lucide-more-horizontal.svg#icon]], og velg deretter **Kopier sti → som Obsidian-URL**. Se [[Flere valg-meny]].
 - På skrivebordet, høyreklikk en fil i [[Filutforsker|filutforskeren]], og velg deretter **Kopier sti → som Obsidian-URL**.
 

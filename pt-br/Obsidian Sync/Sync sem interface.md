@@ -6,7 +6,7 @@ description: O Obsidian Sync oferece um cliente headless para sincronizar cofres
 ---
 O [[Introdução ao Obsidian Sync|Obsidian Sync]] oferece um cliente headless para sincronizar cofres sem usar o aplicativo desktop. Útil para pipelines de CI, agentes e fluxos de trabalho automatizados. Sincronize as últimas alterações ou mantenha os arquivos continuamente atualizados.
 
-Instale o [[Sync sem interface|Obsidian Headless]] **(beta aberto)** para interagir com o [[Introdução ao Obsidian Sync|Obsidian Sync]] pela linha de comando sem o aplicativo desktop do Obsidian. O Sync sem interface usa as mesmas [[Segurança e privacidade|proteções de criptografia e privacidade]] do aplicativo desktop, incluindo criptografia de ponta a ponta.
+Instale o [[Obsidian Headless]] **(beta aberto)** para interagir com o [[Introdução ao Obsidian Sync|Obsidian Sync]] pela linha de comando sem o aplicativo desktop do Obsidian. O Sync sem interface usa as mesmas [[Segurança e privacidade|proteções de criptografia e privacidade]] do aplicativo desktop, incluindo criptografia de ponta a ponta.
 
 ## Início rápido
 
@@ -14,7 +14,7 @@ Instale o [[Sync sem interface|Obsidian Headless]] **(beta aberto)** para intera
 > 1. Sempre faça backup dos seus dados antes de começar, caso algo inesperado aconteça.
 > 2. Não use *ambos* o Sync do aplicativo desktop e o Sync sem interface no mesmo dispositivo, pois isso pode causar conflitos de dados. Use apenas um método de sincronização por dispositivo.
 
-Instale o [[Sync sem interface|Obsidian Headless]] **(beta aberto)**:
+Instale o [[Obsidian Headless]] **(beta aberto)**:
 
 ```shell
 npm install -g obsidian-headless

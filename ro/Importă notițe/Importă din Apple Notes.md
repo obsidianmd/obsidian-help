@@ -16,10 +16,10 @@ Vei avea nevoie de modulul oficial Obsidian [[Importator]], pe care îl poți [i
 1. Deschide **[[Setări]]**.
 2. Mergi la **Module comunitare** și [instalează Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Activează modulul Importer.
-4. Deschide modulul **Importer** folosind paleta de comenzi sau iconița din panglică.
+4. Deschide Importer din Setări sau folosind [[Paleta de comenzi]].
 5. La **Format fișier** alege **Apple Notes**.
 6. Selectează **Importă**.
-7. Selectează **Open** în fereastra pop-up intitulată `Select the "group.com.apple.notes" folder to allow Obsidian to read Apple Notes data`.
+7. Selectează **Deschideți** în fereastra pop-up intitulată `Select the "group.com.apple.notes" folder to allow Obsidian to read Apple Notes data`.
 8. Revizuiește șablonul generat și previzualizează exemple din notele tale.
 9. Selectează **Importă** și așteaptă finalizarea importului.
 
@@ -31,7 +31,7 @@ Vei avea nevoie de modulul oficial Obsidian [[Importator]], pe care îl poți [i
 
 Modulul Obsidian Importer acceptă aproape toate tipurile de conținut din Apple Notes. Aceasta include tabele, imagini, desene, scanări, PDF-uri și legături introduse în iOS 17.
 
-> [!Warning] Avertisment
+> [!Warning]
 > Notele protejate prin parolă sunt criptate de Apple, așa că trebuie deblocate înainte de a fi importate. Orice notă blocată va fi omisă.
 
 ### Scanări
@@ -46,7 +46,7 @@ Apple stochează scanările în diverse formate, în funcție de modul în care 
 
 Folosește [[Șabloane pentru importator|șabloanele Importer]] pentru a configura complet modul în care sunt importate datele tale din Apple Notes.
 
-![[Șabloane pentru importator#Variables]]
+![[Șabloane pentru importator#Variabile]]
 
 În plus, Apple Notes oferă următoarea variabilă.
 

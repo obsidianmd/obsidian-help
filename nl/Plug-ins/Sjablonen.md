@@ -11,7 +11,7 @@ Sjablonen is een [[Ingebouwde plug-ins|kernplug-in]] waarmee je vooraf gedefinie
 ## Je sjabloonmap instellen
 
 1. Selecteer linksonder **[[Instellingen]]** ![[lucide-cog.svg#icon]].
-2. Voer onder **Ingebouwde plug-ins → Sjablonen → Sjabloonmaplocatie** de map in die je sjablonen bevat.
+2. Voer onder **Kernplug-ins → Sjablonen → Sjabloonmaplocatie** de map in die je sjablonen bevat.
 
 ## Sjabloonvariabelen
 
@@ -29,7 +29,7 @@ Om een indelingsreeks in te stellen, voeg je een dubbele punt (`:`) toe gevolgd 
 
 Je kunt `{{date}}` en `{{time}}` op dezelfde manier gebruiken met indelingsreeksen, bijvoorbeeld `{{time:YYYY-MM-DD}}`.
 
-Je kunt de standaard datum- en tijdsindeling wijzigen onder **[[Instellingen]] → Ingebouwde plug-ins → Sjablonen → Datumindeling** en **[[Instellingen]] → Ingebouwde plug-ins → Sjablonen → Tijdsindeling**. ^template-settings-date-time-formatting
+Je kunt de standaard datum- en tijdsindeling wijzigen onder **[[Instellingen]] → Kernplug-ins → Sjablonen → Datumindeling** en **[[Instellingen]] → Kernplug-ins → Sjablonen → Tijdsindeling**. ^template-settings-date-time-formatting
 
 > [!tip]- Datum- en tijdvariabelen gebruiken in andere plug-ins
 > Je kunt de sjabloonvariabelen `{{date}}` en `{{time}}` ook gebruiken in de plug-ins [[Dagnotities]] en [[Uniekenotitiesmaker]].
@@ -79,10 +79,10 @@ tags:
 
 > [!todo] [[#Je sjabloonmap instellen]] voordat je een sjabloon invoegt. De opdracht **Sjabloon invoegen** verschijnt alleen als de map is ingesteld en je een notitie bewerkt.
 
-1. Selecteer in de werkbalk **Sjabloon invoegen**.
+1. Open het [[Opdrachtenpaneel]] en voer **Sjablonen: Sjabloon invoegen** uit.
 2. Selecteer het sjabloon dat je wilt invoegen op de cursorpositie in de actieve notitie.
 
-Om een sjabloon in te voegen met het [[Opdrachtenpaneel]] of [[Sneltoetsen#Een sneltoets instellen|een aangepaste sneltoets]], gebruik je de opdracht `Sjablonen: Sjabloon invoegen`.
+Om sjablonen in te voegen met een sneltoets, [[Sneltoetsen#Een sneltoets instellen|stel je een sneltoets in]] voor `Sjablonen: Sjabloon invoegen`.
 
 De inhoud van het sjabloon wordt ingevoegd op je huidige cursorpositie. Als je cursor zich niet in de notitietekst bevindt, wordt de inhoud ingevoegd op je laatste cursorpositie.
 
@@ -94,6 +94,6 @@ Stel een [[Instellingen#Standaardsjabloon voor nieuwe notities|standaardsjabloon
 
 ## Huidige datum en tijd invoegen in de actieve notitie
 
-Gebruik de opdrachten `Sjablonen: Voeg huidige datum in` en `Sjablonen: Voeg huidige tijd in` om de huidige datum en tijd in te voegen op je huidige cursorpositie. Net als de opdracht `Sjabloon invoegen` kun je dit ook doen met het opdrachtenpalet of een aangepaste sneltoets.
+Gebruik de opdrachten `Sjablonen: Voeg huidige datum in` en `Sjablonen: Voeg huidige tijd in` om de huidige datum en tijd in te voegen op je huidige cursorpositie. Net als de opdracht `Sjabloon invoegen` kun je dit ook doen met het opdrachtenpaneel of een aangepaste sneltoets.
 
 De ingevoegde datum en tijd gebruiken de [[#^template-settings-date-time-formatting|indeling die is ingesteld in de plug-ininstellingen]].

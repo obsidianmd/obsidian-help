@@ -12,7 +12,7 @@ Karta Łącza wychodzące ![[obsidian-icon-links-going-out.svg#icon]] jest dost�
 - **Niepowiązane wzmianki** wyświetla tekst w aktywnej notatce, który pasuje do nazwy lub [[Aliasy|aliasu]] innej notatki w twoim sejfie. Niepowiązane wzmianki pomagają odkrywać łącza, o których jeszcze nie wiesz.
 
 > [!info] Pominięte pliki
-> Pliki pasujące do wzorców [[Ustawienia#Pominięte pliki|Pominięte pliki]] nie będą wyświetlane w Niepowiązanych wzmiankach.
+> Pliki pasujące do wzorców [[Ustawienia#Wykluczone pliki|Pominięte pliki]] nie będą wyświetlane w Niepowiązanych wzmiankach.
 
 Aby stworzyć łącze z niepowiązanej wzmianki, kliknij przycisk z nazwą notatki.
 

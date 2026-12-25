@@ -44,4 +44,4 @@ Tiedoston palautuksen tilannevedokset käyttävät tyypillisesti vain vähän le
 
 - **Applen lukitustila**: Tämä ominaisuus ei ole käytettävissä Apple-laitteilla, joissa on [lukitustila](https://support.apple.com/en-us/105120) käytössä, ellei Obsidiania ole vapautettu rajoituksista.
 - **Tiedostotyypit**: Vain `.md`- ja `.canvas`-tiedostoja voidaan palauttaa tiedoston palautuksen avulla.
-- **Holvin sijainti**: Jos siirrät holviasi toiseen sijaintiin käyttämättä [[Hallinnoi holveja#Holvin siirtäminen eri kansioon|holvinvaihdinta]], aiemmat tilannevedokset eivät välttämättä ole saatavilla.
+- **Holvin sijainti**: Jos siirrät holviasi toiseen sijaintiin käyttämättä [[Hallinnoi holveja#Siirrä holvi toiseen kansioon|holvinvaihdinta]], aiemmat tilannevedokset eivät välttämättä ole saatavilla.

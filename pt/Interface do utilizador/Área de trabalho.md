@@ -10,11 +10,11 @@ A área de trabalho é o contentor principal para todos os componentes que comp�
 
 Na aplicação Obsidian para computador, a área de trabalho inclui:
 
-- [[Barra de ferramentas]] disposta verticalmente no lado esquerdo da aplicação
+- [[Barra de ferramentas|Friso]] disposto verticalmente no lado esquerdo da aplicação, quando ativado
 - [[Barra lateral|Barras laterais]] nos lados esquerdo e direito (podem ser recolhidas)
     - [[Barra lateral#Grupos de separadores|Grupos de separadores da barra lateral]] (podem ser divididos verticalmente)
     - [[Barra lateral#Separadores|Separadores da barra lateral]]
-- [[Separadores#Organizar os seus separadores e janelas|Grupos de separadores]] na área de conteúdo central (podem ser divididos vertical ou horizontalmente)
+- [[Separadores#Organizar os separadores e janelas|Grupos de separadores]] na área de conteúdo central (podem ser divididos vertical ou horizontalmente)
     - [[Separadores]]
     - [[Menu de mais opções]] no canto superior direito de cada nota
 - [[Barra de estado]] no canto inferior direito

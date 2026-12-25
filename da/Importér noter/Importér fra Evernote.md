@@ -15,7 +15,7 @@ Obsidian bruger Evernotes eksportformat `.enex`-filer.
 Du kan finde Evernotes instruktioner til eksport af dine data [på Evernotes hjemmeside](https://help.evernote.com/hc/en-us/articles/209005557-Export-notes-and-notebooks-as-ENEX-or-HTML). Denne metode lader dig eksportere hele notesbøger i desktopklienten.
 
 1. Gå til skærmen Notesbøger.
-2. Klik på **Flere muligheder** ( `•••` ) og vælg **Eksportér notesbog...**
+2. Klik på **Flere handlinger** ( `•••` ) og vælg **Eksportér notesbog...**
 3. Vælg **ENEX** som filformat.
 3. Vælg en placering for din eksporterede `.enex`-fil.
 
@@ -26,13 +26,13 @@ Du skal bruge det officielle Obsidian [[Importér]]-plugin, som du kan [installe
 1. Åbn **[[Indstillinger]]**.
 2. Gå til **Fællesskabsplugins** og [installér Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Aktivér Importer-pluginet.
-4. Åbn **Importer**-pluginet ved hjælp af kommandopaletten eller værktøjslinjeikonet.
+4. Åbn Importer i Indstillinger eller via [[Fastgjorte kommandoer|kommandopaletten]].
 5. Under **Filformat** vælg **Evernote (.enex)**.
 6. Vælg placeringen af din Evernote-backupfil.
-7. Klik på **Importér** og vent til importen er fuldført.
-8. Du er færdig!
+7. Markér **Importér** for at gennemgå den genererede skabelon og forhåndsvise eksempler fra dine noter.
+8. Markér **Importér** igen, og vent, til importen er fuldført.
 
-## Avancerede importindstillinger
+## Importindstillinger
 
 ### Bevar taghierarki
 
@@ -57,6 +57,8 @@ Antag at du har en notesbog kaldet ```NotebookA``` i en stak kaldet ```Stack1```
 
 Dette resulterer i, at de konverterede noter genereres i mappen Stack1/NotebookA.
 
-### Flere muligheder
+## Skabeloner
 
-For mere avancerede importindstillinger fra Evernote kan du også prøve [at importere via Yarle](https://github.com/akosbalasko/yarle).
+Brug [[Importér skabeloner|Importer-skabeloner]] til at konfigurere præcis, hvordan dine Evernote-data importeres.
+
+![[Importér skabeloner#Variabler]]

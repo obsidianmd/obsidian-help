@@ -48,8 +48,8 @@ Vizualizările pot fi afișate cu aspecte diferite, inclusiv ca ![[lucide-table.
 | --------------------- | --------------------------------------------------------------------------------------------- | ---------------- |
 | [[Afișaj tabel\|Tabel]] | Afișează fișierele ca rânduri într-un tabel. Coloanele sunt populate din [[Proprietăți\|proprietăți]] din notele tale.    | 1.9              |
 | [[Afișaj carduri\|Carduri]] | Afișează fișierele ca o grilă de carduri. Îți permite să creezi vizualizări de tip galerie cu imagini.             | 1.9              |
-| [[Afișaj listă\|Listă]]   | Afișează fișierele ca o [[Sintaxă de bază pentru formatare#Lists\|listă]] cu marcaje sub formă de puncte sau numere. | 1.10             |
-| [[Afișaj Kanban\|Kanban]] | Afișează fișierele ca carduri organizate în coloane pe baza unei proprietăți grupate.                   | 1.14             |
+| [[Afișaj listă\|Listă]]   | Afișează fișierele ca o [[Sintaxă de bază pentru formatare#Liste\|listă]] cu marcaje sub formă de puncte sau numere. | 1.10             |
+| [[Vizualizare Kanban\|Kanban]] | Afișează fișierele ca carduri organizate în coloane pe baza unei proprietăți grupate.                   | 1.14             |
 | [[Afișaj hartă\|Hartă]]     | Afișează fișierele ca pini pe o hartă interactivă. Necesită modulul Maps.                        | 1.10             |
 
 
@@ -68,7 +68,7 @@ Filtrele pot fi aplicate tuturor vizualizărilor dintr-o bază, sau doar unei si
 
 Filtrele au trei componente:
 
-1. **Proprietate** — îți permite să alegi o [[Proprietăți|proprietate]] din seiful tău, inclusiv [[Sintaxă Baze#File properties|proprietăți ale fișierului]].
+1. **Proprietate** — îți permite să alegi o [[Proprietăți|proprietate]] din seiful tău, inclusiv [[Sintaxă Baze#Proprietățile fișierului|proprietăți ale fișierului]].
 2. **Operator** — îți permite să alegi cum să compari condițiile. Lista operatorilor disponibili depinde de tipul proprietății (text, dată, număr etc.)
 3. **Valoare** — îți permite să alegi valoarea cu care compari. Valorile pot include calcule matematice și [[Funcții|funcții]].
 

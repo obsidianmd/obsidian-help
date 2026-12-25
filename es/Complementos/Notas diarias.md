@@ -7,9 +7,8 @@ Notas diarias es un [[Complementos principales|complemento principal]] que abre 
 
 Para abrir la nota diaria de hoy, puedes:
 
-- Hacer clic en **Abrir la nota de hoy** ![[lucide-calendar.svg#icon]] en la [[Menú de cinta|menú de cinta]].
-- Ejecutar **Abrir la nota de hoy** desde la [[Paleta de comandos]].
-- [[Teclas de acceso rápido#Configurar atajos de teclado|Usar un atajo de teclado]] para el comando **Abrir la nota de hoy**.
+- Ejecutar **Abrir la nota diaria de hoy** desde la [[Paleta de comandos]].
+- [[Teclas de acceso rápido#Configurar un atajo de teclado|Usar un atajo de teclado]] para el comando **Abrir la nota diaria de hoy**.
 
 De forma predeterminada, Obsidian crea una nueva nota vacía con el nombre de la fecha de hoy en formato YYYY-MM-DD.
 
@@ -36,7 +35,7 @@ Si tus notas diarias tienen la misma estructura, puedes usar una [[Plantillas|pl
    - [ ]
    ```
 
-2. Abre **[[Configuración]]**.
+2. Abre **[[Configuración|Ajustes]]**.
 3. En la barra lateral, haz clic en **Notas diarias** bajo **Opciones de complementos**.
 4. En el cuadro de texto junto a **Ubicación de la plantilla**, selecciona la nota "Plantilla diaria".
 

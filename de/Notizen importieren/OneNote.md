@@ -3,7 +3,7 @@ permalink: import/onenote
 cssclasses:
   - soft-embed
 ---
-Obsidian ermöglicht es dir, deine Notizen einfach von Microsoft OneNote zu migrieren, indem du das [[Importprogramm|Importprogramm-Plugin]] verwendest. Dieses konvertiert deine OneNote-Daten in langlebige Markdown-Dateien, die du mit Obsidian und vielen anderen Apps verwenden kannst.
+Obsidian ermöglicht es dir, deine Notizen einfach von Microsoft OneNote zu migrieren, indem du die [[Importprogramm|Erweiterung Importprogramm]] verwendest. Diese konvertiert deine OneNote-Daten in langlebige Markdown-Dateien, die du mit Obsidian und vielen anderen Apps verwenden kannst.
 
 Obsidian bietet zwei Möglichkeiten, deine OneNote-Daten zu importieren:
 
@@ -15,21 +15,21 @@ Obsidian bietet zwei Möglichkeiten, deine OneNote-Daten zu importieren:
 > [!Warning]
 > Es können nur Notizbücher importiert werden, die deinem Konto gehören. Notizbücher, die andere Personen mit dir geteilt haben, werden nicht unterstützt, und bei einem Arbeits- oder Schulkonto muss deine Organisation möglicherweise den Zugriff genehmigen.
 
-Du benötigst das offizielle Obsidian-[[Importprogramm]]-Plugin, das du [hier installieren](obsidian://show-plugin?id=obsidian-importer) kannst.
+Du benötigst die offizielle Obsidian-Erweiterung [[Importprogramm]], die du [hier installieren](obsidian://show-plugin?id=obsidian-importer) kannst.
 
 1. Öffne die **[[Einstellungen]]**.
 2. Gehe zu **Community-Erweiterungen** und [installiere das Importprogramm](obsidian://show-plugin?id=obsidian-importer).
-3. Aktiviere das Importprogramm-Plugin.
-4. Öffne das **Importprogramm**-Plugin über die Befehlspalette oder das Werkzeugleiste-Symbol.
-5. Wähle unter **Format** die Option **Microsoft OneNote**.
+3. Aktiviere die Erweiterung Importprogramm.
+4. Öffne das Importprogramm in den Einstellungen oder über die [[Befehlspalette]].
+5. Wähle unter **Dateiformat** die Option **Microsoft OneNote**.
 6. Klicke auf **Anmelden**, um deinen Webbrowser zur Microsoft-Anmeldeseite zu öffnen. Gib die Anmeldedaten für dein Microsoft-Konto ein, das deine OneNote-Notizbücher enthält. Weitere Informationen zum Microsoft-Anmeldeprozess findest du unten.
 7. Klicke auf **Akzeptieren**, um Obsidian die Berechtigung zum Anzeigen deiner OneNote-Notizbücher zu erteilen.
 8. Klicke auf **Link öffnen**, um deinem Browser die Weiterleitung zur Obsidian-App zu erlauben.
 9. In der Obsidian-App zeigt der Importprogramm-Dialog nun an, dass du angemeldet bist, und listet deine OneNote-Notizbücher und Abschnitte auf. Wähle die Abschnitte aus, die du importieren möchtest.
-10. Klicke auf **Importieren** und warte, bis der Import abgeschlossen ist.
-11. Fertig!
+10. Wähle **Importieren**, um die erstellte Vorlage zu prüfen und Beispiele aus deinen Seiten in der Vorschau anzusehen.
+11. Wähle erneut **Importieren** und warte, bis der Import abgeschlossen ist.
 
-Falls deine Notizbücher zu einem Arbeits- oder Schulkonto gehören, verweigert OneNote dem Plugin möglicherweise den Zugriff, nachdem du dich angemeldet hast. In diesem Fall erscheint neben **Abmelden** eine Schaltfläche **Arbeits- oder Schulzugang verwenden**. Verwende diese, um dich erneut mit den erweiterten Berechtigungen anzumelden, die diese Konten benötigen. Deine Organisation muss diese Berechtigung möglicherweise erst genehmigen, bevor sie funktioniert.
+Falls deine Notizbücher zu einem Arbeits- oder Schulkonto gehören, verweigert OneNote der Erweiterung möglicherweise den Zugriff, nachdem du dich angemeldet hast. In diesem Fall erscheint neben **Abmelden** eine Schaltfläche **Arbeits- oder Schulzugang verwenden**. Verwende diese, um dich erneut mit den erweiterten Berechtigungen anzumelden, die diese Konten benötigen. Deine Organisation muss diese Berechtigung möglicherweise erst genehmigen, bevor sie funktioniert.
 
 ### Fehlerbehebung
 
@@ -80,18 +80,18 @@ Du kannst auch die Abschnittsdateien importieren, die OneNote bereits auf der Fe
 
 ### OneNote-Dateien importieren
 
-Du benötigst das offizielle Obsidian-[[Importprogramm]]-Plugin, das du [hier installieren](obsidian://show-plugin?id=obsidian-importer) kannst.
+Du benötigst die offizielle Obsidian-Erweiterung [[Importprogramm]], die du [hier installieren](obsidian://show-plugin?id=obsidian-importer) kannst.
 
 1. Öffne die **[[Einstellungen]]**.
 2. Gehe zu **Community-Erweiterungen** und [installiere das Importprogramm](obsidian://show-plugin?id=obsidian-importer).
-3. Aktiviere das Importprogramm-Plugin.
-4. Öffne das **Importprogramm**-Plugin über die Befehlspalette oder das Werkzeugleiste-Symbol.
-5. Wähle unter **Format** die Option **Microsoft OneNote (.one, .onepkg)**.
+3. Aktiviere die Erweiterung Importprogramm.
+4. Öffne das Importprogramm in den Einstellungen oder über die [[Befehlspalette]].
+5. Wähle unter **Dateiformat** die Option **Microsoft OneNote (.one, .onepkg)**.
 6. Wähle die `.onepkg`- und `.one`-Dateien aus, die du importieren möchtest. Du kannst mehrere Dateien gleichzeitig auswählen, sodass alle deine Notizbücher zusammen importiert werden können.
 7. Unter **Zu importierende Abschnitte** werden die in den Dateien gefundenen Abschnitte aufgelistet, wobei alles ausgewählt ist. Deaktiviere alles, was du nicht möchtest.
 8. Wähle optional einen **Ausgabeordner** für den Import, wo die Anhänge gespeichert werden sollen, und was mit **vorhandenen Notizen** geschehen soll, falls du dasselbe Notizbuch erneut importierst.
-9. Klicke auf **Importieren** und warte, bis der Import abgeschlossen ist.
-10. Fertig!
+9. Wähle **Importieren**, um die erstellte Vorlage zu prüfen und Beispiele aus deinen Seiten in der Vorschau anzusehen.
+10. Wähle erneut **Importieren** und warte, bis der Import abgeschlossen ist.
 
 Jeder Abschnitt wird zu einem Ordner und jede Seite darin zu einer Notiz. Eine Unterseite wird in einem Ordner gespeichert, der nach der übergeordneten Seite benannt ist. Das bewahrt die Struktur, die OneNote angezeigt hat, und verhindert Kollisionen zwischen zwei Unterseiten mit demselben Namen. Seiten im Papierkorb des Notizbuchs werden nicht importiert.
 
@@ -100,8 +100,14 @@ Jeder Abschnitt wird zu einem Ordner und jede Seite darin zu einer Notiz. Eine U
 - Passwortgeschützte Abschnitte sind verschlüsselt gespeichert und ihre Seiten werden übersprungen. Entferne das Passwort in OneNote und exportiere erneut, um sie zu importieren.
 - Rechtegeschützte Dateien können nur von einem Konto geöffnet werden, das die Richtlinie erlaubt, und können vom Importprogramm nicht gelesen werden.
 
+## Vorlagen
+
+Mit [[Importer-Vorlagen]] kannst du vollständig konfigurieren, wie deine OneNote-Daten importiert werden.
+
+![[Importer-Vorlagen#Variablen]]
+
 ## Datenschutz
 
-Wenn du den Import über dein Microsoft-Konto wählst, verwendet das Obsidian-Importprogramm-Plugin [OAuth](https://learn.microsoft.com/en-us/azure/active-directory/develop/v2-oauth2-auth-code-flow), um sich zu authentifizieren und deine OneNote-Notizbücher zu importieren. Dabei wird ein kurzfristiges Zugriffstoken für dein Konto vergeben, das ausschließlich von deinem Computer verwendet und niemals gespeichert wird. Nach Abschluss des Imports kannst du das Token optional auf der [Microsoft Apps- & Dienste-Seite](https://account.live.com/consent/Manage) widerrufen.
+Wenn du den Import über dein Microsoft-Konto wählst, verwendet die Obsidian-Erweiterung Importprogramm [OAuth](https://learn.microsoft.com/en-us/azure/active-directory/develop/v2-oauth2-auth-code-flow), um sich zu authentifizieren und deine OneNote-Notizbücher zu importieren. Dabei wird ein kurzfristiges Zugriffstoken für dein Konto vergeben, das ausschließlich von deinem Computer verwendet und niemals gespeichert wird. Nach Abschluss des Imports kannst du das Token optional auf der [Microsoft Apps- & Dienste-Seite](https://account.live.com/consent/Manage) widerrufen.
 
 Der Dateiimport stellt keine Verbindung zu Microsoft her: Die von dir ausgewählten Dateien werden auf deinem Computer gelesen, ohne jegliche Netzwerkverbindung.

@@ -44,4 +44,4 @@ For å unngå å ta opp [[#Lagring og ytelse|for mye plass]] beholder Obsidian �
 
 - **Apple-låsemodus**: Denne funksjonen er utilgjengelig på Apple-enheter med [låsemodus](https://support.apple.com/en-us/105120) aktivert, med mindre Obsidian er unntatt.
 - **Filtyper**: Kun `.md`- og `.canvas`-filer kan gjenopprettes ved hjelp av filgjenoppretting.
-- **Hvelvplassering**: Hvis du flytter hvelvet til en annen plassering uten å bruke [[Administrer hvelv#Flytt hvelv til en annen mappe|hvelvbytteren]], kan det hende at eksisterende øyeblikksbilder ikke er tilgjengelige.
+- **Hvelvplassering**: Hvis du flytter hvelvet til en annen plassering uten å bruke [[Administrer hvelv#Flytt hvelvet til en annen mappe|hvelvbytteren]], kan det hende at eksisterende øyeblikksbilder ikke er tilgjengelige.

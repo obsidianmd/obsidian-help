@@ -10,17 +10,17 @@ As Configurações permitem que você personalize sua experiência com o Obsidia
 
 ### Desktop
 
-Na [[Barra lateral#Abrir barras laterais ocultas|barra lateral]], selecione **[[Configurações]]** ![[lucide-cog.svg#icon]]. Você também pode abrir as Configurações com a [[Paleta de comandos]].
+Na [[Barra lateral#Abrir barras laterais escondidas|barra lateral]], selecione **[[Configurações]]** ![[lucide-cog.svg#icon]]. Você também pode abrir as Configurações com a [[Paleta de comandos]].
 
 ### Dispositivo móvel
 
-Na barra lateral, selecione **[[Configurações]]** ![[lucide-cog.svg#icon]]. As Configurações abrem em uma folha sobre o app.
+Na barra lateral, selecione **[[Configurações]]** ![[lucide-cog.svg#icon]]. As Configurações abrem em um painel sobre o app.
 
 ## Organização das configurações
 
 As configurações são organizadas nas seguintes categorias:
 
-- **Configurações** — Configurações principais do aplicativo, incluindo [[#Geral]], [[#Editor]], [[#Arquivos e links]], [[#Aparência]], [[#Interface]] e [[#Teclas de atalho]].
+- **Configurações** — Configurações principais do aplicativo, incluindo [[#Geral]], [[#Editor]], [[#Arquivos & Links]], [[#Aparência]], [[#Interface]] e [[#Atalhos de teclado]].
 - **[[Plugins nativos]]** — Plugins integrados que vêm com o Obsidian.
 - **[[Plugins da comunidade]]** — Plugins de terceiros instalados pela comunidade.
 
@@ -30,13 +30,13 @@ A página Geral contém informações de versão, configurações de atualizaç�
 
 ### Versão e atualizações
 
-Veja sua versão atual do Obsidian e a versão do instalador no topo da página. Selecione **Verificar por atualizações** para verificar manualmente novas versões, ou selecione **[Ler o changelog](<https://obsidian.md/pt-BR/changelog/>)** para ver as notas de lançamento.
+Veja sua versão atual do Obsidian e a versão do instalador no topo da página. Selecione **Verificar atualizações** para verificar manualmente novas versões, ou selecione **[Ler o changelog](<https://obsidian.md/changelog/>)** para ver as notas de lançamento.
 
 **Atualizar automaticamente**
 
 Quando ativado, o Obsidian verifica automaticamente novas versões e notifica você quando atualizações estão disponíveis.
 
-**Receber compilações internas**
+**Receber versões de acesso antecipado**
 
 Atualizar automaticamente para as últimas [[Versões de acesso antecipado]]. Essas versões incluem novos recursos, mas podem ser menos estáveis.
 
@@ -57,7 +57,7 @@ Gerencie sua conta e licenças do Obsidian.
 
 **Sua conta**
 
-Veja as informações da sua conta, incluindo nome de usuário e e-mail. Selecione **[Gerenciar](https://obsidian.md/pt-BR/account)** para acessar as configurações da conta, ou selecione **Sair** para desconectar no aplicativo.
+Veja as informações da sua conta, incluindo nome de usuário e e-mail. Selecione **[Administrar](https://obsidian.md/account)** para acessar as configurações da conta, ou selecione **Sair** para desconectar no aplicativo.
 
 **Licença Catalyst**
 
@@ -65,26 +65,26 @@ Veja o status da sua licença Catalyst. Se você tem uma [[Licença Catalyst]] a
 
 **Licença comercial**
 
-Se você apoia o [Obsidian para trabalho](<https://obsidian.md/pt-BR/blog/free-for-work/>), selecione **Ativar** para inserir uma chave de licença comercial, ou selecione **[Comprar](https://obsidian.md/pt-BR/account/commercial)** para adquirir uma licença. Selecione **[[Licença comercial|Saiba mais]]** para informações sobre Licenças Comerciais.
+Se você apoia o [Obsidian para trabalho](<https://obsidian.md/blog/free-for-work/>), selecione **Ativar** para inserir uma chave de licença comercial, ou selecione **[Comprar](https://obsidian.md/account/commercial)** para adquirir uma licença. Selecione **[[Licença comercial|Saiba mais]]** para informações sobre Licenças Comerciais.
 
 ### Formatos
 
 Escolha como datas e horários aparecem em todo o app, como nas [[Propriedades|propriedades]] de data.
 
-- **Formato de data** — Como as datas são exibidas. Por padrão, as datas seguem a região do seu sistema.
+- **Formato da data** — Como as datas são exibidas. Por padrão, as datas seguem a região do seu sistema.
 - **Primeiro dia da semana** — O dia em que as semanas começam nos calendários. Apenas desktop, pois o celular usa o seletor de data do sistema.
-- **Horário de 24 horas** — Mostra horários como `14:00` em vez de `2:00 PM`.
-- **Dígitos** — Os dígitos usados em nomes de notas diárias, templates e outras datas formatadas. Esta configuração aparece quando seu idioma tem seus próprios dígitos, como árabe ou bengali.
+- **Formato de 24 horas** — Mostra horários como `14:00` em vez de `2:00 PM`.
+- **Algarismos** — Os dígitos usados em nomes de notas diárias, modelos e outras datas formatadas. Esta configuração aparece quando seu idioma tem seus próprios dígitos, como árabe ou bengali.
 
 ### Avançado
 
 #### Notifique se a inicialização demorar mais do que o esperado
 
-Quando ativado, o Obsidian exibe uma notificação se a inicialização estiver incomumente lenta. A notificação inclui informações de diagnóstico sobre o que está causando o atraso. Selecione o ícone de cronômetro ![[lucide-timer.svg#icon]] ao lado desta configuração para [[Ajuda e suporte#Verificar tempo de inicialização|verificar seu tempo de inicialização]].
+Quando ativado, o Obsidian exibe uma notificação se a inicialização estiver incomumente lenta. A notificação inclui informações de diagnóstico sobre o que está causando o atraso. Selecione o ícone de cronômetro ![[lucide-timer.svg#icon]] ao lado desta configuração para [[Ajuda e suporte#Verificar o tempo de inicialização|verificar seu tempo de inicialização]].
 
 #### Aceleração de Hardware
 
-Ativa a Aceleração de Hardware, que usa sua GPU para deixar o Obsidian mais fluido. Se você desativar isto, o desempenho do app pode ser severamente degradado, mas pode resolver alguns problemas raros.
+Ativa a Aceleração de Hardware, que usa sua GPU para deixar o Obsidian mais fluido. Desativar esse recurso pode prejudicar bastante o desempenho do app, mas pode resolver alguns problemas raros.
 
 ## Editor
 
@@ -98,23 +98,23 @@ Ao abrir um link em uma nova aba, mudar para ela imediatamente.
 
 A visualização padrão na qual uma nova aba de arquivo Markdown é aberta. As opções incluem:
 
-- **Leitura** — Mostra a nota sem a sintaxe Markdown. Veja [[Visualizações e modo de edição#Modo de leitura|Modo de leitura]].
+- **Leitura** — Mostra a nota sem a sintaxe Markdown. Veja [[Visualizações e modo de edição#Modo de visualização|Modo de visualização]].
 - **Edição** — Formata o Markdown enquanto você digita. Veja [[Visualizações e modo de edição#Visualização ao vivo|Visualização ao vivo]].
-- **Código fonte** — Mostra toda a sintaxe Markdown. Veja [[Visualizações e modo de edição#Modo de origem|Modo de origem]].
+- **Código-fonte** — Mostra toda a sintaxe Markdown. Veja [[Visualizações e modo de edição#Modo de origem|Modo de origem]].
 
-### Status do editor
+### Mostrar modo de edição na barra de status
 
 Mostra o alternador de modo de edição na [[Barra de status|barra de status]].
 
-### Tela
+### Exibição
 
-#### Título em linha
+#### Título embutido
 
-Exibe o nome do arquivo como um título editável em linha com o conteúdo do arquivo. O título em linha age como um cabeçalho dentro do Obsidian, mas não adiciona um cabeçalho à sua nota.
+Exibe o nome do arquivo como um título editável junto ao conteúdo do arquivo. O título embutido age como um cabeçalho dentro do Obsidian, mas não adiciona um cabeçalho à sua nota.
 
-#### Margens de tamanho confortável
+#### Comprimento de linha legível
 
-Limita a largura máxima das margens de uma nota. Cabe menos conteúdo na tela, mas deixa os parágrafos mais legíveis.
+Limita o comprimento máximo das linhas. Cabe menos conteúdo na tela, mas blocos longos de texto ficam mais legíveis.
 
 #### Quebra de linha estrita
 
@@ -122,17 +122,17 @@ As especificações do Markdown ignoram [[Sintaxe de formatação básica#Quebra
 
 #### Propriedades nos documentos
 
-Escolha como as [[Propriedades|propriedades]] são exibidas no topo das notas. Selecione **Original** para mostrar as propriedades como YAML bruto.
+Escolha como as [[Propriedades|propriedades]] são exibidas no topo das notas. Selecione **Código-fonte** para mostrar as propriedades como YAML bruto.
 
-#### Esconder seção
+#### Recolher títulos
 
-[[Dobramento|Esconde]] todo o conteúdo sob um cabeçalho selecionando o ícone de recolher ao lado dele.
+[[Dobramento|Recolha]] todo o conteúdo sob um cabeçalho selecionando o ícone de recolher ao lado dele.
 
-### Esconder indentação
+### Recolher indentação
 
-[[Dobramento|Esconde]] parte de uma indentação, como listas, selecionando o ícone de recolher.
+[[Dobramento|Recolha]] parte de uma indentação, como listas, selecionando o ícone de recolher.
 
-#### Números de linha
+#### Número das linhas
 
 Mostra os números das linhas.
 
@@ -142,25 +142,25 @@ Mostrar linhas de relacionamento verticais entre marcadores para orientação vi
 
 #### Direita para esquerda (RTL)
 
-Define a direção do texto das notas a serem exibidas da direita para a esquerda.
+Define da direita para a esquerda como a direção padrão do texto das notas.
 
-#### Criação em pares de parênteses
+#### Fechar parênteses automaticamente
 
 Cria parênteses e aspas em pares.
 
-#### Criação em pares de sintaxe Markdown
+#### Fechar sintaxe Markdown automaticamente
 
-Cria símbolos para negrito e itálico em pares.
+Cria símbolos em pares automaticamente para negrito, itálico, código e outros.
 
 #### Listas com indentação inteligente
 
 Cuida da indentação e marcadores de lista para você.
 
-#### Usar tabulações
+#### Indentar usando tabulações
 
 Use tabulações para recuar pressionando a tecla Tab. Desative isto para recuar usando 4 espaços.
 
-#### Conversor automático de HTML
+#### Converter HTML colado para Markdown
 
 Converte automaticamente HTML para Markdown ao colar e arrastar e soltar de páginas web.
 
@@ -182,7 +182,7 @@ Escolha os idiomas para o corretor ortográfico usar. Selecione o ícone de mais
 
 O corretor ortográfico nativo detecta automaticamente o idioma usado pelo SO.
 
-#### Tamanho da tabulação
+#### Largura visual da indentação
 
 O número de espaços ao qual uma tabulação é equivalente.
 
@@ -192,29 +192,29 @@ O número de espaços ao qual uma tabulação é equivalente.
 
 Permite utilizar atalhos Vim no editor.
 
-## Arquivos e links
+## Arquivos & Links
 
-A página Arquivos e links contém configurações para gerenciamento de arquivos, links e comportamento do cofre.
+A página Arquivos & Links contém configurações para gerenciamento de arquivos, links e comportamento do cofre.
 
 ### Local padrão para novas notas
 
 Determine onde novas notas serão criadas. As opções incluem:
 
-- **Raiz do cofre** — As notas são criadas na raiz do seu cofre.
+- **Pasta do cofre** — As notas são criadas na raiz do seu cofre.
 - **Na mesma pasta que o arquivo atual** — As notas são criadas na mesma pasta da nota atualmente ativa.
 - **Na pasta especificada abaixo** — As notas são criadas em uma pasta específica que você escolher.
 
 Esta configuração não se aplica quando um [[Links internos|link interno]] inclui um caminho de pasta. Por exemplo, criar `[[Projetos/Três leis do movimento]]` cria a nota na pasta `Projetos` relativa à raiz do cofre.
 
-### Template padrão para novas notas
+### Modelo padrão para novas notas
 
-Escolha uma nota cujo conteúdo é adicionado a cada nota em branco que você criar, como a partir de **Nova nota**, o Explorador de arquivos, Canvas ou um link para uma nota que ainda não existe. [[Notas diárias]] e [[Criador de nota única|notas únicas]] usam seus próprios templates.
+Escolha uma nota cujo conteúdo é adicionado a cada nota em branco que você criar, como a partir de **Nova nota**, o Explorador de arquivos, Canvas ou um link para uma nota que ainda não existe. [[Notas diárias]] e [[Criador de nota única|notas únicas]] usam seus próprios modelos.
 
-### Pasta padrão para salvar novos arquivos
+### Local padrão para novos anexos
 
 Onde novos [[Anexos|anexos]] adicionados são colocados. As opções incluem:
 
-- **Raiz do cofre** — Os anexos são colocados na raiz do seu cofre.
+- **Pasta do cofre** — Os anexos são colocados na raiz do seu cofre.
 - **Na pasta especificada abaixo** — Os anexos são colocados em uma pasta específica que você escolher.
 - **Na mesma pasta que o arquivo atual** — Os anexos são colocados na mesma pasta da nota atualmente ativa.
 - **Numa subpasta dentro da pasta em uso** — Os anexos são colocados em uma subpasta dentro da pasta da nota atual.
@@ -229,7 +229,7 @@ Qual formato de link inserir ao gerar [[Links internos|links internos]] automati
 - **Caminho relativo ao arquivo** — Usa um caminho relativo ao arquivo atual.
 - **Caminho absoluto no cofre** — Usa o caminho completo a partir da raiz do cofre.
 
-#### Sempre atualizar os links internos
+#### Atualizar links internos automaticamente
 
 Quando ativado, o Obsidian atualiza automaticamente os links internos quando você renomeia um arquivo. Desative isto para ser solicitado a atualizar links após renomear.
 
@@ -239,7 +239,7 @@ Gerar automaticamente Wikilinks para `[[links]]` e `![[imagens]]` em vez de link
 
 #### Mostrar todos os tipos de arquivos
 
-Mostre arquivos com extensões, mesmo para arquivos que não possam ser abertos no Obsidian para que eu possa inserir links e abri-los no File Explorer e Quick Switcher.
+Mostra arquivos de qualquer extensão, mesmo quando o Obsidian não consegue abri-los nativamente, para que você possa criar links para eles e vê-los no Explorador de arquivos e na Navegação rápida.
 
 ### Lixeira
 
@@ -247,9 +247,9 @@ Mostre arquivos com extensões, mesmo para arquivos que não possam ser abertos 
 
 Perguntar antes de excluir um arquivo.
 
-#### Arquivos deletados
+#### Arquivos excluídos
 
-Determine o que fazer com arquivos após os deletar. As opções incluem:
+O que acontece com um arquivo depois que você o exclui. As opções incluem:
 
 - **Mover para a lixeira do sistema** — Os arquivos são movidos para a lixeira do seu sistema operacional.
 - **Mover para a lixeira do Obsidian** — Os arquivos são movidos para a pasta `.trash` no seu cofre.
@@ -257,9 +257,9 @@ Determine o que fazer com arquivos após os deletar. As opções incluem:
 
 ### Avançado
 
-#### Arquivos excluídos
+#### Arquivos ignorados
 
-Os arquivos excluídos serão ocultados na [[Pesquisa]], [[Visão de grafo]] e Menções desvinculadas ([[Links inversos]] e [[Links de saída]]), e menos perceptíveis no [[Alternador rápido]] e sugestões de links. Selecione **Administrar** para configurar arquivos excluídos.
+Os arquivos ignorados serão ocultados na [[Pesquisa]], [[Visão de grafo]] e em Menções não vinculadas ([[Links inversos]] e [[Links de saída]]), e ficarão menos visíveis no [[Alternador rápido]] e nas sugestões de links. Selecione **Administrar** para configurar arquivos ignorados.
 
 #### Sobrescrever pasta de configuração
 
@@ -277,7 +277,7 @@ Reconstrói o [[Como o Obsidian armazena dados#Cache de metadados|cache de metad
 
 A página Aparência contém configurações para personalizar a aparência do Obsidian.
 
-### Tema base
+### Esquema de cores base
 
 Escolha o esquema de cores padrão do Obsidian. As opções incluem:
 
@@ -309,7 +309,7 @@ Definir fonte para os modos de edição e leitura. Selecione **Administrar** par
 
 #### Fonte monoespaçada
 
-Definir fonte para lugares como blocos de código e pré-texto. Selecione **Administrar** para escolher uma fonte personalizada ou inserir um nome de fonte.
+Definir fonte para lugares como blocos de código e frontmatter. Selecione **Administrar** para escolher uma fonte personalizada ou inserir um nome de fonte.
 
 #### Tamanho da fonte
 
@@ -319,24 +319,24 @@ O tamanho da fonte é salvo separadamente em cada dispositivo e não é sincroni
 
 #### Ajuste rápido do tamanho da fonte
 
-Ajuste o tamanho da fonte usando `Ctrl+Scroll` (Windows/Linux) ou `Cmd+Scroll` (macOS), ou usando o gesto de pinça no trackpad. Você também pode usar **Aumentar tamanho da fonte** e **Diminuir tamanho da fonte** na [[Paleta de comandos]], ou atribuir [[Teclas de atalho|atalhos de teclado]].
+Ajuste o tamanho da fonte usando `Ctrl+Scroll` (Windows/Linux) ou `Cmd+Scroll` (macOS), ou usando o gesto de pinça no trackpad. Você também pode usar **Aumentar o tamanho da fonte** e **Diminuir o tamanho da fonte** na [[Paleta de comandos]], ou atribuir [[Teclas de atalho|atalhos de teclado]] a esses comandos.
 
 ### Avançado
 
 #### Ícone customizado
 
-Define um ícone customizado para o app. Selecione **Escolher** para selecionar um arquivo de ícone (`.icns`, `.ico`, `.png` ou `.svg`). Saiba mais sobre [[Aparência#Ícone customizado do app|ícones customizados do app]].
+Define um ícone customizado para o app. Selecione **Escolher** para selecionar um arquivo de ícone (`.icns`, `.ico`, `.png` ou `.svg`). Saiba mais sobre [[Aparência#Ícone customizado|ícones customizados do app]].
 
 #### Janela translúcida
 
-Ativa o efeito translúcido para realçar a percepção de profundidade. Aprimorado para o modo escuro. Não suportado no Linux.
+Ativa o efeito translúcido para realçar a percepção de profundidade. Funciona melhor no modo escuro. Não suportado no Linux.
 
 > [!info]+ Apenas macOS
 > Este recurso foi projetado principalmente para macOS. Saiba mais sobre [[Aparência#Translucidez|translucidez]].
 
 ### Fragmentos CSS
 
-Gerencie e visualize [[Trechos CSS|fragmentos CSS]] armazenados no seu cofre. Os Fragmentos CSS são armazenados em `/cofre/.obsidian/snippets/`. Selecione o ícone de atualizar para recarregar os fragmentos, ou o ícone de pasta ![[lucide-folder-open.svg#icon]] para abrir a pasta de fragmentos.
+Gerencie e visualize [[Trechos CSS|fragmentos CSS]] armazenados no seu cofre. Os fragmentos CSS são armazenados em `/vault/.obsidian/snippets/`. Selecione o ícone de atualizar para recarregar os fragmentos, ou o ícone de pasta ![[lucide-folder-open.svg#icon]] para abrir a pasta de fragmentos.
 
 ## Interface
 
@@ -346,13 +346,13 @@ A página Interface contém configurações para as partes do app ao redor das s
 
 Exibe o cabeçalho no topo de cada aba.
 
-### Mostrar o menu lateral
+### Mostrar a faixa de opções
 
 Exibir barra de ferramentas vertical na lateral da janela. Novos cofres ocultam a faixa de opções. Saiba mais sobre a [[Faixa de opções|faixa de opções]].
 
 ### Configuração da faixa de opções
 
-Configura quais comandos aparecem no menu da faixa de opções. No desktop, esta configuração aparece quando **Mostrar o menu lateral** está ativado. No celular, aparece em tablets e em telefones com **Interface nativa** desativada.
+Configura quais comandos devem aparecer na faixa de opções. No desktop, esta configuração aparece quando **Mostrar a faixa de opções** está ativada. No celular, aparece em tablets e em telefones com **Interface nativa** desativada.
 
 > [!info]+ Configuração da faixa de opções no celular
 > No celular, a personalização da faixa de opções funciona de forma diferente. Veja [[Faixa de opções#Celular|Personalização da faixa de opções no celular]] para detalhes.
@@ -365,19 +365,19 @@ Use os botões, menus e diálogos nativos do seu sistema. Ativada por padrão em
 
 #### Tela cheia
 
-Oculta automaticamente elementos da interface durante a leitura. Apenas telefones.
+Ocultar automaticamente elementos da interface durante a leitura. Apenas telefones.
 
 #### Navegação flutuante
 
-Botões de navegação flutuam sobre o conteúdo em vez de ficarem ancorados. Com a interface nativa, eles sempre flutuam, então esta configuração fica oculta.
+Os botões de navegação flutuam sobre o conteúdo em vez de ficarem ancorados. Com a interface nativa, eles sempre flutuam, então esta configuração fica oculta.
 
 #### Navegação
 
-Escolha os botões ao longo da parte inferior da tela. Disponível em telefones com **Interface nativa** ativada, exceto iPhone Duo. Saiba como [[Navegação#Barra de navegação|personalizar a barra de navegação]].
+Escolha os botões que aparecem na parte inferior da tela. Disponível em telefones com **Interface nativa** ativada, exceto iPhone Duo. Saiba como [[Navegação#Barra de navegação|personalizar a barra de navegação]].
 
 #### Barra de ferramentas do editor
 
-Escolha os botões acima do teclado. Saiba como [[Teclado#Personalizar a barra de ferramentas do editor|personalizar a barra de ferramentas do editor]].
+Escolha os botões que aparecem acima do teclado. Saiba como [[Teclado#Personalizar a barra de ferramentas do editor|personalizar a barra de ferramentas do editor]].
 
 #### Comandos do editor
 
@@ -407,9 +407,9 @@ Determina o estilo da barra de título das janelas do Obsidian. Requer uma reini
 
 #### Abrir configurações em nova janela
 
-Abre as configurações em sua própria janela em vez de incorporada no app.
+Abra as configurações em sua própria janela em vez de incorporadas ao aplicativo.
 
-## Teclas de atalho
+## Atalhos de teclado
 
 A página de [[Teclas de atalho]] permite que você visualize, defina e personalize [[Atalhos de edição|atalhos de teclado]] para comandos no Obsidian.
 
@@ -429,11 +429,11 @@ Use a barra de pesquisa para filtrar plugins por nome.
 
 ### Modo restrito
 
-O [[Segurança de plugins#Modo restrito|Modo restrito]] desabilita todos os plugins da comunidade por segurança. Selecione **Ligar** para ativar o modo restrito.
+O [[Segurança de plugins#Modo restrito|Modo restrito]] desabilita todos os plugins da comunidade por segurança. Selecione **Ativar e recarregar** para ativar o modo restrito.
 
 ### Plugins atuais
 
-Exibe o número de plugins da comunidade que você tem instalados. Selecione **Verificar por atualizações** para verificar atualizações de plugins.
+Exibe o número de plugins da comunidade que você tem instalados. Selecione **Verificar atualizações** para verificar atualizações de plugins.
 
 ### Plugins instalados
 

@@ -18,7 +18,7 @@ Verktøylinjen for redigering er raden med knapper over tastaturet. Sveip til ve
 
 Som standard har den disse knappene:
 
-- ![[lucide-paperclip.svg#icon]] **Sett inn vedlegg** legger til en fil, tegning, skanning eller foto. Se [[Vedlegg#Legg til vedlegg på mobil|Legg til vedlegg på mobil]].
+- ![[lucide-paperclip.svg#icon]] **Sett inn vedlegg** legger til en fil, tegning, skanning eller foto. Se [[Vedlegg#Legg til et vedlegg på mobil|Legg til vedlegg på mobil]].
 - ![[lucide-command.svg#icon]] **Kommandoer** åpner en søkbar liste over kommandoer.
 - ![[lucide-link.svg#icon]] **Legg til lenke** legger til en [[Interne lenker|intern lenke]]. Trykk og hold for å legge til en innebygging eller en ekstern lenke i stedet.
 - ![[lucide-undo-2.svg#icon]] **Angre** og ![[lucide-redo-2.svg#icon]] **Gjør om** går bakover og fremover gjennom redigeringene dine.

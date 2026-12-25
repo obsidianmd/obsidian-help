@@ -4,7 +4,7 @@ publish: true
 mobile: true
 description: Aprenda a personalizar o Obsidian através da interface de Configurações.
 ---
-As Definições permitem personalizar a sua experiência no Obsidian. Configure opções gerais, preferências do editor, aparência, atalhos de teclado e gerencie tanto plugins principais como da comunidade.
+As Definições permitem personalizar a sua experiência no Obsidian. Configure opções gerais, preferências do editor, aparência, atalhos de teclado e faça a gestão dos plugins base e dos plugins da comunidade.
 
 ## Abrir Definições
 
@@ -20,7 +20,7 @@ Na barra lateral, selecione **[[Definições]]** ![[lucide-cog.svg#icon]]. As De
 
 As definições estão organizadas nas seguintes categorias:
 
-- **Opções** — Definições principais da aplicação incluindo [[#Geral]], [[#Editor]], [[#Ficheiros e ligações]], [[#Aparência]], [[#Interface]] e [[#Atalhos de teclado]].
+- **Opções** — Definições principais da aplicação incluindo [[#Geral]], [[#Editor]], [[#Ficheiros e links]], [[#Aparência]], [[#Interface]] e [[#Atalhos de teclado]].
 - **[[Plugins Base]]** — Plugins integrados que vêm com o Obsidian.
 - **[[Plugins da comunidade]]** — Plugins de terceiros instalados pela comunidade.
 
@@ -30,13 +30,13 @@ A página Geral contém informações de versão, definições de atualização,
 
 ### Versão e atualizações
 
-Veja a sua versão atual do Obsidian e a versão do instalador no topo da página. Selecione **Procurar por atualizações** para verificar manualmente novas versões, ou selecione **[Ler o registo de alterações](<https://obsidian.md/changelog/>)** para ver as notas de lançamento.
+Veja a sua versão atual do Obsidian e a versão do instalador no topo da página. Selecione **Procurar por atualizações** para verificar manualmente novas versões, ou selecione **[Ler o registo de alterações](<https://obsidian.md/changelog/>)** para ver as notas da versão.
 
 **Atualizações automáticas**
 
 Quando ativado, o Obsidian verifica automaticamente novas versões e notifica-o quando atualizações estão disponíveis.
 
-**Receber compilações internas**
+**Receber versões de acesso antecipado**
 
 Atualizar automaticamente para as últimas [[Versões de acesso antecipado]]. Estas versões incluem novas funcionalidades mas podem ser menos estáveis.
 
@@ -53,11 +53,11 @@ Selecione **[[Início|Abrir]]** para aceder a recursos de ajuda, incluindo docum
 
 ### Conta
 
-Gerencie a sua conta Obsidian e licenças.
+Faça a gestão da sua conta Obsidian e das suas licenças.
 
 **A sua conta**
 
-Veja as informações da sua conta, incluindo nome de utilizador e e-mail. Selecione **[Gerir](https://obsidian.md/account)** para aceder às definições da conta, ou selecione **Log Out** para terminar sessão na aplicação.
+Veja as informações da sua conta, incluindo nome de utilizador e e-mail. Selecione **[Gerir](https://obsidian.md/account)** para aceder às definições da conta, ou selecione **Terminar sessão** para terminar sessão na aplicação.
 
 **Licença Catalyst**
 
@@ -80,11 +80,11 @@ Escolha como as datas e horas aparecem em toda a aplicação, como nas [[Proprie
 
 #### Notificar se o arranque for mais lento do que o esperado
 
-Quando ativado, o Obsidian apresenta uma notificação se o arranque for invulgarmente lento. A notificação inclui informações de diagnóstico sobre o que está a causar o atraso. Selecione o ícone de temporizador ![[lucide-timer.svg#icon]] junto a esta definição para [[Ajuda e suporte#Verificar tempo de arranque|verificar o seu tempo de arranque]].
+Quando ativado, o Obsidian apresenta uma notificação se o arranque for invulgarmente lento. A notificação inclui informações de diagnóstico sobre o que está a causar o atraso. Selecione o ícone de temporizador ![[lucide-timer.svg#icon]] junto a esta definição para [[Ajuda e suporte#Verificar o tempo de arranque|verificar o seu tempo de arranque]].
 
 #### Aceleração de Hardware
 
-Ativa a Aceleração de Hardware, que usa o GPU para fazer o Obsidian mais estável. Se desativar isto, o desempenho da aplicação pode ser severamente degradado mas pode resolver alguns problemas raros.
+Ativa a Aceleração de Hardware, que usa a GPU para tornar o Obsidian mais fluido. Desativar esta opção pode reduzir consideravelmente o desempenho da aplicação, mas pode resolver alguns problemas raros.
 
 ## Editor
 
@@ -92,14 +92,14 @@ A página do Editor contém definições sobre como visualiza e edita notas.
 
 ### Focar sempre novos separadores
 
-Ao abrir uma ligação num novo separador, mudar imediatamente para ele.
+Ao abrir um link num novo separador, mudar imediatamente para ele.
 
 ### Vista predefinida para novos separadores
 
 A vista predefinida em que um novo separador de ficheiro Markdown é aberto. As opções incluem:
 
 - **Ler** — Mostra a nota sem sintaxe Markdown. Ver [[Vistas e modo de edição#Vista de leitura|Vista de leitura]].
-- **Editar** — Formata o Markdown enquanto escreve. Ver [[Vistas e modo de edição#Pré-visualização em tempo real|Pré-visualização em tempo real]].
+- **Editar** — Formata o Markdown enquanto escreve. Ver [[Vistas e modo de edição#Pré-visualização em direto|Pré-visualização em tempo real]].
 - **Origem** — Mostra toda a sintaxe Markdown. Ver [[Vistas e modo de edição#Modo de origem|Modo de origem]].
 
 ### Mostrar modo de edição na barra de estado
@@ -114,7 +114,7 @@ Apresenta o nome do ficheiro como um título editável em linha com o conteúdo 
 
 #### Linhas de tamanho legível
 
-Limitar o tamanho máximo da linha. Cabe menos conteúdo no ecrã, mas faz os parágrafos mais fáceis de ler.
+Limitar o tamanho máximo da linha. Cabe menos conteúdo no ecrã, mas os blocos de texto longos tornam-se mais fáceis de ler.
 
 #### Quebra de linha estrita
 
@@ -138,7 +138,7 @@ Mostra os números das linhas na margem.
 
 #### Guias de indentação
 
-Mostrar linhas de relacionamento verticais entre itens de lista.
+Mostrar linhas de relacionamento verticais entre os itens da lista.
 
 #### Direita para a esquerda (RTL)
 
@@ -176,7 +176,7 @@ Ativa a verificação ortográfica. Selecione o ícone de engrenagem para remove
 
 **Windows e Linux:**
 
-Escolhe os idiomas que a verificação ortográfica irá usar. Selecione o ícone de mais (+) para adicionar idiomas. Para remover um idioma, selecione o X junto ao mesmo.
+Escolha os idiomas que a verificação ortográfica irá usar. Selecione o ícone de mais (+) para adicionar idiomas. Para remover um idioma, selecione o X junto ao mesmo.
 
 **macOS:**
 
@@ -192,9 +192,9 @@ Número de espaços com que um carácter de tabulação é apresentado.
 
 Utilize atalhos do Vim no editor.
 
-## Ficheiros e ligações
+## Ficheiros e links
 
-A página Ficheiros e ligações contém definições para gestão de ficheiros, ligações e comportamento do cofre.
+A página Ficheiros e links contém definições para gestão de ficheiros, ligações e comportamento do cofre.
 
 ### Localização predefinida para novas notas
 
@@ -219,7 +219,7 @@ Onde os [[Anexos|anexos]] recém-adicionados são colocados. As opções incluem
 - **Na mesma pasta do ficheiro atual** — Os anexos são colocados na mesma pasta da nota atualmente ativa.
 - **Numa subpasta na pasta atual** — Os anexos são colocados numa subpasta dentro da pasta da nota atual.
 
-### Ligações
+### Links
 
 #### Novo formato do link
 
@@ -229,7 +229,7 @@ Que ligações inserir ao gerar automaticamente [[Ligações internas|ligações
 - **Caminho relativo ao ficheiro** — Usa um caminho relativo ao ficheiro atual.
 - **Caminho absoluto no cofre** — Usa o caminho completo a partir da raiz do cofre.
 
-#### Atualizar automaticamente ligações internas
+#### Atualizar automaticamente os links internos
 
 Quando ativado, o Obsidian atualiza automaticamente as ligações internas quando renomeia um ficheiro. Desative isto para ser questionado sobre atualizar ligações após renomear.
 
@@ -237,9 +237,9 @@ Quando ativado, o Obsidian atualiza automaticamente as ligações internas quand
 
 Gerar automaticamente Wikilinks para `[[ligações]]` e `![[imagens]]` em vez de ligações e imagens Markdown. Desative esta opção para gerar ligações Markdown em vez disso.
 
-#### Mostrar todos os tipos de ficheiros
+#### Mostrar todo o tipo de ficheiros
 
-Mostrar ficheiros com qualquer extensão mesmo que o Obsidian não os consiga abrir nativamente, para que possam ser vinculados e visualizados no Explorador de Ficheiros e na Navegação rápida.
+Mostrar ficheiros com qualquer extensão mesmo que o Obsidian não os consiga abrir nativamente, para que possa criar links para esses ficheiros e vê-los no Explorador de Ficheiros e na Navegação rápida.
 
 ### Lixo
 
@@ -259,7 +259,7 @@ O que fazer com os ficheiros depois de os eliminar. As opções incluem:
 
 #### Ficheiros excluídos
 
-Os ficheiros excluídos ficarão ocultos em [[Pesquisar]], [[Vista de grafo]] e Menções desvinculadas ([[Links inversos]] e [[Links de saída]]), e menos visíveis na [[Navegação rápida]] e sugestões de ligações. Selecione **Gerir** para configurar ficheiros excluídos.
+Os ficheiros excluídos ficarão ocultos em [[Pesquisar]], [[Visualização de diagrama de grafo]] e Menções sem link ([[Links inversos]] e [[Links Externos]]), e menos visíveis na [[Navegação rápida]] e sugestões de ligações. Selecione **Gerir** para configurar ficheiros excluídos.
 
 #### Substituir a pasta de configuração
 
@@ -287,7 +287,7 @@ Escolher o esquema de cores predefinido do Obsidian. As opções incluem:
 
 ### Cor de destaque
 
-Escolha uma cor de destaque para ser usada na aplicação. Selecione o seletor de cores ou o ícone de reiniciar para personalizar.
+Escolha uma cor de destaque para ser usada na aplicação. Selecione o seletor de cores ou o ícone de reposição para personalizar.
 
 ### Temas
 
@@ -319,7 +319,7 @@ O tamanho da fonte é guardado separadamente em cada dispositivo e não é sincr
 
 #### Ajuste rápido do tamanho da fonte
 
-Ajustar o tamanho da fonte usando `Ctrl+Scroll` (Windows/Linux) ou `Cmd+Scroll` (macOS), ou usando o gesto de pinça no trackpad. Também pode usar **Aumentar o tamanho da letra** e **Diminuir o tamanho da letra** na [[Paleta de comandos]], ou atribuir-lhes [[Atalhos de teclado|atalhos de teclado]].
+Ajustar o tamanho da fonte usando `Ctrl+Scroll` (Windows/Linux) ou `Cmd+Scroll` (macOS), ou usando o gesto de pinça no trackpad. Também pode usar **Aumentar o tamanho da letra** e **Diminuir o tamanho da letra** na [[Paleta de comando]], ou atribuir-lhes [[Atalhos de teclado|atalhos de teclado]].
 
 ### Avançadas
 
@@ -348,14 +348,14 @@ Mostrar o cabeçalho na parte superior de cada separador.
 
 ### Mostrar friso
 
-Mostrar a barra de ferramentas vertical na lateral da janela. Os novos cofres ocultam o friso. Saiba mais sobre o [[Friso|friso]].
+Mostrar a barra de ferramentas vertical na lateral da janela. Os novos cofres ocultam o friso. Saiba mais sobre o [[Barra de ferramentas|friso]].
 
 ### Configuração do menu do friso
 
 Configure que comandos aparecem no menu do friso. No computador, esta definição aparece quando **Mostrar friso** está ativado. No móvel, aparece em tablets e em telemóveis com **Interface nativa** desativada.
 
 > [!info]+ Configuração do friso no móvel
-> No móvel, a personalização do friso funciona de forma diferente. Veja [[Friso#Móvel|Personalização do friso no móvel]] para detalhes.
+> No móvel, a personalização do friso funciona de forma diferente. Veja [[Barra de ferramentas#Móvel|Personalização do friso no móvel]] para detalhes.
 
 ### Móvel
 
@@ -369,7 +369,7 @@ Ocultar automaticamente elementos da interface durante a leitura. Apenas telemó
 
 #### Navegação flutuante
 
-Os botões de navegação flutuam sobre o conteúdo em vez de ficarem ancorados. Com a interface nativa, flutuam sempre, pelo que esta definição fica oculta.
+Os botões de navegação flutuam sobre o conteúdo, em vez de ficarem ancorados. Com a interface nativa, flutuam sempre, pelo que esta definição fica oculta.
 
 #### Navegação
 
@@ -385,7 +385,7 @@ Escolha os comandos listados primeiro em **Comandos** na barra de ferramentas do
 
 #### Comando de puxar para baixo
 
-Escolha o comando que é executado ao puxar para baixo a partir do topo do ecrã. Saiba mais sobre o [[Aplicação móvel#Comando de puxar para baixo|comando de puxar para baixo]].
+Escolha o comando que é executado ao puxar para baixo a partir do topo do ecrã. Saiba mais sobre o [[Aplicação móvel#Comando ao puxar para baixo|comando de puxar para baixo]].
 
 ### Avançadas
 
@@ -425,7 +425,7 @@ Use a barra de pesquisa para filtrar plugins por nome.
 
 ## Plugins da comunidade
 
-Os [[Plugins da comunidade]] são plugins de terceiros criados pela comunidade Obsidian. Navegue e instale plugins selecionando **Procurar**.
+Os [[Plugins da comunidade]] são plugins de terceiros criados pela comunidade Obsidian. Navegue e instale plugins selecionando **Selecionar**.
 
 ### Modo restrito
 
@@ -433,8 +433,8 @@ O [[Segurança de plugins#Modo restrito|modo restrito]] desativa todos os plugin
 
 ### Plugins atuais
 
-Apresenta o número de plugins da comunidade que tem instalados. Selecione **Procurar atualizações** para verificar atualizações de plugins.
+Apresenta o número de plugins da comunidade que tem instalados. Selecione **Procurar por atualizações** para verificar atualizações de plugins.
 
 ### Plugins instalados
 
-Visualize e gerencie os seus plugins da comunidade instalados. Use a barra de pesquisa para filtrar plugins por nome. Cada plugin tem ícones para definições, atalhos de teclado, financiamento, desinstalação e um botão para ativar ou desativar.
+Visualize e faça a gestão dos seus plugins da comunidade instalados. Use a barra de pesquisa para filtrar plugins por nome. Cada plugin tem ícones para definições, atalhos de teclado, financiamento, desinstalação e um botão para ativar ou desativar.

@@ -43,7 +43,7 @@ Pentru a vedea referințele pentru nota activă, dă clic pe fila **Referințe**
 > Dacă nu vezi fila Referințe, o poți face vizibilă deschizând [[Paleta de comenzi|Paleta de comenzi]] și rulând comanda **Backlinks: Show backlinks**.
 
 > [!info] Fișiere excluse
-> Fișierele care corespund tiparelor tale de [[Setări#Excluded files|Fișiere excluse]] nu vor apărea în Mențiuni fără legături.
+> Fișierele care corespund tiparelor tale de [[Setări#Alegeți fișierele care să fie excluse|Fișiere excluse]] nu vor apărea în Mențiuni fără legături.
 
 ## Vezi referințele unei anumite note
 

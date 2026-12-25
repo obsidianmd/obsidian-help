@@ -6,12 +6,12 @@ publish: true
 mobile: true
 description: 'Šablony je základní plugin, který vám umožňuje vkládat předdefinované úryvky textu do vaší aktivní poznámky.'
 ---
-Šablony je [[Základní pluginy|základní plugin]], který umožňuje vkládat předem definované úryvky textu do aktivní poznámky.
+Šablony je [[Základní pluginy|vestavěný plugin]], který umožňuje vkládat předem definované úryvky textu do aktivní poznámky.
 
 ## Nastavení složky šablon
 
 1. V levém dolním rohu vyberte **[[Nastavení]]** ![[lucide-cog.svg#icon]].
-2. V části **Základní pluginy → Šablony → Umístění složky šablon** zadejte složku obsahující vaše šablony.
+2. V části **Vestavěné pluginy → Šablony → Umístění složky šablon** zadejte složku obsahující vaše šablony.
 
 ## Proměnné šablon
 
@@ -29,7 +29,7 @@ Pro nastavení formátovacího řetězce přidejte dvojtečku (`:`) následovano
 
 `{{date}}` a `{{time}}` můžete s formátovacími řetězci používat stejným způsobem, například `{{time:YYYY-MM-DD}}`.
 
-Výchozí formáty data a času můžete změnit v **[[Nastavení]] → Základní pluginy → Šablony → Formát data** a **[[Nastavení]] → Základní pluginy → Šablony → Formát času**. ^template-settings-date-time-formatting
+Výchozí formáty data a času můžete změnit v **[[Nastavení]] → Vestavěné pluginy → Šablony → Formát data** a **[[Nastavení]] → Vestavěné pluginy → Šablony → Formát času**. ^template-settings-date-time-formatting
 
 > [!tip]- Použití proměnných data a času v jiných pluginech
 > Proměnné šablon `{{date}}` a `{{time}}` můžete také používat v pluginech [[Každodenní poznámky]] a [[Tvůrce jedinečných poznámek]].
@@ -70,19 +70,19 @@ tags:
 - [[]]
 ```
 
-> [!warning]+ Upravujte šablony v režimu zdroje
+> [!warning]+ Upravujte šablony v režimu zdrojového kódu
 > V [[Zobrazení a režim úprav#Živý náhled|živém náhledu]] může panel **Vlastnosti v dokumentu** přepsat proměnné šablon, které nemají uvozovky.
 >
-> Abyste tomu předešli, upravujte šablony v [[Zobrazení a režim úprav#Režim zdroje|režimu zdroje]], nebo nastavte **[[Nastavení]] → Editor → [[Nastavení#Vlastnosti v dokumentu|Vlastnosti v dokumentu]]** na **Zdroj**.
+> Abyste tomu předešli, upravujte šablony v [[Zobrazení a režim úprav#Režim zdroje|režimu zdrojového kódu]], nebo nastavte **[[Nastavení]] → Editor → [[Nastavení#Vlastnosti v dokumentu|Vlastnosti v dokumentu]]** na **Zdroj**.
 
 ## Vložení šablony do aktivní poznámky
 
 > [!todo] Před vložením šablony [[#Nastavení složky šablon|nastavte složku šablon]]. Příkaz **Vložit šablonu** se zobrazí pouze při úpravách poznámky a jen pokud je složka šablon nastavená.
 
-1. Na postranním panelu nástrojů vyberte **Vložit šablonu**.
+1. Otevřete [[Paleta příkazů|paletu příkazů]] a spusťte příkaz **Šablony: Vložit šablonu**.
 2. Vyberte šablonu, která se vloží na pozici kurzoru v aktivní poznámce.
 
-Pro vložení šablony pomocí [[Paleta příkazů|palety příkazů]] nebo [[Klávesové zkratky#Nastavení klávesové zkratky|vlastní klávesové zkratky]] použijte příkaz `Šablony: Vložit šablonu`.
+Chcete-li vkládat šablony pomocí klávesové zkratky, [[Klávesové zkratky#Nastavení klávesové zkratky|nastavte klávesovou zkratku]] pro příkaz `Šablony: Vložit šablonu`.
 
 Obsah šablony se vloží na aktuální pozici kurzoru. Pokud kurzor není v těle poznámky, obsah se vloží na poslední pozici kurzoru.
 

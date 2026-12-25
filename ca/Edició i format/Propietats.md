@@ -274,9 +274,9 @@ Les propietats per defecte següents es poden utilitzar amb [[Introducció a Obs
 | ------------- | ---------------------------------------------------------------------------------------------------------- |
 | `publish`     | Consulteu [[Publica el teu contingut#Seleccionar automàticament dades per publicar\|Seleccionar automàticament dades per publicar]]. |
 | `permalink`   | Consulteu [[Enllaços permanents\|Enllaços permanents]].                                                    |
-| `description` | Consulteu [[Previsualitzacions d'enllaços a xarxes socials#Description\|Descripció]].                      |
-| `image`       | Consulteu [[Previsualitzacions d'enllaços a xarxes socials#Image\|Imatge]].                                |
-| `cover`       | Consulteu [[Previsualitzacions d'enllaços a xarxes socials#Image\|Imatge]].                                |
+| `description` | Consulteu [[Previsualitzacions d'enllaços a xarxes socials#Descripció\|Descripció]].                      |
+| `image`       | Consulteu [[Previsualitzacions d'enllaços a xarxes socials#Imatge\|Imatge]].                                |
+| `cover`       | Consulteu [[Previsualitzacions d'enllaços a xarxes socials#Imatge\|Imatge]].                                |
 
 ### Propietats obsoletes
 

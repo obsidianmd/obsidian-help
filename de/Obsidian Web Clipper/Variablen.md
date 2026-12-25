@@ -93,7 +93,7 @@ Die Syntax lautet `{{selector:cssSelector?attribute}}`, wobei `?attribute` optio
 - Verschachtelte CSS-Selektoren und Kombinatoren werden unterstützt, wenn mehr Spezifität benötigt wird.
 - Wenn mehrere Elemente dem Selektor entsprechen, wird ein Array zurückgegeben, das mit [[Filter#Arrays und Objekte|Array- und Objekt-Filtern]] wie `join` oder `map` verarbeitet werden kann.
 
-Selektor-Variablen können auch direkt in der [[Vorlagen#Vorlagenlogik|Vorlagenlogik]] verwendet werden:
+Selektor-Variablen können auch direkt in der [[Logik#Vorlagenlogik|Vorlagenlogik]] verwendet werden:
 
 - In Schleifen: `{% for comment in selector:.comment %}...{% endfor %}`
 - In Bedingungen: `{% if selector:.premium-badge %}...{% endif %}`
@@ -101,7 +101,7 @@ Selektor-Variablen können auch direkt in der [[Vorlagen#Vorlagenlogik|Vorlagenl
 
 ## Schema.org-Variablen
 
-Schema-Variablen ermöglichen es, Daten aus [schema.org](https://schema.org/) JSON-LD auf der Seite zu extrahieren. Schema.org-Daten können auch verwendet werden, um automatisch [[Obsidian Web Clipper/Vorlagen#Schema.org-Zuordnung|eine Vorlage auszulösen]].
+Schema-Variablen ermöglichen es, Daten aus [schema.org](https://schema.org/) JSON-LD auf der Seite zu extrahieren. Schema.org-Daten können auch verwendet werden, um automatisch [[Obsidian Web Clipper/Vorlagen#Schema.org-Abgleich|eine Vorlage auszulösen]].
 
 - `{{schema:@Type:key}}` gibt den Wert des Schlüssels aus dem Schema zurück.
 - `{{schema:@Type:parent.child}}` gibt den Wert einer verschachtelten Eigenschaft zurück.

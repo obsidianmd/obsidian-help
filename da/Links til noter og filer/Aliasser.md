@@ -17,7 +17,7 @@ hvis du kun vil ændre hvordan et link skal se ud et sted, så læs guiden: [[In
 
 ## Tilføj et alias til en note
 
-Du tilføjer et alias til en note ved at tilføje en `aliases` egenskab i  notens [[Egenskaber|sektion med egenskaber]]:
+Du tilføjer et alias til en note ved at tilføje en `aliases` egenskab i  notens [[Redigering og formatering/Egenskaber|sektion med egenskaber]]:
 
 ```md
 ---

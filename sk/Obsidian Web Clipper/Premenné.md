@@ -101,7 +101,7 @@ Selektorové premenné je možné použiť aj priamo v [[Logika|logike šablón]
 
 ## Premenné Schema.org
 
-Premenné Schema umožňujú extrahovať údaje zo [schema.org](https://schema.org/) JSON-LD na stránke. Údaje schema.org je možné tiež použiť na automatické [[Obsidian Web Clipper/Šablóny#Párovanie Schema.org|spustenie šablóny]].
+Premenné Schema umožňujú extrahovať údaje zo [schema.org](https://schema.org/) JSON-LD na stránke. Údaje schema.org je možné tiež použiť na automatické [[Obsidian Web Clipper/Šablóny#Porovnávanie Schema.org|spustenie šablóny]].
 
 - `{{schema:@Type:key}}` vráti hodnotu kľúča zo schémy.
 - `{{schema:@Type:parent.child}}` vráti hodnotu vnorenej vlastnosti.

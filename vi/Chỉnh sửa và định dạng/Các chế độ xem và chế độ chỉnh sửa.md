@@ -45,7 +45,7 @@ Khi ở *Chế độ chỉnh sửa*, *Chế độ chỉnh sửa* xác định c�
 - Nhấp vào nút chuyển đổi chế độ xem ![[lucide-edit-3.svg#icon]] ở góc trên bên phải của trình chỉnh sửa.
 - Hoặc nhấp vào biểu tượng trạng thái tương tác ![[lucide-book-icon.svg#icon]] hoặc ![[lucide-code-xml.svg#icon]] trên thanh trạng thái và chọn **Chỉnh sửa**.
 - Hoặc nhấn `Ctrl+E` (`Cmd+E` trên macOS).
-- Hoặc sử dụng [[Bảng lệnh|lệnh]] **Bật/tắt chế độ đọc**.
+- Hoặc sử dụng [[Khay lệnh|lệnh]] **Bật/tắt chế độ đọc**.
 
 > [!tip] Trong nhiều trường hợp, Xem trước trực tiếp có thể loại bỏ nhu cầu chuyển sang [[#Chế độ đọc]].
 
@@ -57,10 +57,10 @@ Khi ở *Chế độ chỉnh sửa*, *Chế độ chỉnh sửa* xác định c�
 
 - Nhấp vào biểu tượng trạng thái tương tác ![[lucide-book-icon.svg#icon]] hoặc ![[lucide-edit-3.svg#icon]] trên thanh trạng thái và chọn **Nguồn**.
 - Hoặc chọn **Tùy chọn khác** ![[lucide-more-horizontal.svg#icon]] rồi chọn **Nguồn**.
-- Hoặc sử dụng [[Bảng lệnh|lệnh]] **Bật/tắt chế độ nguồn**.
+- Hoặc sử dụng [[Khay lệnh|lệnh]] **Bật/tắt chế độ nguồn**.
 
 > [!note] Ghi chú
 > Để mở các tab mới ở *Chế độ nguồn*, đặt **[[Cài đặt]] → Trình chỉnh sửa → Giao diện mặc định cho tab mới** thành **Nguồn**.
 
 > [!tip] Chuyển đổi *Chế độ chỉnh sửa*
-> Để chuyển đổi nhanh giữa *Xem trước trực tiếp* và *Chế độ nguồn*, hãy đặt [[Phím tắt|phím tắt]] cho [[Bảng lệnh|lệnh]] **Bật/tắt chế độ nguồn**.
+> Để chuyển đổi nhanh giữa *Xem trước trực tiếp* và *Chế độ nguồn*, hãy đặt [[Phím tắt|phím tắt]] cho [[Khay lệnh|lệnh]] **Bật/tắt chế độ nguồn**.

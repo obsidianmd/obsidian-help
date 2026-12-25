@@ -22,11 +22,7 @@ Untuk mulai menggunakan Canvas, Anda perlu membuat file untuk menyimpan kanvas A
 - Di [[Penjelajah berkas]], klik kanan folder tempat Anda ingin membuat kanvas.
 - Pilih **Kanvas baru**.
 
-**Bilah alat:**
-
-- Di menu bilah alat vertikal, pilih **Buat kanvas baru** ![[lucide-layout-dashboard.svg#icon]] untuk membuat kanvas di folder yang sama dengan file aktif.
-
-> [!note] Extension file .canvas
+> [!note] Ekstensi file .canvas
 > Obsidian menyimpan data kanvas Anda sebagai file `.canvas` menggunakan format file terbuka yang disebut [JSON Canvas](https://jsoncanvas.org/).
 
 ## Menambahkan kartu
@@ -45,7 +41,7 @@ Anda juga dapat menambahkan kartu teks dengan mengklik dua kali pada kanvas.
 
 Untuk mengubah kartu teks menjadi file:
 
-1. Klik kanan kartu teks lalu pilih **Ubah ke berkas...**.
+1. Klik kanan kartu teks lalu pilih **Ubah ke file...**.
 2. Masukkan nama catatan lalu pilih **Simpan**.
 
 > [!note] Kartu khusus teks dan tautan balik
@@ -53,7 +49,7 @@ Untuk mengubah kartu teks menjadi file:
 
 ### Menambahkan kartu dari catatan
 
-Untuk menambahkan catatan dari brankas ke kanvas Anda:
+Untuk menambahkan catatan dari vault ke kanvas Anda:
 
 1. Pilih atau seret ikon dokumen di bagian bawah kanvas.
 2. Pilih catatan yang ingin Anda tambahkan.
@@ -69,7 +65,7 @@ Untuk menampilkan hanya sebagian catatan di kartu, klik kanan kartu dan pilih **
 
 ### Menambahkan kartu dari media
 
-Untuk menambahkan media dari brankas ke kanvas Anda:
+Untuk menambahkan media dari vault ke kanvas Anda:
 
 1. Pilih atau seret ikon file gambar di bagian bawah kanvas.
 2. Pilih file media yang ingin Anda tambahkan.
@@ -117,7 +113,7 @@ Seret folder dari [[Penjelajah berkas]] untuk menambahkan semua file dalam folde
 
 Klik dua kali pada kartu teks atau catatan untuk mulai mengeditnya. Pilih di mana saja di luar kartu untuk berhenti mengedit. Anda juga dapat menekan `Escape` untuk berhenti mengedit kartu.
 
-Anda juga dapat mengedit kartu dengan mengklik kanan dan memilih **Ubah**. Atau, pilih kartu lalu pilih **Ubah** ![[lucide-square-pen.svg#icon]] di kontrol seleksi.
+Anda juga dapat mengedit kartu dengan mengklik kanan dan memilih **Edit**. Atau, pilih kartu lalu pilih **Edit** ![[lucide-square-pen.svg#icon]] di kontrol seleksi.
 
 ### Menghapus kartu
 
@@ -230,7 +226,7 @@ Secara bawaan, koneksi memiliki panah di ujung yang menunjuk ke kartu kedua. Unt
 
 1. Pilih koneksi.
 2. Di kontrol seleksi, pilih **Arah garis**.
-3. Pilih **Tidak searah**, **Searah**, atau **Dua arah**.
+3. Pilih **Tanpa arah**, **Satu arah**, atau **Dua arah**.
 
 ### Mengubah warna kartu atau koneksi
 
@@ -251,7 +247,7 @@ Untuk mengelompokkan kartu terkait:
 1. Pilih kartu-kartu tersebut.
 2. Klik kanan salah satu kartu yang dipilih lalu pilih **Buat grup**.
 
-**Mengganti nama grup:** Klik dua kali nama grup untuk mengeditnya, lalu tekan `Enter` untuk menyimpan.
+**Ubah nama grup:** Klik dua kali nama grup untuk mengeditnya, lalu tekan `Enter` untuk menyimpan.
 
 ### Menambahkan latar belakang ke grup
 
@@ -259,14 +255,14 @@ Anda dapat menampilkan gambar di belakang kartu-kartu dalam grup.
 
 1. Pilih grup.
 2. Di kontrol seleksi, pilih **Atur latar**.
-3. Pilih gambar dari brankas Anda.
+3. Pilih gambar dari vault Anda.
 
 Untuk mengubah latar belakang, pilih grup lalu pilih **Ubah latar**.
 
 - **Ganti latar** memilih gambar yang berbeda.
 - **Hapus latar** menghapus gambar.
-- **Sampul** membuat gambar mengisi grup.
-- **Biarkan aspek rasio** mempertahankan proporsi gambar.
+- **Penuhi** membuat gambar mengisi grup.
+- **Pertahankan rasio aspek** mempertahankan proporsi gambar.
 - **Ulangi** menyusun gambar secara berulang di seluruh grup.
 
 ## Menavigasi kanvas
@@ -283,7 +279,7 @@ Untuk memindahkan kanvas secara vertikal dan horizontal, juga dikenal sebagai _m
 
 ### Memperbesar kanvas
 
-Untuk memperbesar kanvas, tekan `Space` atau `Ctrl` (atau `Cmd` di macOS) dan gulir menggunakan roda mouse. Atau, pilih **Perbesar** ![[lucide-plus.svg#icon]] dan **Perkecil** ![[lucide-minus.svg#icon]] dari kontrol zoom di pojok kanan atas.
+Untuk memperbesar kanvas, tekan `Space` atau `Ctrl` (atau `Cmd` di macOS) dan gulir menggunakan roda mouse. Atau, pilih **Perbesar** ![[lucide-plus.svg#icon]] dan **Perkecil** ![[lucide-minus.svg#icon]] dari kontrol pembesaran di pojok kanan atas.
 
 #### Perbesar untuk paskan
 
@@ -295,7 +291,7 @@ Untuk memperbesar kanvas sehingga semua item yang dipilih terlihat, klik kanan k
 
 #### Atur ulang pembesaran
 
-Untuk mengubah tingkat pembesaran kembali ke bawaan, pilih **Atur ulang pembesaran** di kontrol zoom di pojok kanan atas.
+Untuk mengubah tingkat pembesaran kembali ke bawaan, pilih **Atur ulang pembesaran** di kontrol pembesaran di pojok kanan atas.
 
 
 ### Lompat ke grup
@@ -338,7 +334,7 @@ Di desktop, pilih **Bantuan kanvas** ![[lucide-help-circle.svg#icon]] di bawah k
 
 ## Menyematkan kanvas
 
-Anda dapat menyematkan kanvas dalam catatan menggunakan sintaks sematan standar. Untuk informasi lebih lanjut, lihat [[Sematkan file#Embed a canvas in a note|Menyematkan kanvas dalam catatan]].
+Anda dapat menyematkan kanvas dalam catatan menggunakan sintaks sematan standar. Untuk informasi lebih lanjut, lihat [[Sematkan file#Menyematkan kanvas di catatan|Menyematkan kanvas dalam catatan]].
 
 ## Menggunakan Canvas di perangkat seluler
 
@@ -353,8 +349,8 @@ Saat Anda membuka kanvas di ponsel atau tablet, Obsidian menampilkan tiga petunj
 Sentuh dan tahan area kosong di kanvas. Menu memiliki item berikut.
 
 - **Tambah kartu** menambahkan kartu teks.
-- **Tambah catatan dari vault** menambahkan catatan dari brankas Anda.
-- **Tambah media dari vault** menambahkan media dari brankas Anda.
+- **Tambah catatan dari vault** menambahkan catatan dari vault Anda.
+- **Tambah media dari vault** menambahkan media dari vault Anda.
 - **Tambah laman web** menyematkan halaman web.
 - **Buat grup** membuat grup kosong.
 - **Kaitkan ke kisi**, **Kaitkan ke objek**, dan **Hanya-baca** adalah opsi yang sama seperti di **Pengaturan kanvas**.
@@ -364,8 +360,8 @@ Sentuh dan tahan area kosong di kanvas. Menu memiliki item berikut.
 Anda dapat menambahkan kartu dari menu kanvas. Anda juga dapat memilih ikon di bagian bawah kanvas.
 
 - Ikon file kosong menambahkan kartu teks.
-- Ikon dokumen menambahkan catatan dari brankas Anda.
-- Ikon gambar menambahkan media dari brankas Anda.
+- Ikon dokumen menambahkan catatan dari vault Anda.
+- Ikon gambar menambahkan media dari vault Anda.
 
 ### Bekerja dengan kartu yang dipilih
 
@@ -374,7 +370,7 @@ Ketuk kartu untuk memilihnya. Bilah alat muncul di atas kartu.
 - **Hapus** ![[lucide-trash-2.svg#icon]] menghapus kartu.
 - **Atur warna** ![[lucide-palette.svg#icon]] mengubah warna kartu.
 - **Perbesar ke seleksi** memperbesar kanvas ke kartu.
-- **Ubah** ![[lucide-square-pen.svg#icon]] mengedit kartu.
+- **Edit** ![[lucide-square-pen.svg#icon]] mengedit kartu.
 
 ### Memindahkan kartu
 
@@ -391,8 +387,8 @@ Ketuk kartu untuk memilihnya. Bilah alat muncul di atas kartu.
 Sentuh dan tahan kartu. Menu memiliki item berikut.
 
 - **Perbesar ke seleksi** memperbesar kanvas ke kartu.
-- **Ubah** mengedit kartu.
-- **Ubah ke berkas...** mengubah kartu teks menjadi catatan.
+- **Edit** mengedit kartu.
+- **Ubah ke file...** mengubah kartu teks menjadi catatan.
 - **Duplikasi** membuat salinan kartu.
 - **Hapus** menghapus kartu.
 
@@ -401,7 +397,7 @@ Sentuh dan tahan kartu. Menu memiliki item berikut.
 Untuk mengedit kartu teks atau kartu catatan, gunakan salah satu cara.
 
 - Ketuk kartu untuk memilihnya, lalu ketuk dua kali. Keyboard akan terbuka.
-- Ketuk kartu untuk memilihnya, lalu pilih **Ubah** ![[lucide-square-pen.svg#icon]] di bilah alat di atas kartu.
+- Ketuk kartu untuk memilihnya, lalu pilih **Edit** ![[lucide-square-pen.svg#icon]] di bilah alat di atas kartu.
 
 ### Memberi label pada koneksi
 
@@ -415,7 +411,7 @@ Untuk menghapus label, ketuk garis lalu pilih **Hapus label** di bilah alat.
 
 1. Ketuk garis untuk memilihnya.
 2. Di bilah alat, pilih **Arah garis**.
-3. Pilih **Tidak searah**, **Searah**, atau **Dua arah**.
+3. Pilih **Tanpa arah**, **Satu arah**, atau **Dua arah**.
 
 ### Membuka menu garis
 

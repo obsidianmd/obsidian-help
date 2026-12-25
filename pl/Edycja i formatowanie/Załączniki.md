@@ -30,7 +30,7 @@ Obsidian zapisuje plik w domyślnej lokalizacji załączników i osadza go w not
 
 ### Rysowanie
 
-Rysunki są zapisywane jako obrazy. Obsidian dodaje `#invert` do osadzenia, dzięki czemu czarny atrament pozostaje czytelny w trybie ciemnym. Zobacz [[Osadzanie plików#Odwracanie obrazu w trybie ciemnym|Odwracanie obrazu w trybie ciemnym]].
+Rysunki są zapisywane jako obrazy. Obsidian dodaje `#invert` do osadzenia, dzięki czemu czarny atrament pozostaje czytelny w trybie ciemnym. Zobacz [[Osadzanie plików#Odwracanie kolorów obrazu w trybie ciemnym|Odwracanie obrazu w trybie ciemnym]].
 
 ### Skanowanie dokumentu
 

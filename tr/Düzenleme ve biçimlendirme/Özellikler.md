@@ -43,7 +43,7 @@ Bir özellik tipi bir özellik adına atandığında, kasanızdaki o ada sahip t
 
 ### Özelliklerde arama
 
-Özelliklerin, diğer arama terimleri ve operatörlerle birlikte kullanabileceğiniz kendi [[Ara|arama söz dizimi]] vardır. [[Ara#Özelliklerde arama|Özellikler için arama söz dizimine bakın]].
+Özelliklerin, diğer arama terimleri ve operatörlerle birlikte kullanabileceğiniz kendi [[Ara|arama söz dizimi]] vardır. [[Ara#Arama özellikleri|Özellikler için arama söz dizimine bakın]].
 
 ### Şablonlar
 

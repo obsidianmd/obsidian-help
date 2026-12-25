@@ -8,7 +8,7 @@ Az alkalmazások jönnek-mennek, de az adataidnak meg kell maradniuk. Az Obsidia
 ## Importálás más alkalmazásokból és fájlformátumokból
 
 - <span class="icon-app icon-notion"></span> [[Importálás a Notionből|Notion]]
-- <span class="icon-app icon-airtable"></span> [[Importálás az Airtable-ből|Airtable]]
+- <span class="icon-app icon-airtable"></span> [[Importálás Airtable-ből|Airtable]]
 - <span class="icon-app icon-onenote"></span> [[Importálás a Microsoft OneNote-ból|Microsoft OneNote]]
 - <span class="icon-app icon-evernote"></span> [[Importálás az Evernote-ból|Evernote]]
 - <span class="icon-app icon-apple-notes"></span> [[Importálás az Apple Jegyzetekből|Apple Notes]]
@@ -17,9 +17,9 @@ Az alkalmazások jönnek-mennek, de az adataidnak meg kell maradniuk. Az Obsidia
 - <span class="icon-app icon-bear"></span> [[Importálás a Bearből|Bear]]
 - <span class="icon-app icon-craft"></span> [[Importálás a Craftből|Craft]]
 - <span class="icon-app icon-roam"></span> [[Importálás a Roam Research-ből|Roam Research]]
-- <span class="icon-app icon-logseq"></span> [[Importálás a Logseq-ből|Logseq]]
-- <span class="icon-app icon-md"></span> [[Importálás a Samsung Notesból|Samsung Notes]]
-- <span class="icon-app icon-md"></span> [[Importálás a Tomboy-ból és Gnote-ból|Tomboy and Gnote]]
+- <span class="icon-app icon-logseq"></span> [[Importálás Logseq-ből|Logseq]]
+- <span class="icon-app icon-md"></span> [[Importálás Samsung Notes-ból|Samsung Notes]]
+- <span class="icon-app icon-md"></span> [[Importálás Tomboy és Gnote alkalmazásból|Tomboy and Gnote]]
 - <span class="icon-app icon-html"></span> [[HTML fájlok importálása|HTML fájlok]]
 - <span class="icon-app icon-md"></span> [[CSV fájlok importálása]]
 - <span class="icon-app icon-md"></span> [[Markdown fájlok importálása|Markdown fájlok]]

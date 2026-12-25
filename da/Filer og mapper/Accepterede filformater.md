@@ -7,26 +7,26 @@ aliases:
   - filformater
   - Filer og mapper/Accepterede filformater
 ---
-Obsidian supporterer følgende filformater:
+Obsidian understøtter følgende filtyper:
 
-- **Markdown**: `.md`
-- **Bases:** `.base`
-- **JSON Canvas**: `.canvas` ([Lær mere](https://jsoncanvas.org/))  
-- **Images**: `.avif`, `.bmp`, `.gif`, `.jpeg`, `.jpg`, `.png`, `.svg`, `.webp`  
-- **Audio**: `.flac`, `.m4a`, `.mp3`, `.ogg`, `.wav`, `.webm`, `.3gp`  
+- **Markdown**: `.md`  
+- **Baser:** `.base`
+- **JSON Canvas**: `.canvas` ([Få mere at vide](https://jsoncanvas.org/))  
+- **Billeder**: `.avif`, `.bmp`, `.gif`, `.jpeg`, `.jpg`, `.png`, `.svg`, `.webp`  
+- **Lyd**: `.flac`, `.m4a`, `.mp3`, `.ogg`, `.wav`, `.webm`, `.3gp`  
 - **Video**: `.mkv`, `.mov`, `.mp4`, `.ogv`, `.webm`  
 - **PDF**: `.pdf`  
 
-Du kan få Obsidian til at acceptere flere formater med [[Fællesskabsplugins|fællesskabsplugins]].
+Du kan udvide Obsidian til at understøtte andre filformater med [[Fællesskabsplugins]].
 
-## Indlejrede filer
+### Indlejr filer
 
-Mange filtyper - inklusiv billeder, lyd, video og PDFer - kan indlejres direkte i dine noter.
+Mange filtyper - inklusiv billeder, lyd, video og PDF'er - kan indlejres direkte i dine noter.
 
-- På **Desktop**: Træk og slip en understøttet fil ind i en note for at indlejre den automatisk.
-- På **Mobil**: Brug vedhæftningsfunktionen for at indsætte eller linke en fil.
+- På **computer**: Træk og slip en understøttet fil ind i en note for at indlejre den automatisk.
+- På **Mobil**: Brug vedhæftningsindstillingerne til at indsætte eller linke en fil.
 
-Se: [[Indlejr filer]], for flere muligheder og syntaks til indlejring.
+Se [[Indlejr filer]] for flere muligheder og syntaks til indlejring.
 
 > [!NOTE]
-> Understøttelse af audio, video, og andre filer afhænger af de multimediecodecs, som er tilgængelig på den enkelte enhed.
+> Support for lyd, video og andre filer afhænger af de codecs, der er tilgængelige på din enhed.

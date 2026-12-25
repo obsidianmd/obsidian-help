@@ -10,13 +10,13 @@ Ribbon berfungsi sebagai tempat untuk perintah-perintah umum di dalam Obsidian.
 
 Di desktop, ribbon terletak di [[Bilah samping#Buka bilah samping tersembunyi|Bilah Sisi kiri]] dan tetap terlihat meskipun Bilah Sisi kiri ditutup. Vault baru menyembunyikan ribbon di desktop. Untuk mengaktifkannya, lihat [[#Menampilkan ribbon]].
 
-Di tablet, ribbon berada di kiri, seperti di desktop, saat **Tampilkan ribbon** diaktifkan. Ponsel tidak memiliki ribbon secara bawaan. Jalankan aksinya dari [[Palet perintah|Palet perintah]], atau tambahkan ke [[Navigasi#Bilah navigasi|bilah navigasi]].
+Di tablet, ribbon berada di kiri, seperti di desktop, saat **Tampilkan ribbon** diaktifkan. Ponsel tidak memiliki ribbon secara bawaan. Jalankan aksinya dari [[Palet perintah]], atau tambahkan ke [[Navigasi#Bilah navigasi|bilah navigasi]].
 
 ## Aksi
 
-Setiap aksi diwakili oleh ikon di ribbon. Mengarahkan kursor ke ikon-ikon ini akan menampilkan tooltip, sementara memilihnya akan mengaktifkan aksi terkait. Di perangkat seluler, Anda dapat mengetuk ikon-ikon ini untuk mengaktifkannya.
+Setiap aksi diwakili oleh ikon di ribbon. Mengarahkan kursor ke ikon-ikon ini akan menampilkan petunjuk, sementara memilihnya akan mengaktifkan aksi terkait. Di perangkat seluler, Anda dapat mengetuk ikon-ikon ini untuk mengaktifkannya.
 
-Saat ribbon disembunyikan, Anda dapat menjalankan sebagian besar aksinya dari [[Palet perintah|Palet perintah]]. Pengalih vault, bantuan, dan [[Pengaturan|Pengaturan]] ada di [[Kelola brankas|Profil Vault]] di bagian bawah bilah sisi kiri.
+Saat ribbon disembunyikan, Anda dapat menjalankan sebagian besar aksinya dari [[Palet perintah]]. Pengalih vault, bantuan, dan [[Pengaturan]] ada di [[Kelola brankas|Profil Vault]] di bagian bawah bilah sisi kiri.
 
 ## Kustomisasi ribbon
 
@@ -34,16 +34,16 @@ Di versi desktop, Anda dapat mengkustomisasi ribbon sebagai berikut:
 Anda dapat menyembunyikan ribbon dengan cara berikut:
 
 - Klik kanan pada ribbon dan pilih **Sembunyikan ribbon**.
-- Di menu aplikasi, pilih **Lihat** → **Ribbon**.
-- Buka **[[Pengaturan|Pengaturan]]** → **Antarmuka**, dan nonaktifkan **Tampilkan ribbon**.
+- Di menu aplikasi, pilih **Tampilan** → **Ribbon**.
+- Buka **[[Pengaturan]]** → **Antarmuka**, dan nonaktifkan **Tampilkan ribbon**.
 
 #### Menampilkan ribbon
 
 Untuk menampilkan ribbon di sisi kiri jendela, gunakan salah satu cara berikut:
 
-- Di menu aplikasi, pilih **Lihat** → **Ribbon**.
+- Di menu aplikasi, pilih **Tampilan** → **Ribbon**.
 - Klik kanan tombol alih bilah sisi kiri ![[obsidian-icon-side-bar-left.svg#icon]] dan pilih **Ribbon**.
-- Buka **[[Pengaturan|Pengaturan]]** → **Antarmuka**, dan aktifkan **Tampilkan ribbon**.
+- Buka **[[Pengaturan]]** → **Antarmuka**, dan aktifkan **Tampilkan ribbon**.
 
 > [!tip] CSS Kustom
 > Jika Anda menggunakan tema komunitas atau CSS kustom, pastikan tema atau CSS tersebut tidak menyembunyikan ribbon melalui aturan gaya kustom.
@@ -51,11 +51,11 @@ Untuk menampilkan ribbon di sisi kiri jendela, gunakan salah satu cara berikut:
 ### Seluler
 
 > [!note] Antarmuka native
-> Di ponsel, pengaturan ini hanya muncul saat [[Aplikasi seluler#Native interface|antarmuka native]] dinonaktifkan. Untuk membuka menu ribbon, pilih **Buka menu** ![[lucide-menu.svg#icon]] di ujung bilah navigasi.
+> Di ponsel, pengaturan ini hanya muncul saat [[Aplikasi seluler#Antarmuka native|antarmuka native]] dinonaktifkan. Untuk membuka menu ribbon, pilih **Buka menu** ![[lucide-menu.svg#icon]] di ujung bilah navigasi.
 
 Di versi seluler Obsidian, Anda dapat melakukan aksi akses cepat, mengatur ulang item, dan mengkustomisasi menu ribbon. Untuk mengakses kustomisasi ini, ikuti langkah-langkah berikut:
 
-1. Buka **[[Pengaturan|Pengaturan]]** Obsidian ![[lucide-cog.svg#icon]].
+1. Buka **[[Pengaturan]]** Obsidian ![[lucide-cog.svg#icon]].
 2. Pilih **Antarmuka**.
 3. Pilih **Konfigurasi menu ribbon**.
 

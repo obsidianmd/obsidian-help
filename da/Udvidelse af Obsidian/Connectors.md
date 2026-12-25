@@ -10,7 +10,7 @@ Connectors lader dig nemt give agenter adgang til Obsidian, samtidig med at du b
 
 Det betyder, at dine agenter kan lære at:
 
-- Skrive noter i [[Obsidian Flavored Markdown]], med [[Interne links|wikilinks]], indlejringer, bobler og [[Egenskaber|egenskaber]].
+- Skrive noter i [[Obsidian Flavored Markdown]], med [[Interne links|wikilinks]], indlejringer, bobler og [[Redigering og formatering/Egenskaber|egenskaber]].
 - Oprette og redigere [[Introduktion til Baser|Baser]] og [[Canvas]]-filer.
 - Søge, læse og administrere noter i den kørende applikation med [[Obsidian CLI]].
 - Synkronisere og udgive bokse uden desktop-applikationen ved hjælp af [[Obsidian Headless]].

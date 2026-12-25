@@ -38,7 +38,7 @@ Anda dapat mengubah format tanggal dan waktu bawaan di bawah **[[Pengaturan]] �
 
 ## Membuat template
 
-Di [[#Mengatur folder template|folder template]], [[Kelola catatan#Membuat catatan baru|buat catatan]] yang berisi teks yang ingin Anda tampilkan saat menggunakan template. Anda dapat menggunakan [[#Variabel template|variabel template]] untuk teks dinamis seperti tanggal saat ini.
+Di [[#Mengatur folder template|folder template]], [[Kelola catatan#Buat catatan baru|buat catatan]] yang berisi teks yang ingin Anda tampilkan saat menggunakan template. Anda dapat menggunakan [[#Variabel template|variabel template]] untuk teks dinamis seperti tanggal saat ini.
 
 Misalnya, berikut adalah template untuk catatan belajar:
 
@@ -72,19 +72,19 @@ tags:
 - [[]]
 ```
 
-> [!warning]+ Edit template dalam mode Sumber
+> [!warning]+ Edit template dalam mode sumber
 > Dalam [[Tampilan dan mode penyuntingan#Pratinjau Langsung|Pratinjau Langsung]], panel **Properti di dokumen** dapat menimpa variabel template yang tidak memiliki tanda kutip.
 >
-> Untuk menghindari ini, edit template dalam [[Tampilan dan mode penyuntingan#Mode sumber|Mode sumber]], atau atur **[[Pengaturan]] → Editor → [[Pengaturan#Properti di dokumen|Properti di dokumen]]** ke **Sumber**.
+> Untuk menghindari ini, edit template dalam [[Tampilan dan mode penyuntingan#Mode Sumber|Mode sumber]], atau atur **[[Pengaturan]] → Editor → [[Pengaturan#Properti di dokumen|Properti di dokumen]]** ke **Sumber**.
 
 ## Menyisipkan template ke dalam catatan aktif
 
 > [!todo] [[#Mengatur folder template]] sebelum menyisipkan template. Perintah **Masukkan template** hanya muncul setelah folder template ditetapkan dan Anda sedang mengedit catatan.
 
-1. Di bilah alat, pilih **Masukkan template**.
+1. Buka [[Palet perintah]] dan jalankan **Template: Masukkan template**.
 2. Pilih template untuk disisipkan pada posisi kursor di catatan aktif.
 
-Untuk menyisipkan template menggunakan [[Palet perintah]] atau [[Pintasan#Menetapkan pintasan keyboard|pintasan keyboard kustom]], gunakan perintah `Template: Masukkan template`.
+Untuk menyisipkan template dengan pintasan keyboard, [[Pintasan#Menetapkan pintasan keyboard|tetapkan pintasan]] untuk `Template: Masukkan template`.
 
 Konten template disisipkan pada posisi kursor Anda saat ini. Jika kursor Anda tidak berada di badan catatan, konten akan disisipkan pada posisi kursor terakhir Anda.
 

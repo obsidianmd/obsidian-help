@@ -3,7 +3,7 @@ permalink: import/tomboy
 cssclasses:
   - soft-embed
 ---
-Obsidian lar deg migrere notater fra Tomboy og Gnote ved å bruke den offisielle [[Importer notater|Importer-utvidelsen]]. Importer leser appenes `.note`-filer direkte og konverterer XML-innholdet deres til Markdown.
+Obsidian lar deg migrere notater fra Tomboy og Gnote ved å bruke det offisielle [[Importer|Importer-tillegget]]. Importer leser appenes `.note`-filer direkte og konverterer XML-innholdet deres til Markdown.
 
 ## Finn notatfilene dine
 
@@ -17,9 +17,9 @@ Den nøyaktige plasseringen kan variere hvis du har flyttet datamappen eller bru
 
 ## Importer Tomboy- eller Gnote-notatene dine
 
-1. Åpne **[[Innstillinger]] → Community-utvidelser** og [installer Importer](obsidian://show-plugin?id=obsidian-importer).
-2. Aktiver Importer-utvidelsen.
-3. Åpne **Importer** ved å bruke [[Kommandovelger|kommandopaletten]] eller verktøylinjeikonet.
+1. Åpne **[[Innstillinger]] → Brukertillegg** og [installer Importer](obsidian://show-plugin?id=obsidian-importer).
+2. Aktiver Importer-tillegget.
+3. Åpne Importer i Innstillinger eller via [[Kommandovelger|kommandovelgeren]].
 4. Under **Filformat**, velg **Tomboy/Gnote (.note)**.
 5. Velg individuelle `.note`-filer eller mappen som inneholder dem.
 6. Se gjennom importalternativene, den genererte malen og forhåndsvisningseksemplene.

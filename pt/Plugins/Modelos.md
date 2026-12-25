@@ -6,12 +6,12 @@ publish: true
 mobile: true
 description: Modelos é um plugin principal que permite inserir trechos de texto predefinidos na sua nota ativa.
 ---
-Modelos é um [[Plugins Base|plugin principal]] que permite inserir excertos de texto predefinidos na nota ativa.
+Modelos é um [[Plugins Base|plugin base]] que permite inserir excertos de texto predefinidos na nota ativa.
 
 ## Definir a pasta de modelos
 
 1. No canto inferior esquerdo, selecione **[[Definições]]** ![[lucide-cog.svg#icon]].
-2. Em **Plugins Base → Modelos → Localização da pasta de templates**, introduza a pasta que contém os seus modelos.
+2. Em **Plugins Base → Modelos → Localização da pasta de modelos**, introduza a pasta que contém os seus modelos.
 
 ## Variáveis de modelo
 
@@ -71,7 +71,7 @@ tags:
 ```
 
 > [!warning]+ Editar modelos no modo de origem
-> Na [[Vistas e modo de edição#Pré-visualização em direto|pré-visualização em direto]], o painel **Propriedades no documento** pode sobrescrever variáveis de modelo que não tenham aspas.
+> Na [[Vistas e modo de edição#Pré-visualização em direto|pré-visualização em direto]], o painel **Propriedades no documento** pode substituir variáveis de modelo que não tenham aspas.
 >
 > Para evitar isto, edite os modelos no [[Vistas e modo de edição#Modo de origem|modo de origem]], ou defina **[[Definições]] → Editor → [[Definições#Propriedades no documento|Propriedades no documento]]** para **Origem**.
 
@@ -79,10 +79,10 @@ tags:
 
 > [!todo] [[#Definir a pasta de modelos]] antes de inserir um modelo. O comando **Inserir modelo** só aparece depois de definir a pasta e enquanto estiver a editar uma nota.
 
-1. Na barra de ferramentas, selecione **Inserir templates**.
+1. Abra a [[Paleta de comando|paleta de comandos]] e execute **Modelos: Inserir modelo**.
 2. Selecione o modelo a inserir na posição do cursor na nota ativa.
 
-Para inserir um modelo usando a [[Paleta de comando]] ou [[Atalhos de teclado#Definir um atalho de teclado|um atalho de teclado personalizado]], use o comando `Modelos: Inserir templates`.
+Para inserir modelos com um atalho de teclado, [[Atalhos de teclado#Definir um atalho de teclado|defina um atalho de teclado]] para `Modelos: Inserir modelo`.
 
 O conteúdo do modelo é inserido na posição atual do cursor. Se o cursor não estiver no corpo da nota, o conteúdo é inserido na última posição do cursor.
 
@@ -94,6 +94,6 @@ Para começar cada nova nota com o mesmo modelo, configure a opção [[Definiç�
 
 ## Inserir data e hora atuais na nota ativa
 
-Use os comandos `Modelos: Inserir data atual` e `Modelos: Inserir hora atual` para inserir a data e hora atuais na posição atual do cursor. Tal como o comando `Inserir templates`, também pode executá-los com a paleta de comandos ou um atalho de teclado personalizado.
+Use os comandos `Modelos: Inserir data atual` e `Modelos: Inserir hora atual` para inserir a data e hora atuais na posição atual do cursor. Tal como o comando `Inserir modelo`, também pode executá-los com a paleta de comandos ou um atalho de teclado personalizado.
 
 A data e hora inseridas utilizam a [[#^template-settings-date-time-formatting|formatação definida nas definições do plugin]].

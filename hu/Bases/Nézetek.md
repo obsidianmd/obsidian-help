@@ -65,7 +65,7 @@ A szűrők alkalmazhatók a bázis összes nézetére, vagy csak egyetlen nézet
 
 A szűrők három komponensből állnak:
 
-1. **Tulajdonság** — lehetővé teszi egy [[Tulajdonságok|tulajdonság]] kiválasztását a széfedben, beleértve a [[Bázisok szintaxisa#Fájl tulajdonságok|fájl tulajdonságokat]].
+1. **Tulajdonság** — lehetővé teszi egy [[Tulajdonságok|tulajdonság]] kiválasztását a széfedben, beleértve a [[Bázisok szintaxisa#Fájl-tulajdonságok|fájl tulajdonságokat]].
 2. **Operátor** — lehetővé teszi a feltételek összehasonlítási módjának kiválasztását. Az elérhető operátorok listája a tulajdonságtípustól függ (szöveg, dátum, szám stb.).
 3. **Érték** — lehetővé teszi az összehasonlítandó érték kiválasztását. Az értékek tartalmazhatnak matematikai kifejezéseket és [[Függvények|függvényeket]].
 

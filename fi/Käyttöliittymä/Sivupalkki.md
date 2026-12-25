@@ -4,15 +4,15 @@ publish: true
 mobile: true
 description: Tutustu Obsidianin vasempaan ja oikeaan sivupalkkiin sekä välilehtien ja välilehtiryhmien hallintaan.
 ---
-Obsidianissa on kaksi sivupalkkia: vasen sivupalkki ja oikea sivupalkki. Sivupalkit sisältävät lisäosien luomia välilehtiä, kuten [[Paluulinkit|Paluulinkit]], [[Lähtevät linkit|Lähtevät linkit]] ja [[Tiedostoselain|Tiedostoselain]]. Työpöytäversiossa voit myös raahata muistiinpanoja sivupalkkiin, jotta ne pysyvät näkyvissä päämuokkaimen rinnalla.
+Obsidianissa on kaksi sivupalkkia: vasen sivupalkki ja oikea sivupalkki. Sivupalkit sisältävät lisäosien luomia välilehtiä, kuten [[Paluulinkit]], [[Lähtevät linkit]] ja [[Tiedostoselain]]. Työpöytäversiossa voit myös raahata muistiinpanoja sivupalkkiin, jotta ne pysyvät näkyvissä päämuokkaimen rinnalla.
 
-Työpöydällä ja suuremmilla tableteilla vasen sivupalkki sisältää [[Nauha|nauhavalikko]]n. Mobiilissa ja pienemmillä tableteilla sivupalkit ovat oletuksena [[#Avaa piilotetut sivupalkit|kutistettuja]].
+Työpöydällä ja suuremmilla tableteilla vasen sivupalkki voi myös näyttää [[Nauha|nauhavalikon]]. Mobiilissa ja pienemmillä tableteilla sivupalkit ovat oletuksena [[#Avaa piilotetut sivupalkit|kutistettuja]].
 
 ## Avaa piilotetut sivupalkit
 
 ### Työpöytä ja suuremmat tabletit
 
-Työpöydällä ja suuremmilla tableteilla avaa kutistettu sivupalkki valitsemalla vasemman laajenna ![[obsidian-icon-side-bar-left.svg#icon]] tai oikean laajenna ![[obsidian-icon-side-bar-right.svg#icon]] -kuvake.
+Työpöydällä ja suuremmilla tableteilla avaa kutistettu sivupalkki valitsemalla vasemman sivupalkin laajennuskuvake ![[obsidian-icon-side-bar-left.svg#icon]] tai oikean sivupalkin laajennuskuvake ![[obsidian-icon-side-bar-right.svg#icon]].
 
 ### Mobiili ja pienemmät tabletit
 
@@ -59,7 +59,7 @@ Kiinnittääksesi tai irrottaaksesi välilehden sivupalkissa, raahaa välilehti 
 Kiinnitetyn välilehden toiminta sivupalkissa riippuu sen sisältötyypistä:
 
 - **Muistiinpanot ja kannat**: Kiinnitetty muistiinpano- tai kantavälilehti pysyy paikallaan. Uudet muistiinpanot avautuvat erillisinä välilehtinä päämuokkaimessa kiinnitetyn välilehden korvaamisen sijaan.
-- **Paneelit** (kuten [[Paluulinkit|Paluulinkit]] tai [[Lähtevät linkit|Lähtevät linkit]]): Kiinnitetty paneeli pysyy keskittyneenä viimeksi valittuun muistiinpanoon. Eri muistiinpanon valitseminen ei päivitä kiinnitettyä paneelia.
+- **Paneelit** (kuten [[Paluulinkit]] tai [[Lähtevät linkit]]): Kiinnitetty paneeli pysyy keskittyneenä viimeksi valittuun muistiinpanoon. Eri muistiinpanon valitseminen ei päivitä kiinnitettyä paneelia.
 
 Lisätietoja välilehtien kiinnittämisestä päämuokkaimessa on kohdassa [[Välilehdet#Kiinnitä välilehti|Kiinnitä välilehti]].
 

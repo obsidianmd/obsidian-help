@@ -44,19 +44,19 @@ Záznam kategorizuje správy do nasledujúcich typov:
 
 Záznam synchronizácie môžete filtrovať podľa **Všetko**, **Chyby**, **Preskočené** a **Konflikty pri zlúčení**. Okrem toho môžete prehľadávať záznam synchronizácie pomocou vyhľadávacieho poľa v okne Sync.
 
-> [!summary] Nižšie sme zahrnuli niektoré z pravdepodobných správ, na ktoré ste narazili. Zoznam nie je vyčerpávajúci. Ak máte problém a máte správu zo záznamu synchronizácie, ktorej si nie ste istí, [[Nápoveda a podpora#Kontaktovanie podpory Obsidian|kontaktujte podporu Obsidian]].
+> [!summary] Nižšie sme zahrnuli niektoré z pravdepodobných správ, na ktoré ste narazili. Zoznam nie je vyčerpávajúci. Ak máte problém a máte správu zo záznamu synchronizácie, ktorej si nie ste istí, [[Nápoveda a podpora#Kontaktovať podporu Obsidian|kontaktujte podporu Obsidian]].
 
 ### Všeobecné správy
 
 Toto sú bežné každodenné správy, na ktoré môžete naraziť.
 
 **Pripájanie k serveru**  
-Obsidian sa pokúša pripojiť k [[Obsidian Sync/Bezpečnosť a súkromie#Kde nájdem svoj aktuálny server Sync a kde je hostovaný?|serveru Sync]] vášho vzdialeného trezora.
+Obsidian sa pokúša pripojiť k [[Obsidian Sync/Bezpečnosť a súkromie#Kde nájdem svoj aktuálny server Sync a kde je hosťovaný?|serveru Sync]] vášho vzdialeného trezora.
 
 **Pripojené k serveru. Zisťovanie zmien...**  
 Obsidian nadviazal spojenie a porovnáva lokálny trezor so vzdialeným trezorom, aby zistil, či sú potrebné zmeny.
 
-> [!info] Táto správa môže tiež naznačovať iné potenciálne problémy so synchronizáciou. Ak ju vidíte opakovane a veríte, že stále existujú položky na synchronizáciu, [[Nápoveda a podpora#Kontaktovanie podpory Obsidian|kontaktujte podporu Obsidian]].
+> [!info] Táto správa môže tiež naznačovať iné potenciálne problémy so synchronizáciou. Ak ju vidíte opakovane a veríte, že stále existujú položky na synchronizáciu, [[Nápoveda a podpora#Kontaktovať podporu Obsidian|kontaktujte podporu Obsidian]].
 
 **Plne synchronizované**  
 - Lokálny a vzdialený trezor sú plne synchronizované.
@@ -112,7 +112,7 @@ Táto chyba sa môže vyskytnúť v týchto prípadoch:
 2. Predplatné synchronizácie bolo neaktívne viac ako 30 dní, čo spôsobilo odstránenie vzdialeného trezora.
 3. Predplatné bolo zrušené alebo vrátené, čo malo za následok odstránenie vzdialeného trezora.
 
-V týchto prípadoch budete musieť [[Nastavenie Obsidian Sync#Odpojenie od vzdialeného trezora|odpojiť sa od vzdialeného trezora]] a [[Nastavenie Obsidian Sync#Vytvorenie nového vzdialeného trezora|vytvoriť nový vzdialený trezor]], pričom zabezpečíte zachovanie vašich lokálnych dát.
+V týchto prípadoch budete musieť [[Nastavenie Obsidian Sync#Odpojenie od vzdialeného trezoru|odpojiť sa od vzdialeného trezora]] a [[Nastavenie Obsidian Sync#Vytvorenie nového vzdialeného trezoru|vytvoriť nový vzdialený trezor]], pričom zabezpečíte zachovanie vašich lokálnych dát.
 
 **Neúspešná autentifikácia: Vaše predplatné Obsidian Sync vypršalo**  
 Váš účet je teraz v stave úplného vypršania, pretože sa nám nepodarilo spracovať platbu na súbore.

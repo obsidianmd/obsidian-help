@@ -6,20 +6,22 @@ description: Zoeken is een kernplug-in waarmee je gegevens in je Obsidian-kluis 
 ---
 Zoeken is een [[Ingebouwde plug-ins|kernplug-in]] die je helpt gegevens in je Obsidian-kluis te vinden door zoektermen en operatoren te gebruiken om resultaten te verfijnen.
 
-Standaard vind je Zoeken in de linker zijbalk ![[lucide-search.svg#icon]]. Je kunt Zoeken ook openen door `Ctrl+Shift+F` (Windows/Linux) of `Command+Shift+F` (macOS) in te drukken.
+Standaard vind je Zoeken in de linkerzijbalk ![[lucide-search.svg#icon]]. Je kunt Zoeken ook openen door `Ctrl+Shift+F` (Windows/Linux) of `Command+Shift+F` (macOS) in te drukken.
+
+Gebruik [[Zoeken en vervangen]] om alleen in de actieve notitie te zoeken.
 
 - **Geselecteerde tekst zoeken**: Als je tekst selecteert in de editor en Zoeken opent met de sneltoets, toont Zoeken je de zoekresultaten voor de geselecteerde tekst.
-- **Recente zoektermen doorzoeken**: Open Zoeken met een lege zoekterm om recente zoektermen weer te geven. Klik op een ervan om de zoekterm opnieuw te gebruiken.
+- **Zoeken met recente zoektermen**: Open Zoeken met een lege zoekterm om recente zoektermen weer te geven. Klik op een ervan om de zoekterm opnieuw te gebruiken.
 
 > [!info] Uitgesloten bestanden
 > Bestanden die overeenkomen met je [[Instellingen#Uitgesloten bestanden|Uitgesloten bestanden]]-patronen verschijnen niet in zoekresultaten.
 
 ## Zoektermen
 
-Een zoekterm is het woord of de zin die je invoert in het zoekveld. Leren hoe je effectief zoektermen schrijft kan je helpen snel te vinden wat je zoekt, zelfs in grote kluizen. Obsidian doorzoekt alleen de inhoud van notities en canvassen.
+Een zoekterm is het woord of de zin die je invoert in het zoekveld. Leren hoe je effectief zoektermen schrijft kan je helpen snel te vinden wat je zoekt, zelfs in grote kluizen. Obsidian doorzoekt alleen de inhoud van notities en Canvas-bestanden.
 
 > [!tip]- Paden en bestandsnamen zoeken
-> Standaard kun je alleen de paden en bestandsnamen van notities en canvassen doorzoeken. Om een pad of bestandsnaam van elk bestand in de kluis te zoeken, gebruik je de `path`- of `file`-operator.
+> Standaard kun je alleen de paden en bestandsnamen van notities en Canvas-bestanden doorzoeken. Om een pad of bestandsnaam van elk bestand in de kluis te zoeken, gebruik je de `path`- of `file`-operator.
 
 Elk woord in de zoekterm wordt onafhankelijk gematcht binnen elk bestand. Om naar een exacte zin te zoeken, omring je deze met aanhalingstekens, bijvoorbeeld `"star wars"`. Om naar tekst met aanhalingstekens binnen een exacte zin te zoeken, kun je de aanhalingstekens _escapen_ door een backslash (`\`) voor het aanhalingsteken te plaatsen, bijvoorbeeld `"they said \"hello\" to each other"`.
 
@@ -69,8 +71,8 @@ Sommige operatoren staan je zelfs toe om een geneste zoekterm toe te voegen binn
 | `content:`      | Zoek tekst in bestandsinhoud.<p/>Voorbeeld: `content:"happy cat"`.                                                                                                                                                                                                                                                 |
 | `match-case:`   | Hoofdlettergevoelig matchen.<p/>Voorbeeld: `match-case:HappyCat`.                                                                                                                                                                                                                                                  |
 | `ignore-case:`  | Niet-hoofdlettergevoelig matchen.<p/>Voorbeeld: `ignore-case:ikea`.                                                                                                                                                                                                                                                |
-| `tag:`          | Zoek tag in bestand.<p/>Voorbeeld: `tag:#work`.<p/>Houd er rekening mee dat zoeken naar `tag:#work` geen resultaten retourneert voor `#myjob/work`.<br /><br />**Opmerking**: Aangezien `tag:` overeenkomsten in codeblokken en in niet-Markdown-inhoud negeert, is het vaak sneller en nauwkeuriger dan een gewone volledige-tekstzoekopdracht naar `#work`. |
-| `line:`         | Zoek bestanden die ten minste één regel bevatten die overeenkomt met `x`.<p/>Voorbeeld: `line:(mix flour)`.<p/><br>**Opmerking:** Het gebruik van `-line` negeert de zoekopdracht, wat betekent dat het bestanden vindt waar geen regel overeenkomt met `x`.                                                        |
+| `tag:`          | Zoek een label in een bestand.<p/>Voorbeeld: `tag:#work`.<p/>Houd er rekening mee dat zoeken naar `tag:#work` geen resultaten retourneert voor `#myjob/work`.<br /><br />**Opmerking**: Aangezien `tag:` overeenkomsten in codeblokken en in niet-Markdown-inhoud negeert, is het vaak sneller en nauwkeuriger dan een gewone volledige-tekstzoekopdracht naar `#work`. |
+| `line:`         | Zoek bestanden die ten minste één regel bevatten die overeenkomt met `x`.<p/>Voorbeeld: `line:(mix flour)`.<p/><br>**Opmerking:** Het gebruik van `-line` keert de zoekvoorwaarde om, zodat je bestanden vindt waarin geen enkele regel overeenkomt met `x`. |
 | `block:`        | Zoek overeenkomsten in hetzelfde blok.<p/>Voorbeeld: `block:(dog cat)`.<p/>**Opmerking**: Aangezien `block:` vereist dat Zoeken de Markdown-inhoud in elk bestand parseert, kan het ervoor zorgen dat je zoekterm langer duurt om te voltooien.                                                                       |
 | `section:`      | Zoek overeenkomsten in dezelfde sectie (tekst tussen twee koppen).<p/>Voorbeeld: `section:(dog cat)`.                                                                                                                                                                                                               |
 | `task:`         | Zoek overeenkomsten in een [[Basis opmaaksyntaxis#Takenlijsten\|taak]] op blok-per-blok basis.<p/>Voorbeeld: `task:call`.                                                                                                                                                                                           |
@@ -81,7 +83,7 @@ Sommige operatoren staan je zelfs toe om een geneste zoekterm toe te voegen binn
 
 Je kunt gegevens die zijn opgeslagen in [[Eigenschappen]] gebruiken in je zoektermen.
 
-Gebruik vierkante haken rond een eigenschapnaam `[eigenschap]` om bestanden met die eigenschap te retourneren:
+Gebruik vierkante haken rond een eigenschapsnaam `[eigenschap]` om bestanden met die eigenschap te retourneren:
 
 - `[aliases]` retourneert bestanden die de eigenschap `aliases` bevatten
 
@@ -96,7 +98,7 @@ Gebruik `null` als waarde om eigenschappen te vinden die geen waarde hebben:
 > [!info]+ Lege waarden
 > De `null`-operator werkt wanneer een eigenschap leeg is (bijv. `aliases: `), maar niet wanneer de eigenschap lege aanhalingstekens (`""`) of lege haken (`[]`) bevat.
 
-Zowel eigenschap als waarde ondersteunen sub-query's, zoals haakjes voor groepering, de `OR`-operator, dubbele aanhalingstekens voor exacte overeenkomsten en regex.
+Zowel eigenschap als waarde ondersteunen subquery's, zoals haakjes voor groepering, de `OR`-operator, dubbele aanhalingstekens voor exacte overeenkomsten en reguliere expressies.
 
 - `[status:Draft OR Published]` retourneert bestanden waarvan de waarde van de eigenschap `status` gelijk is aan `Draft` of `Published`
 
@@ -115,10 +117,10 @@ Deze instelling kan worden omgeschakeld. Als het pictogram **Hoofdletters moeten
 De volgende opties zijn beschikbaar:
 
 - Relevantie
-- Sorteer op bestandsnaam (A tot Z)
-- Sorteer op bestandsnaam (Z tot A)
-- Sorteer op recente wijziging (nieuw naar oud)
-- Sorteer op recente wijziging (oud naar nieuw)
+- Bestandsnaam (A tot Z)
+- Bestandsnaam (Z tot A)
+- Gewijzigd (nieuw naar oud)
+- Gewijzigd (oud naar nieuw)
 - Aangemaakt (nieuw naar oud)
 - Aangemaakt (oud naar nieuw)
 
@@ -130,7 +132,7 @@ De volgende opties zijn beschikbaar:
 
 ## Reguliere expressies gebruiken
 
-Een reguliere expressie is een reeks tekens die een tekstpatroon beschrijven. Om reguliere expressies in je zoekterm te gebruiken, omring je de expressie met schuine strepen (`/`).
+Een reguliere expressie is een reeks tekens die een tekstpatroon beschrijft. Om reguliere expressies in je zoekterm te gebruiken, omring je de expressie met schuine strepen (`/`).
 
 - `/\d{4}-\d{2}-\d{2}/` matcht een ISO 8601-datum, zoals 2022-01-01.
 

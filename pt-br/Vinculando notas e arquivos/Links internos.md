@@ -12,7 +12,7 @@ Aprenda como criar links para notas, anexos e outros arquivos a partir das suas 
 
 O Obsidian pode atualizar automaticamente os links internos no seu cofre quando você renomeia um arquivo. Se preferir ser consultado antes, você pode desativar essa opção em:
 
-**[[Configurações]]** → **[[Configurações#Arquivos e Links|Arquivos & Links]]** → **[[Configurações#Sempre atualizar os links internos|Sempre atualizar os links internos]]**.
+**[[Configurações]]** → **[[Configurações#Arquivos & Links|Arquivos & Links]]** → **[[Configurações#Atualizar links internos automaticamente|Sempre atualizar os links internos]]**.
 
 ## Formatos suportados para links internos
 

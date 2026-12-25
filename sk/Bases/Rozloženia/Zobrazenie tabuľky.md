@@ -3,7 +3,7 @@ permalink: bases/views/table
 ---
 Tabuľka je typ [[Zobrazenia|zobrazenia]], ktoré môžete použiť v [[Úvod do Databáz|Databázach]].
 
-Vyberte ![[lucide-table.svg#icon]]  **Tabuľka** z ponuky zobrazení na zobrazenie súborov ako tabuľky s riadkom pre každý súbor a stĺpcami pre [[Vlastnosti]] daného súboru.
+Vyberte ![[lucide-table.svg#icon]]  **Tabuľka** z ponuky zobrazení na zobrazenie súborov ako tabuľky s riadkom pre každý súbor a stĺpcami pre [[Úprava a formátovanie/Vlastnosti|Vlastnosti]] daného súboru.
 
 ![Príklad databázy zobrazujúcej tabuľkové zobrazenie so zoznamom kníh](bases-noshadow.png#interface)
 
@@ -27,7 +27,7 @@ Súhrny sú viazané na zobrazenie, nie na databázu. Každé zobrazenie môže 
 2. Vyberte ![[lucide-calculator.svg#icon]] **Súhrn…**.
 3. Vyberte jednu zo vstavaných súhrnných funkcií, alebo zvoľte ![[lucide-square-function.svg#icon]] **Pridať súhrn** na definovanie vlastného.
 
-Súhrn sa zobrazí v spodnej časti stĺpca. Keď sú výsledky [[Zobrazenia#Zoradiť a zoskupiť výsledky|zoskupené]], súhrn pre každú skupinu sa zobrazí na vrchu skupiny.
+Súhrn sa zobrazí v spodnej časti stĺpca. Keď sú výsledky [[Zobrazenia#Zoradenie a zoskupovanie výsledkov|zoskupené]], súhrn pre každú skupinu sa zobrazí na vrchu skupiny.
 
 Po pridaní riadku súhrnu môžete pridať ďalšie súhrny pre iné stĺpce kliknutím na bunku súhrnu. Riadok súhrnu sa skryje, ak sú všetky súhrny odstránené.
 

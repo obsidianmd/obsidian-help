@@ -56,7 +56,7 @@ Obsidian kan opbygge en `open` URI for den aktive note, så du ikke selv behøve
 
 Du kan kopiere Obsidian URL'en på følgende måder:
 
-- I [[Kommandopalet|kommandopaletten]] vælger du **Kopiér Obsidian-URL til den aktuelle fil**.
+- I [[Fastgjorte kommandoer|kommandopaletten]] vælger du **Kopiér Obsidian-URL til den aktuelle fil**.
 - I noten vælger du **Flere muligheder** ![[lucide-more-horizontal.svg#icon]] og derefter **Kopiér sti → som Obsidian-URL**. Se [[Flere muligheder-menu]].
 - På desktop kan du højreklikke på en fil i [[Stifinder|stifinder]] og derefter vælge **Kopiér sti → som Obsidian-URL**.
 
@@ -124,7 +124,7 @@ Kommandoen `daily` accepterer de samme parametre som `new` kommandoen.
 
 ## Unik note
 
-Kommandoen `unique` opretter en ny unik note i boksen. Pluginnet [[Plugins/Unik noteopretter|Unik noteopretter]] skal være aktiveret.
+Kommandoen `unique` opretter en ny unik note i boksen. Pluginnet [[Unik noteopretter]] skal være aktiveret.
 
 ### Eksempler
 
@@ -167,7 +167,7 @@ Kommandoen `choose-vault` åbner [[Administrer bokse|boksadministratoren]].
 
 ## Hurtig optagelse
 
-Kommandoen `capture` åbner [[Hurtig optagelse]] på mobil. Kræver iOS eller iPadOS 26 eller nyere, eller Android 8.0 eller nyere.
+Kommandoen `capture` åbner [[Hurtig indfangning|Hurtig optagelse]] på mobil. Kræver iOS eller iPadOS 26 eller nyere, eller Android 8.0 eller nyere.
 
 ### Eksempler
 

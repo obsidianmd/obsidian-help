@@ -9,13 +9,13 @@ Le [[Modules principaux|module]] Palette de commandes vous permet d'exécuter n'
 
 Pour exécuter une commande depuis la palette de commandes :
 
-1. Appuyez sur `Ctrl+P` (ou `Cmd+P` sur macOS) pour ouvrir la palette de commandes. Vous pouvez également l'ouvrir depuis le [[Ruban]] avec l'icône Palette de commandes ![[lucide-terminal.svg#icon]].
+1. Appuyez sur `Ctrl+P` (ou `Cmd+P` sur macOS) pour ouvrir la palette de commandes.
 2. Tapez le nom de la commande que vous souhaitez exécuter.
 3. Naviguez jusqu'à la commande à l'aide des touches fléchées.
 4. Appuyez sur `Entrée`.
 
 > [!tip] Astuce
-> La palette de commandes prend en charge la _correspondance approximative_, vous permettant de rechercher des commandes même si vous ne connaissez pas leur nom exact. Par exemple, taper « elf » trouvera la commande **E**nregistrer **l**e **f**ichier courant.
+> La palette de commandes prend en charge la _correspondance approximative_, vous permettant de rechercher des commandes même si vous ne connaissez pas leur nom exact. Par exemple, taper « scf » trouvera la commande **S**ave **c**urrent **f**ile (Enregistrer le fichier courant).
 
 Certaines commandes correspondent également à d'autres mots ayant le même sens. Par exemple, « preferences » trouve **Ouvrir les paramètres**. Si Obsidian n'est pas en anglais, vous pouvez toujours trouver les commandes intégrées par leur nom anglais.
 
@@ -26,7 +26,7 @@ Depuis la **version 1.8.3**, les commandes récemment utilisées apparaissent en
 Vous pouvez épingler les commandes fréquemment utilisées en haut de la palette de commandes pour y accéder rapidement sans avoir à taper leur nom.
 
 > [!tip] Astuce
-> Si vous souhaitez exécuter rapidement des commandes fréquemment utilisées, vous pouvez également [[Raccourcis clavier#Définir des raccourcis clavier|définir des raccourcis clavier]] pour celles-ci.
+> Si vous souhaitez exécuter rapidement des commandes fréquemment utilisées, vous pouvez également [[Raccourcis clavier#Définir un raccourci clavier|définir des raccourcis clavier]] pour celles-ci.
 
 ### Épingler une commande
 

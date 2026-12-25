@@ -5,7 +5,7 @@ O [[Plugins Base|plugin]] da Paleta de comandos permite executar qualquer comand
 
 Para executar um comando a partir da Paleta de comandos:
 
-1. Prima `Ctrl+P` (ou `Cmd+P` no macOS) para abrir a Paleta de comandos. Também pode abri-la a partir da [[Barra de ferramentas]] com o ícone da Paleta de comandos ![[lucide-terminal.svg#icon]].
+1. Prima `Ctrl+P` (ou `Cmd+P` no macOS) para abrir a Paleta de comandos.
 2. Escreva o nome do comando que pretende executar.
 3. Navegue até ao comando utilizando as teclas de seta.
 4. Prima `Enter`.

@@ -19,9 +19,9 @@ Obsidian te permite migrar fácilmente tus notas desde Google Keep usando el [[I
 Necesitarás el complemento oficial de Obsidian [[Importador]], que puedes [instalar aquí](obsidian://show-plugin?id=obsidian-importer).
 
 1. Abre **[[Configuración]]**.
-2. Ve a **Complementos creados por la comunidad** e [instala Importador](obsidian://show-plugin?id=obsidian-importer).
+2. Ve a **Complementos de la comunidad** e [instala Importador](obsidian://show-plugin?id=obsidian-importer).
 3. Activa el complemento Importador.
-4. Abre el complemento **Importador** usando la paleta de comandos o el icono del menú de cinta.
+4. Abre Importador desde Ajustes o usando la [[Paleta de comandos]].
 5. En **Formato de archivo** elige **Google Keep (.zip).**
 6. Selecciona la ubicación de tu archivo `.zip`.
 7. Selecciona **Importar** para revisar la plantilla generada y previsualizar ejemplos de tus notas.

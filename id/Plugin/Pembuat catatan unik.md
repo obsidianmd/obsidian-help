@@ -9,22 +9,16 @@ Misalnya, jika Anda membuat catatan baru pada pukul 09:45 tanggal 1 Januari 2024
 
 ## Buat catatan unik
 
-**Bilah alat:**
-
-- Di bilah alat, klik **Buat catatan unik baru** ![[obsidian-icon-sheets-in-box.svg#icon]].
-
-**Palet perintah:**
-
 1. Tekan `Ctrl+P` (atau `Cmd+P` di macOS) untuk membuka [[Palet perintah]].
 2. Cari perintah **Buat catatan unik baru**.
 3. Tekan `Enter` dengan perintah yang dipilih.
 
-## Buat catatan unik dari templat
+## Buat catatan unik dari template
 
-Secara bawaan, catatan unik baru kosong. Untuk menggunakan file lain sebagai templat:
+Secara bawaan, catatan unik baru kosong. Untuk menggunakan file lain sebagai template:
 
 - Buka **[[Pengaturan]]**.
-- Di bilah samping, klik **Plugin inti → Pembuat catatan unik**.
-- Di **Lokasi berkas template**, masukkan file yang ingin Anda gunakan sebagai templat.
+- Di bilah sisi, klik **Plugin inti → Pembuat catatan unik**.
+- Di **Lokasi file template**, masukkan file yang ingin Anda gunakan sebagai template.
 
-Untuk informasi lebih lanjut tentang cara menulis templat, lihat [[Plugin/Template]].
+Untuk informasi lebih lanjut tentang cara menulis template, lihat [[Template]].

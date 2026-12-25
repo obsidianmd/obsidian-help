@@ -14,37 +14,37 @@ Verilerinize Airtable API aracılığıyla erişmek için kişisel bir erişim b
 Belirteç, genellikle `pat...` ile başlayan uzun bir sayı ve harf dizisidir ve verilerinizi Airtable'dan indirmenizi sağlar.
 
 1. Airtable'a giriş yapın ve hesap ayarlarınızdaki [Kişisel erişim belirteçleri](https://airtable.com/create/tokens) sayfasına gidin.
-2. **Create new token** seçeneğini seçin.
+2. **Yeni belirteç oluştur** seçeneğini seçin.
 3. Belirtecinize bir ad verin, örneğin "Obsidian". Herhangi bir ad kullanılabilir.
-4. **Scopes** altında `data.records:read` ve `schema.bases:read` ekleyin.
-5. **Access** altında içe aktarmak istediğiniz tabanları ekleyin veya bir çalışma alanındaki tüm tabanları seçin.
-6. **Create token** seçeneğini seçin, ardından belirteci **Copy** ile kopyalayın.
-7. Belirteci parola yöneticiniz gibi güvenli bir yere kaydedin.
+4. **Kapsamlar** altında `data.records:read` ve `schema.bases:read` ekleyin.
+5. **Erişim** altında içe aktarmak istediğiniz tabanları ekleyin veya bir çalışma alanındaki tüm tabanları seçin.
+6. **Belirteç oluştur** seçeneğini seçin, ardından belirteci **Kopyala** ile kopyalayın.
+7. Belirteci şifre yöneticiniz gibi güvenli bir yere kaydedin.
 
 Airtable belirteci yalnızca bir kez gösterir. Kaybederseniz yeni bir tane oluşturun.
 
 ## Airtable verilerinizi içe aktarma
 
-Resmi Obsidian [[İçe aktarıcı]] eklentisine ihtiyacınız olacak, [buradan indirebilirsiniz](obsidian://show-plugin?id=obsidian-importer).
+Resmi Obsidian [[İçe aktarıcı]] eklentisine ihtiyacınız olacak, [buradan yükleyebilirsiniz](obsidian://show-plugin?id=obsidian-importer).
 
 1. **[[Ayarlar]]**'ı açın.
-2. **Topluluk Eklentileri**'ne gidin ve [İçe aktarıcı'yı indirin](obsidian://show-plugin?id=obsidian-importer).
+2. **Topluluk Eklentileri**'ne gidin ve [İçe aktarıcı'yı yükleyin](obsidian://show-plugin?id=obsidian-importer).
 3. İçe aktarıcı eklentisini etkinleştirin.
-4. Komut paleti veya şerit menü simgesini kullanarak **İçe aktarıcı** eklentisini açın.
-5. **File format** altında **Airtable** seçeneğini seçin.
-6. **Airtable Personal Access Token** altında **Bağla...** düğmesine tıklayarak yeni bir gizli bilgi ekleyin. **Kimlik** olarak `airtable` gibi bir ad verin ve **Gizli bilgi** alanına kişisel erişim belirtecinizi yapıştırın.
+4. İçe aktarıcıyı Ayarlar'dan veya [[Komut Paleti]] aracılığıyla açın.
+5. **Dosya biçimi** altında **Airtable** seçeneğini seçin.
+6. **Airtable kişisel erişim belirteci** altında **Bağla...** düğmesine tıklayarak yeni bir gizli bilgi ekleyin. **Kimlik** olarak `airtable` gibi bir ad verin ve **Gizli bilgi** alanına kişisel erişim belirtecinizi yapıştırın.
 7. Tabanlarınıza göz atmak için **Yükle** düğmesine tıklayın, ardından içe aktarmak istediğiniz tabloları seçin.
 8. İçe aktarma seçeneklerini gözden geçirin ve düzenleyin.
-9. Alanlarınızın [[Özellikler|özelliklerle]] birlikte notlara nasıl dönüştürüleceğini yapılandırmak için **Import** seçeneğini seçin.
+9. Alanlarınızın [[Özellikler|özelliklerle]] birlikte notlara nasıl dönüştürüleceğini yapılandırmak için **İçe aktar** seçeneğini seçin.
 10. Oluşturulan şablonu gözden geçirmek ve kayıtlarınızdan örnekleri önizlemek için **Devam et** seçeneğini seçin.
-11. **Import** seçeneğini seçin ve içe aktarmanın tamamlanmasını bekleyin.
+11. **İçe aktar** seçeneğini seçin ve içe aktarmanın tamamlanmasını bekleyin.
 
 ## İçe aktarma seçenekleri
 
-- **Convert formulas** — formül, lookup, rollup ve count alanlarının [[Formüller|Tabanlar formüllerine]] dönüştürülüp dönüştürülmeyeceğini seçin; eşdeğeri olmadığında Airtable'ın hesapladığı değere geri dönülür veya yalnızca statik değerler olarak içe aktarılır.
+- **Formülleri dönüştür** — formül, arama, toplama ve sayım alanlarının [[Formüller|Tabanlar formüllerine]] dönüştürülmesini veya yalnızca statik değerler olarak içe aktarılmasını seçin. Dönüştürme sırasında eşdeğer bir formül yoksa Airtable'ın hesapladığı değer kullanılır.
 - **Ekleri indir** — ek dosyalarını ek klasörü ve bağlantı biçimi ayarlarınızı kullanarak kasanıza kaydedin. Devre dışı bırakıldığında veya indirme başarısız olduğunda, not Airtable'daki dosyanın URL'sine bağlantı verir.
-- **View property name** — bir kaydın hangi Airtable görünümlerine ait olduğunu kaydeden özellik. Oluşturulan Tabandaki her görünüm bu özelliğe göre filtre uygular. Varsayılan değeri `Views`'dur.
-- **Save Airtable record ID** — gelecekteki içe aktarmaların notları taşındıktan veya yeniden adlandırıldıktan sonra kayıtları tanıyabilmesi için bir `airtable-id` özelliği ekler.
+- **Görünüm özelliğinin adı** — bir kaydın hangi Airtable görünümlerine ait olduğunu kaydeden özellik. Oluşturulan Tabandaki her görünüm bu özelliğe göre filtre uygular. Varsayılan değeri `Views`'dur.
+- **Airtable kayıt kimliğini kaydet** — gelecekteki içe aktarmaların notları taşındıktan veya yeniden adlandırıldıktan sonra kayıtları tanıyabilmesi için bir `airtable-id` özelliği ekler.
 
 ## Airtable alanlarının nasıl içe aktarılacağını yapılandırma
 
@@ -71,9 +71,9 @@ Airtable/
 
 - Kayıt başına bir not; birincil alan not başlığı olarak, kaydın diğer alanları [[Özellikler|özellik]] olarak kullanılır.
 - Tablo başına bir `.base` dosyası; her Airtable görünümü bir [[Görünümler|Tabanlar görünümüne]] eşlenir:
-	- **Grid**, [[Tablo görünümü]]ne dönüşür.
-	- **Gallery**, [[Kartlar görünümü]]ne dönüşür.
-	- **List**, [[Liste görünümü]]ne dönüşür.
+	- **Izgara**, [[Tablo görünümü]]ne dönüşür.
+	- **Galeri**, [[Kartlar görünümü]]ne dönüşür.
+	- **Liste**, [[Liste görünümü]]ne dönüşür.
 	- **Kanban**, Obsidian 1.14 ve sonrasında [[Kanban görünümü]]ne dönüşür. Airtable, bir kanban'ın hangi alana göre gruplandığını belirtmez; bu nedenle içe aktardıktan sonra [[Kanban görünümü#Kartları sütunlara gruplama|gruplandırılacak bir özellik seçin]]. Tekrar içe aktarma yaptığınızda seçiminiz korunur.
 - Airtable alan türleri, önceden ayarladığınız türleri geçersiz kılmadan Obsidian özellik türlerine eşlenir.
 - Bağlantılı kayıtlar, ilgili notlara bağlantılara dönüşür.
@@ -86,9 +86,9 @@ Airtable API hız sınırlamaları nedeniyle büyük tabanların içe aktarılma
 
 Airtable API'sindeki sınırlamalar nedeniyle bazı veriler mevcut değildir veya dönüştürülemez:
 
-- Rollup değerleri içe aktarılmaz. API, bir rollup'ın hesaplanan değeri için kullanılan toplamayı göstermez, bu nedenle yalnızca özellik adı yazılır ve alanın şeması bir ifade içerdiğinde bir Tabanlar formülü eklenir.
+- Toplama alanlarının değerleri içe aktarılmaz. API, bir toplama alanının değerini hesaplamak için kullanılan işlemi göstermez, bu nedenle yalnızca özellik adı yazılır ve alanın şeması bir ifade içerdiğinde bir Tabanlar formülü eklenir.
 - Obsidian'da eşdeğeri bulunmayan fonksiyonları kullanan formüller (`SWITCH`, `FIND`, `REGEX_EXTRACT` ve `SQRT` gibi), Airtable'dan gelen statik değere geri döner.
-- Yalnızca grid, gallery, list ve kanban görünümleri içe aktarılır. Takvim, zaman çizelgesi ve Gantt gibi diğer görünüm türleri yok sayılır.
+- Yalnızca ızgara, galeri, liste ve kanban görünümleri içe aktarılır. Takvim, zaman çizelgesi ve Gantt gibi diğer görünüm türleri yok sayılır.
 - Seçmediğiniz tablolardaki kayıtlara olan bağlantılar, bağlantı yerine kaydın düz başlığı olarak görünür.
 - Arayüz tasarımları, otomasyonlar, yorumlar ve revizyon geçmişi içe aktarılmaz.
 

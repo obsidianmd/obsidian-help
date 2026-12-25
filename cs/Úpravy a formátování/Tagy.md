@@ -19,7 +19,7 @@ tags:
 
 ## Vyhledávání poznámek pomocí štítků
 
-Pro vyhledávání poznámek pomocí pluginu [[Hledat]] použijte ve vyhledávacím výrazu [[Hledat#Vyhledávací operátory|vyhledávací operátor]] `tag`, například `tag:#meeting`.
+Pro vyhledávání poznámek pomocí pluginu [[Hledat]] použijte ve vyhledávacím výrazu [[Hledat#Operátory hledání|vyhledávací operátor]] `tag`, například `tag:#meeting`.
 
 Štítky můžete také vyhledávat kliknutím na ně přímo v poznámkách.
 

@@ -7,14 +7,6 @@ Työtila sisältää tiedot avatuista tiedostoista ja välilehdistä sekä kunki
 
 ## Työtilan tallentaminen
 
-**Nauhavalikko:**
-
-1. Napsauta nauhavalikossa **Hallinnoi työtilojen asetteluita** ![[lucide-panels-top-left.svg#icon]].
-2. Kirjoita työtilalle nimi.
-3. Valitse **Tallenna**.
-
-**Komentovalikko:**
-
 1. Paina `Ctrl+P` (tai `Cmd+P` macOS:ssä) avataksesi [[Komentovalikko|komentovalikon]].
 2. Hae komento **Hallinnoi työtilojen asetteluita**.
 3. Paina `Enter` komennon ollessa valittuna.
@@ -25,26 +17,12 @@ Päivittääksesi olemassa olevan työtilan, tallenna työtila samalla nimellä 
 
 ## Työtilan lataaminen
 
-**Nauhavalikko:**
-
-1. Napsauta nauhavalikossa **Hallinnoi työtilojen asetteluita** ![[lucide-panels-top-left.svg#icon]].
-2. Valitse ladattavan työtilan vierestä **Lataa**.
-
-**Komentovalikko:**
-
 1. Paina `Ctrl+P` (tai `Cmd+P` macOS:ssä) avataksesi [[Komentovalikko|komentovalikon]].
 2. Hae komento **Hallinnoi työtilojen asetteluita**.
 3. Paina `Enter` komennon ollessa valittuna.
 4. Valitse ladattava työtila.
 
 ## Työtilan poistaminen
-
-**Nauhavalikko:**
-
-1. Napsauta nauhavalikossa **Hallinnoi työtilojen asetteluita** ![[lucide-panels-top-left.svg#icon]].
-2. Valitse poistettavan työtilan vierestä **Poista asettelu** ![[lucide-x.svg#icon]].
-
-**Komentovalikko:**
 
 1. Paina `Ctrl+P` (tai `Cmd+P` macOS:ssä) avataksesi [[Komentovalikko|komentovalikon]].
 2. Hae komento **Hallinnoi työtilojen asetteluita**.

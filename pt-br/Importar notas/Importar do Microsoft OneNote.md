@@ -20,14 +20,14 @@ Você precisará do plugin oficial [[Importador]] do Obsidian, que você pode [i
 1. Abra as **[[Configurações]]**.
 2. Vá para **Plugins da comunidade** e [instale o Importador](obsidian://show-plugin?id=obsidian-importer).
 3. Ative o plugin Importador.
-4. Abra o plugin **Importador** usando a paleta de comandos ou o ícone do menu lateral.
-5. Em **Formatar arquivo** escolha **Microsoft OneNote**.
+4. Abra o Importador nas Configurações ou usando a [[Paleta de comandos]].
+5. Em **Formato de arquivo** escolha **Microsoft OneNote**.
 6. Clique em **Entrar** para abrir seu navegador web na página de login da Microsoft. Insira as credenciais da sua conta Microsoft que contém seus Cadernos do OneNote. Mais informações sobre o processo de login da Microsoft estão disponíveis abaixo.
 7. Clique em **Aceitar** para conceder ao Obsidian permissão para visualizar seus Cadernos do OneNote.
 8. Clique em **Abrir link** para permitir que seu navegador redirecione você para o aplicativo Obsidian.
 9. No aplicativo Obsidian, a caixa de diálogo do Importador agora exibirá que você está conectado e listará seus Cadernos e Seções do OneNote. Marque as seções que deseja importar.
-10. Clique em **Importar** e aguarde até que a importação seja concluída.
-11. Pronto!
+10. Selecione **Importar** para revisar o modelo gerado e visualizar exemplos das suas páginas.
+11. Selecione **Importar** novamente e aguarde até que a importação seja concluída.
 
 Se seus cadernos pertencem a uma conta de trabalho ou escolar, o OneNote pode recusar o acesso do plugin a eles após o login. Quando isso acontecer, um botão **Usar acesso de trabalho ou escola** aparecerá ao lado de **Sair**. Use-o para fazer login novamente com a permissão mais ampla que essas contas precisam. Sua organização pode precisar aprovar essa permissão antes que funcione.
 
@@ -85,13 +85,13 @@ Você precisará do plugin oficial [[Importador]] do Obsidian, que você pode [i
 1. Abra as **[[Configurações]]**.
 2. Vá para **Plugins da comunidade** e [instale o Importador](obsidian://show-plugin?id=obsidian-importer).
 3. Ative o plugin Importador.
-4. Abra o plugin **Importador** usando a paleta de comandos ou o ícone do menu lateral.
-5. Em **Formatar arquivo** escolha **Microsoft OneNote (.one, .onepkg)**.
+4. Abra o Importador nas Configurações ou usando a [[Paleta de comandos]].
+5. Em **Formato de arquivo** escolha **Microsoft OneNote (.one, .onepkg)**.
 6. Escolha os arquivos `.onepkg` e `.one` que deseja importar. Você pode selecionar mais de um arquivo por vez, assim todos os seus cadernos podem ser importados juntos.
 7. Em **Seções para importar** as seções encontradas nesses arquivos são listadas, com tudo marcado. Desmarque o que não quiser.
 8. Opcionalmente, escolha uma **Pasta de saída** para a importação, onde os anexos devem ser salvos e o que deve acontecer com **Notas existentes** se você importar o mesmo caderno novamente.
-9. Clique em **Importar** e aguarde até que a importação seja concluída.
-10. Pronto!
+9. Selecione **Importar** para revisar o modelo gerado e visualizar exemplos das suas páginas.
+10. Selecione **Importar** novamente e aguarde até que a importação seja concluída.
 
 Cada seção se torna uma pasta, e cada página nela se torna uma nota. Uma subpágina é salva em uma pasta com o nome da página acima dela, o que mantém a estrutura que o OneNote mostrava e evita que duas subpáginas com o mesmo nome colidam. Páginas na lixeira do caderno não são importadas.
 
@@ -99,6 +99,12 @@ Cada seção se torna uma pasta, e cada página nela se torna uma nota. Uma subp
 
 - Seções protegidas por senha são armazenadas criptografadas, e suas páginas são ignoradas. Remova a senha no OneNote e exporte novamente para importá-las.
 - Arquivos protegidos por direitos só podem ser abertos por uma conta que a política permita, e não podem ser lidos pelo Importador.
+
+## Modelos
+
+Use [[Modelos do importador|Modelos do importador]] para configurar completamente como seus dados do OneNote são importados.
+
+![[Modelos do importador#Variáveis]]
 
 ## Privacidade
 

@@ -28,7 +28,7 @@ Aby znaleźć instrukcje instalacji wersji wczesnego dostępu na urządzeniu mob
 
 1. Pobierz i zainstaluj [Discord](<https://discord.com>).
 2. Dołącz do [serwera Discord Obsidian](https://discord.gg/obsidianmd).
-3. [[Licencja Catalyst#Uzyskaj odznakę Discord|Uzyskaj odznakę Discord]], aby uzyskać dostęp do kanałów insider.
+3. [[Licencja Catalyst#Uzyskaj odznakę na Discordzie|Uzyskaj odznakę Discord]], aby uzyskać dostęp do kanałów insider.
 4. Na kanale `#insider-welcome` znajdziesz instrukcje dostępu do pobrania odpowiednie dla Twojego typu urządzenia.
 
 ## Zgłaszanie problemów i inne opinie
@@ -56,7 +56,7 @@ Aby wyłączyć wersje wczesnego dostępu i przywrócić ostatnią zainstalowan�
    - Mac: `~/Library/Application Support/obsidian/obsidian-VERSION.asar`
    - Linux: `~/.config/obsidian/obsidian-VERSION.asar`
 4. Uruchom ponownie Obsidian.
-5. Jeśli po tym Obsidian nie jest w najnowszej wersji publicznej, zaktualizuj [[Aktualizuj Obsidian#Aktualizacje instalatora|wersję instalatora]].
+5. Jeśli po tym Obsidian nie jest w najnowszej wersji publicznej, zaktualizuj [[Aktualizuj Obsidian#Aktualizacja instalatora|wersję instalatora]].
 
 ## Przywracanie wersji publicznych na urządzeniach mobilnych
 

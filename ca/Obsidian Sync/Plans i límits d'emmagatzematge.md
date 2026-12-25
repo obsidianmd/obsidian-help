@@ -50,7 +50,7 @@ Per sincronitzar amb una nova cambra remota, segueix aquests passos:
 
 1. Obre **[[Configuració]] → Sync**.
 2. Selecciona **Gestionar** al costat de **Cambra remota**.
-3. Escull **Crea una arca nova** i segueix els passos per crear-la. Si t'has quedat sense cambres fortes, potser hauràs de [[Configurar Obsidian Sync#Desconnectar d'una cambra remota|desconnectar]] de la cambra remota actual i [[Configurar Obsidian Sync#Suprimir una cambra remota|suprimir-la]] primer.
+3. Escull **Crea una arca nova** i segueix els passos per crear-la. Si t'has quedat sense cambres fortes, potser hauràs de [[Configurar Obsidian Sync#Desconnecta d'una cambra remota|desconnectar]] de la cambra remota actual i [[Configurar Obsidian Sync#Suprimeix una cambra remota|suprimir-la]] primer.
 4. Configura els fitxers exclosos abans de començar a sincronitzar amb la nova cambra remota.
 5. Reinicia Obsidian per aplicar els canvis.
 6. Obre **[[Configuració]] → Sync**.

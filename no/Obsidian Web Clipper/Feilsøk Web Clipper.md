@@ -21,7 +21,7 @@ For å omgå Defuddle i Web Clipper kan du bruke følgende metoder:
 
 Hvis du ikke ser noe innhold i Obsidian når du klikker **Legg til i Obsidian**:
 
-- Se etter feil i Obsidians [[Hjelp og støtte#Capture console logs|utviklerkonsoll]].
+- Se etter feil i Obsidians [[Hjelp og støtte#Hent konsolllogger|utviklerkonsoll]].
 - Sjekk at hvelvnavnet ditt i Web Clipper-innstillingene stemmer nøyaktig med *hvelvnavnet* ditt i Obsidian, *ikke hvelvbanen*.
 - Sjekk at mappenavnet er riktig formatert.
 

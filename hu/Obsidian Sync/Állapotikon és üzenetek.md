@@ -51,7 +51,7 @@ A szinkronizálási naplót szűrheti **Mind**, **Hibák**, **Kihagyottak** és 
 Ezek a mindennapi használat során előforduló gyakori üzenetek.
 
 **Connecting to server**
-Az Obsidian megpróbál csatlakozni a távoli trezor [[Obsidian Sync/Biztonság és adatvédelem#Hol találom a jelenlegi Sync szerveremet és hol van üzemeltetve?|Sync szerveréhez]].
+Az Obsidian megpróbál csatlakozni a távoli trezor [[Obsidian Sync/Biztonság és adatvédelem#Hol találom a jelenlegi Sync szerveremet és hol van elhelyezve?|Sync szerveréhez]].
 
 **Connected to server. Detecting changes...**
 Az Obsidian létrehozta a kapcsolatot, és összehasonlítja a helyi széfet a távoli trezorral, hogy megállapítsa, szükségesek-e változtatások.
@@ -112,7 +112,7 @@ Ez a hiba a következő esetekben fordulhat elő:
 2. A Sync előfizetés több mint 30 napig inaktív volt, ami a távoli trezor eltávolítását okozta.
 3. Az előfizetés lemondásra vagy visszatérítésre került, ami a távoli trezor törlését eredményezte.
 
-Ezekben az esetekben [[Az Obsidian Sync beállítása#Leválasztás egy távoli trezorról|le kell választania a távoli trezorról]] és [[Az Obsidian Sync beállítása#Új távoli trezor létrehozása|létre kell hoznia egy új távoli trezort]], ügyelve a helyi adatok megőrzésére.
+Ezekben az esetekben [[Az Obsidian Sync beállítása#Lecsatlakozás a távoli széfről|le kell választania a távoli trezorról]] és [[Az Obsidian Sync beállítása#Új távoli széf létrehozása|létre kell hoznia egy új távoli trezort]], ügyelve a helyi adatok megőrzésére.
 
 **Failed to authenticate: Your subscription to Obsidian Sync has expired**
 A fiókja teljesen lejárt állapotban van, mivel nem tudtuk feldolgozni a nyilvántartott fizetést.

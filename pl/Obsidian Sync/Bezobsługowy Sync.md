@@ -6,7 +6,7 @@ description: 'Obsidian Sync oferuje klienta bezgłowego (headless) do synchroniz
 ---
 [[Wprowadzenie do Obsidian Sync|Obsidian Sync]] oferuje klienta bezobsługowego do synchronizacji sejfów bez korzystania z aplikacji desktopowej. Przydatny w potokach CI, agentach i zautomatyzowanych przepływach pracy. Synchronizuj najnowsze zmiany lub utrzymuj pliki stale aktualne.
 
-Zainstaluj [[Bezobsługowy Sync|Obsidian Headless]] **(otwarta beta)**, aby korzystać z [[Wprowadzenie do Obsidian Sync|Obsidian Sync]] z wiersza poleceń bez aplikacji desktopowej Obsidian. Bezobsługowy Sync wykorzystuje te same [[Bezpieczeństwo i prywatność|zabezpieczenia szyfrowania i prywatności]] co aplikacja desktopowa, w tym szyfrowanie end-to-end.
+Zainstaluj [[Obsidian Headless]] **(otwarta beta)**, aby korzystać z [[Wprowadzenie do Obsidian Sync|Obsidian Sync]] z wiersza poleceń bez aplikacji desktopowej Obsidian. Bezobsługowy Sync wykorzystuje te same [[Bezpieczeństwo i prywatność|zabezpieczenia szyfrowania i prywatności]] co aplikacja desktopowa, w tym szyfrowanie end-to-end.
 
 ## Szybki start
 
@@ -14,7 +14,7 @@ Zainstaluj [[Bezobsługowy Sync|Obsidian Headless]] **(otwarta beta)**, aby korz
 > 1. Zawsze wykonuj kopię zapasową danych przed rozpoczęciem na wypadek nieoczekiwanych sytuacji.
 > 2. Nie używaj *jednocześnie* synchronizacji aplikacji desktopowej i Bezobsługowego Sync na tym samym urządzeniu, ponieważ może to powodować konflikty danych. Używaj tylko jednej metody synchronizacji na urządzenie.
 
-Zainstaluj [[Bezobsługowy Sync|Obsidian Headless]] **(otwarta beta)**:
+Zainstaluj [[Obsidian Headless]] **(otwarta beta)**:
 
 ```shell
 npm install -g obsidian-headless

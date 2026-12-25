@@ -3,7 +3,7 @@ permalink: import/evernote
 cssclasses:
   - soft-embed
 ---
-Obsidian lar deg enkelt migrere notatene dine fra Evernote ved hjelp av [[Markdown-importør|Importør-tillegget]]. Dette vil konvertere Evernote-dataene dine til holdbare Markdown-filer som du kan bruke med Obsidian og mange andre apper.
+Obsidian lar deg enkelt migrere notatene dine fra Evernote ved hjelp av [[Importer|Importer-tillegget]]. Dette vil konvertere Evernote-dataene dine til holdbare Markdown-filer som du kan bruke med Obsidian og mange andre apper.
 
 ## Eksporter dataene dine fra Evernote
 
@@ -18,18 +18,18 @@ Du finner Evernotes instruksjoner for å eksportere dataene dine [på Evernotes 
 
 ## Importer Evernote-dataene dine til Obsidian
 
-Du trenger det offisielle Obsidian [[Markdown-importør|Importør]]-tillegget, som du kan [installere her](obsidian://show-plugin?id=obsidian-importer).
+Du trenger det offisielle Obsidian-tillegget [[Importer]], som du kan [installere her](obsidian://show-plugin?id=obsidian-importer).
 
 1. Åpne **[[Innstillinger]]**.
-2. Gå til **Community-utvidelser** og [installer Importør](obsidian://show-plugin?id=obsidian-importer).
-3. Aktiver Importør-tillegget.
-4. Åpne **Importør**-tillegget ved hjelp av kommandopaletten eller verktøylinje-ikonet.
+2. Gå til **Brukertillegg** og [installer Importer](obsidian://show-plugin?id=obsidian-importer).
+3. Aktiver Importer-tillegget.
+4. Åpne Importer i Innstillinger eller ved hjelp av [[Kommandovelger]].
 5. Under **Filformat** velg **Evernote (.enex)**.
 6. Velg plasseringen til Evernote-sikkerhetskopifilen din.
-7. Klikk **Importer** og vent til importen er fullført.
-8. Du er ferdig!
+7. Velg **Importer** for å gå gjennom den genererte malen og forhåndsvise eksempler fra notatene dine.
+8. Velg **Importer** på nytt og vent til importen er fullført.
 
-## Avanserte importalternativer
+## Importalternativer
 
 ### Behold tagghierarki
 
@@ -54,6 +54,8 @@ Anta at du har en notatbok kalt ```NotebookA``` i en stabel kalt ```Stack1```, d
 
 Dette resulterer i at de konverterte notatene blir generert i mappen Stack1/NotebookA.
 
-### Flere alternativer
+## Maler
 
-For mer avanserte importalternativer fra Evernote kan du også prøve å [importere via Yarle](https://github.com/akosbalasko/yarle).
+Bruk [[Importer-maler|Importer-maler]] til å konfigurere nøyaktig hvordan Evernote-dataene dine importeres.
+
+![[Importer-maler#Variabler]]

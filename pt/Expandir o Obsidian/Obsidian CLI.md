@@ -534,7 +534,7 @@ inline             # antepor sem nova linha
 
 ### `move`
 
-Mover ou renomear um ficheiro (predefinido: ficheiro ativo). Isto atualizará automaticamente as [[Ligações internas]] se estiver ativado nas [[Definições#Atualizar sempre os links internos|definições do cofre]].
+Mover ou renomear um ficheiro (predefinido: ficheiro ativo). Isto atualizará automaticamente as [[Ligações internas]] se estiver ativado nas [[Definições#Atualizar automaticamente os links internos|definições do cofre]].
 
 ```bash
 file=<nome>        # nome do ficheiro
@@ -544,7 +544,7 @@ to=<caminho>       # (obrigatório) pasta ou caminho de destino
 
 ### `rename`
 
-Renomear um ficheiro (predefinido: ficheiro ativo). A extensão do ficheiro é preservada automaticamente se omitida do novo nome. Use [[#`move`|move]] para renomear e mover um ficheiro ao mesmo tempo. Isto atualizará automaticamente as [[Ligações internas]] se estiver ativado nas [[Definições#Atualizar sempre os links internos|definições do cofre]].
+Renomear um ficheiro (predefinido: ficheiro ativo). A extensão do ficheiro é preservada automaticamente se omitida do novo nome. Use [[#`move`|move]] para renomear e mover um ficheiro ao mesmo tempo. Isto atualizará automaticamente as [[Ligações internas]] se estiver ativado nas [[Definições#Atualizar automaticamente os links internos|definições do cofre]].
 
 ```bash
 file=<nome>        # nome do ficheiro
@@ -1088,7 +1088,7 @@ task daily line=3 done             # Marcar tarefa da nota diária como concluí
 
 ## Modelos
 
-Comandos para [[Modelos]].
+Comandos para [[Plugins/Modelos|Modelos]].
 
 ### `templates`
 

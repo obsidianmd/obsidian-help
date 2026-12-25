@@ -7,7 +7,7 @@ Válaszd a ![[lucide-layout-grid.svg#icon]]  **Kártyák** lehetőséget a néze
 
 ## Beállítások
 
-A Kártyák nézet beállításai a [[Nézetek#Nézet beállítások|Nézet beállítások]] menüben konfigurálhatók.
+A Kártyák nézet beállításai a [[Nézetek#Nézet beállításai|Nézet beállítások]] menüben konfigurálhatók.
 
 - Kártya mérete
 - Kép tulajdonság

@@ -16,7 +16,7 @@ Importer er et officielt [[Fællesskabsplugins|fællesskabsplugin]] lavet af Obs
 
 ## Installér Importer
 
-1. Følg instruktionerne i [[Fællesskabsplugins#Installér et fællesskabsplugin]]
+1. Følg instruktionerne i [[Fællesskabsplugins#Sådan installerer du et fællesskabsplugin]]
 2. Hent og aktivér [Importer](obsidian://show-plugin?id=obsidian-importer) fra listen
 
 ![[Importér noter#Importér fra andre applikationer og filformater]]

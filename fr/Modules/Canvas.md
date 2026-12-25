@@ -5,9 +5,9 @@ mobile: true
 ---
 Canvas est un [[Modules principaux|module principal]] pour la prise de notes visuelle. Il vous offre un espace infini pour disposer vos notes et les relier à d'autres notes, pièces jointes et pages web.
 
-La prise de notes visuelle vous aide à donner du sens à vos notes en les organisant dans un espace 2D. Reliez les notes avec des lignes et regroupez les notes liées pour mieux comprendre les relations entre elles.
+Disposer vos notes dans un espace 2D vous aide à voir et à comprendre les liens entre elles. Reliez les notes avec des lignes et regroupez les notes liées.
 
-Les données Canvas que vous créez dans Obsidian sont enregistrées sous forme de fichiers `.canvas` utilisant le format de fichier ouvert [JSON Canvas](https://jsoncanvas.org/).
+Obsidian enregistre les canvas sous forme de fichiers `.canvas` au format ouvert [JSON Canvas](https://jsoncanvas.org/).
 
 ## Créer un nouveau canvas
 
@@ -22,10 +22,6 @@ Pour commencer à utiliser Canvas, vous devez d'abord créer un fichier pour con
 
 - Dans l'[[Explorateur de fichiers]], faites un clic droit sur le dossier dans lequel vous souhaitez créer le canvas.
 - Sélectionnez **Nouveau canvas**.
-
-**Ruban :**
-
-- Dans le menu vertical du ruban, sélectionnez **Créer un nouveau canvas** ![[lucide-layout-dashboard.svg#icon]] pour créer un canvas dans le même dossier que le fichier actif.
 
 > [!note] L'extension de fichier .canvas
 > Obsidian stocke vos données canvas sous forme de fichiers `.canvas` utilisant un format de fichier ouvert appelé [JSON Canvas](https://jsoncanvas.org/).
@@ -47,9 +43,9 @@ Vous pouvez également ajouter des cartes de texte en double-cliquant sur le can
 Pour convertir une carte de texte en fichier :
 
 1. Faites un clic droit sur la carte de texte puis sélectionnez **Convertir en fichier...**.
-2. Entrez le nom de la note puis sélectionnez **Enregistrer**.
+2. Entrez le nom de la note puis sélectionnez **Sauvegarder**.
 
-> [!note] Note
+> [!note] Cartes de texte et rétroliens
 > Les cartes de texte uniquement n'apparaissent pas dans les [[Rétroliens]]. Pour qu'elles apparaissent, vous devez les convertir en fichier.
 
 ### Ajouter des cartes depuis des notes
@@ -61,12 +57,12 @@ Pour ajouter une note de votre coffre à votre canvas :
 
 Vous pouvez également ajouter des notes depuis le menu contextuel du canvas :
 
-1. Faites un clic droit sur le canvas puis sélectionnez **Ajouter une note depuis le coffre**.
+1. Faites un clic droit sur le canvas puis sélectionnez **Ajouter une note du coffre**.
 2. Sélectionnez la note que vous souhaitez ajouter.
 
-Ou, vous pouvez les ajouter au canvas en glissant le fichier depuis l'[[Explorateur de fichiers]].
+Vous pouvez également glisser des notes depuis l'[[Explorateur de fichiers]] dans le canvas.
 
-Pour n'afficher qu'une partie d'une note dans une carte, faites un clic droit sur la carte et sélectionnez **Réduire à l'en-tête...** ou **Réduire au bloc...**. Puis choisissez l'entête ou le bloc.
+Pour n'afficher qu'une partie d'une note dans une carte, faites un clic droit sur la carte et sélectionnez **Limiter à un titre...** ou **Limiter à un bloc...**. Puis choisissez le titre ou le bloc.
 
 ### Ajouter des cartes depuis des médias
 
@@ -77,25 +73,25 @@ Pour ajouter un média de votre coffre à votre canvas :
 
 Vous pouvez également ajouter des médias depuis le menu contextuel du canvas :
 
-1. Faites un clic droit sur le canvas puis sélectionnez **Ajouter un média depuis le coffre**.
+1. Faites un clic droit sur le canvas puis sélectionnez **Ajouter un média du coffre**.
 2. Sélectionnez le fichier média que vous souhaitez ajouter.
 
-Ou, vous pouvez les ajouter au canvas en glissant le fichier depuis l'[[Explorateur de fichiers]].
+Vous pouvez également glisser des fichiers médias depuis l'[[Explorateur de fichiers]] dans le canvas.
 
 ### Ajouter des cartes depuis des pages web
 
 Pour intégrer une page web dans votre canvas :
 
 1. Faites un clic droit sur le canvas puis sélectionnez **Ajouter une page web**.
-2. Entrez l'URL de la page web puis sélectionnez **Enregistrer**.
+2. Entrez l'URL de la page web puis sélectionnez **Sauvegarder**.
 
 Vous pouvez également sélectionner une URL dans votre navigateur puis la glisser dans le canvas pour l'intégrer dans une carte.
 
-Pour ouvrir la page web dans votre navigateur, appuyez sur `Ctrl` (ou `Cmd` sur macOS) et sélectionnez l'étiquette de la carte. Ou, faites un clic droit sur la carte et sélectionnez **Ouvrir dans le navigateur**.
+Pour ouvrir la page web dans votre navigateur, appuyez sur `Ctrl` (ou `Cmd` sur macOS) et sélectionnez l'étiquette de la carte. Ou, faites un clic droit sur la carte et sélectionnez **Ouvrir le lien externe**.
 
 Faites un clic droit sur une carte de page web pour plus d'options.
 
-- **Copier le lien** copie l'adresse de la page web.
+- **Copier l'URL** copie l'adresse de la page web.
 - **Changer l'URL...** modifie l'adresse affichée par la carte.
 - **Recharger la page** recharge la page web.
 
@@ -112,13 +108,13 @@ Pour revenir à la vue par défaut, sélectionnez à nouveau **Épingler la vue.
 
 ### Ajouter des cartes depuis des dossiers
 
-Glissez un dossier depuis l'explorateur de fichiers pour ajouter tous les fichiers de ce dossier au canvas.
+Glissez un dossier depuis l'[[Explorateur de fichiers]] pour ajouter tous les fichiers de ce dossier au canvas.
 
 ### Modifier une carte
 
 Double-cliquez sur une carte de texte ou de note pour commencer à la modifier. Cliquez en dehors de la carte pour arrêter la modification. Vous pouvez également appuyer sur `Échap` pour arrêter la modification d'une carte.
 
-Vous pouvez également modifier une carte en faisant un clic droit dessus et en sélectionnant **Modifier**. Ou, sélectionnez la carte puis sélectionnez **Modifier** ![[lucide-square-pen.svg#icon]] dans les contrôles de sélection.
+Vous pouvez également modifier une carte en faisant un clic droit dessus et en sélectionnant **Édition**. Ou, sélectionnez la carte puis sélectionnez **Édition** ![[lucide-square-pen.svg#icon]] dans les contrôles de sélection.
 
 ### Supprimer une carte
 
@@ -178,23 +174,23 @@ Pour aligner plusieurs cartes, sélectionnez deux cartes ou plus. Dans les contr
 
 ## Connecter des cartes
 
-Tracez des lignes entre les cartes pour créer des relations entre elles. Utilisez des couleurs et des étiquettes pour décrire comment elles sont liées les unes aux autres.
+Tracez des lignes entre les cartes pour montrer les relations entre elles. Utilisez des couleurs et des étiquettes pour décrire comment elles sont liées les unes aux autres.
 
 ### Connecter deux cartes
 
 Pour connecter deux cartes avec une ligne orientée :
 
-1. Survolez le curseur sur l'un des bords d'une carte jusqu'à ce qu'un cercle plein apparaisse.
+1. Placez le curseur sur l'un des bords d'une carte jusqu'à ce qu'un cercle plein apparaisse.
 2. Glissez le cercle vers le bord d'une autre carte pour les connecter.
 
-> [!tip] Astuce
-> Si vous glissez la ligne sans la connecter à une autre carte, vous pouvez ensuite ajouter la carte à laquelle vous souhaitez la connecter.
+> [!tip]- Créer une carte à partir d'une nouvelle connexion
+> Si vous glissez la ligne sans la connecter à une autre carte, vous pouvez créer une nouvelle carte à l'autre extrémité.
 
 ### Déconnecter deux cartes
 
 Pour supprimer la connexion entre deux cartes :
 
-1. Survolez le curseur sur une ligne de connexion jusqu'à ce que deux petits cercles apparaissent sur la ligne.
+1. Placez le curseur sur une ligne de connexion jusqu'à ce que deux petits cercles apparaissent sur la ligne.
 2. Glissez l'un des cercles depuis la carte sans le connecter à une autre.
 
 Vous pouvez également déconnecter deux cartes en faisant un clic droit sur la ligne entre elles, puis en sélectionnant **Supprimer**. Ou, en sélectionnant la ligne puis en appuyant sur `Retour arrière` (ou `Suppr` sur macOS).
@@ -203,8 +199,8 @@ Vous pouvez également déconnecter deux cartes en faisant un clic droit sur la 
 
 Pour déplacer l'une des extrémités d'une ligne de connexion :
 
-1. Survolez le curseur sur une ligne de connexion jusqu'à ce que deux petits cercles apparaissent sur la ligne.
-2. Glissez le cercle au-dessus de l'extrémité que vous souhaitez reconnecter, vers une autre carte.
+1. Placez le curseur sur une ligne de connexion jusqu'à ce que deux petits cercles apparaissent sur la ligne.
+2. Glissez le cercle vers une autre carte pour le reconnecter.
 
 ### Naviguer dans une connexion
 
@@ -272,7 +268,7 @@ Pour modifier l'arrière-plan, sélectionnez le groupe puis sélectionnez **Édi
 
 ## Naviguer dans le canvas
 
-Au fur et à mesure que vous ajoutez des cartes à votre canvas, vous voudrez comprendre comment naviguer dans le canvas pour en observer une partie. Apprenez à panoramiquer et zoomer pour vous déplacer dans le canvas avec aisance.
+Utilisez le panoramique et le zoom pour vous déplacer dans le canvas.
 
 ### Panoramiquer dans le canvas
 
@@ -288,11 +284,11 @@ Pour zoomer dans le canvas, appuyez sur `Espace` ou `Ctrl` (ou `Cmd` sur macOS) 
 
 #### Zoom pour tout afficher
 
-Pour zoomer le canvas afin que chaque élément soit visible, sélectionnez **Zoom pour tout afficher** ![[lucide-maximize.svg#icon]]. Ou, utilisez le raccourci clavier `Maj+1`.
+Pour zoomer le canvas afin que chaque élément soit visible, sélectionnez **Zoomer pour ajuster** ![[lucide-maximize.svg#icon]]. Ou, utilisez le raccourci clavier `Maj+1`.
 
 #### Zoom sur la sélection
 
-Pour zoomer le canvas afin que tous les éléments sélectionnés soient visibles, faites un clic droit sur une carte sélectionnée puis sélectionnez **Zoom sur la sélection**. Ou, utilisez un raccourci clavier en appuyant sur `Maj+2`.
+Pour zoomer le canvas afin que tous les éléments sélectionnés soient visibles, faites un clic droit sur une carte sélectionnée puis sélectionnez **Zoomer sur la sélection**. Ou, utilisez un raccourci clavier en appuyant sur `Maj+2`.
 
 #### Réinitialiser le zoom
 
@@ -309,7 +305,7 @@ Sélectionnez **Paramètres des canvas** ![[lucide-settings.svg#icon]] au-dessus
 
 - **Aligner sur la grille** aligne les cartes sur la grille d'arrière-plan lorsque vous les déplacez et les redimensionnez.
 - **Aligner par rapport aux objets** aligne les cartes sur les cartes voisines lorsque vous les déplacez et les redimensionnez.
-- **Lecture-seule** empêche les modifications du canvas.
+- **Lecture seule** empêche les modifications du canvas.
 
 ## Exporter un canvas en image
 
@@ -319,10 +315,10 @@ Vous pouvez exporter un canvas en image PNG sur ordinateur. L'exportation en ima
 2. Ouvrez la palette de commandes et sélectionnez **Canvas : Exporter comme image**.
 3. Choisissez vos paramètres.
     - **Fenêtre d'affichage** définit ce qui sera exporté. Sélectionnez **Canvas complet** pour l'ensemble du canvas, ou **Fenêtre visible uniquement** pour la partie actuellement visible.
-    - **Zoom** définit la qualité de l'image. Un zoom plus élevé produit une image plus grande et plus nette. La boîte de dialogue affiche la taille estimée de l'image.
+    - **Zoomer** définit la qualité de l'image. Un zoom plus élevé produit une image plus grande et plus nette. La boîte de dialogue affiche la taille estimée de l'image.
     - **Afficher le logo** ajoute un logo Obsidian en bas à gauche. Cette option est activée par défaut.
     - **Mode de confidentialité** masque tout le texte de votre canvas. Cette option est désactivée par défaut.
-4. Sélectionnez **Enregistrer**.
+4. Sélectionnez **Sauvegarder**.
 5. Choisissez où enregistrer le fichier. Le nom de fichier par défaut est le nom de votre canvas, avec l'extension `.png`.
 
 Vous ne pouvez pas exporter un canvas vide.
@@ -339,14 +335,14 @@ Sur ordinateur, sélectionnez **Aide concernant les canvas** ![[lucide-help-circ
 
 ## Intégrer un canvas
 
-Vous pouvez intégrer un canvas dans une note en utilisant la syntaxe d'intégration standard. Pour plus d'informations, consultez [[Incorporer des fichiers#Embed a canvas in a note|Intégrer un canvas dans une note]].
+Vous pouvez intégrer un canvas dans une note en utilisant la syntaxe d'intégration standard. Pour plus d'informations, consultez [[Incorporer des fichiers#Intégrer un Canvas dans une note|Intégrer un Canvas dans une note]].
 
 ## Utiliser Canvas sur mobile
 
 Lorsque vous ouvrez un canvas sur un téléphone ou une tablette, Obsidian affiche trois indications.
 
 - **Faire glisser pour obtenir un panoramique**
-- **Pincer pour agrandir**
+- **Pincer pour zoomer**
 - **Toucher et maintenir pour ajouter / déplacer / sélectionner**
 
 ### Ouvrir le menu du canvas
@@ -358,7 +354,7 @@ Touchez et maintenez une zone vide du canvas. Le menu contient les éléments su
 - **Ajouter un média du coffre** ajoute un média de votre coffre.
 - **Ajouter une page web** intègre une page web.
 - **Créer un groupe** crée un groupe vide.
-- **Aligner sur la grille**, **Aligner par rapport aux objets** et **Lecture-seule** sont les mêmes options que dans **Paramètres des canvas**.
+- **Aligner sur la grille**, **Aligner par rapport aux objets** et **Lecture seule** sont les mêmes options que dans **Paramètres des canvas**.
 
 ### Ajouter des cartes
 
@@ -374,8 +370,8 @@ Touchez une carte pour la sélectionner. Une barre d'outils apparaît au-dessus 
 
 - **Supprimer** ![[lucide-trash-2.svg#icon]] supprime la carte.
 - **Définir la couleur** ![[lucide-palette.svg#icon]] change la couleur de la carte.
-- **Zoom sur la sélection** zoome le canvas sur la carte.
-- **Modifier** ![[lucide-square-pen.svg#icon]] permet de modifier la carte.
+- **Zoomer sur la sélection** zoome le canvas sur la carte.
+- **Édition** ![[lucide-square-pen.svg#icon]] permet de modifier la carte.
 
 ### Déplacer une carte
 
@@ -391,8 +387,8 @@ Touchez une carte pour la sélectionner. Une barre d'outils apparaît au-dessus 
 
 Touchez et maintenez une carte. Le menu contient les éléments suivants.
 
-- **Zoom sur la sélection** zoome le canvas sur la carte.
-- **Modifier** permet de modifier la carte.
+- **Zoomer sur la sélection** zoome le canvas sur la carte.
+- **Édition** permet de modifier la carte.
 - **Convertir en fichier...** convertit une carte de texte en note.
 - **Dupliquer** fait une copie de la carte.
 - **Supprimer** supprime la carte.
@@ -402,7 +398,7 @@ Touchez et maintenez une carte. Le menu contient les éléments suivants.
 Pour modifier une carte de texte ou une carte de note, utilisez l'une des méthodes suivantes.
 
 - Touchez la carte pour la sélectionner, puis touchez-la deux fois. Le clavier s'ouvre.
-- Touchez la carte pour la sélectionner, puis sélectionnez **Modifier** ![[lucide-square-pen.svg#icon]] dans la barre d'outils au-dessus de la carte.
+- Touchez la carte pour la sélectionner, puis sélectionnez **Édition** ![[lucide-square-pen.svg#icon]] dans la barre d'outils au-dessus de la carte.
 
 ### Étiqueter une connexion
 
@@ -458,12 +454,12 @@ Les contrôles sur le côté droit du canvas modifient la vue et vos paramètres
 
 - **Zoom avant** et **Zoom arrière** modifient le niveau de zoom.
 - **Réinitialiser le zoom** rétablit le niveau de zoom par défaut.
-- **Zoom pour tout afficher** affiche toutes les cartes du canvas.
+- **Zoomer pour ajuster** affiche toutes les cartes du canvas.
 - **Annuler** et **Rétablir** annulent ou répètent votre dernière modification.
-- **Paramètres des canvas** contient les options **Aligner sur la grille**, **Aligner par rapport aux objets** et **Lecture-seule**.
+- **Paramètres des canvas** contient les options **Aligner sur la grille**, **Aligner par rapport aux objets** et **Lecture seule**.
 
 ## Astuces avancées
 
 Nous avons réalisé quelques courtes vidéos pour démontrer certains cas d'utilisation avancés de Canvas.
 
-Vous pouvez [consulter les 72 astuces ici](https://obsidian.md/canvas#protips). Veuillez noter que les vidéos d'astuces ne sont visibles que sur ordinateur.
+Vous pouvez [consulter les 72 astuces ici](https://obsidian.md/canvas#protips). Les vidéos d'astuces ne sont visibles que sur ordinateur.

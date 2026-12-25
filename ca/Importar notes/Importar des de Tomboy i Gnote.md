@@ -19,7 +19,7 @@ La ubicació exacta pot variar si heu mogut la carpeta de dades o utilitzeu una 
 
 1. Obriu **[[Configuració]] → Connectors de la comunitat** i [instal·leu l'Importador](obsidian://show-plugin?id=obsidian-importer).
 2. Habiliteu el connector Importador.
-3. Obriu l'**Importador** utilitzant la [[Paleta d'ordres]] o la icona de la barra d'eines.
+3. Obriu l'Importador a Configuració o utilitzant la [[Paleta d'ordres]].
 4. A **Format de fitxer**, seleccioneu **Tomboy/Gnote (.note)**.
 5. Escolliu fitxers `.note` individuals o la carpeta que els conté.
 6. Reviseu les opcions d'importació, la plantilla generada i els exemples de previsualització.

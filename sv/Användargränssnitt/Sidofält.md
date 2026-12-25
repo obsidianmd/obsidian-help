@@ -6,13 +6,13 @@ description: Lär dig om Obsidians vänstra och högra sidofält och hur du hant
 ---
 Obsidian har två sidofält: ett vänster sidofält och ett höger sidofält. Sidofält innehåller flikar som skapats av tillägg, som [[Bakåtlänkar]], [[Utgående länkar]] och [[Filutforskare|Filutforskaren]]. På datorer kan du även dra anteckningar till sidofältet för att hålla dem synliga bredvid din huvudredigerare.
 
-På datorer och större surfplattor inkluderar det vänstra sidofältet [[Ribbon]]. På mobiler och mindre surfplattor är sidofälten [[#Öppna dolda sidofält|kollapsade som standard]].
+På datorer och större surfplattor kan det vänstra sidofältet även visa [[Ribbon]]. På mobiler och mindre surfplattor är sidofälten [[#Öppna dolda sidofält|kollapsade som standard]].
 
 ## Öppna dolda sidofält
 
 ### Datorer och större surfplattor
 
-På datorer och större surfplattor öppnar du ett kollapat sidofält genom att välja ikonen för vänster expandering ![[obsidian-icon-side-bar-left.svg#icon]] eller höger expandering ![[obsidian-icon-side-bar-right.svg#icon]].
+På datorer och större surfplattor öppnar du ett kollapsat sidofält genom att välja ikonen för vänster expandering ![[obsidian-icon-side-bar-left.svg#icon]] eller höger expandering ![[obsidian-icon-side-bar-right.svg#icon]].
 
 ### Mobiler och mindre surfplattor
 
@@ -34,7 +34,7 @@ I varje panel kan du bara se en flik åt gången. Vissa åtgärder visar automat
 
 Det finns flera sätt att lägga till flikar i dina sidofält:
 
-- **Aktivera ett tillägg**: Många tillägg skapar automatiskt sidofältsflikar när de aktiveras. Gå till **Inställningar → Gemenskapstillägg** (eller **Kärntillägg**) och aktivera tillägget för den flik du vill ha.
+- **Aktivera ett tillägg**: Många tillägg skapar automatiskt sidofältsflikar när de aktiveras. Gå till **Inställningar → Användartillägg** (eller **Grundtillägg**) och aktivera tillägget för den flik du vill ha.
 - **Kör ett kommando**: Använd [[Kommandopalett|Kommandopaletten]] för att söka efter kommandon som öppnar specifika flikar. Sök till exempel efter "Bakåtlänkar" eller "Utgående länkar" för att öppna dessa flikar.
 - **Dra en anteckning** (endast dator): På datorer kan du dra en anteckning från [[Filutforskare|Filutforskaren]] eller från en redigeringsflik till sidofältet för att öppna den där.
 
@@ -58,7 +58,7 @@ För att fästa eller lossa en flik i sidofältet, dra fliken till eller från s
 
 Beteendet för en fäst flik i sidofältet beror på dess innehållstyp:
 
-- **Anteckningar och baser**: En fäst antecknings- eller basflik stannar på plats. Nya anteckningar öppnas som separata flikar i huvudredigeraren istället för att ersätta den fästa fliken.
+- **Anteckningar och Bases**: En fäst flik med en anteckning eller en base stannar på plats. Nya anteckningar öppnas som separata flikar i huvudredigeraren istället för att ersätta den fästa fliken.
 - **Paneler** (som [[Bakåtlänkar]] eller [[Utgående länkar]]): En fäst panel förblir fokuserad på den senast valda anteckningen. Att välja en annan anteckning uppdaterar inte den fästa panelen.
 
 För information om att fästa flikar i huvudredigeraren, se [[Flikar#Fäst en flik|Fäst en flik]].

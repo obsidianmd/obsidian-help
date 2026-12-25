@@ -7,7 +7,7 @@ El [[Complementos principales|complemento]] de la Paleta de comandos te permite 
 
 Para ejecutar un comando desde la Paleta de comandos:
 
-1. Presiona `Ctrl+P` (o `Cmd+P` en macOS) para abrir la Paleta de comandos. También puedes abrirla desde la [[Menú de cinta]] con el icono de Paleta de comandos ![[lucide-terminal.svg#icon]].
+1. Presiona `Ctrl+P` (o `Cmd+P` en macOS) para abrir la Paleta de comandos.
 2. Escribe el nombre del comando que deseas ejecutar.
 3. Navega hasta el comando usando las teclas de flecha.
 4. Presiona `Enter`.
@@ -15,7 +15,7 @@ Para ejecutar un comando desde la Paleta de comandos:
 > [!tip] Consejo
 > La Paleta de comandos admite _coincidencia difusa_, lo que te permite buscar comandos incluso si no conoces sus nombres exactos. Por ejemplo, escribir "gaa" encontrará el comando **G**uardar **a**rchivo **a**ctual.
 
-Algunos comandos también coinciden con otras palabras que significan lo mismo. Por ejemplo, "preferencias" encuentra **Abrir ajustes**. Si Obsidian no está en español, aún puedes encontrar los comandos integrados por sus nombres en inglés.
+Algunos comandos también coinciden con otras palabras que significan lo mismo. Por ejemplo, "preferencias" encuentra **Abrir ajustes**. Si Obsidian no está en inglés, aún puedes encontrar los comandos integrados por sus nombres en inglés.
 
 A partir de la **versión 1.8.3**, los comandos usados recientemente aparecen en la parte superior de la Paleta de comandos. Sin embargo, estos comandos usados recientemente siguen sujetos al algoritmo de _coincidencia difusa_. Cuando comienzas a filtrar, los comandos más cortos tendrán prioridad sobre los usados recientemente.
 
@@ -24,7 +24,7 @@ A partir de la **versión 1.8.3**, los comandos usados recientemente aparecen en
 Puedes fijar comandos de uso frecuente en la parte superior de la Paleta de comandos para acceder rápidamente a ellos sin tener que escribir su nombre.
 
 > [!tip] Consejo
-> Si deseas ejecutar rápidamente comandos de uso frecuente, también puedes [[Teclas de acceso rápido#Configurar atajos de teclado|configurar atajos de teclado]] para ellos.
+> Si deseas ejecutar rápidamente comandos de uso frecuente, también puedes [[Teclas de acceso rápido#Configurar un atajo de teclado|configurar atajos de teclado]] para ellos.
 
 ### Fijar un comando
 
@@ -44,4 +44,4 @@ Para fijar un comando desde los ajustes:
 
 1. Abre **[[Configuración]]**.
 2. En la barra lateral, haz clic en **Paleta de comandos** bajo **Opciones de complementos**.
-3. Bajo **Comandos fijados**, haz clic en el icono de cruz junto al comando que deseas desfijar.
+3. Bajo **Comandos fijados**, haz clic en el ícono de cruz junto al comando que deseas desfijar.

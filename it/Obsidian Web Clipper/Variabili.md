@@ -103,7 +103,7 @@ Le variabili selettore possono anche essere utilizzate direttamente nella [[Logi
 
 ## Variabili Schema.org
 
-Le variabili schema permettono di estrarre dati da [schema.org](https://schema.org/) JSON-LD nella pagina. I dati schema.org possono anche essere utilizzati per [[Modelli#Schema.org matching|attivare automaticamente un modello]].
+Le variabili schema permettono di estrarre dati da [schema.org](https://schema.org/) JSON-LD nella pagina. I dati schema.org possono anche essere utilizzati per [[Modelli#Corrispondenza schema.org|attivare automaticamente un modello]].
 
 - `{{schema:@Tipo:chiave}}` restituisce il valore della chiave dallo schema.
 - `{{schema:@Tipo:genitore.figlio}}` restituisce il valore di una proprietà annidata.

@@ -4,17 +4,17 @@ publish: true
 mobile: true
 description: Masaüstü ve mobilde Obsidian çalışma alanı ve temel bileşenleri hakkında bilgi edinin.
 ---
-Çalışma alanı, Obsidian arayüzünü oluşturan tüm bileşenler için ana kapsayıcıdır. Notlarınızın etrafına yerleştirilmiş farklı öğelerden oluşur ve içeriğinizi nasıl görüntülediğinizi ve etkileşimde bulunduğunuzu özelleştirmenize olanak tanır.
+Çalışma alanı, Obsidian arayüzünü oluşturan tüm bileşenler için ana kapsayıcıdır. Notlarınızın etrafına yerleştirilmiş farklı öğelerden oluşur ve içeriğinizi nasıl görüntülediğinizi ve onunla nasıl etkileşimde bulunduğunuzu özelleştirmenize olanak tanır.
 
 ## Masaüstü
 
 Obsidian masaüstü uygulamasında çalışma alanı şunları içerir:
 
-- Uygulamanın sol tarafında dikey olarak uzanan [[Araç çubuğu]]
+- Etkinleştirildiğinde uygulamanın sol tarafında dikey olarak uzanan [[Araç çubuğu|Şerit]]
 - Sol ve sağ taraftaki [[Kenar çubuğu|Kenar çubukları]] (daraltılabilir)
     - [[Kenar çubuğu#Sekme grupları|Kenar çubuğu sekme grupları]] (dikey olarak bölünebilir)
     - [[Kenar çubuğu#Sekmeler|Kenar çubuğu sekmeleri]]
-- Merkezi içerik alanındaki [[Sekmeler#Sekmelerinizi ve pencerelerinizi düzenleyin|Sekme grupları]] (dikey veya yatay olarak bölünebilir)
+- Merkezi içerik alanındaki [[Sekmeler#Sekmelerinizi ve pencerelerinizi düzenleme|Sekme grupları]] (dikey veya yatay olarak bölünebilir)
     - [[Sekmeler]]
     - Her notun sağ üst köşesindeki [[Daha fazla seçenek menüsü]]
 - Sağ alt köşedeki [[Durum çubuğu]]

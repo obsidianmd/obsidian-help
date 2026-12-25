@@ -10,11 +10,11 @@ L'espai de treball és el contenidor principal per a tots els components que for
 
 A l'aplicació d'escriptori d'Obsidian, l'espai de treball inclou:
 
-- [[Cinta|Cinta]] que s'executa verticalment al costat esquerre de l'aplicació
+- [[Cinta]] que s'estén verticalment al costat esquerre de l'aplicació quan està activada
 - [[Barra lateral|Barres laterals]] als costats esquerre i dret (es poden contraure)
     - [[Barra lateral#Grups de pestanyes|Grups de pestanyes de la barra lateral]] (es poden dividir verticalment)
     - [[Barra lateral#Pestanyes|Pestanyes de la barra lateral]]
-- [[Pestanyes#Organitza les teves pestanyes i finestres|Grups de pestanyes]] a l'àrea de contingut central (es poden dividir verticalment o horitzontalment)
+- [[Pestanyes#Organitzar les vostres pestanyes i finestres|Grups de pestanyes]] a l'àrea de contingut central (es poden dividir verticalment o horitzontalment)
     - [[Pestanyes]]
     - [[Menú de més opcions]] a la cantonada superior dreta de cada nota
 - [[Barra d'estat]] a la cantonada inferior dreta

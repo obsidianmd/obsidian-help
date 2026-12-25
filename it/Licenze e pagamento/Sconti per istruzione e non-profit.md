@@ -39,7 +39,7 @@ Grazie per essere un early bird! Nessuno di questi sconti è cumulabile con il p
 Se sei già un early bird, generalmente non ha senso richiedere sconti. Ma tieni presente che il prezzo early bird è separato per Sync e Publish, quindi se hai perso il prezzo early bird per uno dei due, potresti comunque voler richiedere uno sconto.
 
 **Cosa succede se la mia organizzazione educativa o non profit non fornisce un indirizzo email?**
-In tal caso, puoi inviare altre forme di verifica come tessera studentesca, certificato degli esami o badge identificativo del dipendente al [[Aiuto e supporto#Contattare il supporto di Obsidian|supporto di Obsidian]]. Assicurati di includere anche l'indirizzo email del tuo account Obsidian. Il nostro team esaminerà la tua domanda e ti risponderà. Grazie per la pazienza!
+In tal caso, puoi inviare altre forme di verifica come tessera studentesca, certificato degli esami o badge identificativo del dipendente al [[Aiuto e supporto#Contattare il supporto Obsidian|supporto di Obsidian]]. Assicurati di includere anche l'indirizzo email del tuo account Obsidian. Il nostro team esaminerà la tua domanda e ti risponderà. Grazie per la pazienza!
 
 ### Rimborsi
 

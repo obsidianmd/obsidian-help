@@ -5,9 +5,8 @@ Günlük Notlar, bugünün tarihine göre bir not açan veya mevcut değilse olu
 
 Bugünün günlük notunu açmak için şunlardan birini yapın:
 
-- [[Araç çubuğu|Araç çubuğunda]] **Bugünün Notunu Aç** ![[lucide-calendar.svg#icon]] simgesine tıklayın.
-- [[Komut Paleti]]'nden **Bugünün Notunu Aç** komutunu çalıştırın.
-- **Bugünün Notunu Aç** komutu için [[Kısayol tuşları#Kısayol tuşu belirleme|bir kısayol tuşu kullanın]].
+- [[Komut Paleti]]'nden **Bugünün günlük notunu aç** komutunu çalıştırın.
+- **Bugünün günlük notunu aç** komutu için [[Kısayol tuşları#Klavye kısayolu ayarlama|bir kısayol tuşu kullanın]].
 
 Varsayılan olarak Obsidian, YYYY-MM-DD biçiminde bugünün tarihiyle adlandırılmış yeni boş bir not oluşturur.
 
@@ -22,7 +21,7 @@ Varsayılan olarak Obsidian, YYYY-MM-DD biçiminde bugünün tarihiyle adlandır
 
 ## Şablondan günlük not oluşturma
 
-Günlük notlarınız aynı yapıya sahipse, oluşturduğunuzda günlük notlarınıza önceden tanımlanmış içerik eklemek için bir [[Eklentiler/Şablonlar|şablon]] kullanabilirsiniz.
+Günlük notlarınız aynı yapıya sahipse, oluşturduğunuzda günlük notlarınıza önceden tanımlanmış içerik eklemek için bir [[Şablonlar|şablon]] kullanabilirsiniz.
 
 1. Aşağıdaki metinle (veya size uygun ne varsa!) "Günlük şablon" adında yeni bir not oluşturun:
 

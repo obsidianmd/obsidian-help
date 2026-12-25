@@ -16,7 +16,7 @@ Untuk membuat file baru:
 1. Tekan `Ctrl+N` (atau `Cmd+N` di macOS).
 2. Masukkan nama catatan lalu tekan `Enter` untuk mulai menyunting catatan.
 
-Anda juga dapat membuat catatan menggunakan [[Penjelajah berkas#Buat catatan baru|Penjelajah berkas]], atau dengan memilih **Buat catatan baru** dari [[Palet perintah]].
+Anda juga dapat membuat catatan menggunakan [[Penjelajah berkas#Membuat catatan baru|Penjelajah berkas]], atau dengan memilih **Buat catatan baru** dari [[Palet perintah]].
 
 > [!hint] Batasan karakter sistem
 > Obsidian akan mematuhi batasan nama file dari sistem operasi tempat Anda membuat catatan. Jika Anda berencana untuk [[Sinkronisasi catatan antar perangkat|menyinkronkan catatan antar perangkat]], pastikan nama file Anda [aman untuk sistem operasi lain](https://stackoverflow.com/q/1976007).
@@ -52,7 +52,7 @@ Untuk mengganti nama catatan yang aktif:
 
 Saat Anda mengganti nama file, Obsidian secara otomatis memperbarui semua tautan ke file tersebut.
 
-Anda dapat mengganti nama catatan atau folder tanpa membukanya, menggunakan [[Penjelajah berkas#Ganti nama file atau folder|Penjelajah berkas]]
+Anda dapat mengganti nama catatan atau folder tanpa membukanya, menggunakan [[Penjelajah berkas#Mengganti nama file atau folder|Penjelajah berkas]]
 
 ## Hapus catatan
 
@@ -60,7 +60,7 @@ Untuk menghapus catatan, pilih **Opsi lain → Hapus berkas** di kanan atas cata
 
 Atau, pilih **Hapus berkas saat ini** dari [[Palet perintah]].
 
-Anda juga dapat menghapus catatan atau folder, menggunakan [[Penjelajah berkas#Hapus file atau folder|Penjelajah berkas]].
+Anda juga dapat menghapus catatan atau folder, menggunakan [[Penjelajah berkas#Menghapus file atau folder|Penjelajah berkas]].
 
 > [!note] Apa yang terjadi pada file setelah saya menghapusnya?
 > Untuk mengubah apa yang terjadi pada file yang dihapus, pilih salah satu opsi berikut di **[[Pengaturan]] → File & Tautan**:

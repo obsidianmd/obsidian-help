@@ -5,7 +5,7 @@ aliases:
 cssclasses:
   - soft-embed
 ---
-Obsidian îți permite să îți migrezi cu ușurință notele din Evernote folosind [[Importator|modulul Importer]]. Acest lucru îți va converti datele din Evernote în fișiere Markdown durabile pe care le poți folosi cu Obsidian și cu multe alte aplicații.
+Obsidian îți permite să îți migrezi cu ușurință notele din Evernote folosind [[Importator|modulul Importator]]. Acest lucru îți va converti datele din Evernote în fișiere Markdown durabile pe care le poți folosi cu Obsidian și cu multe alte aplicații.
 
 ## Exportă-ți datele din Evernote
 
@@ -13,8 +13,8 @@ Obsidian folosește formatul de export al Evernote, fișiere `.enex`.
 
 Poți găsi instrucțiunile Evernote pentru exportul datelor tale [pe site-ul Evernote](https://help.evernote.com/hc/en-us/articles/209005557-Export-notes-and-notebooks-as-ENEX-or-HTML). Această metodă îți permite să exporți notebook-uri întregi din clientul desktop.
 
-1. Mergi la ecranul Notebooks.
-2. Apasă pe **More actions** ( `•••` ) și alege **Export Notebook...**
+1. Mergi la ecranul Blocnotesuri.
+2. Apasă pe **Mai multe acțiuni** ( `•••` ) și alege **Exportă blocnotesul...**
 3. Selectează **ENEX** ca format de fișier.
 3. Alege o locație pentru fișierul `.enex` exportat.
 
@@ -22,10 +22,10 @@ Poți găsi instrucțiunile Evernote pentru exportul datelor tale [pe site-ul Ev
 
 Vei avea nevoie de modulul oficial Obsidian [[Importator]], pe care îl poți [instala aici](obsidian://show-plugin?id=obsidian-importer).
 
-1. Deschide **[[Setări]]**.
-2. Mergi la **Module comunitare** și [instalează Importer](obsidian://show-plugin?id=obsidian-importer).
-3. Activează modulul Importer.
-4. Deschide modulul **Importer** folosind paleta de comenzi sau iconița din panglică.
+1. Deschideți **[[Setări]]**.
+2. Mergi la **Module comunitare** și [instalează Importatorul](obsidian://show-plugin?id=obsidian-importer).
+3. Activați modulul Importator.
+4. Deschideți Importatorul din Setări sau folosind [[Paleta de comenzi]].
 5. La **Format fișier** alege **Evernote (.enex)**.
 6. Selectează locația fișierului tău de rezervă Evernote.
 7. Selectează **Importă** pentru a examina șablonul generat și a previzualiza exemple din notele tale.
@@ -35,7 +35,7 @@ Vei avea nevoie de modulul oficial Obsidian [[Importator]], pe care îl poți [i
 
 ### Menține ierarhia etichetelor
 
-Exportul din Evernote nu păstrează ierarhia etichetelor. Pentru a păstra ierarhia etichetelor tale, poți „aplatiza" etichetele separate prin „/". De exemplu, presupunând că ai următoarea structură de etichete: 
+Exportul din Evernote nu păstrează ierarhia etichetelor. Pentru a păstra ierarhia etichetelor tale, poți „aplatiza” etichetele separate prin „/”. De exemplu, presupunând că ai următoarea structură de etichete:
 
 ```
 ParentTag
@@ -45,7 +45,7 @@ ParentTag
 Ce trebuie să faci pentru a păstra etichetele asociate în Obsidian este:
 
 1. Apasă clic dreapta pe ChildTag.
-2. Selectează „Rename."
+2. Selectează „Redenumește”.
 3. Redenumește-o `ParentTag/ChildTag`.
 
 ### Gestionarea stivelor de notebook-uri
@@ -58,6 +58,6 @@ Rezultatul este că notele convertite vor fi generate în directorul Stack1/Note
 
 ## Șabloane
 
-Folosește [[Șabloane pentru importator|șabloanele Importer]] pentru a configura complet modul în care datele tale din Evernote sunt importate.
+Folosește [[Șabloane pentru importator|șabloanele pentru importator]] pentru a configura complet modul în care datele tale din Evernote sunt importate.
 
-![[Șabloane pentru importator#Variables]]
+![[Șabloane pentru importator#Variabile]]

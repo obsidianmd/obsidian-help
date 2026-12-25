@@ -5,7 +5,7 @@ aliases:
 cssclasses:
   - soft-embed
 ---
-使用[[迁移助手|Importer 插件]]，Obsidian 让你可以从熊掌记中轻松导出笔记。这将把你熊掌记中的笔记转换成 Markdown 文件，从而让这些数据能被 Obsidian 等一系列软件读取和应用。
+使用[[迁移助手|迁移助手插件]]，Obsidian 让你可以轻松迁移熊掌记中的笔记。这会将你的熊掌记数据转换为可长期保存的 Markdown 文件，供你在 Obsidian 和许多其他应用中使用。
 
 ## 从熊掌记导出你的数据
 
@@ -28,12 +28,12 @@ Obsidian 可以使用熊掌记的 `.bear2bk` 或 `ApplicationData.zip` 备份格
 
 ## 将熊掌记数据导入 Obsidian
 
-你需要安装 Obsidian 官方的 [[迁移助手|Importer 插件]]插件，你可以在[这里安装](obsidian://show-plugin?id=obsidian-importer)。
+你需要安装 Obsidian 官方的 [[迁移助手]]插件，你可以在[这里安装](obsidian://show-plugin?id=obsidian-importer)。
 
 1. 打开**[[设置]]**。
-2. 进入**社区插件市场**并[安装 Importer](obsidian://show-plugin?id=obsidian-importer)。
-3. 启用 Importer 插件。
-4. 使用命令面板或功能区按钮打开 **Importer** 插件。
+2. 进入**社区插件市场**并[安装迁移助手](obsidian://show-plugin?id=obsidian-importer)。
+3. 启用迁移助手插件。
+4. 在设置中或通过[[命令面板]]打开迁移助手。
 5. 在**文件格式**下选择**Bear (.bear2bk, .zip)**。
 6. 选择你的熊掌记备份文件位置。
 7. 点击**导入**，查看生成的模板并预览笔记示例。
@@ -41,6 +41,6 @@ Obsidian 可以使用熊掌记的 `.bear2bk` 或 `ApplicationData.zip` 备份格
 
 ## 模板
 
-使用 [[导入器模板|Importer 模板]] 来完全自定义熊掌记数据的导入方式。
+使用 [[导入器模板]] 来完全自定义熊掌记数据的导入方式。
 
-![[导入器模板#Variables]]
+![[导入器模板#变量]]

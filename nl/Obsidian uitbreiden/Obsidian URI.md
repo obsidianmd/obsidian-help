@@ -51,9 +51,9 @@ Obsidian kan een `open` URI samenstellen voor de actieve notitie, zodat je deze 
 
 Je kunt de Obsidian-URL op de volgende manieren kopiëren:
 
-- In het [[Opdrachtenpalet]], selecteer **Kopieer Obsidian-URL voor huidig bestand**.
-- In de notitie, selecteer **Meer opties** ![[lucide-more-horizontal.svg#icon]], en selecteer vervolgens **Pad kopiëren → als Obsidian-URL**. Zie [[Meer opties-menu]].
-- Op de desktop, klik met de rechtermuisknop op een bestand in de [[Verkenner]], en selecteer vervolgens **Pad kopiëren → als Obsidian-URL**.
+- In het [[Opdrachtenpaneel|Opdrachtenpalet]], selecteer **Kopieer Obsidian-URL voor huidig bestand**.
+- In de notitie, selecteer **Meer opties** ![[lucide-more-horizontal.svg#icon]], en selecteer vervolgens **Pad kopiëren → als Obsidian-URL**. Zie [[Meer opties menu|Meer opties-menu]].
+- Op de desktop, klik met de rechtermuisknop op een bestand in de [[Bestandsverkenner|Verkenner]], en selecteer vervolgens **Pad kopiëren → als Obsidian-URL**.
 
 ### Parameters
 

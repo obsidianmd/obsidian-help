@@ -37,7 +37,7 @@ Buat tag bertingkat dengan menggunakan garis miring (`/`) dalam nama tag, misaln
 - Di [[Panel tag]], tag bertingkat ditampilkan sebagai bagian dari tag induknya.
 - Di [[Pengenalan Basis|Basis]], tag bertingkat dikenali oleh fungsi [[Fungsi#hasTag|`hasTag`]], sehingga `file.hasTag("a")` akan mencocokkan baik `#a` maupun `#a/b`.
 
-Untuk mengubah nama tag atau memindahkannya ke bawah tag lain, lihat [[Panel tag#Rename a tag|Ubah nama tag]] dan [[Panel tag#Nest a tag|Buat tag bertingkat]].
+Untuk mengubah nama tag atau memindahkannya ke bawah tag lain, lihat [[Panel tag#Mengubah nama tag|Ubah nama tag]] dan [[Panel tag#Menempatkan tag di bawah tag lain|Buat tag bertingkat]].
 
 ## Format tag
 

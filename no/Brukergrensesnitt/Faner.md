@@ -77,7 +77,7 @@ For å feste en fane i hovedredigeringsprogrammet, høyreklikk fanen og velg **F
 
 For å løsne en festet fane i hovedredigeringsprogrammet, høyreklikk fanen og velg **Løsne**.
 
-For å feste eller løsne en fane i sidefeltet, se [[Sidefelt#Fest faner|festing av faner i sidefeltet]].
+For å feste eller løsne en fane i sidefeltet, se [[Sidefelt#Feste faner|festing av faner i sidefeltet]].
 
 ## Bytt til en annen fane
 
