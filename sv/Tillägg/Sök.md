@@ -53,8 +53,8 @@ För att filtrera resultat med operatorerna mindre än (`<`) och större än (`>
 - `meeting [duration:<5]` returnerar filer där meeting finns och duration är mindre än 5.
 - `meeting [duration:>5]` returnerar filer där meeting finns och duration är större än 5.
 
-> [!tip]- Förklara sökterm
-> Om du behöver felsöka en komplex sökterm kan du klicka på **Förklara sökterm** i Sök för att få en förklaring av din sökterm.
+> [!tip]- Förklara söktermer
+> För att felsöka en komplex sökning, välj **Fler alternativ** ![[lucide-more-horizontal.svg#icon]] intill sökfältet och välj sedan **Förklara sökterm**. På mobilen finns menyn intill vyväxlaren i sidofältet.
 
 ## Sökoperatorer
 
@@ -102,7 +102,7 @@ Både egenskap och värde tillåter underfrågor, som parenteser för gruppering
 
 ## Ändra skiftlägeskänslighet
 
-Som standard är söktermer inte skiftlägeskänsliga. Om du vill söka efter exakt skiftläge i din sökterm, välj **Matcha skiftläge** ![[obsidian-icon-upper-lowercase.svg#icon]] inuti sökfältet.
+Som standard är söktermer inte skiftlägeskänsliga. Om du vill söka efter exakt skiftläge i din sökterm, välj **Matcha skiftläge** ![[obsidian-icon-upper-lowercase.svg#icon]] inuti sökfältet. Du hittar också alternativet under **Fler alternativ** ![[lucide-more-horizontal.svg#icon]].
 
 Denna inställning kan växlas. Om ikonen **Matcha skiftläge** är markerad betyder det att du för närvarande gör en skiftlägeskänslig sökning.
 
@@ -110,10 +110,11 @@ Denna inställning kan växlas. Om ikonen **Matcha skiftläge** är markerad bet
 
 1. Ange en [[#Söktermer|sökterm]].
 2. Under sökfältet, välj rullgardinsmenyn till höger.
-3. Välj den sorteringsordning du vill ha. Standard är "Sortera efter filnamn (A till Ö)".
+3. Välj den sorteringsordning du vill ha. Standard är "Relevans".
 
 Följande alternativ är tillgängliga:
 
+- Relevans
 - Sortera efter filnamn (A till Ö)
 - Sortera efter filnamn (Ö till A)
 - Sortera efter redigeringstid (ny till gammal)
@@ -144,13 +145,15 @@ För mer information om hur du skriver reguljära uttryck, se FreeCodeCamps [Pra
 
 ## Konfigurera sökinställningar
 
-För att konfigurera Sök, välj **Sökinställningar** ![[lucide-sliders-horizontal.svg#icon]] på höger sida av sökfältet för att se växlarna.
+För att konfigurera Sök, välj **Fler alternativ** ![[lucide-more-horizontal.svg#icon]] intill sökfältet. På mobilen finns menyn intill vyväxlaren i sidofältet.
 
-| Inställning              | Beskrivning                                                                 |
-|--------------------------|-----------------------------------------------------------------------------|
-| **Förklara sökterm**     | Bryter ner söktermerna och förklarar dem i oformaterad text.                 |
-| **Kollapsa resultat**    | Växlar om söksammanhanget ska visas.                                        |
-| **Visa mer sammanhang**  | Expanderar sökresultatet för att visa mer text runt matchningen.            |
+| Inställning             | Beskrivning                                                                    |
+|-------------------------|--------------------------------------------------------------------------------|
+| **Matcha skiftläge**    | Hittar bara text med samma skiftläge.                                          |
+| **Vik in resultat**     | Döljer den matchande texten under varje filnamn.                                |
+| **Visa mer sammanhang** | Visar mer text runt varje matchning.                                           |
+| **Förklara sökterm**    | Förklarar din sökterm i oformaterad text.                                       |
+| **Sortera**             | Ändrar [[#Ändra sorteringsordning för resultat\|sorteringsordningen för resultaten]]. |
 
 ## Bädda in sökresultat i en anteckning
 

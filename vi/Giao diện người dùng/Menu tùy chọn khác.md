@@ -19,7 +19,7 @@ Trên máy tính, bạn cũng có thể nhấp chuột phải vào thẻ của g
 
 ### Chế độ xem và bố cục
 
-- **Chế độ đọc** và **Chế độ nguồn** thay đổi cách ghi chú hiển thị và cách bạn chỉnh sửa. Xem [[Các chế độ xem và chế độ chỉnh sửa]].
+- **Đọc** và **Nguồn** thay đổi cách ghi chú hiển thị và cách bạn chỉnh sửa. Xem [[Các chế độ xem và chế độ chỉnh sửa]].
 - **Mở trong cửa sổ mới** mở ghi chú trong cửa sổ riêng. Xem [[Cửa sổ bật ra]].
 
 ### Quản lý ghi chú
@@ -27,7 +27,7 @@ Trên máy tính, bạn cũng có thể nhấp chuột phải vào thẻ của g
 - **Đổi tên** thay đổi tên ghi chú. Xem [[Quản lý ghi chú#Đổi tên ghi chú|Đổi tên ghi chú]].
 - **Di chuyển tệp đến...** di chuyển ghi chú đến thư mục khác. Xem [[Trình quản lý tệp]].
 - **Đánh dấu...** thêm ghi chú vào danh sách dấu trang. Cần plugin Đánh dấu. Xem [[Đánh dấu#Thêm dấu trang|Thêm dấu trang]].
-- **Kết hợp toàn bộ tập tin với...** kết hợp ghi chú với một ghi chú khác. Cần plugin Trình soạn thảo ghi chú. Xem [[Trình soạn thảo ghi chú#Hợp nhất ghi chú|Hợp nhất ghi chú]].
+- **Hợp nhất tệp với...** kết hợp ghi chú với một ghi chú khác. Cần plugin Trình soạn thảo ghi chú. Xem [[Trình soạn thảo ghi chú#Hợp nhất ghi chú|Hợp nhất ghi chú]].
 - **Xuất bản tệp hiện tại** xuất bản ghi chú lên trang web của bạn. Cần Obsidian Publish.
 - **Sao chép URL Publish** sao chép địa chỉ của ghi chú đã xuất bản. Cần Obsidian Publish.
 - **Thêm thuộc tính tệp** thêm thuộc tính vào ghi chú. Xem [[Thuộc tính]].
@@ -73,10 +73,10 @@ Trên di động, chọn **Tùy chọn khác** trong ghi chú. Menu kết hợp 
 
 Các mục sau hoạt động giống như trên máy tính.
 
-- **Chế độ đọc** và **Chế độ nguồn**
+- **Đọc** và **Nguồn**
 - **Đổi tên**
 - **Di chuyển tệp đến...**
-- **Kết hợp toàn bộ tập tin với...**
+- **Hợp nhất tệp với...**
 - **Thêm thuộc tính tệp**
 - **Tìm trong ghi chú**
 - **Sao chép đường dẫn**, với các lựa chọn **dưới dạng URL Obsidian** và **từ thư mục kho**

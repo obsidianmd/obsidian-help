@@ -53,8 +53,8 @@ Sonuçları küçüktür (`<`) ve büyüktür (`>`) operatörleri kullanarak fil
 - `meeting [duration:<5]` meeting mevcut olan ve duration 5'ten küçük olan dosyaları döndürür.
 - `meeting [duration:>5]` meeting mevcut olan ve duration 5'ten büyük olan dosyaları döndürür.
 
-> [!tip]- Arama terimini açıkla
-> Karmaşık bir arama terimi için sorun gidermeniz gerekiyorsa, arama teriminizin açıklaması için Ara'da **Arama terimini açıkla**'ya tıklayabilirsiniz.
+> [!tip]- Aramayı anlat
+> Karmaşık bir aramada sorun gidermek için arama kutusunun yanındaki **Daha fazla seçenek** ![[lucide-more-horizontal.svg#icon]] menüsünü açın ve **Aramayı anlat** seçeneğini seçin. Mobilde menü, kenar çubuğundaki görünüm seçicinin yanındadır.
 
 ## Arama operatörleri
 
@@ -102,18 +102,19 @@ Hem özellik hem de değer, gruplama için parantez, `OR` operatörü, tam eşle
 
 ## Büyük-küçük harf duyarlılığını değiştirme
 
-Varsayılan olarak, arama terimleri büyük-küçük harfe duyarlı değildir. Arama teriminizin tam büyük-küçük harf durumunu aramak istiyorsanız, arama çubuğu içindeki **Harf boyutunu kullan** ![[obsidian-icon-upper-lowercase.svg#icon]] seçeneğini seçin.
+Varsayılan olarak, arama terimleri büyük-küçük harfe duyarlı değildir. Arama teriminizin tam büyük-küçük harf durumunu aramak istiyorsanız, arama kutusundaki **Büyük/küçük harfe duyarlı eşleşme** ![[obsidian-icon-upper-lowercase.svg#icon]] seçeneğini seçin. Bu seçeneği **Daha fazla seçenek** ![[lucide-more-horizontal.svg#icon]] menüsünde de bulabilirsiniz.
 
-Bu ayar değiştirilebilir. **Harf boyutunu kullan** simgesi vurgulanmışsa, şu anda büyük-küçük harfe duyarlı bir arama yaptığınız anlamına gelir.
+Bu ayar değiştirilebilir. **Büyük/küçük harfe duyarlı eşleşme** simgesi vurgulanmışsa, şu anda büyük-küçük harfe duyarlı bir arama yaptığınız anlamına gelir.
 
 ## Sonuç sıralama düzenini değiştirme
 
 1. Bir [[#Arama terimleri|arama terimi]] girin.
 2. Arama alanının altında, sağdaki açılır menüyü seçin.
-3. İstediğiniz sıralama düzenini seçin. Varsayılan "İsme göre sırala (A'dan Z'ye)" şeklindedir.
+3. İstediğiniz sıralama düzenini seçin. Varsayılan "Alaka düzeyi" şeklindedir.
 
 Şu seçenekler mevcuttur:
 
+- Alaka düzeyi
 - İsme göre sırala (A'dan Z'ye)
 - İsme göre sırala (Z'den A'ya)
 - Değiştirilme zamanına göre sırala (yeniden eskiye)
@@ -144,13 +145,15 @@ Düzenli ifade yazma hakkında daha fazla bilgi için FreeCodeCamp'ın [Pratik R
 
 ## Arama ayarlarını yapılandırma
 
-Ara'yı yapılandırmak için arama çubuğunun sağ tarafındaki **Arama ayarları** ![[lucide-sliders-horizontal.svg#icon]] seçeneğini seçerek geçiş düğmelerini görün.
+Ara'yı yapılandırmak için arama kutusunun yanındaki **Daha fazla seçenek** ![[lucide-more-horizontal.svg#icon]] menüsünü açın. Mobilde menü, kenar çubuğundaki görünüm seçicinin yanındadır.
 
-| Ayar                        | Açıklama                                                                 |
-|-------------------------|-----------------------------------------------------------------------------|
-| **Arama terimini açıkla** | Arama terimlerini parçalara ayırır ve düz metin olarak açıklar.                 |
-| **Sonuçları gizle**    | Arama bağlamının gösterilip gösterilmeyeceğini değiştirir.                                 |
-| **Daha fazla içerik göster**   | Eşleşmenin etrafında daha fazla metin göstermek için arama sonucunu genişletir.               |
+| Ayar | Açıklama |
+| --- | --- |
+| **Büyük/küçük harfe duyarlı eşleşme** | Yalnızca büyük ve küçük harf kullanımı arama terimiyle aynı olan metni bulur. |
+| **Sonuçları daralt** | Her dosya adının altındaki eşleşen metni gizler. |
+| **Daha fazla bağlam göster** | Her eşleşmenin çevresinde daha fazla metin gösterir. |
+| **Aramayı anlat** | Arama teriminizi düz metin olarak açıklar. |
+| **Sırala** | [[#Sonuç sıralama düzenini değiştirme\|Sonuçların sıralama düzenini]] değiştirir. |
 
 ## Arama sonuçlarını bir nota gömme
 

@@ -25,9 +25,9 @@ Di aplikasi desktop Obsidian, ruang kerja mencakup:
 
 Di aplikasi seluler Obsidian, ruang kerja mencakup:
 
-- [[Tab]] yang dikelola dari penghitung tab di [[Aplikasi seluler#Bilah navigasi|Bilah navigasi]]
+- [[Tab]] yang dikelola dari bilah navigasi di ponsel atau dari bagian atas layar di tablet
 - [[Menu opsi lainnya#Seluler|Menu opsi lainnya]] untuk catatan yang aktif
 - [[Bilah samping|Bilah samping]] (dibuka menggunakan gerakan usap kiri dan kanan)
-- [[Aplikasi seluler#Bilah navigasi|Bilah navigasi]] di bagian bawah layar
-- [[Bilah alat|Atur Ribbon]] di Bilah navigasi (berisi tindakan yang dapat disesuaikan)
-- [[Aplikasi seluler|Bilah alat editor]] di atas keyboard saat mengedit
+- [[Navigasi#Bilah navigasi|Bilah navigasi]] di bagian bawah layar pada ponsel
+- [[Bilah alat|Ribbon]] di sisi kiri pada tablet
+- [[Papan ketik#Bilah alat editor|Bilah alat editor]] di atas keyboard saat mengedit

@@ -112,7 +112,7 @@ Klicke mit der rechten Maustaste auf eine Datei oder einen Ordner im Dateiexplor
 - **Duplizieren** erstellt eine Kopie der Datei.
 - **Datei verschieben nach...** verschiebt die Datei in einen anderen Ordner. Siehe [[#Eine Datei oder einen Ordner verschieben]].
 - **Lesezeichen setzen...** fügt die Datei zu deinen Lesezeichen hinzu. Dafür wird die Lesezeichen-Erweiterung benötigt. Siehe [[Lesezeichen#Ein Lesezeichen hinzufügen]].
-- **Verbinde gesamte Notiz mit...** kombiniert die Notiz mit einer anderen. Dafür wird die Notizen-Werkbank-Erweiterung benötigt. Siehe [[Notizen-Werkbank#Notizen verbinden]].
+- **Datei zusammenführen mit …** kombiniert die Notiz mit einer anderen. Dafür wird die Notizen-Werkbank-Erweiterung benötigt. Siehe [[Notizen-Werkbank#Notizen verbinden]].
 - **Aktive Datei veröffentlichen** veröffentlicht die Notiz auf deiner Website. Dafür wird Obsidian Publish benötigt. Siehe [[Einführung in Obsidian Publish|Publish]].
 - **Pfad kopieren** kopiert den Speicherort der Datei als Obsidian-URL, vom Vault-Ordner oder vom Systemstamm.
 - **Versionsverlauf öffnen** zeigt frühere Versionen der Datei. Dafür wird ein aktives Obsidian Sync-Abo benötigt. Siehe [[Versionsverlauf]].

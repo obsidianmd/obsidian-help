@@ -114,7 +114,7 @@ Klik kanan pada file atau folder di Penjelajah berkas.
 - **Duplikasi** membuat salinan file.
 - **Pindahkan berkas ke...** memindahkan file ke folder lain. Lihat [[#Memindahkan file atau folder]].
 - **Tandai...** menambahkan file ke bookmark Anda. Memerlukan plugin Bookmark. Lihat [[Penanda#Menambahkan bookmark]].
-- **Gabungkan kesemua berkas dengan...** menggabungkan catatan dengan catatan lain. Memerlukan plugin Komposer catatan. Lihat [[Komposer catatan#Menggabungkan catatan]].
+- **Gabungkan file dengan...** menggabungkan catatan dengan catatan lain. Memerlukan plugin Komposer catatan. Lihat [[Komposer catatan#Menggabungkan catatan]].
 - **Publikasikan file saat ini** mempublikasikan catatan ke situs Anda. Memerlukan Obsidian Publish. Lihat [[Pengantar Obsidian Publish|Publish]].
 - **Salin path** menyalin lokasi file sebagai URL Obsidian, dari folder brankas, atau dari root sistem.
 - **Buka riwayat versi** menampilkan versi file sebelumnya. Memerlukan langganan Obsidian Sync yang aktif. Lihat [[Riwayat versi]].

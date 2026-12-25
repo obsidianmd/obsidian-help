@@ -19,7 +19,7 @@ Työpöytäversiossa voit myös napsauttaa muistiinpanon välilehteä hiiren oik
 
 ### Näkymä ja asettelu
 
-- **Lukunäkymä** ja **Lähdekoodi** muuttavat muistiinpanon ulkoasua ja muokkaustapaa. Katso [[Näkymät ja muokkaustila]].
+- **Luku** ja **Lähdekoodi** muuttavat muistiinpanon ulkoasua ja muokkaustapaa. Katso [[Näkymät ja muokkaustila]].
 - **Avaa uudessa ikkunassa** avaa muistiinpanon omaan ikkunaansa. Katso [[Irtoikkunat]].
 
 ### Muistiinpanon hallinta
@@ -73,7 +73,7 @@ Mobiilissa valitse muistiinpanossa **Lisää vaihtoehtoja**. Valikko yhdistää 
 
 Nämä kohdat toimivat samoin kuin työpöydällä.
 
-- **Lukunäkymä** ja **Lähdekoodi**
+- **Luku** ja **Lähdekoodi**
 - **Muuta nimeä...**
 - **Siirrä tiedosto...**
 - **Yhdistä tiedostoon...**

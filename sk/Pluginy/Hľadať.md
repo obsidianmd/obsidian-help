@@ -18,8 +18,8 @@ V predvolenom nastavení nájdete Hľadať v ľavom bočnom paneli ![[lucide-sea
 
 Vyhľadávací výraz je slovo alebo fráza, ktorú zadáte do vyhľadávacieho poľa. Naučiť sa efektívne písať vyhľadávacie výrazy vám môže pomôcť rýchlo nájsť to, čo hľadáte, aj vo veľkých trezoroch. Obsidian prehľadáva iba obsah poznámok a canvasov.
 
-> [!tip]- Hľadanie ciest a názvov súborov
-> V predvolenom nastavení môžete hľadať iba cesty a názvy súborov poznámok a canvasov. Na hľadanie cesty alebo názvu súboru ľubovoľného súboru v trezore použite operátor `path` alebo `file`.
+> [!tip]- Vysvetliť hľadaný výraz
+> Ak potrebujete vyriešiť problémy so zložitým vyhľadávaním, vyberte **Viac možností** ![[lucide-more-horizontal.svg#icon]] vedľa vyhľadávacieho poľa a potom vyberte **Vysvetliť hľadaný výraz**. Na mobile je ponuka vedľa prepínača zobrazení v bočnom paneli.
 
 Každé slovo vo vyhľadávacom výraze sa porovnáva nezávisle v rámci každého súboru. Na hľadanie presnej frázy ju obklopte úvodzovkami, napríklad `"star wars"`. Na hľadanie textu v úvodzovkách v rámci presnej frázy môžete _escapovať_ úvodzovky pridaním spätného lomítka (`\`) pred úvodzovku, napríklad `"they said \"hello\" to each other"`.
 
@@ -53,8 +53,8 @@ Na filtrovanie výsledkov pomocou operátorov menšie než (`<`) a väčšie ne�
 - `meeting [duration:<5]` vráti súbory, kde je prítomné slovo meeting a trvanie je menšie než 5.
 - `meeting [duration:>5]` vráti súbory, kde je prítomné slovo meeting a trvanie je väčšie než 5.
 
-> [!tip]- Vysvetliť vyhľadávací výraz
-> Ak potrebujete vyriešiť problémy so zložitým vyhľadávacím výrazom, môžete kliknúť na **Vysvetliť vyhľadávací výraz** v Hľadaní, kde získate vysvetlenie vášho vyhľadávacieho výrazu.
+> [!tip]- Hľadanie ciest a názvov súborov
+> V predvolenom nastavení môžete hľadať iba cesty a názvy súborov poznámok a canvasov. Na hľadanie cesty alebo názvu súboru ľubovoľného súboru v trezore použite operátor `path` alebo `file`.
 
 ## Operátory hľadania
 
@@ -102,18 +102,19 @@ Vlastnosť aj hodnota umožňujú podotázky, ako napríklad zátvorky na zoskup
 
 ## Zmena rozlišovania veľkých/malých písmen
 
-V predvolenom nastavení vyhľadávacie výrazy nerozlišujú veľké a malé písmená. Ak chcete hľadať presné veľkosť písmen vášho vyhľadávacieho výrazu, vyberte **Rozlišovať malé/veľké písmená** ![[obsidian-icon-upper-lowercase.svg#icon]] vo vyhľadávacom paneli.
+V predvolenom nastavení vyhľadávacie výrazy nerozlišujú veľké a malé písmená. Ak chcete hľadať presné veľkosť písmen vášho vyhľadávacieho výrazu, vyberte **Rozlišovať malé/veľké písmená** ![[obsidian-icon-upper-lowercase.svg#icon]] vo vyhľadávacom poli. Túto možnosť nájdete aj v ponuke **Viac možností** ![[lucide-more-horizontal.svg#icon]].
 
 Toto nastavenie je možné prepínať. Ak je ikona **Rozlišovať malé/veľké písmená** zvýraznená, znamená to, že práve vykonávate hľadanie s rozlišovaním veľkých/malých písmen.
 
 ## Zmena poradia zoradenia výsledkov
 
 1. Zadajte [[#Vyhľadávacie výrazy|vyhľadávací výraz]].
-2. Pod vyhľadávacím poľom vyberte rozbaľovací ponuku vpravo.
-3. Vyberte požadované poradie zoradenia. Predvolené je „Zoradiť podľa názvu súboru (od A po Z)".
+2. Pod vyhľadávacím poľom vyberte rozbaľovaciu ponuku vpravo.
+3. Vyberte požadované poradie zoradenia. Predvolené je „Relevantnosť“.
 
 K dispozícii sú nasledujúce možnosti:
 
+- Relevantnosť
 - Zoradiť podľa názvu súboru (od A po Z)
 - Zoradiť podľa názvu súboru (od Z po A)
 - Zoradiť podľa času úpravy (od najnovšieho po najstaršie)
@@ -144,13 +145,15 @@ Viac informácií o písaní regulárnych výrazov nájdete v [Praktickom spriev
 
 ## Konfigurácia nastavení hľadania
 
-Na konfiguráciu Hľadania vyberte **Hľadať nastavenia** ![[lucide-sliders-horizontal.svg#icon]] na pravej strane vyhľadávacieho panela pre zobrazenie prepínačov.
+Na konfiguráciu Hľadania vyberte **Viac možností** ![[lucide-more-horizontal.svg#icon]] vedľa vyhľadávacieho poľa. Na mobile je ponuka vedľa prepínača zobrazení v bočnom paneli.
 
-| Nastavenie                       | Popis                                                                        |
-|----------------------------------|------------------------------------------------------------------------------|
-| **Vysvetliť vyhľadávací výraz** | Rozloží vyhľadávacie výrazy a vysvetlí ich v obyčajnom texte.                |
-| **Zbaliť výsledky**             | Prepína, či sa má zobrazovať kontext hľadania.                               |
-| **Zobraziť viac súvislostí**    | Rozšíri výsledok hľadania na zobrazenie viac textu okolo zhody.              |
+| Nastavenie                        | Popis                                                                 |
+|-----------------------------------|-----------------------------------------------------------------------|
+| **Rozlišovať malé/veľké písmená** | Nájde iba text s rovnakou veľkosťou písmen ako vo vyhľadávacom výraze. |
+| **Zbaliť výsledky**               | Skryje zodpovedajúci text pod názvom každého súboru.                    |
+| **Zobraziť viac súvislostí**       | Zobrazí viac textu okolo každej zhody.                                 |
+| **Vysvetliť hľadaný výraz**        | Vysvetlí váš vyhľadávací výraz v obyčajnom texte.                       |
+| **Zoradiť**                       | Zmení [[#Zmena poradia zoradenia výsledkov\|poradie výsledkov]].        |
 
 ## Vloženie výsledkov hľadania do poznámky
 

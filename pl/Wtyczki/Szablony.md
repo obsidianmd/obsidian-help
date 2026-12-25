@@ -77,7 +77,7 @@ tags:
 
 ## Wstawianie szablonu do aktywnej notatki
 
-> [!todo] [[#Ustawianie folderu szablonów|Ustaw folder szablonów]] przed wstawieniem szablonu.
+> [!todo] [[#Ustawianie folderu szablonów|Ustaw folder szablonów]] przed wstawieniem szablonu. Polecenie **Wstaw szablon** pojawia się tylko wtedy, gdy folder jest ustawiony i edytujesz notatkę.
 
 1. Na wstążce wybierz **Wstaw szablon**.
 2. Wybierz szablon do wstawienia w pozycji kursora w aktywnej notatce.
@@ -85,6 +85,8 @@ tags:
 Aby wstawić szablon za pomocą [[Lista poleceń|palety poleceń]] lub [[Skróty klawiszowe#Ustawianie skrótu klawiszowego|niestandardowego skrótu klawiszowego]], użyj polecenia `Szablony: Wstaw szablon`.
 
 Zawartość szablonu jest wstawiana w bieżącej pozycji kursora. Jeśli kursor nie znajduje się w treści notatki, zawartość jest wstawiana w ostatniej pozycji kursora.
+
+Aby tworzyć każdą nową notatkę na podstawie tego samego szablonu, ustaw [[Ustawienia#Domyślny szablon nowych notatek|domyślny szablon nowych notatek]].
 
 ### Atrybuty szablonu
 

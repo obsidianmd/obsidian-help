@@ -9,7 +9,7 @@ Tabbladen in Obsidian werken veel zoals tabbladen in andere apps, zoals webbrows
 Je kunt zoveel tabbladen openen als je wilt in Obsidian. Je kunt tabbladen ook schikken om aangepaste lay-outs te maken die behouden blijven tot de volgende keer dat je de app opent.
 
 > [!note] Mobiele tabbladen
-> Op mobiel kun je geopende tabbladen beheren via de tabbladteller in de [[Mobiele app#Navigatiebalk|Navigatiebalk]].
+> Op telefoons open je de tabbladwisselaar met de tabbladknop in de [[Navigatie#Navigatiebalk|navigatiebalk]], of [[Navigatie#Van tabblad wisselen|veeg je over de navigatiebalk]] om van tabblad te wisselen. Op tablets staan de tabbladen bovenaan het scherm, net als op desktop.
 
 ## Een nieuw tabblad openen
 

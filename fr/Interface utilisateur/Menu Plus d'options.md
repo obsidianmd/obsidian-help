@@ -19,7 +19,7 @@ Sur ordinateur, vous pouvez également faire un clic droit sur l'onglet de la no
 
 ### Vue et mise en page
 
-- **Mode lecture** et **Mode source** modifient l'apparence de la note et la façon dont vous la modifiez. Voir [[Vues et mode d'édition]].
+- **Lecture** et **Source** modifient l'apparence de la note et la façon dont vous la modifiez. Voir [[Vues et mode d'édition]].
 - **Ouvrir dans une nouvelle fenêtre** ouvre la note dans sa propre fenêtre. Voir [[Fenêtres détachées]].
 
 ### Gérer la note
@@ -27,7 +27,7 @@ Sur ordinateur, vous pouvez également faire un clic droit sur l'onglet de la no
 - **Renommer** change le nom de la note. Voir [[Gérer les notes#Renommer une note|Renommer une note]].
 - **Déplacer le fichier vers...** déplace la note vers un autre dossier. Voir [[Explorateur de fichiers]].
 - **Marquer...** ajoute la note à vos signets. Le module Signets est nécessaire. Voir [[Signets#Ajouter un signet|Ajouter un signet]].
-- **Fusionner tout le fichier avec...** combine la note avec une autre. Le module Compositeur de note est nécessaire. Voir [[Compositeur de note#Fusionner des notes|Fusionner des notes]].
+- **Fusionner le fichier avec...** combine la note avec une autre. Le module Compositeur de note est nécessaire. Voir [[Compositeur de note#Fusionner des notes|Fusionner des notes]].
 - **Publier le fichier actuel** publie la note sur votre site. Obsidian Publish est nécessaire.
 - **Copier l'URL Publish** copie l'adresse de la note publiée. Obsidian Publish est nécessaire.
 - **Ajouter une propriété au fichier** ajoute une propriété à la note. Voir [[Propriétés]].
@@ -73,10 +73,10 @@ Sur mobile, sélectionnez **Plus d'options** dans la note. Le menu combine des �
 
 Ces éléments fonctionnent comme sur ordinateur.
 
-- **Mode lecture** et **Mode source**
+- **Lecture** et **Source**
 - **Renommer**
 - **Déplacer le fichier vers...**
-- **Fusionner tout le fichier avec...**
+- **Fusionner le fichier avec...**
 - **Ajouter une propriété au fichier**
 - **Chercher dans la note**
 - **Copier le chemin**, avec les choix **en tant qu'URL Obsidian** et **depuis le dossier du coffre**

@@ -13,14 +13,13 @@ Când selectezi nota în care vrei să îmbini, poți alege dintre următoarele 
 
 - `Enter`: Adaugă nota sursă la _sfârșitul_ notei destinație.
 - `Shift+Enter`: Adaugă nota sursă la _începutul_ notei destinație.
-- `Ctrl+Enter` (sau `Cmd+Enter` pe macOS): Creează o notă nouă cu conținutul notei sursă.
 
 Pentru a îmbina nota activă cu o altă notă din seiful tău:
 
 **Explorator de fișiere**
 
 1. În Exploratorul de fișiere, dă clic dreapta pe nota pe care vrei să o îmbini.
-2. Dă clic pe **Merge entire file with...**.
+2. Dă clic pe **Îmbină fișierul cu...**.
 3. Selectează nota în care vrei să o îmbini.
 4. Dă clic pe **Merge** pentru a confirma.
 
@@ -31,8 +30,16 @@ Pentru a îmbina nota activă cu o altă notă din seiful tău:
 3. Selectează nota în care vrei să o îmbini.
 4. Dă clic pe **Merge** pentru a confirma.
 
+Înainte de îmbinare, Compozitorul de note îți cere să confirmi și îți spune ce se întâmplă cu nota sursă. Pentru a păstra ambele note și a pune conținutul lor combinat într-o notă separată, selectează **Într-o notă nouă** în loc de **Îmbină**.
+
 > [!tip] Sfat
-> Implicit, Note composer îți cere confirmarea atunci când îmbini note. Dacă dezactivezi confirmarea și îmbini o notă din greșeală, o poți totuși recupera cu modulul [[Recuperare fișiere]].
+> Dacă îmbini o notă din greșeală, o poți recupera cu modulul [[Recuperare fișiere]].
+
+### Îmbină mai multe note
+
+1. În Exploratorul de fișiere, selectează două sau mai multe note. Ține apăsată tasta `Alt` (sau `Option` pe macOS) pentru a le selecta pe rând sau tasta `Shift` pentru a selecta un interval.
+2. Dă clic dreapta pe selecție, apoi selectează **Îmbină N note**, unde N este numărul de note.
+3. Selectează **Îmbină** pentru a le combina în prima notă pe care ai selectat-o sau **Într-o notă nouă** pentru a le combina într-o notă nouă și a păstra notele originale.
 
 ## Extrage o notă
 

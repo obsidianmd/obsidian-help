@@ -9,7 +9,7 @@ Snel wisselen is een [[Ingebouwde plug-ins|kernplug-in]] waarmee je notities kun
 Er zijn verschillende manieren om Snel wisselen te openen wanneer het is ingeschakeld:
 - Druk op `Ctrl+O` (of `Cmd+O` op macOS) om Snel wisselen te openen;
 - Klik in de werkbalk op **Open snel wisselen** ![[lucide-file-search.svg#icon]];
-- Op mobiel, wanneer je geen notitie bewerkt, tik op het plus-pictogram onderaan in het midden van de app.
+- Tik op telefoons op ![[lucide-search.svg#icon]] in de [[Navigatie#Navigatiebalk|navigatiebalk]] wanneer je geen notitie bewerkt.
 
 ## Een notitie openen met Snel wisselen
 

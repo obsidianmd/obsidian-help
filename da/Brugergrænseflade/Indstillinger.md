@@ -67,6 +67,15 @@ Se din catalyst-licensstatus. Hvis du har en aktiv [[Catalyst-licens]], vises di
 
 Hvis du støtter [Obsidian til arbejde](<https://obsidian.md/blog/free-for-work/>), vælg **Aktiver** for at indtaste en kommerciel licensnøgle, eller vælg **[Køb](https://obsidian.md/account/commercial)** for at købe en licens. Vælg **[[Kommerciel licens|Få mere at vide]]** for information om kommercielle licenser.
 
+### Formater
+
+Vælg, hvordan datoer og klokkeslæt vises i hele appen, f.eks. i datoegenskaber under [[Egenskaber|egenskaber]].
+
+- **Datoformat** — Bestemmer, hvordan datoer vises. Som standard følger datoformatet systemets regionsindstilling.
+- **Første ugedag** — Den dag, ugen starter på i kalendere. Kun på desktop, da mobil bruger systemets datovælger.
+- **24-timers tidsformat** — Vis klokkeslæt som `14:00` i stedet for `2:00 PM`.
+- **Cifre** — De cifre, der bruges i navne på daglige noter, skabeloner og andre formaterede datoer. Indstillingen vises, når dit sprog har egne cifre, f.eks. arabisk eller bengali.
+
 ### Avanceret
 
 #### Notificer hvis opstarten tager længere tid end forventet
@@ -81,13 +90,13 @@ Editorsiden indeholder indstillinger for, hvordan du ser og redigerer noter.
 
 Når du åbner et link i en ny fane, skift til det med det samme.
 
-### Standardview for nye faner
+### Standardvisning for nye faner
 
-Standardvisningen, som en ny Markdown-filfane åbnes i. Vælg mellem [[Visninger og redigeringstilstand#Læsevisning|Læsevisning]] eller [[Visninger og redigeringstilstand#Redigeringsvisning|Redigeringsvisning]].
+Standardvisningen, som en ny Markdown-filfane åbnes i. Mulighederne inkluderer:
 
-### Standard redigeringstilstand
-
-Den standard redigeringstilstand, som en ny fane starter med. Vælg mellem [[Visninger og redigeringstilstand#Live-forhåndsvisning|Live-forhåndsvisning]] eller [[Visninger og redigeringstilstand#Kildetilstand|Kildetilstand]].
+- **Læsevisning** — Viser noten uden Markdown-syntaks. Se [[Visninger og redigeringstilstand#Læsevisning|Læsevisning]].
+- **Rediger** — Formaterer Markdown, mens du skriver. Se [[Visninger og redigeringstilstand#Live-forhåndsvisning|Live-forhåndsvisning]].
+- **Kilde** — Viser al Markdown-syntaks. Se [[Visninger og redigeringstilstand#Kildetilstand|Kildetilstand]].
 
 ### Vis redigeringstilstand i statusbar
 
@@ -188,6 +197,10 @@ Hvor nye noter placeres. Mulighederne inkluderer:
 - **I mappen angivet nedenfor** — Noter oprettes i en specifik mappe, du vælger.
 
 Denne indstilling gælder ikke, når et [[Interne links|internt link]] indeholder en mappesti. For eksempel opretter `[[Projekter/Tre bevægelseslove]]` noten i mappen `Projekter` relativt til boksens rod.
+
+### Standardskabelon til nye noter
+
+Vælg en note, hvis indhold føjes til hver tom note, du opretter, f.eks. via **Ny note**, stifinderen, et lærred eller et link til en note, der endnu ikke findes. [[Daglige noter]] og [[Unik noteopretter|unikke noter]] bruger deres egne skabeloner.
 
 ### Standardplacering for nye vedhæftninger
 
@@ -292,7 +305,7 @@ Indstil skrifttype til steder som kodeblokke og metadata. Vælg **Administrer** 
 
 #### Skriftstørrelse
 
-Skriftstørrelse i pixels, der påvirker redigerings- og læsevisninger. Juster med skyderen.
+Skriftstørrelse i pixels, der påvirker redigerings- og læsevisninger. Vælg **−** eller **+** for at ændre skriftstørrelsen.
 
 Skriftstørrelsen gemmes separat på hver enhed og synkroniseres ikke via [[Introduktion til Obsidian Sync|Obsidian Sync]]. På mobil skaleres tekst- og grænsefladeelementer også med dit systems foretrukne tekststørrelse, herunder tilgængelighedsstørrelser.
 
@@ -316,10 +329,36 @@ Vis lodret værktøjslinje på siden af vinduet. Få mere at vide om [[Båndmenu
 
 #### Båndkonfiguration
 
-Konfigurer hvilke kommandoer, der vises i båndmenuen. Vælg **Administrer** for at tilpasse.
+Konfigurer hvilke kommandoer, der vises i båndmenuen. På desktop vises denne indstilling, når **Vis båndmenu** er slået til. På mobil vises den på tablets og på telefoner, hvor **Systemets brugerflade** er slået fra.
 
 > [!info]+ Mobilkonfiguration af båndmenu
 > På mobil fungerer tilpasning af båndmenuen anderledes. Se [[Båndmenu#Mobil|Tilpasning af båndmenu på mobil]] for detaljer.
+
+### Mobil
+
+#### Systemets brugerflade
+
+Brug systemets egne knapper, menuer og dialogbokse. Indstillingen er som standard slået til på telefoner med iOS 26 eller nyere eller Android 12 eller nyere. Få mere at vide om [[Mobilapp#Systemets brugerflade|systemets brugerflade]].
+
+#### Flydende navigation
+
+Navigationsknapperne flyder over indholdet i stedet for at være fastgjort. Når **Systemets brugerflade** er slået til, flyder knapperne altid, så denne indstilling er skjult.
+
+#### Navigation
+
+Vælg knapperne nederst på skærmen. Tilgængelig på telefoner, hvor **Systemets brugerflade** er slået til, med undtagelse af iPhone Duo. Se, hvordan du [[Navigation#Navigationslinje|tilpasser navigationslinjen]].
+
+#### Editorens værktøjslinje
+
+Vælg knapperne over tastaturet. Se, hvordan du [[Tastatur#Tilpas editorens værktøjslinje|tilpasser editorens værktøjslinje]].
+
+#### Editorkommandoer
+
+Vælg, hvilke kommandoer der vises først under **Kommandoer** på editorens værktøjslinje. Se, hvordan du [[Tastatur#Tilpas kommandolisten|tilpasser kommandolisten]].
+
+#### Kommando ved træk ned
+
+Vælg den kommando, der køres, når du trækker ned fra toppen af skærmen. Få mere at vide om [[Mobilapp#Træk ned-kommando|kommandoen ved træk ned]].
 
 ### Avanceret
 

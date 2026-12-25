@@ -50,6 +50,8 @@ Hivatkozás létrehozásához szerkesztési nézetben használja az alábbi mód
 - Jelöljön ki szöveget a szerkesztőben, majd írja be a `[[` karaktereket.
 - Nyissa meg a [[Parancspaletta|parancspalettát]], majd válassza a Belső hivatkozás hozzáadása lehetőséget.
 
+Ha újra szeretne használni egy hivatkozást, kattintson rá a jobb egérgombbal, majd válassza a **Hivatkozás másolása** lehetőséget. A másolt hivatkozás a széfben beállított hivatkozásformátumot használja.
+
 Bár bármely [[Elfogadott fájlformátumok|elfogadott fájlformátumra]] hivatkozhat, a Markdown-tól eltérő fájlformátumokra mutató hivatkozásoknak tartalmazniuk kell a kiterjesztést, például `[[Figure 1.png]]`.
 
 > [!tip] Ha egy belső hivatkozás elé felkiáltójelet (!) tesz, beágyazhatja a hivatkozott tartalmat. További részletekért lásd: [[Fájlok beágyazása]].

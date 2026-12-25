@@ -117,7 +117,7 @@ Faites un clic droit sur un fichier ou un dossier dans l'explorateur de fichiers
 - **Dupliquer** crée une copie du fichier.
 - **Déplacer le fichier vers...** déplace le fichier vers un autre dossier. Voir [[#Déplacer un fichier ou un dossier]].
 - **Marquer...** ajoute le fichier à vos signets. Nécessite le module Signets. Voir [[Signets#Ajouter un signet]].
-- **Fusionner tout le fichier avec...** combine la note avec une autre. Nécessite le module Compositeur de note. Voir [[Compositeur de note#Fusionner des notes]].
+- **Fusionner le fichier avec...** combine la note avec une autre. Nécessite le module Compositeur de note. Voir [[Compositeur de note#Fusionner des notes]].
 - **Publier le fichier actuel** publie la note sur votre site. Nécessite Obsidian Publish. Voir [[Introduction à Obsidian Publish|Publish]].
 - **Copier le chemin** copie l'emplacement du fichier en tant qu'URL Obsidian, depuis le dossier du coffre ou depuis la racine du système.
 - **Ouvrir l'historique de version** affiche les versions antérieures du fichier. Nécessite un abonnement actif à Obsidian Sync. Voir [[Historique des versions]].

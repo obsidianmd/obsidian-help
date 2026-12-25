@@ -55,8 +55,8 @@ Para filtrar resultados usando os operadores menor que (`<`) e maior que (`>`), 
 - `meeting [duration:<5]` retorna arquivos onde meeting está presente e duration é menor que 5.
 - `meeting [duration:>5]` retorna arquivos onde meeting está presente e duration é maior que 5.
 
-> [!tip]- Explicar termo de pesquisa
-> Se você precisar solucionar problemas de um termo de pesquisa complexo, pode clicar em **Explicar termo de pesquisa** na Pesquisa para obter uma explicação do seu termo de pesquisa.
+> [!tip]- Explicar termos de pesquisa
+> Para solucionar problemas em uma pesquisa complexa, selecione **Mais opções** ![[lucide-more-horizontal.svg#icon]] ao lado do campo de pesquisa e, em seguida, selecione **Explicar termos de pesquisa**. Em dispositivos móveis, o menu fica ao lado do seletor de visualizações da barra lateral.
 
 ## Operadores de pesquisa
 
@@ -104,18 +104,19 @@ Tanto propriedade quanto valor permitem subconsultas, como parênteses para agru
 
 ## Alterar sensibilidade a maiúsculas/minúsculas
 
-Por padrão, os termos de pesquisa não diferenciam maiúsculas de minúsculas. Se você quiser pesquisar com a capitalização exata do seu termo de pesquisa, selecione **Correspondência** ![[obsidian-icon-upper-lowercase.svg#icon]] dentro da barra de pesquisa.
+Por padrão, os termos de pesquisa não diferenciam maiúsculas de minúsculas. Se você quiser pesquisar com a capitalização exata do seu termo de pesquisa, selecione **Diferenciar maiúsculas de minúsculas** ![[obsidian-icon-upper-lowercase.svg#icon]] dentro do campo de pesquisa. Você também encontra essa opção em **Mais opções** ![[lucide-more-horizontal.svg#icon]].
 
-Esta configuração pode ser alternada. Se o ícone de **Correspondência** estiver destacado, significa que você está fazendo uma pesquisa sensível a maiúsculas/minúsculas.
+Esta configuração pode ser alternada. Se o ícone de **Diferenciar maiúsculas de minúsculas** estiver destacado, significa que você está fazendo uma pesquisa sensível a maiúsculas/minúsculas.
 
 ## Alterar ordem de classificação dos resultados
 
 1. Digite um [[#Termos de pesquisa|termo de pesquisa]].
 2. Abaixo do campo de pesquisa, selecione o menu suspenso à direita.
-3. Selecione a ordem de classificação desejada. O padrão é "Ordenar por nome (A - Z)".
+3. Selecione a ordem de classificação desejada. O padrão é "Relevância".
 
 As seguintes opções estão disponíveis:
 
+- Relevância
 - Ordenar por nome (A - Z)
 - Ordenar por nome (Z - A)
 - Ordenar por última edição (recentes-antigas)
@@ -146,13 +147,15 @@ Para mais informações sobre como escrever expressões regulares, consulte o [g
 
 ## Configurar as configurações de pesquisa
 
-Para configurar a Pesquisa, selecione **Configurações de pesquisa** ![[lucide-sliders-horizontal.svg#icon]] no lado direito da barra de pesquisa para ver as opções.
+Para configurar a Pesquisa, selecione **Mais opções** ![[lucide-more-horizontal.svg#icon]] ao lado do campo de pesquisa. Em dispositivos móveis, o menu fica ao lado do seletor de visualizações da barra lateral.
 
-| Configuração                  | Descrição                                                                        |
-|-------------------------------|----------------------------------------------------------------------------------|
-| **Explicar termo de pesquisa** | Decompõe os termos de pesquisa e os explica em texto simples.                    |
-| **Esconder resultados**       | Alterna se deve mostrar o contexto da pesquisa.                                  |
-| **Mostrar o contexto**        | Expande o resultado da pesquisa para mostrar mais texto ao redor da correspondência. |
+| Configuração                            | Descrição                                                                                     |
+|-----------------------------------------|-----------------------------------------------------------------------------------------------|
+| **Diferenciar maiúsculas de minúsculas** | Encontra apenas texto com a mesma capitalização.                                               |
+| **Recolher resultados**                 | Oculta o texto correspondente abaixo do nome de cada arquivo.                                 |
+| **Mostrar mais contexto**               | Mostra mais texto ao redor de cada correspondência.                                          |
+| **Explicar termos de pesquisa**         | Explica seu termo de pesquisa em texto sem formatação.                                        |
+| **Ordenar**                             | Altera a [[#Alterar ordem de classificação dos resultados\|ordem dos resultados]].            |
 
 ## Incorporar resultados de pesquisa em uma nota
 

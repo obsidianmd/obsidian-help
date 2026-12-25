@@ -67,6 +67,15 @@ Bekijk de status van je Catalyst-licentie. Als je een actieve [[Catalystlicentie
 
 Als je [Obsidian voor werk](<https://obsidian.md/blog/free-for-work/>) ondersteunt, selecteer **Activeer** om een commerciële licentiesleutel in te voeren, of selecteer **[Aanschaffen](https://obsidian.md/account/commercial)** om een licentie te kopen. Selecteer **[[Commerciële licentie|Meer informatie]]** voor informatie over commerciële licenties.
 
+### Notaties
+
+Kies hoe datums en tijden in de app worden weergegeven, bijvoorbeeld in datum[[Eigenschappen|eigenschappen]].
+
+- **Datumnotatie** — Bepaalt hoe datums worden weergegeven. Standaard wordt de regio-instelling van je systeem gebruikt.
+- **Eerste dag van de week** — Bepaalt op welke dag de week in kalenders begint. Alleen op desktop, omdat de mobiele app de datumkiezer van het systeem gebruikt.
+- **24-uursnotatie** — Geeft tijden weer als `14:00` in plaats van `2:00 PM`.
+- **Cijfers** — Bepaalt welke cijfers worden gebruikt in namen van dagnotities, sjablonen en andere opgemaakte datums. Deze instelling verschijnt als je taal eigen cijfers heeft, zoals Arabisch of Bengaals.
+
 ### Geavanceerd
 
 #### Waarschuwen bij trage start
@@ -83,11 +92,11 @@ Wanneer je een link in een nieuw tabblad opent, schakel er dan onmiddellijk naar
 
 ### Standaardweergave voor nieuwe tabbladen
 
-De standaardweergave waarin een nieuw Markdown-bestandstabblad wordt geopend. Kies tussen [[Weergaven en bewerkingsmodus#Leesweergave|Leesweergave]] of [[Weergaven en bewerkingsmodus#Bewerkingsweergave|Editor]].
+De standaardweergave waarin een nieuw Markdown-bestandstabblad wordt geopend. Opties zijn onder meer:
 
-### Standaard bewerkingsmodus
-
-De standaard bewerkingsmodus waarin een nieuw venster begint. Kies tussen [[Weergaven en bewerkingsmodus#Live voorbeeld|Live voorbeeld]] of [[Weergaven en bewerkingsmodus#Bronmodus|Bronmodus]].
+- **Lezen** — Toont de notitie zonder Markdownsyntaxis. Zie [[Weergaven en bewerkingsmodus#Leesweergave|Leesweergave]].
+- **Bewerken** — Maakt Markdown op terwijl je typt. Zie [[Weergaven en bewerkingsmodus#Live voorbeeld|Live voorbeeld]].
+- **Bron** — Toont alle Markdownsyntaxis. Zie [[Weergaven en bewerkingsmodus#Bronmodus|Bronmodus]].
 
 ### Editorstatus
 
@@ -188,6 +197,10 @@ Locatie waar nieuwe notities moeten bewaard. Opties zijn onder meer:
 - **In de onderstaande map** — Notities worden aangemaakt in een specifieke map die je kiest.
 
 Deze instelling is niet van toepassing wanneer een [[Interne koppelingen|interne koppeling]] een mappad bevat. Bijvoorbeeld, het aanmaken van `[[Projecten/Drie wetten van beweging]]` maakt de notitie aan in de map `Projecten` relatief ten opzichte van de kluishoofdmap.
+
+### Standaardsjabloon voor nieuwe notities
+
+Kies een notitie waarvan de inhoud wordt toegevoegd aan elke lege notitie die je aanmaakt, bijvoorbeeld via **Nieuwe notitie**, de verkenner, Doek of een link naar een notitie die nog niet bestaat. [[Dagnotities]] en [[Uniekenotitiesmaker|unieke notities]] gebruiken hun eigen sjablonen.
 
 ### Standaard locatie voor nieuwe bijlagen
 
@@ -292,7 +305,7 @@ Stel het lettertype in voor codesecties en voorwerk. Selecteer **Beheren** om ee
 
 #### Lettertypegrootte
 
-Lettertypegrootte in pixels voor de bewerk- en voorbeeldmodus. Pas aan met de schuifregelaar.
+Lettertypegrootte in pixels voor de bewerk- en voorbeeldmodus. Selecteer **−** of **+** om de grootte aan te passen.
 
 Lettertypegrootte wordt apart opgeslagen op elk apparaat en wordt niet gesynchroniseerd via [[Introductie tot Obsidian Sync|Obsidian Sync]]. Op mobiel schalen tekst- en interface-elementen ook mee met de gewenste tekstgrootte van je systeem, inclusief toegankelijkheidsgroottes.
 
@@ -316,10 +329,36 @@ Toon een verticale werkbalk aan de zijkant van het venster. Meer informatie over
 
 #### Lintmenu
 
-Configureer welke opdrachten verschijnen in het lintmenu. Selecteer **Beheren** om aan te passen.
+Configureer welke opdrachten verschijnen in het lintmenu. Selecteer **Beheren** om aan te passen. Op desktop verschijnt deze instelling wanneer **Lint tonen** is ingeschakeld. Op mobiel verschijnt deze instelling op tablets en op telefoons waarop **Systeeminterface** is uitgeschakeld.
 
 > [!info]+ Lintconfiguratie op mobiel
 > Op mobiel werkt lintaanpassing anders. Zie [[Werkbalk#Mobiel|Lintaanpassing op mobiel]] voor details.
+
+#### Mobiel
+
+##### Systeeminterface
+
+Gebruik de knoppen, menu's en dialoogvensters van je systeem. Standaard ingeschakeld op telefoons met iOS 26 of hoger of Android 12 of hoger. Meer informatie over de [[Mobiele app#Systeeminterface|systeeminterface]].
+
+##### Zwevende navigatie
+
+Navigatieknoppen zweven boven de inhoud in plaats van vast te staan. Met de systeeminterface zweven ze altijd, waardoor deze instelling verborgen is.
+
+##### Navigatie
+
+Kies de knoppen onderaan het scherm. Beschikbaar op telefoons waarop **Systeeminterface** is ingeschakeld, met uitzondering van iPhone Duo. Lees hoe je de [[Navigatie#Navigatiebalk|navigatiebalk aanpast]].
+
+##### Editorwerkbalk
+
+Kies de knoppen boven het toetsenbord. Lees hoe je de [[Toetsenbord#De editorwerkbalk aanpassen|editorwerkbalk aanpast]].
+
+##### Editoropdrachten
+
+Kies welke opdrachten bovenaan staan onder **Opdrachten** in de editorwerkbalk. Lees hoe je de [[Toetsenbord#De opdrachtenlijst aanpassen|opdrachtenlijst aanpast]].
+
+##### Omlaagtrekopdracht
+
+Kies welke opdracht wordt uitgevoerd wanneer je vanaf de bovenkant van het scherm omlaag trekt. Meer informatie over de [[Mobiele app#Naar-beneden-trek-opdracht|omlaagtrekopdracht]].
 
 ### Geavanceerd
 

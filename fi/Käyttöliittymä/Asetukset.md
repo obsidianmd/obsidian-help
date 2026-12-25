@@ -67,6 +67,15 @@ Näet Catalyst-lisenssisi tilan. Jos sinulla on aktiivinen [[Catalyst-lisenssi]]
 
 Jos tuet [Obsidiania työkäytössä](<https://obsidian.md/blog/free-for-work/>), valitse **Aktivoi** syöttääksesi kaupallisen lisenssiavaimen, tai valitse **[Osto](https://obsidian.md/account/commercial)** ostaaksesi lisenssin. Valitse **[[Kaupallinen lisenssi|Lue lisää]]** saadaksesi tietoa kaupallisista lisensseistä.
 
+### Muodot
+
+Valitse, miten päivämäärät ja kellonajat näytetään sovelluksessa, esimerkiksi päivämäärä[[Määreet|määreissä]].
+
+- **Päivämäärän muoto** — Määrittää, miten päivämäärät näytetään. Oletuksena päivämäärät noudattavat järjestelmän alueasetuksia.
+- **Viikon ensimmäinen päivä** — Määrittää, mistä päivästä viikko alkaa kalentereissa. Käytettävissä vain työpöytäversiossa, sillä mobiiliversio käyttää järjestelmän päivämäärävalitsinta.
+- **24 tunnin kello** — Näyttää kellonajat muodossa `14:00` muodon `2:00 PM` sijaan.
+- **Numeromerkit** — Määrittää päivän muistiinpanojen nimissä, mallineissa ja muissa muotoilluissa päivämäärissä käytettävät numeromerkit. Asetus näkyy, kun käyttämälläsi kielellä on omat numeromerkit, kuten arabiassa tai bengalissa.
+
 ### Lisäasetukset
 
 #### Ilmoita, jos sovellus käynnistyy hitaasti
@@ -83,11 +92,11 @@ Kun avaat linkin uudessa välilehdessä, vaihtaa siihen välittömästi.
 
 ### Uusien välilehtien oletusnäkymä
 
-Oletusnäkymä, jossa uusi Markdown-tiedoston välilehti avataan. Valitse [[Näkymät ja muokkaustila#Lukutila|Lukutila]] tai [[Näkymät ja muokkaustila#Muokkausnäkymä|Muokkausnäkymä]].
+Oletusnäkymä, jossa uusi Markdown-tiedoston välilehti avataan. Vaihtoehdot ovat:
 
-### Oletusmuokkaustila
-
-Oletusmuokkaustila, jossa uusi välilehti aluksi on. Valitse [[Näkymät ja muokkaustila#Visuaalinen muokkaus|Visuaalinen muokkaus]] tai [[Näkymät ja muokkaustila#Lähdekooditila|Lähdekooditila]].
+- **Luku** — Näyttää muistiinpanon ilman Markdown-syntaksia. Katso [[Näkymät ja muokkaustila#Lukutila|Lukutila]].
+- **Muokkaus** — Muotoilee Markdownin kirjoittaessasi. Katso [[Näkymät ja muokkaustila#Visuaalinen muokkaus|Visuaalinen muokkaus]].
+- **Lähdekoodi** — Näyttää kaiken Markdown-syntaksin. Katso [[Näkymät ja muokkaustila#Lähdekooditila|Lähdekooditila]].
 
 ### Näytä muokkaustila tilapalkissa
 
@@ -188,6 +197,10 @@ Minne luodut muistiinpanot laitetaan. Vaihtoehdot ovat:
 - **Alla määritelty kansio** — Muistiinpanot luodaan valitsemaasi kansioon.
 
 Tämä asetus ei päde, kun [[Sisäiset linkit|sisäinen linkki]] sisältää kansiopolun. Esimerkiksi `[[Projektit/Kolme liikelakia]]` luo muistiinpanon `Projektit`-kansioon suhteessa holvin juureen.
+
+### Uusien muistiinpanojen oletusmalline
+
+Valitse muistiinpano, jonka sisältö lisätään jokaiseen luomaasi tyhjään muistiinpanoon. Tämä koskee esimerkiksi **Uusi muistiinpano** -komennolla, tiedostoselaimesta, valkotaulusta tai vielä luomattomaan muistiinpanoon osoittavasta linkistä luotuja muistiinpanoja. [[Päivittäiset muistiinpanot]] ja [[Uniikkien muistiinpanojen luonti|yksilölliset muistiinpanot]] käyttävät omia mallineitaan.
 
 ### Uusien liitteiden oletussijainti
 
@@ -292,7 +305,7 @@ Aseta kirjasin tasalevyiselle sisällölle, kuten koodilohkoille ja alkulehdille
 
 #### Kirjasinkoko
 
-Kirjasimen koko pikseleissä. Vaikuttaa muokkaus- ja lukunäkymiin. Säädä liukusäätimellä.
+Kirjasimen koko pikseleissä. Vaikuttaa muokkaus- ja lukunäkymiin. Muuta kokoa valitsemalla **−** tai **+**.
 
 Kirjasinkoko tallennetaan erikseen jokaiselle laitteelle eikä synkronoidu [[Johdanto Obsidian Synciin|Obsidian Syncin]] kautta. Mobiililaitteilla teksti ja käyttöliittymän elementit skaalautuvat myös järjestelmän tekstikokoasetusten mukaan, mukaan lukien esteettömyyskoot.
 
@@ -316,10 +329,40 @@ Näytä pystysuuntainen työkalupalkki ikkunan laidassa. Lue lisää [[Nauha|nau
 
 #### Nauhavalikko
 
-Määritä nauhavalikossa näytettävät komennot. Valitse **Hallinnoi** mukauttaaksesi.
+Määritä nauhavalikossa näytettävät komennot. Valitse **Hallinnoi** mukauttaaksesi. Työpöytäversiossa asetus näkyy, kun **Näytä nauhavalikko** on käytössä. Mobiiliversiossa se näkyy tableteilla sekä puhelimilla, joissa **Natiivi käyttöliittymä** on pois käytöstä.
 
 > [!info]+ Mobiiliversion nauhavalikko
 > Mobiilissa nauhavalikko toimii eri tavalla. Katso [[Nauha#Mobiili|nauhavalikko mobiilissa]] lisätietoja varten.
+
+### Mobiili
+
+#### Natiivi käyttöliittymä
+
+Käytä järjestelmän omia painikkeita, valikoita ja valintaikkunoita. Oletuksena käytössä puhelimissa, joissa on iOS 26, Android 12 tai niitä uudempi versio. Lue lisää [[Mobiilisovellus#Natiivi käyttöliittymä|natiivista käyttöliittymästä]].
+
+#### Koko näyttö
+
+Piilottaa käyttöliittymän elementit automaattisesti lukemisen aikana. Käytettävissä vain puhelimilla.
+
+#### Kelluva navigointi
+
+Navigointipainikkeet kelluvat sisällön päällä sen sijaan, että ne olisivat kiinnitettyinä. Natiivissa käyttöliittymässä painikkeet kelluvat aina, joten asetus on piilotettu.
+
+#### Navigointi
+
+Valitse näytön alareunassa näkyvät painikkeet. Käytettävissä puhelimissa, joissa **Natiivi käyttöliittymä** on käytössä, iPhone Duoa lukuun ottamatta. Katso, miten voit [[Navigointi#Navigointipalkki|mukauttaa navigointipalkkia]].
+
+#### Muokkaimen työkalupalkki
+
+Valitse näppäimistön yläpuolella näkyvät painikkeet. Katso, miten voit [[Näppäimistö#Muokkaimen työkalupalkin mukauttaminen|mukauttaa muokkaimen työkalupalkkia]].
+
+#### Muokkaimen komennot
+
+Valitse komennot, jotka näkyvät ensimmäisinä muokkaimen työkalupalkin **Komennot**-luettelossa. Katso, miten voit [[Näppäimistö#Komentoluettelon mukauttaminen|mukauttaa komentoluetteloa]].
+
+#### Alaspäin pyyhkäisyn komento
+
+Valitse komento, joka suoritetaan, kun pyyhkäiset näytön yläreunasta alaspäin. Lue lisää [[Mobiilisovellus#Pikavalinta|alaspäin pyyhkäisyn komennosta]].
 
 ### Lisäasetukset
 

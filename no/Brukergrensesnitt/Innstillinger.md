@@ -67,6 +67,15 @@ Se statusen på din Catalyst-lisens. Hvis du har en aktiv [[Catalyst-lisens]], v
 
 Hvis du støtter [Obsidian for arbeid](<https://obsidian.md/blog/free-for-work/>), velg **Aktiver** for å skrive inn en kommersiell lisensnøkkel, eller velg **[Kjøp](https://obsidian.md/account/commercial)** for å kjøpe en lisens. Velg **[[Kommersiell lisens|Les mer]]** for informasjon om kommersielle lisenser.
 
+### Formater
+
+Velg hvordan datoer og klokkeslett vises i appen, for eksempel i dato[[Egenskaper|egenskaper]].
+
+- **Datoformat** — Angir hvordan datoer vises. Som standard følger formatet systemets regioninnstilling.
+- **Første dag i uken** — Angir hvilken dag uken starter på i kalendere. Gjelder bare på skrivebord, siden mobil bruker systemets datovelger.
+- **24-timersformat** — Vis klokkeslett som `14:00` i stedet for `2:00 PM`.
+- **Sifre** — Angir hvilke sifre som brukes i navn på daglige notater, i maler og i andre formaterte datoer. Innstillingen vises når språket ditt har egne sifre, for eksempel arabisk eller bengali.
+
 ### Avansert
 
 #### Varsle ved treg oppstart
@@ -83,11 +92,11 @@ Hvis du åpner en lenke i en ny fane, hopp til den med en gang.
 
 ### Standardvisning for nye faner
 
-Standardvisningen som en ny Markdown-filfane åpnes i. Velg mellom [[Visninger og redigeringsmodus#Lesevisning|Lesevisning]] eller [[Visninger og redigeringsmodus#Redigeringsvisning|Redigeringsvisning]].
+Standardvisningen som en ny Markdown-filfane åpnes i. Alternativene inkluderer:
 
-### Standard redigeringsmodus
-
-Standard redigeringsmodus som en ny fane starter med. Velg mellom [[Visninger og redigeringsmodus#Live-forhåndsvisning|Live-forhåndsvisning]] eller [[Visninger og redigeringsmodus#Kildemodus|Kildemodus]].
+- **Lesevisning** — Viser notatet uten Markdown-syntaks. Se [[Visninger og redigeringsmodus#Lesevisning|Lesevisning]].
+- **Rediger** — Formaterer Markdown mens du skriver. Se [[Visninger og redigeringsmodus#Live-forhåndsvisning|Live-forhåndsvisning]].
+- **Kilde** — Viser all Markdown-syntaks. Se [[Visninger og redigeringsmodus#Kildemodus|Kildemodus]].
 
 ### Editor status
 
@@ -188,6 +197,10 @@ Hvor nye notater plasseres. Alternativene inkluderer:
 - **Egendefinert mappe (spesifisert nedenfor)** — Notater opprettes i en bestemt mappe du velger.
 
 Denne innstillingen gjelder ikke når en [[Interne lenker|intern lenke]] inkluderer en mappesti. For eksempel oppretter `[[Prosjekter/Tre lover om bevegelse]]` notatet i `Prosjekter`-mappen relativt til hvelvroten.
+
+### Standardmal for nye notater
+
+Velg et notat som skal brukes som mal hver gang du oppretter et tomt notat, for eksempel med **Nytt notat**, fra filutforskeren eller Canvas, eller via en lenke til et notat som ennå ikke finnes. [[Daglige notater]] og [[Unik notatoppretter|unike notater]] bruker egne maler.
 
 ### Standard plassering for nye vedlegg
 
@@ -292,7 +305,7 @@ Skrifttype for kodeblokker og metadata. Velg **Administrer** for å velge en ege
 
 #### Skriftstørrelse
 
-Skriftstørrelse i piksler som påvirker redigerings- og lesevisninger. Juster med glidebryteren.
+Skriftstørrelse i piksler som påvirker redigerings- og lesevisninger. Velg **−** eller **+** for å endre skriftstørrelsen.
 
 Skriftstørrelse lagres separat på hver enhet og synkroniseres ikke gjennom [[Introduksjon til Obsidian Sync|Obsidian Sync]]. På mobil skalerer tekst og grensesnittelementer også med systemets foretrukne tekststørrelse, inkludert tilgjengelighetsstørrelser.
 
@@ -314,12 +327,38 @@ Vis toppteksten øverst i hver fane.
 
 Vis vertikal verktøylinje på siden av vinduet. Les mer om [[Verktøylinje|verktøylinjen]].
 
-#### Ribbon menu
+#### Konfigurasjon av båndmeny
 
-Konfigurer hvilke kommandoer som vises i verktøylinjemenyen. Velg **Administrer** for å tilpasse.
+Konfigurer hvilke kommandoer som vises i båndmenyen. På skrivebord vises denne innstillingen når **Vis båndet** er aktivert. På mobil vises den på nettbrett og på telefoner der **Systemets brukergrensesnitt** er deaktivert.
 
 > [!info]+ Verktøylinjekonfigurasjon på mobil
 > På mobil fungerer verktøylinjetilpasning annerledes. Se [[Verktøylinje#Mobil|Verktøylinjetilpasning på mobil]] for detaljer.
+
+#### Mobil
+
+##### Systemets brukergrensesnitt
+
+Bruk systemets egne knapper, menyer og dialogbokser. Aktivert som standard på telefoner med iOS 26 eller nyere eller Android 12 eller nyere. Les mer om [[Mobilapp#Systemets brukergrensesnitt|systemets brukergrensesnitt]].
+
+##### Flytende navigasjon
+
+Navigasjonsknappene flyter over innholdet i stedet for å være forankret. Med **Systemets brukergrensesnitt** flyter de alltid, så innstillingen er skjult.
+
+##### Navigasjon
+
+Velg hvilke knapper som skal vises nederst på skjermen. Tilgjengelig på telefoner med **Systemets brukergrensesnitt** aktivert, med unntak av iPhone Duo. Se hvordan du [[Navigasjon#Navigasjonslinje|tilpasser navigasjonslinjen]].
+
+##### Verktøylinje for redigering
+
+Velg hvilke knapper som skal vises over tastaturet. Se hvordan du [[Tastatur#Tilpass verktøylinjen for redigering|tilpasser verktøylinjen for redigering]].
+
+##### Redigeringskommandoer
+
+Velg hvilke kommandoer som vises først under **Kommandoer** i verktøylinjen for redigering. Se hvordan du [[Tastatur#Tilpass kommandolisten|tilpasser kommandolisten]].
+
+##### Kommando ved nedtrekk
+
+Velg kommandoen som kjøres når du drar ned fra toppen av skjermen. Les mer om [[Mobilapp#Nedtrekkskommando|kommandoen ved nedtrekk]].
 
 ### Avansert
 

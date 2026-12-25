@@ -23,9 +23,9 @@ I Obsidian-skrivebordsappen inkluderer arbeidsområdet:
 
 I Obsidian-mobilappen inkluderer arbeidsområdet:
 
-- [[Faner]] administrert fra fanetelleren i [[Mobilapp#Navigasjonslinje|Navigasjonslinjen]]
+- [[Faner]] administrert fra navigasjonslinjen på telefoner eller fra toppen av skjermen på nettbrett
 - [[Flere valg-meny#Mobil|Flere valg-meny]] for det aktive notatet
 - [[Sidefelt|Sidefelt]] (åpnes med sveip til venstre og høyre)
-- [[Mobilapp#Navigasjonslinje|Navigasjonslinje]] nederst på skjermen
-- [[Verktøylinje|Ribbon-meny]] i navigasjonslinjen (inneholder tilpassbare handlinger)
-- [[Mobilapp|Redigeringsverktøylinje]] over tastaturet ved redigering
+- [[Navigasjon#Navigasjonslinje|Navigasjonslinje]] nederst på skjermen på telefoner
+- [[Verktøylinje|Bånd]] på venstre side på nettbrett
+- [[Tastatur#Verktøylinje for redigering|Verktøylinje for redigering]] over tastaturet ved redigering

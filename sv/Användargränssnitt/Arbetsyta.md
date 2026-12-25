@@ -23,9 +23,9 @@ I Obsidians skrivbordsapp inkluderar arbetsytan:
 
 I Obsidians mobilapp inkluderar arbetsytan:
 
-- [[Flikar]] som hanteras från flikräknaren i [[Mobilapp#Navigeringsfält|Navigeringsfältet]]
+- [[Flikar]] som hanteras från navigeringsfältet på telefoner eller från skärmens överkant på surfplattor
 - [[Fler alternativ-menyn#Mobil|Fler alternativ-menyn]] för den aktiva anteckningen
 - [[Sidofält]] (öppnas med svepgester åt vänster och höger)
-- [[Mobilapp#Navigeringsfält|Navigeringsfält]] längst ner på skärmen
-- [[Ribbon|Ribbon-konfiguration]] i navigeringsfältet (innehåller anpassningsbara åtgärder)
-- [[Mobilapp|Redigeringsverktygsfält]] ovanför tangentbordet vid redigering
+- [[Navigering#Navigeringsfält|Navigeringsfält]] längst ner på skärmen på telefoner
+- [[Ribbon]] till vänster på surfplattor
+- [[Tangentbord#Redigerarens verktygsfält|Redigerarens verktygsfält]] ovanför tangentbordet vid redigering

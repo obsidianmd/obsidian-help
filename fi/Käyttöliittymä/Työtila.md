@@ -23,9 +23,9 @@ Obsidianin työpöytäsovelluksessa työtila sisältää:
 
 Obsidianin mobiilisovelluksessa työtila sisältää:
 
-- [[Välilehdet]], joita hallinnoidaan välilehtilaskurista [[Mobiilisovellus#Siirtymispalkki|siirtymispalkissa]]
+- [[Välilehdet]], joita hallinnoidaan puhelimissa navigointipalkista ja tableteissa näytön yläreunasta
 - [[Lisää vaihtoehtoja -valikko#Mobiili|Lisää vaihtoehtoja -valikko]] aktiiviselle muistiinpanolle
 - [[Sivupalkki|Sivupalkit]] (avataan vasemmalle ja oikealle pyyhkäisemällä)
-- [[Mobiilisovellus#Siirtymispalkki|Siirtymispalkki]] näytön alaosassa
-- [[Nauha|Nauhavalikko]] siirtymispalkissa (sisältää mukautettavia toimintoja)
-- [[Mobiilisovellus|Muokkaimen työkalurivi]] näppäimistön yläpuolella muokkauksen aikana
+- [[Navigointi#Navigointipalkki|Navigointipalkki]] puhelimissa näytön alaosassa
+- [[Nauha]] tableteissa vasemmalla
+- [[Näppäimistö#Muokkaimen työkalupalkki|Muokkaimen työkalupalkki]] näppäimistön yläpuolella muokkauksen aikana

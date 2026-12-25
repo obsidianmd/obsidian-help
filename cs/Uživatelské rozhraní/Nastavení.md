@@ -67,6 +67,15 @@ Zobrazte stav vaší licence Catalyst. Pokud máte aktivní [[Catalyst licence|l
 
 Pokud podporujete [Obsidian pro práci](<https://obsidian.md/blog/free-for-work/>), vyberte **Aktivovat** pro zadání komerčního licenčního klíče, nebo vyberte **[Zakoupit](https://obsidian.md/account/commercial)** pro zakoupení licence. Vyberte **[[Komerční licence|Zjistit více]]** pro informace o komerčních licencích.
 
+### Formáty
+
+Zvolte, jak se v aplikaci zobrazují data a časy, například ve [[Vlastnosti|vlastnostech]] typu Datum.
+
+- **Formát data** — Určuje, jak se zobrazují data. Výchozí formát odpovídá regionu nastavenému v systému.
+- **První den v týdnu** — Určuje, kterým dnem v kalendářích začíná týden. Platí pouze na počítači, protože mobilní zařízení používají systémový výběr data.
+- **24hodinový formát času** — Zobrazí čas jako `14:00` místo `2:00 PM`.
+- **Číslice** — Určuje číslice používané v názvech denních poznámek, v šablonách a při dalším formátování dat. Toto nastavení se zobrazí, pokud váš jazyk používá vlastní číslice, například v arabštině nebo bengálštině.
+
 ### Rozšířené
 
 #### Upozornit, pokud spuštění trvá déle, než se očekává
@@ -83,11 +92,11 @@ Když otevřete odkaz na nové kartě, okamžitě se na ni přepnete.
 
 ### Výchozí zobrazení pro nové karty
 
-Výchozí zobrazení, ve kterém se otevře nová karta souboru Markdown. Vyberte mezi [[Zobrazení a režim úprav#Režim čtení|Režim čtení]] nebo [[Zobrazení a režim úprav#Režim úprav|Editor]].
+Výchozí zobrazení, ve kterém se otevře nová karta souboru Markdown. Možnosti zahrnují:
 
-### Výchozí režim pro editování
-
-Defaultní režim pro editování, který se použije pro nový panel. Vyberte mezi [[Zobrazení a režim úprav#Živý náhled|Živý náhled]] nebo [[Zobrazení a režim úprav#Režim zdroje|Režim zdroje]].
+- **Čtení** — Zobrazí poznámku bez syntaxe Markdownu. Viz [[Zobrazení a režim úprav#Režim čtení|Režim čtení]].
+- **Úpravy** — Formátuje Markdown během psaní. Viz [[Zobrazení a režim úprav#Živý náhled|Živý náhled]].
+- **Zdroj** — Zobrazí veškerou syntaxi Markdownu. Viz [[Zobrazení a režim úprav#Režim zdroje|Režim zdrojového kódu]].
 
 ### Editor status
 
@@ -188,6 +197,10 @@ Specifikujte kde se mají vytvářet nové poznámky. Možnosti zahrnují:
 - **Ve složce specifikované níže** — Poznámky se vytvářejí v konkrétní složce, kterou zvolíte.
 
 Toto nastavení se nepoužije, pokud [[Interní odkazy|interní odkaz]] obsahuje cestu ke složce. Například vytvořením `[[Projekty/Tři zákony pohybu]]` se poznámka vytvoří ve složce `Projekty` relativně ke kořenu trezoru.
+
+### Výchozí šablona pro nové poznámky
+
+Vyberte poznámku, jejíž obsah se vloží do každé nové prázdné poznámky, kterou vytvoříte například příkazem **Nová poznámka**, v průzkumníku souborů, na plátně nebo pomocí odkazu na poznámku, která ještě neexistuje. [[Každodenní poznámky|Denní poznámky]] a [[Tvůrce jedinečných poznámek|unikátní poznámky]] používají vlastní šablony.
 
 ### Výchozí umístění pro nové přílohy
 
@@ -292,7 +305,7 @@ Nastavení písma pro místa, jako jsou bloky kódu a frontmatter. Vyberte **Spr
 
 #### Velikost písma
 
-Velikost písma v pixelech, které ovlivňuje editor a náhled. Upravte pomocí posuvníku.
+Velikost písma v pixelech, které ovlivňuje editor a náhled. Velikost změníte výběrem **−** nebo **+**.
 
 Velikost písma se ukládá zvlášť na každém zařízení a nesynchronizuje se přes [[Úvod do Obsidian Sync|Obsidian Sync]]. Na mobilních zařízeních se text a prvky rozhraní škálují také podle preferované velikosti textu vašeho systému, včetně velikostí pro usnadnění přístupu.
 
@@ -316,10 +329,32 @@ Zobrazit svislý nástrojový panel na boku okna. Zjistěte více o [[Postranní
 
 #### Ribbon nabídka
 
-Seznam příkazů, které se zobrazují v nabídce ribbon na navigačním panelu. Vyberte **Spravovat** pro přizpůsobení.
+Seznam příkazů, které se zobrazují v nabídce ribbon na navigačním panelu. Na počítači se toto nastavení zobrazí, když je zapnutá možnost **Zobrazit panel nástrojů**. Na mobilních zařízeních se zobrazí na tabletech a na telefonech s vypnutou možností **Nativní rozhraní**.
 
 > [!info]+ Konfigurace ribbon na mobilním zařízení
 > Na mobilních zařízeních funguje přizpůsobení ribbon odlišně. Podrobnosti najdete v [[Postranní panel nástrojů#Mobilní zařízení|Přizpůsobení ribbon na mobilním zařízení]].
+
+### Mobilní zařízení
+
+#### Nativní rozhraní
+
+Používejte systémová tlačítka, nabídky a dialogová okna. Na telefonech s iOS 26 či Androidem 12 nebo novějším je toto nastavení ve výchozím stavu zapnuté. Zjistěte více o [[Mobilní aplikace#Nativní rozhraní|nativním rozhraní]].
+
+#### Navigace
+
+Vyberte tlačítka, která se zobrazí ve spodní části obrazovky. Tato možnost je dostupná na telefonech se zapnutým nastavením **Nativní rozhraní**, s výjimkou iPhone Duo. Zjistěte, jak [[Navigace#Navigační lišta|přizpůsobit navigační panel]].
+
+#### Panel nástrojů editoru
+
+Vyberte tlačítka, která se zobrazí nad klávesnicí. Zjistěte, jak [[Klávesnice#Přizpůsobení panelu nástrojů editoru|přizpůsobit panel nástrojů editoru]].
+
+#### Příkazy editoru
+
+Vyberte příkazy, které se zobrazí jako první v nabídce **Příkazy** na panelu nástrojů editoru. Zjistěte, jak [[Klávesnice#Přizpůsobení seznamu příkazů|přizpůsobit seznam příkazů]].
+
+#### Příkaz při tažení dolů
+
+Vyberte příkaz, který se spustí tažením dolů od horního okraje obrazovky. Zjistěte více o [[Mobilní aplikace#Příkaz při potažení dolů|příkazu při tažení dolů]].
 
 ### Rozšířené
 

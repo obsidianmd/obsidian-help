@@ -2,7 +2,7 @@
 permalink: plugins/search
 publish: true
 mobile: true
-description: Die Suche ist eine Obsidian-Erweiterung, die dir hilft, Daten in deinem Obsidian-Vault mithilfe von Suchbegriffen und Operatoren zu finden und Ergebnisse einzugrenzen.
+description: 'Die Suche ist eine Obsidian-Erweiterung, die dir hilft, Daten in deinem Obsidian-Vault mithilfe von Suchbegriffen und Operatoren zu finden und Ergebnisse einzugrenzen.'
 ---
 Die Suche ist eine [[Obsidian-Erweiterungen|Obsidian-Erweiterung]], die dir hilft, Daten in deinem Obsidian-Vault mithilfe von Suchbegriffen und Operatoren zu finden und Ergebnisse einzugrenzen.
 
@@ -54,7 +54,7 @@ Um Ergebnisse mit den Operatoren kleiner als (`<`) und größer als (`>`) zu fil
 - `meeting [duration:>5]` gibt Dateien zurück, in denen meeting vorhanden ist und die Dauer größer als 5 ist.
 
 > [!tip]- Suchbegriff erklären
-> Wenn du einen komplexen Suchbegriff beheben musst, kannst du in der Suche auf **Suchbegriff erklären** klicken, um eine Erklärung deines Suchbegriffs zu erhalten.
+> Um eine komplexe Suche zu überprüfen, wähle **Weitere Optionen** ![[lucide-more-horizontal.svg#icon]] neben dem Suchfeld und dann **Suchbegriff erklären**. Auf Mobilgeräten befindet sich das Menü neben der Schnellauswahl für Ansichten in der Seitenleiste.
 
 ## Suchoperatoren
 
@@ -102,7 +102,7 @@ Sowohl Eigenschaft als auch Wert erlauben Unterabfragen, wie Klammern zur Gruppi
 
 ## Groß-/Kleinschreibung ändern
 
-Standardmäßig sind Suchbegriffe nicht groß-/kleinschreibungsabhängig. Wenn du nach der exakten Schreibweise deines Suchbegriffs suchen möchtest, wähle **Großschreibung beachten** ![[obsidian-icon-upper-lowercase.svg#icon]] in der Suchleiste.
+Standardmäßig sind Suchbegriffe nicht groß-/kleinschreibungsabhängig. Wenn du nach der exakten Schreibweise deines Suchbegriffs suchen möchtest, wähle **Großschreibung beachten** ![[obsidian-icon-upper-lowercase.svg#icon]] im Suchfeld. Du findest diese Einstellung auch unter **Weitere Optionen** ![[lucide-more-horizontal.svg#icon]].
 
 Diese Einstellung kann umgeschaltet werden. Wenn das Symbol **Großschreibung beachten** hervorgehoben ist, führst du derzeit eine Suche mit Berücksichtigung der Groß-/Kleinschreibung durch.
 
@@ -110,10 +110,11 @@ Diese Einstellung kann umgeschaltet werden. Wenn das Symbol **Großschreibung be
 
 1. Gib einen [[#Suchbegriffe|Suchbegriff]] ein.
 2. Wähle unter dem Suchfeld das Dropdown-Menü auf der rechten Seite.
-3. Wähle die gewünschte Sortierreihenfolge. Standard ist „Dateiname (A - Z)".
+3. Wähle die gewünschte Sortierreihenfolge. Standard ist „Relevanz“.
 
 Die folgenden Optionen sind verfügbar:
 
+- Relevanz
 - Dateiname (A - Z)
 - Dateiname (Z - A)
 - Letzte Bearbeitung (neu - alt)
@@ -144,13 +145,15 @@ Weitere Informationen zum Schreiben regulärer Ausdrücke findest du in FreeCode
 
 ## Sucheinstellungen konfigurieren
 
-Um die Suche zu konfigurieren, wähle **Sucheinstellungen** ![[lucide-sliders-horizontal.svg#icon]] auf der rechten Seite der Suchleiste, um die Umschalter anzuzeigen.
+Um die Suche zu konfigurieren, wähle **Weitere Optionen** ![[lucide-more-horizontal.svg#icon]] neben dem Suchfeld. Auf Mobilgeräten befindet sich das Menü neben der Schnellauswahl für Ansichten in der Seitenleiste.
 
-| Einstellung                  | Beschreibung                                                                 |
-|------------------------------|-----------------------------------------------------------------------------|
-| **Suchbegriff erklären**     | Schlüsselt die Suchbegriffe auf und erklärt sie in einfachem Text.           |
-| **Ergebnisse einklappen**    | Schaltet um, ob der Suchkontext angezeigt wird.                             |
-| **Mehr Kontext anzeigen**    | Erweitert das Suchergebnis, um mehr Text um die Übereinstimmung anzuzeigen.  |
+| Einstellung                 | Beschreibung                                                                 |
+|-----------------------------|------------------------------------------------------------------------------|
+| **Großschreibung beachten** | Findet nur Text mit derselben Groß-/Kleinschreibung.                          |
+| **Ergebnisse einklappen**   | Blendet den übereinstimmenden Text unter jedem Dateinamen aus.                |
+| **Mehr Kontext anzeigen**   | Zeigt mehr Text um jede Übereinstimmung herum an.                             |
+| **Suchbegriff erklären**    | Erklärt deinen Suchbegriff in reinem Text.                                    |
+| **Sortieren**               | Ändert die [[#Sortierreihenfolge der Ergebnisse ändern\|Reihenfolge der Ergebnisse]]. |
 
 ## Suchergebnisse in eine Notiz einbetten
 

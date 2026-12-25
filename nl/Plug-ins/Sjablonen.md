@@ -77,7 +77,7 @@ tags:
 
 ## Een sjabloon invoegen in de actieve notitie
 
-> [!todo] [[#Je sjabloonmap instellen]] voordat je een sjabloon invoegt.
+> [!todo] [[#Je sjabloonmap instellen]] voordat je een sjabloon invoegt. De opdracht **Sjabloon invoegen** verschijnt alleen als de map is ingesteld en je een notitie bewerkt.
 
 1. Selecteer in de werkbalk **Sjabloon invoegen**.
 2. Selecteer het sjabloon dat je wilt invoegen op de cursorpositie in de actieve notitie.
@@ -85,6 +85,8 @@ tags:
 Om een sjabloon in te voegen met het [[Opdrachtenpaneel]] of [[Sneltoetsen#Een sneltoets instellen|een aangepaste sneltoets]], gebruik je de opdracht `Sjablonen: Sjabloon invoegen`.
 
 De inhoud van het sjabloon wordt ingevoegd op je huidige cursorpositie. Als je cursor zich niet in de notitietekst bevindt, wordt de inhoud ingevoegd op je laatste cursorpositie.
+
+Stel een [[Instellingen#Standaardsjabloon voor nieuwe notities|standaardsjabloon voor nieuwe notities]] in om elke nieuwe notitie met hetzelfde sjabloon te beginnen.
 
 ### Sjablooneigenschappen
 

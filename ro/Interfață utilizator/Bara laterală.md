@@ -4,7 +4,6 @@ publish: true
 mobile: true
 description: Aflați despre barele laterale stânga și dreapta din Obsidian și cum să gestionați filele și grupurile de file.
 ---
-
 Obsidian are două bare laterale: o bară laterală stângă și o bară laterală dreaptă. Barele laterale conțin file create de module, precum [[Referințe]], [[Legături de ieșire]] și [[Exploratorul de fișiere]]. Pe desktop, puteți, de asemenea, să trageți notele în bara laterală pentru a le păstra vizibile alături de editorul dvs. principal. 
 
 Pe desktop și tabletele mai mari, bara laterală stângă include [[Panglică]]. Pe mobil și tabletele mai mici, barele laterale sunt [[#Deschiderea barelor laterale ascunse|restrânse implicit]]. 
@@ -19,8 +18,8 @@ Pe desktop și tabletele mai mari, deschideți o bară laterală restrânsă sel
 
 Pe mobil și tabletele mai mici, puteți deschide barele laterale ascunse în următoarele moduri:
 
-- Glisați spre stânga sau spre dreapta
-- Selectați pictograma de extindere stânga ![[obsidian-icon-side-bar-left.svg#icon]] (doar pentru bara laterală stângă)
+- Glisați spre dreapta pentru bara laterală stângă sau spre stânga pentru bara laterală dreaptă
+- Selectați pictograma de extindere stânga ![[obsidian-icon-side-bar-left.svg#icon]] sau extindere dreapta ![[obsidian-icon-side-bar-right.svg#icon]] din partea de sus a ecranului
 - Folosiți opțiunile *Comutare stânga* sau *Comutare dreapta* din [[Paleta de comenzi]]. 
 
 ## File

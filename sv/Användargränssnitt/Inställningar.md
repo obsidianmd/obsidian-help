@@ -67,6 +67,15 @@ Visa din catalyst-licensstatus. Om du har en aktiv [[Catalyst-licens]] visas din
 
 Om du stödjer [Obsidian för arbete](<https://obsidian.md/blog/free-for-work/>), välj **Aktivera** för att ange en kommersiell licensnyckel, eller välj **[Köp](https://obsidian.md/account/commercial)** för att köpa en licens. Välj **[[Kommersiell licens|Läs mer]]** för information om kommersiella licenser.
 
+### Format
+
+Välj hur datum och tider visas i appen, till exempel i [[Egenskaper|datumegenskaper]].
+
+- **Datumformat** — Anger hur datum visas. Som standard följer datum systemets regionala inställningar.
+- **Första veckodag** — Anger vilken dag veckan börjar på i kalendrar. Gäller bara på datorer eftersom mobila enheter använder systemets datumväljare.
+- **24-timmarsformat** — Visar tider som `14:00` i stället för `2:00 PM`.
+- **Siffror** — Anger vilka siffror som används i namn på dagliga anteckningar, i mallar och i andra formaterade datum. Inställningen visas när ditt språk har egna siffror, till exempel arabiska eller bengali.
+
 ### Avancerat
 
 #### Meddela om uppstarten tar längre tid än väntat
@@ -81,13 +90,13 @@ Sidan Redigerare innehåller inställningar för hur du visar och redigerar ante
 
 När du öppnar en länk i en ny flik, byt till den automatiskt.
 
-### Standardvy för nya tabbar
+### Standardvy för nya flikar
 
-Standardvyn som en ny Markdown-filflik öppnas i. Välj mellan [[Vyer och redigeringsläge#Läsvy|Läsvy]] eller [[Vyer och redigeringsläge#Redigeringsvy|Redigeringsvy]].
+Standardvyn som en ny Markdown-filflik öppnas i. Alternativen inkluderar:
 
-### Normala skrivläget
-
-Normala läget som en ny panel börjar med. Välj mellan [[Vyer och redigeringsläge#Live-förhandsvisning|Live-förhandsvisning]] eller [[Vyer och redigeringsläge#Källkodsläge|Källkodsläge]].
+- **Läsläge** — Visar anteckningen utan Markdown-syntax. Se [[Vyer och redigeringsläge#Läsvy|Läsläge]].
+- **Redigeringsläge** — Formaterar Markdown medan du skriver. Se [[Vyer och redigeringsläge#Live-förhandsvisning|Live-förhandsvisning]].
+- **Källkod** — Visar all Markdown-syntax. Se [[Vyer och redigeringsläge#Källkodsläge|Källkodsläge]].
 
 ### Redigerarstatus
 
@@ -188,6 +197,10 @@ Var nya anteckningar hamnar. Alternativen inkluderar:
 - **I mappen som visas nedan** — Anteckningar skapas i en specifik mapp du väljer.
 
 Den här inställningen gäller inte när en [[Interna länkar|intern länk]] inkluderar en mappsökväg. Till exempel skapar `[[Projekt/Tre rörelselagar]]` anteckningen i mappen `Projekt` relativt till valvroten.
+
+### Standardmall för nya anteckningar
+
+Välj en anteckning vars innehåll läggs till i varje tom anteckning du skapar, till exempel via **Ny anteckning**, filutforskaren, Canvas eller en länk till en anteckning som ännu inte finns. [[Dagliga anteckningar]] och [[Unik anteckningsskapare|unika anteckningar]] använder sina egna mallar.
 
 ### Stället där nya bilagor hamnar
 
@@ -292,7 +305,7 @@ Välj typsnitt för kodblock och frontmatter. Välj **Hantera** för att välja 
 
 #### Typsnittsstorlek
 
-Typsnittsstorlek i pixlar som påverkar skrivläget och läsläget. Justera med skjutreglaget.
+Typsnittsstorlek i pixlar som påverkar skrivläget och läsläget. Välj **−** eller **+** för att ändra storleken.
 
 Typsnittsstorleken sparas separat på varje enhet och synkroniseras inte genom [[Introduktion till Obsidian Sync|Obsidian Sync]]. På mobil skalas text och gränssnittselement även med systemets föredragna textstorlek, inklusive tillgänglighetsstorlekar.
 
@@ -316,10 +329,36 @@ Visa vertikal verktygsfält på sidan av fönstret. Läs mer om [[Ribbon|ribbon]
 
 #### Ribbon-meny
 
-Ändra vilka kommandon som dyker upp i ribbon-menyn. Välj **Hantera** för att anpassa.
+Ändra vilka kommandon som dyker upp i ribbon-menyn. Välj **Hantera** för att anpassa. På datorer visas inställningen när **Visa ribbon** är aktiverat. På mobila enheter visas den på surfplattor och på telefoner där **Systemets gränssnitt** är avstängt.
 
 > [!info]+ Ribbon-konfiguration på mobil
 > På mobil fungerar ribbon-anpassning annorlunda. Se [[Ribbon#Mobil|Ribbon-anpassning på mobil]] för detaljer.
+
+### Mobil
+
+#### Systemets gränssnitt
+
+Använd systemets egna knappar, menyer och dialogrutor. Inställningen är aktiverad som standard på telefoner med iOS 26 eller senare eller Android 12 eller senare. Läs mer om [[Mobilapp#Systemets gränssnitt|systemets gränssnitt]].
+
+#### Flytande navigering
+
+Navigeringsknapparna flyter ovanpå innehållet i stället för att vara förankrade. När **Systemets gränssnitt** är aktiverat flyter knapparna alltid, så inställningen är dold.
+
+#### Navigering
+
+Välj vilka knappar som visas längst ned på skärmen. Inställningen är tillgänglig på telefoner med **Systemets gränssnitt** aktiverat, med undantag för iPhone Duo. Läs om hur du [[Navigering#Navigeringsfält|anpassar navigeringsfältet]].
+
+#### Redigerarens verktygsfält
+
+Välj vilka knappar som visas ovanför tangentbordet. Läs om hur du [[Tangentbord#Anpassa redigerarens verktygsfält|anpassar redigerarens verktygsfält]].
+
+#### Redigerarens kommandon
+
+Välj vilka kommandon som visas först under **Kommandon** i redigerarens verktygsfält. Läs om hur du [[Tangentbord#Anpassa kommandolistan|anpassar kommandolistan]].
+
+#### Kommando vid nedåtsvep
+
+Välj vilket kommando som körs när du sveper nedåt från skärmens överkant. Läs mer om [[Mobilapp#Nerdragningskommando|kommandot vid nedåtsvep]].
 
 ### Avancerat
 

@@ -112,7 +112,7 @@ Fes clic dret a un fitxer o carpeta a l'explorador de fitxers.
 - **Duplicar** fa una còpia del fitxer.
 - **Mou el fitxer a...** mou el fitxer a una altra carpeta. Consulta [[#Moure un fitxer o carpeta]].
 - **Marca...** afegeix el fitxer als teus marcadors. Necessita el connector Marcadors. Consulta [[Marcadors#Afegir un marcador]].
-- **Fusiona tot el fitxer amb...** combina la nota amb una altra. Necessita el connector Compositor de notes. Consulta [[Compositor de notes#Fusionar notes]].
+- **Fusiona el fitxer amb...** combina la nota amb una altra. Necessita el connector Compositor de notes. Consulta [[Compositor de notes#Fusionar notes]].
 - **Publica el fitxer actual** publica la nota al teu lloc. Necessita Obsidian Publish. Consulta [[Introducció a Obsidian Publish|Publish]].
 - **Copia el camí** copia la ubicació del fitxer com a URL d'Obsidian, des de la carpeta de la cambra forta o des de l'arrel del sistema.
 - **Obre l'historial de versions** mostra versions anteriors del fitxer. Necessita una subscripció activa d'Obsidian Sync. Consulta [[Historial de versions]].

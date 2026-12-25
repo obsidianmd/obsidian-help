@@ -67,6 +67,15 @@ Consulta l'estat de la teva llicència Catalyst. Si tens una [[Llicència Cataly
 
 Si dones suport a [Obsidian per a la feina](<https://obsidian.md/blog/free-for-work/>), selecciona **Activar** per introduir una clau de llicència comercial, o selecciona **[Compra](https://obsidian.md/account/commercial)** per comprar una llicència. Selecciona **[[Llicència comercial|Aprèn'n més]]** per obtenir informació sobre les llicències comercials.
 
+### Formats
+
+Tria com es mostren les dates i les hores a tota l'aplicació, per exemple a les [[Propietats|propietats]] de data.
+
+- **Format de data** — Com es mostren les dates. Per defecte, les dates segueixen la configuració regional del sistema.
+- **Primer dia de la setmana** — Dia en què comença la setmana als calendaris. Només a l'escriptori, perquè al mòbil s'utilitza el selector de dates del sistema.
+- **Format horari de 24 hores** — Mostra les hores com a `14:00` en lloc de `2:00 PM`.
+- **Dígits** — Dígits que s'utilitzen als noms de les notes diàries, a les plantilles i en altres dates amb format. Aquesta opció apareix quan el teu idioma té dígits propis, com ara l'àrab o el bengalí.
+
 ### Avançat
 
 #### Notifica si l'inici triga més del que s'espera
@@ -81,13 +90,13 @@ La pàgina Editor conté configuració per a com visualitzes i edites les notes.
 
 Quan obres un enllaç en una nova pestanya, canvia immediatament a aquesta.
 
-### Visualització per defecte per a pestanyes noves
+### Vista per defecte per a pestanyes noves
 
-La visualització per defecte amb la qual s'obre una nova pestanya de fitxer Markdown. Tria entre [[Vistes i mode d'edició#Vista de lectura|Vista de lectura]] o [[Vistes i mode d'edició#Vista d'edició|Vista d'edició]].
+La vista per defecte amb què s'obre una pestanya nova d'un fitxer Markdown. Les opcions inclouen:
 
-### Mode d'edició per defecte
-
-El mode d'edició per defecte amb el qual s'iniciarà una nova pestanya. Tria entre [[Vistes i mode d'edició#Previsualització en viu|Previsualització en viu]] o [[Vistes i mode d'edició#Mode de codi font|Mode de codi font]].
+- **Lectura** — Mostra la nota sense la sintaxi Markdown. Consulta [[Vistes i mode d'edició#Vista de lectura|Vista de lectura]].
+- **Edita** — Aplica el format Markdown mentre escrius. Consulta [[Vistes i mode d'edició#Previsualització en viu|Previsualització en viu]].
+- **Font** — Mostra tota la sintaxi Markdown. Consulta [[Vistes i mode d'edició#Mode de codi font|Mode de codi font]].
 
 ### Estat de l'editor a la barra d'estat
 
@@ -188,6 +197,10 @@ On es col·loquen les notes acabades de crear. Les opcions inclouen:
 - **Dins la carpeta especificada a continuació** — Les notes es creen en una carpeta específica que tries.
 
 Aquesta configuració no s'aplica quan un [[Enllaços interns|enllaç intern]] inclou un camí de carpeta. Per exemple, crear `[[Projectes/Tres lleis del moviment]]` crea la nota a la carpeta `Projectes` relativa a l'arrel de la cambra forta.
+
+### Plantilla per defecte per a les notes noves
+
+Tria una nota per afegir-ne el contingut a cada nota buida que creïs, per exemple des de **Nota nova**, l'explorador de fitxers, el llenç o un enllaç a una nota que encara no existeix. Les [[Notes diàries]] i les [[Creador de notes úniques|notes úniques]] utilitzen les seves pròpies plantilles.
 
 ### Ubicació predeterminada per a nous fitxers adjunts
 
@@ -292,7 +305,7 @@ Estableix la font per a llocs com ara blocs de codi i metadades inicials. Selecc
 
 #### Mida de la font
 
-Mida de la font en píxels que afecta les vistes d'edició i lectura. Ajusta amb el control lliscant.
+Mida de la font en píxels que afecta les vistes d'edició i lectura. Selecciona **−** o **+** per canviar-la.
 
 La mida de la font es desa per separat a cada dispositiu i no es sincronitza mitjançant [[Introducció a Obsidian Sync|Obsidian Sync]]. Al mòbil, el text i els elements de la interfície també s'escalen amb la mida de text preferida del teu sistema, incloent les mides d'accessibilitat.
 
@@ -316,10 +329,40 @@ Mostra la barra d'eines vertical al costat de la finestra. Aprèn'n més sobre l
 
 #### Configuració de la cinta
 
-Configura quines ordres apareixen al menú de cinta. Selecciona **Gestionar** per personalitzar.
+Configura quines ordres apareixen al menú de la cinta. A l'escriptori, aquesta opció apareix quan **Mostra la cinta** està activat. Als dispositius mòbils, apareix a les tauletes i als telèfons amb l'opció **Interfície nativa** desactivada.
 
 > [!info]+ Configuració de la cinta al mòbil
 > Al mòbil, la personalització de la cinta funciona de manera diferent. Consulta [[Cinta#Mòbil|Personalització de la cinta al mòbil]] per a més detalls.
+
+#### Mòbil
+
+##### Interfície nativa
+
+Utilitza els botons, els menús i els quadres de diàleg del sistema. Aquesta opció està activada per defecte als telèfons amb iOS 26 o Android 12, o amb versions posteriors. Aprèn-ne més sobre la [[Aplicació mòbil#Interfície nativa|interfície nativa]].
+
+##### Pantalla completa
+
+Amaga automàticament elements de la interfície mentre llegeixes. Només als telèfons.
+
+##### Navegació flotant
+
+Els botons de navegació floten sobre el contingut en lloc d'estar ancorats. Amb la interfície nativa, sempre floten i per això aquesta opció s'amaga.
+
+##### Navegació
+
+Tria els botons de la part inferior de la pantalla. Disponible als telèfons amb l'opció **Interfície nativa** activada, excepte a l'iPhone Duo. Aprèn a [[Navegació#Barra de navegació|personalitzar la barra de navegació]].
+
+##### Barra d'eines de l'editor
+
+Tria els botons que apareixen damunt del teclat. Aprèn a [[Teclat#Personalitzar la barra d'eines de l'editor|personalitzar la barra d'eines de l'editor]].
+
+##### Ordres de l'editor
+
+Tria les ordres que apareixen primer a **Ordres** a la barra d'eines de l'editor. Aprèn a [[Teclat#Personalitzar la llista d'ordres|personalitzar la llista d'ordres]].
+
+##### Ordre en lliscar cap avall
+
+Tria l'ordre que s'executa quan llisques cap avall des de la part superior de la pantalla. Aprèn-ne més sobre l'[[Aplicació mòbil#Ordre en estirar cap avall|ordre en lliscar cap avall]].
 
 ### Avançat
 

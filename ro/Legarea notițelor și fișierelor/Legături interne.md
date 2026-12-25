@@ -52,6 +52,8 @@ Pentru a crea o legătură în timp ce te afli în afișajul de editare, folose�
 - Selectează text în editor, apoi tastează `[[`.
 - Deschide [[Paleta de comenzi|Paleta de comenzi]] și selectează Adaugă o legătură internă.
 
+Pentru a reutiliza o legătură, fă clic dreapta pe ea și selectează **Copiază legătura**. Legătura copiată folosește formatul de legături al seifului tău.
+
 Deși poți crea legături către oricare dintre [[Formate de fișiere acceptate|formatele de fișiere acceptate]], legăturile către formate de fișiere altele decât Markdown trebuie să includă extensia fișierului, precum `[[Figure 1.png]]`.
 
 > [!tip] Adăugarea unui semn de exclamare (!) în fața unei legături interne îți permite să încorporezi conținutul legat. Pentru mai multe detalii, vezi [[Încorporează fișiere|Încorporarea fișierelor]].

@@ -114,7 +114,7 @@ Nhấp chuột phải vào tệp hoặc thư mục trong Trình khám phá tệp
 - **Nhân bản** tạo bản sao của tệp.
 - **Di chuyển tệp đến...** di chuyển tệp đến thư mục khác. Xem [[#Di chuyển tệp hoặc thư mục]].
 - **Đánh dấu...** thêm tệp vào dấu trang. Cần plugin Dấu trang. Xem [[Dấu trang#Thêm dấu trang]].
-- **Kết hợp toàn bộ tệp với...** kết hợp ghi chú với ghi chú khác. Cần plugin Trình soạn thảo ghi chú. Xem [[Trình soạn thảo ghi chú#Kết hợp ghi chú]].
+- **Hợp nhất tệp với...** kết hợp ghi chú với ghi chú khác. Cần plugin Trình soạn thảo ghi chú. Xem [[Trình soạn thảo ghi chú#Kết hợp ghi chú]].
 - **Xuất bản tệp hiện tại** xuất bản ghi chú lên trang web của bạn. Cần Obsidian Publish. Xem [[Giới thiệu về Obsidian Publish|Publish]].
 - **Sao chép đường dẫn** sao chép vị trí tệp dưới dạng URL Obsidian, từ thư mục kho, hoặc từ thư mục gốc hệ thống.
 - **Mở lịch sử phiên bản** hiển thị các phiên bản trước đó của tệp. Cần đăng ký Obsidian Sync đang hoạt động. Xem [[Lịch sử phiên bản]].

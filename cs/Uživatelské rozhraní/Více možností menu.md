@@ -19,7 +19,7 @@ Na desktopu můžete také kliknout pravým tlačítkem na kartu poznámky. Toto
 
 ### Zobrazení a rozvržení
 
-- **Režim čtení** a **Režim zdroje** mění vzhled poznámky a způsob úprav. Viz [[Zobrazení a režim úprav]].
+- **Čtení** a **Zdroj** mění vzhled poznámky a způsob úprav. Viz [[Zobrazení a režim úprav]].
 - **Otevřít v novém okně** otevře poznámku ve vlastním okně. Viz [[Vyskakovací okna]].
 
 ### Správa poznámky
@@ -27,7 +27,7 @@ Na desktopu můžete také kliknout pravým tlačítkem na kartu poznámky. Toto
 - **Přejmenovat** změní název poznámky. Viz [[Správa poznámek#Přejmenování poznámky|Přejmenování poznámky]].
 - **Přesunout soubor do...** přesune poznámku do jiné složky. Viz [[Průzkumník souborů]].
 - **Záložky...** přidá poznámku do záložek. Vyžaduje plugin Záložky. Viz [[Záložky#Přidání záložky|Přidání záložky]].
-- **Sloučit celý soubor s…** sloučí poznámku s jinou. Vyžaduje plugin Kompozitor poznámek. Viz [[Kompozitor poznámek#Sloučení poznámek|Sloučení poznámek]].
+- **Sloučit soubor s…** sloučí poznámku s jinou. Vyžaduje plugin Kompozitor poznámek. Viz [[Kompozitor poznámek#Sloučení poznámek|Sloučení poznámek]].
 - **Publikovat aktuální soubor** publikuje poznámku na vaši stránku. Vyžaduje Obsidian Publish.
 - **Kopírovat Publish URL** zkopíruje adresu publikované poznámky. Vyžaduje Obsidian Publish.
 - **Přidat vlastnost souboru** přidá do poznámky vlastnost. Viz [[Vlastnosti]].
@@ -73,10 +73,10 @@ Na mobilním zařízení vyberte v poznámce **Více možností**. Menu kombinuj
 
 Tyto položky fungují stejně jako na desktopu.
 
-- **Režim čtení** a **Režim zdroje**
+- **Čtení** a **Zdroj**
 - **Přejmenovat**
 - **Přesunout soubor do...**
-- **Sloučit celý soubor s…**
+- **Sloučit soubor s…**
 - **Přidat vlastnost souboru**
 - **Najít v poznámce**
 - **Kopírovat cestu**, s možnostmi **jako Obsidian URL** a **ze složky trezoru**

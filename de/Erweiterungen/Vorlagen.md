@@ -77,7 +77,7 @@ tags:
 
 ## Eine Vorlage in die aktive Notiz einfügen
 
-> [!todo] [[#Vorlagenordner festlegen]], bevor du eine Vorlage einfügst.
+> [!todo] [[#Vorlagenordner festlegen]], bevor du eine Vorlage einfügst. Der Befehl **Vorlage einfügen** erscheint nur, wenn der Ordner festgelegt ist und du gerade eine Notiz bearbeitest.
 
 1. Klicke in der Werkzeugleiste auf **Vorlage einfügen**.
 2. Wähle die Vorlage aus, die an der Cursorposition in der aktiven Notiz eingefügt werden soll.
@@ -85,6 +85,8 @@ tags:
 Um eine Vorlage über die [[Befehlspalette]] oder ein [[Tastenkürzel#Tastenkürzel festlegen|benutzerdefiniertes Tastenkürzel]] einzufügen, verwende den Befehl `Vorlagen: Vorlage einfügen`.
 
 Der Inhalt der Vorlage wird an der aktuellen Cursorposition eingefügt. Wenn sich der Cursor nicht im Notizkörper befindet, wird der Inhalt an der letzten Cursorposition eingefügt.
+
+Wenn du für jede neue Notiz dieselbe Vorlage verwenden möchtest, lege eine [[Einstellungen#Standardvorlage für neue Notizen|Standardvorlage für neue Notizen]] fest.
 
 ### Vorlageneigenschaften
 

@@ -112,7 +112,7 @@ Högerklicka på en fil eller mapp i filutforskaren.
 - **Duplicera** skapar en kopia av filen.
 - **Flytta fil till...** flyttar filen till en annan mapp. Se [[#Flytta en fil eller mapp]].
 - **Bokmärk...** lägger till filen i dina bokmärken. Kräver tillägget Bokmärken. Se [[Bokmärken#Lägg till ett bokmärke]].
-- **Slå samman hela filen med...** kombinerar anteckningen med en annan. Kräver tillägget Anteckningshantering. Se [[Anteckningshantering#Slå samman anteckningar]].
+- **Sammanfoga filen med...** kombinerar anteckningen med en annan. Kräver tillägget Anteckningshantering. Se [[Anteckningshantering#Slå samman anteckningar]].
 - **Publicera aktuell fil** publicerar anteckningen till din webbplats. Kräver Obsidian Publish. Se [[Introduktion till Obsidian Publish|Publish]].
 - **Kopiera sökväg** kopierar filens plats som en Obsidian-URL, från valvmappen eller från systemroten.
 - **Öppna versionshistorik** visar tidigare versioner av filen. Kräver en aktiv Obsidian Sync-prenumeration. Se [[Versionshistorik]].

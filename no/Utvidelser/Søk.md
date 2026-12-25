@@ -53,8 +53,8 @@ For å filtrere resultater ved hjelp av mindre enn (`<`) og større enn (`>`) op
 - `meeting [duration:<5]` returnerer filer der meeting er til stede, og duration er mindre enn 5.
 - `meeting [duration:>5]` returnerer filer der meeting er til stede, og duration er større enn 5.
 
-> [!tip]- Forklar søketerm
-> Hvis du trenger å feilsøke en kompleks søketerm, kan du klikke på **Forklar søketerm** i Søk for en forklaring av søketermen din.
+> [!tip]- Forklar søkelogikk
+> For å feilsøke et komplekst søk, velg **Flere valg** ![[lucide-more-horizontal.svg#icon]] ved siden av søkefeltet, og velg deretter **Forklar søkelogikk**. På mobil finner du menyen ved siden av visningsvelgeren i sidepanelet.
 
 ## Søkeoperatorer
 
@@ -102,7 +102,7 @@ Både egenskap og verdi tillater underspørringer, som parenteser for gruppering
 
 ## Endre sensitivitet for store/små bokstaver
 
-Som standard skiller ikke søketermer mellom store og små bokstaver. Hvis du vil søke etter den eksakte bokstavstørrelsen i søketermen, velg **Skill mellom store og små bokstaver** ![[obsidian-icon-upper-lowercase.svg#icon]] inne i søkefeltet.
+Som standard skiller ikke søketermer mellom store og små bokstaver. Hvis du vil søke etter den eksakte bokstavstørrelsen i søketermen, velg **Skill mellom store og små bokstaver** ![[obsidian-icon-upper-lowercase.svg#icon]] inne i søkefeltet. Du finner også dette valget under **Flere valg** ![[lucide-more-horizontal.svg#icon]].
 
 Denne innstillingen kan slås av og på. Hvis ikonet **Skill mellom store og små bokstaver** er uthevet, betyr det at du for øyeblikket gjør et søk som skiller mellom store og små bokstaver.
 
@@ -110,10 +110,11 @@ Denne innstillingen kan slås av og på. Hvis ikonet **Skill mellom store og sm�
 
 1. Skriv inn en [[#Søketermer|søketerm]].
 2. Under søkefeltet, velg nedtrekkslisten til høyre.
-3. Velg sorteringsrekkefølgen du ønsker. Standard er "Sorter etter navn (A til Å)".
+3. Velg sorteringsrekkefølgen du ønsker. Standard er "Relevans".
 
 Følgende alternativer er tilgjengelige:
 
+- Relevans
 - Sorter etter navn (A til Å)
 - Sort etter navn (Å til A)
 - Sorter etter redigeringstid (ny til gammel)
@@ -144,13 +145,15 @@ For mer informasjon om hvordan du skriver regulære uttrykk, se FreeCodeCamps [P
 
 ## Konfigurer søkeinnstillinger
 
-For å konfigurere Søk, velg **Søkeinnstillinger** ![[lucide-sliders-horizontal.svg#icon]] på høyre side av søkefeltet for å se bryterne.
+For å konfigurere Søk, velg **Flere valg** ![[lucide-more-horizontal.svg#icon]] ved siden av søkefeltet. På mobil finner du menyen ved siden av visningsvelgeren i sidepanelet.
 
 | Innstilling | Beskrivelse |
 |-------------------------|-----------------------------------------------------------------------------|
-| **Forklar søketerm** | Bryter ned søketermene og forklarer dem i ren tekst. |
-| **Lukk resultater** | Slår av og på om søkekonteksten skal vises. |
-| **Vis mer kontekst** | Utvider søkeresultatet for å vise mer tekst rundt treffet. |
+| **Skill mellom store og små bokstaver** | Finner bare tekst med samme bruk av store og små bokstaver. |
+| **Lukk resultater** | Skjuler teksten som samsvarer med søket, under hvert filnavn. |
+| **Vis mer kontekst** | Viser mer tekst rundt hvert treff. |
+| **Forklar søkelogikk** | Forklarer søketermen din i ren tekst. |
+| **Sorter** | Endrer [[#Endre sorteringsrekkefølge for resultater\|rekkefølgen på resultatene]]. |
 
 ## Bygg inn søkeresultater i et notat
 

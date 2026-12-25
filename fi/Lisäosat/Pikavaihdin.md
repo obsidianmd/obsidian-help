@@ -9,7 +9,7 @@ Pikavaihdin on [[Sisäänrakennetut lisäosat|sisäänrakennettu lisäosa]], jol
 Pikavalitsimen voi avata usealla tavalla, kun se on käytössä:
 - Paina `Ctrl+O` (tai `Cmd+O` macOS:ssä) avataksesi pikavalitsimen;
 - Napsauta nauhavalikossa **Avaa pikavaihdin** ![[lucide-file-search.svg#icon]];
-- Mobiilissa, kun et muokkaa muistiinpanoa, napauta plus-kuvaketta sovelluksen alareunassa keskellä.
+- Puhelimella, kun et muokkaa muistiinpanoa, valitse ![[lucide-search.svg#icon]] [[Navigointi#Navigointipalkki|navigointipalkista]].
 
 ## Muistiinpanon avaaminen pikavalitsimella
 

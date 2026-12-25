@@ -53,8 +53,8 @@ Per filtrar resultats utilitzant els operadors menor que (`<`) i major que (`>`)
 - `meeting [duration:<5]` retorna fitxers on meeting és present, i duration és menor que 5.
 - `meeting [duration:>5]` retorna fitxers on meeting és present, i duration és major que 5.
 
-> [!tip]- Explica el terme de cerca
-> Si necessites depurar un terme de cerca complex, pots fer clic a **Explica el terme de cerca** a la Cerca per obtenir una explicació del teu terme de cerca.
+> [!tip]- Explica els termes de cerca
+> Per depurar una cerca complexa, selecciona **Més opcions** ![[lucide-more-horizontal.svg#icon]] al costat del camp de cerca i, a continuació, selecciona **Explica els termes de cerca**. Al mòbil, el menú és al costat del selector de vistes de la barra lateral.
 
 ## Operadors de cerca
 
@@ -102,7 +102,7 @@ Tant la propietat com el valor permeten subconsultes, com ara parèntesis per ag
 
 ## Canviar la distinció de majúscules i minúscules
 
-Per defecte, els termes de cerca no distingeixen entre majúscules i minúscules. Si vols cercar el cas exacte del teu terme de cerca, selecciona **Coincidència de majúscules i minúscules** ![[obsidian-icon-upper-lowercase.svg#icon]] dins la barra de cerca.
+Per defecte, els termes de cerca no distingeixen entre majúscules i minúscules. Si vols cercar el cas exacte del teu terme de cerca, selecciona **Coincidència de majúscules i minúscules** ![[obsidian-icon-upper-lowercase.svg#icon]] dins del camp de cerca. També trobaràs aquesta opció a **Més opcions** ![[lucide-more-horizontal.svg#icon]].
 
 Aquesta configuració es pot alternar. Si la icona de **Coincidència de majúscules i minúscules** està ressaltada, significa que estàs fent una cerca amb distinció de majúscules i minúscules.
 
@@ -110,10 +110,11 @@ Aquesta configuració es pot alternar. Si la icona de **Coincidència de majúsc
 
 1. Introdueix un [[#Termes de cerca|terme de cerca]].
 2. Sota el camp de cerca, selecciona el desplegable a la dreta.
-3. Selecciona l'ordre que vulguis. Per defecte és "Ordena per nom de fitxer (A a Z)".
+3. Selecciona l'ordre que vulguis. Per defecte és "Rellevància".
 
 Les opcions disponibles són:
 
+- Rellevància
 - Ordena per nom de fitxer (A a Z)
 - Ordena per nom de fitxer (Z a A)
 - Ordena per hora d'edició (nou a vell)
@@ -144,13 +145,15 @@ Per a més informació sobre com escriure expressions regulars, consulta la [gui
 
 ## Configurar la configuració de cerca
 
-Per configurar la Cerca, selecciona **Configuració de cerca** ![[lucide-sliders-horizontal.svg#icon]] al costat dret de la barra de cerca per veure les opcions.
+Per configurar la Cerca, selecciona **Més opcions** ![[lucide-more-horizontal.svg#icon]] al costat del camp de cerca. Al mòbil, el menú és al costat del selector de vistes de la barra lateral.
 
-| Configuració              | Descripció                                                                  |
-|---------------------------|-----------------------------------------------------------------------------|
-| **Explica el terme de cerca** | Desglossa els termes de cerca i els explica en text sense format.           |
-| **Redueix els resultats**     | Alterna si es mostra el context de la cerca.                                |
-| **Mostra més context**        | Amplia el resultat de la cerca per mostrar més text al voltant de la coincidència. |
+| Configuració                               | Descripció                                                       |
+|--------------------------------------------|------------------------------------------------------------------|
+| **Coincidència de majúscules i minúscules** | Només troba text que coincideix en majúscules i minúscules.       |
+| **Redueix els resultats**                  | Amaga el text coincident sota el nom de cada fitxer.              |
+| **Mostra més context**                    | Mostra més text al voltant de cada coincidència.                  |
+| **Explica els termes de cerca**            | Explica el terme de cerca en text sense format.                  |
+| **Ordena**                                | Canvia l'[[#Canviar l'ordre dels resultats\|ordre dels resultats]]. |
 
 ## Incrustar resultats de cerca en una nota
 

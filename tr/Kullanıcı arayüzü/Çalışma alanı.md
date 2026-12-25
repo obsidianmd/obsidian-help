@@ -23,9 +23,9 @@ Obsidian masaüstü uygulamasında çalışma alanı şunları içerir:
 
 Obsidian mobil uygulamasında çalışma alanı şunları içerir:
 
-- [[Mobil uygulama#Gezinme çubuğu|Gezinme çubuğu]]ndaki sekme sayacından yönetilen [[Sekmeler]]
+- Telefonlarda navigasyon çubuğundan, tabletlerde ekranın üst kısmından yönetilen [[Sekmeler]]
 - Etkin not için [[Daha fazla seçenek menüsü#Mobil|Daha fazla seçenek menüsü]]
 - [[Kenar çubuğu|Kenar çubukları]] (sol ve sağ kaydırma hareketleriyle açılır)
-- Ekranın alt kısmındaki [[Mobil uygulama#Gezinme çubuğu|Gezinme çubuğu]]
-- Gezinme çubuğundaki [[Araç çubuğu|Şerit Yapılandırması]] (özelleştirilebilir eylemler içerir)
-- Düzenleme sırasında klavyenin üzerinde görünen [[Mobil uygulama|Düzenleyici araç çubuğu]]
+- Telefonlarda ekranın alt kısmındaki [[Navigasyon#Navigasyon çubuğu|Navigasyon çubuğu]]
+- Tabletlerde ekranın sol tarafındaki [[Araç çubuğu|Şerit]]
+- Düzenleme sırasında klavyenin üzerinde görünen [[Klavye#Düzenleyici araç çubuğu|Düzenleyici araç çubuğu]]

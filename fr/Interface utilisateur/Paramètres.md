@@ -70,6 +70,15 @@ Consultez l'état de votre licence Catalyst. Si vous disposez d'une [[Licence Ca
 
 Si vous soutenez [Obsidian pour le travail](<https://obsidian.md/fr/blog/free-for-work/>), sélectionnez **Activer** pour entrer une clé de licence commerciale, ou sélectionnez **[Acheter](https://obsidian.md/fr/account/commercial)** pour acquérir une licence. Sélectionnez **[[Licence commerciale|En savoir plus]]** pour des informations sur les licences commerciales.
 
+### Formats
+
+Choisissez comment les dates et les heures s'affichent dans l'application, par exemple dans les [[Propriétés|propriétés]] de type date.
+
+- **Format de date** — Définit l'affichage des dates. Par défaut, les dates suivent les paramètres régionaux de votre système.
+- **Premier jour de la semaine** — Définit le jour où commence la semaine dans les calendriers. Ce paramètre est disponible uniquement sur ordinateur, car l'application mobile utilise le sélecteur de date du système.
+- **Format horaire sur 24 heures** — Affiche les heures au format `14:00` au lieu de `2:00 PM`.
+- **Chiffres** — Définit les chiffres utilisés dans les noms des notes quotidiennes, les modèles et les autres dates mises en forme. Ce paramètre apparaît lorsque votre langue utilise ses propres chiffres, comme l'arabe ou le bengali.
+
 ### Avancé
 
 #### Notifier si le démarrage prend plus de temps que prévu
@@ -84,13 +93,13 @@ La page Éditeur contient les paramètres relatifs à la façon dont vous consul
 
 Lorsque vous ouvrez un lien dans un nouvel onglet, basculer immédiatement vers celui-ci.
 
-### Vue par défaut pour les nouveaux onglets
+### Mode par défaut pour les nouveaux onglets
 
-La vue par défaut dans laquelle un nouvel onglet de fichier Markdown est ouvert. Choisissez entre le [[Vues et mode d'édition#Mode lecture|mode lecture]] ou la [[Vues et mode d'édition#Vue d'édition|vue d'édition]].
+La vue par défaut dans laquelle un nouvel onglet de fichier Markdown est ouvert. Les options incluent :
 
-### Mode d'édition par défaut
-
-Le mode d'édition par défaut avec lequel un nouvel onglet démarre. Choisissez entre l'[[Vues et mode d'édition#Aperçu en direct|aperçu en direct]] ou le [[Vues et mode d'édition#Mode source|mode source]].
+- **Lecture** — Affiche la note sans la syntaxe Markdown. Voir [[Vues et mode d'édition#Mode lecture|Mode lecture]].
+- **Édition** — Applique la mise en forme Markdown au fur et à mesure de la saisie. Voir [[Vues et mode d'édition#Aperçu en direct|Aperçu en direct]].
+- **Source** — Affiche toute la syntaxe Markdown. Voir [[Vues et mode d'édition#Mode source|Mode source]].
 
 ### Afficher le mode d'édition dans la barre d'état
 
@@ -191,6 +200,10 @@ Où les notes nouvellement créées sont placées. Les options incluent :
 - **Dans le dossier spécifié ci-dessous** — Les notes sont créées dans un dossier spécifique que vous choisissez.
 
 Ce paramètre ne s'applique pas lorsqu'un [[Liens internes|lien interne]] inclut un chemin de dossier. Par exemple, créer `[[Projets/Trois lois du mouvement]]` crée la note dans le dossier `Projets` relatif à la racine du coffre.
+
+### Modèle par défaut pour les nouvelles notes
+
+Choisissez une note dont le contenu sera ajouté à chaque note vierge que vous créez, par exemple depuis la commande **Nouvelle note**, l'explorateur de fichiers, Canvas ou un lien vers une note qui n'existe pas encore. Les [[Notes quotidiennes]] et les [[Créateur de note unique|notes uniques]] utilisent leurs propres modèles.
 
 ### Emplacement par défaut pour les nouvelles pièces jointes
 
@@ -295,7 +308,7 @@ Définir la police pour les emplacements comme les blocs de code et les métadon
 
 #### Taille de la police
 
-Taille de la police en pixels qui affecte les vues d'édition et de lecture. Ajustez à l'aide du curseur.
+Taille de la police en pixels qui affecte les vues d'édition et de lecture. Sélectionnez **−** ou **+** pour modifier la taille.
 
 La taille de la police est enregistrée séparément sur chaque appareil et n'est pas synchronisée via [[Introduction à Obsidian Sync|Obsidian Sync]]. Sur mobile, le texte et les éléments d'interface s'adaptent également à la taille de texte préférée de votre système, y compris les tailles d'accessibilité.
 
@@ -319,10 +332,36 @@ Afficher la barre d'outils verticale sur le côté de la fenêtre. En savoir plu
 
 #### Configuration du menu du ruban
 
-Configurer les commandes qui apparaissent dans le menu du ruban. Sélectionnez **Gérer** pour personnaliser.
+Configurer les commandes qui apparaissent dans le menu du ruban. Sur ordinateur, ce paramètre apparaît lorsque **Afficher le ruban** est activé. Sur mobile, il apparaît sur les tablettes et sur les téléphones où l'**Interface native** est désactivée.
 
 > [!info]+ Configuration du ruban sur mobile
 > Sur mobile, la personnalisation du ruban fonctionne différemment. Voir [[Ruban#Mobile|Personnalisation du ruban sur mobile]] pour plus de détails.
+
+#### Mobile
+
+##### Interface native
+
+Utilisez les boutons, les menus et les boîtes de dialogue de votre système. Ce paramètre est activé par défaut sur les téléphones équipés d'iOS 26 ou d'Android 12, ou d'une version ultérieure de ces systèmes. En savoir plus sur l'[[Application mobile#Interface native|interface native]].
+
+##### Navigation flottante
+
+Les boutons de navigation flottent au-dessus du contenu au lieu d'être ancrés. Avec l'interface native, les boutons flottent toujours et ce paramètre est masqué.
+
+##### Navigation
+
+Choisissez les boutons à afficher en bas de l’écran. Ce paramètre est disponible sur les téléphones où l'**Interface native** est activée, à l'exception de l'iPhone Duo. Découvrez comment [[Navigation#Barre de navigation|personnaliser la barre de navigation]].
+
+##### Barre d’outils de l’éditeur
+
+Choisissez les boutons à afficher au-dessus du clavier. Découvrez comment [[Clavier#Personnaliser la barre d'outils de l'éditeur|personnaliser la barre d’outils de l’éditeur]].
+
+##### Commandes de l’éditeur
+
+Choisissez les commandes qui apparaissent en premier sous **Commandes** dans la barre d’outils de l’éditeur. Découvrez comment [[Clavier#Personnaliser la liste de commandes|personnaliser la liste de commandes]].
+
+##### Commande de balayage vers le bas
+
+Choisissez la commande exécutée lorsque vous balayez l'écran vers le bas depuis le haut de l'écran. En savoir plus sur la [[Application mobile#Commande par glissement vers le bas|commande de balayage vers le bas]].
 
 ### Avancé
 

@@ -77,7 +77,7 @@ tags:
 
 ## Inserir una plantilla a la nota activa
 
-> [!todo] [[#Configura la carpeta de plantilles]] abans d'inserir una plantilla.
+> [!todo] [[#Configura la carpeta de plantilles]] abans d'inserir una plantilla. L'ordre **Inserir plantilla** només apareix si has configurat la carpeta i estàs editant una nota.
 
 1. A la barra d'eines, selecciona **Inserir plantilla**.
 2. Selecciona la plantilla per inserir-la a la posició del cursor a la nota activa.
@@ -85,6 +85,8 @@ tags:
 Per inserir una plantilla utilitzant la [[Paleta d'ordres]] o [[Tecles d'accés ràpid#Establir una drecera de teclat|una drecera de teclat personalitzada]], utilitza l'ordre `Plantilles: Inserir plantilla`.
 
 El contingut de la plantilla s'insereix a la posició actual del cursor. Si el cursor no és al cos de la nota, el contingut s'insereix a l'última posició del cursor.
+
+Per començar cada nota nova amb la mateixa plantilla, estableix una [[Configuració#Plantilla per defecte per a les notes noves|plantilla per defecte per a les notes noves]].
 
 ### Propietats de plantilla
 

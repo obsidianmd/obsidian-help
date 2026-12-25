@@ -79,7 +79,7 @@ tags:
 
 ## Insertar una plantilla en la nota activa
 
-> [!todo] [[#Configurar tu carpeta de plantillas]] antes de insertar una plantilla.
+> [!todo] [[#Configurar tu carpeta de plantillas]] antes de insertar una plantilla. El comando **Insertar plantilla** solo aparece si ya has configurado la carpeta y estás editando una nota.
 
 1. En el menú de cinta, selecciona **Insertar plantilla**.
 2. Selecciona la plantilla para insertar en la posición del cursor en la nota activa.
@@ -87,6 +87,8 @@ tags:
 Para insertar una plantilla usando la [[Paleta de comandos]] o [[Teclas de acceso rápido#Configurar un atajo de teclado|un atajo de teclado personalizado]], usa el comando `Plantillas: Insertar plantilla`.
 
 El contenido de la plantilla se inserta en la posición actual del cursor. Si tu cursor no está en el cuerpo de la nota, el contenido se inserta en la última posición del cursor.
+
+Para crear todas las notas nuevas a partir de la misma plantilla, configura una [[Configuración#Plantilla predeterminada para notas nuevas|plantilla predeterminada para notas nuevas]].
 
 ### Propiedades de plantilla
 

@@ -27,7 +27,7 @@ En escritorio, también puedes hacer clic derecho en la pestaña de la nota. Ese
 - **Renombrar...** cambia el nombre de la nota. Ver [[Gestionar notas#Renombrar una nota|Renombrar una nota]].
 - **Mover archivo a...** mueve la nota a otra carpeta. Ver [[Explorador de archivos]].
 - **Marcar...** añade la nota a tus marcadores. Necesita el complemento de Marcadores. Ver [[Marcadores#Añadir un marcador|Añadir un marcador]].
-- **Combinar el archivo entero con...** combina la nota con otra. Necesita el complemento Compositor de notas. Ver [[Compositor de notas#Fusionar notas|Fusionar notas]].
+- **Fusionar el archivo con...** combina la nota con otra. Necesita el complemento Compositor de notas. Ver [[Compositor de notas#Fusionar notas|Fusionar notas]].
 - **Publicar el archivo actual** publica la nota en tu sitio. Necesita Obsidian Publish.
 - **Copiar URL de Publish** copia la dirección de la nota publicada. Necesita Obsidian Publish.
 - **Añadir propiedad de archivo** añade una propiedad a la nota. Ver [[Propiedades]].
@@ -76,7 +76,7 @@ Estos elementos funcionan igual que en escritorio.
 - **Leer** y **Fuente**
 - **Renombrar...**
 - **Mover archivo a...**
-- **Combinar el archivo entero con...**
+- **Fusionar el archivo con...**
 - **Añadir propiedad de archivo**
 - **Buscar en la nota**
 - **Copiar ruta**, con las opciones **como URL de Obsidian** y **desde la carpeta de la bóveda**

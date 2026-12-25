@@ -67,6 +67,15 @@ Tekintse meg Catalyst-licencének állapotát. Ha rendelkezik aktív [[Catalyst 
 
 Ha támogatja az [Obsidian munkára való használatát](<https://obsidian.md/blog/free-for-work/>), válassza az **Aktiválás** lehetőséget a kereskedelmi licenckulcs megadásához, vagy válassza a **[Vásárlás](https://obsidian.md/account/commercial)** lehetőséget a licenc megvásárlásához. Válassza a **[[Kereskedelmi licenc|További információk]]** lehetőséget a kereskedelmi licencekről szóló tájékoztatáshoz.
 
+### Formátumok
+
+Válassza ki, hogyan jelenjenek meg a dátumok és az időpontok az alkalmazásban, például a dátum típusú [[Tulajdonságok|tulajdonságokban]].
+
+- **Dátumformátum** — A dátumok megjelenítési formátuma. Alapértelmezés szerint a rendszer területi beállításait követi.
+- **A hét első napja** — A naptárakban ezen a napon kezdődik a hét. Csak asztali verzióban érhető el, mert a mobilalkalmazás a rendszer dátumválasztóját használja.
+- **24 órás időformátum** — Az időpontokat `2:00 PM` helyett `14:00` formában jeleníti meg.
+- **Számjegyek** — A napi jegyzetek nevében, a sablonokban és más formázott dátumokban használt számjegyek. Ez a beállítás akkor jelenik meg, ha a választott nyelv saját számjegyeket használ, például az arab vagy a bengáli.
+
 ### Haladó
 
 #### Jelezze, ha az indítás az általánosnál több időt vesz igénybe
@@ -83,11 +92,11 @@ Amikor új lapot nyit meg egy linkkel, azonnal előtérbe helyezi azt.
 
 ### Új lapok alapértelmezett nézete
 
-Az alapértelmezett nézet, amelyben egy új Markdown fájl lapja megnyílik. Válasszon az [[Nézetek és szerkesztési mód#Olvasási nézet|Olvasási nézet]] vagy a [[Nézetek és szerkesztési mód#Szerkesztési nézet|Szerkesztési nézet]] közül.
+Az alapértelmezett nézet, amelyben egy új Markdown fájl lapja megnyílik. A lehetőségek:
 
-### Alapértelmezett szerkesztési mód
-
-Az alapértelmezett szerkesztési mód új lapok indításakor. Válasszon az [[Nézetek és szerkesztési mód#Élő előnézet|Élő előnézet]] vagy a [[Nézetek és szerkesztési mód#Forrás mód|Forrás mód]] közül.
+- **Olvasás** — A jegyzetet a Markdown szintaxis megjelenítése nélkül mutatja. Lásd az [[Nézetek és szerkesztési mód#Olvasási nézet|olvasási nézetet]].
+- **Szerkesztés** — Gépelés közben megjeleníti a Markdown-formázást. Lásd az [[Nézetek és szerkesztési mód#Élő előnézet|élő előnézetet]].
+- **Forrás** — A teljes Markdown szintaxist megjeleníti. Lásd a [[Nézetek és szerkesztési mód#Forrás mód|forrás módot]].
 
 ### Megjeleníti a szerkesztési módot az állapotsorban
 
@@ -188,6 +197,10 @@ Az új jegyzetek létrehozásának helye. A lehetőségek:
 - **A lent megadott mappában** — A jegyzetek egy Ön által kiválasztott megadott mappában jönnek létre.
 
 Ez a beállítás nem érvényes, ha egy [[Belső hivatkozások|belső hivatkozás]] mappa útvonalat tartalmaz. Például a `[[Projektek/A mozgás három törvénye]]` létrehozása a jegyzetet a széf gyökeréhez képest a `Projektek` mappában hozza létre.
+
+### Alapértelmezett sablon az új jegyzetekhez
+
+Válasszon egy jegyzetet, amelynek tartalma minden új üres jegyzetbe bekerül, például ha az **Új jegyzet** paranccsal, a fájlkezelőből, a vászonról vagy egy még nem létező jegyzetre mutató hivatkozásból hozza létre. A [[Napi jegyzetek|napi jegyzetek]] és az [[Egyedi jegyzet készítő|egyedi jegyzetek]] saját sablont használnak.
 
 ### Új melléklet alapértelmezett helye
 
@@ -292,7 +305,7 @@ Beállítja az olyan helyek, mint a kódblokkok és a metaadatok, betűtípusát
 
 #### Betűméret
 
-A szerkesztő és az olvasási nézet betűmérete pixelben. Állítsa be a csúszkával.
+A szerkesztő és az olvasási nézet betűmérete pixelben. A módosításhoz válassza a **−** vagy a **+** gombot.
 
 A betűméret minden eszközön külön kerül mentésre, és nem szinkronizálódik az [[Bevezetés az Obsidian Sync-be|Obsidian Sync]] segítségével. Mobilon a szöveg és a felületi elemek a rendszer által előnyben részesített szövegmérettel is skálázódnak, beleértve az akadálymentességi méreteket is.
 
@@ -316,10 +329,32 @@ Megjelenít egy függőleges eszköztárat az ablak oldalsó részén. Tudjon me
 
 #### Szalagmenü konfigurációja
 
-Állítsa be, hogy mely parancsok jelenjenek meg a szalagmenüben. Válassza a **Kezelés** lehetőséget a testreszabáshoz.
+Állítsa be, hogy mely parancsok jelenjenek meg a szalagmenüben. Asztali verzióban ez a beállítás akkor jelenik meg, ha a **Szalag megjelenítése** be van kapcsolva. Mobilon táblagépeken, valamint azokon a telefonokon jelenik meg, amelyeken a **Natív felület** ki van kapcsolva.
 
 > [!info]+ Mobil szalagkonfiguráció
 > Mobilon a szalag testreszabása másképp működik. A részletekért lásd: [[Szalag#Mobil|Szalag testreszabása mobilon]].
+
+### Mobil
+
+#### Natív felület
+
+Az operációs rendszer saját gombjait, menüit és párbeszédablakait használja. Az iOS 26-os vagy újabb, illetve az Android 12-es vagy újabb verzióját futtató telefonokon alapértelmezés szerint be van kapcsolva. Tudjon meg többet a [[Mobilalkalmazás#Natív felület|natív felületről]].
+
+#### Navigáció
+
+Válassza ki a képernyő alján megjelenő gombokat. A **Natív felület** bekapcsolásakor érhető el telefonokon, az iPhone Duo kivételével. Ismerje meg a [[Navigáció#Navigációs sáv|navigációs sáv testreszabását]].
+
+#### Szerkesztő eszköztára
+
+Válassza ki a billentyűzet fölött megjelenő gombokat. Ismerje meg a [[Billentyűzet#A szerkesztő eszköztárának testreszabása|szerkesztő eszköztárának testreszabását]].
+
+#### Szerkesztőparancsok
+
+Válassza ki, mely parancsok jelenjenek meg elsőként a szerkesztő eszköztárának **Parancsok** menüjében. Ismerje meg a [[Billentyűzet#A parancslista testreszabása|parancslista testreszabását]].
+
+#### Lehúzással indítható parancs
+
+Válassza ki, melyik parancs fusson le, amikor a képernyő tetejéről lefelé húzza az ujját. Tudjon meg többet a [[Mobilalkalmazás#Lehúzásos parancs|lehúzással indítható parancsról]].
 
 ### Haladó
 

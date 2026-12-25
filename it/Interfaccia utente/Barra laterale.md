@@ -18,8 +18,8 @@ Su desktop e tablet più grandi, aprire una barra laterale compressa selezionand
 
 Su mobile e tablet più piccoli, è possibile aprire le barre laterali nascoste nei seguenti modi:
 
-- Scorrere a sinistra o a destra
-- Selezionare l'icona espandi sinistra ![[obsidian-icon-side-bar-left.svg#icon]] (solo barra laterale sinistra)
+- Scorrere verso destra per aprire la barra laterale sinistra o verso sinistra per aprire la barra laterale destra
+- Selezionare l'icona espandi sinistra ![[obsidian-icon-side-bar-left.svg#icon]] o espandi destra ![[obsidian-icon-side-bar-right.svg#icon]] nella parte superiore dello schermo
 - Utilizzare le opzioni *Attiva/disattiva sinistra* o *Attiva/disattiva destra* dalla [[Riquadro comandi]].
 
 ## Schede

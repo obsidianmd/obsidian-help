@@ -9,7 +9,7 @@ Az Obsidian lapjai hasonlóan működnek, mint más alkalmazások, például web
 Az Obsidianban annyi lapot nyithatsz meg, amennyit csak szeretnél. A lapokat úgy is elrendezheted, hogy egyéni elrendezéseket hozz létre, amelyek megmaradnak az alkalmazás következő megnyitásáig.
 
 > [!note] Mobil lapok
-> Mobilon a nyitott lapokat a [[Mobilalkalmazás#Navigációs sáv|Navigációs sávban]] lévő lapszámlálóval kezelheted.
+> Telefonon a [[Navigáció#Navigációs sáv|navigációs sáv]] lapok gombjával nyithatod meg a lapváltót, vagy a váltáshoz [[Navigáció#Lapok váltása|elhúzhatod az ujjad a navigációs sávon]]. Táblagépen a lapok a képernyő tetején jelennek meg, akárcsak asztali gépen.
 
 ## Új lap megnyitása
 

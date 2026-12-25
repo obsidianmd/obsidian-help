@@ -63,4 +63,6 @@ Bir notta geri bağlantıları göstermek için:
 1. [[Komut Paleti]]ni açın.
 2. **Geri Bağlantılar: Belgedeki geri bağlantıları aç/kapat** seçeneğini seçin.
 
-Veya yeni bir not açtığınızda geri bağlantıları otomatik olarak açıp kapatmak için Geri Bağlantılar eklenti seçeneklerinde **Belgede geri bağlantı** seçeneğini etkinleştirin.
+Masaüstünde notun kenar boşluğuna sağ tıklayıp **Geri bağlantılar** seçeneğini de seçebilirsiniz.
+
+Geri bağlantıları her notta göstermek için Geri Bağlantılar eklenti seçeneklerinde **Geri bağlantıları notların alt kısmında göster** seçeneğini etkinleştirin.

@@ -4,7 +4,6 @@ description: Découvrez les barres latérales gauche et droite d'Obsidian et com
 publish: true
 mobile: true
 localized: '2026-03-18'
-
 ---
 Obsidian possède deux barres latérales : une barre latérale gauche et une barre latérale droite. Les barres latérales contiennent des onglets créés par des modules, tels que [[Rétroliens]], [[Liens sortants]] et l'[[Explorateur de fichiers]]. Sur ordinateur, vous pouvez également glisser des notes dans la barre latérale pour les garder visibles à côté de votre éditeur principal.
 
@@ -20,8 +19,8 @@ Sur ordinateur et sur les grandes tablettes, ouvrez une barre latérale réduite
 
 Sur mobile et sur les tablettes plus petites, vous pouvez ouvrir les barres latérales masquées de la manière suivante :
 
-- Balayer vers la gauche ou la droite
-- Sélectionner l'icône d'expansion gauche ![[obsidian-icon-side-bar-left.svg#icon]] (barre latérale gauche uniquement)
+- Balayer vers la droite pour ouvrir la barre latérale gauche, ou vers la gauche pour ouvrir la barre latérale droite
+- Sélectionner l'icône d'expansion gauche ![[obsidian-icon-side-bar-left.svg#icon]] ou d'expansion droite ![[obsidian-icon-side-bar-right.svg#icon]] en haut de l'écran
 - Utiliser les options *Basculer gauche* ou *Basculer droite* de la [[Palette de commandes]].
 
 ## Onglets

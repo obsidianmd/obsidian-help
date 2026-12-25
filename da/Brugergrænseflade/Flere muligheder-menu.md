@@ -19,7 +19,7 @@ På desktop kan du også højreklikke på notens fane. Den menu har de samme ele
 
 ### Visning og layout
 
-- **Læsevisning** og **Kildetilstand** ændrer, hvordan noten ser ud, og hvordan du redigerer den. Se [[Visninger og redigeringstilstand]].
+- **Læsevisning** og **Kilde** ændrer, hvordan noten ser ud, og hvordan du redigerer den. Se [[Visninger og redigeringstilstand]].
 - **Åbn i nyt vindue** åbner noten i sit eget vindue. Se [[Pop ud-vinduer]].
 
 ### Administrer noten
@@ -27,7 +27,7 @@ På desktop kan du også højreklikke på notens fane. Den menu har de samme ele
 - **Omdøb...** ændrer notens navn. Se [[Administrer noter#Omdøb en note|Omdøb en note]].
 - **Flyt fil til...** flytter noten til en anden mappe. Se [[Filstifinder]].
 - **Bogmærk...** tilføjer noten til dine bogmærker. Det kræver Bogmærker-pluginet. Se [[Bogmærker#Tilføj et bogmærke|Tilføj et bogmærke]].
-- **Flet hele filen med...** kombinerer noten med en anden. Det kræver Notekomponist-pluginet. Se [[Notekomponist#Flet noter|Flet noter]].
+- **Flet filen med...** kombinerer noten med en anden. Det kræver Notekomponist-pluginet. Se [[Notekomponist#Flet noter|Flet noter]].
 - **Udgiv nuværende fil** udgiver noten til dit websted. Det kræver Obsidian Publish.
 - **Kopiér Publish-URL** kopierer adressen på den udgivne note. Det kræver Obsidian Publish.
 - **Tilføj filegenskab** tilføjer en egenskab til noten. Se [[Egenskaber]].
@@ -73,10 +73,10 @@ På mobil vælger du **Flere muligheder** i noten. Menuen blander elementer fra 
 
 Disse elementer fungerer som på desktop.
 
-- **Læsevisning** og **Kildetilstand**
+- **Læsevisning** og **Kilde**
 - **Omdøb...**
 - **Flyt fil til...**
-- **Flet hele filen med...**
+- **Flet filen med...**
 - **Tilføj filegenskab**
 - **Find i note**
 - **Kopiér sti**, med valgmulighederne **som Obsidian-URL** og **fra boksmappe**

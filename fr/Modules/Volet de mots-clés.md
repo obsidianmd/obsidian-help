@@ -17,3 +17,17 @@ Le module propose les options suivantes :
 - **Tout déplier** et **Tout plier** déplient et plient la hiérarchie des mots-clés imbriqués.
 
 Vous pouvez choisir de déplier ou plier chaque niveau imbriqué séparément en cliquant sur la flèche à côté de celui-ci.
+
+## Renommer un mot-clé
+
+Lorsque vous renommez un mot-clé, son nom et celui des mots-clés qu'il contient sont mis à jour dans toutes les notes.
+
+1. Faites un clic droit sur le mot-clé ou, sur mobile, appuyez dessus de façon prolongée.
+2. Sélectionnez **Renommer**.
+3. Saisissez le nouveau nom, puis appuyez sur `Entrée`.
+
+Si le nouveau nom existe déjà, Obsidian vous demande de confirmer la fusion des deux mots-clés.
+
+## Imbriquer un mot-clé
+
+Faites glisser un mot-clé sur un autre pour l'y imbriquer. Vous pouvez aussi faire un clic droit sur le mot-clé ou, sur mobile, appuyer dessus de façon prolongée, puis sélectionner **Déplacer vers…**. Choisissez le mot-clé parent ou sélectionnez **Niveau supérieur** pour sortir le mot-clé de la hiérarchie. Pour en savoir plus sur les mots-clés imbriqués, consultez [[Mots-clés#Mots-clés imbriqués]].

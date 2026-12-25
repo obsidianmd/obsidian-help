@@ -8,7 +8,6 @@ description: Templates este un modul integrat care îți permite să inserezi fr
 aliases:
   - Templates
 ---
-
 Templates este un [[Module de bază|modul integrat]] care îți permite să inserezi fragmente de text predefinite în nota activă.
 
 ## Setează directorul de șabloane
@@ -80,7 +79,7 @@ tags:
 
 ## Inserează un șablon în nota activă
 
-> [!todo] [[#Setează directorul de șabloane]] înainte de a insera un șablon.
+> [!todo] [[#Setează directorul de șabloane]] înainte de a insera un șablon. Comanda **Inserează șablon** apare doar dacă ai setat directorul și editezi o notă.
 
 1. În panglică, selectează **Insert template**.
 2. Selectează șablonul de inserat la poziția cursorului în nota activă.
@@ -88,6 +87,8 @@ tags:
 Pentru a insera un șablon folosind [[Paleta de comenzi|Paleta de comenzi]] sau [[Combinații de taste#Set a hotkey|o combinație de taste personalizată]], folosește comanda `Templates: Insert template`.
 
 Conținutul șablonului este inserat la poziția curentă a cursorului tău. Dacă cursorul tău nu este în corpul notei, conținutul este inserat la ultima poziție a cursorului tău.
+
+Pentru a porni de la același șablon de fiecare dată când creezi o notă, configurează un [[Setări#Șablon implicit pentru notele noi|șablon implicit pentru notele noi]].
 
 ### Proprietățile șablonului
 

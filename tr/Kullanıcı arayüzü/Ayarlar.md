@@ -67,6 +67,15 @@ Catalyst lisans durumunuzu görüntüleyin. Etkin bir [[Katalizör lisansı]]nı
 
 [İş için Obsidian](https://obsidian.md/blog/free-for-work/)'ı destekliyorsanız, ticari lisans anahtarı girmek için **Aktive et** seçeneğini seçin veya lisans satın almak için **[Satın Al](https://obsidian.md/account/commercial)** seçeneğini seçin. Ticari lisanslar hakkında bilgi için **[[Ticari lisans|Daha fazlasını öğrenin]]** seçeneğini seçin.
 
+### Biçimler
+
+Tarih [[Özellikler|özellikleri]] dahil, uygulama genelinde tarih ve saatlerin nasıl görüntüleneceğini seçin.
+
+- **Tarih biçimi** — Tarihlerin nasıl görüntüleneceğini belirler. Varsayılan olarak sisteminizin bölge ayarı kullanılır.
+- **Haftanın ilk günü** — Takvimlerde haftanın hangi gün başlayacağını belirler. Mobilde sistemin tarih seçicisi kullanıldığı için bu ayar yalnızca masaüstünde kullanılabilir.
+- **24 saatlik saat biçimi** — Saatleri `2:00 PM` yerine `14:00` biçiminde gösterir.
+- **Rakamlar** — Günlük not adlarında, şablonlarda ve biçimlendirilmiş diğer tarihlerde kullanılan rakamları belirler. Bu ayar, Arapça veya Bengalce gibi kendine özgü rakamları olan bir dil kullanıldığında görünür.
+
 ### Gelişmiş
 
 #### Başlangıç beklenenden uzun sürerse bildir
@@ -83,11 +92,11 @@ Yeni bir sekmede bir bağlantı açtığınızda, hemen ona geçin.
 
 ### Yeni sekmeler için varsayılan görünüm
 
-Yeni bir Markdown dosyası sekmesinin açıldığı varsayılan görünüm. [[Görünümler ve düzenleme modu#Okuma görünümü|Okuma görünümü]] veya [[Görünümler ve düzenleme modu#Düzenleme görünümü|Düzenleme görünümü]] arasından seçim yapın.
+Yeni bir Markdown dosyası sekmesinin açıldığı varsayılan görünüm. Seçenekler:
 
-### Varsayılan düzenleme modu
-
-Yeni pencerenin varsayılan olarak başlayacağı düzenleme modu. [[Görünümler ve düzenleme modu#Canlı Önizleme|Canlı önizleme]] veya [[Görünümler ve düzenleme modu#Kaynak modu|Kaynak modu]] arasından seçim yapın.
+- **Okuma** — Notu Markdown söz dizimi olmadan gösterir. Bkz. [[Görünümler ve düzenleme modu#Okuma görünümü|Okuma görünümü]].
+- **Düzenleme** — Siz yazarken Markdown'ı biçimlendirir. Bkz. [[Görünümler ve düzenleme modu#Canlı Önizleme|Canlı önizleme]].
+- **Kaynak** — Tüm Markdown söz dizimini gösterir. Bkz. [[Görünümler ve düzenleme modu#Kaynak modu|Kaynak modu]].
 
 ### Düzenleyici durumu
 
@@ -188,6 +197,10 @@ Yeni oluşturulan notların yerleştirileceği konum. Seçenekler:
 - **Aşağıda belirtilen klasöre** — Notlar seçtiğiniz belirli bir klasörde oluşturulur.
 
 Bu ayar, bir [[Dahili bağlantılar|dahili bağlantı]] klasör yolu içerdiğinde geçerli değildir. Örneğin, `[[Projeler/Üç hareket yasası]]` oluşturmak, notu kasa köküne göre `Projeler` klasöründe oluşturur.
+
+### Yeni notlar için varsayılan şablon
+
+Oluşturduğunuz her boş nota içeriği eklenecek bir not seçin. Buna **Yeni not** komutuyla, dosya gezgininden, tuvalden veya henüz var olmayan bir nota giden bağlantıdan oluşturulan notlar da dahildir. [[Günlük Notlar]] ve [[Benzersiz not oluşturucu|benzersiz notlar]] kendi şablonlarını kullanır.
 
 ### Yeni eklentiler için varsayılan klasör
 
@@ -292,7 +305,7 @@ Kod blokları ve başlangıç meta verileri gibi yerler için yazı tipini ayarl
 
 #### Yazı tipi boyutu
 
-Düzenleme ve okuma görünümlerini etkileyen piksel cinsinden yazı tipi boyutu. Kaydırıcıyı kullanarak ayarlayın.
+Düzenleme ve okuma görünümlerini etkileyen piksel cinsinden yazı tipi boyutu. Değiştirmek için **−** veya **+** düğmesini seçin.
 
 Yazı tipi boyutu her cihazda ayrı olarak kaydedilir ve [[Obsidian Sync'e Giriş|Obsidian Sync]] aracılığıyla senkronize edilmez. Mobil cihazlarda metin ve arayüz öğeleri, erişilebilirlik boyutları dahil olmak üzere sisteminizin tercih ettiği metin boyutuna göre de ölçeklenir.
 
@@ -316,10 +329,36 @@ Dikey araç çubuğunu pencerenin yan tarafında gösterin. [[Araç çubuğu|Ara
 
 #### Şerit menüsü
 
-Şerit menüsünde hangi komutların görüneceğini yapılandırın. Özelleştirmek için **Yönet** seçeneğini seçin.
+Şerit menüsünde hangi komutların görüneceğini yapılandırın. Masaüstünde bu ayar **Şeridi göster** açıkken görünür. Mobilde tabletlerde ve **Yerel arayüz** kapalı olan telefonlarda görünür. Özelleştirmek için **Yönet** seçeneğini seçin.
 
 > [!info]+ Mobil şerit yapılandırması
 > Mobil cihazlarda şerit özelleştirmesi farklı çalışır. Ayrıntılar için [[Araç çubuğu#Mobil|Mobil cihazlarda şerit özelleştirmesi]] bölümüne bakın.
+
+#### Mobil
+
+##### Yerel arayüz
+
+Sisteminizin kendi düğmelerini, menülerini ve iletişim kutularını kullanın. iOS 26 ve üzeri ya da Android 12 ve üzeri sürümleri kullanan telefonlarda varsayılan olarak etkindir. [[Mobil uygulama#Yerel arayüz|Yerel arayüz]] hakkında daha fazla bilgi edinin.
+
+##### Yüzen navigasyon
+
+Navigasyon düğmeleri sabitlenmek yerine içeriğin üzerinde yüzer. Yerel arayüzde düğmeler her zaman yüzer, bu nedenle ayar gizlenir.
+
+##### Navigasyon
+
+Ekranın alt kısmında yer alacak düğmeleri seçin. iPhone Duo hariç, **Yerel arayüz** açık olan telefonlarda kullanılabilir. [[Navigasyon#Navigasyon çubuğu|Navigasyon çubuğunu nasıl özelleştireceğinizi]] öğrenin.
+
+##### Düzenleyici araç çubuğu
+
+Klavyenin üstünde yer alacak düğmeleri seçin. [[Klavye#Düzenleyici araç çubuğunu özelleştirme|Düzenleyici araç çubuğunu nasıl özelleştireceğinizi]] öğrenin.
+
+##### Düzenleyici komutları
+
+Düzenleyici araç çubuğunda **Komutlar** altında ilk sırada listelenecek komutları seçin. [[Klavye#Komut listesini özelleştirme|Komut listesini nasıl özelleştireceğinizi]] öğrenin.
+
+##### Aşağı çekme komutu
+
+Ekranın üst kısmından aşağı doğru çektiğinizde çalışacak komutu seçin. [[Mobil uygulama#Aşağı çekme komutu|Aşağı çekme komutu]] hakkında daha fazla bilgi edinin.
 
 ### Gelişmiş
 

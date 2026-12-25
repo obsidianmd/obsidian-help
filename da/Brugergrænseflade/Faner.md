@@ -6,10 +6,12 @@ aliases:
 publish: true
 mobile: true
 ---
-
 I Obsidian fungerer faner på samme måde, som i andre applikationer fx. internet browsere.
 
 Du kan åbne lige så mange faner, som du har brug for i Obsidian. Du kan også lave dine egne layouts ved at arrangere fanerne, og dine layouts vil blive husket næste gang du åbner Obsidian.
+
+> [!note] Faner på mobil
+> På telefoner kan du åbne faneskifteren med faneknappen i [[Navigation#Navigationslinje|navigationslinjen]] eller [[Navigation#Skift faner|stryge hen over navigationslinjen]] for at skifte fane. På tablets vises fanerne øverst på skærmen, ligesom på computeren.
 
 ## Åben en ny fane
 

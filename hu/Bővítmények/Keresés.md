@@ -53,8 +53,8 @@ A találatok szűréséhez a kisebb mint (`<`) és nagyobb mint (`>`) operátoro
 - `meeting [duration:<5]` olyan fájlokat ad vissza, ahol a meeting jelen van, és a duration kisebb mint 5.
 - `meeting [duration:>5]` olyan fájlokat ad vissza, ahol a meeting jelen van, és a duration nagyobb mint 5.
 
-> [!tip]- Keresőkifejezés magyarázata
-> Ha egy összetett keresőkifejezés hibakeresésére van szüksége, kattintson a **Keresőkifejezés magyarázata** gombra a Keresésben a keresőkifejezés magyarázatáért.
+> [!tip]- Keresési kifejezés magyarázata
+> Ha egy összetett keresés hibáját szeretné feltárni, válassza a keresőmező melletti **További lehetőségek** ![[lucide-more-horizontal.svg#icon]] menüt, majd a **Keresési kifejezés magyarázata** lehetőséget. Mobilon a menü az oldalsáv nézetváltója mellett található.
 
 ## Keresési operátorok
 
@@ -102,7 +102,7 @@ Mind a tulajdonság, mind az érték támogatja az al-lekérdezéseket, mint pé
 
 ## Kis- és nagybetű érzékenység módosítása
 
-Alapértelmezés szerint a keresőkifejezések nem érzékenyek a kis- és nagybetűkre. Ha a keresőkifejezés pontos betűméretére szeretne keresni, válassza a **Kis- és nagybetű megkülönböztetése** ![[obsidian-icon-upper-lowercase.svg#icon]] lehetőséget a keresősávon belül.
+Alapértelmezés szerint a keresőkifejezések nem érzékenyek a kis- és nagybetűkre. Ha pontosan úgy szeretne keresni, ahogyan a kis- és nagybetűk a keresőkifejezésben szerepelnek, válassza a **Kis- és nagybetű megkülönböztetése** ![[obsidian-icon-upper-lowercase.svg#icon]] lehetőséget a keresőmezőben. Ezt a **További lehetőségek** ![[lucide-more-horizontal.svg#icon]] menüben is megtalálja.
 
 Ez a beállítás átkapcsolható. Ha a **Kis- és nagybetű megkülönböztetése** ikon ki van emelve, az azt jelenti, hogy jelenleg kis- és nagybetűre érzékeny keresést végez.
 
@@ -110,10 +110,11 @@ Ez a beállítás átkapcsolható. Ha a **Kis- és nagybetű megkülönbözteté
 
 1. Írjon be egy [[#Keresőkifejezések|keresőkifejezést]].
 2. A keresőmező alatt válassza ki a jobb oldali legördülő menüt.
-3. Válassza ki a kívánt rendezési sorrendet. Az alapértelmezett a „Fájlnév szerint (A-tól Z-ig)".
+3. Válassza ki a kívánt rendezési sorrendet. Az alapértelmezett a „Relevancia”.
 
 A következő lehetőségek állnak rendelkezésre:
 
+- Relevancia
 - Fájlnév szerint (A-tól Z-ig)
 - Fájlnév szerint (Z-től A-ig)
 - Módosítás ideje szerint (új -> régi)
@@ -144,13 +145,15 @@ A reguláris kifejezések írásáról további információért tekintse meg a 
 
 ## Keresési beállítások konfigurálása
 
-A Keresés konfigurálásához válassza a **Keresési beállítások** ![[lucide-sliders-horizontal.svg#icon]] ikont a keresősáv jobb oldalán a kapcsolók megtekintéséhez.
+A Keresés konfigurálásához válassza a keresőmező melletti **További lehetőségek** ![[lucide-more-horizontal.svg#icon]] menüt. Mobilon a menü az oldalsáv nézetváltója mellett található.
 
-| Beállítás                           | Leírás                                                                      |
-|-------------------------------------|-----------------------------------------------------------------------------|
-| **Keresőkifejezés magyarázata**     | Lebontja a keresőkifejezéseket és egyszerű szöveggel elmagyarázza azokat.   |
-| **Eredmények összecsukása**         | Be- és kikapcsolja a keresési kontextus megjelenítését.                     |
-| **Több kontextus mutatása**         | Kibontja a keresési találatot, hogy több szöveget mutasson az egyezés körül.|
+| Beállítás                              | Leírás |
+|----------------------------------------|--------|
+| **Kis- és nagybetű megkülönböztetése** | Csak azokat a szövegeket találja meg, amelyekben a kis- és nagybetűk megegyeznek a keresőkifejezésben szereplőkkel. |
+| **Eredmények összecsukása**             | Elrejti az egyező szöveget az egyes fájlnevek alatt. |
+| **Több kontextus mutatása**             | Több szöveget jelenít meg az egyes egyezések körül. |
+| **Keresési kifejezés magyarázata**       | Egyszerű szöveggel elmagyarázza a keresőkifejezést. |
+| **Rendezés**                          | Módosítja a [[#Találatok rendezési sorrendjének módosítása\|találatok sorrendjét]]. |
 
 ## Keresési találatok beágyazása egy jegyzetbe
 

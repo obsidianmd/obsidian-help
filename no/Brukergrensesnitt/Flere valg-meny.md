@@ -19,7 +19,7 @@ På skrivebord kan du også høyreklikke på notatets fane. Den menyen har de sa
 
 ### Visning og oppsett
 
-- **Lesevisning** og **Kildemodus** endrer hvordan notatet ser ut og hvordan du redigerer det. Se [[Visninger og redigeringsmodus]].
+- **Lesevisning** og **Kilde** endrer hvordan notatet ser ut og hvordan du redigerer det. Se [[Visninger og redigeringsmodus]].
 - **Åpne i nytt vindu** åpner notatet i sitt eget vindu. Se [[Løsrevne vinduer]].
 
 ### Administrer notatet
@@ -27,7 +27,7 @@ På skrivebord kan du også høyreklikke på notatets fane. Den menyen har de sa
 - **Endre navn** endrer notatnavnet. Se [[Administrer notater#Gi nytt navn til et notat|Gi nytt navn til et notat]].
 - **Flytt fil til...** flytter notatet til en annen mappe. Se [[Filutforsker]].
 - **Bokmerke...** legger notatet til i bokmerkene dine. Det krever Bokmerker-utvidelsen. Se [[Bokmerker#Legg til et bokmerke|Legg til et bokmerke]].
-- **Slå sammen hele filen med...** kombinerer notatet med et annet. Det krever Notatkomponist-utvidelsen. Se [[Notatkomponist#Slå sammen notater|Slå sammen notater]].
+- **Slå sammen filen med...** kombinerer notatet med et annet. Det krever Notatkomponist-utvidelsen. Se [[Notatkomponist#Slå sammen notater|Slå sammen notater]].
 - **Publiser gjeldende fil** publiserer notatet til nettstedet ditt. Det krever Obsidian Publish.
 - **Kopier Publish-URL** kopierer adressen til det publiserte notatet. Det krever Obsidian Publish.
 - **Legg til filegenskap** legger til en egenskap i notatet. Se [[Egenskaper]].
@@ -73,10 +73,10 @@ På mobil velger du **Flere valg** i notatet. Menyen blander elementer fra skriv
 
 Disse elementene fungerer som på skrivebordet.
 
-- **Lesevisning** og **Kildemodus**
+- **Lesevisning** og **Kilde**
 - **Endre navn**
 - **Flytt fil til...**
-- **Slå sammen hele filen med...**
+- **Slå sammen filen med...**
 - **Legg til filegenskap**
 - **Finn i notatet**
 - **Kopier sti**, med valgene **som Obsidian-URL** og **fra hvelvmappen**

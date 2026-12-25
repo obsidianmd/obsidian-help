@@ -19,7 +19,7 @@ A l'escriptori, també pots fer clic dret a la pestanya de la nota. Aquest menú
 
 ### Vista i disposició
 
-- **Vista de lectura** i **Mode de codi font** canvien com es veu la nota i com l'edites. Consulta [[Vistes i mode d'edició]].
+- **Lectura** i **Font** canvien com es veu la nota i com l'edites. Consulta [[Vistes i mode d'edició]].
 - **Obre en una finestra nova** obre la nota en la seva pròpia finestra. Consulta [[Finestres emergents]].
 
 ### Gestionar la nota
@@ -27,7 +27,7 @@ A l'escriptori, també pots fer clic dret a la pestanya de la nota. Aquest menú
 - **Reanomena** canvia el nom de la nota. Consulta [[Gestionar notes#Canviar el nom d'una nota|Canviar el nom d'una nota]].
 - **Mou el fitxer a...** mou la nota a una altra carpeta. Consulta [[Explorador de fitxers]].
 - **Marca...** afegeix la nota als teus marcadors. Necessita el connector Marcadors. Consulta [[Marcadors#Afegir un marcador|Afegir un marcador]].
-- **Fusiona tot el fitxer amb...** combina la nota amb una altra. Necessita el connector Compositor de notes. Consulta [[Compositor de notes#Fusionar notes|Fusionar notes]].
+- **Fusiona el fitxer amb...** combina la nota amb una altra. Necessita el connector Compositor de notes. Consulta [[Compositor de notes#Fusionar notes|Fusionar notes]].
 - **Publica el fitxer actual** publica la nota al teu lloc. Necessita Obsidian Publish.
 - **Copia la URL de Publish** copia l'adreça de la nota publicada. Necessita Obsidian Publish.
 - **Afegeix propietat a l'arxiu** afegeix una propietat a la nota. Consulta [[Propietats]].
@@ -73,10 +73,10 @@ Al mòbil, selecciona **Més opcions** a la nota. El menú combina elements del 
 
 Aquests elements funcionen igual que a l'escriptori.
 
-- **Vista de lectura** i **Mode de codi font**
+- **Lectura** i **Font**
 - **Reanomena**
 - **Mou el fitxer a...**
-- **Fusiona tot el fitxer amb...**
+- **Fusiona el fitxer amb...**
 - **Afegeix propietat a l'arxiu**
 - **Cerca a la nota**
 - **Copia el camí**, amb les opcions **com a URL d'Obsidian** i **des de la carpeta de l'Arca**

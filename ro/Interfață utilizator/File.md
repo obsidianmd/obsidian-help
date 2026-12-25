@@ -6,13 +6,12 @@ description: 'Aflați cum să deschideți, organizați și gestionați filele î
 aliases:
   - Tabs
 ---
-
 Filele din Obsidian funcționează la fel ca filele din alte aplicații, precum browserele web.
 
 Puteți deschide oricâte file doriți în Obsidian. Puteți, de asemenea, să rearanjați filele pentru a crea aranjamente personalizate care persistă până data viitoare când deschideți aplicația.
 
 > [!note] File pe mobil
-> Pe mobil, puteți gestiona filele deschise din contorul de file aflat în [[Aplicația mobilă#Navigation bar|Bara de navigare]].
+> Pe telefoane, deschideți comutatorul de file folosind butonul pentru file din [[Navigare#Bara de navigare|bara de navigare]] sau [[Navigare#Comutarea filelor|glisați pe bara de navigare]] pentru a comuta între file. Pe tablete, filele se află în partea de sus a ecranului, la fel ca pe desktop.
 
 ## Deschiderea unei file noi
 

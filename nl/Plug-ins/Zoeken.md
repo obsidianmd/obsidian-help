@@ -53,8 +53,8 @@ Om resultaten te filteren met de kleiner-dan (`<`) en groter-dan (`>`) operatore
 - `meeting [duration:<5]` retourneert bestanden waar meeting aanwezig is en duration kleiner is dan 5.
 - `meeting [duration:>5]` retourneert bestanden waar meeting aanwezig is en duration groter is dan 5.
 
-> [!tip]- Zoekterm uitleggen
-> Als je een complexe zoekterm moet debuggen, kun je op **Zoekterm uitleggen** klikken in Zoeken voor een uitleg van je zoekterm.
+> [!tip]- Leg zoektermen uit
+> Als je wilt nagaan hoe een complexe zoekopdracht werkt, selecteer je **Meer opties** ![[lucide-more-horizontal.svg#icon]] naast het zoekveld en vervolgens **Leg zoektermen uit**. Op mobiel staat het menu naast de knop waarmee je van weergave wisselt in de zijbalk.
 
 ## Zoekoperatoren
 
@@ -102,7 +102,7 @@ Zowel eigenschap als waarde ondersteunen sub-query's, zoals haakjes voor groeper
 
 ## Hoofdlettergevoeligheid wijzigen
 
-Standaard zijn zoektermen niet hoofdlettergevoelig. Als je wilt zoeken op de exacte hoofdletters van je zoekterm, selecteer je **Hoofdletters moeten overeenkomen** ![[obsidian-icon-upper-lowercase.svg#icon]] in de zoekbalk.
+Standaard zijn zoektermen niet hoofdlettergevoelig. Als je wilt zoeken op de exacte hoofdletters van je zoekterm, selecteer je **Hoofdletters moeten overeenkomen** ![[obsidian-icon-upper-lowercase.svg#icon]] in het zoekveld. Je vindt deze instelling ook onder **Meer opties** ![[lucide-more-horizontal.svg#icon]].
 
 Deze instelling kan worden omgeschakeld. Als het pictogram **Hoofdletters moeten overeenkomen** gemarkeerd is, betekent dit dat je momenteel een hoofdlettergevoelige zoekopdracht uitvoert.
 
@@ -110,10 +110,11 @@ Deze instelling kan worden omgeschakeld. Als het pictogram **Hoofdletters moeten
 
 1. Voer een [[#Zoektermen|zoekterm]] in.
 2. Selecteer onder het zoekveld de dropdown aan de rechterkant.
-3. Selecteer de gewenste sorteervolgorde. Standaard is "Sorteer op bestandsnaam (A tot Z)".
+3. Selecteer de gewenste sorteervolgorde. Standaard is "Relevantie".
 
 De volgende opties zijn beschikbaar:
 
+- Relevantie
 - Sorteer op bestandsnaam (A tot Z)
 - Sorteer op bestandsnaam (Z tot A)
 - Sorteer op recente wijziging (nieuw naar oud)
@@ -144,13 +145,15 @@ Voor meer informatie over het schrijven van reguliere expressies, raadpleeg Free
 
 ## Zoekinstellingen configureren
 
-Om Zoeken te configureren, selecteer je **Zoekinstellingen** ![[lucide-sliders-horizontal.svg#icon]] aan de rechterkant van de zoekbalk om de schakelaars te zien.
+Om Zoeken te configureren, selecteer je **Meer opties** ![[lucide-more-horizontal.svg#icon]] naast het zoekveld. Op mobiel staat het menu naast de knop waarmee je van weergave wisselt in de zijbalk.
 
-| Instelling                   | Beschrijving                                                                |
-|------------------------------|-----------------------------------------------------------------------------|
-| **Zoekterm uitleggen**       | Splitst de zoektermen op en legt ze uit in platte tekst.                    |
-| **Resultaten samenvouwen**   | Schakelt in of de zoekcontext wordt weergegeven.                            |
-| **Toon meer context**        | Breidt het zoekresultaat uit om meer tekst rond de overeenkomst te tonen.   |
+| Instelling | Beschrijving |
+| --- | --- |
+| **Hoofdletters moeten overeenkomen** | Vindt alleen tekst met hetzelfde gebruik van hoofdletters en kleine letters. |
+| **Resultaten samenvouwen** | Verbergt de overeenkomende tekst onder elke bestandsnaam. |
+| **Toon meer context** | Toont meer tekst rond elke overeenkomst. |
+| **Leg zoektermen uit** | Legt je zoekterm uit in platte tekst. |
+| **Sorteren** | Wijzigt de [[#Sorteervolgorde van resultaten wijzigen\|volgorde van de resultaten]]. |
 
 ## Zoekresultaten insluiten in een notitie
 

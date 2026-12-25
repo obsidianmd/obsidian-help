@@ -19,7 +19,7 @@ Su desktop, è anche possibile fare clic con il tasto destro sulla scheda della 
 
 ### Vista e layout
 
-- **Vista lettura** e **Modalità sorgente** cambiano l'aspetto della nota e il modo in cui la si modifica. Vedi [[Viste e modalità di modifica]].
+- **Lettura** e **Sorgente** cambiano l'aspetto della nota e il modo in cui la si modifica. Vedi [[Viste e modalità di modifica]].
 - **Apri in nuova finestra** apre la nota in una finestra propria. Vedi [[Finestre pop-out]].
 
 ### Gestire la nota
@@ -27,7 +27,7 @@ Su desktop, è anche possibile fare clic con il tasto destro sulla scheda della 
 - **Rinomina** cambia il nome della nota. Vedi [[Gestisci le note#Rinominare una nota|Rinominare una nota]].
 - **Sposta file in...** sposta la nota in un'altra cartella. Vedi [[Esplora file]].
 - **Segnalibro...** aggiunge la nota ai segnalibri. Richiede il plugin Segnalibri. Vedi [[Segnalibri#Aggiungere un segnalibro|Aggiungere un segnalibro]].
-- **Unisci intero file con...** combina la nota con un'altra. Richiede il plugin Gestione note. Vedi [[Gestione note#Unire le note|Unire le note]].
+- **Unisci file con...** combina la nota con un'altra. Richiede il plugin Gestione note. Vedi [[Gestione note#Unire le note|Unire le note]].
 - **Pubblica file attuale** pubblica la nota sul proprio sito. Richiede Obsidian Publish.
 - **Copia URL Publish** copia l'indirizzo della nota pubblicata. Richiede Obsidian Publish.
 - **Aggiungi proprietà al file** aggiunge una proprietà alla nota. Vedi [[Proprietà]].
@@ -73,10 +73,10 @@ Su mobile, selezionare **Altre opzioni** nella nota. Il menu combina elementi de
 
 Questi elementi funzionano come su desktop.
 
-- **Vista lettura** e **Modalità sorgente**
+- **Lettura** e **Sorgente**
 - **Rinomina**
 - **Sposta file in...**
-- **Unisci intero file con...**
+- **Unisci file con...**
 - **Aggiungi proprietà al file**
 - **Trova nella nota**
 - **Copia percorso**, con le opzioni **come URL Obsidian** e **dalla cartella del vault**

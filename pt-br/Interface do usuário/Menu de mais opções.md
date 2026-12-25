@@ -19,7 +19,7 @@ No desktop, você também pode clicar com o botão direito na aba da nota. Esse 
 
 ### Visualização e layout
 
-- **Modo de leitura** e **Modo de código-fonte** alteram a aparência da nota e como você a edita. Veja [[Visualizações e modo de edição]].
+- **Leitura** e **Código-fonte** alteram a aparência da nota e como você a edita. Veja [[Visualizações e modo de edição]].
 - **Abrir em nova janela** abre a nota em sua própria janela. Veja [[Janelas destacáveis]].
 
 ### Gerenciar a nota
@@ -27,7 +27,7 @@ No desktop, você também pode clicar com o botão direito na aba da nota. Esse 
 - **Renomear...** altera o nome da nota. Veja [[Gerenciar notas#Renomear uma nota|Renomear uma nota]].
 - **Mover arquivo para...** move a nota para outra pasta. Veja [[Explorador de arquivos]].
 - **Favoritar...** adiciona a nota aos seus favoritos. Requer o plugin Favoritos. Veja [[Favoritos#Adicionar um favorito|Adicionar um favorito]].
-- **Mesclar arquivo inteiro com...** combina a nota com outra. Requer o plugin Compositor de notas. Veja [[Compositor de notas#Mesclar notas|Mesclar notas]].
+- **Mesclar o arquivo com...** combina a nota com outra. Requer o plugin Compositor de notas. Veja [[Compositor de notas#Mesclar notas|Mesclar notas]].
 - **Publicar arquivo atual** publica a nota no seu site. Requer o Obsidian Publish.
 - **Copiar URL de publicação** copia o endereço da nota publicada. Requer o Obsidian Publish.
 - **Adicionar propriedade ao arquivo** adiciona uma propriedade à nota. Veja [[Propriedades]].
@@ -36,7 +36,7 @@ No desktop, você também pode clicar com o botão direito na aba da nota. Esse 
 
 ### Buscar
 
-- **Buscar na nota** pesquisa texto na nota e pode substituí-lo. Veja [[Pesquisar e Substituir]].
+- **Localizar na nota** pesquisa texto na nota e pode substituí-lo. Veja [[Pesquisar e Substituir]].
 
 ### Caminhos, histórico e visualizações vinculadas
 
@@ -55,7 +55,7 @@ No desktop, você também pode clicar com o botão direito na aba da nota. Esse 
 Clique com o botão direito em uma aba para ver tudo acima, além destes itens.
 
 - **Fechar** fecha a aba.
-- **Dividir à direita** e **Dividir abaixo** abrem a nota em um novo painel. Veja [[Abas#Dividir um grupo de abas|Dividir um grupo de abas]].
+- **Dividir para a direita** e **Dividir para baixo** abrem a nota em um novo painel. Veja [[Abas#Dividir um grupo de abas|Dividir um grupo de abas]].
 - **Fixar** fixa a aba. Veja [[Abas#Fixar uma aba|Fixar uma aba]].
 - **Vincular com aba...** vincula a aba com uma visualização como o grafo local ou sumário, para que essa visualização acompanhe esta aba.
 - **Mover para nova janela** move a aba para sua própria janela.
@@ -64,8 +64,8 @@ Clique com o botão direito em uma aba para ver tudo acima, além destes itens.
 
 Clique com o botão direito na margem vazia ao lado de uma nota para alterar como a nota é exibida.
 
-- **Largura de linha legível** e **Números de linha** alteram a configuração para todas as notas. **Números de linha** só aparece durante a edição.
-- **Título inline**, **Propriedades** e **Links inversos** mostram ou ocultam essa parte da nota na aba atual, sem alterar suas configurações. **Propriedades** não aparece no modo de código-fonte, e **Links inversos** requer o plugin Links inversos. Veja [[Links inversos#Mostrar links inversos em uma nota|Mostrar links inversos em uma nota]].
+- **Comprimento de linha legível** e **Número das linhas** alteram a configuração para todas as notas. **Número das linhas** só aparece durante a edição.
+- **Título embutido**, **Propriedades** e **Links inversos** mostram ou ocultam essa parte da nota na aba atual, sem alterar suas configurações. **Propriedades** não aparece no modo de código-fonte, e **Links inversos** requer o plugin Links inversos. Veja [[Links inversos#Mostrar links inversos em uma nota|Mostrar links inversos em uma nota]].
 
 ## Dispositivo móvel
 
@@ -73,12 +73,12 @@ No dispositivo móvel, selecione **Mais opções** na nota. O menu combina itens
 
 Estes itens funcionam como no desktop.
 
-- **Modo de leitura** e **Modo de código-fonte**
+- **Leitura** e **Código-fonte**
 - **Renomear...**
 - **Mover arquivo para...**
-- **Mesclar arquivo inteiro com...**
+- **Mesclar o arquivo com...**
 - **Adicionar propriedade ao arquivo**
-- **Buscar na nota**
+- **Localizar na nota**
 - **Copiar caminho**, com as opções **como URL do Obsidian** e **a partir da pasta do cofre**
 - **Abrir histórico de versões**
 - **Abrir visualização vinculada**

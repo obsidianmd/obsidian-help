@@ -115,7 +115,7 @@ Højreklik på en fil eller mappe i stifinderen.
 - **Dupliker** opretter en kopi af filen.
 - **Flyt fil til...** flytter filen til en anden mappe. Se [[#Flyt en fil eller en mappe]].
 - **Bogmærk...** tilføjer filen til dine bogmærker. Kræver Bogmærker-pluginet. Se [[Bogmærker#Add a bookmark|Bogmærker]].
-- **Flet hele filen med...** kombinerer noten med en anden. Kræver Notekomponist-pluginet. Se [[Notekomponist#Merge notes|Notekomponist]].
+- **Flet filen med...** kombinerer noten med en anden. Kræver Notekomponist-pluginet. Se [[Notekomponist#Merge notes|Notekomponist]].
 - **Udgiv nuværende fil** udgiver noten til din side. Kræver Obsidian Publish. Se [[Introduktion til Obsidian Publish|Publish]].
 - **Kopiér sti** kopierer filens placering som en Obsidian-URL, fra boksmappen eller fra systemets rodmappe.
 - **Åbn versionshistorik** viser tidligere versioner af filen. Kræver et aktivt Obsidian Sync-abonnement. Se [[Versionshistorik|Versionshistorik]].

@@ -18,8 +18,8 @@ Na desktope a väčších tabletoch otvorte zbalený bočný panel výberom ikon
 
 Na mobiloch a menších tabletoch môžete otvoriť skryté bočné panely nasledujúcimi spôsobmi:
 
-- Potiahnite prstom doľava alebo doprava
-- Vyberte ikonu rozbalenia ľavého panelu ![[obsidian-icon-side-bar-left.svg#icon]] (len ľavý bočný panel)
+- Potiahnutím prstom doprava otvoríte ľavý bočný panel a potiahnutím doľava pravý bočný panel
+- V hornej časti obrazovky vyberte ikonu rozbalenia ľavého ![[obsidian-icon-side-bar-left.svg#icon]] alebo pravého ![[obsidian-icon-side-bar-right.svg#icon]] bočného panelu
 - Použite možnosti *Prepnúť ľavý* alebo *Prepnúť pravý* v [[Paleta príkazov|Palete príkazov]].
 
 ## Karty

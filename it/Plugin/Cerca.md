@@ -55,8 +55,8 @@ Per filtrare i risultati usando gli operatori minore di (`<`) e maggiore di (`>`
 - `meeting [duration:<5]` restituisce file dove è presente meeting e la durata è inferiore a 5.
 - `meeting [duration:>5]` restituisce file dove è presente meeting e la durata è superiore a 5.
 
-> [!tip]- Spiegazione del termine di ricerca
-> Se hai bisogno di risolvere problemi con un termine di ricerca complesso, puoi fare clic su **Spiegazione del termine di ricerca** nella Ricerca per ottenere una spiegazione del tuo termine di ricerca.
+> [!tip]- Descrizione ricerca
+> Per risolvere problemi con una ricerca complessa, seleziona **Altre opzioni** ![[lucide-more-horizontal.svg#icon]] accanto al campo di ricerca, quindi seleziona **Descrizione ricerca**. Su mobile, il menu si trova accanto al selettore della vista nella barra laterale.
 
 ## Operatori di ricerca
 
@@ -104,7 +104,7 @@ Sia la proprietà che il valore consentono sotto-query, come le parentesi per il
 
 ## Cambiare la distinzione maiuscole/minuscole
 
-Per impostazione predefinita, i termini di ricerca non distinguono tra maiuscole e minuscole. Se vuoi cercare con la distinzione esatta delle maiuscole/minuscole del tuo termine di ricerca, seleziona **Maiuscole/minuscole** ![[obsidian-icon-upper-lowercase.svg#icon]] all'interno della barra di ricerca.
+Per impostazione predefinita, i termini di ricerca non distinguono tra maiuscole e minuscole. Se vuoi cercare con la distinzione esatta delle maiuscole/minuscole del tuo termine di ricerca, seleziona **Maiuscole/minuscole** ![[obsidian-icon-upper-lowercase.svg#icon]] all'interno del campo di ricerca. Puoi trovare questa impostazione anche in **Altre opzioni** ![[lucide-more-horizontal.svg#icon]].
 
 Questa impostazione può essere attivata e disattivata. Se l'icona **Maiuscole/minuscole** è evidenziata, significa che stai effettuando una ricerca con distinzione maiuscole/minuscole.
 
@@ -112,10 +112,11 @@ Questa impostazione può essere attivata e disattivata. Se l'icona **Maiuscole/m
 
 1. Inserisci un [[#Termini di ricerca|termine di ricerca]].
 2. Sotto il campo di ricerca, seleziona il menu a tendina sulla destra.
-3. Seleziona l'ordine desiderato. L'impostazione predefinita è "Nome file (dalla A alla Z)".
+3. Seleziona l'ordine desiderato. L'impostazione predefinita è "Rilevanza".
 
 Le seguenti opzioni sono disponibili:
 
+- Rilevanza
 - Nome file (dalla A alla Z)
 - Nome file (dalla Z alla A)
 - Data di modifica (più recente)
@@ -146,13 +147,15 @@ Per maggiori informazioni su come scrivere espressioni regolari, consulta la [gu
 
 ## Configurare le impostazioni di ricerca
 
-Per configurare la Ricerca, seleziona **Impostazioni ricerca** ![[lucide-sliders-horizontal.svg#icon]] sul lato destro della barra di ricerca per vedere le opzioni.
+Per configurare la Ricerca, seleziona **Altre opzioni** ![[lucide-more-horizontal.svg#icon]] accanto al campo di ricerca. Su mobile, il menu si trova accanto al selettore della vista nella barra laterale.
 
-| Impostazione                     | Descrizione                                                                   |
-|----------------------------------|-------------------------------------------------------------------------------|
-| **Spiegazione del termine di ricerca** | Scompone i termini di ricerca e li spiega in testo normale.            |
-| **Comprimi risultati**           | Attiva o disattiva la visualizzazione del contesto di ricerca.                |
-| **Mostra più contesto**          | Espande il risultato di ricerca per mostrare più testo attorno alla corrispondenza. |
+| Impostazione             | Descrizione                                                          |
+|--------------------------|----------------------------------------------------------------------|
+| **Maiuscole/minuscole**  | Trova solo il testo che usa le stesse maiuscole e minuscole.          |
+| **Comprimi risultati**   | Nasconde il testo corrispondente sotto il nome di ogni file.          |
+| **Mostra più contesto**   | Mostra più testo attorno a ogni corrispondenza.                       |
+| **Descrizione ricerca**  | Spiega il termine di ricerca in testo normale.                         |
+| **Ordina**               | Cambia l'[[#Cambiare l'ordine dei risultati\|ordine dei risultati]].   |
 
 ## Incorporare i risultati di ricerca in una nota
 

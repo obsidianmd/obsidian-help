@@ -14,3 +14,17 @@ Lisäosa tarjoaa seuraavat asetukset:
 - **Laajenna kaikki** ja **Kutista kaikki** laajentavat ja kutistavat sisäkkäisten tunnisteiden hierarkian.
 
 Voit laajentaa tai kutistaa kunkin sisäkkäisen tason erikseen napsauttamalla sen vieressä olevaa nuolta.
+
+## Muuta tunnisteen nimeä
+
+Tunnisteen nimen muuttaminen päivittää tunnisteen ja sen alla olevat sisäkkäiset tunnisteet kaikissa muistiinpanoissa.
+
+1. Napsauta tunnistetta hiiren kakkospainikkeella tai paina sitä pitkään mobiililaitteella.
+2. Valitse **Muuta nimeä**.
+3. Syötä uusi nimi ja paina `Enter`-näppäintä.
+
+Jos uusi nimi on jo käytössä, Obsidian pyytää vahvistusta ennen tunnisteiden yhdistämistä.
+
+## Siirrä tunniste toisen tunnisteen alle
+
+Raahaa tunniste toisen tunnisteen päälle, niin se siirtyy tämän alle. Voit myös napsauttaa tunnistetta hiiren kakkospainikkeella tai painaa sitä pitkään mobiililaitteella ja valita sitten **Siirrä kohteeseen…**. Valitse tunniste, jonka alle haluat siirtää sen, tai valitse **Ylin taso**, jos haluat poistaa sisäkkäisyyden. Lisätietoja on kohdassa [[Tunnisteet#Sisäkkäiset tunnisteet]].

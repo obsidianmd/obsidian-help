@@ -77,7 +77,7 @@ tags:
 
 ## Lisää malline aktiiviseen muistiinpanoon
 
-> [!todo] [[#Aseta mallinekansio]] ennen mallineen lisäämistä.
+> [!todo] [[#Aseta mallinekansio]] ennen mallineen lisäämistä. **Lisää malline** -komento näkyy vain, kun mallinekansio on asetettu ja muokkaat muistiinpanoa.
 
 1. Valitse nauhavalikossa **Lisää malline**.
 2. Valitse malline, joka lisätään kohdistimen kohtaan aktiivisessa muistiinpanossa.
@@ -85,6 +85,8 @@ tags:
 Voit lisätä mallineen [[Komentovalikko|komentovalikon]] tai [[Pikanäppäimet#Aseta pikanäppäin|mukautetun pikanäppäimen]] avulla käyttämällä komentoa `Mallineet: Lisää malline`.
 
 Mallineen sisältö lisätään kohdistimen nykyiseen sijaintiin. Jos kohdistin ei ole muistiinpanon tekstiosassa, sisältö lisätään viimeisimpään kohdistimen sijaintiin.
+
+Jos haluat aloittaa jokaisen uuden muistiinpanon samasta mallineesta, määritä [[Asetukset#Uusien muistiinpanojen oletusmalline|uusien muistiinpanojen oletusmalline]].
 
 ### Mallineen määreet
 

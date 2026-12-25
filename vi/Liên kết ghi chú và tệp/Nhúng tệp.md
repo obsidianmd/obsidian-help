@@ -56,6 +56,16 @@ Bạn cũng có thể nhúng hình ảnh được lưu trữ bên ngoài bằng 
 
 ![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
 
+### Đảo màu hình ảnh ở chế độ tối
+
+Thêm `#invert` vào đích liên kết để đảo màu hình ảnh ở chế độ tối. Cách này giúp các nét mực đen trên nền trong suốt vẫn dễ nhìn, chẳng hạn như trong bản vẽ hoặc sơ đồ.
+
+```md
+![[Drawing.png#invert]]
+```
+
+Nếu muốn chỉ định cả chiều rộng, hãy thêm giá trị sau `#invert`. Ví dụ, `![[Drawing.png#invert|300]]`.
+
 ## Nhúng tệp âm thanh vào ghi chú
 
 Để nhúng một tệp âm thanh:

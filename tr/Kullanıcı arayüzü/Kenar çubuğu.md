@@ -18,8 +18,8 @@ Masaüstünde ve daha büyük tabletlerde, daraltılmış bir kenar çubuğunu a
 
 Mobilde ve daha küçük tabletlerde, gizli kenar çubuklarını aşağıdaki yollarla açabilirsiniz:
 
-- Sola veya sağa kaydırma
-- Sol genişletme ![[obsidian-icon-side-bar-left.svg#icon]] simgesini seçme (yalnızca sol kenar çubuğu)
+- Sol kenar çubuğu için sağa, sağ kenar çubuğu için sola kaydırma
+- Ekranın üst kısmındaki sol genişletme ![[obsidian-icon-side-bar-left.svg#icon]] veya sağ genişletme ![[obsidian-icon-side-bar-right.svg#icon]] simgesini seçme
 - *Sol kenar çubuğunu değiştir* veya *Sağ kenar çubuğunu değiştir* [[Komut Paleti]] seçeneklerini kullanma.
 
 ## Sekmeler

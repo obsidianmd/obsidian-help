@@ -67,6 +67,15 @@ Zeige den Status deiner Catalyst-Lizenz an. Wenn du eine aktive [[Catalyst-Lizen
 
 Wenn du [Obsidian bei der Arbeit](<https://obsidian.md/blog/free-for-work/>) unterstützt, wähle **Aktivieren**, um einen kommerziellen Lizenzschlüssel einzugeben, oder wähle **[Erwerben](https://obsidian.md/account/commercial)**, um eine Lizenz zu kaufen. Wähle **[[Kommerzielle Lizenz|Erfahre mehr]]** für Informationen über kommerzielle Lizenzen.
 
+### Formate
+
+Wähle, wie Datum und Uhrzeit in der App angezeigt werden, etwa in [[Eigenschaften|Datumseigenschaften]].
+
+- **Datumsformat** — Legt fest, wie Datumsangaben angezeigt werden. Standardmäßig richten sie sich nach den Regionseinstellungen deines Systems.
+- **Erster Wochentag** — Legt fest, mit welchem Tag die Woche in Kalendern beginnt. Nur auf dem Desktop verfügbar, da Mobilgeräte die Datumsauswahl des Systems verwenden.
+- **24-Stunden-Format** — Zeigt Uhrzeiten als `14:00` anstelle von `2:00 PM` an.
+- **Ziffern** — Legt fest, welche Ziffern in den Namen von Tagesnotizen, in Vorlagen und in anderen formatierten Datumsangaben verwendet werden. Diese Einstellung wird angezeigt, wenn deine Sprache eigene Ziffern verwendet, etwa Arabisch oder Bengalisch.
+
 ### Erweitert
 
 #### Benachrichtigen, wenn der Startvorgang ungewöhnlich lange dauert
@@ -83,11 +92,11 @@ Beim Öffnen eines Links in einem neuen Tab sofort zu diesem wechseln.
 
 ### Standard-Ansicht für neue Tabs
 
-Die Standardansicht, in der ein neuer Markdown-Datei-Tab geöffnet wird. Wähle zwischen [[Ansichten und Bearbeitungsmodus#Lesemodus|Lesemodus]] oder [[Ansichten und Bearbeitungsmodus#Editor|Editor]].
+Die Standardansicht, in der ein neuer Markdown-Datei-Tab geöffnet wird. Die Optionen umfassen:
 
-### Standardmodus zum Bearbeiten
-
-Der Standardmodus, in dem ein neuer Tab zum Bearbeiten geöffnet wird. Wähle zwischen [[Ansichten und Bearbeitungsmodus#Live-Vorschau|Live-Vorschau]] oder [[Ansichten und Bearbeitungsmodus#Quellcode-Ansicht|Quellcode-Ansicht]].
+- **Lesen** — Zeigt die Notiz ohne Markdown-Syntax an. Siehe [[Ansichten und Bearbeitungsmodus#Lesemodus|Leseansicht]].
+- **Bearbeiten** — Formatiert Markdown während der Eingabe. Siehe [[Ansichten und Bearbeitungsmodus#Live-Vorschau|Live-Vorschau]].
+- **Quelle** — Zeigt die gesamte Markdown-Syntax an. Siehe [[Ansichten und Bearbeitungsmodus#Quellcode-Ansicht|Quellcode-Ansicht]].
 
 ### Bearbeitungsmodus in Statusleiste anzeigen
 
@@ -188,6 +197,10 @@ Speichert neue Notizen an diesem Ort. Die Optionen umfassen:
 - **Eigenen Ordner unten festlegen** — Notizen werden in einem bestimmten Ordner erstellt, den du auswählst.
 
 Diese Einstellung gilt nicht, wenn ein [[Interne Links|interner Link]] einen Ordnerpfad enthält. Zum Beispiel erstellt `[[Projekte/Drei Bewegungsgesetze]]` die Notiz im Ordner `Projekte` relativ zum Vault-Stammverzeichnis.
+
+### Standardvorlage für neue Notizen
+
+Wähle eine Notiz, deren Inhalt in jede neue leere Notiz übernommen wird, die du beispielsweise über **Neue Notiz**, den Dateiexplorer, Canvas oder einen Link zu einer noch nicht vorhandenen Notiz erstellst. [[Tägliche Notizen|Tagesnotizen]] und [[Eindeutige Notizen|eindeutige Notizen]] verwenden eigene Vorlagen.
 
 ### Standardordner für neue Anhänge
 
@@ -292,7 +305,7 @@ Wähle eine Schriftart für Quelltext-Blöcke und Frontmatter. Wähle **Verwalte
 
 #### Schriftgröße
 
-Schriftgröße in Pixeln für die Bearbeitungs- und Leseansicht. Passe sie mit dem Schieberegler an.
+Schriftgröße in Pixeln für die Bearbeitungs- und Leseansicht. Wähle **−** oder **+**, um sie zu ändern.
 
 Die Schriftgröße wird auf jedem Gerät separat gespeichert und nicht über [[Einführung in Obsidian Sync|Obsidian Sync]] synchronisiert. Auf Mobilgeräten skalieren Text- und Oberflächenelemente zusätzlich mit der vom System bevorzugten Textgröße, einschließlich Barrierefreiheitsgrößen.
 
@@ -316,10 +329,36 @@ Vertikale Werkzeugleiste neben dem Fenster anzeigen. Erfahre mehr über die [[Me
 
 #### Werkzeugleisten-Konfiguration
 
-Konfiguriere, welche Befehle in der Werkzeugleiste erscheinen sollen. Wähle **Verwalten** zur Anpassung.
+Konfiguriere, welche Befehle in der Werkzeugleiste erscheinen sollen. Wähle **Verwalten** zur Anpassung. Auf dem Desktop wird diese Einstellung angezeigt, wenn **Werkzeugleiste anzeigen** aktiviert ist. Auf Mobilgeräten wird sie auf Tablets sowie auf Smartphones mit deaktivierter **Nativer Benutzeroberfläche** angezeigt.
 
 > [!info]+ Mobile Werkzeugleisten-Konfiguration
 > Auf Mobilgeräten funktioniert die Anpassung der Werkzeugleiste anders. Siehe [[Menüband#Mobil|Werkzeugleisten-Anpassung auf Mobilgeräten]] für Details.
+
+### Mobil
+
+#### Native Benutzeroberfläche
+
+Verwendet die Schaltflächen, Menüs und Dialoge deines Systems. Auf Smartphones ab iOS 26 oder Android 12 standardmäßig aktiviert. Erfahre mehr über die [[Mobile App#Native Benutzeroberfläche|native Benutzeroberfläche]].
+
+#### Schwebende Navigation
+
+Navigationsschaltflächen schweben über dem Inhalt, statt verankert zu sein. Bei aktivierter nativer Benutzeroberfläche schweben sie immer, daher wird diese Einstellung ausgeblendet.
+
+#### Navigation
+
+Wähle die Schaltflächen am unteren Bildschirmrand aus. Auf Smartphones mit aktivierter **Nativer Benutzeroberfläche** verfügbar, außer bei iPhone Duo. Erfahre, wie du die [[Navigation#Navigationsleiste|Navigationsleiste anpasst]].
+
+#### Editor-Symbolleiste
+
+Wähle die Schaltflächen oberhalb der Tastatur aus. Erfahre, wie du die [[Tastatur#Editor-Symbolleiste anpassen|Editor-Symbolleiste anpasst]].
+
+#### Editorbefehle
+
+Wähle die Befehle aus, die in der Editor-Symbolleiste unter **Befehle** zuerst aufgeführt werden. Erfahre, wie du die [[Tastatur#Befehlsliste anpassen|Befehlsliste anpasst]].
+
+#### Befehl beim Herunterziehen
+
+Wähle den Befehl aus, der ausgeführt wird, wenn du vom oberen Bildschirmrand nach unten ziehst. Erfahre mehr über den [[Mobile App#Herunterzieh-Befehl|Befehl beim Herunterziehen]].
 
 ### Erweitert
 

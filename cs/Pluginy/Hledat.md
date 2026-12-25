@@ -53,8 +53,8 @@ Pro filtrování výsledků pomocí operátorů menší než (`<`) a větší ne
 - `meeting [duration:<5]` vrací soubory, kde je přítomno meeting a duration je menší než 5.
 - `meeting [duration:>5]` vrací soubory, kde je přítomno meeting a duration je větší než 5.
 
-> [!tip]- Vysvětlení hledaného výrazu
-> Pokud potřebujete řešit složitý hledaný výraz, můžete kliknout na **Vysvětlit hledaný výraz** v Hledání pro vysvětlení vašeho hledaného výrazu.
+> [!tip]- Vysvětlení hledaných výrazů
+> Pokud potřebujete vyřešit problém se složitým hledáním, vyberte **Více možností** ![[lucide-more-horizontal.svg#icon]] vedle vyhledávacího pole a poté vyberte **Vysvětlit hledaný výraz**. Na mobilních zařízeních je nabídka vedle přepínače zobrazení v postranním panelu.
 
 ## Operátory hledání
 
@@ -102,7 +102,7 @@ Jak vlastnost, tak hodnota umožňují vnořené dotazy, jako jsou závorky pro 
 
 ## Změna rozlišování velkých a malých písmen
 
-Ve výchozím nastavení hledané výrazy nerozlišují velká a malá písmena. Pokud chcete hledat přesnou velikost písmen vašeho hledaného výrazu, vyberte **Rozlišovat velká a malá písmena** ![[obsidian-icon-upper-lowercase.svg#icon]] uvnitř vyhledávacího pole.
+Ve výchozím nastavení hledané výrazy nerozlišují velká a malá písmena. Pokud chcete hledat přesnou velikost písmen vašeho hledaného výrazu, vyberte **Rozlišovat velká a malá písmena** ![[obsidian-icon-upper-lowercase.svg#icon]] uvnitř vyhledávacího pole. Tuto možnost najdete také v nabídce **Více možností** ![[lucide-more-horizontal.svg#icon]].
 
 Toto nastavení lze přepínat. Pokud je ikona **Rozlišovat velká a malá písmena** zvýrazněna, znamená to, že aktuálně provádíte hledání s rozlišením velkých a malých písmen.
 
@@ -110,10 +110,11 @@ Toto nastavení lze přepínat. Pokud je ikona **Rozlišovat velká a malá pís
 
 1. Zadejte [[#Hledané výrazy|hledaný výraz]].
 2. Pod vyhledávacím polem vyberte rozbalovací nabídku vpravo.
-3. Vyberte požadované řazení. Výchozí je „Seřadit podle jména (od A do Z)".
+3. Vyberte požadované řazení. Výchozí je „Relevance“.
 
 K dispozici jsou následující možnosti:
 
+- Relevance
 - Seřadit podle jména (od A do Z)
 - Seřadit podle jména (od Z po A)
 - Seřadit podle data upravení (od nejnovějšího po nejstarší)
@@ -144,13 +145,15 @@ Pro více informací o psaní regulárních výrazů si přečtěte [Practical R
 
 ## Konfigurace nastavení hledání
 
-Pro konfiguraci Hledání vyberte **Nastavení hledání** ![[lucide-sliders-horizontal.svg#icon]] na pravé straně vyhledávacího pole pro zobrazení přepínačů.
+Pro konfiguraci Hledání vyberte **Více možností** ![[lucide-more-horizontal.svg#icon]] vedle vyhledávacího pole. Na mobilních zařízeních je nabídka vedle přepínače zobrazení v postranním panelu.
 
-| Nastavení                    | Popis                                                                             |
-|------------------------------|-----------------------------------------------------------------------------------|
-| **Vysvětlit hledaný výraz**  | Rozloží hledaný výraz a vysvětlí ho prostým textem.                               |
-| **Sbalit výsledky**          | Přepíná, zda se má zobrazit kontext hledání.                                      |
-| **Zobrazit více kontextu**   | Rozšíří výsledek hledání a zobrazí více textu kolem shody.                        |
+| Nastavení | Popis |
+|-----------|-------|
+| **Rozlišovat velká a malá písmena** | Najde pouze text se stejnou velikostí písmen. |
+| **Sbalit výsledky** | Skryje odpovídající text pod názvem každého souboru. |
+| **Zobrazit více kontextu** | Zobrazí více textu kolem každé shody. |
+| **Vysvětlit hledaný výraz** | Vysvětlí hledaný výraz prostým textem. |
+| **Seřadit** | Změní [[#Změna řazení výsledků\|pořadí výsledků]]. |
 
 ## Vložení výsledků hledání do poznámky
 

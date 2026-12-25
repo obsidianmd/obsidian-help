@@ -53,8 +53,8 @@ Para filtrar resultados usando os operadores menor que (`<`) e maior que (`>`), 
 - `meeting [duration:<5]` devolve ficheiros onde meeting está presente e duration é menor que 5.
 - `meeting [duration:>5]` devolve ficheiros onde meeting está presente e duration é maior que 5.
 
-> [!tip]- Explicar termo de pesquisa
-> Se precisar de depurar um termo de pesquisa complexo, pode clicar em **Explicar termo de pesquisa** na Pesquisa para obter uma explicação do seu termo de pesquisa.
+> [!tip]- Explicar termos de pesquisa
+> Para diagnosticar problemas numa pesquisa complexa, selecione **Mais opções** ![[lucide-more-horizontal.svg#icon]] junto ao campo de pesquisa e depois selecione **Explicar termos de pesquisa**. Em dispositivos móveis, o menu fica junto ao seletor de vistas da barra lateral.
 
 ## Operadores de pesquisa
 
@@ -102,18 +102,19 @@ Tanto a propriedade como o valor permitem sub-consultas, como parênteses para a
 
 ## Alterar sensibilidade a maiúsculas e minúsculas
 
-Por predefinição, os termos de pesquisa não são sensíveis a maiúsculas e minúsculas. Se quiser pesquisar pelo caso exato do seu termo de pesquisa, selecione **Correspondência** ![[obsidian-icon-upper-lowercase.svg#icon]] dentro da barra de pesquisa.
+Por predefinição, os termos de pesquisa não são sensíveis a maiúsculas e minúsculas. Se quiser pesquisar respeitando as maiúsculas e minúsculas do seu termo de pesquisa, selecione **Diferenciar maiúsculas de minúsculas** ![[obsidian-icon-upper-lowercase.svg#icon]] dentro do campo de pesquisa. Também pode encontrar esta opção em **Mais opções** ![[lucide-more-horizontal.svg#icon]].
 
-Esta definição pode ser alternada. Se o ícone de **Correspondência** estiver realçado, significa que está atualmente a fazer uma pesquisa sensível a maiúsculas e minúsculas.
+Esta definição pode ser alternada. Se o ícone de **Diferenciar maiúsculas de minúsculas** estiver realçado, significa que está atualmente a fazer uma pesquisa sensível a maiúsculas e minúsculas.
 
 ## Alterar ordem de classificação dos resultados
 
 1. Introduza um [[#Termos de pesquisa|termo de pesquisa]].
 2. Abaixo do campo de pesquisa, selecione o menu suspenso à direita.
-3. Selecione a ordem de classificação desejada. A predefinição é "Ordenar por nome (A-Z)".
+3. Selecione a ordem de classificação desejada. A predefinição é "Relevância".
 
 As seguintes opções estão disponíveis:
 
+- Relevância
 - Ordenar por nome (A-Z)
 - Ordenar por nome (Z-A)
 - Ordenar por última edição (recentes-antigos)
@@ -144,13 +145,15 @@ Para mais informações sobre como escrever expressões regulares, consulte o [G
 
 ## Configurar definições de pesquisa
 
-Para configurar a Pesquisa, selecione **Definições de pesquisa** ![[lucide-sliders-horizontal.svg#icon]] no lado direito da barra de pesquisa para ver as opções.
+Para configurar a Pesquisa, selecione **Mais opções** ![[lucide-more-horizontal.svg#icon]] junto ao campo de pesquisa. Em dispositivos móveis, o menu fica junto ao seletor de vistas da barra lateral.
 
-| Definição                      | Descrição                                                                    |
-|-------------------------------|------------------------------------------------------------------------------|
-| **Explicar termo de pesquisa** | Decompõe os termos de pesquisa e explica-os em texto simples.                |
-| **Recolher resultados**        | Alterna se deve mostrar o contexto da pesquisa.                              |
-| **Mostrar o contexto**         | Expande o resultado da pesquisa para mostrar mais texto em torno da correspondência. |
+| Definição | Descrição |
+|-----------|-----------|
+| **Diferenciar maiúsculas de minúsculas** | Encontra apenas texto com as mesmas maiúsculas e minúsculas. |
+| **Recolher resultados** | Oculta o texto correspondente sob o nome de cada ficheiro. |
+| **Mostrar mais contexto** | Mostra mais texto em torno de cada correspondência. |
+| **Explicar termos de pesquisa** | Explica o seu termo de pesquisa em texto simples. |
+| **Ordenar** | Altera a [[#Alterar ordem de classificação dos resultados\|ordem dos resultados]]. |
 
 ## Incorporar resultados de pesquisa numa nota
 

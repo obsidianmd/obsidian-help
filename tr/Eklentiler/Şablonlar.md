@@ -77,7 +77,7 @@ tags:
 
 ## Etkin nota şablon ekleme
 
-> [!todo] Şablon eklemeden önce [[#Şablon klasörünüzü ayarlayın|şablon klasörünüzü ayarlayın]].
+> [!todo] Şablon eklemeden önce [[#Şablon klasörünüzü ayarlayın|şablon klasörünüzü ayarlayın]]. **Şablon ekle** komutu yalnızca şablon klasörünü ayarladıktan sonra bir notu düzenlerken görünür.
 
 1. Araç çubuğunda **Şablon ekle**'yi seçin.
 2. Etkin nottaki imleç konumuna eklenecek şablonu seçin.
@@ -85,6 +85,8 @@ tags:
 [[Komut Paleti]] veya [[Kısayol tuşları#Klavye kısayolu ayarlama|özel klavye kısayolu]] kullanarak şablon eklemek için `Şablonlar: Şablon ekle` komutunu kullanın.
 
 Şablonun içeriği geçerli imleç konumunuza eklenir. İmleciniz not gövdesinde değilse, içerik son imleç konumunuza eklenir.
+
+Her yeni nota aynı şablonla başlamak için [[Ayarlar#Yeni notlar için varsayılan şablon|Yeni notlar için varsayılan şablon]] ayarını kullanın.
 
 ### Şablon özellikleri
 

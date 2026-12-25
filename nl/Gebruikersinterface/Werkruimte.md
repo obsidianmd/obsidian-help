@@ -23,9 +23,9 @@ In de Obsidian desktop-app bevat de werkruimte:
 
 In de mobiele Obsidian-app bevat de werkruimte:
 
-- [[Tabbladen]] beheerd via de tabbladteller in de [[Mobiele app#Navigatiebalk|Navigatiebalk]]
+- [[Tabbladen]] beheerd via de navigatiebalk op telefoons of bovenaan het scherm op tablets
 - [[Meer opties-menu#Mobiel|Meer opties-menu]] voor de actieve notitie
 - [[Zijbalk|Zijbalken]] (geopend met links en rechts veegbewegingen)
-- [[Mobiele app#Navigatiebalk|Navigatiebalk]] onderaan het scherm
-- [[Werkbalk|Lint configuratie]] in de navigatiebalk (bevat aanpasbare acties)
-- [[Mobiele app|Editorwerkbalk]] boven het toetsenbord tijdens het bewerken
+- [[Navigatie#Navigatiebalk|Navigatiebalk]] onderaan het scherm op telefoons
+- [[Werkbalk|Lint]] aan de linkerkant op tablets
+- [[Toetsenbord#Editorwerkbalk|Editorwerkbalk]] boven het toetsenbord tijdens het bewerken

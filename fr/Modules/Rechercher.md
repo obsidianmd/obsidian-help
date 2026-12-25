@@ -6,7 +6,7 @@ mobile: true
 aliases:
   - Modules/Search
   - Plugins/Search
-localized: 2026-03-18
+localized: 2026-03-18T00:00:00.000Z
 ---
 Rechercher est un [[Modules principaux|module principal]] qui vous aide à trouver des données dans votre coffre Obsidian en utilisant des termes de recherche et des opérateurs pour affiner les résultats.
 
@@ -57,8 +57,8 @@ Pour filtrer les résultats en utilisant les opérateurs inférieur à (`<`) et 
 - `meeting [duration:<5]` retourne les fichiers où meeting est présent et duration est inférieur à 5.
 - `meeting [duration:>5]` retourne les fichiers où meeting est présent et duration est supérieur à 5.
 
-> [!tip]- Expliquer le terme de recherche
-> Si vous devez résoudre un problème avec un terme de recherche complexe, vous pouvez cliquer sur **Expliquer le terme de recherche** dans Rechercher pour obtenir une explication de votre terme de recherche.
+> [!tip]- Expliquer les termes de recherche
+> Pour résoudre un problème avec une recherche complexe, sélectionnez **Plus d'options** ![[lucide-more-horizontal.svg#icon]] à côté du champ de recherche, puis sélectionnez **Expliquer les termes de recherche**. Sur mobile, le menu se trouve à côté du sélecteur de vue de la barre latérale.
 
 ## Opérateurs de recherche
 
@@ -106,7 +106,7 @@ La propriété et la valeur acceptent toutes deux des sous-requêtes, comme les 
 
 ## Modifier la sensibilité à la casse
 
-Par défaut, les termes de recherche ne sont pas sensibles à la casse. Si vous souhaitez rechercher la casse exacte de votre terme de recherche, sélectionnez **Respecter la casse** ![[obsidian-icon-upper-lowercase.svg#icon]] dans la barre de recherche.
+Par défaut, les termes de recherche ne sont pas sensibles à la casse. Si vous souhaitez rechercher la casse exacte de votre terme de recherche, sélectionnez **Respecter la casse** ![[obsidian-icon-upper-lowercase.svg#icon]] dans le champ de recherche. Vous pouvez également trouver cette option dans **Plus d'options** ![[lucide-more-horizontal.svg#icon]].
 
 Ce paramètre peut être basculé. Si l'icône **Respecter la casse** est mise en surbrillance, cela signifie que vous effectuez actuellement une recherche sensible à la casse.
 
@@ -114,10 +114,11 @@ Ce paramètre peut être basculé. Si l'icône **Respecter la casse** est mise e
 
 1. Saisissez un [[#Termes de recherche|terme de recherche]].
 2. Sous le champ de recherche, sélectionnez le menu déroulant à droite.
-3. Sélectionnez l'ordre de tri souhaité. Par défaut : « Nom de fichier (A à Z) ».
+3. Sélectionnez l'ordre de tri souhaité. Par défaut : « Pertinence ».
 
 Les options suivantes sont disponibles :
 
+- Pertinence
 - Nom de fichier (A à Z)
 - Nom de fichier (Z à A)
 - Date de modification (récent à ancien)
@@ -148,13 +149,15 @@ Pour plus d'informations sur l'écriture d'expressions régulières, consultez l
 
 ## Configurer les paramètres de recherche
 
-Pour configurer Rechercher, sélectionnez **Paramètres de recherche** ![[lucide-sliders-horizontal.svg#icon]] sur le côté droit de la barre de recherche pour voir les options.
+Pour configurer Rechercher, sélectionnez **Plus d'options** ![[lucide-more-horizontal.svg#icon]] à côté du champ de recherche. Sur mobile, le menu se trouve à côté du sélecteur de vue de la barre latérale.
 
-| Paramètre                 | Description                                                                 |
-|-------------------------|-----------------------------------------------------------------------------|
-| **Expliquer le terme de recherche** | Décompose les termes de recherche et les explique en texte brut.                 |
-| **Réduire les résultats**    | Active ou désactive l'affichage du contexte de recherche.                                 |
-| **Afficher plus de contexte**   | Développe le résultat de recherche pour afficher plus de texte autour de la correspondance.               |
+| Paramètre                         | Description                                                                             |
+|-----------------------------------|-----------------------------------------------------------------------------------------|
+| **Respecter la casse**            | Trouve uniquement le texte dont la casse correspond à celle du terme de recherche.       |
+| **Réduire les résultats**         | Masque le texte correspondant sous chaque nom de fichier.                               |
+| **Afficher plus de contexte**    | Affiche davantage de texte autour de chaque correspondance.                             |
+| **Expliquer les termes de recherche** | Explique votre terme de recherche en texte brut.                                    |
+| **Trier**                        | Modifie l'[[#Modifier l'ordre de tri des résultats\|ordre des résultats]].                |
 
 ## Intégrer les résultats de recherche dans une note
 

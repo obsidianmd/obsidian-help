@@ -25,9 +25,9 @@ Nell'app desktop di Obsidian l'area di lavoro include:
 
 Nell'app mobile di Obsidian l'area di lavoro include:
 
-- [[Schede]] gestite dal contatore delle schede nella [[App mobile#Barra di navigazione|Barra di navigazione]]
+- [[Schede]] gestite dalla barra di navigazione sui telefoni o dalla parte superiore dello schermo sui tablet
 - [[Menu altre opzioni#Mobile|Menu altre opzioni]] per la nota attiva
 - [[Barra laterale|Barre laterali]] (aperte tramite gesti di scorrimento verso sinistra e destra)
-- [[App mobile#Barra di navigazione|Barra di navigazione]] nella parte inferiore dello schermo
-- [[Barra multifunzione|Configurazione barra multifunzione]] nella barra di navigazione (contiene azioni personalizzabili)
-- [[App mobile|Barra degli strumenti dell'editor]] sopra la tastiera durante la modifica
+- [[Navigazione#Barra di navigazione|Barra di navigazione]] nella parte inferiore dello schermo sui telefoni
+- [[Barra multifunzione]] sul lato sinistro sui tablet
+- [[Tastiera#Barra degli strumenti dell'editor|Barra degli strumenti dell’editor]] sopra la tastiera durante la modifica

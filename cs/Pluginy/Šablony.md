@@ -77,7 +77,7 @@ tags:
 
 ## Vložení šablony do aktivní poznámky
 
-> [!todo] Před vložením šablony [[#Nastavení složky šablon|nastavte složku šablon]].
+> [!todo] Před vložením šablony [[#Nastavení složky šablon|nastavte složku šablon]]. Příkaz **Vložit šablonu** se zobrazí pouze při úpravách poznámky a jen pokud je složka šablon nastavená.
 
 1. Na postranním panelu nástrojů vyberte **Vložit šablonu**.
 2. Vyberte šablonu, která se vloží na pozici kurzoru v aktivní poznámce.
@@ -85,6 +85,8 @@ tags:
 Pro vložení šablony pomocí [[Paleta příkazů|palety příkazů]] nebo [[Klávesové zkratky#Nastavení klávesové zkratky|vlastní klávesové zkratky]] použijte příkaz `Šablony: Vložit šablonu`.
 
 Obsah šablony se vloží na aktuální pozici kurzoru. Pokud kurzor není v těle poznámky, obsah se vloží na poslední pozici kurzoru.
+
+Chcete-li každou novou poznámku vytvářet ze stejné šablony, nastavte [[Nastavení#Výchozí šablona pro nové poznámky|výchozí šablonu pro nové poznámky]].
 
 ### Vlastnosti šablon
 
