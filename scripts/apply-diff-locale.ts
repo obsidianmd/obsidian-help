@@ -175,7 +175,7 @@ function getGitDiff(ref: string, enRelPath?: string): string {
 
 function getOldEnContent(ref: string, enRelPath: string): string | null {
   try {
-    return execFileSync("git", ["show", `${ref}:en/${enRelPath}`], { cwd: ROOT, encoding: "utf8" });
+    return execFileSync("git", ["show", `${ref}:en/${enRelPath}`], { cwd: ROOT, encoding: "utf8", stdio: "pipe" });
   } catch {
     return null; // file didn't exist at that ref (new file — handled by sync-locale)
   }
@@ -187,6 +187,7 @@ interface HunkLine { type: "context" | "removed" | "added"; content: string; }
 
 interface FileDiff {
   enRelPath: string;     // path relative to en/
+  oldRelPath: string;    // path at `from`
   from: string;
   hunks: HunkLine[][];
   isPureRemoval: boolean;
@@ -237,10 +238,76 @@ function parseGitDiff(diff: string, from: string): FileDiff[] {
 
     if (hunks.length === 0) continue;
     const isPureRemoval = hunks.every(h => h.every(l => l.type !== "added"));
-    result.push({ enRelPath, from, hunks, isPureRemoval });
+    result.push({ enRelPath, oldRelPath: enRelPath, from, hunks, isPureRemoval });
   }
 
   return result;
+}
+
+// ─── Moved pages ──────────────────────────────────────────────────────────────
+
+const permalinksByRef = new Map<string, Map<string, string>>();
+
+/** permalink → path relative to en/ for every EN page at a git ref */
+function getPermalinksAtRef(ref: string): Map<string, string> {
+  let map = permalinksByRef.get(ref);
+  if (!map) {
+    map = new Map();
+    const out = execFileSync("git", ["grep", "-z", "^permalink:", ref, "--", "en/*.md"], { cwd: ROOT, encoding: "utf8" });
+    const seen = new Set<string>();
+    for (const line of out.split("\n")) {
+      const [file, match] = line.split("\0");
+      if (!match || seen.has(file)) continue;
+      seen.add(file);
+      const permalink = match.slice("permalink:".length).trim().replace(/^(["'])(.*)\1$/, "$2");
+      map.set(permalink, file.slice(`${ref}:en/`.length));
+    }
+    permalinksByRef.set(ref, map);
+  }
+  return map;
+}
+
+function getPermalink(enRelPath: string): string | undefined {
+  return matter(fs.readFileSync(path.join(enDir, enRelPath), "utf8")).data?.permalink;
+}
+
+/** The change to one page since a ref, or null if it's new or its text is the same */
+function getPageDiff(ref: string, enRelPath: string): FileDiff | null {
+  if (getOldEnContent(ref, enRelPath) !== null) {
+    return parseGitDiff(getGitDiff(ref, enRelPath), ref)[0] ?? null;
+  }
+  const oldRelPath = getPermalinksAtRef(ref).get(getPermalink(enRelPath) ?? "");
+  if (!oldRelPath) return null;
+  const before = matter(getOldEnContent(ref, oldRelPath) ?? "").content.trim();
+  const after = matter(fs.readFileSync(path.join(enDir, enRelPath), "utf8")).content.trim();
+  if (before === after) return null;
+  return { enRelPath, oldRelPath, from: ref, hunks: [], isPureRemoval: false };
+}
+
+/** Pages at a path that didn't exist at the ref: new path → old path */
+function getMovedPages(ref: string): Map<string, string> {
+  const added = execFileSync(
+    "git", ["diff", "--name-only", "--no-renames", "--diff-filter=A", "-z", ref, "--", "en/*.md"],
+    { cwd: ROOT, encoding: "utf8" },
+  ).split("\0").filter(Boolean);
+  const moved = new Map<string, string>();
+  for (const file of added) {
+    const enRelPath = file.slice("en/".length);
+    const oldRelPath = getPermalinksAtRef(ref).get(getPermalink(enRelPath) ?? "");
+    if (oldRelPath) moved.set(enRelPath, oldRelPath);
+  }
+  return moved;
+}
+
+/** Where a page that was at a path at one of the refs is now, or null if it was deleted */
+function getCurrentPath(refs: string[], enRelPath: string): string | null {
+  if (fs.existsSync(path.join(enDir, enRelPath))) return enRelPath;
+  for (const ref of refs) {
+    for (const [newPath, oldPath] of getMovedPages(ref)) {
+      if (oldPath === enRelPath) return newPath;
+    }
+  }
+  return null;
 }
 
 // ─── Structural removal ───────────────────────────────────────────────────────
@@ -520,16 +587,22 @@ async function main() {
   for (const d of parseGitDiff(diffOutput, baseRef)) {
     byPath.set(d.enRelPath, d);
   }
+  for (const [enRelPath, oldRelPath] of getMovedPages(baseRef)) {
+    byPath.delete(oldRelPath);
+    const d = getPageDiff(baseRef, enRelPath);
+    if (d) byPath.set(enRelPath, d);
+  }
 
   if (fromSha) {
-    for (const [enRelPath, sha] of Object.entries(pending)) {
-      if (!fs.existsSync(path.join(enDir, enRelPath))) {
-        delete pending[enRelPath];
-        byPath.delete(enRelPath);
+    for (const [pendingRelPath, sha] of Object.entries(pending)) {
+      const enRelPath = getCurrentPath([baseRef, sha], pendingRelPath);
+      if (enRelPath !== pendingRelPath) delete pending[pendingRelPath];
+      if (!enRelPath) {
+        byPath.delete(pendingRelPath);
         continue;
       }
       // Pending diff starts earlier than --from, so it covers both changes.
-      const [d] = parseGitDiff(getGitDiff(sha, enRelPath), sha);
+      const d = getPageDiff(sha, enRelPath);
       if (!d) {
         delete pending[enRelPath];
         byPath.delete(enRelPath);
@@ -648,7 +721,7 @@ async function main() {
     }
 
     try {
-      const oldRaw = getOldEnContent(fileDiff.from, fileDiff.enRelPath);
+      const oldRaw = getOldEnContent(fileDiff.from, fileDiff.oldRelPath);
       if (!oldRaw) {
         console.log(`    SKIP (file not in ref — new file, run sync-locale + translate-locale)`);
         settle(fileDiff.enRelPath);

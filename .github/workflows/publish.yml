@@ -16,6 +16,7 @@ on:
       - 'Sandbox/**'
       - 'Release notes/**'
       - '.github/**'
+      - '.claude/**'
       - 'node_modules/**'
       - '*.md'
 
