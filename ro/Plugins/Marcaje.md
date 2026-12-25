@@ -58,7 +58,7 @@ Când marchezi un element, **Add bookmark** devine **Edit bookmark** și îți p
 >
 > **Caută**:
 >
-> 1. Introdu un [[Caută#Search terms|termen de căutare]].
+> 1. Introdu un [[Caută#Termeni de căutare|termen de căutare]].
 > 2. Sub câmpul de căutare, selectează pictograma cu trei puncte de lângă numărul de rezultate.
 > 3. Selectează **Bookmark**.
 

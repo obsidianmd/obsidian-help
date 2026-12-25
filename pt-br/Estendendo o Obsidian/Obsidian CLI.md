@@ -30,7 +30,7 @@ O Obsidian CLI suporta tanto comandos individuais quanto uma interface de termin
 > [!info] O aplicativo Obsidian deve estar em execução
 > O Obsidian CLI requer que o aplicativo Obsidian esteja em execução. Se o Obsidian não estiver em execução, o primeiro comando que você executar iniciará o Obsidian.
 >
-> Quer sincronizar sem o aplicativo desktop? Consulte [[Sync sem interface|Obsidian Headless]].
+> Quer sincronizar sem o aplicativo desktop? Consulte [[Obsidian Headless]].
 
 ### Executar um comando
 
@@ -534,7 +534,7 @@ inline             # inserir sem nova linha
 
 ### `move`
 
-Mover ou renomear um arquivo (padrão: arquivo ativo). Isso atualizará automaticamente os [[Links internos]] se estiver ativado nas [[Configurações#Sempre atualizar os links internos|configurações do cofre]].
+Mover ou renomear um arquivo (padrão: arquivo ativo). Isso atualizará automaticamente os [[Links internos]] se estiver ativado nas [[Configurações#Atualizar links internos automaticamente|configurações do cofre]].
 
 ```bash
 file=<nome>        # nome do arquivo
@@ -544,7 +544,7 @@ to=<caminho>       # (obrigatório) pasta ou caminho de destino
 
 ### `rename`
 
-Renomear um arquivo (padrão: arquivo ativo). A extensão do arquivo é preservada automaticamente se omitida do novo nome. Use [[#`move`|move]] para renomear e mover um arquivo ao mesmo tempo. Isso atualizará automaticamente os [[Links internos]] se estiver ativado nas [[Configurações#Sempre atualizar os links internos|configurações do cofre]].
+Renomear um arquivo (padrão: arquivo ativo). A extensão do arquivo é preservada automaticamente se omitida do novo nome. Use [[#`move`|move]] para renomear e mover um arquivo ao mesmo tempo. Isso atualizará automaticamente os [[Links internos]] se estiver ativado nas [[Configurações#Atualizar links internos automaticamente|configurações do cofre]].
 
 ```bash
 file=<nome>        # nome do arquivo
@@ -1088,7 +1088,7 @@ task daily line=3 done             # Marcar tarefa da nota diária como concluí
 
 ## Modelos
 
-Comandos para [[Obsidian Headless|Modelos]].
+Comandos para [[Plugin/Modelos|Modelos]].
 
 ### `templates`
 

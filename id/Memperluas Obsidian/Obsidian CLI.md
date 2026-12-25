@@ -1088,7 +1088,7 @@ task daily line=3 done            # Tandai tugas catatan harian selesai
 
 ## Template
 
-Perintah untuk [[Template|Template]].
+Perintah untuk [[Plugin/Template|Template]].
 
 ### `templates`
 

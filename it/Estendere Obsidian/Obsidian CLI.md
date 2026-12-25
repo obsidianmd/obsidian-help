@@ -534,7 +534,7 @@ inline             # aggiungi senza a capo
 
 ### `move`
 
-Sposta o rinomina un file (predefinito: file attivo). I [[Collegamenti interni|collegamenti interni]] verranno aggiornati automaticamente se attivato nelle [[Impostazioni#Aggiorna sempre collegamenti interni|impostazioni della cassaforte]].
+Sposta o rinomina un file (predefinito: file attivo). I [[Collegamenti interni|collegamenti interni]] verranno aggiornati automaticamente se attivato nelle [[Impostazioni#Aggiorna automaticamente i collegamenti interni|impostazioni della cassaforte]].
 
 ```bash
 file=<name>        # nome del file
@@ -544,7 +544,7 @@ to=<path>          # (required) cartella o percorso di destinazione
 
 ### `rename`
 
-Rinomina un file (predefinito: file attivo). L'estensione del file viene preservata automaticamente se omessa dal nuovo nome. Usa [[#`move`|move]] per rinominare e spostare un file contemporaneamente. I [[Collegamenti interni|collegamenti interni]] verranno aggiornati automaticamente se attivato nelle [[Impostazioni#Aggiorna sempre collegamenti interni|impostazioni della cassaforte]].
+Rinomina un file (predefinito: file attivo). L'estensione del file viene preservata automaticamente se omessa dal nuovo nome. Usa [[#`move`|move]] per rinominare e spostare un file contemporaneamente. I [[Collegamenti interni|collegamenti interni]] verranno aggiornati automaticamente se attivato nelle [[Impostazioni#Aggiorna automaticamente i collegamenti interni|impostazioni della cassaforte]].
 
 ```bash
 file=<name>        # nome del file
@@ -1088,7 +1088,7 @@ task daily line=3 done             # Segna come completata l'attività nella not
 
 ## Modelli
 
-Comandi per i [[Modelli|Modelli]].
+Comandi per i [[Plugin/Modelli|Modelli]].
 
 ### `templates`
 

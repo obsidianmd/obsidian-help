@@ -30,7 +30,7 @@ Obsidian desa el fitxer a la ubicació d'adjunts predeterminada i l'incrusta a l
 
 ### Dibuix
 
-Els dibuixos es desen com a imatges. Obsidian afegeix `#invert` a la incrustació, perquè la tinta negra es mantingui llegible en el mode fosc. Consulteu [[Incrustar fitxers#Invert an image in dark mode|Invertir una imatge en el mode fosc]].
+Els dibuixos es desen com a imatges. Obsidian afegeix `#invert` a la incrustació, perquè la tinta negra es mantingui llegible en el mode fosc. Consulteu [[Incrustar fitxers#Invertir una imatge en mode fosc|Invertir una imatge en el mode fosc]].
 
 ### Escanejar un document
 

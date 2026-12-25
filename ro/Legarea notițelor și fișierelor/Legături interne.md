@@ -12,7 +12,7 @@ Află cum să creezi legături către însemnări, atașamente și alte fișiere
 
 Obsidian poate actualiza automat legăturile interne din seiful tău atunci când redenumești un fișier. Dacă preferi să fii întrebat în schimb, poți dezactiva această opțiune în:
 
-**[[Setări|Setări]]** → **[[Setări#Files and links|Fișiere și legături]]** → **[[Setări#Automatically update internal links|Actualizează automat legăturile interne]]**.
+**[[Setări|Setări]]** → **[[Setări#Fișiere și legături|Fișiere și legături]]** → **[[Setări#Permiteți actualizarea automată a legăturilor interne|Actualizează automat legăturile interne]]**.
 
 ## Formate acceptate pentru legăturile interne
 
@@ -25,7 +25,7 @@ Exemplele de mai sus sunt echivalente și apar la fel în editor, făcând legă
 
 Pentru a crea o legătură către o însemnare dintr-un folder, include calea folderului înaintea numelui însemnării. Căile de folder pornesc de la rădăcina seifului și folosesc bare oblice (`/`), chiar și pe Windows: `[[Projects/Three laws of motion]]` sau `[Three laws of motion](Projects/Three%20laws%20of%20motion.md)`.
 
-Dacă legătura indică spre o însemnare care nu există încă, Obsidian creează însemnarea la acea cale de folder, în loc să folosească [[Setări#Default location for new notes|locul implicit pentru note noi]].
+Dacă legătura indică spre o însemnare care nu există încă, Obsidian creează însemnarea la acea cale de folder, în loc să folosească [[Setări#Alegeți locul implicit al unei note noi|locul implicit pentru note noi]].
 
 > [!note] Notă
 > Când folosești formatul Markdown, asigură-te că faci [codare URL](https://en.wikipedia.org/wiki/Percent-encoding) pentru destinația legăturii. De exemplu, spațiile devin `%20`.
@@ -59,7 +59,7 @@ Deși poți crea legături către oricare dintre [[Formate de fișiere acceptate
 > [!tip] Adăugarea unui semn de exclamare (!) în fața unei legături interne îți permite să încorporezi conținutul legat. Pentru mai multe detalii, vezi [[Încorporează fișiere|Încorporarea fișierelor]].
 
 > [!info] Fișiere excluse
-> Fișierele care se potrivesc tiparelor tale de [[Setări#Excluded files|fișiere excluse]] au prioritate mai mică în sugestiile de legături atunci când creezi legături interne.
+> Fișierele care se potrivesc tiparelor tale de [[Setări#Alegeți fișierele care să fie excluse|fișiere excluse]] au prioritate mai mică în sugestiile de legături atunci când creezi legături interne.
 
 ## Creează o legătură către un titlu dintr-o însemnare
 
@@ -75,7 +75,7 @@ De exemplu, `[[#Preview a linked file]]` va crea o legătură către [[#Previzua
 
 Pentru a crea o legătură către un titlu dintr-o altă însemnare, adaugă un diez (`#`) la finalul destinației legăturii, urmat de textul titlului.
 
-De exemplu, `[[Despre Obsidian#Links are first-class citizens]]` va crea o legătură către [[Despre Obsidian#Links are first-class citizens]].
+De exemplu, `[[Despre Obsidian#Legăturile sunt cetățeni de prim rang]]` va crea o legătură către [[Despre Obsidian#Legăturile sunt cetățeni de prim rang]].
 
 **Crearea de legături către subtitluri**
 

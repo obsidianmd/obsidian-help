@@ -64,7 +64,7 @@ Koyu modda bir görselin renklerini ters çevirmek için bağlantı hedefine `#i
 ![[Drawing.png#invert]]
 ```
 
-Genişliği de ayarlamak için `#invert` ifadesinden sonra ekleyin. Örneğin, `![[Drawing.png#invert|300]]`.
+Genişliği de ayarlamak için genişlik değerini `#invert` ifadesinden sonra ekleyin. Örneğin, `![[Drawing.png#invert|300]]`.
 
 ## Bir nota ses dosyası gömme
 

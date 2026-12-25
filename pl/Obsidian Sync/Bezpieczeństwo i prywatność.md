@@ -58,7 +58,7 @@ Aby kontynuować korzystanie z Obsidian Sync, zalecamy przeprowadzenie pełnej p
 
 1. Wykonaj pełną kopię zapasową sejfu na swoim głównym urządzeniu, na wypadek gdyby coś poszło nie tak. Może to być tak proste jak skopiowanie folderu sejfu lub utworzenie pliku zip z sejfu.
 2. Odłącz zdalny sejf na każdym ze swoich urządzeń. Można to zrobić, przechodząc do **[[Ustawienia]] → Sync → Wybierz zdalny sejf → Rozłącz**.
-3. [[Konfiguracja Obsidian Sync#Tworzenie nowego zdalnego sejfu|Utwórz nowy zdalny sejf]] na swoim głównym urządzeniu z tej samej strony Ustawień. Opcjonalnie możesz usunąć poprzedni zdalny sejf, ponieważ i tak nie masz do niego hasła. (Może być konieczne usunięcie poprzedniego zdalnego sejfu, jeśli osiągnąłeś [[Najczęściej zadawane pytania#Ile zdalnych sejfów mogę mieć?|limit sejfów]])
+3. [[Konfiguracja Obsidian Sync#Utwórz nowy zdalny sejf|Utwórz nowy zdalny sejf]] na swoim głównym urządzeniu z tej samej strony Ustawień. Opcjonalnie możesz usunąć poprzedni zdalny sejf, ponieważ i tak nie masz do niego hasła. (Może być konieczne usunięcie poprzedniego zdalnego sejfu, jeśli osiągnąłeś [[Najczęściej zadawane pytania#Ile zdalnych sejfów mogę mieć?|limit sejfów]])
 4. Poczekaj, aż Twoje główne urządzenie zakończy synchronizację. Obserwuj wskaźnik synchronizacji w prawym dolnym rogu ekranu, aż wyświetli zielony znacznik wyboru.
 5. Połącz każde ze swoich urządzeń z tym samym nowo utworzonym zdalnym sejfem. Podczas łączenia zostanie wyświetlone ostrzeżenie o scalaniu sejfu — jest to oczekiwane i możesz kontynuować. Poczekaj, aż każde urządzenie w pełni się zsynchronizuje, zanim przejdziesz do następnego. Zmniejsza to ryzyko problemów.
 6. Teraz wszystkie Twoje urządzenia powinny być połączone z nowym zdalnym sejfem.

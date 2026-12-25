@@ -8,7 +8,7 @@ Snel wisselen is een [[Ingebouwde plug-ins|kernplug-in]] waarmee je notities kun
 
 Er zijn verschillende manieren om Snel wisselen te openen wanneer het is ingeschakeld:
 - Druk op `Ctrl+O` (of `Cmd+O` op macOS) om Snel wisselen te openen;
-- Klik in de werkbalk op **Open snel wisselen** ![[lucide-file-search.svg#icon]];
+- Selecteer op desktop **Bestand** → **Snel openen...** in het appmenu;
 - Tik op telefoons op ![[lucide-search.svg#icon]] in de [[Navigatie#Navigatiebalk|navigatiebalk]] wanneer je geen notitie bewerkt.
 
 ## Een notitie openen met Snel wisselen
@@ -18,8 +18,8 @@ Er zijn verschillende manieren om Snel wisselen te openen wanneer het is ingesch
 3. Navigeer naar de notitie met de pijltjestoetsen.
 4. Druk op `Enter` om de geselecteerde notitie te openen.
 
-> [!info] Fuzzy matching
-> Bestandssuggesties matchen letters op volgorde, zelfs als je sommige overslaat. Bijvoorbeeld, `dn` kan overeenkomen met `Dagelijkse notities`.
+> [!info] Zoeken op een deel van de letters
+> Bestandssuggesties komen overeen met letters in dezelfde volgorde, zelfs als je er enkele overslaat. Zo kan `dn` overeenkomen met `Dagnotities`.
 
 Als de tekst niet overeenkomt met bestaande notities, kun je op `Enter` drukken om een notitie met die naam aan te maken. Zelfs als de tekst overeenkomt met een of meer vergelijkbare notities, kun je nog steeds een notitie met de exacte naam aanmaken door op `Shift+Enter` te drukken.
 

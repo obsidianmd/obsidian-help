@@ -23,11 +23,11 @@ Zvážte použitie [[Trvalé odkazy|trvalých odkazov]] na definovanie stálych 
 
 ### Metadáta
 
-Metadáta stránky je možné prispôsobiť pomocou [[Vlastnosti#Vlastnosti pre Obsidian Publish|vlastností]], čo môže byť užitočné pre [[Náhľady odkazov na sociálnych sieťach|karty zdieľania na sociálnych sieťach]].
+Metadáta stránky je možné prispôsobiť pomocou [[Úprava a formátovanie/Vlastnosti#Vlastnosti pre Obsidian Publish|vlastností]], čo môže byť užitočné pre [[Náhľady odkazov na sociálnych sieťach|karty zdieľania na sociálnych sieťach]].
 
 | Vlastnosť     | Popis                                                                                                             |
 | -------------- | ----------------------------------------------------------------------------------------------------------------- |
-| `publish`      | Pozri [[Publikovanie obsahu#Automaticky vybrať dáta na publikovanie\|Automaticky vybrať dáta na publikovanie]].  |
+| `publish`      | Pozri [[Publikovanie obsahu#Automatický výber dát na publikovanie\|Automaticky vybrať dáta na publikovanie]].  |
 | `permalink`    | Pozri [[Trvalé odkazy\|Trvalé odkazy]].                                                                          |
 | `description`  | Pozri [[Náhľady odkazov na sociálnych sieťach#Popis\|Popis]].                                                    |
 | `image`        | Pozri [[Náhľady odkazov na sociálnych sieťach#Obrázok\|Obrázok]].                                                |

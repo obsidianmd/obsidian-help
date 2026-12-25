@@ -51,7 +51,7 @@ Domyślnie w Obsidian naciśnięcie `Enter` raz tworzy nową linię w notatce, a
 > [!question]- Dlaczego wielokrotne naciśnięcie `Enter` nie tworzy więcej łamań wiersza w widoku czytania?
 > W Markdown pojedynczy `Enter` jest ignorowany, a wielokrotne kolejne naciśnięcia `Enter` skutkują tylko jednym nowym akapitem. To zachowanie jest zgodne z regułą miękkiego zawijania w Markdown, gdzie dodatkowe puste linie nie generują dodatkowych łamań wiersza ani akapitów — są one zwijane do pojedynczego podziału akapitu. Tak Markdown domyślnie obsługuje tekst, zapewniając naturalny przepływ akapitów bez nieoczekiwanych podziałów.
 
-Obsidian zawiera ustawienie **[[Ustawienia#Łamanie wiersza|Łamanie wiersza]]**, które sprawia, że Obsidian stosuje standardową specyfikację Markdown dla łamania wierszy.
+Obsidian zawiera ustawienie **[[Ustawienia#Ścisłe łamanie wierszy|Łamanie wiersza]]**, które sprawia, że Obsidian stosuje standardową specyfikację Markdown dla łamania wierszy.
 
 Aby włączyć tę funkcję:
 

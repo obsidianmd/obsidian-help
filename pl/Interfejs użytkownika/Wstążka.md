@@ -8,13 +8,13 @@ Wstążka pełni funkcję przestrzeni dla często używanych poleceń w Obsidian
 
 Na komputerze znajduje się na [[Panel boczny#Otwieranie ukrytych paneli bocznych|lewym panelu bocznym]] i pozostaje widoczna nawet gdy lewy panel boczny jest zamknięty. Nowe sejfy domyślnie ukrywają wstążkę na komputerze. Aby ją włączyć, zobacz [[#Wyświetl wstążkę]].
 
-Na tabletach znajduje się po lewej stronie, tak jak na komputerze, gdy opcja **Pokaż wstążkę** jest włączona. Telefony domyślnie nie mają wstążki. Uruchamiaj jej akcje z [[Paleta poleceń|palety poleceń]] lub dodaj je do [[Nawigacja#Pasek nawigacji|paska nawigacji]].
+Na tabletach znajduje się po lewej stronie, tak jak na komputerze, gdy opcja **Pokaż wstążkę** jest włączona. Telefony domyślnie nie mają wstążki. Uruchamiaj jej akcje z [[Lista poleceń|palety poleceń]] lub dodaj je do [[Nawigacja#Pasek nawigacji|paska nawigacji]].
 
 ## Akcje
 
 Każda akcja jest reprezentowana przez ikonę na wstążce. Najechanie na te ikony wyświetli podpowiedź, a kliknięcie ich aktywuje powiązaną akcję. Na urządzeniach mobilnych możesz dotknąć tych ikon, aby je aktywować.
 
-Gdy wstążka jest ukryta, możesz uruchomić większość jej akcji z [[Paleta poleceń|palety poleceń]]. Przełącznik sejfów, pomoc i [[Ustawienia]] znajdują się w [[Zarządzaj sejfami|profilu sejfu]] na dole lewego panelu bocznego.
+Gdy wstążka jest ukryta, możesz uruchomić większość jej akcji z [[Lista poleceń|palety poleceń]]. Przełącznik sejfów, pomoc i [[Ustawienia]] znajdują się w [[Zarządzaj sejfami|profilu sejfu]] na dole lewego panelu bocznego.
 
 ## Dostosowywanie wstążki
 
@@ -55,11 +55,11 @@ W mobilnej wersji Obsidian możesz wykonywać akcje szybkiego dostępu, zmienia�
 
 1. Otwórz **[[Ustawienia]]** Obsidian ![[lucide-cog.svg#icon]].
 2. Wybierz **Interfejs**.
-3. Wybierz **Konfiguracja menu wstążki**.
+3. Wybierz **Wstążka**.
 
 #### Szybki dostęp
 
-Domyślnie opcja szybkiego dostępu jest ustawiona na „Otwórz menu wstążki" przy *krótkim naciśnięciu*. Jeśli wybierzesz inną opcję jako szybki dostęp:
+Domyślnie opcja szybkiego dostępu jest ustawiona na „Otwórz menu wstążki” przy *krótkim naciśnięciu*. Jeśli wybierzesz inną opcję jako szybki dostęp:
 
 - Wybrana opcja zostanie uruchomiona *krótkim naciśnięciem*.
 - Dostęp do menu wstążki zmieni się na *długie naciśnięcie*.

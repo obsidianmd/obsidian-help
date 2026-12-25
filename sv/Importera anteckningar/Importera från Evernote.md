@@ -12,8 +12,8 @@ Obsidian använder Evernotes exportformat `.enex`-filer.
 Du kan hitta Evernotes instruktioner för att exportera din data [på Evernotes webbplats](https://help.evernote.com/hc/en-us/articles/209005557-Export-notes-and-notebooks-as-ENEX-or-HTML). Denna metod låter dig exportera hela anteckningsböcker i skrivbordsklienten.
 
 1. Gå till skärmen för anteckningsböcker.
-2. Klicka på **Fler alternativ** ( `•••` ) och välj **Exportera anteckningsbok...**
-3. Välj **ENEX** som filformat.
+2. Klicka på **Fler åtgärder** ( `•••` ) och välj **Exportera anteckningsbok...**
+3. Markera **ENEX** som filformat.
 3. Välj en plats för din exporterade `.enex`-fil.
 
 ## Importera din Evernote-data till Obsidian
@@ -21,15 +21,15 @@ Du kan hitta Evernotes instruktioner för att exportera din data [på Evernotes 
 Du behöver det officiella Obsidian-tillägget [[Importerare]], som du kan [installera här](obsidian://show-plugin?id=obsidian-importer).
 
 1. Öppna **[[Inställningar]]**.
-2. Gå till **Gemenskapstillägg** och [installera Importerare](obsidian://show-plugin?id=obsidian-importer).
+2. Gå till **Användartillägg** och [installera Importerare](obsidian://show-plugin?id=obsidian-importer).
 3. Aktivera Importerare-tillägget.
-4. Öppna **Importerare**-tillägget via kommandopaletten eller ribbon-ikonen.
+4. Öppna Importerare i Inställningar eller via [[Kommandopalett|kommandopaletten]].
 5. Under **Filformat** välj **Evernote (.enex)**.
-6. Välj platsen för din Evernote-säkerhetskopia.
-7. Klicka på **Importera** och vänta tills importen är klar.
-8. Du är klar!
+6. Markera platsen där din Evernote-säkerhetskopia finns.
+7. Markera **Importera** för att granska den genererade mallen och förhandsgranska exempel från dina anteckningar.
+8. Markera **Importera** igen och vänta tills importen är klar.
 
-## Avancerade importalternativ
+## Importinställningar
 
 ### Behåll tagghierarkin
 
@@ -43,7 +43,7 @@ ParentTag
 Vad du behöver göra för att behålla taggrelationer i Obsidian är:
 
 1. Högerklicka på ChildTag.
-2. Välj "Byt namn."
+2. Markera "Byt namn."
 3. Byt namn till `ParentTag/ChildTag`.
 
 ### Hantera anteckningsboksstackar
@@ -54,6 +54,8 @@ Anta att du har en anteckningsbok som heter ```NotebookA``` i en stack som heter
 
 Detta resulterar i att de konverterade anteckningarna genereras i mappen Stack1/NotebookA.
 
-### Fler alternativ
+## Mallar
 
-För mer avancerade importalternativ från Evernote kan du också prova att [importera via Yarle](https://github.com/akosbalasko/yarle).
+Använd [[Mallar för Importer|mallar för Importer]] för att helt konfigurera hur din Evernote-data importeras.
+
+![[Mallar för Importer#Variabler]]

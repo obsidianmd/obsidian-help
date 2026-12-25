@@ -16,7 +16,7 @@ Ada beberapa cara untuk menambahkan properti ke catatan:
 
 - Gunakan [[Palet perintah|perintah]] **Tambah properti berkas**.
 - Gunakan [[Pintasan|pintasan keyboard]] **`Cmd/Ctrl+;`**.
-- Pilih **Tambah properti berkas** dari [[Menu opsi lainnya]] (dimunculkan oleh ikon tiga titik atau dengan mengklik kanan tab).
+- Pilih **Tambah properti berkas** dari [[Menu opsi lain|Menu opsi lainnya]] (dimunculkan oleh ikon tiga titik atau dengan mengklik kanan tab).
 - Ketik `---` di bagian paling awal file.
 
 Setelah Anda menambahkan properti, sebuah baris akan muncul di bagian atas file dengan dua input: _nama_ properti dan _value_ properti.
@@ -274,7 +274,7 @@ Properti bawaan berikut dapat digunakan dengan [[Pengantar Obsidian Publish|Obsi
 
 | Properti      | Deskripsi                                                                                                  |
 | ------------- | ---------------------------------------------------------------------------------------------------------- |
-| `publish`     | Lihat [[Publikasikan konten Anda#Secara otomatis memilih data untuk dipublikasikan\|Secara otomatis memilih data untuk dipublikasikan]]. |
+| `publish`     | Lihat [[Publikasikan konten Anda#Memilih data untuk dipublikasikan secara otomatis\|Secara otomatis memilih data untuk dipublikasikan]]. |
 | `permalink`   | Lihat [[Permalink\|Permalink]].                                                                            |
 | `description` | Lihat [[Pratinjau tautan media sosial#Deskripsi\|Deskripsi]].                                              |
 | `image`       | Lihat [[Pratinjau tautan media sosial#Gambar\|Gambar]].                                                    |

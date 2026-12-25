@@ -337,7 +337,7 @@ Sertakan ikon dan gambar ketika memudahkan untuk menjelaskan hal-hal yang sulit 
 ![[Style-guide-zoomed-example.png#interface|300]]
 
 - Gambar harus dalam format `.png` atau `.svg`.
-- Jika gambar terlihat terlalu besar di catatan, perkecil di luar Obsidian, atau sesuaikan dimensinya seperti yang dijelaskan di [[Sematkan file#Sematkan gambar dalam catatan|menyematkan gambar dalam catatan]].
+- Jika gambar terlihat terlalu besar di catatan, perkecil di luar Obsidian, atau sesuaikan dimensinya seperti yang dijelaskan di [[Sematkan file#Menyematkan gambar di catatan|menyematkan gambar dalam catatan]].
 - Dalam kasus langka, Anda mungkin ingin menempatkan gambar yang sangat besar atau kompleks dalam [[Callout#Callout yang dapat dilipat|callout yang dilipat]].
 - Untuk jendela pop-up atau modal, gambar harus menunjukkan seluruh jendela aplikasi Obsidian.
  ![[Style-guide-modal-example.png#interface]]
@@ -346,7 +346,7 @@ Sertakan ikon dan gambar ketika memudahkan untuk menjelaskan hal-hal yang sulit 
 
 Ikon [Lucide](https://lucide.dev/icons/) dan ikon kustom Obsidian dapat digunakan bersama elemen detail untuk memberikan representasi visual dari sebuah fitur.
 
-**Contoh:** Di [[Penjelajah file]], pilih **Folder baru** ![[lucide-folder-plus.svg#icon]] untuk membuat folder.
+**Contoh:** Di [[Penjelajah berkas|Penjelajah file]], pilih **Folder baru** ![[lucide-folder-plus.svg#icon]] untuk membuat folder.
 
 **Panduan untuk ikon**
 

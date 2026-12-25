@@ -10,11 +10,11 @@ Työtila on pääsäilö kaikille komponenteille, jotka muodostavat Obsidianin k
 
 Obsidianin työpöytäsovelluksessa työtila sisältää:
 
-- [[Nauha]], joka kulkee pystysuunnassa sovelluksen vasemmassa laidassa
+- [[Nauha]], joka kulkee pystysuunnassa sovelluksen vasemmassa laidassa, kun se on käytössä
 - [[Sivupalkki|Sivupalkit]] vasemmalla ja oikealla puolella (voidaan kutistaa)
     - [[Sivupalkki#Välilehtiryhmät|Sivupalkin välilehtiryhmät]] (voidaan jakaa pystysuunnassa)
     - [[Sivupalkki#Välilehdet|Sivupalkin välilehdet]]
-- [[Välilehdet#Järjestä välilehdet ja ikkunat|Välilehtiryhmät]] keskimmäisellä sisältöalueella (voidaan jakaa pysty- tai vaakasuunnassa)
+- [[Välilehdet#Järjestä välilehtiä ja ikkunoita|Välilehtiryhmät]] keskimmäisellä sisältöalueella (voidaan jakaa pysty- tai vaakasuunnassa)
     - [[Välilehdet]]
     - [[Lisää vaihtoehtoja -valikko]] jokaisen muistiinpanon oikeassa yläkulmassa
 - [[Tilarivi]] oikeassa alakulmassa

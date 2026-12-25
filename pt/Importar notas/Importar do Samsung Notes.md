@@ -24,8 +24,8 @@ Vai precisar do plugin oficial [[Importador]] do Obsidian, que pode [instalar aq
 1. Abra as **[[Definições]]**.
 2. Vá a **Plugins da comunidade** e [instale o Importador](obsidian://show-plugin?id=obsidian-importer).
 3. Ative o plugin Importador.
-4. Abra o plugin **Importador** utilizando a paleta de comandos ou o ícone na barra de ferramentas.
-5. Em **Formatação do ficheiro**, escolha **Samsung Notes (.sdocx)**.
+4. Abra o Importador nas Definições ou utilizando a [[Paleta de comando|paleta de comandos]].
+5. Em **Formato do ficheiro**, escolha **Samsung Notes (.sdocx)**.
 6. Selecione os seus ficheiros `.sdocx`, ou um ficheiro `.zip` que os contenha.
 7. Selecione **Importar** para rever o modelo gerado e pré-visualizar exemplos das suas notas.
 8. Selecione **Importar** novamente e aguarde que a importação termine.

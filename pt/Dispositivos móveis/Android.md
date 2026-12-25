@@ -6,7 +6,7 @@ aliases:
 A aplicação móvel Obsidian para Android traz poderosas capacidades de tomada de notas para o seu dispositivo Android. Pode transferi-la a partir do [Google Play](https://play.google.com/store/apps/details?id=md.obsidian) ou como um [ficheiro APK](https://obsidian.md/download).
 Suporta versões do Android 6.0 e superiores.
 
-Esta página cobre funcionalidades específicas do Android, incluindo widgets, mosaicos de Definições Rápidas e atalhos.
+Esta página cobre funcionalidades específicas do Android, incluindo opções de armazenamento do cofre, mosaicos de Definições Rápidas e atalhos da aplicação. Consulte também [[Widgets]] e [[Captura rápida]].
 
 ## Sincronizar
 
@@ -37,63 +37,13 @@ Com esta opção pode utilizar o [[Introdução ao Obsidian Sync|Obsidian Sync]]
 > [!warning] Desinstalar o Obsidian eliminará as suas notas locais se estiver a utilizar o armazenamento da aplicação
 > Se utilizar a opção **Armazenamento da aplicação**, os dados do seu cofre local serão eliminados se desinstalar a aplicação. Os dados do seu cofre Obsidian noutros dispositivos não serão eliminados.
 
-## Widgets
-
-O Obsidian para Android oferece várias opções de widgets para aceder rapidamente aos seus cofres e notas a partir do ecrã inicial. Os widgets disponíveis incluem:
-
-- **Ver nota** — Mostrar uma nota e o seu conteúdo no ecrã inicial. O widget renderiza formatação Markdown comum, oculta metadados iniciais e tem um limite de 500 linhas. Toque no widget para abrir a nota selecionada.
-- **Nova nota** — Criar uma nova nota num cofre.
-- **Nota diária** — Abrir a nota diária de hoje.
-- **Pesquisar** — Abrir a pesquisa num cofre.
-- **Abrir Obsidian** — Iniciar a aplicação Obsidian.
-
-### Adicionar um widget
-
-1. Toque e mantenha premido numa área vazia do ecrã inicial.
-2. Selecione **Widgets**.
-3. Encontre o Obsidian e selecione o widget que pretende adicionar.
-
-> [!note] Nota
-> Os widgets do Obsidian podem ser redimensionados e têm por predefinição o tamanho 2x1. Para redimensionar um widget, toque e mantenha premido, depois arraste as pegas de redimensionamento.
-
-Pode adicionar múltiplos widgets do mesmo tipo para abrir diferentes notas ou executar diferentes pesquisas.
-
-### Personalizar widgets
-
-Para configurar um widget, toque e mantenha premido no ecrã inicial, depois selecione **Editar** ou **Configurar**.
-
-> [!note] Nota
-> Ao selecionar um cofre, escolha um da lista ou selecione **Cofre atualmente aberto** para utilizar o cofre que estiver aberto quando usar o widget.
->
-> **Cofre atualmente aberto** está disponível para os widgets Nova nota, Nota diária e Pesquisar.
->
-> ![[android-currently-open-vault-selection.png|400]]
-
-Opções de configuração do widget **Ver nota**:
-
-![[android-view-note-configuration.png|400]]
-
-Opções de configuração do widget **Nova nota**:
-
-![[android-new-note-configuration.png|400]]
-
-Opções de configuração do widget **Nota diária**:
-
-![[android-daily-note-configuration.png|400]]
-
-Opções de configuração do widget **Pesquisar**:
-
-![[android-search-configuration.png|400]]
-
-> [!note] Atualizar a partir de uma versão anterior
-> Widgets criados numa versão anterior podem mostrar **Toque para abrir o Obsidian uma vez para atualizar**. Abra o Obsidian para concluir a atualização.
-
 ## Mosaicos de Definições Rápidas
 
 Requer Android 7.0 ou superior.
 
 Adicione um mosaico de Definições Rápidas do Obsidian para acesso rápido à aplicação a partir da cortina de notificações.
 
+- **Captura rápida 1–4** — Abrir [[Captura rápida]] utilizando uma localização de captura ou um tipo de captura configurado.
 - **Abrir nota** — Abrir uma nota específica.
 - **Nova nota** — Criar uma nova nota.
 - **Nota diária** — Abrir a nota diária de hoje.
@@ -124,14 +74,14 @@ O Obsidian fornece atalhos da aplicação que pode aceder de várias formas:
 
 - Tocar e manter premido o ícone da aplicação Obsidian.
 - Arrastar um atalho para o ecrã inicial.
-- Pesquisar por Obsidian no seu launcher.
+- Pesquisar por Obsidian no seu iniciador de aplicações.
 
 Atalhos disponíveis:
 
 - **Nova nota** — Criar uma nova nota no seu cofre.
 - **Gerir cofres** — Abrir o seletor de cofres para mudar de cofre.
-- **Hoje** — Abrir a nota diária de hoje. (Requer o plugin principal Notas Diárias)
-- **Nova nota única** — Criar uma nova nota única. (Requer o plugin principal Criador de Notas Únicas)
+- **Hoje** — Abrir a nota diária de hoje. (Requer o plugin base Notas diárias)
+- **Nova nota única** — Criar uma nova nota única. (Requer o plugin base Criador de notas únicas)
 
 ![[android-app-shortcuts.png|400]]
 

@@ -49,7 +49,7 @@ Pentru a comuta la *Live Preview*:
 - Sau apăsați `Ctrl+E` (`Cmd+E` pe macOS).
 - Sau folosiți [[Paleta de comenzi|comanda]] **Comutați modul de citire**.
 
-> [!tip] În multe cazuri, Live Preview poate elimina necesitatea de a comuta la [[#Reading view|modul de citire]].
+> [!tip] În multe cazuri, Live Preview poate elimina necesitatea de a comuta la [[#Modul de citire|modul de citire]].
 
 ### Modul sursă
 

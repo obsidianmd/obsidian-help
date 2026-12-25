@@ -4,7 +4,7 @@ publish: true
 mobile: true
 description: 'Bu sayfa, Sync ayarlarını açıklar ve hangi dosyaların senkronize edileceğini seçmenizde size rehberlik eder.'
 ---
-[[Planlar ve depolama limitleri#Yeni bir uzak kasa oluştur|Bir uzak kasa oluşturduğunuzda]] ve [[Obsidian Sync kurulumu#Uzak kasaya bağlanma|ona bağlandığınızda]], Sync çekirdek eklentisi uzak kasanızı yönetme merkezi haline gelir.
+[[Planlar ve depolama limitleri#Yeni bir uzak kasa oluşturma|Bir uzak kasa oluşturduğunuzda]] ve [[Obsidian Sync kurulumu#Uzak kasaya bağlanma|ona bağlandığınızda]], Sync çekirdek eklentisi uzak kasanızı yönetme merkezi haline gelir.
 
 ## Sync ayarları
 
@@ -18,7 +18,7 @@ Bu bölüm, şu anda bağlı olduğunuz uzak kasayı gösterir. Uzak kasadan ba�
 Uzak kasanın mevcut senkronizasyon durumunu gösterir. Bu bölüm, duruma bağlı olarak bir **Dur** veya **Devam et** düğmesi içerir.
 
 **Cihaz Adı**  
-Şu anda senkronize eden cihaza benzersiz bir ad atayın. Bu, [[Durum simgesi ve mesajlar#Senkronizasyon etkinliği günlüğü|senkronizasyon günlüğünde]] aktiviteyi takip etmeye yardımcı olur. Bu ayar, [[#Seçici senkronizasyon]] gibi cihaza özeldir.
+Şu anda senkronize eden cihaza benzersiz bir ad atayın. Bu, [[Durum simgesi ve mesajlar#Sync etkinlik günlüğü|senkronizasyon günlüğünde]] aktiviteyi takip etmeye yardımcı olur. Bu ayar, [[#Seçici senkronizasyon]] gibi cihaza özeldir.
 
 **[[#Çakışma çözümleme]]**
 Bir dosyayı birden fazla cihazda değiştirdiğinizde çakışmaların nasıl çözüleceğini seçin. Bu ayar, [[#Seçici senkronizasyon]] gibi cihaza özeldir.
@@ -33,7 +33,7 @@ Sync depolama alanınızın ne kadarının kullanıldığını gösteren bir ile
 > Sunucu tarafı işleme nedeniyle mevcut kullanımın güncellenmesi 30 dakikaya kadar sürebilir.
 
 **Destek ekibiyle iletişime geçin**  
-[[Yardım ve destek#Obsidian desteğiyle iletişime geçme|Obsidian desteğiyle iletişime geçme]] talimatlarını sağlar; **Hata ayıklama bilgisini kopyala** ve **E-posta desteği** seçeneklerini içerir.
+[[Yardım ve destek#Obsidian desteğiyle iletişime geçin|Obsidian desteğiyle iletişime geçme]] talimatlarını sağlar; **Hata ayıklama bilgisini kopyala** ve **E-posta desteği** seçeneklerini içerir.
 
 ### Çakışma çözümleme
 

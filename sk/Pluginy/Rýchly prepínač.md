@@ -2,13 +2,13 @@
 permalink: plugins/quick-switcher
 description: 'Rýchly prepínač je základný doplnok, ktorý vám umožňuje vyhľadávať a otvárať poznámky iba pomocou klávesnice.'
 ---
-Rýchly prepínač je [[Vstavané pluginy|základný plugin]], ktorý vám umožňuje vyhľadávať a otvárať poznámky len pomocou klávesnice.
+Rýchly prepínač je [[Vstavané pluginy|vstavaný plugin]], ktorý vám umožňuje vyhľadávať a otvárať poznámky len pomocou klávesnice.
 
 ## Otvorenie rýchleho prepínača
 
-Existuje niekoľko spôsobov, ako otvoriť rýchly prepínač, keď je povolený:
+Existuje niekoľko spôsobov, ako otvoriť rýchly prepínač, keď je zapnutý:
 - Stlačte `Ctrl+O` (alebo `Cmd+O` na macOS) na otvorenie rýchleho prepínača;
-- Na paneli nástrojov kliknite na **Otvoriť rýchly prepínač** ![[lucide-file-search.svg#icon]];
+- V počítačovej aplikácii vyberte v ponuke **Súbor** → **Rýchlo otvoriť...**;
 - Na telefónoch, keď neupravujete poznámku, vyberte ![[lucide-search.svg#icon]] v [[Navigácia#Navigačný panel|navigačnom paneli]].
 
 ## Otvorenie poznámky pomocou rýchleho prepínača
@@ -18,8 +18,8 @@ Existuje niekoľko spôsobov, ako otvoriť rýchly prepínač, keď je povolený
 3. Pomocou šípok na klávesnici prejdite na požadovanú poznámku.
 4. Stlačte `Enter` na otvorenie vybranej poznámky.
 
-> [!info] Fuzzy vyhľadávanie
-> Návrhy súborov zodpovedajú písmenám v poradí, aj keď niektoré preskočíte. Napríklad `dp` môže zodpovedať `Denná poznámka`.
+> [!info] Približná zhoda
+> Návrhy súborov zodpovedajú písmenám v poradí, aj keď niektoré preskočíte. Napríklad `dn` môže zodpovedať `Denné poznámky`.
 
 Ak text nezodpovedá žiadnym poznámkam, môžete stlačiť `Enter` na vytvorenie poznámky s daným názvom. Aj keď text zodpovedá jednej alebo viacerým podobným poznámkam, stále môžete vytvoriť poznámku s presným názvom stlačením `Shift+Enter`.
 
@@ -30,14 +30,14 @@ Vybranú poznámku môžete otvoriť v novej karte stlačením `Ctrl+Enter` (ale
 
 
 > [!info] Vylúčené súbory
-> Súbory zodpovedajúce vašim vzorcom [[Nastavenia#Vylúčené súbory|Vylúčené súbory]] sú vo výsledkoch rýchleho prepínača deprioritizované.
+> Súbory, ktoré zodpovedajú vzorom v nastavení [[Nastavenia#Vylúčené súbory|Vylúčené súbory]], majú vo výsledkoch rýchleho prepínača nižšiu prioritu.
 
 ## Vyhľadávanie v ponuke súboru
 
 Môžete vykonať akciu so súborom, napríklad ho premenovať alebo presunúť, bez toho, aby ste ho najskôr otvárali.
 
 1. [[#Otvorenie rýchleho prepínača]] a nájdite súbor.
-2. Stlačte šípku `Vpravo` na vyhľadávanie v ponuke súboru. Na iPhone s [[Mobilná aplikácia#Native interface|natívnym rozhraním]] potiahnite prstom vľavo na súbore.
+2. Stlačte šípku `Vpravo` na vyhľadávanie v ponuke súboru. Na iPhone s [[Mobilná aplikácia#Natívne rozhranie|natívnym rozhraním]] potiahnite prstom vľavo na súbore.
 3. Napíšte text na nájdenie akcie a potom ju vyberte alebo stlačte `Enter`.
 
 Na vyhľadávanie v ponuke aktívneho súboru spustite **Rýchly prepínač: Hľadať v ponuke aktuálneho súboru** z [[Paleta príkazov|palety príkazov]].

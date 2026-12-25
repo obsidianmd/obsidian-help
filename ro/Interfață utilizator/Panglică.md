@@ -61,17 +61,17 @@ Pentru a afișa panglica în partea stângă a ferestrei, folosiți oricare din 
 
 #### Acces rapid
 
-Implicit, opțiunea de acces rapid este setată la „Deschide meniul panglicii" la o *apăsare scurtă*. Dacă alegeți o altă opțiune ca acces rapid:
+Implicit, opțiunea de acces rapid este setată la „Deschide meniul panglică” la o *apăsare scurtă*. Dacă alegeți o altă opțiune ca acces rapid:
 
 - Opțiunea selectată va fi declanșată printr-o *apăsare scurtă*.
 - Accesul la meniul panglicii se va schimba într-o *apăsare lungă*.
 
-> [!info] Opțiunile de acces rapid depind de setările Obsidian și de modulele de bază pe care le aveți activate.
+> [!info] Opțiunile de acces rapid depind de setările Obsidian și de modulele integrate pe care le aveți activate.
 
 #### Reordonare și vizibilitate
 
 Pentru a schimba ordinea elementelor din meniul panglicii, apăsați și țineți butonul de **tragere și plasare** ![[lucide-menu.svg#icon]] și mutați elementul selectat în sus sau în jos.
 
-Puteți afișa sau ascunde elemente din meniul panglicii folosind butoanele roșu **elimină** ![[lucide-minus-circle.svg#icon]] sau verde **adaugă** ![[lucide-plus-circle.svg#icon]] pentru a le comuta vizibilitatea.
+Puteți afișa sau ascunde elemente din meniul panglicii folosind butonul roșu **Elimină** ![[lucide-minus-circle.svg#icon]] sau butonul verde **Adăugați** ![[lucide-plus-circle.svg#icon]] pentru a le comuta vizibilitatea.
  
  ![[ribbon-rearrange-visibility.jpeg#interface]]

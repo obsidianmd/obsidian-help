@@ -76,7 +76,7 @@ Par exemple, `[[#Prévisualiser un fichier lié]]` créera un lien vers [[#Prév
 
 Pour lier un entête dans une autre note, ajoutez un dièse (`#`) à la fin de la destination du lien, suivi du texte de l'entête.
 
-Par exemple, `[[À propos d'Obsidian#Les liens sont des citoyens de première classe]]` créera un lien vers [[À propos d'Obsidian#Les liens sont des citoyens de première classe]].
+Par exemple, `[[À propos d'Obsidian#Les liens sont des éléments de premier ordre]]` créera un lien vers [[À propos d'Obsidian#Les liens sont des éléments de premier ordre]].
 
 **Lier des sous-entêtes**
 

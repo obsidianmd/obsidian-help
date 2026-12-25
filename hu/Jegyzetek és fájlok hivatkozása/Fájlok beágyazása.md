@@ -18,7 +18,7 @@ Jegyzet beágyazásához:
 ![[Belső hivatkozások]]
 ```
 
-Beágyazhat hivatkozásokat [[Belső hivatkozások#Hivatkozás egy jegyzet fejlécére|fejlécekre]] és [[Belső hivatkozások#Hivatkozás egy jegyzet blokkjára|blokkokra]] is.
+Beágyazhat hivatkozásokat [[Belső hivatkozások#Hivatkozás egy jegyzet fejlécére|fejlécekre]] és [[Belső hivatkozások#Hivatkozás egy blokk-ra a jegyzetben|blokkokra]] is.
 
 ```md
 ![[Belső hivatkozások#^b15695]]
@@ -106,7 +106,7 @@ A PDF-ek megtekintéséről és kereséséről további információkért lásd:
 
 ## Vászon beágyazása egy jegyzetbe
 
-Egy [[Vászon|vászon]] beágyazásához:
+Egy [[Canvas|vászon]] beágyazásához:
 
 ```md
 ![[My canvas.canvas]]
@@ -117,7 +117,7 @@ Egy [[Vászon|vászon]] beágyazásához:
 
 ## Lista beágyazása egy jegyzetbe
 
-Egy lista beágyazásához egy másik jegyzetből először adjon hozzá egy [[Belső hivatkozások#Hivatkozás egy jegyzet blokkjára|blokk-azonosítót]] a listához:
+Egy lista beágyazásához egy másik jegyzetből először adjon hozzá egy [[Belső hivatkozások#Hivatkozás egy blokk-ra a jegyzetben|blokk-azonosítót]] a listához:
 
 ```md
 

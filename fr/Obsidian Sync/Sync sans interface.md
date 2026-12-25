@@ -8,7 +8,7 @@ localized: '2026-03-18'
 ---
 [[Introduction à Obsidian Sync|Obsidian Sync]] propose un client sans interface pour synchroniser des coffres sans utiliser l'application de bureau. Utile pour les pipelines CI, les agents et les flux de travail automatisés. Synchronisez les dernières modifications ou maintenez les fichiers continuellement à jour.
 
-Installez [[Sync sans interface|Obsidian Headless]] **(bêta ouverte)** pour interagir avec [[Introduction à Obsidian Sync|Obsidian Sync]] depuis la ligne de commande sans l'application de bureau Obsidian. Sync sans interface utilise les mêmes [[Sécurité et confidentialité|protections de chiffrement et de confidentialité]] que l'application de bureau, y compris le chiffrement de bout en bout.
+Installez [[Obsidian Headless]] **(bêta ouverte)** pour interagir avec [[Introduction à Obsidian Sync|Obsidian Sync]] depuis la ligne de commande sans l'application de bureau Obsidian. Sync sans interface utilise les mêmes [[Sécurité et confidentialité|protections de chiffrement et de confidentialité]] que l'application de bureau, y compris le chiffrement de bout en bout.
 
 ## Démarrage rapide
 
@@ -16,7 +16,7 @@ Installez [[Sync sans interface|Obsidian Headless]] **(bêta ouverte)** pour int
 > 1. Sauvegardez toujours vos données avant de commencer au cas où quelque chose d'inattendu se produirait.
 > 2. N'utilisez pas *simultanément* la synchronisation de l'application de bureau et Sync sans interface sur le même appareil, car cela peut provoquer des conflits de données. N'utilisez qu'une seule méthode de synchronisation par appareil.
 
-Installez [[Sync sans interface|Obsidian Headless]] **(bêta ouverte)** :
+Installez [[Obsidian Headless]] **(bêta ouverte)** :
 
 ```shell
 npm install -g obsidian-headless

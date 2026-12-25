@@ -61,8 +61,8 @@ Jednoduché porovnávanie spustí šablónu, ak aktuálna URL stránky *začína
 - `schema:@Recipe.name` sa zhoduje so stránkami, kde je prítomný `@Recipe.name`.
 - `schema:@Recipe.name=Cookie` sa zhoduje so stránkami, kde `@Recipe.name` je "Cookie".
 
-Hodnoty schema.org sa dajú tiež použiť na [[Premenné#Schema.org variables|predvyplnenie dát v šablónach]].
+Hodnoty schema.org sa dajú tiež použiť na [[Premenné#Premenné Schema.org|predvyplnenie dát v šablónach]].
 
 ### Kontext interpretera
 
-Keď je povolená [[Interpretácia webových stránok|Interpretácia]], môžete použiť [[Premenné#Prompt variables|premenné výziev]] na extrahovanie obsahu stránky pomocou prirodzeného jazyka. Pre každú šablónu môžete definovať [[Interpretácia webových stránok#Context|kontext]], ku ktorému má interpreter prístup.
+Keď je povolená [[Interpretácia webových stránok|Interpretácia]], môžete použiť [[Premenné#Promptové premenné|premenné výziev]] na extrahovanie obsahu stránky pomocou prirodzeného jazyka. Pre každú šablónu môžete definovať [[Interpretácia webových stránok#Context|kontext]], ku ktorému má interpreter prístup.

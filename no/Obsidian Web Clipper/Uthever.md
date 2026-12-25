@@ -11,13 +11,13 @@ Uthevinger kan lagres til Obsidian ved hjelp av utvidelsen. Du kan definere uthe
 
 ## Bruk utheveren
 
-Utheveren kan brukes på aktive nettsider eller [[Lesevisning]]. I Reader-visningen gir det å opprette et tekstutvalg deg muligheten til å utheve det.
+Utheveren kan brukes på aktive nettsider eller i [[Lesevisning]]. Når du markerer tekst i leservisningen, får du muligheten til å utheve den.
 
 Du kan også automatisk legge utvalg til uthevingene dine ved å aktivere utheveren:
 
-- Uthever-ikonet i utvidelsespanelet eller Reader-verktøylinjen.
-- Hurtigtaster, for å aktivere utvidelsen fra tastaturet.
-- Kontekstmeny, ved å høyreklikke på nettsiden du besøker.
+- ![[lucide-highlighter.svg#icon]] **Utheverikonet** i utvidelsespanelet eller på verktøylinjen i leservisningen.
+- **Hurtigtast** som kan tilpasses i utvidelsesinnstillingene.
+- **Kontekstmeny** ved å høyreklikke på nettsiden du besøker.
 
 Når utheveren er slått på, vil all valgt tekst, bilder og elementer bli lagt til uthevingene dine. Alle metodene ovenfor lar deg også avslutte utheveren.
 
@@ -26,8 +26,8 @@ Når utheveren er slått på, vil all valgt tekst, bilder og elementer bli lagt 
 Det er tre alternativer for hvordan uthevinger settes inn i de utklipte notatene dine:
 
 - **Uthev innhold på siden** — legger uthevinger direkte inn i teksten med [[Obsidian Flavored Markdown|syntaksen]] `==highlight==`.
-- **Erstatt notatinnhold** — returnerer en liste med uthevinger, uten noe av sideinnholdet.
-- **Ingen uthevinger** — returnerer det opprinnelige innholdet uten uthevinger.
+- **Erstatt innholdet på siden** — returnerer en liste med uthevinger, uten noe av sideinnholdet.
+- **Gjør ingenting** — returnerer det opprinnelige innholdet uten uthevinger.
  
 Disse alternativene endrer `{{content}}`-[[Variabler|variabelen]] i malen din. Du kan også legge uthevinger direkte inn i malen din ved å bruke `{{highlights}}`-variabelen, for eksempel:
 

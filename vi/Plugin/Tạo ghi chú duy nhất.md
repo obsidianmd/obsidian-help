@@ -9,13 +9,7 @@ Ví dụ, nếu bạn tạo một ghi chú mới lúc 09:45 ngày 1 tháng 1 nă
 
 ## Tạo một ghi chú duy nhất
 
-**Thanh công cụ:**
-
-- Trong thanh công cụ, nhấp **Tạo ghi chú mới duy nhất** ![[obsidian-icon-sheets-in-box.svg#icon]].
-
-**Bảng lệnh:**
-
-1. Nhấn `Ctrl+P` (hoặc `Cmd+P` trên macOS) để mở [[Khay lệnh|Bảng lệnh]].
+1. Nhấn `Ctrl+P` (hoặc `Cmd+P` trên macOS) để mở [[Khay lệnh]].
 2. Tìm kiếm lệnh **Tạo ghi chú mới duy nhất**.
 3. Nhấn `Enter` khi lệnh được chọn.
 
@@ -25,6 +19,6 @@ Theo mặc định, các ghi chú duy nhất mới sẽ trống. Để sử dụ
 
 - Mở **[[Cài đặt]]**.
 - Trong thanh bên, nhấp **Plugin cốt lõi → Tạo ghi chú duy nhất**.
-- Trong **Vị trí tập tin mẫu**, nhập tệp bạn muốn sử dụng làm mẫu.
+- Trong **Vị trí tệp mẫu**, nhập tệp bạn muốn sử dụng làm mẫu.
 
-Để biết thêm thông tin về cách viết mẫu, hãy tham khảo [[Plugin/Mẫu|Mẫu]].
+Để biết thêm thông tin về cách viết mẫu, hãy tham khảo [[Mẫu]].

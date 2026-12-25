@@ -18,7 +18,7 @@ Esteu utilitzant un [[Connectors de la comunitat|connector de la comunitat]] que
 
 **Rebo un error de xarxa estrany, i tinc un lloc Publish molt gran.**
 
-Probablement necessitem examinar la vostra base de dades. Si us plau, [[Ajuda i suport#Contacta amb el suport d'Obsidian|contacteu amb el suport d'Obsidian]] per obtenir assistència.
+Probablement necessitem examinar la vostra base de dades. Si us plau, [[Ajuda i suport#Contactar amb el suport d'Obsidian|contacteu amb el suport d'Obsidian]] per obtenir assistència.
 
 ## CSS i temes
 

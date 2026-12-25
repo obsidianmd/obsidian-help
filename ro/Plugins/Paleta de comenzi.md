@@ -3,17 +3,17 @@ permalink: plugins/command-palette
 aliases:
   - Command palette
 ---
-Modulul [[Module de bază|Paleta de comenzi]] îți permite să rulezi orice comandă direct de la tastatură. De asemenea, îți permite să explorezi toate comenzile disponibile și [[Combinații de taste|combinațiile de taste]] ale acestora.
+[[Module de bază|Modulul]] Paleta de comenzi îți permite să rulezi orice comandă direct de la tastatură. De asemenea, îți permite să explorezi toate comenzile disponibile și [[Combinații de taste|combinațiile de taste]] ale acestora.
 
 Pentru a rula o comandă din Paleta de comenzi:
 
-1. Apasă `Ctrl+P` (sau `Cmd+P` pe macOS) pentru a deschide Paleta de comenzi. O poți deschide și din [[Panglică|Panglică]] cu pictograma Paletei de comenzi ![[lucide-terminal.svg#icon]]. 
+1. Apasă `Ctrl+P` (sau `Cmd+P` pe macOS) pentru a deschide Paleta de comenzi.
 2. Scrie numele comenzii pe care vrei să o rulezi.
 3. Navighează la comandă folosind săgețile de la tastatură.
 4. Apasă `Enter`.
 
 > [!tip] Sfat
-> Paleta de comenzi acceptă _potrivire aproximativă_ (fuzzy matching), permițându-ți să cauți comenzi chiar dacă nu le știi numele exact. De exemplu, scriind „scf” vei găsi comanda **S**alvează fișierul **c**urrent (**S**ave **c**urrent **f**ile).
+> Paleta de comenzi acceptă _potrivire aproximativă_, permițându-ți să cauți comenzi chiar dacă nu le știi numele exact. De exemplu, scriind „scf” vei găsi comanda „Salvează fișierul curent” (**S**ave **c**urrent **f**ile).
 
 Unele comenzi pot fi găsite și căutând alte cuvinte cu același sens. De exemplu, dacă scrii „preferences”, vei găsi comanda **Deschideți setările**. Chiar dacă Obsidian este afișat în altă limbă, poți găsi comenzile integrate după numele lor în engleză.
 
@@ -24,7 +24,7 @@ Unele comenzi pot fi găsite și căutând alte cuvinte cu același sens. De exe
 Poți fixa comenzile folosite frecvent în partea de sus a Paletei de comenzi pentru a le accesa rapid fără să fie nevoie să le scrii numele.
 
 > [!tip] Sfat
-> Dacă vrei să rulezi rapid comenzi folosite frecvent, poți și [[Combinații de taste#Set a hotkey|să le setezi combinații de taste]].
+> Dacă vrei să rulezi rapid comenzi folosite frecvent, poți și [[Combinații de taste#Setarea unei combinații de taste|să le setezi combinații de taste]].
 
 ### Fixează o comandă
 
@@ -35,13 +35,13 @@ Pentru comenzile fixate, același meniu include opțiunea **Anulați fixarea**. 
 Pentru a fixa o comandă din setări:
 
 1. Deschide **[[Setări]]**.
-2. În bara laterală, dă clic pe **Command palette** sub **Opțiunile modulului**.
-3. Lângă **New pinned command**, dă clic pe **Select a command**.
+2. În bara laterală, dă clic pe **Paleta de comenzi** sub **Opțiunile modulului**.
+3. Lângă **Comandă fixată nouă**, dă clic pe **Selectează o comandă**.
 4. Selectează comanda pe care vrei să o fixezi din listă.
 5. Apasă `Enter`.
 
 ### Anulează fixarea unei comenzi
 
 1. Deschide **[[Setări]]**.
-2. În bara laterală, dă clic pe **Command palette** sub **Opțiunile modulului**.
-3. Sub **Pinned commands**, dă clic pe pictograma cruce de lângă comanda pe care vrei să o defixezi.
+2. În bara laterală, dă clic pe **Paleta de comenzi** sub **Opțiunile modulului**.
+3. Sub **Comenzi fixate**, dă clic pe pictograma în formă de cruce de lângă comanda pentru care vrei să anulezi fixarea.

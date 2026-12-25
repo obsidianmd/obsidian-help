@@ -8,7 +8,7 @@ A faixa de opções funciona como um espaço para comandos comuns dentro do Obsi
 
 No desktop, ela está localizada na [[Barra lateral#Abrir barras laterais escondidas|barra lateral esquerda]] e permanece visível mesmo quando a barra lateral esquerda está fechada. Novos cofres ocultam a faixa de opções no desktop. Para ativá-la, consulte [[#Mostrar a faixa de opções]].
 
-Em tablets, ela fica à esquerda, como no desktop, quando **Mostrar o menu lateral** está ativado. Celulares não possuem faixa de opções por padrão. Execute suas ações a partir da [[Paleta de comandos]], ou adicione-as à [[Navegação#Barra de navegação|barra de navegação]].
+Em tablets, ela fica à esquerda, como no desktop, quando **Mostrar a faixa de opções** está ativado. Celulares não possuem faixa de opções por padrão. Execute suas ações a partir da [[Paleta de comandos]], ou adicione-as à [[Navegação#Barra de navegação|barra de navegação]].
 
 ## Ações
 
@@ -31,17 +31,17 @@ Na versão desktop, você pode personalizar a faixa de opções da seguinte form
 
 Você pode esconder a faixa de opções de qualquer uma destas maneiras:
 
-- Clique com o botão direito na faixa de opções e selecione **Esconder fita**.
-- No menu do aplicativo, selecione **Visualizar** → **Faixa de opções**.
-- Abra **[[Configurações]]** → **Interface**, e desative **Mostrar o menu lateral**.
+- Clique com o botão direito na faixa de opções e selecione **Esconder faixa de opções**.
+- No menu do aplicativo, selecione **Visualização** → **Faixa de opções**.
+- Abra **[[Configurações]]** → **Interface**, e desative **Mostrar a faixa de opções**.
 
 #### Mostrar a faixa de opções
 
 Para mostrar a faixa de opções no lado esquerdo da janela, use qualquer uma destas opções:
 
-- No menu do aplicativo, selecione **Visualizar** → **Faixa de opções**.
+- No menu do aplicativo, selecione **Visualização** → **Faixa de opções**.
 - Clique com o botão direito no botão de alternância da barra lateral esquerda ![[obsidian-icon-side-bar-left.svg#icon]] e selecione **Faixa de opções**.
-- Abra **[[Configurações]]** → **Interface**, e ative **Mostrar o menu lateral**.
+- Abra **[[Configurações]]** → **Interface**, e ative **Mostrar a faixa de opções**.
 
 > [!tip] CSS personalizado
 > Se você está usando um tema da comunidade ou CSS personalizado, certifique-se de que ele não oculte a faixa de opções por meio de regras de estilo personalizadas.
@@ -49,7 +49,7 @@ Para mostrar a faixa de opções no lado esquerdo da janela, use qualquer uma de
 ### Celular
 
 > [!note] Interface nativa
-> Em celulares, essas configurações só aparecem quando a [[Aplicativo móvel#Native interface|interface nativa]] está desativada. Para abrir o menu da faixa de opções, selecione **Abrir menu** ![[lucide-menu.svg#icon]] no final da barra de navegação.
+> Em celulares, essas configurações só aparecem quando a [[Aplicativo móvel#Interface nativa|interface nativa]] está desativada. Para abrir o menu da faixa de opções, selecione **Abrir menu** ![[lucide-menu.svg#icon]] no final da barra de navegação.
 
 Na versão móvel do Obsidian, você pode realizar ações de acesso rápido, reorganizar itens e personalizar o menu da faixa de opções. Para acessar essas personalizações, siga estes passos:
 
@@ -59,7 +59,7 @@ Na versão móvel do Obsidian, você pode realizar ações de acesso rápido, re
 
 #### Acesso rápido
 
-Por padrão, a opção de acesso rápido está definida como "Abrir o menu lateral" com um *toque curto*. Se você escolher outra opção como seu acesso rápido:
+Por padrão, a opção de acesso rápido está definida como "Abrir a faixa de opções" com um *toque curto*. Se você escolher outra opção como seu acesso rápido:
 
 - A opção selecionada será acionada com um *toque curto*.
 - O acesso ao menu da faixa de opções mudará para um *toque longo*.

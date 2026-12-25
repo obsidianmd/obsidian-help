@@ -41,7 +41,7 @@ Web Clipper inkluderer tastaturgenveje, du kan bruge til at fremskynde dit workf
 Web Clipper-grænsefladen er opdelt i fire sektioner:
 
 1. **Overskrift** hvor du kan skifte skabeloner, slå [[Fremhævning|fremhævning]] til, [[Læser|læsetilstand]], og tilgå indstillinger.
-2. **Egenskaber** viser de [[Egenskaber|metadata]], der er udtrukket fra siden, som vil blive gemt som [[Egenskaber]] i Obsidian.
+2. **Egenskaber** viser de [[Redigering og formatering/Egenskaber|metadata]], der er udtrukket fra siden, som vil blive gemt som [[Redigering og formatering/Egenskaber|Egenskaber]] i Obsidian.
 3. **Noteindhold** der vil blive gemt i Obsidian.
 4. **Sidefod** giver dig mulighed for at vælge boks og mappe, og tilføje til Obsidian.
 

@@ -338,7 +338,7 @@ Inkluder ikoner og bilder når de gjør det enklere å forklare ting som er vans
 
 - Bilder bør være i enten `.png`- eller `.svg`-format.
 - Hvis et bilde ser for stort ut i notatet, gjør det mindre utenfor Obsidian, eller juster dimensjonene som forklart i [[Bygge inn filer#Bygg inn et bilde i et notat|innbygging av et bilde i et notat]].
-- I sjeldne tilfeller kan du plassere spesielt store eller komplekse bilder i en [[Uthevede blokker#Sammenklappbare uthevede blokker|sammenklappt uthevet blokk]].
+- I sjeldne tilfeller kan du plassere spesielt store eller komplekse bilder i en [[Uthevede blokker#Sammenleggbare uthevede blokker|sammenklappt uthevet blokk]].
 - For popup-vinduer eller modaler bør bildet vise hele Obsidian-applikasjonsvinduet.
  ![[Style-guide-modal-example.png#interface]]
 

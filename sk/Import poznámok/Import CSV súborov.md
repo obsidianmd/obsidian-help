@@ -19,7 +19,7 @@ Budete potrebovať oficiálny plugin Obsidian [[Importér]], ktorý si môžete 
 4. Otvorte Importér v Nastaveniach alebo pomocou [[Paleta príkazov|palety príkazov]].
 5. Pod **Formátovať súbor** vyberte **CSV (.csv).**
 6. Vyberte umiestnenie vášho CSV súboru.
-7. Vyberte **Import** na konfiguráciu toho, ako budú dáta vo vašom CSV súbore konvertované na poznámky s [[Vlastnosti|vlastnosťami]].
+7. Vyberte **Import** na konfiguráciu toho, ako budú dáta vo vašom CSV súbore konvertované na poznámky s [[Úprava a formátovanie/Vlastnosti|vlastnosťami]].
 8. Vyberte **Pokračovať** na kontrolu vygenerovanej šablóny a náhľad príkladov z vašich riadkov.
 9. Vyberte **Import** a počkajte, kým sa import dokončí.
 

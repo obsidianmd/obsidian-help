@@ -55,7 +55,7 @@ Sur ordinateur, vous pouvez également faire un clic droit sur l'onglet de la no
 Faites un clic droit sur un onglet pour voir tout ce qui précède, plus ces éléments.
 
 - **Fermer** ferme l'onglet.
-- **Fractionner à droite** et **Fractionner en bas** ouvrent la note dans un nouveau panneau. Voir [[Onglets#Fractionner un groupe d'onglets|Fractionner un groupe d'onglets]].
+- **Fractionner à droite** et **Fractionner en bas** ouvrent la note dans un nouveau panneau. Voir [[Onglets#Diviser un groupe d'onglets|Fractionner un groupe d'onglets]].
 - **Épingler** épingle l'onglet. Voir [[Onglets#Épingler un onglet|Épingler un onglet]].
 - **Lier avec l'onglet...** lie l'onglet à une vue telle que le graphe local ou le plan, de sorte que cette vue suive cet onglet.
 - **Déplacer vers une nouvelle fenêtre** déplace l'onglet dans sa propre fenêtre.
@@ -65,7 +65,7 @@ Faites un clic droit sur un onglet pour voir tout ce qui précède, plus ces él
 Faites un clic droit sur la marge vide à côté d'une note pour modifier la façon dont la note est affichée.
 
 - **Longueur de ligne lisible** et **Numéros de ligne** modifient le paramètre pour toutes les notes. **Numéros de ligne** n'apparaît qu'en mode édition.
-- **Titre intégré**, **Propriétés** et **Rétroliens** affichent ou masquent cette partie de la note dans l'onglet actuel, sans modifier vos paramètres. **Propriétés** n'apparaît pas en mode source, et **Rétroliens** nécessite le module Rétroliens. Voir [[Rétroliens#Afficher les rétroliens dans une note|Afficher les rétroliens dans une note]].
+- **Titre intégré**, **Propriétés** et **Rétroliens** affichent ou masquent cette partie de la note dans l'onglet actuel, sans modifier vos paramètres. **Propriétés** n'apparaît pas en mode source, et **Rétroliens** nécessite le module Rétroliens. Voir [[Rétroliens#Afficher les liens retour dans une note|Afficher les rétroliens dans une note]].
 
 ## Mobile
 

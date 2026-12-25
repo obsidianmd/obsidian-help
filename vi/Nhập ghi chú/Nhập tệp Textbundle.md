@@ -14,9 +14,9 @@ Nếu bạn đang nhập ghi chú từ một ứng dụng cụ thể, bạn có 
 Bạn sẽ cần plugin [[Trình nhập]] chính thức của Obsidian, bạn có thể [cài đặt tại đây](obsidian://show-plugin?id=obsidian-importer).
 
 1. Mở **[[Cài đặt]]**.
-2. Đi tới **Phần mở rộng từ cộng đồng** và [cài đặt Trình nhập](obsidian://show-plugin?id=obsidian-importer).
+2. Đi tới **Plugin cộng đồng** và [cài đặt Trình nhập](obsidian://show-plugin?id=obsidian-importer).
 3. Kích hoạt plugin Trình nhập.
-4. Mở plugin **Trình nhập** bằng bảng lệnh hoặc biểu tượng thanh công cụ.
+4. Mở Trình nhập trong Cài đặt hoặc dùng [[Khay lệnh|Bảng lệnh]].
 5. Dưới **Định dạng tệp** chọn **Textbundle (.textbundle, .textpack).**
 6. Chọn vị trí của các tệp Textbundle hoặc Textpack của bạn. Các tệp Zip cũng được hỗ trợ.
 7. Chọn **Nhập** để xem lại mẫu được tạo và xem trước các ví dụ từ ghi chú của bạn.
@@ -36,4 +36,4 @@ Tính năng nhập Textbundle chỉ có thể nhập một tệp Textbundle tạ
 
 Sử dụng [[Mẫu trình nhập|mẫu Trình nhập]] để cấu hình đầy đủ cách dữ liệu của bạn được nhập.
 
-![[Mẫu trình nhập#Variables]]
+![[Mẫu trình nhập#Biến]]

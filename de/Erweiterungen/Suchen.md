@@ -4,9 +4,11 @@ publish: true
 mobile: true
 description: 'Die Suche ist eine Obsidian-Erweiterung, die dir hilft, Daten in deinem Obsidian-Vault mithilfe von Suchbegriffen und Operatoren zu finden und Ergebnisse einzugrenzen.'
 ---
-Die Suche ist eine [[Obsidian-Erweiterungen|Obsidian-Erweiterung]], die dir hilft, Daten in deinem Obsidian-Vault mithilfe von Suchbegriffen und Operatoren zu finden und Ergebnisse einzugrenzen.
+Die Suche ist eine [[Obsidian-Erweiterungen|integrierte Erweiterung]], die dir hilft, Daten in deinem Obsidian-Vault mithilfe von Suchbegriffen und Operatoren zu finden und Ergebnisse einzugrenzen.
 
 Standardmäßig findest du die Suche in der linken Seitenleiste ![[lucide-search.svg#icon]]. Du kannst die Suche auch mit `Strg+Umschalt+F` (Windows/Linux) oder `Befehl+Umschalt+F` (macOS) öffnen.
+
+Um nur in der aktiven Notiz zu suchen, verwende [[Suche und Ersetze|Suchen und ersetzen]].
 
 - **Ausgewählten Text suchen**: Wenn du Text im Editor markierst und die Suche mit dem Tastenkürzel öffnest, zeigt die Suche dir die Suchergebnisse für den markierten Text an.
 - **Letzte Suchbegriffe durchsuchen**: Öffne die Suche mit einem leeren Suchbegriff, um die letzten Suchbegriffe aufzulisten. Klicke auf einen davon, um den Suchbegriff erneut zu verwenden.
@@ -50,8 +52,8 @@ Du kannst eine Kombination von Ausdrücken mit Klammern ausschließen:
 
 Um Ergebnisse mit den Operatoren kleiner als (`<`) und größer als (`>`) zu filtern, umgib sie mit eckigen Klammern (`[]`) oder Anführungszeichen (`""`):
 
-- `meeting [duration:<5]` gibt Dateien zurück, in denen meeting vorhanden ist und die Dauer kleiner als 5 ist.
-- `meeting [duration:>5]` gibt Dateien zurück, in denen meeting vorhanden ist und die Dauer größer als 5 ist.
+- `meeting [duration:<5]` gibt Dateien zurück, die das Wort `meeting` enthalten und deren Dauer kleiner als 5 ist.
+- `meeting [duration:>5]` gibt Dateien zurück, die das Wort `meeting` enthalten und deren Dauer größer als 5 ist.
 
 > [!tip]- Suchbegriff erklären
 > Um eine komplexe Suche zu überprüfen, wähle **Weitere Optionen** ![[lucide-more-horizontal.svg#icon]] neben dem Suchfeld und dann **Suchbegriff erklären**. Auf Mobilgeräten befindet sich das Menü neben der Schnellauswahl für Ansichten in der Seitenleiste.
@@ -71,7 +73,7 @@ Einige Operatoren erlauben es sogar, einen verschachtelten Suchbegriff in Klamme
 | `ignore-case:`  | Groß-/Kleinschreibung ignorieren.<p/>Beispiel: `ignore-case:ikea`.                                                                                                                                                                                                                                                      |
 | `tag:`          | Tag in Datei suchen.<p/>Beispiel: `tag:#work`.<p/>Beachte, dass die Suche nach `tag:#work` keine Ergebnisse für `#myjob/work` liefert.<br /><br />**Hinweis**: Da `tag:` Übereinstimmungen in Quelltext-Blöcken und in Nicht-Markdown-Inhalten ignoriert, ist es oft schneller und genauer als eine normale Volltextsuche nach `#work`. |
 | `line:`         | Dateien finden, die mindestens eine Zeile enthalten, die mit `x` übereinstimmt.<p/>Beispiel: `line:(mix flour)`.<p/><br>**Hinweis:** Die Verwendung von `-line` negiert die Suche, d. h. es werden Dateien gefunden, in denen keine Zeile mit `x` übereinstimmt.                                                         |
-| `block:`        | Übereinstimmungen im selben Block finden.<p/>Beispiel: `block:(dog cat)`.<p/>**Hinweis**: Da `block:` erfordert, dass die Suche den Markdown-Inhalt in jeder Datei parst, kann dein Suchbegriff länger zum Abschließen brauchen.                                                                                          |
+| `block:`        | Übereinstimmungen im selben Block finden.<p/>Beispiel: `block:(dog cat)`.<p/>**Hinweis**: Da `block:` erfordert, dass die Suche den Markdown-Inhalt in jeder Datei parst, kann die Suche länger dauern. |
 | `section:`      | Übereinstimmungen im selben Abschnitt finden (Text zwischen zwei Überschriften).<p/>Beispiel: `section:(dog cat)`.                                                                                                                                                                                                       |
 | `task:`         | Übereinstimmungen in einer [[Grundlegende Formatierungssyntax#Aufgabenlisten\|Aufgabe]] auf Block-für-Block-Basis finden.<p/>Beispiel: `task:call`.                                                                                                                                                                       |
 | `task-todo:`    | Übereinstimmungen in einer *unerledigten* [[Grundlegende Formatierungssyntax#Aufgabenlisten\|Aufgabe]] auf Block-für-Block-Basis finden.<p/>Beispiel: `task-todo:call`.                                                                                                                                                   |

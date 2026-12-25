@@ -55,7 +55,7 @@ Mötesanteckningar (Conflicted copy MinMacBook2 202411281430).md
 Konfliktfilen innehåller ändringarna från enheten där konflikten upptäcktes. Originalfilen behåller fjärrversionen. Du kan jämföra båda filerna och manuellt sammanfoga innehållet.
 
 > [!info]+ Kontrollera Sync-loggen
-> För att kontrollera när konflikter inträffade, öppna [[Statusikon och meddelanden#Sync-aktivitet|Sync-loggen]]. Filtrera på "Merge Conflicts" eller sök efter "Conflict".
+> För att kontrollera när konflikter inträffade, öppna [[Statusikon och meddelanden#Sync-aktivitetslogg|Sync-loggen]]. Filtrera på "Merge Conflicts" eller sök efter "Conflict".
 
 ### Sync raderade en anteckning jag just skapade på två enheter
 
@@ -84,7 +84,7 @@ En annan vanlig orsak är dubbelsynkronisering. Detta händer när Obsidian Sync
 
 ---
 
-Slutligen kan detta hända när du återställer en fil på en enhet, men sedan tas den bort från en sekundär enhet. Detta sker när filnamnet innehåller [[Statusikon och meddelanden#Meddelanden om överhoppade filer|otillåtna tecken]].
+Slutligen kan detta hända när du återställer en fil på en enhet, men sedan tas den bort från en sekundär enhet. Detta sker när filnamnet innehåller [[Statusikon och meddelanden#Överhoppade meddelanden|otillåtna tecken]].
 
 ## Android
 

@@ -30,7 +30,7 @@ Obsidian speichert die Datei an deinem Standard-Speicherort für Anhänge und be
 
 ### Zeichnen
 
-Zeichnungen werden als Bilder gespeichert. Obsidian fügt `#invert` zur Einbettung hinzu, damit schwarze Tinte im dunklen Modus lesbar bleibt. Siehe [[Dateien einbetten#Ein Bild im dunklen Modus invertieren|Ein Bild im dunklen Modus invertieren]].
+Zeichnungen werden als Bilder gespeichert. Obsidian fügt `#invert` zur Einbettung hinzu, damit schwarze Tinte im dunklen Modus lesbar bleibt. Siehe [[Dateien einbetten#Ein Bild im Dunkelmodus invertieren|Ein Bild im dunklen Modus invertieren]].
 
 ### Ein Dokument scannen
 

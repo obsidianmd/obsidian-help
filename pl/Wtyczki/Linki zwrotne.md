@@ -41,7 +41,7 @@ Aby wyświetlić linki zwrotne dla aktywnej notatki, kliknij kartę **Linki zwro
 > Jeśli nie widzisz karty Linki zwrotne, możesz ją wyświetlić, otwierając [[Lista poleceń|paletę poleceń]] i uruchamiając polecenie **Linki zwrotne: Pokaż linki zwrotne**.
 
 > [!info] Pominięte pliki
-> Pliki pasujące do wzorców [[Ustawienia#Pominięte pliki|Pominięte pliki]] nie będą wyświetlane w Niepowiązanych wzmiankach.
+> Pliki pasujące do wzorców [[Ustawienia#Wykluczone pliki|Pominięte pliki]] nie będą wyświetlane w Niepowiązanych wzmiankach.
 
 ## Wyświetl linki zwrotne konkretnej notatki
 

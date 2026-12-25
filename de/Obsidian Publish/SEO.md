@@ -27,7 +27,7 @@ Seitenmetadaten können mithilfe von [[Eigenschaften#Eigenschaften für Obsidian
 
 | Eigenschaft   | Beschreibung                                                                                                      |
 | ------------- | ----------------------------------------------------------------------------------------------------------------- |
-| `publish`     | Siehe [[Inhalte veröffentlichen#Notizen automatisch zum Veröffentlichen auswählen\|Notizen automatisch zum Veröffentlichen auswählen]]. |
+| `publish`     | Siehe [[Inhalte veröffentlichen#Automatisch Daten zum Veröffentlichen auswählen\|Notizen automatisch zum Veröffentlichen auswählen]]. |
 | `permalink`   | Siehe [[Permalinks\|Permalinks]].                                                                                 |
 | `description` | Siehe [[Linkvorschau für soziale Medien#Beschreibung\|Beschreibung]].                                             |
 | `image`       | Siehe [[Linkvorschau für soziale Medien#Bild\|Bild]].                                                             |

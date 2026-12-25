@@ -4,28 +4,28 @@ aliases:
   - Obsidian for Android
   - Obsidian per Android
 ---
-L'app mobile Obsidian per Android porta potenti funzionalità di presa appunti sul tuo dispositivo Android. Puoi scaricarla da [Google Play](https://play.google.com/store/apps/details?id=md.obsidian) o come [file APK](https://obsidian.md/it/download).
+L'app mobile Obsidian per Android porta potenti funzionalità di presa appunti sul tuo dispositivo Android. Puoi scaricarla da [Google Play](https://play.google.com/store/apps/details?id=md.obsidian) o come [file APK](https://obsidian.md/download).
 Supporta le versioni Android 6.0 e successive.
 
-Questa pagina tratta le funzionalità specifiche di Android, inclusi widget, riquadri Impostazioni rapide e scorciatoie.
+Questa pagina tratta le funzionalità specifiche di Android, tra cui le opzioni di archiviazione del vault, i riquadri Impostazioni rapide e le scorciatoie dell'app. Vedi anche [[Widget]] e [[Acquisizione rapida]].
 
 ## Sync
 
-Per sincronizzare le tue note con Obsidian su Android consulta [[Sincronizza le note tra dispositivi|Sincronizzare le note tra dispositivi]].
+Per sincronizzare le tue note con Obsidian su Android consulta [[Sincronizza le note tra dispositivi]].
 
 ## Posizione del vault
 
-Quando avvii Obsidian su Android, ti verrà chiesto di scegliere dove archiviare i dati della tua cassaforte. Puoi scegliere **archiviazione del dispositivo** (consigliato) o **archiviazione dell'app**.
+Quando avvii Obsidian su Android, ti verrà chiesto di scegliere dove archiviare i dati del tuo vault. Puoi scegliere **archiviazione del dispositivo** (consigliato) o **archiviazione dell'app**.
 
 ### Archiviazione del dispositivo
 
-Con l'opzione **archiviazione del dispositivo**, i tuoi dati vengono archiviati in una posizione condivisa sul tuo dispositivo. Questo permette alla tua cassaforte Obsidian di essere accessibile da altre app e servizi, come strumenti di [[Sincronizza le note tra dispositivi|sync]] di terze parti.
+Con l'opzione **archiviazione del dispositivo**, i tuoi dati vengono archiviati in una posizione condivisa sul tuo dispositivo. Questo permette ad altre app e servizi, come gli strumenti di [[Sincronizza le note tra dispositivi|sincronizzazione]] di terze parti, di accedere al tuo vault di Obsidian.
 
 Questa è l'opzione consigliata perché offre una migliore compatibilità con gli strumenti di sincronizzazione e garantisce che i tuoi dati persistano anche se disinstalli l'app. Tuttavia, questa opzione richiede permessi aggiuntivi per accedere ai file del tuo dispositivo.
 
 A causa delle limitazioni di Android, Obsidian richiederà l'accesso "Tutti i file" per funzionare in modo affidabile. Google lo raccomanda per app come Obsidian che sono considerate "app di gestione documenti". [Scopri di più](https://developer.android.com/training/data-storage/manage-all-files).
 
-L'app utilizza questo permesso solo per aiutarti ad accedere ai tuoi dati sul tuo dispositivo. I tuoi dati non sono mai accessibili a noi. Per saperne di più su come proteggiamo i tuoi dati e garantiamo la tua privacy, visita la nostra [pagina Sicurezza](https://obsidian.md/it/security).
+L'app utilizza questo permesso solo per aiutarti ad accedere ai tuoi dati sul tuo dispositivo. I tuoi dati non sono mai accessibili a noi. Per saperne di più su come proteggiamo i tuoi dati e garantiamo la tua privacy, visita la nostra [pagina Sicurezza](https://obsidian.md/security).
 
 ### Archiviazione dell'app
 
@@ -33,61 +33,10 @@ Con l'opzione **archiviazione dell'app**, i tuoi dati vengono archiviati nell'ar
 
 Questa è una buona opzione se non stai utilizzando strumenti di sincronizzazione esterni e preferisci un sandboxing più stretto a livello di app per le tue note.
 
-Con questa opzione puoi utilizzare [[Introduzione a Obsidian Sync|Obsidian Sync]] e plugin di sincronizzazione di terze parti disponibili tramite i [[Plugin della comunità|Plugin della comunità]], ma non puoi utilizzare strumenti come Syncthing che si basano sull'archiviazione condivisa.
+Con questa opzione puoi utilizzare [[Introduzione a Obsidian Sync|Obsidian Sync]] e plugin di sincronizzazione di terze parti disponibili tramite i [[Plugin della comunità]], ma non puoi utilizzare strumenti come Syncthing che si basano sull'archiviazione condivisa.
 
 > [!warning] Disinstallare Obsidian eliminerà le tue note locali se stai utilizzando l'archiviazione dell'app
-> Se utilizzi l'opzione **Archiviazione dell'app** i dati locali della tua cassaforte verranno eliminati se disinstalli l'app. I dati della tua cassaforte Obsidian su altri dispositivi non verranno eliminati.
-
-## Widget
-
-Obsidian per Android offre diverse opzioni di widget per accedere rapidamente alle tue cassaforti e note dalla schermata iniziale. I widget disponibili includono:
-
-- **Visualizza nota** — Mostra una nota e il suo contenuto sulla schermata iniziale. Il widget renderizza la formattazione Markdown comune, nasconde il frontmatter e si limita a 500 righe. Tocca il widget per aprire la nota selezionata.
-- **Nuova nota** — Crea una nuova nota in un vault.
-- **Nota giornaliera** — Apri la nota giornaliera di oggi.
-- **Cerca** — Apri la ricerca in un vault.
-- **Apri Obsidian** — Avvia l'app Obsidian.
-
-### Aggiungere un widget
-
-1. Tocca e tieni premuto un'area vuota sulla schermata iniziale.
-2. Seleziona **Widget**.
-3. Trova Obsidian, quindi seleziona il widget che vuoi aggiungere.
-
-> [!note] Nota
-> I widget di Obsidian possono essere ridimensionati e hanno dimensione predefinita 2x1. Per ridimensionare un widget, toccalo e tienilo premuto, quindi trascina le maniglie di ridimensionamento.
-
-Puoi aggiungere più widget dello stesso tipo per aprire note diverse o eseguire ricerche diverse.
-
-### Personalizzare i widget
-
-Per configurare un widget, toccalo e tienilo premuto sulla schermata iniziale, quindi seleziona **Modifica** o **Configura**.
-
-> [!note] Nota
-> Quando selezioni un vault, scegline uno dall'elenco, oppure seleziona **Vault attualmente aperto** per utilizzare qualsiasi vault sia aperto quando usi il widget.
->
-> **Vault attualmente aperto** è disponibile per i widget Nuova nota, Nota giornaliera e Cerca.
->
-> ![[android-currently-open-vault-selection.png|400]]
-
-Opzioni di configurazione del widget **Visualizza nota**:
-
-![[android-view-note-configuration.png|400]]
-
-Opzioni di configurazione del widget **Nuova nota**:
-
-![[android-new-note-configuration.png|400]]
-
-Opzioni di configurazione del widget **Nota giornaliera**:
-
-![[android-daily-note-configuration.png|400]]
-
-Opzioni di configurazione del widget **Cerca**:
-
-![[android-search-configuration.png|400]]
-
-> [!note] Aggiornamento da una versione precedente
-> I widget creati in una versione precedente potrebbero mostrare **Tocca per aprire Obsidian una volta per aggiornare**. Apri Obsidian per completare il loro aggiornamento.
+> Se utilizzi l'opzione **Archiviazione dell'app** i dati locali del tuo vault verranno eliminati se disinstalli l'app. I dati del tuo vault di Obsidian su altri dispositivi non verranno eliminati.
 
 ## Riquadri Impostazioni rapide
 
@@ -95,6 +44,7 @@ Richiede Android 7.0 o successivo.
 
 Aggiungi un riquadro Impostazioni rapide di Obsidian per un accesso veloce all'app dal pannello delle notifiche.
 
+- **Acquisizione rapida 1–4** — Apri [[Acquisizione rapida]] con una posizione o un tipo di acquisizione configurato.
 - **Apri nota** — Apri una nota specifica.
 - **Nuova nota** — Crea una nuova nota.
 - **Nota giornaliera** — Apri la nota giornaliera di oggi.
@@ -121,7 +71,7 @@ I riquadri Nuova nota, Nota giornaliera e Cerca funzionano non appena li aggiung
 
 Richiede Android 7.1 o successivo.
 
-Obsidian fornisce scorciatoie dell'app che puoi accedere in diversi modi:
+Obsidian fornisce scorciatoie dell'app a cui puoi accedere in diversi modi:
 
 - Tocca e tieni premuta l'icona dell'app Obsidian.
 - Trascina una scorciatoia sulla schermata iniziale.

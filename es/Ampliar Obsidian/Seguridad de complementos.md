@@ -38,5 +38,5 @@ Todos los complementos de la comunidad deben cumplir con las [Políticas para de
 
 Las revisiones manuales continúan para los complementos populares, destacados y marcados.
 
-- Si descubre una vulnerabilidad de seguridad en un complemento de la comunidad, consulte el archivo `security.md` o `readme.md` del autor del complemento para saber cómo reportarla. Para fallos críticos, reporte el problema también al [[Ayuda y soporte#Contactar con el soporte de Obsidian|soporte de Obsidian]].
-- Si sospecha que un complemento de la comunidad es malicioso, puede marcarlo directamente desde su página en el directorio de complementos, reportarlo al [[Ayuda y soporte#Contactar con el soporte de Obsidian|soporte de Obsidian]], o enviar un mensaje directo a nuestros moderadores.
+- Si descubre una vulnerabilidad de seguridad en un complemento de la comunidad, consulte el archivo `security.md` o `readme.md` del autor del complemento para saber cómo reportarla. Para fallos críticos, reporte el problema también al [[Ayuda y soporte#Contactar al soporte de Obsidian|soporte de Obsidian]].
+- Si sospecha que un complemento de la comunidad es malicioso, puede marcarlo directamente desde su página en el directorio de complementos, reportarlo al [[Ayuda y soporte#Contactar al soporte de Obsidian|soporte de Obsidian]], o enviar un mensaje directo a nuestros moderadores.

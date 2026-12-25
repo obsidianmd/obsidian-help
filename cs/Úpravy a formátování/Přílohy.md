@@ -14,7 +14,7 @@ Přílohy můžete do svého trezoru přidat několika způsoby. Přidat lze pou
 > Pokud přetáhnete soubor ze souborového systému do otevřeného editoru, Obsidian zkopíruje soubor do výchozího umístění pro přílohy a [[Vkládání souborů|vloží]] jej do poznámky.
 
  > [!todo]- Stažení příloh do složky trezoru
- > Přílohu můžete stáhnout přímo do svého trezoru, například pokud [[Importovat poznámky#Více formátů|importujete z prohlížeče]], nebo z jiných aplikací, které ukládají soubory přímo do souborového systému.
+ > Přílohu můžete stáhnout přímo do svého trezoru, například pokud [[Importovat poznámky#Další formáty|importujete z prohlížeče]], nebo z jiných aplikací, které ukládají soubory přímo do souborového systému.
 
 ## Přidání přílohy na mobilním zařízení
 

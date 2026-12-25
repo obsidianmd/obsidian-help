@@ -6,22 +6,24 @@ description: Pesquisa é um plugin nativo que ajuda você a encontrar dados no s
 aliases:
   - Plugins/Busca
 ---
-Pesquisa é um [[Plugins nativos|plugin nativo]] que ajuda você a encontrar dados no seu cofre do Obsidian usando termos de pesquisa e operadores para refinar resultados.
+Localizar é um [[Plugins nativos|plugin nativo]] que ajuda você a encontrar dados no seu cofre do Obsidian usando termos de pesquisa e operadores para refinar resultados.
 
-Por padrão, você pode encontrar a Pesquisa na barra lateral esquerda ![[lucide-search.svg#icon]]. Você também pode abrir a Pesquisa pressionando `Ctrl+Shift+F` (Windows/Linux) ou `Command+Shift+F` (macOS).
+Por padrão, você pode encontrar o plugin Localizar na barra lateral esquerda ![[lucide-search.svg#icon]]. Você também pode abrir o Localizar pressionando `Ctrl+Shift+F` (Windows/Linux) ou `Command+Shift+F` (macOS).
 
-- **Pesquisar texto selecionado**: Se você selecionar texto no editor e abrir a Pesquisa com o atalho de teclado, a Pesquisa mostrará os resultados para o texto selecionado.
-- **Pesquisar termos recentes**: Abra a Pesquisa com um termo vazio para listar os termos de pesquisa recentes. Clique em qualquer um deles para usar o termo de pesquisa novamente.
+Para pesquisar apenas na nota ativa, use [[Pesquisar e Substituir|Localizar e substituir]].
 
-> [!info] Arquivos excluídos
-> Arquivos que correspondem aos seus padrões de [[Configurações#Arquivos excluídos|Arquivos excluídos]] não aparecerão nos resultados da Pesquisa.
+- **Pesquisar texto selecionado**: Se você selecionar texto no editor e abrir o Localizar com o atalho de teclado, o Localizar mostrará os resultados para o texto selecionado.
+- **Pesquisar termos recentes**: Abra o Localizar com um termo vazio para listar os termos de pesquisa recentes. Clique em qualquer um deles para usar o termo de pesquisa novamente.
+
+> [!info] Arquivos ignorados
+> Arquivos que correspondem aos seus padrões de [[Configurações#Arquivos ignorados|Arquivos ignorados]] não aparecerão nos resultados do Localizar.
 
 ## Termos de pesquisa
 
-Um termo de pesquisa é a palavra ou frase que você digita no campo de pesquisa. Aprender a escrever termos de pesquisa de forma eficaz pode ajudá-lo a encontrar rapidamente o que procura, mesmo em cofres grandes. O Obsidian pesquisa apenas o conteúdo de notas e telas.
+Um termo de pesquisa é a palavra ou frase que você digita no campo de pesquisa. Aprender a escrever termos de pesquisa de forma eficaz pode ajudá-lo a encontrar rapidamente o que procura, mesmo em cofres grandes. O Obsidian pesquisa apenas o conteúdo de notas e arquivos Canvas.
 
 > [!tip]- Pesquisando caminhos e nomes de arquivo
-> Por padrão, você só pode pesquisar os caminhos e nomes de arquivo de notas e telas. Para pesquisar um caminho ou nome de arquivo de qualquer arquivo no cofre, use o operador `path` ou `file`.
+> Por padrão, você só pode pesquisar os caminhos e nomes de arquivo de notas e arquivos Canvas. Para pesquisar um caminho ou nome de arquivo de qualquer arquivo no cofre, use o operador `path` ou `file`.
 
 Cada palavra no termo de pesquisa é correspondida independentemente em cada arquivo. Para pesquisar uma frase exata, envolva-a com aspas, por exemplo `"star wars"`. Para pesquisar texto entre aspas dentro de uma frase exata, você pode _escapar_ as aspas adicionando uma barra invertida (`\`) antes da aspa, por exemplo `"they said \"hello\" to each other"`.
 
@@ -36,7 +38,7 @@ Você pode até combinar os dois no mesmo termo de pesquisa.
 
 Você pode usar parênteses para controlar a prioridade de cada expressão.
 
-- `meeting (work OR meetup) personal` retorna arquivos que contêm `meeting`, `personal` e `work` ou `meetup`.
+- `meeting (work OR meetup) personal` retorna arquivos que contêm `meeting`, `personal` e pelo menos um dos termos `work` e `meetup`.
 
 Para excluir, ou negar, uma palavra dos resultados da pesquisa, adicione um hífen (`-`) antes dela:
 
@@ -52,8 +54,8 @@ Você pode excluir uma combinação de expressões usando parênteses:
 
 Para filtrar resultados usando os operadores menor que (`<`) e maior que (`>`), envolva-os com colchetes (`[]`) ou aspas (`""`):
 
-- `meeting [duration:<5]` retorna arquivos onde meeting está presente e duration é menor que 5.
-- `meeting [duration:>5]` retorna arquivos onde meeting está presente e duration é maior que 5.
+- `meeting [duration:<5]` retorna arquivos que contêm “meeting” e em que a duração é menor que 5.
+- `meeting [duration:>5]` retorna arquivos que contêm “meeting” e em que a duração é maior que 5.
 
 > [!tip]- Explicar termos de pesquisa
 > Para solucionar problemas em uma pesquisa complexa, selecione **Mais opções** ![[lucide-more-horizontal.svg#icon]] ao lado do campo de pesquisa e, em seguida, selecione **Explicar termos de pesquisa**. Em dispositivos móveis, o menu fica ao lado do seletor de visualizações da barra lateral.
@@ -73,7 +75,7 @@ Alguns operadores até permitem adicionar um termo de pesquisa aninhado dentro d
 | `ignore-case:`       | Correspondência insensível a maiúsculas/minúsculas.<p/>Exemplo: `ignore-case:ikea`.                                                                                                                                                                                                                             |
 | `tag:`               | Encontra tag no arquivo.<p/>Exemplo: `tag:#work`.<p/>Tenha em mente que pesquisar por `tag:#work` não retornará resultados para `#myjob/work`.<br /><br />**Nota**: Como `tag:` ignora correspondências em blocos de código e em conteúdo não-Markdown, geralmente é mais rápido e preciso do que uma pesquisa normal de texto completo por `#work`. |
 | `line:`              | Encontra arquivos que contêm pelo menos uma linha correspondente a `x`.<p/>Exemplo: `line:(mix flour)`.<p/><br>**Nota:** Usar `-line` nega a pesquisa, significando que encontrará arquivos onde nenhuma linha corresponde a `x`.                                                                                |
-| `block:`             | Encontra correspondências no mesmo bloco.<p/>Exemplo: `block:(dog cat)`.<p/>**Nota**: Como `block:` requer que a Pesquisa analise o conteúdo Markdown em cada arquivo, pode fazer com que seu termo de pesquisa demore mais para ser concluído.                                                                  |
+| `block:`             | Encontra correspondências no mesmo bloco.<p/>Exemplo: `block:(dog cat)`.<p/>**Nota**: Como `block:` requer que o Localizar analise o conteúdo Markdown em cada arquivo, a pesquisa pode demorar mais para ser concluída. |
 | `section:`           | Encontra correspondências na mesma seção (texto entre dois cabeçalhos).<p/>Exemplo: `section:(dog cat)`.                                                                                                                                                                                                        |
 | `task:`              | Encontra correspondências em uma [[Sintaxe de formatação básica#Listas de tarefas\|tarefa]] bloco a bloco.<p/>Exemplo: `task:call`.                                                                                                                                                                             |
 | `task-todo:`         | Encontra correspondências em uma [[Sintaxe de formatação básica#Listas de tarefas\|tarefa]] *não concluída* bloco a bloco.<p/>Exemplo: `task-todo:call`.                                                                                                                                                        |
@@ -117,12 +119,12 @@ Esta configuração pode ser alternada. Se o ícone de **Diferenciar maiúsculas
 As seguintes opções estão disponíveis:
 
 - Relevância
-- Ordenar por nome (A - Z)
-- Ordenar por nome (Z - A)
-- Ordenar por última edição (recentes-antigas)
-- Ordenar por última edição (antigas-recentes)
-- Tempo de criação (recentes-antigos)
-- Tempo de criação (antigos-recentes)
+- Nome do arquivo (A a Z)
+- Nome do arquivo (Z a A)
+- Data de modificação (mais recentes primeiro)
+- Data de modificação (mais antigas primeiro)
+- Data de criação (mais recentes primeiro)
+- Data de criação (mais antigas primeiro)
 
 ## Copiar resultados da pesquisa
 
@@ -147,7 +149,7 @@ Para mais informações sobre como escrever expressões regulares, consulte o [g
 
 ## Configurar as configurações de pesquisa
 
-Para configurar a Pesquisa, selecione **Mais opções** ![[lucide-more-horizontal.svg#icon]] ao lado do campo de pesquisa. Em dispositivos móveis, o menu fica ao lado do seletor de visualizações da barra lateral.
+Para configurar o Localizar, selecione **Mais opções** ![[lucide-more-horizontal.svg#icon]] ao lado do campo de pesquisa. Em dispositivos móveis, o menu fica ao lado do seletor de visualizações da barra lateral.
 
 | Configuração                            | Descrição                                                                                     |
 |-----------------------------------------|-----------------------------------------------------------------------------------------------|

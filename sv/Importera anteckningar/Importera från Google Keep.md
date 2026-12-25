@@ -19,16 +19,36 @@ Obsidian låter dig enkelt migrera dina anteckningar från Google Keep med hjäl
 Du behöver det officiella Obsidian-tillägget [[Importerare]], som du kan [installera här](obsidian://show-plugin?id=obsidian-importer).
 
 1. Öppna **[[Inställningar]]**.
-2. Gå till **Gemenskapstillägg** och [installera Importerare](obsidian://show-plugin?id=obsidian-importer).
+2. Gå till **Användartillägg** och [installera Importerare](obsidian://show-plugin?id=obsidian-importer).
 3. Aktivera Importerare-tillägget.
-4. Öppna **Importerare**-tillägget med kommandopaletten eller ribbon-ikonen.
+4. Öppna Importerare i Inställningar eller via [[Kommandopalett|kommandopaletten]].
 5. Under **Filformat** välj **Google Keep (.zip).**
 6. Välj platsen för din `.zip`-fil.
-7. Klicka på **Importera** och vänta tills importen är klar.
-8. Du är klar!
+7. Välj **Importera** för att granska den genererade mallen och förhandsgranska exempel från dina anteckningar.
+8. Välj **Importera** igen och vänta tills importen är klar.
 
-### Funktioner som stöds
+## Begränsningar
 
 - Alla checklistor importeras som toppnivåobjekt eftersom Google Keep inte exporterar information om indrag.
 - Påminnelser och användartilldelningar på anteckningar importeras inte eftersom dessa funktioner inte stöds av Obsidian.
-- All övrig information bör importeras som en kombination av innehåll och taggar.
+
+
+## Mallar
+
+Använd [[Mallar för Importer|mallar för Importer]] för att helt konfigurera hur dina Google Keep-data importeras.
+
+![[Mallar för Importer#Variabler]]
+
+Google Keep tillhandahåller dessutom variabler för originaltexten, listor, etiketter, bilagor, färger, delningsuppgifter, uppgifter, annoteringar och anteckningens tillstånd.
+
+| Variabel          | Beskrivning                                            |
+| ----------------- | ------------------------------------------------------ |
+| `{{isArchived}}`  | Om anteckningen är arkiverad.                          |
+| `{{isPinned}}`    | Om anteckningen är fäst.                               |
+| `{{isTrashed}}`   | Om anteckningen ligger i papperskorgen.                |
+| `{{color}}`       | Namnet på färgen i Google Keep.                        |
+| `{{labels}}`      | En array med etikettposter.                            |
+| `{{sharees}}`     | En array med personer som anteckningen delades med.    |
+| `{{annotations}}` | En array med poster för länkannoteringar.               |
+
+Den ursprungliga titeln i Google Keep är tillgänglig som `{{source.title}}`. Den gemensamma variabeln `{{title}}` innehåller den importerade anteckningens titel.

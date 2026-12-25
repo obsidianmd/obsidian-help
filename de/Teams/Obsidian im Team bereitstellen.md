@@ -23,7 +23,7 @@ Für sicherheitsbezogene Fragen zu diesen Themen lies bitte [[Sicherheitsaspekte
 
 ### Konfigurationsordner
 
-Der [[Konfigurationsordner]] ist der Ort, an dem ein Obsidian-[[Glossar#Vault|Vault]] seine Anwendungseinstellungen speichert. Standardmäßig heißt dieser Ordner `.obsidian`, aber du hast die Flexibilität, den [[Konfigurationsordner#Den Konfigurationsordner ändern|Namen des Konfigurationsordners]] nach deinen Wünschen zu ändern.
+Der [[Konfigurationsordner]] ist der Ort, an dem ein Obsidian-[[Glossar#Vault|Vault]] seine Anwendungseinstellungen speichert. Standardmäßig heißt dieser Ordner `.obsidian`, aber du hast die Flexibilität, den [[Konfigurationsordner#Deinen Konfigurationsordner ändern|Namen des Konfigurationsordners]] nach deinen Wünschen zu ändern.
 
 Wir empfehlen, eine standardisierte Vorlage des Konfigurationsordners zu erstellen, die auf den Geräten deines Teams bereitgestellt wird.
 
@@ -35,7 +35,7 @@ Wir empfehlen, eine standardisierte Vorlage des Konfigurationsordners zu erstell
 
 ### Themen und Snippets
 
-[[Darstellung|Themen]] verändern die Obsidian-Oberfläche visuell. Wie Erweiterungen können Themen aus unserem Community-Verzeichnis heruntergeladen werden. Themen befinden sich im Ordner `.obsidian/themes` innerhalb eines Vaults.
+[[Themen]] verändern die Obsidian-Oberfläche visuell. Wie Erweiterungen können Themen aus unserem Community-Verzeichnis heruntergeladen werden. Themen befinden sich im Ordner `.obsidian/themes` innerhalb eines Vaults.
 
 [[CSS-Bausteine|Snippets]] sind kleine `.css`-Dateien, die Aspekte der Obsidian-Oberfläche visuell verändern. In einigen Fällen können sie auch funktionale Verbesserungen hinzufügen. Snippets befinden sich im Ordner `.obsidian/snippets` innerhalb eines Vaults.
 

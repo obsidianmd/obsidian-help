@@ -37,7 +37,7 @@ Tolk fungerer med nesten alle leverandører av språkmodeller, inkludert alterna
 
 ## Slik fungerer det
 
-Når Tolk er aktivert *og* malen din inneholder [[Variabler#Ledetekstvariabler|ledetekstvariabler]], vises en ny Tolk-del i utvidelsesvinduet, over **Legg til i Obsidian**-knappen. Denne delen lar deg velge en modell og kjøre Tolk for gjeldende side.
+Når Tolk er aktivert *og* malen din inneholder [[Variabler#Prompt-variabler|ledetekstvariabler]], vises en ny Tolk-del i utvidelsesvinduet, over **Legg til i Obsidian**-knappen. Denne delen lar deg velge en modell og kjøre Tolk for gjeldende side.
 
 Når du klikker **tolk**, sender Tolk sidekonteksten til den valgte modellen, sammen med *alle* ledetekstene i malen din i én forespørsel. Avhengig av modelleverandøren du velger, kan dette være et eksternt kall eller lokalt på enheten din. Modellen evaluerer ledetekstene dine mot sidekonteksten, og returnerer svarene sine. Tolk erstatter deretter ledetekstvariablene med svardataene.
 

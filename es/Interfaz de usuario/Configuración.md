@@ -23,7 +23,7 @@ En la barra lateral, selecciona **[[Configuración]]** ![[lucide-cog.svg#icon]].
 Los ajustes están organizados en las siguientes categorías:
 
 - **Opciones** — Ajustes principales de la aplicación, incluyendo [[#General]], [[#Editor]], [[#Archivos y enlaces]], [[#Apariencia]], [[#Interfaz]] y [[#Atajos de teclado]].
-- **[[Complementos principales]]** — Plugins integrados que vienen con Obsidian.
+- **[[Complementos principales]]** — Complementos integrados que vienen con Obsidian.
 - **[[Complementos de la comunidad]]** — Complementos de terceros instalados desde la comunidad.
 
 ## General
@@ -32,7 +32,7 @@ La página General contiene información de versión, ajustes de actualización,
 
 ### Versión y actualizaciones
 
-Consulta tu versión actual de Obsidian y la versión del instalador en la parte superior de la página. Selecciona **Buscar actualizaciones** para verificar manualmente si hay nuevas versiones, o selecciona **[Leer el registro de cambios](<https://obsidian.md/es/changelog/>)** para ver las notas de la versión.
+Consulta tu versión actual de Obsidian y la versión del instalador en la parte superior de la página. Selecciona **Buscar actualizaciones** para verificar manualmente si hay nuevas versiones, o selecciona **[Leer el registro de cambios](<https://obsidian.md/changelog/>)** para ver las notas de la versión.
 
 **Actualizaciones automáticas**
 
@@ -57,9 +57,9 @@ Selecciona **[[Inicio|Abrir]]** para acceder a recursos de ayuda, incluyendo doc
 
 Gestiona tu cuenta de Obsidian y licencias.
 
-**Tu cuenta**
+**Su cuenta**
 
-Consulta la información de tu cuenta, incluyendo nombre de usuario y correo electrónico. Selecciona **[Administrar](https://obsidian.md/es/account)** para acceder a los ajustes de la cuenta, o selecciona **Cerrar sesión** para cerrar sesión en la aplicación.
+Consulta la información de tu cuenta, incluyendo nombre de usuario y correo electrónico. Selecciona **[Administrar](https://obsidian.md/account)** para acceder a los ajustes de la cuenta, o selecciona **Cerrar sesión** para cerrar sesión en la aplicación.
 
 **Licencia Catalyst**
 
@@ -67,7 +67,7 @@ Consulta el estado de tu licencia Catalyst. Si tienes una [[Licencia Catalyst]] 
 
 **Licencia comercial**
 
-Si usas [Obsidian para el trabajo](<https://obsidian.md/es/blog/free-for-work/>), selecciona **Activar** para ingresar una clave de licencia comercial, o selecciona **[Comprar](https://obsidian.md/es/account/commercial)** para adquirir una licencia. Selecciona **[[Licencia comercial|Aprender más]]** para obtener información sobre las licencias comerciales.
+Si apoyas [Obsidian para el trabajo](<https://obsidian.md/blog/free-for-work/>), selecciona **Activar** para ingresar una clave de licencia comercial, o selecciona **[Comprar](https://obsidian.md/account/commercial)** para adquirir una licencia. Selecciona **[[Licencia comercial|Aprender más]]** para obtener información sobre las licencias comerciales.
 
 ### Formatos
 
@@ -82,7 +82,7 @@ Elige cómo se muestran las fechas y horas en toda la aplicación, como en las [
 
 #### Notificar si la apertura tarda más de lo esperado
 
-Cuando está habilitado, Obsidian muestra una notificación si el inicio es inusualmente lento. La notificación incluye información diagnóstica sobre qué está causando la demora. Selecciona el icono de temporizador ![[lucide-timer.svg#icon]] junto a este ajuste para [[Ayuda y soporte#Verificar tiempo de inicio|verificar tu tiempo de inicio]].
+Cuando está habilitado, Obsidian muestra una notificación si el inicio es inusualmente lento. La notificación incluye información diagnóstica sobre qué está causando la demora. Selecciona el icono de temporizador ![[lucide-timer.svg#icon]] junto a este ajuste para [[Ayuda y soporte#Verificar el tiempo de inicio|verificar tu tiempo de inicio]].
 
 #### Aceleración de hardware
 
@@ -102,21 +102,21 @@ La vista predeterminada con la que se abre una nueva pestaña de archivo Markdow
 
 - **Leer** — Muestra la nota sin sintaxis Markdown. Ver [[Vistas y modo de edición#Vista de lectura|Vista de lectura]].
 - **Editar** — Formatea el Markdown mientras escribes. Ver [[Vistas y modo de edición#Vista previa en vivo|Vista previa en vivo]].
-- **Fuente** — Muestra toda la sintaxis Markdown. Ver [[Vistas y modo de edición#Modo de código fuente|Modo de código fuente]].
+- **Código fuente** — Muestra toda la sintaxis Markdown. Ver [[Vistas y modo de edición#Modo de código fuente|Modo de código fuente]].
 
 ### Mostrar el modo de edición en la barra de estado
 
 Muestra el conmutador del modo de edición en la [[Barra de estado|barra de estado]].
 
-### Mostrar
+### Visualización
 
 #### Título en línea
 
 Muestra el nombre del archivo como un título editable en línea con el contenido del archivo. El título en línea actúa como un encabezado dentro de Obsidian pero no añade un encabezado a tu nota.
 
-#### Longitud de línea visible
+#### Longitud de línea legible
 
-Limita la longitud de línea máxima. Muestra menos contenido en pantalla, pero los párrafos largos son más legibles.
+Limita la longitud de línea máxima. Cabe menos contenido en pantalla, pero los bloques de texto largos son más legibles.
 
 #### Saltos de línea estrictos
 
@@ -124,13 +124,13 @@ Las especificaciones de Markdown ignoran los [[Sintaxis de formato básico#Salto
 
 #### Propiedades en el documento
 
-Elige cómo se muestran las [[Propiedades|propiedades]] en la parte superior de las notas. Selecciona **Fuente** para mostrar las propiedades como YAML sin formato.
+Elige cómo se muestran las [[Propiedades|propiedades]] en la parte superior de las notas. Selecciona **Código fuente** para mostrar las propiedades como YAML sin formato.
 
-#### Colapsar encabezado
+#### Plegar encabezado
 
 [[Plegado|Plega]] todo el contenido bajo un encabezado seleccionando el icono de contraer junto a él.
 
-### Colapsar texto sangrado
+### Plegar texto sangrado
 
 [[Plegado|Plega]] parte de una sangría, como listas, seleccionando el icono de contraer.
 
@@ -140,11 +140,11 @@ Muestra los números de línea en el margen.
 
 #### Guías de sangría
 
-Muestra líneas de relación verticales entre viñetas que sirven como asistencia visual.
+Muestra líneas de relación verticales entre los elementos de lista.
 
-#### Derecha-a-izquierda (Modo RTL)
+#### De derecha a izquierda (RTL)
 
-Establece la dirección del texto de las notas para que se muestren de derecha a izquierda.
+Establece de derecha a izquierda como la dirección predeterminada del texto de las notas.
 
 #### Emparejamiento automático de corchetes
 
@@ -154,15 +154,15 @@ Empareja automáticamente los corchetes y las comillas.
 
 Empareja automáticamente los símbolos para negrita, cursiva, código y más.
 
-#### Listas con sangrado inteligente
+#### Listas inteligentes
 
-La aplicación gestiona la sangría y las viñetas.
+Ajusta automáticamente la sangría y coloca correctamente los elementos de lista.
 
-#### Usar tabulación
+#### Aplicar sangría con tabulaciones
 
 Usa tabulaciones para sangrar al presionar la tecla Tab. Desactiva esto para sangrar usando 4 espacios.
 
-#### Conversión automática de HTML
+#### Convertir HTML pegado a Markdown
 
 Convierte automáticamente HTML a Markdown al pegar y arrastrar y soltar desde páginas web.
 
@@ -184,7 +184,7 @@ Elija los idiomas que utilizará el corrector ortográfico. Selecciona el icono 
 
 El corrector ortográfico nativo detecta automáticamente el idioma usado por el sistema operativo.
 
-#### Tamaño de la tabulación
+#### Ancho visual de la sangría
 
 Número de espacios a los que equivale una tabulación.
 
@@ -200,17 +200,17 @@ La página de Archivos y enlaces contiene ajustes para la gestión de archivos, 
 
 ### Ubicación por defecto para nuevas notas
 
-Dónde se ubican los archivos nuevos. Las opciones incluyen:
+Dónde se ubican las notas nuevas. Las opciones incluyen:
 
 - **Carpeta de la bóveda** — Las notas se crean en la raíz de tu bóveda.
-- **Misma carpeta donde está el archivo** — Las notas se crean en la misma carpeta que la nota activa actualmente.
+- **Misma carpeta que el archivo actual** — Las notas se crean en la misma carpeta que la nota activa actualmente.
 - **En la carpeta especificada abajo** — Las notas se crean en una carpeta específica que elijas.
 
 Este ajuste no se aplica cuando un [[Enlaces internos|enlace interno]] incluye una ruta de carpeta. Por ejemplo, al crear `[[Proyectos/Tres leyes del movimiento]]` se crea la nota en la carpeta `Proyectos` relativa a la raíz de la bóveda.
 
 ### Plantilla predeterminada para notas nuevas
 
-Elige una nota cuyo contenido se añadirá a cada nota en blanco que crees, como desde **Nueva nota**, el Explorador de archivos, Canvas o un enlace a una nota que aún no existe. Las [[Notas diarias]] y las [[Creador de notas únicas|notas únicas]] usan sus propias plantillas.
+Elige una nota cuyo contenido se añadirá a cada nota en blanco que crees, como desde **Nueva nota**, el Explorador de archivos, Canvas o un enlace a una nota que aún no existe. Las [[Notas diarias]] y las [[Creador de nota única|notas únicas]] usan sus propias plantillas.
 
 ### Ubicación predeterminada para los archivos adjuntos nuevos
 
@@ -218,12 +218,12 @@ Dónde se colocan los [[Archivos adjuntos|adjuntos]] recién añadidos. Las opci
 
 - **Carpeta de la bóveda** — Los adjuntos se colocan en la raíz de tu bóveda.
 - **En la carpeta especificada abajo** — Los adjuntos se colocan en una carpeta específica que elijas.
-- **Misma carpeta donde está el archivo** — Los adjuntos se colocan en la misma carpeta que la nota activa actualmente.
+- **Misma carpeta que el archivo actual** — Los adjuntos se colocan en la misma carpeta que la nota activa actualmente.
 - **En la subcarpeta de la carpeta actual** — Los adjuntos se colocan en una subcarpeta dentro de la carpeta de la nota actual.
 
 ### Enlaces
 
-#### Nuevo formato de enlace
+#### Formato de los enlaces nuevos
 
 Qué enlaces insertar al generar automáticamente [[Enlaces internos|enlaces internos]]. Las opciones incluyen:
 
@@ -239,9 +239,9 @@ Cuando está habilitado, Obsidian actualiza automáticamente los enlaces interno
 
 Genera automáticamente Wikilinks para `[[enlaces]]` e `![[imágenes]]` en lugar de enlaces e imágenes Markdown. Desactiva esta opción para generar enlaces Markdown en su lugar.
 
-#### Mostrar todos los tipos de archivo
+#### Mostrar todos los tipos
 
-Muestra archivos con cualquier extensión, incluso si Obsidian no puede abrirlos de forma nativa, para que puedas vincularlos y verlos en el Explorador de Archivos y el Selector Rápido.
+Muestra archivos con cualquier extensión, incluso si Obsidian no puede abrirlos de forma nativa, para que puedas vincularlos y verlos en el Explorador de archivos y el Selector rápido.
 
 ### Papelera
 
@@ -261,7 +261,7 @@ Qué hacer con los archivos eliminados. Las opciones incluyen:
 
 #### Archivos excluidos
 
-Los archivos excluidos se ocultarán en la [[Búsqueda]], [[Vista de grafo]] y Menciones no enlazadas ([[Enlace de retorno]] y [[Enlaces salientes]]), y serán menos visibles en el [[Selector rápido]] y las sugerencias de enlaces. Selecciona **Administrar** para configurar los archivos excluidos.
+Los archivos excluidos se ocultarán en la [[Búsqueda]], [[Vista de grafo]] y las menciones no enlazadas ([[Enlace de retorno]] y [[Enlaces salientes]]), y serán menos visibles en el [[Selector rápido]] y las sugerencias de enlaces. Selecciona **Administrar** para configurar los archivos excluidos.
 
 #### Anular la carpeta de configuración
 
@@ -273,23 +273,23 @@ Habilita el uso de x-callback-url a través de x-success o x-error al manejar [[
 
 #### Reconstruir caché de la bóveda
 
-Reconstruye el [[Cómo Obsidian almacena los datos#Caché de metadatos|caché de metadatos]] de la bóveda. Reconstruir el caché podría tomar segundos o minutos dependiendo del tamaño de tu bóveda. Selecciona **Reconstruir** para iniciar el proceso.
+Reconstruye el [[Cómo Obsidian almacena los datos#Caché de metadatos|caché de metadatos]] de la bóveda. Reconstruir el caché podría tomar de unos segundos a unos minutos dependiendo del tamaño de tu bóveda. Selecciona **Reconstruir** para iniciar el proceso.
 
 ## Apariencia
 
 La página de Apariencia contiene ajustes para personalizar cómo se ve Obsidian.
 
-### Tema base
+### Esquema de colores base
 
-Elige el esquema de colores predeterminado de Obsidian. Las opciones incluyen:
+Esquema de colores por defecto de Obsidian. Las opciones incluyen:
 
 - **Adaptar al sistema** — Se adapta al modo claro u oscuro de tu sistema operativo.
 - **Claro** — Usa el modo claro.
 - **Oscuro** — Usa el modo oscuro.
 
-### Color acentuado
+### Color de acento
 
-Elige el color acentuado usado en toda la aplicación. Selecciona el selector de color o el icono de reinicio para personalizar.
+Elija el color de acento que se usa en toda la aplicación. Selecciona el selector de color o el icono de restablecer para personalizarlo.
 
 ### Temas
 
@@ -311,7 +311,7 @@ Configurar la fuente para las vistas de edición y lectura. Selecciona **Adminis
 
 #### Fuente monoespaciada
 
-Configurar la fuente para lugares como bloques de código e información preliminar. Selecciona **Administrar** para elegir una fuente personalizada o ingresar un nombre de fuente.
+Configurar la fuente para lugares como bloques de código y metadatos iniciales. Selecciona **Administrar** para elegir una fuente personalizada o ingresar un nombre de fuente.
 
 #### Tamaño de fuente
 
@@ -321,7 +321,7 @@ El tamaño de fuente se guarda por separado en cada dispositivo y no se sincroni
 
 #### Ajuste rápido del tamaño de fuente
 
-Ajusta el tamaño de fuente usando `Ctrl+Scroll` (Windows/Linux) o `Cmd+Scroll` (macOS), o usando el gesto de pellizcar en el trackpad. También puedes usar **Aumentar el tamaño de la fuente** y **Reducir el tamaño de la fuente** en la [[Paleta de comandos]], o asignarles [[Atajos de teclado|atajos de teclado]].
+Ajusta el tamaño de fuente usando `Ctrl+Scroll` (Windows/Linux) o `Cmd+Scroll` (macOS), o usando el gesto de pellizcar en el trackpad. También puedes usar **Aumentar el tamaño de la fuente** y **Reducir el tamaño de la fuente** en la [[Paleta de comandos]], o asignarles [[Teclas de acceso rápido|atajos de teclado]].
 
 ### Avanzado
 
@@ -336,7 +336,7 @@ Activa un efecto de translucidez que aumenta la sensación de profundidad. Mejor
 > [!info]+ Solo macOS
 > Esta función está diseñada principalmente para macOS. Aprende más sobre la [[Apariencia#Translucidez|translucidez]].
 
-### Fragmentos CSS
+### Fragmentos de CSS
 
 Gestiona y visualiza los [[Fragmentos CSS|fragmentos CSS]] almacenados en tu bóveda. Los fragmentos CSS se almacenan en `/bóveda/.obsidian/snippets/`. Selecciona el icono de actualizar para recargar los fragmentos, o el icono de carpeta ![[lucide-folder-open.svg#icon]] para abrir la carpeta de fragmentos.
 
@@ -401,7 +401,7 @@ Los menús de toda la aplicación coincidirán con el sistema operativo. No se v
 
 #### Estilo del marco de la ventana
 
-Determina el estilo de la barra de título de la ventana de Obsidian. Es necesario reiniciar la aplicación para que surta efecto. Las opciones incluyen:
+Determina el estilo de la barra de título de las ventanas de Obsidian. Es necesario reiniciar por completo la aplicación para que surta efecto. Las opciones incluyen:
 
 - **Marco de Obsidian** — Usa el marco de ventana personalizado de Obsidian.
 - **Marco nativo** — Usa el marco de ventana predeterminado de tu sistema operativo.

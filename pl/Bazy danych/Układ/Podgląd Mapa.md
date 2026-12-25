@@ -11,7 +11,7 @@ Wybierz ![[lucide-map.svg#icon]]  **Mapa** z menu podglądu, aby wyświetlić pl
 
 Podglądy mapy wymagają Obsidian 1.10. [Wtyczka Maps](obsidian://show-plugin?id=maps) to oficjalna [[Wtyczki społeczności|wtyczka społeczności]], którą możesz pobrać osobno.
 
-1. Postępuj zgodnie z instrukcjami w [[Wtyczki społeczności#Instalacja wtyczki społeczności]]
+1. Postępuj zgodnie z instrukcjami w [[Wtyczki społeczności#Instalowanie wtyczki społeczności]]
 2. Pobierz i włącz [Maps](obsidian://show-plugin?id=maps) z listy
 
 ## Przykład

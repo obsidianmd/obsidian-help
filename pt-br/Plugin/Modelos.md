@@ -72,23 +72,23 @@ tags:
 - [[]]
 ```
 
-> [!warning]+ Edite modelos no modo Código-fonte
-> No [[Visualizações e modo de edição#Visualização ao vivo|Live Preview]], o painel **Propriedades no documento** pode sobrescrever variáveis de modelo que não possuem aspas.
+> [!warning]+ Edite modelos no modo de origem
+> Na [[Visualizações e modo de edição#Visualização ao vivo|Visualização ao vivo]], o painel **Propriedades nos documentos** pode sobrescrever variáveis de modelo que não possuem aspas.
 >
-> Para evitar isso, edite modelos no [[Visualizações e modo de edição#Modo código-fonte|modo Código-fonte]], ou defina **[[Configurações]] → Editor → [[Configurações#Propriedades no documento|Propriedades no documento]]** para **Código-fonte**.
+> Para evitar isso, edite modelos no [[Visualizações e modo de edição#Modo de origem|modo de origem]], ou defina **[[Configurações]] → Editor → [[Configurações#Propriedades nos documentos|Propriedades nos documentos]]** para **Código-fonte**.
 
 ## Inserir um modelo na nota ativa
 
 > [!todo] [[#Defina sua pasta de modelos]] antes de inserir um modelo. O comando **Inserir modelo** só aparece quando a pasta está definida e você está editando uma nota.
 
-1. No menu lateral, selecione **Inserir modelo**.
+1. Abra a [[Paleta de comandos]] e execute **Modelos: Inserir modelo**.
 2. Selecione o modelo para inserir na posição do cursor na nota ativa.
 
-Para inserir um modelo usando a [[Paleta de comandos]] ou [[Teclas de atalho#Definir um atalho|um atalho de teclado personalizado]], use o comando `Modelos: Inserir modelo`.
+Para inserir modelos com um atalho de teclado, [[Teclas de atalho#Definir uma tecla de atalho|defina um atalho de teclado]] para `Modelos: Inserir modelo`.
 
 O conteúdo do modelo é inserido na posição atual do cursor. Se o cursor não estiver no corpo da nota, o conteúdo é inserido na última posição do cursor.
 
-Para começar todas as novas notas com o mesmo modelo, defina um [[Configurações#Template padrão para novas notas|modelo padrão para novas notas]].
+Para começar todas as novas notas com o mesmo modelo, defina um [[Configurações#Modelo padrão para novas notas|modelo padrão para novas notas]].
 
 ### Propriedades de modelo
 

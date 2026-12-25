@@ -10,7 +10,7 @@ Aprenda como criar ligações para notas, anexos e outros ficheiros a partir das
 
 O Obsidian pode atualizar automaticamente as ligações internas no seu cofre quando renomeia um ficheiro. Se preferir ser questionado primeiro, pode desativar esta opção em:
 
-**[[Definições]]** → **[[Definições#Ficheiros & Links|Ficheiros & Links]]** → **[[Definições#Atualizar sempre os links internos|Atualizar sempre os links internos]]**.
+**[[Definições]]** → **[[Definições#Ficheiros e links|Ficheiros & Links]]** → **[[Definições#Atualizar automaticamente os links internos|Atualizar sempre os links internos]]**.
 
 ## Formatos suportados para ligações internas
 
@@ -23,7 +23,7 @@ Os exemplos acima são equivalentes, e aparecem da mesma forma no editor e apont
 
 Para criar uma ligação para uma nota numa pasta, inclua o caminho da pasta antes do nome da nota. Os caminhos das pastas começam na raiz do cofre e utilizam barras (`/`), mesmo no Windows: `[[Projects/Three laws of motion]]` ou `[Three laws of motion](Projects/Three%20laws%20of%20motion.md)`.
 
-Se a ligação apontar para uma nota que ainda não existe, o Obsidian cria a nota nesse caminho de pasta em vez de utilizar a sua [[Definições#Local padrão para novas notas|localização predefinida para novas notas]].
+Se a ligação apontar para uma nota que ainda não existe, o Obsidian cria a nota nesse caminho de pasta em vez de utilizar a sua [[Definições#Localização predefinida para novas notas|localização predefinida para novas notas]].
 
 > [!note] Nota
 > Ao utilizar o formato Markdown, certifique-se de que [codifica o URL](https://en.wikipedia.org/wiki/Percent-encoding) do destino da ligação. Por exemplo, os espaços em branco tornam-se `%20`.

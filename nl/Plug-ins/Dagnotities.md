@@ -5,11 +5,10 @@ Dagnotities is een [[Ingebouwde plug-ins|kernplug-in]] die een notitie opent op 
 
 Om de dagnotitie van vandaag te openen, kun je:
 
-- Klikken op **Open de notitie van vandaag** ![[lucide-calendar.svg#icon]] in de [[Werkbalk|werkbalk]].
-- **Open de notitie van vandaag** uitvoeren vanuit het [[Opdrachtenpaneel]].
-- [[Sneltoetsen#Een sneltoets instellen|Een sneltoets gebruiken]] voor de opdracht **Open de notitie van vandaag**.
+- **Open de dagnotitie van vandaag** uitvoeren vanuit het [[Opdrachtenpaneel]].
+- [[Sneltoetsen#Een sneltoets instellen|Een sneltoets gebruiken]] voor de opdracht **Open de dagnotitie van vandaag**.
 
-Standaard maakt Obsidian een nieuwe lege notitie aan met de naam van de huidige datum in het formaat JJJJ-MM-DD.
+Standaard maakt Obsidian een nieuwe lege notitie aan met de naam van de huidige datum in het formaat YYYY-MM-DD.
 
 > [!tip] Als je je dagnotities liever in een aparte map bewaart, kun je de <u>Nieuwe bestandslocatie</u> onder plug-inopties instellen om te wijzigen waar Obsidian nieuwe dagnotities aanmaakt.
 
@@ -22,7 +21,7 @@ Standaard maakt Obsidian een nieuwe lege notitie aan met de naam van de huidige 
 
 ## Een dagnotitie aanmaken vanuit een sjabloon
 
-Als je dagnotities dezelfde structuur hebben, kun je een [[Plug-ins/Sjablonen|sjabloon]] gebruiken om vooraf gedefinieerde inhoud toe te voegen aan je dagnotities wanneer je ze aanmaakt.
+Als je dagnotities dezelfde structuur hebben, kun je een [[Sjablonen|sjabloon]] gebruiken om vooraf gedefinieerde inhoud toe te voegen aan je dagnotities wanneer je ze aanmaakt.
 
 1. Maak een nieuwe notitie aan met de naam "Dagsjabloon" met de volgende tekst (of wat voor jou logisch is!):
 

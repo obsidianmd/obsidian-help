@@ -24,30 +24,30 @@ Följande steg använder CloudFlare för att konfigurera en anpassad domän för
 
 **CloudFlare:**
 
-1. Öppna Cloudflare för den domän där du vill vara värd för din Publish-webbplats, till exempel `mysite.com`, även om du vill ha en underdomän som `notes.mysite.com`.
-2. Gå till **DNS** och klicka på **Add Record**.
-3. Välj **CNAME**.
-4. I **name**, ange din domän eller underdomän, till exempel `notes.mysite.com`.
-5. I **target**, ange `publish-main.obsidian.md`. Inkludera inte din personliga under-URL i detta värde. Obsidian Publish hanterar detta från din konfiguration.
-6. Se till att **proxy status** är aktiverad. Det bör vara aktiverat som standard.
+1. Öppna Cloudflare för den domän där du vill vara värd för din Obsidian Publish-webbplats, till exempel `mysite.com`, även om du vill ha en underdomän som `notes.mysite.com`.
+2. Gå till **DNS** och klicka på **Lägg till post**.
+3. Markera **CNAME**.
+4. I **namn**, ange din domän eller underdomän, till exempel `notes.mysite.com`.
+5. I **mål**, ange `publish-main.obsidian.md`. Inkludera inte din personliga under-URL i detta värde. Obsidian Publish använder din konfiguration för att avgöra vilken under-URL som gäller.
+6. Se till att **proxystatus** är aktiverad. Den bör vara aktiverad som standard.
 7. Gå till **SSL/TLS** och ställ in SSL/TLS-krypteringsläget på "Full" för att konfigurera SSL/TLS-certifikatet automatiskt.
 
 > [!note] Notera
-> För att omdirigera både `mysite.com` och `www.mysite.com` till Obsidian Publish behöver du skapa en [Page Rule](https://support.cloudflare.com/hc/en-us/articles/200172336-Creating-Page-Rules) med följande inställningar:
+> För att omdirigera både `mysite.com` och `www.mysite.com` till Obsidian Publish behöver du skapa en [sidregel](https://support.cloudflare.com/hc/en-us/articles/200172336-Creating-Page-Rules) med följande inställningar:
 >
-> - URL match: `www.mysite.com/*`
-> - Forward URL - 301 Permanent Redirect
-> - Redirect URL: `https://mysite.com/$1`
+> - URL-matchning: `www.mysite.com/*`
+> - Vidarebefordra URL – 301 permanent omdirigering
+> - Omdirigerings-URL: `https://mysite.com/$1`
 >
 > Efter att du har skapat sidregeln, skapa en CNAME-post för `www.mysite.com` precis som du gjorde för `mysite.com`.
 
 **Obsidian:**
 
 1. Öppna Obsidian på din dator.
-2. I [[Ribbon|ribbon]] till vänster, klicka på **Publish changes** ![[lucide-send.svg#icon]].
-3. Under **Publish changes**, välj **Change site options** ![[lucide-cog.svg#icon]].
-4. Bredvid **Custom domain**, välj **Konfigurera**.
-5. I **Custom URL**, ange URL:en till din domän eller underdomän. Se till att inte ange `www.` i fältet för anpassad URL.
+2. Öppna [[Kommandopalett|kommandopaletten]] och kör **Publicera: Publicera ändringar ...**.
+3. Under **Publicera ändringar**, markera **Ändra webbplatsalternativ** ![[lucide-cog.svg#icon]].
+4. Bredvid **Anpassad domän**, markera **Konfigurera**.
+5. I **Anpassad URL**, ange URL:en till din domän eller underdomän. Se till att inte ange `www.` i fältet för anpassad URL.
 
 > [!note] Notera
 > Om din konfiguration av anpassad domän hamnar i en omdirigeringsloop beror det troligen på att krypteringsläget i CloudFlare har ställts in på "Flexible" istället för "Full".
@@ -58,7 +58,7 @@ Du kan också konfigurera SSL/TLS för din anpassade domän genom att använda d
 
 Om du redan har en webbplats under din domän eller underdomän kan du också använda detta alternativ och konfigurera din webbplats att ladda din Obsidian Publish-webbplats under en specifik URL-sökväg, istället för att vara värd för hela webbplatsen.
 
-Proxya alla förfrågningar under den URL-sökvägen till `https://publish.obsidian.md/serve?url=mysite.com/my-notes/...` och konfigurera webbplatsalternativen i Obsidian till samma URL-sökväg genom att ställa in **Custom URL** på `mysite.com/my-notes`.
+Proxya alla förfrågningar under den URL-sökvägen till `https://publish.obsidian.md/serve?url=mysite.com/my-notes/...` och konfigurera webbplatsalternativen i Obsidian till samma URL-sökväg genom att ställa in **Anpassad URL** på `mysite.com/my-notes`.
 
 Du kan också konfigurera Obsidian Publish som en under-URL på en webbplats du äger. Till exempel `https://mysite.com/my-notes/`. För att uppnå detta måste du vara värd för din egen server och proxya alla förfrågningar till vår server på `https://publish.obsidian.md/`.
 
@@ -77,7 +77,7 @@ location /my-notes {
 ```
 
 
-Vissa användare har rapporterat att det kan krävas att lägga till `$request_uri` i proxy pass:
+Vissa användare har rapporterat att det kan krävas att lägga till `$request_uri` i `proxy_pass`:
 
 ```nginx
 location /my-notes {
@@ -173,9 +173,9 @@ http:
           x-obsidian-custom-domain: "mysite.com"
 ```
 
-### HTTP X-Headers som stöds
+### HTTP-rubriker med X-prefix som stöds
 
-Om din proxytjänst inte tillåter frågesökvägar kan du använda `https://publish.obsidian.md/` med en anpassad header `x-obsidian-custom-domain` inställd på din webbplats-URL `mysite.com/my-subpath`.
+Om din proxytjänst inte tillåter frågesökvägar kan du använda `https://publish.obsidian.md/` med den anpassade HTTP-rubriken `x-obsidian-custom-domain` inställd på din webbplats-URL `mysite.com/my-subpath`.
 
 ## Omdirigera gammal webbplats till anpassad domän
 

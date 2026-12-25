@@ -56,7 +56,7 @@ Gdy dodasz element do ulubionych, opcja **Dodaj do ulubionych** zmienia się na 
 >
 > **Wyszukiwarka**:
 >
-> 1. Wprowadź [[Wyszukiwarka#Terminy wyszukiwania|termin wyszukiwania]].
+> 1. Wprowadź [[Wyszukiwarka#Frazy wyszukiwania|termin wyszukiwania]].
 > 2. Pod polem wyszukiwania wybierz ikonę trzech kropek obok liczby wyników.
 > 3. Wybierz **Dodaj do ulubionych**.
 

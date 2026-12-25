@@ -23,7 +23,7 @@ Ia în considerare folosirea [[Permalinkuri|permalinkurilor]] pentru a defini UR
 
 ### Metadate
 
-Metadatele paginii pot fi personalizate folosind [[Proprietăți#Properties for Obsidian Publish|Proprietățile]], care pot fi utile pentru [[Previzualizări pentru rețele sociale|cardurile de partajare pe rețele sociale]].
+Metadatele paginii pot fi personalizate folosind [[Proprietăți#Proprietăți pentru Obsidian Publish|Proprietățile]], care pot fi utile pentru [[Previzualizări pentru rețele sociale|cardurile de partajare pe rețele sociale]].
 
 | Proprietate      | Descriere                                                                                                       |
 | ------------- | ----------------------------------------------------------------------------------------------------------------- |

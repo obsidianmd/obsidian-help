@@ -272,7 +272,7 @@ Następujące domyślne atrybuty mogą być używane z [[Wprowadzenie do Obsidia
 
 | Atrybut       | Opis                                                                                                       |
 | ------------- | ---------------------------------------------------------------------------------------------------------- |
-| `publish`     | Zobacz [[Opublikuj swoją zawartość#Automatyczne wybieranie danych do publikacji\|Automatyczne wybieranie danych do publikacji]]. |
+| `publish`     | Zobacz [[Opublikuj swoją zawartość#Automatyczne zaznaczanie danych do publikacji\|Automatyczne wybieranie danych do publikacji]]. |
 | `permalink`   | Zobacz [[Łącza stałe\|Łącza stałe]].                                                                      |
 | `description` | Zobacz [[Podglądy linków w mediach społecznościowych#Opis\|Opis]].                                         |
 | `image`       | Zobacz [[Podglądy linków w mediach społecznościowych#Obraz\|Obraz]].                                       |

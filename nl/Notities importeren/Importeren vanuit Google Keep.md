@@ -9,7 +9,7 @@ Met Obsidian kun je eenvoudig je notities migreren vanuit Google Keep met behulp
 
 1. Ga naar [Google Takeout](https://takeout.google.com/settings/takeout) en log in op je Google-account.
 2. Klik op **Alles deselecteren** in de rechterbovenhoek.
-3. Scroll naar beneden en selecteer **Keep** uit de lijst.
+3. Scroll naar beneden en selecteer **Bewaren** uit de lijst.
 4. Scroll naar de onderkant van de pagina en klik op **Volgende stap**.
 5. Klik op het volgende scherm op de knop **Export aanmaken**.
 6. Download het `.zip`-bestand zodra het beschikbaar is.
@@ -21,14 +21,33 @@ Je hebt de officiële Obsidian [[Importeren]]-plug-in nodig, die je [hier kunt i
 1. Open **[[Instellingen]]**.
 2. Ga naar **Communityplug-ins** en [installeer Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Activeer de Importer-plug-in.
-4. Open de **Importer**-plug-in via het opdrachtenpalet of het werkbalkpictogram.
+4. Open Importer in Instellingen of via het [[Opdrachtenpaneel]].
 5. Kies onder **Bestandsformaat** de optie **Google Keep (.zip).**
 6. Selecteer de locatie van je `.zip`-bestand.
-7. Klik op **Importeren** en wacht tot het importeren is voltooid.
-8. Je bent klaar!
+7. Klik op **Importeren** om het gegenereerde sjabloon te bekijken en voorbeelden uit je notities te zien.
+8. Klik opnieuw op **Importeren** en wacht tot het importeren is voltooid.
 
-### Ondersteunde functies
+## Beperkingen
 
 - Alle checklists worden geïmporteerd als items op het hoogste niveau, omdat Google Keep geen inspringinformatie exporteert.
 - Herinneringen en gebruikerstoewijzingen bij notities worden niet geïmporteerd, omdat deze functies niet worden ondersteund door Obsidian.
-- Alle overige informatie wordt geïmporteerd als een combinatie van inhoud en labels.
+
+## Sjablonen
+
+Gebruik [[Importeur-sjablonen]] om volledig te configureren hoe je Google Keep-gegevens worden geïmporteerd.
+
+![[Importeur-sjablonen#Variabelen]]
+
+Daarnaast biedt Google Keep variabelen voor de oorspronkelijke tekst, lijsten, labels, bijlagen, kleuren, gegevens over delen, taken, annotaties en de status van de notitie.
+
+| Variabele         | Beschrijving                                      |
+| ----------------- | ------------------------------------------------- |
+| `{{isArchived}}`  | Of de notitie is gearchiveerd.                     |
+| `{{isPinned}}`    | Of de notitie is vastgemaakt.                      |
+| `{{isTrashed}}`   | Of de notitie in de prullenbak staat.              |
+| `{{color}}`       | Kleurnaam in Google Keep.                         |
+| `{{labels}}`      | Array met labelrecords.                           |
+| `{{sharees}}`     | Array met personen met wie de notitie is gedeeld. |
+| `{{annotations}}` | Array met records van linkannotaties.             |
+
+De oorspronkelijke titel in Google Keep is beschikbaar als `{{source.title}}`. De gedeelde variabele `{{title}}` bevat de titel van de geïmporteerde notitie.

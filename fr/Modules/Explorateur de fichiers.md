@@ -26,7 +26,7 @@ Pour créer une nouvelle note à l'emplacement par défaut pour les nouvelles no
 2. Tapez le nom de la note, puis appuyez sur `Entrée`.
 
 > [!tip]- Modifier l'emplacement par défaut
-> Vous pouvez modifier l'emplacement par défaut pour les nouvelles notes sous **[[Paramètres]] → [[Paramètres#Fichiers et liens|Fichiers et liens]] → [[Paramètres#Emplacement par défaut pour les nouvelles notes|Emplacement par défaut pour les nouvelles notes]]**.
+> Vous pouvez modifier l'emplacement par défaut pour les nouvelles notes sous **[[Paramètres]] → [[Paramètres#Fichiers et liens|Fichiers et liens]] → [[Paramètres#Emplacement par défaut de la nouvelle note|Emplacement par défaut pour les nouvelles notes]]**.
 
 Pour créer une nouvelle note dans un dossier spécifique :
 
@@ -133,7 +133,7 @@ Faites un clic droit sur un fichier ou un dossier dans l'explorateur de fichiers
 - **Nouvelle base** crée une base dans le dossier. Voir [[Introduction aux Bases]].
 - **Dupliquer** crée une copie du dossier.
 - **Déplacer le dossier vers...** déplace le dossier dans un autre dossier.
-- **Rechercher dans le dossier** recherche uniquement les fichiers dans le dossier. Voir [[Recherche]].
+- **Rechercher dans le dossier** recherche uniquement les fichiers dans le dossier. Voir [[Rechercher|Recherche]].
 - **Marquer...** ajoute le dossier à vos signets.
 - **Copier le chemin** copie l'emplacement du dossier depuis le dossier du coffre ou depuis la racine du système.
 - **Révéler dans le système de fichiers** affiche le dossier dans votre gestionnaire de fichiers, et s'affiche de la même manière que pour les fichiers.

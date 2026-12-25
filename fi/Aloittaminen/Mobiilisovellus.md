@@ -17,8 +17,8 @@ Mobiili- ja käyttöjärjestelmäkohtaisista ominaisuuksista lisätietoja seuraa
 - [[iOS ja iPadOS]]
 - [[Android]]
 - [[Widgetit]]
-- [[Pikakaappaus]]
-- [[Jakotaulukko]]
+- [[Pikatallenna|Pikakaappaus]]
+- [[Jakomenu|Jakotaulukko]]
 - [[Navigointi]]
 - [[Näppäimistö]]
 

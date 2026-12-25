@@ -50,7 +50,7 @@ Untuk menyinkronkan ke brankas jarak jauh baru, ikuti langkah-langkah berikut:
 
 1. Buka **[[Pengaturan]] → Sync**.
 2. Pilih **Kelola** di samping **Brankas jarak jauh**.
-3. Pilih **Buat vault baru** dan ikuti langkah-langkah untuk membuatnya. Jika Anda kehabisan vault, Anda mungkin perlu [[Menyiapkan Obsidian Sync#Putuskan dari brankas jarak jauh|memutuskan]] dari brankas jarak jauh saat ini dan [[Menyiapkan Obsidian Sync#Hapus brankas jarak jauh|menghapusnya]] terlebih dahulu.
+3. Pilih **Buat vault baru** dan ikuti langkah-langkah untuk membuatnya. Jika Anda kehabisan vault, Anda mungkin perlu [[Menyiapkan Obsidian Sync#Putuskan koneksi dari brankas jarak jauh|memutuskan]] dari brankas jarak jauh saat ini dan [[Menyiapkan Obsidian Sync#Hapus brankas jarak jauh|menghapusnya]] terlebih dahulu.
 4. Atur file yang dikecualikan sebelum Anda mulai menyinkronkan ke brankas jarak jauh baru.
 5. Mulai ulang Obsidian untuk menerapkan perubahan Anda.
 6. Buka **[[Pengaturan]] → Sync**.

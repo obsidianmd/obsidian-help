@@ -49,7 +49,7 @@ Om molntjänsten har bakgrundssynkronisering kan vissa av dessa processer pågå
 
 Obsidian Sync låter dig skapa ett fjärrvalv som fungerar som centraliserad lagring genom dess [[Introduktion till Obsidian Sync|Obsidian Sync]]-tjänst. Detta gör att du kan välja nästan vilken mapp som helst på vilken enhet som helst för att lagra dina filer – oavsett om det är på en extern hårddisk, i `C:\`, eller i applagring på Android.
 
-Vi har dock en lista med rekommenderade platser för ditt lokala valv om du också använder [[#Filbaserade synkroniseringstjänster]] på samma enhet – huvudsakligen var som helst som inte är i en [[Byt till Obsidian Sync#Flytta ditt valv ut från din synkroniseringstjänst från tredje part eller molnlagring|synkroniseringstjänst från tredje part]].
+Vi har dock en lista med rekommenderade platser för ditt lokala valv om du också använder [[#Filbaserade synkroniseringstjänster]] på samma enhet – huvudsakligen var som helst som inte är i en [[Byt till Obsidian Sync#Flytta ditt valv bort från din synktjänst eller molnlagring från tredje part|synkroniseringstjänst från tredje part]].
 
 Diagrammet nedan visar en förenklad version av hur Obsidian Sync fungerar:
 

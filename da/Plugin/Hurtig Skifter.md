@@ -19,17 +19,17 @@ Der er flere måder at åbne Hurtigskifteren på, når den er aktiveret:
 1. [[#Åbn Hurtigskifter]].
 2. Skriv for at søge efter en note ved navn eller alias.
 3. Naviger til noten med piletasterne.
-4. Tryk `Retur` for at åbne den valgte note.
+4. Tryk `Enter` for at åbne den valgte note.
 
-> [!info] Fuzzy matching
+> [!info] Omtrentlig matchning
 > Filforslag matcher bogstaver i rækkefølge, selv hvis du springer nogle over. For eksempel kan `dn` matche `Daglige noter`.
 
-Hvis teksten du skriver ikke matcher nogle noter, kan du trykke `Retur` for at oprette en note med det navn. Selv hvis teksten matcher en eller flere lignende noter, kan du stadig oprette en note med det navn ved at trykke `Shift+Enter`.
+Hvis teksten du skriver ikke matcher nogle noter, kan du trykke `Enter` for at oprette en note med det navn. Selv hvis teksten matcher en eller flere lignende noter, kan du stadig oprette en note med det nøjagtige navn ved at trykke `Shift+Enter`.
 
 Du kan åbne den valgte note i en ny fane ved at trykke `Ctrl+Enter` (eller `Cmd+Enter` på macOS).
 
 > [!tip] Skift mellem to noter
-> Hvis søgefeltet er tomt, vil Hurtigskifteren vise de senest redigerede noter. Skift hurtigt mellem de to senest redigerede noter ved at åbne Hurtigskifteren, trykke på ned på piletasten og trykke `Retur`.
+> Hvis søgefeltet er tomt, viser Hurtigskifteren de seneste noter. Skift mellem to noter ved at åbne Hurtigskifteren, trykke på pil ned og derefter trykke `Enter`.
 
 
 > [!info] Ekskluderede filer
@@ -40,7 +40,7 @@ Du kan åbne den valgte note i en ny fane ved at trykke `Ctrl+Enter` (eller `Cmd
 Du kan køre en handling på en fil, f.eks. omdøbe eller flytte den, uden at åbne den først.
 
 1. [[#Åbn Hurtigskifter]] og find filen.
-2. Tryk på `Højre` piletast for at søge i filens menu. På iPhone med den [[Mobilapp#Native interface|native grænseflade]], stryg til venstre på filen.
-3. Skriv for at finde en handling, og vælg den derefter, eller tryk `Retur`.
+2. Tryk på pil til højre for at søge i filens menu. På iPhone med [[Mobilapp#Systemets brugerflade|systemets brugerflade]], stryg til venstre på filen.
+3. Skriv for at finde en handling, og vælg den derefter, eller tryk `Enter`.
 
-For at søge i den aktive fils menu, kør **Hurtigskifter: Søg i den aktuelle fils menu** fra [[Kommandopalet|kommandopaletten]].
+For at søge i den aktive fils menu, kør **Hurtigskifter: Søg i den aktuelle fils menu** fra [[Fastgjorte kommandoer]].

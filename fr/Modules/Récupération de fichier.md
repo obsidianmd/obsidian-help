@@ -46,4 +46,4 @@ Les instantanés de Récupération de fichier utilisent généralement un espace
 
 - **Mode isolement Apple** : Cette fonctionnalité n'est pas disponible sur les appareils Apple avec le [mode isolement](https://support.apple.com/en-us/105120) activé, sauf si Obsidian en est exempté.
 - **Types de fichiers** : Seuls les fichiers `.md` et `.canvas` peuvent être restaurés à l'aide de Récupération de fichier.
-- **Emplacement du coffre** : Si vous déplacez votre coffre vers un autre emplacement sans utiliser le [[Gérer les coffres#Déplacer le coffre vers un autre dossier|sélecteur de coffre]], les instantanés existants pourraient ne plus être accessibles.
+- **Emplacement du coffre** : Si vous déplacez votre coffre vers un autre emplacement sans utiliser le [[Gérer les coffres#Déplacer un coffre vers un autre dossier|sélecteur de coffre]], les instantanés existants pourraient ne plus être accessibles.

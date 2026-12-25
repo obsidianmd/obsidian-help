@@ -20,7 +20,7 @@ Untuk menyematkan catatan:
 ![[Tautan internal]]
 ```
 
-Anda juga dapat menyematkan [[Tautan internal#Tautan ke judul dalam catatan|judul]] dan [[Tautan internal#Tautan ke blok dalam catatan|blok]] tertentu.
+Anda juga dapat menyematkan [[Tautan internal#Menautkan ke judul dalam catatan|judul]] dan [[Tautan internal#Menautkan ke blok dalam catatan|blok]] tertentu.
 
 ```md
 ![[Tautan internal#^b15695]]
@@ -119,7 +119,7 @@ Untuk menyematkan [[Canvas|kanvas]]:
 
 ## Menyematkan daftar di catatan
 
-Untuk menyematkan daftar dari catatan lain, pertama tambahkan [[Tautan internal#Tautan ke blok dalam catatan|identifikasi blok]] ke daftar Anda:
+Untuk menyematkan daftar dari catatan lain, pertama tambahkan [[Tautan internal#Menautkan ke blok dalam catatan|identifikasi blok]] ke daftar Anda:
 
 ```md
 

@@ -62,49 +62,49 @@ Siteniz için topluluk temalarından birini kullanmak için:
 
 ## Arayüz özelliklerini etkinleştirme
 
-Siteniz için graf görünümü veya içerik tablosu gibi çeşitli arayüz özelliklerini açıp kapatabilirsiniz.
+Siteniz için grafik görünümü veya içerik tablosu gibi çeşitli arayüz özelliklerini açıp kapatabilirsiniz.
 
 [[Siteleri yönet#Site seçeneklerini görüntüleme|Site seçeneklerindeki]] **Okuma deneyimi** ve **Bileşenler** bölümlerinde mevcut arayüz özelliklerine göz atın
 
 ### Navigasyonu özelleştirme
 
-Obsidian Publish içinde, Publish [[Dosya Gezgini|dosya gezginindeki]] dosya ve klasörlerin gezinti sırasını ve görüntülenme şeklini özelleştirme olanağına sahipsiniz. Gezinti öğeleri varsayılan olarak yayınlanma sırasına göre listelenir. Yayınlanmamış notlar bu panelde görünmez.
+Obsidian Publish içinde, Publish [[Dosya Gezgini|dosya gezginindeki]] dosya ve klasörlerin navigasyon sırasını ve görüntülenme şeklini özelleştirme olanağına sahipsiniz. Navigasyon öğeleri varsayılan olarak yayınlanma sırasına göre listelenir. Yayınlanmamış notlar bu panelde görünmez.
 
 #### Navigasyonu özelleştirme seçeneklerine erişim
 
-1. [[Araç çubuğu|Araç çubuğunda]], **Değişiklikleri yayınla** ![[lucide-send.svg#icon]] seçeneğini belirleyin veya [[Komut Paleti|komut paletini]] açıp **Publish: Değişiklikleri yayınla...** yazın
+1. [[Komut Paleti|Komut paletini]] açın ve **Yayınla: Değişiklikleri yayınla** komutunu çalıştırın.
 2. **Değişiklikleri yayınla** iletişim kutusunda, **Site seçeneklerini değiştir** ![[lucide-cog.svg#icon]] seçeneğini belirleyin.
-3. **Bileşenler ayarları** altında, **Navigasyonu özelleştirme** seçeneğinin yanındaki **yönet** düğmesini seçin.
+3. **Bileşenler ayarları** altında, **Navigasyonu özelleştirme** seçeneğinin yanındaki **Yönet** düğmesini seçin.
 
 **Site seçeneklerini değiştir** pencerenizin üzerinde **Navigasyon** başlıklı yeni bir açılır pencere görünecektir.
 
-#### Gezinti öğelerini düzenleme
+#### Navigasyon öğelerini düzenleme
 
-**Gezinme önizlemesi** olarak etiketlenen bölümde, yayınlanan içeriğinizin görüntülenme sırasını ayarlayabilirsiniz.
+**Navigasyon önizlemesi** olarak etiketlenen bölümde, yayınlanan içeriğinizin görüntülenme sırasını ayarlayabilirsiniz.
 
 1. Düzenlemek istediğiniz klasör veya notu seçin.
 2. Not veya klasörü istediğiniz yere gelene kadar yukarı veya aşağı sürükleyin.
 3. **Navigasyon** penceresinin sağ alt köşesinde **Tamamlandı** seçeneğini belirleyin.
 
-Publish, gezinti değişikliklerinizi sitenize gönderecektir.
+Publish, navigasyon değişikliklerinizi sitenize gönderecektir.
 
-#### Gezinti öğelerini gizleme ve gösterme
+#### Navigasyon öğelerini gizleme ve gösterme
 
-Yayınladığınız ancak gezintinizde görünür olmasını istemediğiniz notlar veya klasörler varsa, bu öğeleri gizlemeyi tercih edebilirsiniz.
+Yayınladığınız ancak navigasyonda görünür olmasını istemediğiniz notlar veya klasörler varsa, bu öğeleri gizlemeyi tercih edebilirsiniz.
 
 1. Düzenlemek istediğiniz klasör veya notu seçin.
-2. Sağ tıklayın ve **Navigasyonda gizle** seçeneğini belirleyin. Öğe artık **Gezinme önizlemesi** bölümünden kaybolmalıdır.
+2. Sağ tıklayın ve **Navigasyonda gizle** seçeneğini belirleyin. Öğe artık **Navigasyon önizlemesi** bölümünden kaybolmalıdır.
 3. **Navigasyon** penceresinin sağ alt köşesinde **Tamamlandı** seçeneğini belirleyin.
 
-Publish, gezinti değişikliklerinizi sitenize gönderecektir.
+Publish, navigasyon değişikliklerinizi sitenize gönderecektir.
 
-> [!tip] **Gezinme Önizlemesi** başlığının sağındaki onay kutusunu seçerek **Gizli göster** özelliğini kullanabilirsiniz
+> [!tip] **Navigasyon önizlemesi** başlığının sağındaki onay kutusunu seçerek **Gizlenenleri göster** seçeneğini kullanabilirsiniz
 
 ## SSS
 
 **Navigasyon içinde dosyaları bir klasörden diğerine taşıyabilir miyim?**
 
-Hayır. Klasörler içindeki notların dosya gezinti yapısının korunması gerekir. Klasörler içindeki not sırasını (kasa kökü dahil) ve diğer klasörler içindeki klasör sırasını ayarlayabilirsiniz.
+Hayır. Klasörler içindeki notların dosya navigasyon yapısının korunması gerekir. Klasörler içindeki not sırasını (kasa kökü dahil) ve diğer klasörler içindeki klasör sırasını ayarlayabilirsiniz.
 
 **Tamamlandı seçeneğini belirlemeden önce birden fazla not ve klasörün sırasını düzenleyebilir miyim?**
 
@@ -112,5 +112,5 @@ Evet.
 
 **Bu değişiklikleri nasıl geri alırım?**
 
-- **Görüntüleme sırası**: **Gezinti öğesi görüntüleme sırası** seçeneğinin yanındaki **Varsayılana geri dön** simgesini (saat yönünün tersine dönen ok) seçin. Bu, gezinti öğelerinizi alfabetik sıraya geri yükleyecektir.
-- **Gizlilik durumu**: **Sayfaları veya klasörleri gezintiden gizleme** seçeneğinin yanındaki **Varsayılana geri dön** simgesini (saat yönünün tersine dönen ok) seçin. Bu, gizli gezinti öğelerinizi görünür duruma geri yükleyecektir.
+- **Görüntüleme sırası**: **Navigasyon öğesi görüntüleme sırası** seçeneğinin yanındaki **Varsayılana geri dön** simgesini (saat yönünün tersine dönen ok) seçin. Bu, navigasyon öğelerinizi alfabetik sıraya geri yükleyecektir.
+- **Gizlenme durumu**: **Sayfaları veya klasörleri navigasyondan gizleme** seçeneğinin yanındaki **Varsayılana geri dön** simgesini (saat yönünün tersine dönen ok) seçin. Bu, gizli navigasyon öğelerinizi görünür duruma geri yükleyecektir.

@@ -66,7 +66,7 @@ Los filtros pueden aplicarse a todas las vistas de una base, o solo a una vista 
 
 Los filtros tienen tres componentes:
 
-1. **Propiedad** — te permite elegir una [[Propiedades|propiedad]] de tu bóveda, incluyendo [[Sintaxis de Bases#Propiedades del archivo|propiedades del archivo]].
+1. **Propiedad** — te permite elegir una [[Propiedades|propiedad]] de tu bóveda, incluyendo [[Sintaxis de Bases#Propiedades de archivo|propiedades del archivo]].
 2. **Operador** — te permite elegir cómo comparar las condiciones. La lista de operadores disponibles depende del tipo de propiedad (texto, fecha, número, etc.)
 3. **Valor** — te permite elegir el valor con el que estás comparando. Los valores pueden incluir matemáticas y [[Funciones|funciones]].
 

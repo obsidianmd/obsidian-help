@@ -30,7 +30,7 @@ Obsidian lưu tệp vào vị trí tệp đính kèm mặc định và nhúng n�
 
 ### Vẽ
 
-Bản vẽ được lưu dưới dạng hình ảnh. Obsidian thêm `#invert` vào phần nhúng để mực đen vẫn đọc được trong chế độ tối. Xem [[Nhúng tệp#Đảo ngược hình ảnh trong chế độ tối|Đảo ngược hình ảnh trong chế độ tối]].
+Bản vẽ được lưu dưới dạng hình ảnh. Obsidian thêm `#invert` vào phần nhúng để mực đen vẫn đọc được trong chế độ tối. Xem [[Nhúng tệp#Đảo màu hình ảnh ở chế độ tối|Đảo ngược hình ảnh trong chế độ tối]].
 
 ### Quét tài liệu
 

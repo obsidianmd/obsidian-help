@@ -19,12 +19,12 @@ Samsung Notes her notu bir Samsung Notes dosyası (`.sdocx`) olarak kaydeder.
 
 ## Samsung Notes verilerinizi Obsidian'a içe aktarın
 
-Resmi Obsidian [[İçe aktarıcı]] eklentisine ihtiyacınız olacak, [buradan indirebilirsiniz](obsidian://show-plugin?id=obsidian-importer).
+Resmi Obsidian [[İçe aktarıcı]] eklentisine ihtiyacınız olacak. Eklentiyi [buradan yükleyebilirsiniz](obsidian://show-plugin?id=obsidian-importer).
 
 1. **[[Ayarlar]]**'ı açın.
-2. **Topluluk Eklentileri**'ne gidin ve [İçe aktarıcıyı indirin](obsidian://show-plugin?id=obsidian-importer).
+2. **Topluluk Eklentileri**'ne gidin ve [İçe aktarıcıyı yükleyin](obsidian://show-plugin?id=obsidian-importer).
 3. İçe aktarıcı eklentisini etkinleştirin.
-4. **İçe aktarıcı** eklentisini komut paleti veya şerit menü simgesi ile açın.
+4. İçe aktarıcıyı Ayarlar'dan veya [[Komut Paleti]]'ni kullanarak açın.
 5. **Dosya biçimi** altında **Samsung Notes (.sdocx)** seçeneğini belirleyin.
 6. `.sdocx` dosyalarınızı veya bunları içeren bir `.zip` dosyasını seçin.
 7. Oluşturulan şablonu incelemek ve notlarınızdan önizleme örnekleri görmek için **İçe aktar**'ı seçin.

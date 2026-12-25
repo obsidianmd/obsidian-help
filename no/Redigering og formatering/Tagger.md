@@ -35,7 +35,7 @@ Opprett nestede tagger ved å bruke skråstreker (`/`) i taggnavnet, for eksempe
 - I [[Tag-panel]] vises nestede tagger som tilhørende sin overordnede tagg.
 - I [[Introduksjon til Bases|Bases]] gjenkjennes nestede tagger av [[Funksjoner#hasTag|`hasTag`]]-funksjonen, slik at `file.hasTag("a")` vil matche både `#a` og `#a/b`.
 
-For å gi en tagg nytt navn eller flytte den under en annen, se [[Tag-panel#Gi en tagg nytt navn|Gi en tagg nytt navn]] og [[Tag-panel#Nest en tagg|Nest en tagg]].
+For å gi en tagg nytt navn eller flytte den under en annen, se [[Tag-panel#Gi en tagg nytt navn|Gi en tagg nytt navn]] og [[Tag-panel#Gjør en tagg til en undertagg|Nest en tagg]].
 
 ## Taggformat
 

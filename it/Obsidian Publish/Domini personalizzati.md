@@ -26,27 +26,27 @@ I seguenti passaggi utilizzano CloudFlare per configurare un dominio personalizz
 
 **CloudFlare:**
 
-1. Apri Cloudflare sul dominio in cui desideri ospitare il tuo sito Publish, ad esempio `mysite.com`, anche se desideri un sottodominio come `notes.mysite.com`.
-2. Vai su **DNS** e fai clic su **Add Record**.
+1. Apri in Cloudflare il dominio in cui desideri ospitare il tuo sito Obsidian Publish, ad esempio `mysite.com`, anche se desideri un sottodominio come `notes.mysite.com`.
+2. Vai su **DNS** e fai clic su **Aggiungi record**.
 3. Seleziona **CNAME**.
-4. In **name**, inserisci il tuo dominio o sottodominio, ad esempio `notes.mysite.com`.
-5. In **target**, inserisci `publish-main.obsidian.md`. Non includere il tuo sotto-URL personale in questo valore. Obsidian Publish lo gestisce dalla tua configurazione.
-6. Assicurati che lo **proxy status** sia abilitato. Dovrebbe essere abilitato per impostazione predefinita.
+4. In **Nome**, inserisci il tuo dominio o sottodominio, ad esempio `notes.mysite.com`.
+5. In **Destinazione**, inserisci `publish-main.obsidian.md`. Non includere il tuo sotto-URL personale in questo valore. Obsidian Publish lo gestisce dalla tua configurazione.
+6. Assicurati che lo **Stato del proxy** sia abilitato. Dovrebbe essere abilitato per impostazione predefinita.
 7. Vai su **SSL/TLS** e imposta la modalità di crittografia SSL/TLS su "Full" per configurare automaticamente il certificato SSL/TLS.
 
 > [!note] Nota
-> Per reindirizzare sia `mysite.com` che `www.mysite.com` a Obsidian Publish, è necessario creare una [Page Rule](https://support.cloudflare.com/hc/en-us/articles/200172336-Creating-Page-Rules) con le seguenti impostazioni:
+> Per reindirizzare sia `mysite.com` che `www.mysite.com` a Obsidian Publish, è necessario creare una [regola di pagina](https://support.cloudflare.com/hc/en-us/articles/200172336-Creating-Page-Rules) con le seguenti impostazioni:
 >
-> - URL match: `www.mysite.com/*`
-> - Forward URL - 301 Permanent Redirect
-> - Redirect URL: `https://mysite.com/$1`
+> - Corrispondenza URL: `www.mysite.com/*`
+> - Inoltro URL - 301 Reindirizzamento permanente
+> - URL di reindirizzamento: `https://mysite.com/$1`
 >
 > Dopo aver creato la regola di pagina, crea un record CNAME per `www.mysite.com` come hai fatto per `mysite.com`.
 
 **Obsidian:**
 
 1. Apri Obsidian sul tuo computer.
-2. Nella [[Barra multifunzione|barra degli strumenti]] a sinistra, fai clic su **Pubblica modifiche** ![[lucide-send.svg#icon]].
+2. Apri il [[Riquadro comandi]] ed esegui **Pubblica: Pubblica modifiche**.
 3. In **Pubblica modifiche**, seleziona **Modifica le opzioni del sito** ![[lucide-cog.svg#icon]].
 4. Accanto a **Dominio personalizzato**, seleziona **Configura**.
 5. In **URL personalizzato**, inserisci l'URL del tuo dominio o sottodominio. Assicurati di non inserire `www.` nel campo URL personalizzato.

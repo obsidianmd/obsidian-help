@@ -31,7 +31,7 @@ Obsidianin versiosta 1.9.7 alkaen voit valita, miten ristiriidat käsitellään.
 
 1. Avaa **[[Asetukset]]**.
 2. Valitse sivupalkista **Sync**.
-3. Valitse kohdasta **[[Synkronoinnin asetukset ja valikoiva synkronointi#Jos ilmenee ristiriita|Jos ilmenee ristiriita]]** haluamasi vaihtoehto:
+3. Valitse kohdasta **[[Synkronoinnin asetukset ja valikoiva synkronointi#Ristiriitojen ratkaiseminen|Jos ilmenee ristiriita]]** haluamasi vaihtoehto:
    - **Yhdistä automaattisesti** (oletus): Obsidian Sync yhdistää kaikki eri laitteilta tulevat muutokset yhdeksi tiedostoksi. Tämä tallentaa kaikki muokkaukset, mutta voi joskus aiheuttaa tekstin kaksoiskappaleita tai muotoiluongelmia. Nämä on korjattava manuaalisesti.
    - **Luo ristiriitatiedosto**: Kun Obsidian havaitsee ristiriitaisia muutoksia, se luo erillisen ristiriitatiedoston automaattisen yhdistämisen sijaan. Voit sitten tarkistaa molemmat versiot ja yhdistää ne itse. Tämä antaa sinulle täyden hallinnan lopputuloksesta.
 
@@ -55,7 +55,7 @@ Meeting notes (Conflicted copy MyMacBook2 202411281430).md
 Ristiriitatiedosto sisältää muutokset laitteelta, jossa ristiriita havaittiin. Alkuperäisessä tiedostossa säilyy etäversio. Voit vertailla molempia tiedostoja ja yhdistää sisällön manuaalisesti.
 
 > [!info]+ Tarkista Sync-loki
-> Voit tarkistaa, milloin ristiriitoja on tapahtunut, avaamalla [[Tilakuvake ja viestit#Sync-toimintaloki|Sync-lokin]]. Suodata "Yhdistämiskonfliktit" tai hae sanalla "Conflict".
+> Voit tarkistaa, milloin ristiriitoja on tapahtunut, avaamalla [[Tilakuvake ja viestit#Syncin sisäinen loki|Sync-lokin]]. Suodata "Yhdistämiskonfliktit" tai hae sanalla "Conflict".
 
 ### Sync poisti muistiinpanon, jonka juuri loin kahdella laitteella
 
@@ -65,7 +65,7 @@ Jos luot muistiinpanon paikallisesti yhdellä laitteella ja Sync lataa muutaman 
 
 ### Sync ei synkronoi lisäosien ja asetusten päivityksiä
 
-Obsidian [[Usein kysytyt kysymykset#Lataavatko Obsidian Syncin asetukset automaattisesti uudelleen?|ei lataa kaikkia asetuksia automaattisesti uudelleen]]. Asetusten tai lisäosien päivittämisen jälkeen sinun on käynnistettävä Obsidian uudelleen muilla laitteilla nähdäksesi muutokset. Mobiililaitteilla sovellus saattaa olla tarpeen pakottaa sulkeutumaan.
+Obsidian [[Usein kysytyt kysymykset#Lataako Obsidian Sync asetukset automaattisesti uudelleen?|ei lataa kaikkia asetuksia automaattisesti uudelleen]]. Asetusten tai lisäosien päivittämisen jälkeen sinun on käynnistettävä Obsidian uudelleen muilla laitteilla nähdäksesi muutokset. Mobiililaitteilla sovellus saattaa olla tarpeen pakottaa sulkeutumaan.
 
 > [!example]- Teeman vaihtaminen
 > - Ensisijaisella laitteellasi (yleensä tietokone) vaihdat teeman takaisin oletukseen mukautetusta teemasta.
@@ -84,7 +84,7 @@ Toinen yleinen syy on kaksoissynkronointi. Tämä tapahtuu, kun Obsidian Sync to
 
 ---
 
-Lopuksi tämä voi tapahtua, kun palautat tiedoston yhdellä laitteella, mutta se poistetaan toissijaiselta laitteelta. Näin käy, kun tiedostonimessä on [[Tilakuvake ja viestit#Ohitetut-viestit|kiellettyjä merkkejä]].
+Lopuksi tämä voi tapahtua, kun palautat tiedoston yhdellä laitteella, mutta se poistetaan toissijaiselta laitteelta. Näin käy, kun tiedostonimessä on [[Tilakuvake ja viestit#Ohitetut viestit|kiellettyjä merkkejä]].
 
 ## Android
 

@@ -1,11 +1,11 @@
 ---
 permalink: plugins/command-palette
 ---
-[[Komut Paleti]] [[Yerleşik Eklentiler|eklentisi]], herhangi bir komutu doğrudan klavyenizden çalıştırmanızı sağlar. Ayrıca mevcut tüm komutları ve [[Kısayol tuşları|klavye kısayollarını]] keşfetmenize olanak tanır.
+Komut Paleti [[Yerleşik Eklentiler|eklentisi]], herhangi bir komutu doğrudan klavyenizden çalıştırmanızı sağlar. Ayrıca mevcut tüm komutları ve [[Kısayol tuşları|klavye kısayollarını]] keşfetmenize olanak tanır.
 
 Komut paletinden bir komut çalıştırmak için:
 
-1. Komut paletini açmak için `Ctrl+P` (veya macOS'ta `Cmd+P`) tuşlarına basın. Ayrıca [[Araç çubuğu|Araç çubuğu]]ndan Komut paleti simgesi ![[lucide-terminal.svg#icon]] ile de açabilirsiniz.
+1. Komut paletini açmak için `Ctrl+P` (veya macOS'ta `Cmd+P`) tuşlarına basın.
 2. Çalıştırmak istediğiniz komutun adını yazın.
 3. Ok tuşlarını kullanarak komuta gidin.
 4. `Enter` tuşuna basın.
@@ -22,7 +22,7 @@ Bazı komutları aynı anlama gelen başka sözcüklerle de bulabilirsiniz. Örn
 Sık kullandığınız komutları komut paletinin üstüne sabitleyerek adlarını yazmadan hızlıca erişebilirsiniz.
 
 > [!tip] İpucu
-> Sık kullandığınız komutları hızlıca çalıştırmak istiyorsanız, bunlar için [[Kısayol tuşları#Bir kısayol tuşu belirleme|klavye kısayolları da belirleyebilirsiniz]].
+> Sık kullandığınız komutları hızlıca çalıştırmak istiyorsanız, bunlar için [[Kısayol tuşları#Klavye kısayolu ayarlama|klavye kısayolları da belirleyebilirsiniz]].
 
 ### Bir komutu sabitleme
 
@@ -33,13 +33,13 @@ Aynı menüde sabitlenmiş komutlar için **Sabitlemeyi kaldır** seçeneği bul
 Ayarlardan bir komutu sabitlemek için:
 
 1. **[[Ayarlar]]**'ı açın.
-2. Kenar çubuğunda **Eklenti seçenekleri** altında **Komut paleti**'ne tıklayın.
-3. **Yeni sabitlenmiş komut** yanında **Bir komut seçin**'e tıklayın.
+2. Kenar çubuğunda **Eklenti seçenekleri** altında **Komut Paleti**'ne tıklayın.
+3. **Yeni sabitlenmiş komut** yanında **Bir komut seç**'e tıklayın.
 4. Listeden sabitlemek istediğiniz komutu seçin.
 5. `Enter` tuşuna basın.
 
 ### Bir komutun sabitlemesini kaldırma
 
 1. **[[Ayarlar]]**'ı açın.
-2. Kenar çubuğunda **Eklenti seçenekleri** altında **Komut paleti**'ne tıklayın.
+2. Kenar çubuğunda **Eklenti seçenekleri** altında **Komut Paleti**'ne tıklayın.
 3. **Sabitlenmiş komutlar** altında, sabitlemesini kaldırmak istediğiniz komutun yanındaki çarpı simgesine tıklayın.

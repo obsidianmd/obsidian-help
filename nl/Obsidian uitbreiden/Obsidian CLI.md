@@ -534,7 +534,7 @@ inline             # toevoegen zonder nieuwe regel
 
 ### `move`
 
-Verplaats of hernoem een bestand (standaard: actief bestand). Dit werkt automatisch [[Interne koppelingen|interne koppelingen]] bij als dit is ingeschakeld in je [[Instellingen#Altijd interne links bijwerken|kluisinstellingen]].
+Verplaats of hernoem een bestand (standaard: actief bestand). Dit werkt automatisch [[Interne koppelingen|interne koppelingen]] bij als dit is ingeschakeld in je [[Instellingen#Interne links automatisch bijwerken|kluisinstellingen]].
 
 ```bash
 file=<name>        # bestandsnaam
@@ -544,7 +544,7 @@ to=<path>          # (verplicht) doelmap of -pad
 
 ### `rename`
 
-Hernoem een bestand (standaard: actief bestand). De bestandsextensie wordt automatisch behouden als deze wordt weggelaten uit de nieuwe naam. Gebruik [[#`move`|move]] om een bestand tegelijkertijd te hernoemen en te verplaatsen. Dit werkt automatisch [[Interne koppelingen|interne koppelingen]] bij als dit is ingeschakeld in je [[Instellingen#Altijd interne links bijwerken|kluisinstellingen]].
+Hernoem een bestand (standaard: actief bestand). De bestandsextensie wordt automatisch behouden als deze wordt weggelaten uit de nieuwe naam. Gebruik [[#`move`|move]] om een bestand tegelijkertijd te hernoemen en te verplaatsen. Dit werkt automatisch [[Interne koppelingen|interne koppelingen]] bij als dit is ingeschakeld in je [[Instellingen#Interne links automatisch bijwerken|kluisinstellingen]].
 
 ```bash
 file=<name>        # bestandsnaam
@@ -1088,7 +1088,7 @@ task daily line=3 done            # Markeer taak in dagelijkse notitie als volto
 
 ## Sjablonen
 
-Opdrachten voor [[Sjablonen]].
+Opdrachten voor [[Plug-ins/Sjablonen|Sjablonen]].
 
 ### `templates`
 

@@ -44,7 +44,7 @@ El registro categoriza los mensajes en los siguientes tipos:
 
 Puedes filtrar el registro de Sync por **Todos**, **Errores**, **Omitido** y **Combinar conflictos**. Además, puedes buscar en el registro de Sync usando el cuadro de búsqueda en la ventana de Sync.
 
-> [!summary] Hemos incluido a continuación algunos de los mensajes más probables que puedes haber encontrado. La lista no es exhaustiva. Si estás experimentando un problema y tienes un mensaje del registro de sincronización del que no estás seguro, [[Ayuda y soporte#Contactar con el soporte de Obsidian|contacta con el soporte de Obsidian]].
+> [!summary] Hemos incluido a continuación algunos de los mensajes más probables que puedes haber encontrado. La lista no es exhaustiva. Si estás experimentando un problema y tienes un mensaje del registro de sincronización del que no estás seguro, [[Ayuda y soporte#Contactar al soporte de Obsidian|contacta con el soporte de Obsidian]].
 
 ### Mensajes generales
 
@@ -56,7 +56,7 @@ Obsidian está intentando conectarse al [[Seguridad y privacidad#¿Dónde puedo 
 **Connected to server. Detecting changes...**
 Obsidian ha establecido una conexión y está comparando la bóveda local con la bóveda remota para determinar si se necesitan cambios.
 
-> [!info] Este mensaje también puede indicar otros posibles problemas de Sync. Si lo ves repetidamente y crees que todavía hay elementos por sincronizar, [[Ayuda y soporte#Contactar con el soporte de Obsidian|contacta con el soporte de Obsidian]].
+> [!info] Este mensaje también puede indicar otros posibles problemas de Sync. Si lo ves repetidamente y crees que todavía hay elementos por sincronizar, [[Ayuda y soporte#Contactar al soporte de Obsidian|contacta con el soporte de Obsidian]].
 
 **Fully synced**
 - Las bóvedas local y remota están completamente sincronizadas.
@@ -112,7 +112,7 @@ Este error puede ocurrir en estos casos:
 2. La suscripción de sincronización estuvo inactiva por más de 30 días, causando que la bóveda remota fuera eliminada.
 3. La suscripción fue cancelada o reembolsada, resultando en la eliminación de la bóveda remota.
 
-En estos casos, necesitarás [[Configurar Obsidian Sync#Desconectar de una bóveda remota|desconectarte de la bóveda remota]] y [[Configurar Obsidian Sync#Crear una nueva bóveda remota|crear una nueva bóveda remota]], asegurándote de que tus datos locales se conserven.
+En estos casos, necesitarás [[Configurar Obsidian Sync#Desconectarse de una bóveda remota|desconectarte de la bóveda remota]] y [[Configurar Obsidian Sync#Crear una nueva bóveda remota|crear una nueva bóveda remota]], asegurándote de que tus datos locales se conserven.
 
 **Failed to authenticate: Your subscription to Obsidian Sync has expired**
 Tu cuenta está ahora en un estado completamente expirado ya que no pudimos procesar el pago registrado.

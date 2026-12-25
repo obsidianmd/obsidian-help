@@ -10,7 +10,7 @@ Halaman ini menjelaskan bagaimana Anda dapat menyesuaikan tampilan dan nuansa si
 
 ## Aset statis
 
-Anda dapat menyesuaikan situs Anda dengan [[Publikasikan konten Anda#Publikasikan catatan|mempublikasikan]] file berikut ke situs Anda:
+Anda dapat menyesuaikan situs Anda dengan [[Publikasikan konten Anda#Mempublikasikan catatan|mempublikasikan]] file berikut ke situs Anda:
 
 - `publish.css` untuk menambahkan CSS kustom
 - `publish.js` untuk menambahkan JavaScript kustom
@@ -20,7 +20,7 @@ Anda dapat menyesuaikan situs Anda dengan [[Publikasikan konten Anda#Publikasika
 
 - [Variabel CSS untuk Publish](https://docs.obsidian.md/Reference/CSS+variables/Publish/Publish) dapat ditemukan di situs Dokumentasi kami.
 - Karena Obsidian tidak mendukung file CSS atau JavaScript, Anda perlu menggunakan aplikasi lain untuk membuat dan mengeditnya.
-- Baik `publish.css` maupun `publish.js` harus terletak di direktori root (`/`) brankas Anda.
+- Baik `publish.css` maupun `publish.js` harus terletak di direktori root (`/`) vault Anda.
 - Secara bawaan, `publish.css` dan `publish.js` tidak muncul di penjelajah file, tetapi Anda tetap dapat mempublikasikannya dari dialog **Publikasikan perubahan**.
 - Untuk menggunakan JavaScript kustom dengan `publish.js`, Anda perlu [[Domain kustom]].
 
@@ -40,24 +40,24 @@ Kami menyarankan Anda menyediakan satu atau lebih dari dimensi berikut:
 - `favicon-192x192.png`
 - `favicon-196x196.png`
 
-Anda memiliki fleksibilitas dalam menempatkan favicon di mana saja dalam brankas, selama favicon tersebut dipublikasikan ke situs Anda.
+Anda memiliki fleksibilitas dalam menempatkan favicon di mana saja dalam vault, selama favicon tersebut dipublikasikan ke situs Anda.
 
 ## Menggunakan tema komunitas
 
 Untuk menggunakan salah satu tema komunitas untuk situs Anda:
 
-1. Buka brankas Anda di penjelajah file bawaan untuk OS Anda.
-2. Buka folder pengaturan brankas (bawaan: `.obsidian`).
+1. Buka vault Anda di penjelajah file bawaan untuk OS Anda.
+2. Buka folder pengaturan vault (bawaan: `.obsidian`).
 3. Buka folder `themes`.
 4. Salin file CSS untuk tema yang ingin Anda gunakan untuk situs Anda.
-5. Tempel file tersebut ke folder root brankas Anda.
-6. Ganti nama file CSS menjadi `publish.css`.
-7. [[Publikasikan konten Anda#Publikasikan catatan|Publikasikan]] `publish.css`.
+5. Tempel file tersebut ke folder root vault Anda.
+6. Ubah nama file CSS menjadi `publish.css`.
+7. [[Publikasikan konten Anda#Mempublikasikan catatan|Publikasikan]] `publish.css`.
 
 **Catatan:**
 
 - Jika gaya tidak diperbarui dalam beberapa menit, coba muat ulang cache browser Anda.
-- Anda dapat beralih antara mode gelap dan terang di [[Kelola situs#Lihat opsi situs|opsi situs]].
+- Anda dapat beralih antara mode terang dan gelap di [[Kelola situs#Melihat opsi situs|opsi situs]].
 - Banyak tema komunitas menggunakan **Style Settings** untuk gaya kustom, tetapi pengaturan ini tidak berfungsi di Obsidian Publish.
 
 > [!tip] Mengembangkan tema
@@ -67,7 +67,7 @@ Untuk menggunakan salah satu tema komunitas untuk situs Anda:
 
 Anda dapat mengaktifkan atau menonaktifkan beberapa fitur UI untuk situs Anda, seperti tampilan grafik atau daftar isi.
 
-Telusuri fitur UI yang tersedia di bawah bagian **Pengalaman membaca** dan **Komponen** di [[Kelola situs#Lihat opsi situs|opsi situs]]
+Telusuri fitur UI yang tersedia di bawah bagian **Pengalaman membaca** dan **Komponen** di [[Kelola situs#Melihat opsi situs|opsi situs]]
 
 ### Kustomisasi navigasi
 
@@ -75,7 +75,7 @@ Dalam Obsidian Publish, Anda memiliki kemampuan untuk menyesuaikan urutan naviga
 
 #### Mengakses opsi Kustomisasi navigasi
 
-1. Di [[Bilah alat]], pilih **Publikasikan perubahan** ![[lucide-send.svg#icon]] atau buka [[Palet perintah]] dan ketik **Publish: Publikasikan perubahan...**
+1. Buka [[Palet perintah]] dan jalankan **Publikasikan: Publikasikan perubahan**.
 2. Di dialog **Publikasikan perubahan**, pilih **Ubah pengaturan situs** ![[lucide-cog.svg#icon]].
 3. Di bawah **Pengaturan komponen**, di samping **Kustomisasi navigasi**, pilih tombol **Kelola**.
 
@@ -101,13 +101,13 @@ Jika ada catatan atau folder yang telah Anda publikasikan, tetapi Anda tidak ing
 
 Publish akan mengirimkan perubahan navigasi Anda ke situs Anda.
 
-> [!tip] Anda dapat **Tampilkan yang disembunyikan** file dengan memilih kotak centang di sebelah kanan judul **Pratinjau navigasi**
+> [!tip] Untuk menampilkan file yang disembunyikan, pilih kotak centang **Tampilkan yang disembunyikan** di sebelah kanan judul **Pratinjau navigasi**
 
 ## FAQ
 
 **Bisakah saya memindahkan file dari satu folder ke folder lain dalam Navigasi?**
 
-Tidak. Struktur navigasi file untuk catatan dalam folder perlu dipertahankan. Anda dapat menyesuaikan urutan catatan dalam folder (termasuk root brankas), dan urutan folder dalam folder lain.
+Tidak. Struktur navigasi file untuk catatan dalam folder perlu dipertahankan. Anda dapat menyesuaikan urutan catatan dalam folder (termasuk root vault), dan urutan folder dalam folder lain.
 
 **Bisakah saya mengedit urutan beberapa catatan dan folder sebelum memilih Selesai?**
 

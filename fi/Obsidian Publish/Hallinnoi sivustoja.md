@@ -9,7 +9,7 @@ Sivusto on kokoelma muistiinpanoja, joita Obsidian Publish isännöi ja jotka ov
 
 > [!note] Samanaikaisesti käytettävien sivustojen määrä riippuu Obsidian Publish -tilauksestasi. Varmista ennen uuden sivuston luomista, että tilauksesi sallii sen.
 
-1. Napsauta sovelluksen ikkunan vasemmassa reunassa olevasta nauhavalikosta **Julkaise muutokset** ![[lucide-send.svg#icon]].
+1. Avaa [[Komentovalikko]] ja suorita **Julkaise: Julkaise muutokset...**.
 2. Jos sinulla on jo olemassa oleva sivusto, napsauta **Vaihda sivustoa** ![[lucide-repeat.svg#icon]].
 3. Kirjoita **Sivuston tunnus** -kenttään haluamasi polku sivustollesi. Esimerkiksi sivusto, jonka tunnus on `my-amazing-site`, on käytettävissä osoitteessa publish.obsidian.md/my-amazing-site.
 4. Napsauta **Luo**.
@@ -18,20 +18,20 @@ Sivusto on kokoelma muistiinpanoja, joita Obsidian Publish isännöi ja jotka ov
 
 > [!note] Muistiinpanot säilyvät holvissasi, vaikka poistaisit sivuston.
 
-1. Napsauta sovelluksen ikkunan vasemmassa reunassa olevasta nauhavalikosta **Julkaise muutokset** ![[lucide-send.svg#icon]].
+1. Avaa [[Komentovalikko]] ja suorita **Julkaise: Julkaise muutokset...**.
 2. Napsauta **Vaihda sivustoa** ![[lucide-repeat.svg#icon]].
 3. Napsauta **Poista sivusto** ![[lucide-x.svg#icon]] poistettavan sivuston oikealla puolella.
 4. Vahvista napsauttamalla **Poista**.
 
 ## Vaihda sivustojen välillä
 
-1. Napsauta sovelluksen ikkunan vasemmassa reunassa olevasta nauhavalikosta **Julkaise muutokset** ![[lucide-send.svg#icon]].
+1. Avaa [[Komentovalikko]] ja suorita **Julkaise: Julkaise muutokset...**.
 2. Napsauta **Vaihda sivustoa** ![[lucide-repeat.svg#icon]].
 3. Napsauta **Valitse** sen sivuston oikealla puolella, johon haluat vaihtaa.
 
 ## Vaihda sivuston tunnus
 
-1. Napsauta sovelluksen ikkunan vasemmassa reunassa olevasta nauhavalikosta **Julkaise muutokset** ![[lucide-send.svg#icon]].
+1. Avaa [[Komentovalikko]] ja suorita **Julkaise: Julkaise muutokset...**.
 2. Napsauta **Vaihda sivustoa** ![[lucide-repeat.svg#icon]].
 3. Napsauta **Muokkaa sivuston tunnusta** ![[lucide-edit-3.svg#icon]] muokattavan sivuston oikealla puolella.
 4. Kirjoita **Sivuston tunnus** -kenttään uusi tunnus sivustollesi.
@@ -39,7 +39,7 @@ Sivusto on kokoelma muistiinpanoja, joita Obsidian Publish isännöi ja jotka ov
 
 ## Näytä sivuston asetukset
 
-1. Napsauta sovelluksen ikkunan vasemmassa reunassa olevasta nauhavalikosta **Julkaise muutokset** ![[lucide-send.svg#icon]].
+1. Avaa [[Komentovalikko]] ja suorita **Julkaise: Julkaise muutokset...**.
 2. Napsauta **Julkaise muutokset** -valintaikkunassa **Muuta sivuston asetuksia** ![[lucide-cog.svg#icon]].
 
 ## Sivuston asetukset
@@ -50,10 +50,10 @@ Sivusto on kokoelma muistiinpanoja, joita Obsidian Publish isännöi ja jotka ov
 | --------------------------------- | ------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | Sivuston nimi                     | Syöte   | Obsidian Publish -sivustosi julkinen nimi ja otsikko.                                                                           |
 | Kotisivu                          | Syöte   | Sen Markdown-tiedoston sijainti, jota haluat käyttää aloitussivunasi.                                                           |
-| Logo                              | Syöte   | Kuva, jota haluat käyttää sivustosi bannerina. Kuvan täytyy olla [[Julkaise sisältösi#Publish notes\|julkaistu]].               |
+| Logo                              | Syöte   | Kuva, jota haluat käyttää sivustosi bannerina. Kuvan täytyy olla [[Julkaise sisältösi#Muistiinpanojen julkaiseminen\|julkaistu]]. |
 | Sivuston toimittajat              | Painike | Määritä muut käyttäjät, joille haluat antaa oikeuden muokata julkaistuja muistiinpanojasi. Käyttäjillä on oltava Obsidian-tili.  |
 | Mukautettu verkkotunnus           | Painike | [[Mukautetut verkkotunnukset]]                                                                                                  |
-| Estä hakukoneiden indeksointi     | Kytkin  | Estä hakukoneita indeksoimasta sivustoasi lisäämällä `robots.txt`-tiedosto.                                                     |
+| Estä hakukoneiden indeksointi     | Kytkin  | Estä `robots.txt`-tiedostoa noudattavia hakukoneita selaamasta sivustoasi lisäämällä kyseinen tiedosto.                           |
 
 ### Ulkoasu
 
@@ -70,14 +70,14 @@ Sivusto on kokoelma muistiinpanoja, joita Obsidian Publish isännöi ja jotka ov
 | Piilota sivun otsikko           | Kytkin | Ota käyttöön tai poista käytöstä julkaistun muistiinpanon otsikon näyttäminen asiakirjassa.             |
 | Luettava rivin pituus           | Kytkin | Ota käyttöön tai poista käytöstä luettava rivin pituus sivustollasi.                                   |
 | Markdown-rivinvaihdot           | Kytkin | Ota käyttöön tai poista käytöstä yksittäisten rivinvaihtojen näyttäminen sivustollasi.                  |
-| Vierekkäiset sivut              | Kytkin | Ota käyttöön tai poista käytöstä [[Välilehdet#Stack tab groups\|pinotut välilehdet]] sivustollasi.      |
+| Vierekkäiset sivut              | Kytkin | Ota käyttöön tai poista käytöstä [[Välilehdet#Pinoa välilehtiryhmät\|pinotut välilehdet]] sivustollasi. |
 
 ### Komponentit
 
 | Asetus                    | Tyyppi  | Kuvaus                                                                                                                                    |
 |---------------------------|---------|-------------------------------------------------------------------------------------------------------------------------------------------|
-| Näytä hakemisto           | Kytkin  | Ota käyttöön tai poista käytöstä [[Tiedostoselain]]-näkymä Publish-sivustollasi.                                                          |
-| Mukauta siirtymistä       | Painike | [[Mukauta sivustoasi#Customize navigation\|Mukauta]] tiedostojen järjestystä, jos **Näytä hakemisto** on käytössä.                        |
+| Näytä hakemisto           | Kytkin  | Ota käyttöön tai poista käytöstä [[Tiedostoselain]]-näkymä julkaistulla sivustollasi.                                                      |
+| Mukauta siirtymistä       | Painike | [[Mukauta sivustoasi#Mukauta siirtymistä\|Mukauta]] tiedostojen järjestystä, jos **Näytä hakemisto** on käytössä.                          |
 | Näytä hakupalkki          | Kytkin  | Ota käyttöön tai poista käytöstä hakupalkki sivustollasi.                                                                                 |
 | Näytä verkkonäkymä        | Kytkin  | Ota käyttöön tai poista käytöstä verkkonäkymä sivustosi oikeassa sivupalkissa.                                                            |
 | Näytä sisällysluettelo    | Kytkin  | Ota käyttöön tai poista käytöstä [[Sisällysluettelo\|sisällysluettelo]]-näkymä sivustollasi.                                              |
@@ -87,5 +87,5 @@ Sivusto on kokoelma muistiinpanoja, joita Obsidian Publish isännöi ja jotka ov
 
 | Asetus                                 | Tyyppi  | Kuvaus                                                                                                     |
 | -------------------------------------- | ------- | ---------------------------------------------------------------------------------------------------------- |
-| Salasanat                              | Painike | [[Obsidian Publish/Turvallisuus ja yksityisyys#Add a site password\|Aseta salasana]] rajoittaaksesi pääsyä koko sivustollesi. |
-| Google Analytics -seurantakoodi        | Syöte   | **Vain mukautettu verkkotunnus**. Syötä Google Analytics -sivuston seurantakoodi tähän.                    |
+| Salasanat                              | Painike | [[Turvallisuus ja yksityisyys#Add a site password\|Aseta salasana]] rajoittaaksesi pääsyä koko sivustollesi. |
+| Google Analytics -seurantakoodi        | Syöte   | **Vain mukautetun verkkotunnuksen URL-osoitteelle**. Syötä sivustosi Google Analytics -seurantakoodi tähän. |

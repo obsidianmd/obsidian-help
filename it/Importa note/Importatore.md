@@ -15,7 +15,7 @@ L'Importatore è un [[Plugin della comunità|plugin della community]] ufficiale 
 
 ## Installa l'Importatore
 
-1. Segui le istruzioni in [[Plugin della comunità#Installare un plugin della community]]
+1. Segui le istruzioni in [[Plugin della comunità#Installa un plugin della community]]
 2. Scarica e abilita [Importer](obsidian://show-plugin?id=obsidian-importer) dall'elenco
 
 ![[Importa note#Importare da altre app e formati di file]]

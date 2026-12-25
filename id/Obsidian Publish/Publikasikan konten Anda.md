@@ -12,28 +12,28 @@ Halaman ini menjelaskan cara mengelola konten yang telah dipublikasikan. Untuk m
 
 - Akun Obsidian. Jika Anda belum memilikinya, [daftar sekarang](https://obsidian.md/auth?returnto=%2Faccount%2Fpublish#signup).
 - Langganan Obsidian Publish yang aktif. Jika Anda belum memilikinya, berlangganan dari [dasbor akun Anda](https://obsidian.md/account/publish).
-- Plugin inti **Publish** telah [[Menyiapkan Obsidian Publish#Mengaktifkan Obsidian Publish|diaktifkan]].
-- Sebuah [[Kelola situs#Buat situs baru|situs Publish]] telah dibuat.
+- Plugin inti **Publikasikan** telah [[Menyiapkan Obsidian Publish#Aktifkan Obsidian Publish|diaktifkan]].
+- Sebuah [[Kelola situs#Membuat situs baru|situs Publish]] telah dibuat.
 
 ## Mempublikasikan catatan
 
-1. Di **Bilah alat**, pilih **Publikasikan perubahan** ![[lucide-send.svg#icon]].
+1. Buka [[Palet perintah]] dan jalankan **Publikasikan: Publikasikan perubahan**.
 2. Di dialog **Publikasikan perubahan**, pilih **BARU** untuk melihat semua catatan yang belum dipublikasikan.
 3. Pilih catatan yang ingin Anda publikasikan.
 4. Pilih **Publikasikan**.
 
 ## Membatalkan publikasi catatan
 
-Catatan tetap ada di brankas lokal Anda meskipun Anda membatalkan publikasinya.
+Catatan tetap ada di vault lokal Anda meskipun Anda membatalkan publikasinya.
 
-1. Di **Bilah alat**, pilih **Publikasikan perubahan** ![[lucide-send.svg#icon]].
+1. Buka [[Palet perintah]] dan jalankan **Publikasikan: Publikasikan perubahan**.
 2. Di dialog **Publikasikan perubahan**, pilih **TIDAK BERUBAH** untuk melihat semua catatan yang telah dipublikasikan.
 3. Pilih catatan yang ingin Anda batalkan publikasinya.
 4. Pilih **Publikasikan**.
 
 ## Memperbarui catatan yang telah dipublikasikan
 
-1. Di **Bilah alat**, pilih **Publikasikan perubahan** ![[lucide-send.svg#icon]].
+1. Buka [[Palet perintah]] dan jalankan **Publikasikan: Publikasikan perubahan**.
 2. Di dialog **Publikasikan perubahan**, pilih **DIUBAH** untuk melihat semua catatan yang dimodifikasi sejak publikasi terakhir.
 3. Pilih catatan yang ingin Anda perbarui.
 4. Pilih **Publikasikan**.
@@ -56,9 +56,9 @@ Atur `publish: true` di [[Properti]] catatan untuk menyertakannya secara otomati
 
 Anda juga dapat memilih catatan dan gambar yang tertaut secara otomatis di folder tertentu dengan menambahkannya sebagai folder **Disertakan**:
 
-1. Di **Bilah alat**, pilih **Publikasikan perubahan** ![[lucide-send.svg#icon]] atau buka [[Palet perintah]] dan ketik **Publish: Publish changes...**.
+1. Buka [[Palet perintah]] dan jalankan **Publikasikan: Publikasikan perubahan**.
 2. Pilih ikon **Kelola filter publikasi** ![[lucide-filter.svg#icon]].
-3. Di bagian **Masukkan folder**, pilih **Kelola**.
+3. Di bagian **Folder yang dimasukkan**, pilih **Kelola**.
 4. Pilih folder yang ingin Anda sertakan dari daftar saran.
 5. Folder ditambahkan ke daftar yang disertakan.
 6. Pilih **Selesai** jika sudah selesai.
@@ -69,7 +69,7 @@ Untuk mengabaikan catatan di Obsidian Publish, atur `publish: false` di [[Proper
 
 Anda juga dapat mengabaikan catatan dan gambar secara otomatis di folder tertentu dengan menambahkannya sebagai folder **Dikecualikan**:
 
-1. Di **Bilah alat**, pilih **Publikasikan perubahan** ![[lucide-send.svg#icon]] atau buka [[Palet perintah]] dan ketik **Publish: Publish changes...**.
+1. Buka [[Palet perintah]] dan jalankan **Publikasikan: Publikasikan perubahan**.
 2. Pilih ikon **Kelola filter publikasi** ![[lucide-filter.svg#icon]].
 3. Di bagian **Folder yang dikecualikan**, pilih **Kelola**.
 4. Pilih folder yang ingin Anda kecualikan dari daftar saran.

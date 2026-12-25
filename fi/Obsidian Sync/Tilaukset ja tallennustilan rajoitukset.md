@@ -50,7 +50,7 @@ Synkronoidaksesi uuteen etäholviin, toimi seuraavasti:
 
 1. Avaa **[[Asetukset]] → Sync**.
 2. Valitse **Hallinnoi** kohdan **Etäholvi** vierestä.
-3. Valitse **Luo uusi holvi** ja seuraa ohjeita sen luomiseksi. Jos holvit loppuvat kesken, sinun on ehkä ensin [[Obsidian Syncin käyttöönotto#Katkaise yhteys etäholviin|katkaistava yhteys]] nykyiseen etäholviin ja [[Obsidian Syncin käyttöönotto#Poista etäholvi|poistettava]] se.
+3. Valitse **Luo uusi holvi** ja seuraa ohjeita sen luomiseksi. Jos holvit loppuvat kesken, sinun on ehkä ensin [[Obsidian Syncin käyttöönotto#Yhteyden katkaiseminen etäholviin|katkaistava yhteys]] nykyiseen etäholviin ja [[Obsidian Syncin käyttöönotto#Etäholvin poistaminen|poistettava]] se.
 4. Määritä pois jätettävät tiedostot ennen kuin aloitat synkronoinnin uuteen etäholviin.
 5. Käynnistä Obsidian uudelleen ottaaksesi muutokset käyttöön.
 6. Avaa **[[Asetukset]] → Sync**.

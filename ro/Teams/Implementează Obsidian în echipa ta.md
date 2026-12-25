@@ -13,9 +13,9 @@ Echipa dumneavoastră poate descărca Obsidian de pe [pagina noastră de descăr
 
 > [!tip] Pentru utilizatorii Windows care au nevoie de un program de instalare la nivel de sistem, fișierul Universal `.exe` include opțiunea de a instala Obsidian pentru toți utilizatorii.
 
-Dacă actualizările automate sunt activate în aplicație, versiunile viitoare vor fi instalate automat când utilizatorii repornesc Obsidian. În plus, vă recomandăm să efectuați periodic [[Actualizează Obsidian#Installer updates|actualizări ale programului de instalare]] pentru a primi cele mai recente actualizări ale framework-ului Electron, inclusiv remedieri de securitate.
+Dacă actualizările automate sunt activate în aplicație, versiunile viitoare vor fi instalate automat când utilizatorii repornesc Obsidian. În plus, vă recomandăm să efectuați periodic [[Actualizează Obsidian#Actualizări ale instalatorului|actualizări ale programului de instalare]] pentru a primi cele mai recente actualizări ale framework-ului Electron, inclusiv remedieri de securitate.
 
-Dacă doriți să aflați cum să limitați accesul la rețea pentru Obsidian în timpul acestui proces, consultați secțiunea [[Considerații de securitate pentru echipe#Network and access|rețea și acces]].
+Dacă doriți să aflați cum să limitați accesul la rețea pentru Obsidian în timpul acestui proces, consultați secțiunea [[Considerații de securitate pentru echipe#Rețea și acces|rețea și acces]].
 
 ## Personalizarea Obsidian
 
@@ -25,7 +25,7 @@ Pentru întrebări legate de securitate privind aceste subiecte, consultați [[C
 
 ### Dosare de configurare
 
-[[Directorul de configurare|Dosarul de configurare]] este locul în care un [[Glosar#Vault|seif]] Obsidian își stochează setările aplicației. Implicit, acest dosar se numește `.obsidian`, dar aveți flexibilitatea de a [[Directorul de configurare#Change your configuration folder|schimba numele dosarului de configurare]] după preferință.
+[[Directorul de configurare|Dosarul de configurare]] este locul în care un [[Glosar#Seif|seif]] Obsidian își stochează setările aplicației. Implicit, acest dosar se numește `.obsidian`, dar aveți flexibilitatea de a [[Directorul de configurare#Schimbați directorul de configurare|schimba numele dosarului de configurare]] după preferință.
 
 Vă recomandăm să creați un șablon standardizat al dosarului de configurare, care să fie implementat pe toate dispozitivele echipei dumneavoastră.
 
@@ -43,7 +43,7 @@ Vă recomandăm să creați un șablon standardizat al dosarului de configurare,
 
 ## Întrebări frecvente
 
-Pentru întrebări despre gestionarea conturilor și securitate, consultați secțiunea [[Considerații de securitate pentru echipe#Account security|securitatea contului]].
+Pentru întrebări despre gestionarea conturilor și securitate, consultați secțiunea [[Considerații de securitate pentru echipe#Securitatea contului|securitatea contului]].
 
 ### Implementare
 

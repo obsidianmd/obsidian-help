@@ -24,7 +24,7 @@ Mukautettu nauhavalikkoasettelu säilyy istuntojen välillä. Se synkronoituu mu
 
 Työpöytäversiossa voit mukauttaa nauhavalikkoa seuraavasti:
 
-- Järjestä nauhavalikkon toiminnot uudelleen raahaamalla ja pudottamalla kuvakkeet.
+- Järjestä nauhavalikon toiminnot uudelleen raahaamalla ja pudottamalla kuvakkeet.
 - Piilota tietyt toiminnot napsauttamalla hiiren oikealla painikkeella tyhjää tilaa nauhavalikossa ja poistamalla valinta toiminnoista, jotka haluat piilottaa.
 
 #### Piilota nauha
@@ -32,14 +32,14 @@ Työpöytäversiossa voit mukauttaa nauhavalikkoa seuraavasti:
 Voit piilottaa nauhan seuraavilla tavoilla:
 
 - Napsauta nauhaa hiiren oikealla painikkeella ja valitse **Piilota nauhavalikko**.
-- Valitse sovellusvalikosta **Näytä** → **Nauha**.
+- Valitse sovellusvalikosta **Näkymä** → **Nauha**.
 - Avaa **[[Asetukset]]** → **Käyttöliittymä** ja poista käytöstä **Näytä nauhavalikko**.
 
 #### Näytä nauha
 
 Voit näyttää nauhan ikkunan vasemmassa reunassa seuraavilla tavoilla:
 
-- Valitse sovellusvalikosta **Näytä** → **Nauha**.
+- Valitse sovellusvalikosta **Näkymä** → **Nauha**.
 - Napsauta hiiren oikealla painikkeella vasemman sivupalkin kytkintä ![[obsidian-icon-side-bar-left.svg#icon]] ja valitse **Nauha**.
 - Avaa **[[Asetukset]]** → **Käyttöliittymä** ja ota käyttöön **Näytä nauhavalikko**.
 
@@ -62,13 +62,13 @@ Obsidianin mobiiliversiossa voit suorittaa pikatoimintoja, järjestää kohteita
 Oletusarvoisesti pikatoiminto on asetettu arvoon "Avaa nauhavalikko" *lyhyellä painalluksella*. Jos valitset toisen vaihtoehdon pikatoiminnoksi:
 
 - Valittu toiminto käynnistyy *lyhyellä painalluksella*.
-- Nauhavalikkon käyttö muuttuu *pitkäksi painallukseksi*.
+- Nauhavalikko avautuu *pitkällä painalluksella*.
 
 > [!info] Pikatoimintojen vaihtoehdot riippuvat Obsidianin asetuksista ja käyttöön otetuista sisäänrakennetuista lisäosista.
 
 #### Järjestäminen ja näkyvyys
 
-Muuttaaksesi kohteiden järjestystä nauhavalikossa, paina ja pidä **raahaa ja pudota** -painiketta ![[lucide-menu.svg#icon]] ja siirrä valittua kohdetta ylös tai alas.
+Voit muuttaa kohteiden järjestystä nauhavalikossa pitämällä **raahaa ja pudota** -painiketta ![[lucide-menu.svg#icon]] painettuna ja siirtämällä valittua kohdetta ylös tai alas.
 
 Voit näyttää tai piilottaa kohteita nauhavalikossa käyttämällä punaista **poista** ![[lucide-minus-circle.svg#icon]] tai vihreää **lisää** ![[lucide-plus-circle.svg#icon]] -painiketta niiden näkyvyyden vaihtamiseen.
  

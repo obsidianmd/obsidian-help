@@ -4,56 +4,80 @@ aliases:
   - Kommerciel licens
   - Licenser og betaling/Kommerciel licens
 ---
-### Om Obsidian's kommercielle licens
+Obsidian er gratis at bruge og støttes 100 % af brugerne. Organisationer kan vælge at støtte Obsidian ved at købe kommercielle licenser.
 
-Obsidian er gratis til personlig brug. Til kommerciel (forretnings) brug i en virksomhed med to (2) eller flere medarbejdere kræves der en kommerciel licens. Forretningsbrug inkluderer alle arbejdsrelaterede aktiviteter såsom at tage mødenoter, vedligeholde projektnoter i teams, konfigurere en organisations wiki, og lignende notetagning, doumnethåndtering, eller anden knowledge management funktionalitet.
+Organisationer, der støtter Obsidian, kan blive vist på vores [side for virksomheder](https://obsidian.md/enterprise/) ved at købe 25 eller flere licenser.
 
-Du kan købe en kommerciel licens på vores [prisside](https://obsidian.md/pricing).
+Kommercielle licenser kan **ikke** refunderes i henhold til vores [[Refusionspolitik]].
 
-### Ofte stillede spørgsmål
+## Køb en kommerciel licens
 
-##### Kan jeg afprøve Obsidian kommercielt før jeg køber en licens?
+Obsidian tilbyder to måder at [købe](https://obsidian.md/pricing) en kommerciel licens på.
 
-Ja. Du må afprøve Obsidian kommericelt i 14 dage.
+**Køb med en Obsidian-konto**
 
-##### Skal non-profit organisationer have en kommerciel licens?
+1. Log ind på eller opret [din Obsidian-konto](https://obsidian.md/account/commercial).
+2. Gå til afsnittet **Licens**.
+3. Klik på **Køb licens**, og markér det antal licenspladser, du vil købe.
+4. Gennemfør betalingen.
+5. Din licensnøgle vises og kan aktiveres ved at følge trinnene nedenfor.
 
-Nej, non-profit organisationer må anvende Obsidian uden en kommerciel licens. 
+Hvis du har brug for en faktura for købet, kan du [[Introduktion til licenser og betaling#Generér en faktura|generere en faktura]].
 
-##### Er der mængderabatter?
+**Køb med en indkøbsordre**
 
-Hvis du har spørgsmål til mængderabat, så skriv til vores support på support@obsidian.md.
+Kontakt [[Hjælp og support#Kontakt Obsidian support|Obsidian support]], hvis du vil købe med en indkøbsordre (PO).
 
-##### Hvordan kan jeg bede mit firma om at købe licenser til mig eller mit team?
+Din indkøbsordre skal indeholde:
 
-Bed din IT afdeling om at kontakte support@obsidian.md, hvis de har spørgsmål eller kræver noget specifik dokumentation.
+- Virksomhedens juridiske navn (navnet på fakturamodtageren)
+- Faktureringsadresse
+- Momsregistreringsnummer (valgfrit)
+- Betalingsbetingelser (netto 30 dage som standard)
+- Indkøbsordre- eller referencenummer
+- E-mailadresse til modtagelse af licenser
+- E-mailadresse til modtagelse af fakturaer for indkøbsordrer
+- **Foretrukken betalingsmetode**: Bankoverførsel (Wire/ACH), kreditkort eller PayPal
 
-##### Har jeg brug for en kommerciel licens?
+> [!info] Køb af en kommerciel licens omfatter ikke [Obsidian Sync](https://obsidian.md/sync), [Obsidian Publish](https://obsidian.md/publish) eller en [Catalyst-licens](https://obsidian.md/account/catalyst).
 
-Fra vores slutbrugeraftale (EULA):
+## Aktivér en kommerciel licens
 
-> Hvis du anvender Obsidian til kommercielt brug skal du erhverve en kommerciel licens. Kommercielt brug er defineret som at bruge Obsidian til arbejdsrelaterede aktiviteter i en virksomhed med to (2) eller flere ansatte.
+Hvis du vil aktivere en kommerciel licens i din Obsidian-installation, skal du følge trinnene nedenfor. Bemærk, at aktivering af en kommerciel licens ikke giver nogen funktionelle fordele i appen.
 
-Her er nogle eksempler, som kan hjælpe dig til at afgøre om du har brug for en kommercielt licens:
+1. Åbn Obsidian-appen.
+2. Gå til **[[Indstillinger]] → Generelt → Kommerciel licens**.
+3. Klik på **Aktivér**, og indtast din licensnøgle.
+4. Du er færdig! Appen er nu licenseret til kommerciel brug.
 
-> *Spørgsmål 1. Jeg er freelancer/forfatter/blogger. Skal jeg have en kommerciel licens?*
-> \
-> Svar: Medmindre du hyrer en eller flere person mere, har du ikke brug for en kommerciel licens.
+## Organisationer, der støtter Obsidian
 
-> *Spørgsmål 2. Jeg er lærer/professor og jeg bruger Obsidian i min undervisning/i mine timer. Skal jeg have en kommerciel licens?*
-> \
-> Svar: Medmindre du hyrer en eller flere person mere, har du ikke brug for en kommerciel licens.
+Hvis din organisation har købt mindst 25 kommercielle licenser, kan du bede om at få den vist som en [organisation, der støtter Obsidian](https://obsidian.md/enterprise/). Hvis du vil have din organisation tilføjet til eller fjernet fra siden, skal du [[Hjælp og support#Kontakt Obsidian support|kontakte Obsidian support]].
 
-> *Spørgsmål 3. Jeg er forsker og jeg bruger Obsidian i min forskning. Skal jeg have en kommerciel licens?*
-> \
-> Svar: Hvis din organisation består af to eller flere mennesker og forskningen er på vegne af et kommercielt produkt, så skal du have en kommerciel licens. Hvis forskingen ikke har et kommercielt formål, så må du benytte Obsidian uden en kommerciel licens.
+Logoet skal leveres som en SVG-fil, udfylde et kvadrat på 32 × 32 pixels og udelukkende bruge hvid uden baggrundsfarve.
 
-> *Spørgsmål 4. Jeg bruger Obsidian på arbejde til at skrive team opgaver ned og tager noter af team møder. Skal jeg have en kommerciel licens?*
-> \
-> Svar: Hvis du er et enkeltmandsfirma, så skal du ikke have en kommerciel licens. Men, hvis du har flere ansatte i firmaet, så skal du have en kommerciel licens. 
+## Ofte stillede spørgsmål
 
-> *Spørgsmål 5. Jeg bruger Obsidian til at gemme al min viden, både personlig og professionel, fordi det er svært at adskille det. Skal jeg have en kommerciel licens?*
-> \
-> Svar: Hvis dine noter indeholder information relateret direkte til arbejdsprocesser for et firma med mere end en ansat., så skal du have en kommerciel licens.
+**Kan jeg købe en licens til mig selv, eller skal jeg bede min virksomhed om at købe den til mig?**
+Ja. Du kan købe en licens til dig selv på din [kontooversigt](https://obsidian.md/account/commercial). De fleste virksomheder giver dig mulighed for at indsende en udgiftsrapport for købet.
 
-Hvis du stadig har spørgsmål omkring krav til kommercielle licenser, så send en email til support@obsidian.md og beskriv din situation bedst muligt.
+Nogle virksomheder kan have en anden indkøbsproces. Kontakt din IT-afdeling for at få at vide, hvilke procedurer der gælder hos jer.
+
+**Hvilket virksomhedsnavn skal jeg bruge, hvis jeg selv køber licensen?**
+Brug din virksomheds navn til licensen, hvis du forventer at få udgiften refunderet af virksomheden.
+
+Ellers skal du bruge dit juridiske navn som virksomhedsnavn.
+
+**Kan jeg købe en kommerciel licens til flere medarbejdere?**
+Ja. Du kan købe flere pladser til en kommerciel licens på din [kontooversigt](https://obsidian.md/account/commercial). Medarbejderne behøver ikke hver deres Obsidian-konto, da du kan købe alle pladserne med én administratorkonto.
+
+Efter købet modtager du en licensnøgle, som du kan sende til medarbejderne, så de kan aktivere deres licens — se vejledningen til aktivering ovenfor.
+
+**Skal jeg købe en kommerciel licens til hver medarbejder?**
+Nej. Obsidian er 100 % gratis at bruge, så der er ikke noget minimumskrav til, hvor mange licenspladser du skal købe.
+
+**Kan jeg bruge den kommercielle licens, jeg har købt, på både min arbejdstelefon og min arbejdscomputer?**
+Ja. Du betaler for den kommercielle licens pr. licensplads, ikke pr. enhed. Det betyder, at du kan bruge den samme licensnøgle på alle dine egne arbejdsenheder.
+
+**Jeg arbejder i et miljø med høje sikkerhedskrav på et fysisk isoleret netværk. Hvordan aktiverer jeg min kommercielle licens?**
+I sådanne specialiserede miljøer behøver du ikke at aktivere den kommercielle licens direkte i din installation.

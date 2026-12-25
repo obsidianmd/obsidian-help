@@ -13,11 +13,11 @@ Obsidian, dosya tabanlı bir Logseq grafiğinden (artık "Logseq OG" olarak adla
 
 ## Logseq grafiğinizi içe aktarın
 
-Resmi Obsidian [[İçe aktarıcı]] eklentisine ihtiyacınız vardır, [buradan indirebilirsiniz](obsidian://show-plugin?id=obsidian-importer).
+Resmi Obsidian [[İçe aktarıcı]] eklentisine ihtiyacınız vardır. Eklentiyi [buradan yükleyebilirsiniz](obsidian://show-plugin?id=obsidian-importer).
 
-1. **[[Ayarlar]] → Topluluk Eklentileri** bölümünü açın ve [İçe aktarıcıyı indirin](obsidian://show-plugin?id=obsidian-importer).
+1. **[[Ayarlar]] → Topluluk Eklentileri** bölümünü açın ve [İçe aktarıcıyı yükleyin](obsidian://show-plugin?id=obsidian-importer).
 2. İçe aktarıcı eklentisini etkinleştirin.
-3. [[Komut Paleti|Komut paleti]] veya şerit menü simgesini kullanarak **İçe aktarıcı**'yı açın.
+3. İçe aktarıcıyı Ayarlar'dan veya [[Komut Paleti]]'ni kullanarak açın.
 4. **Dosya biçimi** altında **Logseq**'i seçin.
 5. **Klasör seç** altında grafiğinizin kök klasörünü seçin. `pages` ve `journals` klasörlerini içeren klasörü seçin, bu klasörlerden birini tek başına değil.
 6. Algılanan klasörleri gözden geçirin ve içe aktarmak istemediğiniz klasörleri hariç tutun.
@@ -29,8 +29,8 @@ Resmi Obsidian [[İçe aktarıcı]] eklentisine ihtiyacınız vardır, [buradan 
 
 - Beyaz tahtalar içe aktarılmaz.
 - Sorguları saklamayı tercih ederseniz, sorgular kod blokları olarak korunur.
-- Dinamik Logseq şablon makroları düz metin olarak kalır.
-- Logseq bilgi kartı zamanlama, PDF açıklamaları ve diğer uygulamaya özgü veriler taşınmaz.
+- Dinamik Logseq şablon makroları olduğu gibi metin olarak kalır.
+- Logseq bilgi kartlarının zamanlama verileri, PDF açıklamaları ve uygulamaya özgü diğer veriler taşınmaz.
 
 ## Ayarlar
 
@@ -45,21 +45,21 @@ Resmi Obsidian [[İçe aktarıcı]] eklentisine ihtiyacınız vardır, [buradan 
 
 ### Günlükler
 
-Varsayılan olarak, **Günlük notlar ayarlarını kullan** etkindir. İçe aktarılan günlükler, [[Günlük Notlar]] çekirdek eklentisi tarafından yapılandırılan klasör ve tarih biçimini kullanır. Bu, günlükleri İçe aktarıcı'da seçilen çıktı klasörünün dışına yerleştirebilir.
+Varsayılan olarak, **Günlük Notlar ayarlarını kullan** etkindir. İçe aktarılan günlükler, [[Günlük Notlar]] çekirdek eklentisinde yapılandırılan klasörü ve tarih biçimini kullanır. Bu, günlükleri İçe aktarıcı'da seçilen çıktı klasörünün dışına yerleştirebilir.
 
 Bu seçeneği devre dışı bırakırsanız, günlükler seçilen çıktı klasörü içindeki bir `Journals` klasörüne yazılır ve `YYYY-MM-DD` not adı biçimini kullanır.
 
-### Anahattları düzleştir
+### Anahatları düzleştir
 
-Logseq, bir sayfanın yapısı olarak iç içe geçmiş madde işaretlerini kullanır. Varsayılan olarak, İçe aktarıcı bu anahat yapısını korur. Anahat bloklarını paragraflar, başlıklar ve geleneksel listelerin bir bileşimine dönüştürmek için **Anahattları düzleştir** seçeneğini etkinleştirin. Görevler ve liste benzeri öğe grupları liste öğeleri olarak kalır, ancak dönüşüm sezgiseldir. Büyük bir grafiği içe aktarmadan önce önizlemede birkaç örneği gözden geçirin.
+Logseq, bir sayfanın yapısı olarak iç içe geçmiş madde işaretlerini kullanır. Varsayılan olarak, İçe aktarıcı bu anahat yapısını korur. Anahat bloklarını paragraflar, başlıklar ve geleneksel listelerin bir bileşimine dönüştürmek için **Anahatları düzleştir** seçeneğini etkinleştirin. Görevler ve liste benzeri öğe grupları liste öğeleri olarak kalır, ancak dönüşüm sezgiseldir. Büyük bir grafiği içe aktarmadan önce önizlemede birkaç örneği gözden geçirin.
 
 ### Uyumsuz verileri koru
 
-Logseq sorguları, bilgi kartları ve zaman takibi girişlerinin Obsidian'da doğrudan karşılıkları yoktur. İçe aktarma seçenekleri, her bir içerik türünü koruyup korumamayı seçmenize olanak tanır. Korunduğunda, düz metin olarak kalır.
+Logseq'deki sorguların, bilgi kartlarının ve zaman takibi girişlerinin Obsidian'da doğrudan karşılıkları yoktur. İçe aktarma seçenekleri, her bir içerik türünü koruyup korumamayı seçmenize olanak tanır. Korunduğunda, düz metin olarak kalır.
 
-- **Sorguları koru** sorguları çitli kod blokları veya satır içi kod olarak korur.
-- **Bilgi kartlarını koru** `#card` işaretçilerini ve cloze sarmalayıcılarını düz metin olarak korur.
-- **Zaman takibini koru** `LOGBOOK` ve `CLOCK` girişlerini düz metin olarak korur.
+- **Sorguları sakla** sorguları çitli kod blokları veya satır içi kod olarak korur.
+- **Bilgi kartlarını sakla** `#card` işaretçilerini ve boşluk doldurma sözdizimini düz metin olarak korur.
+- **Zaman takibini sakla** `LOGBOOK` ve `CLOCK` girişlerini düz metin olarak korur.
 
 ## Şablonlar
 

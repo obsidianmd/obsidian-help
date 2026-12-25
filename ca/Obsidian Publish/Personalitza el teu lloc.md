@@ -17,7 +17,7 @@ Podeu personalitzar el vostre lloc [[Publica el teu contingut#Publicar notes|pub
 
 - Les [variables CSS per a Publish](https://docs.obsidian.md/Reference/CSS+variables/Publish/Publish) es poden trobar al nostre lloc de documentació.
 - Com que Obsidian no admet fitxers CSS o JavaScript, necessiteu una altra aplicació per crear-los i editar-los.
-- Tant `publish.css` com `publish.js` han d'estar ubicats al directori arrel (`/`) de la vostra cambra forta.
+- Tant `publish.css` com `publish.js` han d'estar ubicats al directori arrel (`/`) de la vostra arca.
 - Per defecte, `publish.css` i `publish.js` no apareixen a l'explorador de fitxers, però els podeu publicar des del diàleg **Publica els canvis**.
 - Per utilitzar JavaScript personalitzat amb `publish.js`, necessiteu [[Dominis personalitzats]].
 
@@ -37,23 +37,23 @@ Recomanem que proporcioneu una o més de les dimensions següents:
 - `favicon-192x192.png`
 - `favicon-196x196.png`
 
-Teniu flexibilitat per col·locar les icones de favorit a qualsevol lloc dins de la cambra forta, sempre que es publiquin al vostre lloc.
+Teniu flexibilitat per col·locar les icones de favorit a qualsevol lloc dins de l'arca, sempre que es publiquin al vostre lloc.
 
 ## Utilitzar un tema de la comunitat
 
 Per utilitzar un dels temes de la comunitat per al vostre lloc:
 
-1. Obriu la vostra cambra forta a l'explorador de fitxers per defecte del vostre sistema operatiu.
-2. Aneu a la carpeta de configuració de la cambra forta (per defecte: `.obsidian`).
+1. Obriu la vostra arca a l'explorador de fitxers per defecte del vostre sistema operatiu.
+2. Aneu a la carpeta de configuració de l'arca (per defecte: `.obsidian`).
 3. Obriu la carpeta `themes`.
 4. Copieu el fitxer CSS del tema que voleu utilitzar per al vostre lloc.
-5. Enganxeu el fitxer a la carpeta arrel de la vostra cambra forta.
+5. Enganxeu el fitxer a la carpeta arrel de la vostra arca.
 6. Canvieu el nom del fitxer CSS a `publish.css`.
 7. [[Publica el teu contingut#Publicar notes|Publiqueu]] `publish.css`.
 
 **Notes:**
 
-- Si l'estil no s'actualitza en uns minuts, proveu de buidar la memòria cau del navegador.
+- Si l'estil no s'actualitza en uns minuts, proveu d'actualitzar la memòria cau del navegador.
 - Podeu canviar entre mode clar i fosc a les [[Gestionar llocs#Veure les opcions del lloc|opcions del lloc]].
 - Molts temes de la comunitat utilitzen **Style Settings** per a estils personalitzats, però aquesta configuració no funciona a Obsidian Publish.
 
@@ -72,7 +72,7 @@ Dins d'Obsidian Publish, teniu la possibilitat de personalitzar l'ordre de naveg
 
 #### Accedir a les opcions de personalització de la navegació
 
-1. A la [[Cinta]], seleccioneu **Publica els canvis** ![[lucide-send.svg#icon]] o obriu la [[Paleta d'ordres]] i escriviu **Publish: Publica els canvis...**
+1. Obriu la [[Paleta d'ordres]] i executeu **Publica: Publica els canvis...**.
 2. Al diàleg **Publica els canvis**, seleccioneu **Canvia les opcions del lloc** ![[lucide-cog.svg#icon]].
 3. A **Configuració de components**, al costat de **Personalitza la navegació**, seleccioneu el botó **Gestionar**.
 
@@ -98,13 +98,13 @@ Si hi ha notes o carpetes que heu publicat però no voleu que siguin visibles a 
 
 Publish enviarà els canvis de navegació al vostre lloc.
 
-> [!tip] Podeu **Mostrar amagades** seleccionant la casella de selecció a la dreta del títol **Previsualització de navegació**
+> [!tip] Podeu mostrar els fitxers amagats marcant la casella de selecció **Mostrar amagades** a la dreta del títol **Previsualització de navegació**
 
 ## Preguntes freqüents
 
 **Puc moure fitxers d'una carpeta a una altra dins de la Navegació?**
 
-No. L'estructura de navegació de fitxers per a les notes dins de les carpetes s'ha de mantenir. Podeu ajustar l'ordre de les notes dins de les carpetes (incloent-hi l'arrel de la cambra forta) i l'ordre de les carpetes dins d'altres carpetes.
+No. L'estructura de navegació de fitxers per a les notes dins de les carpetes s'ha de mantenir. Podeu ajustar l'ordre de les notes dins de les carpetes (incloent-hi l'arrel de l'arca) i l'ordre de les carpetes dins d'altres carpetes.
 
 **Puc editar l'ordre de múltiples notes i carpetes abans de seleccionar Fet?**
 

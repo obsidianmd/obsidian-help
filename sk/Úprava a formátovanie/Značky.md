@@ -19,7 +19,7 @@ tags:
 
 ## Vyhľadávanie poznámok pomocou značiek
 
-Na vyhľadávanie poznámok pomocou pluginu [[Hľadať]] použite vo vyhľadávacom výraze [[Hľadať#Operátory vyhľadávania|operátor vyhľadávania]] `tag`, napríklad `tag:#meeting`.
+Na vyhľadávanie poznámok pomocou pluginu [[Hľadať]] použite vo vyhľadávacom výraze [[Hľadať#Operátory hľadania|operátor vyhľadávania]] `tag`, napríklad `tag:#meeting`.
 
 Značky môžete vyhľadávať aj kliknutím na ne v poznámkach.
 

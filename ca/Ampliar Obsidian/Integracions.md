@@ -106,7 +106,7 @@ Per instal·lar manualment, copia les carpetes de `plugins/obsidian/skills/` a l
 
 ## Requisits
 
-L'habilitat `obsidian-cli` necessita l'aplicació d'escriptori d'Obsidian en execució amb [[Obsidian CLI#Instal·lar Obsidian CLI|Obsidian CLI activat]], i un agent que pugui executar ordres al teu ordinador.
+L'habilitat `obsidian-cli` necessita l'aplicació d'escriptori d'Obsidian en execució amb [[Obsidian CLI#Instal·lar la CLI d'Obsidian|Obsidian CLI activat]], i un agent que pugui executar ordres al teu ordinador.
 
 Les habilitats de Markdown, Bases i Canvas només descriuen formats de fitxer, de manera que funcionen amb qualsevol agent que pugui llegir i escriure fitxers a la teva cambra forta.
 

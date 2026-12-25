@@ -2,7 +2,7 @@
 permalink: plugins/canvas
 mobile: true
 ---
-Canvas is een [[Ingebouwde plug-ins|kernplug-in]] voor visuele notities. Het biedt je oneindige ruimte om notities uit te leggen en te verbinden met andere notities, bijlagen en webpagina's.
+Canvas is een [[Ingebouwde plug-ins|kernplug-in]] voor visuele notities. Het biedt je oneindige ruimte om notities te ordenen en te verbinden met andere notities, bijlagen en webpagina's.
 
 Door je notities in een 2D-ruimte te ordenen, kun je de verbanden ertussen zien en begrijpen. Verbind notities met lijnen en groepeer gerelateerde notities samen.
 
@@ -12,7 +12,7 @@ Obsidian slaat doeken op als `.canvas`-bestanden met het open [JSON Canvas](http
 
 Om Canvas te gaan gebruiken, moet je eerst een bestand aanmaken om je doek in op te slaan. Je kunt een nieuw doek aanmaken met de volgende methoden.
 
-**Opdrachtenpalet:**
+**Opdrachtenpaneel:**
 
 1. Open het [[Opdrachtenpaneel]].
 2. Selecteer **Canvas: Nieuw doek aanmaken** om een doek aan te maken in dezelfde map als het actieve bestand.
@@ -21,10 +21,6 @@ Om Canvas te gaan gebruiken, moet je eerst een bestand aanmaken om je doek in op
 
 - Klik in de [[Bestandsverkenner]] met de rechtermuisknop op de map waarin je het doek wilt aanmaken.
 - Selecteer **Nieuw doek**.
-
-**Werkbalk:**
-
-- Selecteer in het verticale werkbalkmenu **Nieuw doek aanmaken** ![[lucide-layout-dashboard.svg#icon]] om een doek aan te maken in dezelfde map als het actieve bestand.
 
 > [!note] De .canvas-extensie
 > Obsidian slaat je doekgegevens op als `.canvas`-bestanden met een open bestandsformaat genaamd [JSON Canvas](https://jsoncanvas.org/).
@@ -90,19 +86,19 @@ Om een webpagina in je doek in te sluiten:
 
 Je kunt ook een URL in je browser selecteren en vervolgens naar het doek slepen om het in een kaart in te sluiten.
 
-Om de webpagina in je browser te openen, druk je op `Ctrl` (of `Cmd` op macOS) en selecteer je het kaartlabel. Of klik met de rechtermuisknop op de kaart en selecteer **In browser openen**.
+Om de webpagina in je browser te openen, druk je op `Ctrl` (of `Cmd` op macOS) en selecteer je het kaartlabel. Of klik met de rechtermuisknop op de kaart en selecteer **Externe link openen**.
 
 Klik met de rechtermuisknop op een webpaginakaart voor meer opties.
 
-- **Kopieer URL** kopieert het adres van de webpagina.
+- **URL kopiëren** kopieert het adres van de webpagina.
 - **URL wijzigen...** wijzigt het adres dat de kaart toont.
 - **Pagina opnieuw laden** laadt de webpagina opnieuw.
 
 ### Kaarten toevoegen vanuit bases
 
-Om een [[Introductie tot Bases|basis]] in je doek te tonen, sleep je het basisbestand vanuit de Bestandsverkenner naar het doek. De kaart toont de basis.
+Om een [[Introductie tot Bases|base]] in je doek te tonen, sleep je het basebestand vanuit de Bestandsverkenner naar het doek. De kaart toont de base.
 
-Een basiskaart toont de standaardweergave van de basis. Om een andere weergave te tonen:
+Een kaart met een base toont de standaardweergave van de base. Om een andere weergave te tonen:
 
 1. Klik met de rechtermuisknop op de kaart en selecteer **Weergave vastmaken...**.
 2. Selecteer de weergave die je wilt.
@@ -133,7 +129,7 @@ Om een notitiekaart te wisselen:
 
 1. Klik met de rechtermuisknop op de kaart die je wilt vervangen.
 2. Selecteer **Bestand wisselen**.
-3. Selecteer de notitie waarmee je wilt vervangen.
+3. Selecteer de vervangende notitie.
 
 ## Kaarten selecteren
 
@@ -153,7 +149,7 @@ Druk op `Alt` (of `Option` op macOS) en sleep om de selectie te dupliceren.
 
 Je kunt `Shift` ingedrukt houden tijdens het slepen om alleen in één richting te bewegen.
 
-Druk op `Space` tijdens het verplaatsen van een selectie om uitlijning uit te schakelen.
+Druk op `Space` tijdens het verplaatsen van een selectie om het vastklikken uit te schakelen.
 
 Het selecteren van een kaart verplaatst deze naar de voorgrond.
 
@@ -161,7 +157,7 @@ Het selecteren van een kaart verplaatst deze naar de voorgrond.
 
 Sleep een van de randen van een kaart om de grootte te wijzigen.
 
-Je kunt `Space` ingedrukt houden tijdens het wijzigen van de grootte om uitlijning uit te schakelen.
+Je kunt `Space` ingedrukt houden tijdens het wijzigen van de grootte om het vastklikken uit te schakelen.
 
 Om de beeldverhouding te behouden tijdens het wijzigen van de grootte, houd je `Shift` ingedrukt.
 
@@ -265,21 +261,21 @@ Om de achtergrond te wijzigen, selecteer je de groep en selecteer je vervolgens 
 
 - **Achtergrond vervangen** kiest een andere afbeelding.
 - **Achtergrond verwijderen** verwijdert de afbeelding.
-- **Omslag** laat de afbeelding de groep vullen.
+- **Bedekken** laat de afbeelding de groep vullen.
 - **Verhouding behouden** behoudt de verhoudingen van de afbeelding.
-- **Herhalen** tegelt de afbeelding over de groep.
+- **Herhalen** herhaalt de afbeelding over de hele groep.
 
 ## Op het doek navigeren
 
-Gebruik draaien en zoomen om over het doek te bewegen.
+Gebruik verschuiven en zoomen om over het doek te bewegen.
 
-### Over het doek draaien
+### Het doek verschuiven
 
-Om het doek verticaal en horizontaal te verplaatsen, ook wel _draaien_ genoemd, kun je een van de volgende methoden gebruiken:
+Om het doek verticaal en horizontaal te verplaatsen, ook wel _verschuiven_ genoemd, kun je een van de volgende methoden gebruiken:
 
 - Druk op `Space` en sleep het doek.
 - Sleep het doek met de middelste muisknop.
-- Scroll met de muis om verticaal te draaien en houd `Shift` ingedrukt tijdens het scrollen om horizontaal te draaien.
+- Scroll met de muis om verticaal te verschuiven en houd `Shift` ingedrukt tijdens het scrollen om horizontaal te verschuiven.
 
 ### Op het doek inzoomen
 
@@ -297,10 +293,9 @@ Om het doek te zoomen zodat alle geselecteerde items zichtbaar zijn, klik je met
 
 Om het zoomniveau terug te zetten naar de standaardwaarde, selecteer je **Standaardzoomniveau** in de zoombesturing in de rechterbovenhoek.
 
-
 ### Naar een groep springen
 
-Om direct naar een groep in een groot doek te gaan, open je het opdrachtenpalet en selecteer je **Canvas: Naar groep springen**. Een lijst van de groepen in je doek verschijnt. Selecteer de groep waarnaar je wilt gaan, en het doek beweegt om deze te centreren.
+Om direct naar een groep in een groot doek te gaan, open je het opdrachtenpaneel en selecteer je **Canvas: Naar groep springen**. Een lijst van de groepen in je doek verschijnt. Selecteer de groep waarnaar je wilt gaan, en het doek beweegt om deze te centreren.
 
 ## Doekinstellingen
 
@@ -315,10 +310,10 @@ Selecteer **Doekinstellingen** ![[lucide-settings.svg#icon]] boven de doekbestur
 Je kunt een doek exporteren als een PNG-afbeelding op desktop. Het exporteren van een afbeelding is niet beschikbaar in de Obsidian-app op mobiel.
 
 1. Open het doek dat je wilt exporteren.
-2. Open het opdrachtenpalet en selecteer **Canvas: Exporteer als afbeelding**.
+2. Open het opdrachtenpaneel en selecteer **Canvas: Exporteer als afbeelding**.
 3. Kies je instellingen.
-    - **Weergave** stelt in wat er geëxporteerd wordt. Selecteer **Volledige doek** voor het hele doek, of **Allen huidige weergave** voor het deel dat je nu kunt zien.
-    - **Inzoomen** stelt de beeldkwaliteit in. Een hogere zoom maakt een grotere, scherpere afbeelding. Het dialoogvenster toont de geschatte afbeeldingsgrootte.
+    - **Weergave** stelt in wat er geëxporteerd wordt. Selecteer **Volledig doek** voor het hele doek, of **Alleen huidige weergave** voor het deel dat je nu kunt zien.
+    - **Zoomen** stelt de beeldkwaliteit in. Een hogere zoom maakt een grotere, scherpere afbeelding. Het dialoogvenster toont de geschatte afbeeldingsgrootte.
     - **Logo tonen** voegt een Obsidian-logo toe linksonder. Dit staat standaard aan.
     - **Privacyweergave** verbergt alle tekst op je doek. Dit staat standaard uit.
 4. Selecteer **Opslaan**.
@@ -326,25 +321,25 @@ Je kunt een doek exporteren als een PNG-afbeelding op desktop. Het exporteren va
 
 Je kunt een leeg doek niet exporteren.
 
-## Ongedaan maken en opnieuw
+## Ongedaan maken en opnieuw uitvoeren
 
 Om je laatste wijziging ongedaan te maken, selecteer je **Ongedaan maken** in de doekbesturing aan de rechterkant van het doek. Of druk op `Ctrl+Z` (Windows en Linux) of `Command+Z` (macOS).
 
-Om een wijziging opnieuw uit te voeren, selecteer je **Opnieuw**. Of druk op `Ctrl+Y` of `Ctrl+Shift+Z` (Windows en Linux), of `Command+Y` of `Command+Shift+Z` (macOS).
+Om een wijziging opnieuw uit te voeren, selecteer je **Opnieuw uitvoeren**. Of druk op `Ctrl+Y` of `Ctrl+Shift+Z` (Windows en Linux), of `Command+Y` of `Command+Shift+Z` (macOS).
 
-## Doekondersteuning
+## Hulp bij Doek
 
-Op desktop selecteer je **Doekondersteuning** ![[lucide-help-circle.svg#icon]] onder de doekbesturing om een lijst te zien van de sneltoetsen voor draaien, zoomen, selecteren en verplaatsen van kaarten.
+Op desktop selecteer je **Hulp bij Doek** ![[lucide-help-circle.svg#icon]] onder de doekbesturing om een lijst te zien van de sneltoetsen voor verschuiven, zoomen, selecteren en verplaatsen van kaarten.
 
 ## Een doek insluiten
 
-Je kunt een doek in een notitie insluiten met de standaard insluitingssyntaxis. Zie voor meer informatie [[Bestanden insluiten#Een doek in een notitie insluiten|Een doek in een notitie insluiten]].
+Je kunt een doek in een notitie insluiten met de standaard insluitingssyntaxis. Zie voor meer informatie [[Bestanden insluiten#Een Canvas insluiten in een notitie|Een Canvas insluiten in een notitie]].
 
 ## Canvas op mobiel gebruiken
 
 Wanneer je een doek opent op een telefoon of tablet, toont Obsidian drie hints.
 
-- **Slepen om te draaien**
+- **Slepen om te verschuiven**
 - **Gebruik twee vingers om te zoomen**
 - **Raak aan en houd vast om toe te voegen / te bewegen / te selecteren**
 
@@ -456,9 +451,9 @@ Om een groep te hernoemen, tik je dubbel op de naam. Het toetsenbord opent. Voer
 Besturingselementen aan de rechterkant van het doek wijzigen de weergave en je instellingen.
 
 - **Inzoomen** en **Uitzoomen** wijzigen het zoomniveau.
-- **Standaardzoomniveau** zet het doek terug naar het standaard zoomniveau.
+- **Standaardzoomniveau** zet het doek terug naar het standaardzoomniveau.
 - **Passend zoomen** toont elke kaart in het doek.
-- **Ongedaan maken** en **Opnieuw** draaien je laatste wijziging terug of herhalen deze.
+- **Ongedaan maken** en **Opnieuw uitvoeren** draaien je laatste wijziging terug of herhalen deze.
 - **Doekinstellingen** bevat de opties **In raster laten springen**, **Naar objecten laten springen** en **Alleen-lezen**.
 
 ## Geavanceerde tips

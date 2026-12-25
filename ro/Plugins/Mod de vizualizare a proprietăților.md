@@ -17,5 +17,5 @@ Properties view este un [[Module de bază|modul integrat]] care adaugă două af
 Cu afișajul „Toate proprietățile” poți:
 
 - Sortezi proprietățile după nume sau după frecvență (numărul total de utilizări din seiful tău).
-- Dai clic pe o proprietate pentru a deschide afișajul [[Caută|Caută]] cu sintaxa de [[Caută#Search properties|căutare după proprietăți]] precompletată.
+- Dai clic pe o proprietate pentru a deschide afișajul [[Caută|Caută]] cu sintaxa de [[Caută#Caută proprietăți|căutare după proprietăți]] precompletată.
 - Dai clic dreapta pe o proprietate pentru a o redenumi global.

@@ -17,7 +17,7 @@ De er flere måder, at tilføje en egenskab til en note på:
 
 - Benyt **Tilføj filegenskab** [[Kommandopaletten|kommandoen]]
 - Benyt genvejstasten **`Cmd/Ctrl+;`**
-- Vælg **Tilføj filegenskab** fra [[Menuen Flere muligheder]] (ved at trykke på ikonet med de tre lodrette punktummer eller ved at højreklikke på fanen)
+- Vælg **Tilføj filegenskab** fra [[Flere muligheder-menu|Menuen Flere muligheder]] (ved at trykke på ikonet med de tre lodrette punktummer eller ved at højreklikke på fanen)
 - Skrive `---` helt i begyndelsen af en note
 
 Når du tilføjer en egenskab, vil der blive tilføjet en række i toppen af noten med to værdier: _Navnet_ på egenskaben og egenskabens _værdi_.
@@ -50,7 +50,7 @@ Egenskaber har deres egen [[Søg|søge syntaks]] som du kan anvende sammen med a
 
 ### Skabeloner
 
-Du kan også tilføje egenskaber til [[Skabeloner|skabeloner]].
+Du kan også tilføje egenskaber til [[Plugin/Skabeloner|skabeloner]].
 
 Når du indsætter en skabelon i en aktiv note, vil alle egenskaberne fra skabelonen blive tilføjet til noten. Obsidian vil tilføje egenskaberne til alle eventuelle eksisterende egenskaber i noten. ^templates-properties
 
@@ -275,11 +275,11 @@ Følgende standardegenskaber kan anvendes sammen med [[Introduktion til Obsidian
 
 | Egenskab      | Beskrivelse                                                                                                |
 | ------------- | ---------------------------------------------------------------------------------------------------------- |
-| `publish`     | Se [[Udgiv dit indhold#Automatically select data to publish\|Automatically select data to publish]]. |
+| `publish`     | Se [[Udgiv dit indhold#Vælg automatisk data til udgivelse\|Automatically select data to publish]]. |
 | `permalink`   | Se [[Permalinks\|Permalinks]].                                                                            |
-| `description` | Se [[Forhåndsvisning af links på sociale medier#Description\|Description]].                                               |
-| `image`       | Se [[Forhåndsvisning af links på sociale medier#Image\|Image]].                                                           |
-| `cover`       | Se [[Forhåndsvisning af links på sociale medier#Image\|Image]].                                                           |
+| `description` | Se [[Forhåndsvisning af links på sociale medier#Beskrivelse\|Description]].                                               |
+| `image`       | Se [[Forhåndsvisning af links på sociale medier#Billede\|Image]].                                                           |
+| `cover`       | Se [[Forhåndsvisning af links på sociale medier#Billede\|Image]].                                                           |
 
 ### Udfasede egenskaber
 

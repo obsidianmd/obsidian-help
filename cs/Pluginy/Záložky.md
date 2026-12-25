@@ -56,7 +56,7 @@ Když si položku uložíte do záložek, tlačítko **Přidat záložku** se zm
 >
 > **Hledání**:
 >
-> 1. Zadejte [[Hledat#Vyhledávací výrazy|vyhledávací výraz]].
+> 1. Zadejte [[Hledat#Hledané výrazy|vyhledávací výraz]].
 > 2. Pod vyhledávacím polem vyberte ikonu tří teček vedle počtu výsledků.
 > 3. Vyberte **Přidat do záložek**.
 

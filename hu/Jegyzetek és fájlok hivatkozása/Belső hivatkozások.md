@@ -73,7 +73,7 @@ Például a `[[#Hivatkozott fájl előnézete]]` létrehoz egy hivatkozást a [[
 
 Egy másik jegyzet fejlécére való hivatkozáshoz adjon hozzá egy kettőskeresztet (`#`) a hivatkozás célpontjának végéhez, amelyet a fejléc szövege követ.
 
-Például a `[[Az Obsidianról#A hivatkozások elsőrangú polgárok]]` létrehoz egy hivatkozást a [[Az Obsidianról#A hivatkozások elsőrangú polgárok]] részre.
+Például a `[[Az Obsidianről#A hivatkozások elsőrangú polgárok|Az Obsidianról]]` létrehoz egy hivatkozást a [[Az Obsidianről#A hivatkozások elsőrangú polgárok|Az Obsidianról]] részre.
 
 **Hivatkozás alfejlécekre**
 
@@ -169,7 +169,7 @@ Ez a módszer hasznos egyszeri helyzetekben, amikor meg szeretné változtatni e
 Például ha rendszeresen hivatkozik a `[[Three laws of motion]]` jegyzetre `[[The 3 laws]]` formában, a "3 laws" alternatív névként való hozzáadásával elég csak azt beírnia — nem kell minden alkalommal egyéni megjelenített szöveget megadnia.
 
 > [!tip] Tipp
-> Használja a [[#A hivatkozás megjelenített szöveének módosítása|hivatkozás megjelenített szövegét]], amikor testre szeretné szabni, hogyan nézzen ki egy hivatkozás *egy adott helyen*.
+> Használja a [[#A hivatkozás megjelenített szövegének módosítása|hivatkozás megjelenített szövegét]], amikor testre szeretné szabni, hogyan nézzen ki egy hivatkozás *egy adott helyen*.
 > 
 > Használjon [[Alternatív nevek|alternatív neveket]], amikor ugyanarra a jegyzetre *különböző nevekkel* szeretne hivatkozni a széfjében.
 ^callout-internal-links-link-text

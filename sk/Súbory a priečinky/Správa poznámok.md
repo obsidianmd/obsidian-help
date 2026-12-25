@@ -24,7 +24,7 @@ Poznámky môžete vytvárať aj pomocou [[Prieskumník súborov#Vytvorenie nove
 Na desktope môžete otvárať a upravovať jednotlivé Markdown súbory mimo vášho trezora. Súbory sa otvoria v aktuálnom okne a zostanú na pôvodnom mieste.
 
 > [!note] Vyžaduje Obsidian 1.14 a najnovší inštalátor
-> [[Aktualizácia Obsidian#Aktualizácie inštalátora|Aktualizujte svoj inštalátor]] stiahnutím Obsidianu z [obsidian.md/download](https://obsidian.md/download) a preinštalovaním aplikácie.
+> [[Aktualizovať Obsidian#Aktualizácie inštalátora|Aktualizujte svoj inštalátor]] stiahnutím Obsidianu z [obsidian.md/download](https://obsidian.md/download) a preinštalovaním aplikácie.
 
 Na otvorenie Markdown súboru:
 
@@ -34,7 +34,7 @@ Na otvorenie Markdown súboru:
 
 Môžete tiež použiť ponuku **Otvoriť pomocou** vášho operačného systému a vybrať **Obsidian**. Ak chcete predvolene otvárať Markdown súbory v Obsidiane, nastavte ho ako predvolenú aplikáciu pre súbory `.md`.
 
-Vložené obrázky a odkazy na iné lokálne súbory sa rozlišujú relatívne k priečinku Markdown súboru. Použite [[Osnova|osnovu]] na navigáciu medzi nadpismi a [[Odchádzajúce odkazy|odchádzajúce odkazy]] na prehliadanie prepojených súborov.
+Vložené obrázky a odkazy na iné lokálne súbory sa rozlišujú relatívne k priečinku Markdown súboru. Použite [[Prehľad|osnovu]] na navigáciu medzi nadpismi a [[Odchádzajúce odkazy|odchádzajúce odkazy]] na prehliadanie prepojených súborov.
 
 ### Náhľad súborov pomocou Quick Look
 

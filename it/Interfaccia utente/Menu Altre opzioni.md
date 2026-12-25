@@ -26,7 +26,7 @@ Su desktop, è anche possibile fare clic con il tasto destro sulla scheda della 
 
 - **Rinomina** cambia il nome della nota. Vedi [[Gestisci le note#Rinominare una nota|Rinominare una nota]].
 - **Sposta file in...** sposta la nota in un'altra cartella. Vedi [[Esplora file]].
-- **Segnalibro...** aggiunge la nota ai segnalibri. Richiede il plugin Segnalibri. Vedi [[Segnalibri#Aggiungere un segnalibro|Aggiungere un segnalibro]].
+- **Segnalibro...** aggiunge la nota ai segnalibri. Richiede il plugin Segnalibri. Vedi [[Segnalibri#Aggiungi un segnalibro|Aggiungere un segnalibro]].
 - **Unisci file con...** combina la nota con un'altra. Richiede il plugin Gestione note. Vedi [[Gestione note#Unire le note|Unire le note]].
 - **Pubblica file attuale** pubblica la nota sul proprio sito. Richiede Obsidian Publish.
 - **Copia URL Publish** copia l'indirizzo della nota pubblicata. Richiede Obsidian Publish.
@@ -65,7 +65,7 @@ Fare clic con il tasto destro su una scheda per vedere tutto quanto sopra, più 
 Fare clic con il tasto destro sul margine vuoto accanto a una nota per cambiare come la nota viene visualizzata.
 
 - **Migliora leggibilità delle righe** e **Numeri di riga** cambiano l'impostazione per ogni nota. **Numeri di riga** appare solo durante la modifica.
-- **Titolo in linea**, **Proprietà** e **Backlink** mostrano o nascondono quella parte della nota nella scheda corrente, senza modificare le impostazioni. **Proprietà** non appare in modalità sorgente, e **Backlink** richiede il plugin Backlink. Vedi [[Riferimenti#Mostrare i riferimenti in una nota|Mostrare i riferimenti in una nota]].
+- **Titolo in linea**, **Proprietà** e **Backlink** mostrano o nascondono quella parte della nota nella scheda corrente, senza modificare le impostazioni. **Proprietà** non appare in modalità sorgente, e **Backlink** richiede il plugin Backlink. Vedi [[Riferimenti#Mostra i backlink in una nota|Mostrare i riferimenti in una nota]].
 
 ## Mobile
 

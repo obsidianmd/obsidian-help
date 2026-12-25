@@ -71,7 +71,7 @@ tags:
 ```
 
 > [!warning]+ Muokkaa mallineita lähdekooditilassa
-> [[Näkymät ja muokkaustila#Visuaalinen muokkaus|Visuaalisessa muokkauksessa]] **Tiedoston määreet** -paneeli voi ylikirjoittaa mallinemuuttujat, joita ei ole ympäröity lainausmerkeillä.
+> [[Näkymät ja muokkaustila#Visuaalinen muokkaus|Visuaalisessa muokkauksessa]] **Tiedoston määreet** -paneeli voi korvata mallinemuuttujat, joita ei ole ympäröity lainausmerkeillä.
 >
 > Välttääksesi tämän, muokkaa mallineita [[Näkymät ja muokkaustila#Lähdekooditila|lähdekooditilassa]] tai aseta **[[Asetukset]] → Muokkain → [[Asetukset#Tiedoston määreet|Tiedoston määreet]]** arvoon **Lähdekoodi**.
 
@@ -79,10 +79,10 @@ tags:
 
 > [!todo] [[#Aseta mallinekansio]] ennen mallineen lisäämistä. **Lisää malline** -komento näkyy vain, kun mallinekansio on asetettu ja muokkaat muistiinpanoa.
 
-1. Valitse nauhavalikossa **Lisää malline**.
+1. Avaa [[Komentovalikko]] ja suorita **Mallineet: Lisää malline**.
 2. Valitse malline, joka lisätään kohdistimen kohtaan aktiivisessa muistiinpanossa.
 
-Voit lisätä mallineen [[Komentovalikko|komentovalikon]] tai [[Pikanäppäimet#Aseta pikanäppäin|mukautetun pikanäppäimen]] avulla käyttämällä komentoa `Mallineet: Lisää malline`.
+Jos haluat lisätä mallineita pikanäppäimellä, [[Pikanäppäimet#Pikanäppäimen asettaminen|aseta pikanäppäin]] komennolle `Mallineet: Lisää malline`.
 
 Mallineen sisältö lisätään kohdistimen nykyiseen sijaintiin. Jos kohdistin ei ole muistiinpanon tekstiosassa, sisältö lisätään viimeisimpään kohdistimen sijaintiin.
 

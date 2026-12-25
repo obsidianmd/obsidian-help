@@ -18,7 +18,7 @@ Du kan tilpasse nettstedet ditt ved å [[Publiser innholdet ditt#Publiser notate
 - [CSS-variabler for Publish](https://docs.obsidian.md/Reference/CSS+variables/Publish/Publish) finnes på dokumentasjonssiden vår.
 - Siden Obsidian ikke støtter CSS- eller JavaScript-filer, må du bruke en annen applikasjon for å opprette og redigere dem.
 - Både `publish.css` og `publish.js` må ligge i rotmappen (`/`) til hvelvet ditt.
-- Som standard vises ikke `publish.css` og `publish.js` i filutforskeren, men du kan likevel publisere dem fra **Publish changes**-dialogen.
+- Som standard vises ikke `publish.css` og `publish.js` i filutforskeren, men du kan likevel publisere dem fra **Publiser endringer**-dialogen.
 - For å bruke egendefinert JavaScript med `publish.js`, må du ha [[Egendefinerte domener]].
 
 For faviconer støtter Obsidian Publish følgende navnekonvensjoner, der `32` representerer ikonets dimensjoner i piksler:
@@ -39,9 +39,9 @@ Vi anbefaler at du oppgir én eller flere av følgende dimensjoner:
 
 Du har fleksibilitet til å plassere faviconer hvor som helst i hvelvet, så lenge de er publisert til nettstedet ditt.
 
-## Bruk et community-tema
+## Bruk et brukertema
 
-For å bruke et av community-temaene for nettstedet ditt:
+For å bruke et av brukertemaene for nettstedet ditt:
 
 1. Åpne hvelvet ditt i standard filutforsker for operativsystemet ditt.
 2. Gå til hvelvets innstillingsmappe (standard: `.obsidian`).
@@ -53,9 +53,9 @@ For å bruke et av community-temaene for nettstedet ditt:
 
 **Merknader:**
 
-- Hvis stilen ikke oppdateres innen noen minutter, prøv å tømme nettleserens hurtigbuffer.
-- Du kan veksle mellom lyst og mørkt modus i [[Administrer nettsteder#Vis nettstedsalternativer|nettstedsalternativene]].
-- Mange community-temaer bruker **Style Settings** for egendefinert styling, men disse innstillingene fungerer ikke på Obsidian Publish.
+- Hvis stilen ikke oppdateres innen noen minutter, prøv å oppdatere nettleserens hurtigbuffer.
+- Du kan veksle mellom lys og mørk modus i [[Administrer nettsteder#Vis nettstedsalternativer|nettstedsalternativene]].
+- Mange brukertemaer bruker **Style Settings** for egendefinert stil, men disse innstillingene fungerer ikke på Obsidian Publish.
 
 > [!tip] Utvikle temaer
 > Finner du ikke temaet for deg? Lær hvordan du [bygger et Publish-tema](https://docs.obsidian.md/Themes/Obsidian+Publish+themes/Build+a+Publish+theme) selv.
@@ -72,8 +72,8 @@ I Obsidian Publish har du muligheten til å tilpasse navigasjonsrekkefølgen og 
 
 #### Tilgang til alternativer for tilpasset navigasjon
 
-1. I [[Verktøylinje|verktøylinjen]], velg **Publish changes** ![[lucide-send.svg#icon]] eller åpne [[Kommandovelger|kommandopaletten]] og skriv **Publish: Publish changes...**
-2. I **Publish changes**-dialogen, velg **Endre nettstedsalternativer** ![[lucide-cog.svg#icon]].
+1. Åpne [[Kommandovelger]] og kjør **Publiser: Publiser endringer...**.
+2. I **Publiser endringer**-dialogen, velg **Endre nettstedsalternativer** ![[lucide-cog.svg#icon]].
 3. Under **Komponentinnstillinger**, ved siden av **Tilpass navigasjon**, velg **Administrer**-knappen.
 
 Et nytt popup-vindu med tittelen **Navigasjon** vil vises over vinduet **Endre nettstedsalternativer**.
@@ -86,7 +86,7 @@ I seksjonen merket **Forhåndsvisning av navigasjon** kan du justere visningsrek
 2. Dra notatet eller mappen opp eller ned til det er på ønsket plass.
 3. Nederst til høyre i **Navigasjon**-vinduet, velg **Ferdig**.
 
-Publish vil sende navigasjonsendringene dine til nettstedet ditt.
+Obsidian Publish vil sende navigasjonsendringene dine til nettstedet ditt.
 
 #### Skjul og vis navigasjonselementer
 
@@ -96,9 +96,9 @@ Hvis det er notater eller mapper du har publisert, men som du ikke ønsker skal 
 2. Høyreklikk og velg **Skjul i navigasjon**. Elementet skal nå forsvinne fra **Forhåndsvisning av navigasjon**.
 3. Nederst til høyre i **Navigasjon**-vinduet, velg **Ferdig**.
 
-Publish vil sende navigasjonsendringene dine til nettstedet ditt.
+Obsidian Publish vil sende navigasjonsendringene dine til nettstedet ditt.
 
-> [!tip] Du kan **Vis skjulte** filer ved å velge avkrysningsboksen til høyre for tittelen **Forhåndsvisning av navigasjon**
+> [!tip] Du kan vise skjulte filer ved å merke av for **Vis skjulte** til høyre for tittelen **Forhåndsvisning av navigasjon**
 
 ## Ofte stilte spørsmål
 

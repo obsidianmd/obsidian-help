@@ -27,7 +27,7 @@ Auf dem Desktop kannst du auch mit der rechten Maustaste auf den Tab der Notiz k
 - **Umbenennen** ändert den Namen der Notiz. Siehe [[Notizen verwalten#Eine Notiz umbenennen|Eine Notiz umbenennen]].
 - **Datei verschieben nach...** verschiebt die Notiz in einen anderen Ordner. Siehe [[Dateiexplorer]].
 - **Lesezeichen setzen...** fügt die Notiz zu deinen Lesezeichen hinzu. Dafür wird die Lesezeichen-Erweiterung benötigt. Siehe [[Lesezeichen#Ein Lesezeichen hinzufügen|Ein Lesezeichen hinzufügen]].
-- **Datei zusammenführen mit …** kombiniert die Notiz mit einer anderen. Dafür wird die Notizen-Werkbank-Erweiterung benötigt. Siehe [[Notizen-Werkbank#Notizen mergen|Notizen mergen]].
+- **Datei zusammenführen mit …** kombiniert die Notiz mit einer anderen. Dafür wird die Notizen-Werkbank-Erweiterung benötigt. Siehe [[Notizen-Werkbank#Notizen zusammenführen|Notizen mergen]].
 - **Aktive Datei veröffentlichen** veröffentlicht die Notiz auf deiner Website. Dafür wird Obsidian Publish benötigt.
 - **Publish-URL kopieren** kopiert die Adresse der veröffentlichten Notiz. Dafür wird Obsidian Publish benötigt.
 - **Dateieigenschaften hinzufügen** fügt der Notiz eine Eigenschaft hinzu. Siehe [[Eigenschaften]].

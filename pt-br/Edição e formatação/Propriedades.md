@@ -47,7 +47,7 @@ Propriedades têm sua própria [[Pesquisa|sintaxe de pesquisa]] que você pode u
 
 ### Modelos
 
-Você pode adicionar propriedades a [[Plugins/Modelos|Modelos]].
+Você pode adicionar propriedades a [[Plugin/Modelos|Modelos]].
 
 Quando você insere um modelo na nota ativa, todas as propriedades do modelo serão adicionadas à nota. O Obsidian também mesclará quaisquer propriedades que existam na sua nota com as propriedades do modelo. ^templates-properties
 
@@ -272,11 +272,11 @@ As seguintes propriedades padrão podem ser usadas com [[Introdução ao Obsidia
 
 | Propriedade   | Descrição                                                                                                            |
 | ------------- | -------------------------------------------------------------------------------------------------------------------- |
-| `publish`     | Veja [[Publicar seu conteúdo#Selecionar automaticamente notas para publicar\|Selecionar automaticamente notas para publicar]]. |
+| `publish`     | Veja [[Publicar seu conteúdo#Selecionar dados automaticamente para publicação\|Selecionar automaticamente notas para publicar]]. |
 | `permalink`   | Veja [[Permalinks\|Permalinks]].                                                                                     |
-| `description` | Veja [[Prévias de links em redes sociais#Description\|Descrição]].                                                   |
-| `image`       | Veja [[Prévias de links em redes sociais#Image\|Imagem]].                                                            |
-| `cover`       | Veja [[Prévias de links em redes sociais#Image\|Imagem]].                                                            |
+| `description` | Veja [[Prévias de links em redes sociais#Descrição\|Descrição]].                                                   |
+| `image`       | Veja [[Prévias de links em redes sociais#Imagem\|Imagem]].                                                            |
+| `cover`       | Veja [[Prévias de links em redes sociais#Imagem\|Imagem]].                                                            |
 
 ### Propriedades descontinuadas
 

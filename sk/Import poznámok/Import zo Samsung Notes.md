@@ -11,7 +11,7 @@ Samsung Notes ukladá každú poznámku ako súbor Samsung Notes (`.sdocx`).
 
 1. Otvorte Samsung Notes na telefóne alebo tablete.
 2. Dotknite sa a podržte poznámku, potom vyberte všetky poznámky, ktoré chcete exportovať.
-3. Ťuknite na **Uložiť ako súbor**, potom vyberte **Samsung Notes file**.
+3. Ťuknite na **Uložiť ako súbor**, potom vyberte **Súbor Samsung Notes**.
 4. Vyberte priečinok a ťuknite na **Uložiť**.
 5. Presuňte súbory `.sdocx` na zariadenie, kde používate Obsidian, napríklad pomocou USB kábla, Quick Share alebo cloudového úložiska.
 
@@ -24,7 +24,7 @@ Budete potrebovať oficiálny plugin Obsidian [[Importér]], ktorý si môžete 
 1. Otvorte **[[Nastavenia]]**.
 2. Prejdite na **Komunitné pluginy** a [nainštalujte Importér](obsidian://show-plugin?id=obsidian-importer).
 3. Zapnite plugin Importér.
-4. Otvorte plugin **Importér** pomocou palety príkazov alebo ikony na paneli nástrojov.
+4. Otvorte Importér v nastaveniach alebo pomocou [[Paleta príkazov|palety príkazov]].
 5. V časti **Formát súboru** vyberte **Samsung Notes (.sdocx)**.
 6. Vyberte vaše súbory `.sdocx` alebo súbor `.zip`, ktorý ich obsahuje.
 7. Vyberte **Import** na kontrolu vygenerovanej šablóny a náhľad príkladov z vašich poznámok.
@@ -34,7 +34,7 @@ Budete potrebovať oficiálny plugin Obsidian [[Importér]], ktorý si môžete 
 
 - Ručné písmo a nakreslené tvary sa importujú ako obrázok SVG na konci poznámky. Ťahy si zachovajú svoj tvar a farbu, ale nie meniace sa šírky pera citlivého na tlak. Tvary a čiary sa importujú čiernou farbou.
 - Textové polia, obrázky umiestnené na stránke a anotované PDF súbory zatiaľ nie sú importované.
-- Položky kontrolného zoznamu sa importujú ako nezačiarknuté.
+- Položky zoznamu úloh sa importujú ako nezačiarknuté.
 - Farby textu, písma a veľkosti písma sa nezachovávajú.
 - Pred exportom odomknite zamknuté poznámky v Samsung Notes.
 

@@ -90,7 +90,7 @@ Na urządzeniu mobilnym zaznaczenie tekstu w PDF wyświetla standardowe menu tek
 
 ## Osadzanie PDF
 
-Aby wyświetlić PDF wewnątrz notatki, zobacz jak [[Osadzanie plików#Osadzanie PDF w notatce|osadzić PDF w notatce]]. Osadzony PDF ma ten sam pasek narzędzi co przeglądarka. Wybierz **Edytuj ten blok**, aby zmienić link osadzenia.
+Aby wyświetlić PDF wewnątrz notatki, zobacz jak [[Osadzanie plików#Osadzanie pliku PDF w notatce|osadzić PDF w notatce]]. Osadzony PDF ma ten sam pasek narzędzi co przeglądarka. Wybierz **Edytuj ten blok**, aby zmienić link osadzenia.
 
 ## Eksport notatki do PDF
 

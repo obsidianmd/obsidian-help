@@ -6,7 +6,7 @@ description: 'Graf görünümü, kasanızdaki notlar arasındaki ilişkileri gö
 ---
 Grafik Görünümü, kasanızdaki notlar arasındaki ilişkileri görselleştirmenizi sağlayan bir [[Yerleşik Eklentiler|çekirdek eklentidir]].
 
-Grafik Görünümü'nü açmak için [[Araç çubuğu]]'ndaki **Grafik görünümünü aç** seçeneğine tıklayın.
+Grafik Görünümü'nü açmak için [[Komut Paleti]]'ni açın ve **Grafik Görünümü: Grafik görünümünü aç** komutunu çalıştırın.
 
 - Daireler notları veya _düğümleri_ temsil eder.
 - Çizgiler iki düğüm arasındaki [[Dahili bağlantılar]]ı temsil eder.
@@ -15,9 +15,9 @@ Belirli bir düğüme referans veren düğüm sayısı arttıkça, düğüm daha
 
 Grafikteki notlarla etkileşim kurmak için:
 
-- Bağlantılarını vurgulamak için her bir dairenin üzerine gelin.
+- İlgili notun bağlantılarını vurgulamak için her bir dairenin üzerine gelin.
 - İlgili notu açmak için grafikteki bir nota tıklayın.
-- Mevcut eylemleri içeren bağlam menüsünü açmak için bir nota sağ tıklayın.
+- İlgili not için mevcut eylemleri içeren bağlam menüsünü açmak için bir nota sağ tıklayın.
 
 Grafikte gezinmek için:
 
@@ -51,13 +51,13 @@ Notları birbirinden ayırt etmek için renk kullanarak not grupları oluşturun
 
 Yeni bir grup oluşturmak için:
 
-1. **Yeni yer imi grubu** seçeneğine tıklayın.
+1. **Yeni grup** seçeneğine tıklayın.
 2. Arama kutusuna, gruba eklemek istediğiniz notlar için bir arama terimi yazın.
 3. Gruba bir renk vermek için renkli daireye tıklayın.
 
 Daha gelişmiş arama terimleri yazma hakkında bilgi edinmek için [[Ara]] bölümüne bakın.
 
-### Göster
+### Görünüm
 
 Bu bölüm, grafikteki düğümlerin ve bağlantıların nasıl görselleştirileceğini kontrol eder.
 
@@ -65,7 +65,7 @@ Bu bölüm, grafikteki düğümlerin ve bağlantıların nasıl görselleştiril
 - **Metin solma eşiği**, her notun adı için metin şeffaflığını kontrol eder.
 - **Düğüm Boyutu**, her notu temsil eden dairenin boyutunu kontrol eder.
 - **Bağlantı kalınlığı**, her bağlantının çizgi genişliğini kontrol eder.
-- **Hareketlendirmek**, bir [[#Hızlandırılmış animasyon başlatma|hızlandırılmış animasyon]] başlatır.
+- **Hareketlendir**, bir [[#Hızlandırılmış animasyon başlatma|hızlandırılmış animasyon]] başlatır.
 
 ### Güçler
 

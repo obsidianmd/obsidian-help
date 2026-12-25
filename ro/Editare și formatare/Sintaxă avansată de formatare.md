@@ -53,7 +53,7 @@ Puteți folosi [[Sintaxă de bază pentru formatare|sintaxa de formatare de baz�
 | [[Încorporează fișiere]]    | ![[Engelbart.jpg\|100]]                 |
 
 > [!note] Bare verticale în tabele
-> Dacă doriți să folosiți [[Pseudonime]], sau să [[Sintaxă de bază pentru formatare#External images|redimensionați o imagine]] în tabelul dvs., trebuie să adăugați un `\` înaintea barei verticale.
+> Dacă doriți să folosiți [[Pseudonime]], sau să [[Sintaxă de bază pentru formatare#Imagini externe|redimensionați o imagine]] în tabelul dvs., trebuie să adăugați un `\` înaintea barei verticale.
 >
 > ```md
 > First column | Second column
@@ -84,7 +84,7 @@ Puteți adăuga diagrame și grafice în notele dvs., folosind [Mermaid](https:/
 > [!tip] Sfat
 > Puteți încerca și [Editorul live](https://mermaid-js.github.io/mermaid-live-editor) al Mermaid pentru a vă ajuta să construiți diagrame înainte de a le include în notele dvs.
 
-Pentru a adăuga o diagramă Mermaid, creați un [[Sintaxă de bază pentru formatare#Code blocks|bloc de cod]] `mermaid`.
+Pentru a adăuga o diagramă Mermaid, creați un [[Sintaxă de bază pentru formatare#Blocuri de cod|bloc de cod]] `mermaid`.
 
 ````md
 ```mermaid

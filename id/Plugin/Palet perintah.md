@@ -24,7 +24,7 @@ Sejak **versi 1.8.3**, perintah yang baru digunakan muncul di bagian atas Palet 
 Anda dapat menyematkan perintah yang sering digunakan di bagian atas Palet perintah agar dapat mengaksesnya dengan cepat tanpa harus mengetik namanya.
 
 > [!tip] Tip
-> Jika Anda ingin menjalankan perintah yang sering digunakan dengan cepat, Anda juga bisa [[Pintasan#Mengatur pintasan keyboard|mengatur pintasan keyboard]] untuk perintah tersebut.
+> Jika Anda ingin menjalankan perintah yang sering digunakan dengan cepat, Anda juga bisa [[Pintasan#Menetapkan pintasan keyboard|mengatur pintasan keyboard]] untuk perintah tersebut.
 
 ### Menyematkan perintah
 
@@ -35,7 +35,7 @@ Menu yang sama memiliki **Lepas sematan** untuk perintah yang telah disematkan. 
 Untuk menyematkan perintah dari pengaturan:
 
 1. Buka **[[Pengaturan]]**.
-2. Di bilah samping, klik **Command palette** di bawah **Pengaturan plugin**.
+2. Di bilah sisi, klik **Palet perintah** di bawah **Pengaturan plugin**.
 3. Di samping **Perintah tersemat baru**, klik **Pilih perintah**.
 4. Pilih perintah yang ingin Anda sematkan dari daftar.
 5. Tekan `Enter`.
@@ -43,5 +43,5 @@ Untuk menyematkan perintah dari pengaturan:
 ### Melepas sematan perintah
 
 1. Buka **[[Pengaturan]]**.
-2. Di bilah samping, klik **Command palette** di bawah **Pengaturan plugin**.
+2. Di bilah sisi, klik **Palet perintah** di bawah **Pengaturan plugin**.
 3. Di bawah **Perintah tersemat**, klik ikon silang di samping perintah yang ingin Anda lepas sematannya.

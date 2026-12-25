@@ -138,14 +138,14 @@ obsidian create name=Note content="# Title\n\nBody text"
 
 បើថតការងារបច្ចុប្បន្នរបស់ស្ថានីយជាថតវ៉ាល់ វ៉ាល់នោះនឹងត្រូវបានប្រើតាមលំនាំដើម។ ក្នុងករណីផ្សេងទៀត វ៉ាល់ដែលកំពុងសកម្មនឹងត្រូវបានប្រើ។
 
-ប្រើ `vault=<name>` ឬ `vault=<id>` ដើម្បីកំណត់វ៉ាល់ជាក់លាក់។ ប៉ារ៉ាម៉ែត្រនេះត្រូវតែស្ថិតនៅមុខពាក្យបញ្ជារបស់អ្នក៖
+ប្រើ `vault=<name>` ឬ `vault=<id>` ដើម្បីកំណត់វ៉ាល់ជាក់លាក់។ ប៉ារ៉ាម៉ែត្រនេះត្រូវតែជាប៉ារ៉ាម៉ែត្រដំបូងនៅមុខពាក្យបញ្ជារបស់អ្នក៖
 
 ```shell
 obsidian vault=Notes daily
 obsidian vault="My Vault" search query="test"
 ```
 
-ក្នុង TUI ប្រើ `vault:open <name>` ឬ `vault:open <id>` ដើម្បីប្តូរទៅវ៉ាល់ផ្សេង។
+ក្នុង TUI ប្រើ `vault:open <name>` ឬ `<id>` ដើម្បីប្តូរទៅវ៉ាល់ផ្សេង។
 
 ### កំណត់ឯកសារគោលដៅ
 
@@ -804,7 +804,7 @@ total              # return published file count
 
 ### `publish:status`
 
-រាយការផ្លាស់ប្តូរដែលត្រូវផ្សាយ។
+រាយការផ្លាស់ប្តូរសម្រាប់ការផ្សាយ។
 
 ```bash
 total              # return change count

@@ -190,7 +190,7 @@ Pakker inn tekst i [[Grunnleggende formateringssyntaks#Kommentarer|kommentar]]-m
 
 ### `embed`
 
-Konverterer strenger, matriser eller objekter til [[Bygg inn filer|innebygginger]].
+Konverterer strenger, matriser eller objekter til [[Bygge inn filer|innebygginger]].
 
 - For strenger: `"diagram.png"|embed` returnerer `![[diagram.png]]`.
 - For strenger med alias: `"Project Atlas"|embed:"Preview"` returnerer `![[Project Atlas|Preview]]`.

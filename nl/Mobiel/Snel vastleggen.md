@@ -118,7 +118,7 @@ Spraakopname kan spraak transcriberen in de volgende talen. Sommige apparaten on
 
 Om tekst vast te leggen:
 
-1. Voeg de **Snel vastleggen**-widget toe aan je startscherm, of voeg een van de **Snel vastleggen** [[Android#Quick Settings-tegels|Quick Settings-tegels]] (**Snel vastleggen 1** t/m **Snel vastleggen 4**) toe aan je meldingenpaneel.
+1. Voeg de **Snel vastleggen**-widget toe aan je startscherm, of voeg een van de **Snel vastleggen** [[Android#Tegels voor Snelle instellingen|Quick Settings-tegels]] (**Snel vastleggen 1** t/m **Snel vastleggen 4**) toe aan je meldingenpaneel.
 2. Tik op de widget of Quick Settings-tegel om Snel vastleggen te openen.
 3. Voer je tekst in.
 4. Om te wijzigen waar de tekst wordt opgeslagen, tik je op de vastleglocatie bovenaan het scherm en selecteer je een andere locatie.

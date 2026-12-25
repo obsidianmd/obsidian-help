@@ -79,10 +79,10 @@ tags:
 
 > [!todo] Pred vložením šablóny najprv [[#Nastavenie priečinka šablón|nastavte priečinok šablón]]. Príkaz **Vložiť šablónu** sa zobrazí iba vtedy, keď je priečinok nastavený a upravujete poznámku.
 
-1. Na paneli nástrojov vyberte **Vložiť šablónu**.
+1. Otvorte [[Paleta príkazov|paletu príkazov]] a spustite príkaz **Šablóny: Vložiť šablónu**.
 2. Vyberte šablónu, ktorá sa vloží na pozíciu kurzora v aktívnej poznámke.
 
-Na vloženie šablóny pomocou [[Paleta príkazov|palety príkazov]] alebo [[Klávesové skratky#Nastavenie klávesovej skratky|vlastnej klávesovej skratky]] použite príkaz `Šablóny: Vložiť šablónu`.
+Ak chcete vkladať šablóny pomocou klávesovej skratky, [[Klávesové skratky#Nastavenie klávesovej skratky|nastavte klávesovú skratku]] pre príkaz `Šablóny: Vložiť šablónu`.
 
 Obsah šablóny sa vloží na aktuálnu pozíciu kurzora. Ak kurzor nie je v tele poznámky, obsah sa vloží na poslednú pozíciu kurzora.
 

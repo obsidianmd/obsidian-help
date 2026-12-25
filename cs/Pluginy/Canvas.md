@@ -15,16 +15,12 @@ Abyste mohli začít používat Canvas, musíte nejprve vytvořit soubor pro va�
 **Paleta příkazů:**
 
 1. Otevřete [[Paleta příkazů|paletu příkazů]].
-2. Vyberte **Canvas: Vytvořit nový canvas** pro vytvoření plátna ve stejné složce jako aktivní soubor.
+2. Vyberte **Canvas: Vytvořit nové plátno** pro vytvoření plátna ve stejné složce jako aktivní soubor.
 
 **Průzkumník souborů:**
 
 - V [[Průzkumník souborů|průzkumníku souborů]] klikněte pravým tlačítkem na složku, ve které chcete plátno vytvořit.
-- Vyberte **Nový canvas**.
-
-**Postranní panel nástrojů:**
-
-- Ve svislém postranním panelu nástrojů vyberte **Vytvořit nový canvas** ![[lucide-layout-dashboard.svg#icon]] pro vytvoření plátna ve stejné složce jako aktivní soubor.
+- Vyberte **Nové plátno**.
 
 > [!note] Přípona souboru .canvas
 > Obsidian ukládá data plátna jako soubory `.canvas` v otevřeném formátu nazvaném [JSON Canvas](https://jsoncanvas.org/).
@@ -65,7 +61,7 @@ Poznámky můžete přidat také z kontextového menu plátna:
 
 Poznámky můžete také přetáhnout z [[Průzkumník souborů|průzkumníku souborů]] na plátno.
 
-Pro zobrazení pouze části poznámky na kartě klikněte pravým tlačítkem na kartu a vyberte **Zmenšit na nadpis...** nebo **Zmenšit na blok...**. Poté vyberte nadpis nebo blok.
+Pro zobrazení pouze části poznámky na kartě klikněte pravým tlačítkem na kartu a vyberte **Zúžit na nadpis...** nebo **Zúžit na blok...**. Poté vyberte nadpis nebo blok.
 
 ### Přidání karet z médií
 
@@ -98,11 +94,11 @@ Kliknutím pravým tlačítkem na kartu webové stránky získáte další možn
 - **Změnit URL...** změní adresu, kterou karta zobrazuje.
 - **Znovu načíst stránku** znovu načte webovou stránku.
 
-### Přidání karet ze základen
+### Přidání karet z databází
 
-Pro zobrazení [[Úvod do Základen|základny]] na plátně přetáhněte soubor základny z průzkumníku souborů na plátno. Karta zobrazí základnu.
+Pro zobrazení [[Úvod do Základen|databáze]] na plátně přetáhněte soubor databáze z průzkumníku souborů na plátno. Karta zobrazí databázi.
 
-Karta základny zobrazuje výchozí zobrazení základny. Pro zobrazení jiného zobrazení:
+Karta databáze zobrazuje výchozí zobrazení databáze. Pro zobrazení jiného zobrazení:
 
 1. Klikněte pravým tlačítkem na kartu a poté vyberte **Připnout zobrazení...**.
 2. Vyberte zobrazení, které chcete.
@@ -117,13 +113,13 @@ Přetáhněte složku z [[Průzkumník souborů|průzkumníku souborů]] pro př
 
 Dvojitým kliknutím na textovou kartu nebo kartu poznámky začnete její úpravu. Kliknutím kamkoli mimo kartu úpravu ukončíte. Úpravu karty můžete ukončit také stisknutím klávesy `Escape`.
 
-Kartu můžete také upravit kliknutím pravým tlačítkem a výběrem **Upravit**. Nebo kartu vyberte a poté vyberte **Upravit** ![[lucide-square-pen.svg#icon]] v ovládacích prvcích výběru.
+Kartu můžete také upravit kliknutím pravým tlačítkem a výběrem **Úpravy**. Nebo kartu vyberte a poté vyberte **Úpravy** ![[lucide-square-pen.svg#icon]] v ovládacích prvcích výběru.
 
 ### Smazání karty
 
-Vybrané karty odstraníte kliknutím pravým tlačítkem na kteroukoli z nich a výběrem **Odstranit**. Nebo stiskněte `Backspace` (nebo `Delete` na macOS).
+Vybrané karty odstraníte kliknutím pravým tlačítkem na kteroukoli z nich a výběrem **Smazat**. Nebo stiskněte `Backspace` (nebo `Delete` na macOS).
 
-Můžete také vybrat **Odstranit** ![[lucide-trash-2.svg#icon]] v ovládacích prvcích výběru nad vaším výběrem.
+Můžete také vybrat **Smazat** ![[lucide-trash-2.svg#icon]] v ovládacích prvcích výběru nad vaším výběrem.
 
 ### Záměna karet
 
@@ -133,7 +129,7 @@ Pro záměnu karty poznámky:
 
 1. Klikněte pravým tlačítkem na kartu, kterou chcete nahradit.
 2. Vyberte **Zaměnit soubor**.
-3. Vyberte poznámku, kterou chcete nahradit.
+3. Vyberte poznámku, kterou chcete použít jako náhradu.
 
 ## Výběr karet
 
@@ -143,7 +139,7 @@ Karty můžete přidávat do stávajícího výběru nebo z něj odebírat stisk
 
 Stisknutím `Ctrl+a` (nebo `Cmd+a` na macOS) vyberete všechny karty na plátně.
 
-Pro scrollování obsahu karty ji musíte nejprve vybrat.
+Pro skrolování obsahu karty ji musíte nejprve vybrat.
 
 ### Uspořádání karet
 
@@ -169,8 +165,8 @@ Pro zachování poměru stran při změně velikosti stiskněte `Shift`.
 
 Pro zarovnání více karet vyberte dvě nebo více karet. V ovládacích prvcích výběru vyberte **Zarovnat** a poté zvolte možnost.
 
-- **Zarovnat vlevo**, **Zarovnat uprostřed** a **Zarovnat vpravo** zarovnají karty na svislou čáru.
-- **Zarovnat nahoru**, **Zarovnat uprostřed** a **Zarovnat dolů** zarovnají karty na vodorovnou čáru.
+- **Zarovnat vlevo**, **Zarovnat na střed** a **Zarovnat vpravo** zarovnají karty na svislou čáru.
+- **Zarovnat nahoru**, **Zarovnat na střed svisle** a **Zarovnat dolů** zarovnají karty na vodorovnou čáru.
 - **Uspořádat do řady**, **Uspořádat do sloupce** a **Uspořádat do mřížky** přesunou karty do daného rozvržení.
 - **Rozdělit horizontální mezery** a **Rozdělit vertikální mezery** rozmístí karty rovnoměrně.
 - **Vyrovnat vodorovně** a **Vyrovnat vertikálně** změní velikost každé karty tak, aby odpovídala plné šířce nebo výšce výběru.
@@ -196,7 +192,7 @@ Pro odstranění propojení mezi dvěma kartami:
 1. Najeďte kurzorem na spojovací čáru, dokud se na čáře neobjeví dva malé kruhy.
 2. Přetáhněte jeden z kruhů pryč od karty bez připojení k jiné kartě.
 
-Dvě karty můžete také odpojit kliknutím pravým tlačítkem na čáru mezi nimi a výběrem **Odstranit**. Nebo výběrem čáry a stisknutím `Backspace` (nebo `Delete` na macOS).
+Dvě karty můžete také odpojit kliknutím pravým tlačítkem na čáru mezi nimi a výběrem **Smazat**. Nebo výběrem čáry a stisknutím `Backspace` (nebo `Delete` na macOS).
 
 ### Připojení karty k jiné kartě
 
@@ -218,11 +214,11 @@ Pro označení spojení:
 1. Dvojitě klikněte na čáru.
 2. Zadejte štítek a poté stiskněte `Escape` nebo klikněte kamkoli na plátno.
 
-Spojení můžete označit také jeho výběrem a následným výběrem **Upravit štítek** z ovládacích prvků výběru.
+Spojení můžete označit také jeho výběrem a následným výběrem **Upravit popisek** z ovládacích prvků výběru.
 
-Pro úpravu štítku spojení dvojitě klikněte na čáru nebo klikněte pravým tlačítkem na čáru a poté vyberte **Upravit štítek**.
+Pro úpravu štítku spojení dvojitě klikněte na čáru nebo klikněte pravým tlačítkem na čáru a poté vyberte **Upravit popisek**.
 
-Pro odstranění štítku vyberte spojení a poté vyberte **Odstranit štítek** v ovládacích prvcích výběru.
+Pro odstranění štítku vyberte spojení a poté vyberte **Smazat popisek** v ovládacích prvcích výběru.
 
 ### Změna směru spojení
 
@@ -264,8 +260,8 @@ Za kartami ve skupině můžete zobrazit obrázek.
 Pro změnu pozadí vyberte skupinu a poté vyberte **Upravit pozadí**.
 
 - **Vyměnit pozadí** vybere jiný obrázek.
-- **Odstranit pozadí** odstraní obrázek.
-- **Krytí** způsobí, že obrázek vyplní skupinu.
+- **Smazat pozadí** odstraní obrázek.
+- **Vyplnit** způsobí, že obrázek vyplní skupinu.
 - **Zachovat poměr stran** zachová proporce obrázku.
 - **Opakovat** obrázek opakuje přes celou skupinu.
 
@@ -279,19 +275,19 @@ Pro pohyb plátna svisle a vodorovně, také známý jako _posouvání_, můžet
 
 - Stiskněte `Space` a přetáhněte plátno.
 - Přetáhněte plátno pomocí prostředního tlačítka myši.
-- Scrollujte myší pro svislé posouvání a stiskněte `Shift` při scrollování pro vodorovné posouvání.
+- Skrolujte myší pro svislé posouvání a stiskněte `Shift` při skrolování pro vodorovné posouvání.
 
 ### Přiblížení plátna
 
-Pro přiblížení plátna stiskněte `Space` nebo `Ctrl` (nebo `Cmd` na macOS) a scrollujte kolečkem myši. Nebo vyberte **Přiblížit** ![[lucide-plus.svg#icon]] a **Oddálit** ![[lucide-minus.svg#icon]] z ovládacích prvků přiblížení v pravém horním rohu.
+Pro přiblížení plátna stiskněte `Space` nebo `Ctrl` (nebo `Cmd` na macOS) a skrolujte kolečkem myši. Nebo vyberte **Přiblížit** ![[lucide-plus.svg#icon]] a **Oddálit** ![[lucide-minus.svg#icon]] z ovládacích prvků přiblížení v pravém horním rohu.
 
-#### Přiblížit, aby sedělo
+#### Přizpůsobit přiblížení obsahu
 
-Pro přiblížení plátna tak, aby byla viditelná každá položka, vyberte **Přiblížit, aby sedělo** ![[lucide-maximize.svg#icon]]. Nebo použijte klávesovou zkratku `Shift+1`.
+Pro přiblížení plátna tak, aby byla viditelná každá položka, vyberte **Přizpůsobit přiblížení obsahu** ![[lucide-maximize.svg#icon]]. Nebo použijte klávesovou zkratku `Shift+1`.
 
 #### Přiblížit na výběr
 
-Pro přiblížení plátna tak, aby byly viditelné všechny vybrané položky, klikněte pravým tlačítkem na vybranou kartu a poté vyberte **Přiblížit na blok**. Nebo stiskněte `Shift+2`.
+Pro přiblížení plátna tak, aby byly viditelné všechny vybrané položky, klikněte pravým tlačítkem na vybranou kartu a poté vyberte **Přiblížit na výběr**. Nebo stiskněte `Shift+2`.
 
 #### Obnovit přiblížení
 
@@ -302,9 +298,9 @@ Pro navrácení úrovně přiblížení na výchozí hodnotu vyberte **Obnovit p
 
 Pro přímý přesun na skupinu na velkém plátně otevřete paletu příkazů a vyberte **Canvas: Přejít do skupiny**. Zobrazí se seznam skupin na vašem plátně. Vyberte skupinu, na kterou chcete přejít, a plátno se vycentruje na ni.
 
-## Nastavení canvas
+## Nastavení plátna
 
-Vyberte **Nastavení canvas** ![[lucide-settings.svg#icon]] nad ovládacími prvky plátna pro změnu chování plátna.
+Vyberte **Nastavení plátna** ![[lucide-settings.svg#icon]] nad ovládacími prvky plátna pro změnu chování plátna.
 
 - **Přichytit k mřížce** přichytí karty k mřížce pozadí při přesouvání a změně velikosti.
 - **Přichytit k objektům** přichytí karty k blízkým kartám při přesouvání a změně velikosti.
@@ -317,14 +313,14 @@ Plátno můžete exportovat jako obrázek PNG na stolním počítači. Export ob
 1. Otevřete plátno, které chcete exportovat.
 2. Otevřete paletu příkazů a vyberte **Canvas: Exportovat jako obrázek**.
 3. Zvolte nastavení.
-    - **Viditelný prostor** nastavuje, co se má exportovat. Vyberte **Celý canvas** pro celé plátno, nebo **Pouze viditelný prostor** pro část, kterou právě vidíte.
-    - **Přiblížení** nastavuje kvalitu obrázku. Vyšší přiblížení vytvoří větší a ostřejší obrázek. Dialog zobrazuje odhadovanou velikost obrázku.
+    - **Viditelný prostor** nastavuje, co se má exportovat. Vyberte **Celé plátno** pro celé plátno, nebo **Pouze viditelný prostor** pro část, kterou právě vidíte.
+    - **Přiblížit** nastavuje kvalitu obrázku. Vyšší přiblížení vytvoří větší a ostřejší obrázek. Dialog zobrazuje odhadovanou velikost obrázku.
     - **Zobrazit logo** přidá logo Obsidian do levého dolního rohu. Ve výchozím nastavení je zapnuto.
     - **Režim soukromí** skryje veškerý text na plátně. Ve výchozím nastavení je vypnuto.
 4. Vyberte **Uložit**.
 5. Zvolte, kam soubor uložit. Název souboru je ve výchozím nastavení shodný s názvem plátna s příponou `.png`.
 
-Nelze exportovat prázdný canvas.
+Nelze exportovat prázdné plátno.
 
 ## Zpět a znovu
 
@@ -332,13 +328,13 @@ Pro vrácení poslední změny vyberte **Zpět** v ovládacích prvcích plátna
 
 Pro zopakování změny vyberte **Znovu**. Nebo stiskněte `Ctrl+Y` nebo `Ctrl+Shift+Z` (Windows a Linux), nebo `Command+Y` nebo `Command+Shift+Z` (macOS).
 
-## Nápověda pro canvas
+## Nápověda pro plátno
 
-Na stolním počítači vyberte **Nápověda pro canvas** ![[lucide-help-circle.svg#icon]] pod ovládacími prvky plátna pro zobrazení seznamu zkratek pro posouvání, přibližování, výběr a přesouvání karet.
+Na stolním počítači vyberte **Nápověda pro plátno** ![[lucide-help-circle.svg#icon]] pod ovládacími prvky plátna pro zobrazení seznamu zkratek pro posouvání, přibližování, výběr a přesouvání karet.
 
 ## Vložení plátna
 
-Plátno můžete vložit do poznámky pomocí standardní syntaxe pro embedování. Více informací najdete v části [[Vkládání souborů#Embed a canvas in a note|Vložení plátna do poznámky]].
+Plátno můžete vložit do poznámky pomocí standardní syntaxe pro vkládání. Více informací najdete v části [[Vkládání souborů#Vložení Plátna do poznámky|Vložení plátna do poznámky]].
 
 ## Použití Canvas na mobilním zařízení
 
@@ -348,20 +344,20 @@ Když otevřete plátno na telefonu nebo tabletu, Obsidian zobrazí tři nápov�
 - **Stažením přiblížíte**
 - **Dotykem a podržením přidáte / přesunete / vyberete**
 
-### Otevření menu plátna
+### Otevření nabídky plátna
 
-Dotkněte se a podržte prázdnou oblast plátna. Menu obsahuje tyto položky.
+Dotkněte se a podržte prázdnou oblast plátna. Nabídka obsahuje tyto položky.
 
 - **Přidat kartu** přidá textovou kartu.
 - **Přidat poznámku z trezoru** přidá poznámku z vašeho trezoru.
 - **Přidat média z trezoru** přidá média z vašeho trezoru.
 - **Přidat webovou stránku** vloží webovou stránku.
 - **Vytvořit skupinu** vytvoří prázdnou skupinu.
-- **Přichytit k mřížce**, **Přichytit k objektům** a **Pouze pro čtení** jsou stejné možnosti jako v **Nastavení canvas**.
+- **Přichytit k mřížce**, **Přichytit k objektům** a **Pouze pro čtení** jsou stejné možnosti jako v **Nastavení plátna**.
 
 ### Přidání karet
 
-Karty můžete přidat z menu plátna. Můžete také vybrat ikonu ve spodní části plátna.
+Karty můžete přidat z nabídky plátna. Můžete také vybrat ikonu ve spodní části plátna.
 
 - Ikona prázdného souboru přidá textovou kartu.
 - Ikona dokumentu přidá poznámku z vašeho trezoru.
@@ -369,12 +365,12 @@ Karty můžete přidat z menu plátna. Můžete také vybrat ikonu ve spodní č
 
 ### Práce s vybranou kartou
 
-Klepněte na kartu pro její výběr. Nad kartou se zobrazí nástrojový panel.
+Klepněte na kartu pro její výběr. Nad kartou se zobrazí panel nástrojů.
 
-- **Odstranit** ![[lucide-trash-2.svg#icon]] smaže kartu.
+- **Smazat** ![[lucide-trash-2.svg#icon]] smaže kartu.
 - **Nastavit barvu** ![[lucide-palette.svg#icon]] změní barvu karty.
-- **Přiblížit na blok** přiblíží plátno na kartu.
-- **Upravit** ![[lucide-square-pen.svg#icon]] upraví kartu.
+- **Přiblížit na výběr** přiblíží plátno na kartu.
+- **Úpravy** ![[lucide-square-pen.svg#icon]] upraví kartu.
 
 ### Přesunutí karty
 
@@ -386,57 +382,57 @@ Klepněte na kartu pro její výběr. Nad kartou se zobrazí nástrojový panel.
 1. Klepněte na kartu pro její výběr.
 2. Přetáhněte strany karty pro zvětšení nebo zmenšení.
 
-### Otevření menu karty
+### Otevření nabídky karty
 
-Dotkněte se a podržte kartu. Menu obsahuje tyto položky.
+Dotkněte se a podržte kartu. Nabídka obsahuje tyto položky.
 
-- **Přiblížit na blok** přiblíží plátno na kartu.
-- **Upravit** upraví kartu.
+- **Přiblížit na výběr** přiblíží plátno na kartu.
+- **Úpravy** upraví kartu.
 - **Převést do souboru...** převede textovou kartu na poznámku.
 - **Duplikovat** vytvoří kopii karty.
-- **Odstranit** smaže kartu.
+- **Smazat** smaže kartu.
 
 ### Úprava karty
 
 Pro úpravu textové karty nebo karty poznámky použijte některý z následujících způsobů.
 
 - Klepněte na kartu pro její výběr a poté na ni dvakrát klepněte. Otevře se klávesnice.
-- Klepněte na kartu pro její výběr a poté vyberte **Upravit** ![[lucide-square-pen.svg#icon]] v nástrojovém panelu nad kartou.
+- Klepněte na kartu pro její výběr a poté vyberte **Úpravy** ![[lucide-square-pen.svg#icon]] v panelu nástrojů nad kartou.
 
 ### Označení spojení
 
 1. Klepněte na čáru pro její výběr.
-2. V nástrojovém panelu vyberte **Upravit štítek** ![[lucide-square-pen.svg#icon]]. Otevře se klávesnice.
+2. V panelu nástrojů vyberte **Upravit popisek** ![[lucide-square-pen.svg#icon]]. Otevře se klávesnice.
 3. Zadejte štítek.
 
-Pro odstranění štítku klepněte na čáru a poté vyberte **Odstranit štítek** v nástrojovém panelu.
+Pro odstranění štítku klepněte na čáru a poté vyberte **Smazat popisek** v panelu nástrojů.
 
 ### Změna směru spojení
 
 1. Klepněte na čáru pro její výběr.
-2. V nástrojovém panelu vyberte **Směr čáry**.
+2. V panelu nástrojů vyberte **Směr čáry**.
 3. Zvolte **Nesměrové**, **Jednosměrné** nebo **Obousměrné**.
 
-### Otevření menu čáry
+### Otevření nabídky čáry
 
-Dotkněte se a podržte čáru, která spojuje dvě karty. Menu obsahuje tyto položky.
+Dotkněte se a podržte čáru, která spojuje dvě karty. Nabídka obsahuje tyto položky.
 
-- **Upravit štítek** přidá nebo změní štítek čáry.
+- **Upravit popisek** přidá nebo změní štítek čáry.
 - **Sledovat spojení** přesune plátno na kartu na opačném konci čáry.
-- **Odstranit** smaže spojení.
+- **Smazat** smaže spojení.
 
 ### Propojení karet
 
 1. Klepněte na kartu pro její výběr.
 2. Přetáhněte jeden z kruhů na jejích hranách k jiné kartě.
 
-Pokud přetáhnete čáru a pustíte ji v prázdné oblasti, otevře se menu s možnostmi **Přidat kartu** a **Přidat poznámku z trezoru**. Vyberte jednu pro přidání karty na konec čáry.
+Pokud přetáhnete čáru a pustíte ji v prázdné oblasti, otevře se nabídka s možnostmi **Přidat kartu** a **Přidat poznámku z trezoru**. Vyberte jednu pro přidání karty na konec čáry.
 
 ### Odpojení karet
 
 Pro odstranění spojení použijte některý z následujících způsobů.
 
-- Klepněte na čáru a poté vyberte **Odstranit** ![[lucide-trash-2.svg#icon]].
+- Klepněte na čáru a poté vyberte **Smazat** ![[lucide-trash-2.svg#icon]].
 - Přetáhněte konec čáry se šipkou zpět ke kartě, ze které vycházel. Čára zmizí.
 
 ### Seskupení karet
@@ -457,9 +453,9 @@ Ovládací prvky na pravé straně plátna mění zobrazení a vaše nastavení.
 
 - **Přiblížit** a **Oddálit** mění úroveň přiblížení.
 - **Obnovit přiblížení** vrátí plátno na výchozí úroveň přiblížení.
-- **Přiblížit, aby sedělo** zobrazí každou kartu na plátně.
-- **Zpět** a **Znovu** vrátí nebo zopakuje vaši poslední změnu.
-- **Nastavení canvas** obsahuje možnosti **Přichytit k mřížce**, **Přichytit k objektům** a **Pouze pro čtení**.
+- **Přizpůsobit přiblížení obsahu** zobrazí každou kartu na plátně.
+- **Zpět** a **Znovu** vrátí nebo zopakují vaši poslední změnu.
+- **Nastavení plátna** obsahuje možnosti **Přichytit k mřížce**, **Přichytit k objektům** a **Pouze pro čtení**.
 
 ## Pokročilé tipy
 

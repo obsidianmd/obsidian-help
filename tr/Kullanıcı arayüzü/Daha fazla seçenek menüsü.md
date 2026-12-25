@@ -27,7 +27,7 @@ Masaüstünde, notun sekmesine sağ tıklayabilirsiniz. Bu menü aynı öğeleri
 - **Yeniden adlandır**, not adını değiştirir. Bkz. [[Notları yönet#Bir notu yeniden adlandırma|Bir notu yeniden adlandırma]].
 - **Dosyayı şuraya taşı...**, notu başka bir klasöre taşır. Bkz. [[Dosya Gezgini]].
 - **Yer işaretleri...**, notu yer imlerinize ekler. Yer İmleri eklentisini gerektirir. Bkz. [[Yer İmleri#Yer imi ekleme|Yer imi ekleme]].
-- **Dosyayı şununla birleştir...**, notu başka bir notla birleştirir. Not Oluşturucu eklentisini gerektirir. Bkz. [[Not Oluşturucu#Notları birleştirme|Notları birleştirme]].
+- **Dosyayı şununla birleştir...**, notu başka bir notla birleştirir. Not Oluşturucu eklentisini gerektirir. Bkz. [[Not Oluşturucu#Notları birleştir|Notları birleştirme]].
 - **Mevcut dosyayı yayımla**, notu sitenizde yayınlar. Obsidian Publish gerektirir.
 - **Publish URL'sini Kopyala**, yayınlanmış notun adresini kopyalar. Obsidian Publish gerektirir.
 - **Dosya özellikleri ekle**, nota bir özellik ekler. Bkz. [[Özellikler]].
@@ -65,7 +65,7 @@ Yukarıdakilerin tümünü ve aşağıdaki ek öğeleri görmek için bir sekmey
 Notun yanındaki boş kenar boşluğuna sağ tıklayarak notun nasıl görüntüleneceğini değiştirebilirsiniz.
 
 - **Okunabilir satır uzunluğu** ve **Satır numaraları**, her not için ayarı değiştirir. **Satır numaraları** yalnızca düzenleme sırasında görünür.
-- **Satır içi başlık**, **Özellikler** ve **Geri bağlantılar**, ayarlarınızı değiştirmeden geçerli sekmede notun o bölümünü gösterir veya gizler. **Özellikler** Kaynak modunda görünmez ve **Geri bağlantılar** Geri Bağlantılar eklentisini gerektirir. Bkz. [[Geri Bağlantılar#Bir notta geri bağlantıları gösterme|Bir notta geri bağlantıları gösterme]].
+- **Satır içi başlık**, **Özellikler** ve **Geri bağlantılar**, ayarlarınızı değiştirmeden geçerli sekmede notun o bölümünü gösterir veya gizler. **Özellikler** Kaynak modunda görünmez ve **Geri bağlantılar** Geri Bağlantılar eklentisini gerektirir. Bkz. [[Geri Bağlantılar#Bir notta geri bağlantıları göster|Bir notta geri bağlantıları gösterme]].
 
 ## Mobil
 

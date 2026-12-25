@@ -15,7 +15,7 @@ Til dette:
 https://publish.obsidian.md/username/about
 ```
 
-For at oprette et permalink til en note skal du tilføje egenskaben `permalink` til dine [[Egenskaber]].
+For at oprette et permalink til en note skal du tilføje egenskaben `permalink` til dine [[Redigering og formatering/Egenskaber|Egenskaber]].
 
 ```yaml
 ---

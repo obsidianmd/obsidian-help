@@ -7,7 +7,7 @@ aliases:
   - plugins/formatkonvertering
   - Plugins/Formatkonvertering
 ---
-Formatkonvertering migrerer [[Egenskaber#Udfasede egenskaber|udfasede egenskabsformater]] til det aktuelle format, som Obsidian bruger.
+Formatkonvertering migrerer [[Redigering og formatering/Egenskaber#Udfasede egenskaber|udfasede egenskabsformater]] til det aktuelle format, som Obsidian bruger.
 
 > [!warning] Sikkerhedskopiér din boks
 > Konverteringen gælder hele din boks. [[Lav backup af dine Obsidian filer]], før du starter.

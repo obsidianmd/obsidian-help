@@ -2,9 +2,9 @@
 permalink: plugins/canvas
 mobile: true
 ---
-Canvas är ett [[Kärntillägg|kärntillägg]] för visuellt antecknande. Det ger dig oändligt utrymme att lägga ut anteckningar och koppla dem till andra anteckningar, bilagor och webbsidor.
+Canvas är ett [[Kärntillägg|grundtillägg]] för visuellt antecknande. Det ger dig oändligt utrymme att lägga ut anteckningar och koppla dem till andra anteckningar, bilagor och webbsidor.
 
-Att ordna dina anteckningar i ett 2D-utrymme hjälper dig att se och förstå sambanden mellan dem. Koppla samman anteckningar med linjer och gruppera relaterade tillsammans.
+Att ordna dina anteckningar i ett 2D-utrymme hjälper dig att se och förstå sambanden mellan dem. Koppla samman anteckningar med linjer och gruppera anteckningar som hör ihop.
 
 Obsidian sparar canvaser som `.canvas`-filer med det öppna [JSON Canvas](https://jsoncanvas.org/)-formatet.
 
@@ -21,10 +21,6 @@ För att börja använda Canvas behöver du först skapa en fil som innehåller 
 
 - I [[Filutforskare|filutforskaren]], högerklicka på mappen där du vill skapa canvasen.
 - Välj **Ny canvas**.
-
-**Ribbon:**
-
-- I den vertikala ribbon-menyn, välj **Skapa ny canvas** ![[lucide-layout-dashboard.svg#icon]] för att skapa en canvas i samma mapp som den aktiva filen.
 
 > [!note] Filändelsen .canvas
 > Obsidian lagrar dina canvas-data som `.canvas`-filer med ett öppet filformat som kallas [JSON Canvas](https://jsoncanvas.org/).
@@ -94,20 +90,20 @@ För att öppna webbsidan i din webbläsare, tryck `Ctrl` (eller `Cmd` på macOS
 
 Högerklicka på ett webbsidekort för fler alternativ.
 
-- **Kopiera url** kopierar webbsidans adress.
+- **Kopiera URL** kopierar webbsidans adress.
 - **Ändra URL...** ändrar adressen som kortet visar.
 - **Ladda om sida** laddar webbsidan igen.
 
-### Lägg till kort från bases
+### Lägg till kort från Bases
 
 För att visa en [[Introduktion till baser|base]] på din canvas, dra base-filen från filutforskaren till canvasen. Kortet visar basen.
 
 Ett base-kort visar standardvyn för basen. För att visa en annan vy:
 
-1. Högerklicka på kortet och välj sedan **fäst vy...**.
+1. Högerklicka på kortet och välj sedan **Fäst vy...**.
 2. Välj den vy du vill använda.
 
-För att gå tillbaka till standardvyn, välj **fäst vy...** igen och välj sedan **Visa standardvy**.
+För att gå tillbaka till standardvyn, välj **Fäst vy...** igen och välj sedan **Visa standardvy**.
 
 ### Lägg till kort från mappar
 
@@ -117,7 +113,7 @@ Dra en mapp från [[Filutforskare|filutforskaren]] för att lägga till alla fil
 
 Dubbelklicka på ett text- eller anteckningskort för att börja redigera det. Välj var som helst utanför kortet för att sluta redigera det. Du kan också trycka på `Escape` för att sluta redigera ett kort.
 
-Du kan också redigera ett kort genom att högerklicka på det och välja **Redigera**. Eller markera kortet och sedan välja **Redigera** ![[lucide-square-pen.svg#icon]] i markeringskontrollerna.
+Du kan också redigera ett kort genom att högerklicka på det och välja **Redigeringsläge**. Eller markera kortet och sedan välja **Redigeringsläge** ![[lucide-square-pen.svg#icon]] i markeringskontrollerna.
 
 ### Radera ett kort
 
@@ -169,11 +165,11 @@ För att behålla proportionerna medan du ändrar storlek, tryck `Shift` medan d
 
 För att rikta upp flera kort, markera två eller fler kort. I markeringskontrollerna, välj **Justera** och välj sedan ett alternativ.
 
-- **Justera vänster**, **Justera mitten** och **Justera höger** riktar upp korten längs en vertikal linje.
-- **Justera topp**, **Justera mitten** och **Justera botten** riktar upp korten längs en horisontell linje.
+- **Vänsterjustera**, **Centrera** och **Högerjustera** riktar upp korten längs en vertikal linje.
+- **Justera överst**, **Centrera vertikalt** och **Justera nederst** riktar upp korten längs en horisontell linje.
 - **Ordna i en rad**, **Ordna i en kolumn** och **Ordna i ett rutnät** flyttar korten till den layouten.
 - **Fördela horisontellt avstånd** och **Fördela vertikalt avstånd** fördelar korten jämnt.
-- **Justera horisontellt** och **Justera vertikalt** ändrar storlek på varje kort så att det matchar den fulla bredden eller höjden av markeringen.
+- **Sträck ut horisontellt** och **Sträck ut vertikalt** ändrar storlek på varje kort så att det matchar den fulla bredden eller höjden av markeringen.
 
 ## Koppla samman kort
 
@@ -193,16 +189,16 @@ För att koppla samman två kort med en riktad linje:
 
 För att ta bort kopplingen mellan två kort:
 
-1. Hovra markören över en kopplingsline tills två små cirklar visas på linjen.
+1. Hovra markören över en kopplingslinje tills två små cirklar visas på linjen.
 2. Dra en av cirklarna bort från kortet utan att koppla den till ett annat.
 
 Du kan också koppla ifrån två kort genom att högerklicka på linjen mellan dem och sedan välja **Ta bort**. Eller markera linjen och sedan trycka `Backspace` (eller `Delete` på macOS).
 
 ### Koppla ett kort till ett annat kort
 
-För att flytta en av ändarna på en kopplingsline:
+För att flytta en av ändarna på en kopplingslinje:
 
-1. Hovra markören över en kopplingsline tills två små cirklar visas på linjen.
+1. Hovra markören över en kopplingslinje tills två små cirklar visas på linjen.
 2. Dra cirkeln till ett annat kort för att koppla om den.
 
 ### Navigera en koppling
@@ -265,9 +261,9 @@ För att ändra bakgrunden, markera gruppen och välj sedan **Redigera bakgrund*
 
 - **Ersätt bakgrund** väljer en annan bild.
 - **Ta bort bakgrund** tar bort bilden.
-- **Täck** gör att bilden fyller gruppen.
+- **Fyll** gör att bilden fyller gruppen.
 - **Behåll bildförhållande** behåller bildens proportioner.
-- **Upprepa** kakelplacerar bilden över gruppen.
+- **Upprepa** lägger bilden sida vid sida över hela gruppen.
 
 ## Navigera på canvasen
 
@@ -338,7 +334,7 @@ På dator, välj **Canvas-hjälp** ![[lucide-help-circle.svg#icon]] under canvas
 
 ## Bädda in en canvas
 
-Du kan bädda in en canvas i en anteckning med den vanliga inbäddningssyntaxen. För mer information, se [[Bädda in filer#Embed a canvas in a note|Bädda in en canvas i en anteckning]].
+Du kan bädda in en canvas i en anteckning med den vanliga inbäddningssyntaxen. För mer information, se [[Bädda in filer#Bädda in en canvas i en anteckning|Bädda in en canvas i en anteckning]].
 
 ## Använda Canvas på mobil
 
@@ -374,7 +370,7 @@ Tryck på ett kort för att markera det. Ett verktygsfält visas ovanför kortet
 - **Ta bort** ![[lucide-trash-2.svg#icon]] raderar kortet.
 - **Ställ in färg** ![[lucide-palette.svg#icon]] ändrar färgen på kortet.
 - **Zooma till markering** zoomar canvasen till kortet.
-- **Redigera** ![[lucide-square-pen.svg#icon]] redigerar kortet.
+- **Redigeringsläge** ![[lucide-square-pen.svg#icon]] redigerar kortet.
 
 ### Flytta ett kort
 
@@ -391,7 +387,7 @@ Tryck på ett kort för att markera det. Ett verktygsfält visas ovanför kortet
 Tryck och håll på ett kort. Menyn har dessa alternativ.
 
 - **Zooma till markering** zoomar canvasen till kortet.
-- **Redigera** redigerar kortet.
+- **Redigeringsläge** redigerar kortet.
 - **Konvertera till fil...** konverterar ett textkort till en anteckning.
 - **Duplicera** gör en kopia av kortet.
 - **Ta bort** raderar kortet.
@@ -400,8 +396,8 @@ Tryck och håll på ett kort. Menyn har dessa alternativ.
 
 För att redigera ett textkort eller ett anteckningskort, använd någon av metoderna.
 
-- Tryck på kortet för att markera det, och dubbelklicka sedan på det. Tangentbordet öppnas.
-- Tryck på kortet för att markera det, och välj sedan **Redigera** ![[lucide-square-pen.svg#icon]] i verktygsfältet ovanför kortet.
+- Tryck på kortet för att markera det och tryck sedan två gånger på det. Tangentbordet öppnas.
+- Tryck på kortet för att markera det, och välj sedan **Redigeringsläge** ![[lucide-square-pen.svg#icon]] i verktygsfältet ovanför kortet.
 
 ### Etikettera en koppling
 
@@ -449,14 +445,14 @@ För att skapa en grupp:
 
 För att lägga till kort i en grupp, dra dem in i gruppens område. När du flyttar gruppen flyttas korten inuti den också.
 
-För att byta namn på en grupp, dubbelklicka på dess namn. Tangentbordet öppnas. Ange det nya namnet.
+För att byta namn på en grupp, tryck två gånger på dess namn. Tangentbordet öppnas. Ange det nya namnet.
 
 ### Canvas-kontroller
 
 Kontroller på höger sida av canvasen ändrar vyn och dina inställningar.
 
 - **Zooma in** och **Zooma ut** ändrar inzoomningsnivån.
-- **Återställ zoom** återställer canvasen till standard inzoomningsnivå.
+- **Återställ zoom** återställer canvasen till den förvalda inzoomningsnivån.
 - **Zooma för att passa** visar alla kort på canvasen.
 - **Ångra** och **Gör om** ångrar eller upprepar din senaste ändring.
 - **Canvas-inställningar** har alternativen **Snäpp till rutnät**, **Snäpp till objekt** och **Skrivskyddad**.
@@ -465,4 +461,4 @@ Kontroller på höger sida av canvasen ändrar vyn och dina inställningar.
 
 Vi har gjort några korta videor för att demonstrera några avancerade användningsområden för Canvas.
 
-Du kan [se alla 72 tips här](https://obsidian.md/canvas#protips). Tippvideorna är bara synliga på dator.
+Du kan [se alla 72 tips här](https://obsidian.md/canvas#protips). Tipsvideorna är bara synliga på dator.

@@ -10,7 +10,7 @@ A munkaterület a fő tároló az Obsidian felületet alkotó összes komponens 
 
 Az Obsidian asztali alkalmazásban a munkaterület a következőket tartalmazza:
 
-- [[Szalag]], amely függőlegesen fut az alkalmazás bal oldalán
+- [[Szalag]], amely bekapcsolt állapotban függőlegesen fut az alkalmazás bal oldalán
 - [[Oldalsáv|Oldalsávok]] a bal és jobb oldalon (összecsukhatók)
     - [[Oldalsáv#Lapcsoportok|Oldalsáv lapcsoportok]] (függőlegesen feloszthatók)
     - [[Oldalsáv#Lapok|Oldalsáv lapok]]

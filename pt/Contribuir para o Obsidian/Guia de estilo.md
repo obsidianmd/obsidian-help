@@ -4,12 +4,12 @@ publish: true
 mobile: true
 description: Esta página explica o guia de estilo para a escrita da nossa documentação de suporte.
 ---
-A documentação do Obsidian segue as diretrizes de estilo listadas nesta página. Estas diretrizes baseiam-se nas melhores práticas da indústria, particularmente o [Google developer documentation style guide](<https://developers.google.com/style>) e o [Microsoft Style Guide](https://learn.microsoft.com/en-us/style-guide/). Para casos específicos não cobertos abaixo, consulte esses guias externos como referências secundárias.
+A documentação do Obsidian segue as diretrizes de estilo listadas nesta página. Estas diretrizes baseiam-se nas melhores práticas da indústria, particularmente no [guia de estilo da Google para documentação de programadores](<https://developers.google.com/style>) e no [guia de estilo da Microsoft](https://learn.microsoft.com/en-us/style-guide/). Para casos específicos não cobertos abaixo, consulte esses guias externos como referências secundárias.
 
 > [!tip]- Contribuir
 > A maior parte da documentação já existia antes deste guia de estilo.
 > 
-> Se encontrar alguma violação deste guia de estilo, por favor [crie uma issue](https://github.com/obsidianmd/obsidian-docs/issues/new) e submeta um pull request para [obsidianmd/obsidian-docs](https://github.com/obsidianmd/obsidian-docs).
+> Se encontrar alguma violação deste guia de estilo, por favor [registe um problema](https://github.com/obsidianmd/obsidian-docs/issues/new) e submeta um pull request para [obsidianmd/obsidian-docs](https://github.com/obsidianmd/obsidian-docs).
 
 ## Terminologia e gramática
 
@@ -26,7 +26,7 @@ Para a nossa documentação em inglês, é recomendado usar [Global English](htt
 ### Termos
 
 - Preferir "keyboard shortcut" em vez de "hotkey". Usar Hotkey quando se referir à funcionalidade específica.
-- Preferir "a aplicação Obsidian" no móvel, e "a aplicação Obsidian" no desktop.
+- Preferir "the Obsidian app" em dispositivos móveis e "the Obsidian application" em computadores.
 - Preferir "sync" ou "syncing" em vez de "synchronise" ou "synchronising".
 - Preferir "termo de pesquisa" em vez de "consulta de pesquisa".
 - Preferir "cabeçalho" em vez de "header" quando se referir a um texto que introduz uma secção.
@@ -47,8 +47,8 @@ _Para permitir configuração específica por dispositivo, o Obsidian Sync não 
 - Use **negrito** para indicar texto de botões
 - Preferir "selecionar" em vez de "tocar" ou "clicar".
 	- Para instruções específicas de dispositivos móveis, "tocar" é aceitável ao descrever interações por toque, uma vez que "clicar" não está disponível.
-- Preferir "barra lateral" em vez de "barra lateral" (forma separada).
-- Preferir "executar" em vez de "invocar" quando se referir a comandos ou ações.
+- Preferir "sidebar" em vez de "side bar".
+- Preferir "perform" em vez de "invoke" e "execute" quando se referir a comandos ou ações.
 
 Quando se referir a múltiplas interações de interface numa sequência, use o símbolo → (U+2192). Por exemplo, "**[[Definições]] → Plugins da comunidade**".
 
@@ -75,18 +75,19 @@ Considere usar um bloco de destaque de dica se quiser chamar a atenção para um
 
 ### Termos direcionais
 
-Use hífen em termos direcionais quando os usar como adjetivos. Evite hifenização quando a direção é usada como substantivo.
+Em inglês, use hífen em termos direcionais quando os usar como adjetivos. Evite hifenização quando a direção é usada como substantivo.
 
 **Recomendado:**
 
-- Selecione **[[Definições]]** no canto inferior esquerdo.
-- Selecione **[[Definições]]** no canto inferior esquerdo.
+- Select **[[Definições|Settings]]** in the bottom-left corner.
+- Select **[[Definições|Settings]]** in the bottom left.
 
 **Não recomendado:**
 
-- Selecione **[[Definições]]** no canto inferior-esquerdo.
+- Select **[[Definições|Settings]]** in the bottom left corner.
+- Select **[[Definições|Settings]]** in the bottom-left.
 
-Preferir "superior esquerdo" e "superior direito" em vez de "topo esquerdo" e "topo direito".
+Preferir "upper-left" e "upper-right" em vez de "top-left" e "top-right".
 
 Não indique uma direção quando se referir a definições. A localização do controlo de definições depende do dispositivo.
 
@@ -304,26 +305,26 @@ Use `Desktop` e `Móvel` como títulos de subsecção para separar instruções 
 
 **Recomendado:**
 ```md
-## Personalizar a barra de ferramentas
+## Personalizar o friso
 
 ### Desktop
 
-Na versão desktop, pode personalizar a barra de ferramentas da seguinte forma:
+Na versão desktop, pode personalizar o friso da seguinte forma:
 
-- Reorganize a ordem das ações da barra de ferramentas arrastando e largando os ícones.
+- Reorganize a ordem das ações do friso arrastando e largando os ícones.
 - Para ocultar ações específicas, clique com o botão direito num espaço vazio e desmarque as ações que deseja ocultar.
 
 ### Móvel
 
-Na versão móvel, pode personalizar a barra de ferramentas através das definições:
+Na versão móvel, pode personalizar o friso através das definições:
 
 1. Abra as **[[Definições]]**.
 2. Navegue até **Interface**.
-3. Clique em **Ribbon menu**.
+3. Clique em **Configuração do menu do friso**.
 ```
 
 > [!info]+ Quando criar secções?
-> Crie secções separadas apenas se o conteúdo diferir significativamente. Se as instruções forem praticamente iguais com variações menores, use notas inline em vez disso.
+> Crie secções separadas apenas se o conteúdo diferir significativamente. Se as instruções forem praticamente iguais com variações menores, use notas no próprio texto.
 
 ## Ícones e imagens
 
@@ -372,8 +373,8 @@ Inclua ícones e imagens quando facilitarem a explicação de coisas difíceis d
 
 As etiquetas de âncora de imagem estão disponíveis para adicionar alterações decorativas às imagens incorporadas.
 
-> [!warning] Aviso sobre pré-visualização em direto
-> As etiquetas de âncora de ícone não serão apresentadas corretamente na **pré-visualização em direto.** Use a **vista de leitura** para confirmar que a etiqueta de âncora foi aplicada.
+> [!warning] Aviso sobre pré-visualização em tempo real
+> As etiquetas de âncora de ícone não serão apresentadas corretamente na **pré-visualização em tempo real.** Use a **vista de leitura** para confirmar que a etiqueta de âncora foi aplicada.
 
 **Ícone**
 
@@ -421,7 +422,7 @@ Tanto as imagens como os ícones devem ser otimizados.
 > 
 > Recomendamos uma taxa de otimização de 65-75%.
 
-## Disposição
+## Esquema
 
 ### Ligações quebradas
 
@@ -450,6 +451,6 @@ Traduza a totalidade do conteúdo ao completar uma tradução. Isto inclui e nã
 
 - Nomes de notas
 - Nomes de pastas
-- Alcunhas
+- Nomes alternativos
 - Nomes de anexos
 - Texto alternativo de ligações

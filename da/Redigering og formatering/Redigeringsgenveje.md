@@ -5,33 +5,35 @@ aliases:
   - Tastaturgenveje
   - Redigering og formatering/Tastaturgenveje
 ---
-Her er en oversigt over tastaturgenveje, som du kan anvende til at navigere med og redigere tekst i dine noter. Du kan også oprette [[Genvejstaster|brugerdefinerede genvejstaster]].
+Her er en oversigt over standardtastaturgenveje til at navigere i og redigere tekst i Obsidian. Genvejene kommer fra dit operativsystem eller den platform, Obsidian er bygget på, og kan ikke tilpasses i Obsidian.
+
+Se [[Genvejstaster]] for tastaturgenveje til Obsidian-kommandoer, som du kan tilpasse.
 
 ## Windows og Linux tastaturgenveje
 
-### Almindelige kommandoer
+### Almindelige handlinger
 
 | Funktion | Genvej |
 |-|-|
 | Kopiér | `Ctrl+C` |
 | Klip | `Ctrl+X` |
 | Indsæt | `Ctrl+V` |
-| Indsæt uden formattering | `Ctrl+Skift+V` |
+| Indsæt uden formatering | `Ctrl+Skift+V` |
 | Fortryd | `Ctrl+Z` |
-| Gendan | `Ctrl+Skift+Z` or `Ctrl+Y` |
-| Kopiér afsnit | `Ctrl+C` (uden noget markere tekst) |
-| Klip afsnit | `Ctrl+X` (uden noget markere tekst) |
+| Annuller fortryd | `Ctrl+Skift+Z` eller `Ctrl+Y` |
+| Kopiér afsnit | `Ctrl+C` (uden markeret tekst) |
+| Klip afsnit | `Ctrl+X` (uden markeret tekst) |
 
-### Teksredigering
+### Tekstredigering
 
 | Funktion | Genvej |
 |-|-|
-| Iddsæt ny linje| `Retur` |
-| Slet forrige tegn | `Tilbage` |
+| Indsæt ny linje| `Retur` |
+| Slet forrige tegn | `Tilbagetast` |
 | Slet næste tegn | `Slet` |
-| Slet forrige ord | `Ctrl+Tilbage` |
+| Slet forrige ord | `Ctrl+Tilbagetast` |
 | Slet næste ord | `Ctrl+Slet` |
-| Slet nuværende linje | `Ctrl+Shift+K` (uden noget markere tekst) |
+| Slet nuværende linje | `Ctrl+Skift+K` (uden markeret tekst) |
 
 ### Tekstnavigation
 
@@ -53,34 +55,34 @@ Her er en oversigt over tastaturgenveje, som du kan anvende til at navigere med 
 
 | Funktion | Genvej |
 |-|-|
-| Ophæv markering | `Escape` |
-| Vælg alt | `Ctrl+A` |
-| Udvid markering med et tegn | `Shift+Venstre/højre pil` |
-| Udvid markering til begyndelsen af forrige ord | `Ctrl+kift+Venstre pil` |
+| Forenkl markeringen | `Escape` |
+| Vælg alle | `Ctrl+A` |
+| Udvid markering med et tegn | `Skift+Venstre/højre pil` |
+| Udvid markering til begyndelsen af forrige ord | `Ctrl+Skift+Venstre pil` |
 | Udvid markering til slutningen af næste ord | `Ctrl+Skift+Højre pil` |
 | Udvid markering til begyndelsen af nuværende linje | `Skift+Hjem` |
 | Udvid markering til slutningen af nuværende linje | `Skift+Slut` |
 | Udvid markering til begyndelsen af noten | `Ctrl+Skift+Hjem` |
-| Udvid markering til slutningen af noten | `Ctrl+Skift+Hjem` |
+| Udvid markering til slutningen af noten | `Ctrl+Skift+Slut` |
 | Udvid markering en side op | `Skift+Side op` |
 | Udvid markering en side ned | `Skift+Side ned` |
 
 ## macOS tastaturgenveje
 
-### Almindelige kommandoer
+### Almindelige handlinger
 
 | Funktion | Genvej |
 |-|-|
-| Kopier | `Cmd+C` |
+| Kopiér | `Cmd+C` |
 | Klip | `Cmd+X` |
 | Indsæt | `Cmd+V` |
-| Indsæt uden formaterinbg | `Cmd+Skift+V` |
+| Indsæt uden formatering | `Cmd+Skift+V` |
 | Fortryd | `Cmd+Z` |
-| Gendan | `Cmd+Skift+Z` |
-| Kopier afsnit | `Cmd+C` (uden noget markere tekst) |
-| Klip afsnit | `Cmd+X` (uden noget markere tekst) |
+| Annuller fortryd | `Cmd+Skift+Z` |
+| Kopiér afsnit | `Cmd+C` (uden markeret tekst) |
+| Klip afsnit | `Cmd+X` (uden markeret tekst) |
 
-### Tekstformattering
+### Tekstformatering
 
 | Funktion | Genvej |
 | ---- | ---- |
@@ -92,13 +94,13 @@ Her er en oversigt over tastaturgenveje, som du kan anvende til at navigere med 
 | Funktion | Genvej |
 |-|-|
 | Indsæt ny linje| `Retur` |
-| Slet forrige tegn | `Tilbage` |
+| Slet forrige tegn | `Tilbagetast` |
 | Slet næste tegn | `Slet` |
-| Slet forrige ord | `Option+Tilbage` |
+| Slet forrige ord | `Option+Tilbagetast` |
 | Slet næste ord | `Option+Slet` |
-| Slet til begyndelsen af nuværende linje | `Cmd+Tilbage` |
+| Slet til begyndelsen af nuværende linje | `Cmd+Tilbagetast` |
 | Slet til slutningen af nuværende linje | `Cmd+Slet` |
-| Slet nuværende linje | `Cmd+Skift+K` (uden noget markere tekst) |
+| Slet nuværende linje | `Cmd+Skift+K` (uden markeret tekst) |
 
 ### Tekstnavigation
 
@@ -120,9 +122,9 @@ Her er en oversigt over tastaturgenveje, som du kan anvende til at navigere med 
 
 | Funktion | Genvej |
 |-|-|
-| Ophæv markering | `Escape` |
-| Vælg alt | `Cmd+A` |
-| Udvid markering en karakter | `Skift+Venstre/højre pil` |
+| Forenkl markeringen | `Escape` |
+| Vælg alle | `Cmd+A` |
+| Udvid markering med et tegn | `Skift+Venstre/højre pil` |
 | Udvid markering til begyndelsen af forrige ord | `Option+Skift+Venstre pil` |
 | Udvid markering til slutningen af næste ord | `Option+Skift+Højre pil` |
 | Udvid markering til begyndelsen af nuværende linje | `Cmd+Skift+Venstre pil` |

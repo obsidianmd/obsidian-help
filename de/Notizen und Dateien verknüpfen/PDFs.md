@@ -90,7 +90,7 @@ Auf Mobilgeräten zeigt das Markieren von Text in einer PDF das Standard-Textmen
 
 ## Eine PDF einbetten
 
-Um eine PDF innerhalb einer Notiz anzuzeigen, siehe wie du [[Dateien einbetten#Eine PDF in eine Notiz einbetten|eine PDF in eine Notiz einbettest]]. Eine eingebettete PDF hat dieselbe Symbolleiste wie der Viewer. Wähle **Diesen Block bearbeiten**, um den Einbettungslink zu ändern.
+Um eine PDF innerhalb einer Notiz anzuzeigen, siehe wie du [[Dateien einbetten#Ein PDF in eine Notiz einbetten|eine PDF in eine Notiz einbettest]]. Eine eingebettete PDF hat dieselbe Symbolleiste wie der Viewer. Wähle **Diesen Block bearbeiten**, um den Einbettungslink zu ändern.
 
 ## Eine Notiz als PDF exportieren
 

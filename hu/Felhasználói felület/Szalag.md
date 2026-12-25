@@ -14,7 +14,7 @@ Táblagépeken a bal oldalon található, akárcsak az asztalon, ha a **Szalag m
 
 Minden művelet egy ikonnal van ábrázolva a szalagon. Az ikonokra rámutatva megjelenik egy elemleírás, kiválasztásuk pedig aktiválja a hozzájuk tartozó műveletet. Mobilon koppintással aktiválhatod őket.
 
-Ha a szalag rejtve van, a legtöbb műveletét a [[Parancspaletta|parancspalettából]] futtathatod. A széfváltó, a súgó és a [[Beállítások]] a [[Széfek kezelése|Széfprofil]] alatt találhatók a bal oldali oldalsáv alján.
+Ha a szalag rejtve van, a legtöbb műveletét a [[Parancspaletta|parancspalettából]] futtathatod. A széfváltó, a súgó és a [[Beállítások]] a bal oldali oldalsáv alján lévő [[Széfek kezelése|Széfprofilban]] találhatók.
 
 ## A szalag testreszabása
 
@@ -24,7 +24,7 @@ A testreszabott szalagelrendezés megőrződik a munkamenetek között. Szinkron
 
 Az asztali verzióban a szalagot a következőképpen szabhatod testre:
 
-- A szalagműveletek sorrendjét az ikonok fogd és vidd módszerrel átrendezhetők.
+- A szalagműveletek sorrendjét az ikonok áthúzásával módosíthatod.
 - Egyes műveletek elrejtéséhez kattints jobb gombbal a szalag egy üres területére, és töröld a jelölést az elrejteni kívánt műveleteknél.
 
 #### A szalag elrejtése
@@ -32,14 +32,14 @@ Az asztali verzióban a szalagot a következőképpen szabhatod testre:
 A szalagot az alábbi módokon rejtheted el:
 
 - Kattints jobb gombbal a szalagra, és válaszd a **Szalag elrejtése** lehetőséget.
-- Az alkalmazás menüjében válaszd a **Megtekintés** → **Szalag** lehetőséget.
+- Az alkalmazás menüjében válaszd a **Nézet** → **Szalag** lehetőséget.
 - Nyisd meg a **[[Beállítások]]** → **Felület** menüt, és kapcsold ki a **Szalag megjelenítése** opciót.
 
 #### A szalag megjelenítése
 
 A szalag megjelenítéséhez az ablak bal oldalán használd az alábbi módok egyikét:
 
-- Az alkalmazás menüjében válaszd a **Megtekintés** → **Szalag** lehetőséget.
+- Az alkalmazás menüjében válaszd a **Nézet** → **Szalag** lehetőséget.
 - Kattints jobb gombbal a bal oldali oldalsáv váltógombjára ![[obsidian-icon-side-bar-left.svg#icon]], és válaszd a **Szalag** lehetőséget.
 - Nyisd meg a **[[Beállítások]]** → **Felület** menüt, és kapcsold be a **Szalag megjelenítése** opciót.
 
@@ -59,7 +59,7 @@ Az Obsidian mobil verziójában gyors hozzáférésű műveleteket végezhetsz, 
 
 #### Gyors hozzáférés
 
-Alapértelmezés szerint a gyors hozzáférés opció *rövid nyomásra* a „Szalagmenü megnyitása" műveletre van beállítva. Ha másik opciót választasz gyors hozzáférésként:
+Alapértelmezés szerint a gyors hozzáférés opció *rövid nyomásra* a „Szalagmenü megnyitása” műveletre van beállítva. Ha másik opciót választasz gyors hozzáférésként:
 
 - A kiválasztott opció *rövid nyomásra* aktiválódik.
 - A szalagmenü hozzáférése *hosszú nyomásra* változik.
@@ -68,7 +68,7 @@ Alapértelmezés szerint a gyors hozzáférés opció *rövid nyomásra* a „Sz
 
 #### Átrendezés és láthatóság
 
-A szalagmenü elemeinek sorrendjének módosításához nyomd meg és tartsd lenyomva a **fogd és vidd** ![[lucide-menu.svg#icon]] gombot, majd mozgasd a kijelölt elemet felfelé vagy lefelé.
+A szalagmenü elemei sorrendjének módosításához nyomd meg és tartsd lenyomva a **fogd és vidd** ![[lucide-menu.svg#icon]] gombot, majd mozgasd a kijelölt elemet felfelé vagy lefelé.
 
 A szalagmenü elemeit a piros **eltávolítás** ![[lucide-minus-circle.svg#icon]] vagy zöld **hozzáadás** ![[lucide-plus-circle.svg#icon]] gombokkal jelenítheted meg vagy rejtheted el.
 

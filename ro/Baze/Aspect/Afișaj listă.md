@@ -5,11 +5,11 @@ aliases:
 ---
 List este un tip de [[Afișaje|vizualizare]] pe care îl poți folosi în [[Introducere în Baze|Baze]].
 
-Selectează ![[lucide-list.svg#icon]]  **Listă** din meniul de vizualizare pentru a afișa fișierele ca o [[Sintaxă de bază pentru formatare#Lists|listă]] cu marcaje sub formă de puncte sau numere.
+Selectează ![[lucide-list.svg#icon]]  **Listă** din meniul de vizualizare pentru a afișa fișierele ca o [[Sintaxă de bază pentru formatare#Liste|listă]] cu marcaje sub formă de puncte sau numere.
 
 ## Setări
 
-Setările vizualizării de tip listă pot fi configurate în [[Afișaje#View settings|Setările vizualizării]].
+Setările vizualizării de tip listă pot fi configurate în [[Afișaje#Setările vizualizării|Setările vizualizării]].
 
 - Marcaje: puncte, numere sau niciunul
 - Indentarea proprietăților

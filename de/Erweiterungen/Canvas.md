@@ -2,7 +2,7 @@
 permalink: plugins/canvas
 mobile: true
 ---
-Canvas ist eine [[Obsidian-Erweiterungen|Obsidian-Erweiterung]] für visuelles Notieren. Es bietet dir unendlich viel Platz, um Notizen anzuordnen und sie mit anderen Notizen, Anhängen und Webseiten zu verbinden.
+Canvas ist eine [[Obsidian-Erweiterungen|integrierte Erweiterung]] für visuelles Notieren. Es bietet dir unendlich viel Platz, um Notizen anzuordnen und sie mit anderen Notizen, Anhängen und Webseiten zu verbinden.
 
 Die Anordnung deiner Notizen in einem 2D-Raum hilft dir, die Verbindungen zwischen ihnen zu sehen und zu verstehen. Verbinde Notizen mit Linien und gruppiere verwandte Notizen.
 
@@ -21,10 +21,6 @@ Um Canvas zu verwenden, musst du zunächst eine Datei für deinen Canvas erstell
 
 - Klicke im [[Dateiexplorer]] mit der rechten Maustaste auf den Ordner, in dem du den Canvas erstellen möchtest.
 - Wähle **Neuer Canvas**.
-
-**Werkzeugleiste:**
-
-- Wähle in der vertikalen Werkzeugleiste **Neuen Canvas erstellen** ![[lucide-layout-dashboard.svg#icon]], um einen Canvas im selben Ordner wie die aktive Datei zu erstellen.
 
 > [!note] Die Dateiendung .canvas
 > Obsidian speichert deine Canvas-Daten als `.canvas`-Dateien in einem offenen Dateiformat namens [JSON Canvas](https://jsoncanvas.org/).
@@ -98,16 +94,16 @@ Klicke mit der rechten Maustaste auf eine Webseiten-Karte für weitere Optionen.
 - **URL anpassen...** ändert die Adresse, die die Karte anzeigt.
 - **Seite neu laden** lädt die Webseite erneut.
 
-### Karten aus Basen hinzufügen
+### Karten aus Bases hinzufügen
 
-Um eine [[Einführung in Bases|Basis]] in deinem Canvas anzuzeigen, ziehe die Basis-Datei aus dem Dateiexplorer in den Canvas. Die Karte zeigt die Basis an.
+Um eine [[Einführung in Bases|Base]] in deinem Canvas anzuzeigen, ziehe die Base-Datei aus dem Dateiexplorer in den Canvas. Die Karte zeigt die Base an.
 
-Eine Basis-Karte zeigt die Standardansicht der Basis. Um eine andere Ansicht anzuzeigen:
+Eine Base-Karte zeigt die Standardansicht der Base. Um eine andere Ansicht anzuzeigen:
 
 1. Klicke mit der rechten Maustaste auf die Karte und wähle dann **Ansicht anheften...**.
 2. Wähle die gewünschte Ansicht aus.
 
-Um zur Standardansicht zurückzukehren, wähle erneut **Ansicht anheften...** und dann **Standard-Ansicht anzeigen**.
+Um zur Standardansicht zurückzukehren, wähle erneut **Ansicht anheften...** und dann **Standardansicht anzeigen**.
 
 ### Karten aus Ordnern hinzufügen
 
@@ -133,7 +129,7 @@ Um eine Notizkarte auszutauschen:
 
 1. Klicke mit der rechten Maustaste auf die Karte, die du ersetzen möchtest.
 2. Wähle **Datei tauschen**.
-3. Wähle die Notiz aus, durch die du ersetzen möchtest.
+3. Wähle die Notiz aus, durch die du die bisherige Notiz ersetzen möchtest.
 
 ## Karten auswählen
 
@@ -169,11 +165,11 @@ Um das Seitenverhältnis beim Ändern der Größe beizubehalten, halte `Shift` g
 
 Um mehrere Karten auszurichten, wähle zwei oder mehr Karten aus. Wähle in den Auswahlsteuerelementen **Ausrichten** und dann eine Option.
 
-- **Links ausrichten**, **Mitte horizontal ausrichten** und **Rechts ausrichten** richten die Karten auf einer vertikalen Linie aus.
+- **Links ausrichten**, **Mittig ausrichten** und **Rechts ausrichten** richten die Karten auf einer vertikalen Linie aus.
 - **Oben ausrichten**, **Mitte vertikal ausrichten** und **Unten ausrichten** richten die Karten auf einer horizontalen Linie aus.
 - **In einer Zeile anordnen**, **In einer Spalte anordnen** und **Gitterförmig anordnen** verschieben die Karten in dieses Layout.
-- **Horizontale Abstände aufteilen** und **Vertikale Abstände aufteilen** verteilen die Karten gleichmäßig.
-- **Horizontal ausrichten** und **Vertikal ausrichten** ändern die Größe jeder Karte, damit sie die gesamte Breite oder Höhe der Auswahl ausfüllt.
+- **Horizontale Abstände gleichmäßig verteilen** und **Vertikale Abstände gleichmäßig verteilen** verteilen die Karten gleichmäßig.
+- **Horizontal bündig ausrichten** und **Vertikal bündig ausrichten** ändern die Größe jeder Karte, damit sie die gesamte Breite oder Höhe der Auswahl ausfüllt.
 
 ## Karten verbinden
 
@@ -207,7 +203,7 @@ Um eines der Enden einer Verbindungslinie zu verschieben:
 
 ### Einer Verbindung folgen
 
-Wenn zwei verbundene Karten weit voneinander entfernt sind, kannst du zur Karte am anderen Ende der Verbindung springen. Klicke mit der rechten Maustaste auf die Linie nahe einem Ende und wähle dann **Verbindung verfolgen**. Der Canvas bewegt sich zur Karte am gegenüberliegenden Ende.
+Wenn zwei verbundene Karten weit voneinander entfernt sind, kannst du zur Karte am anderen Ende der Verbindung springen. Klicke mit der rechten Maustaste auf die Linie nahe einem Ende und wähle dann **Verbindung folgen**. Der Canvas bewegt sich zur Karte am gegenüberliegenden Ende.
 
 ### Einer Verbindung eine Beschriftung hinzufügen
 
@@ -265,7 +261,7 @@ Um den Hintergrund zu ändern, wähle die Gruppe aus und dann **Hintergrund bear
 
 - **Hintergrund ersetzen** wählt ein anderes Bild.
 - **Hintergrund entfernen** entfernt das Bild.
-- **Abdecken** lässt das Bild die Gruppe ausfüllen.
+- **Ausfüllen** lässt das Bild die Gruppe ausfüllen.
 - **Seitenverhältnis beibehalten** behält die Proportionen des Bildes bei.
 - **Wiederholen** kachelt das Bild über die Gruppe.
 
@@ -287,7 +283,7 @@ Um den Canvas zu vergrößern, drücke `Leertaste` oder `Strg` (oder `Cmd` unter
 
 #### Vergrößerung anpassen
 
-Um den Canvas so zu zoomen, dass jedes Element sichtbar ist, wähle **Vergrößerung anpassen** ![[lucide-maximize.svg#icon]]. Oder verwende das Tastenkürzel `Shift+1`.
+Um den Canvas so zu zoomen, dass jedes Element sichtbar ist, wähle **Vergrößerung an Inhalt anpassen** ![[lucide-maximize.svg#icon]]. Oder verwende das Tastenkürzel `Shift+1`.
 
 #### Auf Auswahl zoomen
 
@@ -304,11 +300,11 @@ Um in einem großen Canvas direkt zu einer Gruppe zu navigieren, öffne die Befe
 
 ## Canvas-Einstellungen
 
-Wähle **Canvas Einstellungen** ![[lucide-settings.svg#icon]] über den Canvas-Steuerelementen, um das Verhalten deines Canvas zu ändern.
+Wähle **Canvas-Einstellungen** ![[lucide-settings.svg#icon]] über den Canvas-Steuerelementen, um das Verhalten deines Canvas zu ändern.
 
 - **Am Raster ausrichten** rastet Karten am Hintergrundraster ein, wenn du sie verschiebst und ihre Größe änderst.
 - **An Objekten ausrichten** rastet Karten an nahegelegenen Karten ein, wenn du sie verschiebst und ihre Größe änderst.
-- **Nur Leseansicht** verhindert Änderungen am Canvas.
+- **Schreibgeschützt** verhindert Änderungen am Canvas.
 
 ## Einen Canvas als Bild exportieren
 
@@ -334,11 +330,11 @@ Um eine Änderung zu wiederholen, wähle **Wiederholen**. Oder drücke `Strg+Y` 
 
 ## Canvas-Hilfe
 
-Auf dem Desktop wähle **Canvas Hilfe** ![[lucide-help-circle.svg#icon]] unter den Canvas-Steuerelementen, um eine Liste der Tastenkürzel für Verschieben, Vergrößern, Auswählen und Bewegen von Karten anzuzeigen.
+Auf dem Desktop wähle **Canvas-Hilfe** ![[lucide-help-circle.svg#icon]] unter den Canvas-Steuerelementen, um eine Liste der Tastenkürzel für Verschieben, Vergrößern, Auswählen und Bewegen von Karten anzuzeigen.
 
-## Einen Canvas in eine Notiz einbetten
+## Einen Canvas einbetten
 
-Du kannst einen Canvas mit der Standard-Einbettungssyntax in eine Notiz einbetten. Weitere Informationen findest du unter [[Dateien einbetten#Embed a canvas in a note|Einen Canvas in eine Notiz einbetten]].
+Du kannst einen Canvas mit der Standard-Einbettungssyntax in eine Notiz einbetten. Weitere Informationen findest du unter [[Dateien einbetten#Einen Canvas in eine Notiz einbetten|Einen Canvas in eine Notiz einbetten]].
 
 ## Canvas auf Mobilgeräten verwenden
 
@@ -357,7 +353,7 @@ Berühre und halte einen leeren Bereich des Canvas. Das Menü enthält folgende 
 - **Medien aus Vault hinzufügen** fügt Medien aus deinem Vault hinzu.
 - **Webseite hinzufügen** bettet eine Webseite ein.
 - **Gruppe erstellen** erstellt eine leere Gruppe.
-- **Am Raster ausrichten**, **An Objekten ausrichten** und **Nur Leseansicht** sind die gleichen Optionen wie in den **Canvas-Einstellungen**.
+- **Am Raster ausrichten**, **An Objekten ausrichten** und **Schreibgeschützt** sind die gleichen Optionen wie in den **Canvas-Einstellungen**.
 
 ### Karten hinzufügen
 
@@ -422,7 +418,7 @@ Um eine Beschriftung zu entfernen, tippe auf die Linie und wähle dann **Beschri
 Berühre und halte eine Linie, die zwei Karten verbindet. Das Menü enthält folgende Einträge:
 
 - **Beschriftung bearbeiten** fügt eine Beschriftung hinzu oder ändert sie.
-- **Verbindung verfolgen** bewegt den Canvas zur Karte am gegenüberliegenden Ende der Linie.
+- **Verbindung folgen** bewegt den Canvas zur Karte am gegenüberliegenden Ende der Linie.
 - **Entfernen** löscht die Verbindung.
 
 ### Karten verbinden
@@ -457,9 +453,9 @@ Steuerelemente auf der rechten Seite des Canvas ändern die Ansicht und deine Ei
 
 - **Vergrößern** und **Verkleinern** ändern die Vergrößerungsstufe.
 - **Vergrößerung zurücksetzen** setzt den Canvas auf die Standard-Vergrößerungsstufe zurück.
-- **Vergrößerung anpassen** zeigt alle Karten im Canvas an.
+- **Vergrößerung an Inhalt anpassen** zeigt alle Karten im Canvas an.
 - **Rückgängig** und **Wiederholen** machen die letzte Änderung rückgängig oder wiederholen sie.
-- **Canvas-Einstellungen** enthält die Optionen **Am Raster ausrichten**, **An Objekten ausrichten** und **Nur Leseansicht**.
+- **Canvas-Einstellungen** enthält die Optionen **Am Raster ausrichten**, **An Objekten ausrichten** und **Schreibgeschützt**.
 
 ## Erweiterte Tipps
 

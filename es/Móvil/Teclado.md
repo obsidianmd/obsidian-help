@@ -18,7 +18,7 @@ La barra de herramientas del editor es la fila de botones sobre el teclado. Desl
 
 De forma predeterminada, tiene estos botones:
 
-- ![[lucide-paperclip.svg#icon]] **Insertar archivo adjunto** añade un archivo, dibujo, escaneo o foto. Consulta [[Archivos adjuntos#Añadir un adjunto en móvil|Añadir un adjunto en móvil]].
+- ![[lucide-paperclip.svg#icon]] **Insertar archivo adjunto** añade un archivo, dibujo, escaneo o foto. Consulta [[Archivos adjuntos#Añadir un adjunto en el móvil|Añadir un adjunto en móvil]].
 - ![[lucide-command.svg#icon]] **Comandos** abre una lista de comandos con búsqueda.
 - ![[lucide-link.svg#icon]] **Añadir enlace** añade un [[Enlaces internos|enlace interno]]. Mantén presionado para añadir una incrustación o un enlace externo en su lugar.
 - ![[lucide-undo-2.svg#icon]] **Deshacer** y ![[lucide-redo-2.svg#icon]] **Rehacer** retroceden y avanzan a través de tus ediciones.

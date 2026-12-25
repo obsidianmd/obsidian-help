@@ -12,7 +12,7 @@ Csak a webhely tulajdonosának van szüksége aktív Obsidian Publish előfizet�
 
 ## Közreműködő hozzáadása a webhelyhez
 
-1. A [[Szalag|szalagon]] válassza a **Változtatások publikálása** ![[lucide-send.svg#icon]] lehetőséget, vagy nyissa meg a [[Parancspaletta|parancspalettát]] és írja be: **Publish: Változtatások publikálása...**
+1. Nyissa meg a [[Parancspaletta|parancspalettát]], és futtassa a **Publikálás: Változtatások publikálása...** parancsot.
 2. A **Változtatások publikálása** párbeszédablakban kattintson a **Webhely beállításainak módosítása** ![[lucide-cog.svg#icon]] gombra.
 3. Az **Együttműködés a webhelyen** mellett válassza a **Kezelés** lehetőséget.
 4. A **Felhasználó meghívása** mezőbe írja be a közreműködő e-mail címét.
@@ -20,7 +20,7 @@ Csak a webhely tulajdonosának van szüksége aktív Obsidian Publish előfizet�
 
 ## Közreműködő eltávolítása a webhelyről
 
-1. A [[Szalag|szalagon]] válassza a **Változtatások publikálása** ![[lucide-send.svg#icon]] lehetőséget, vagy nyissa meg a [[Parancspaletta|parancspalettát]] és írja be: **Publish: Változtatások publikálása...**
+1. Nyissa meg a [[Parancspaletta|parancspalettát]], és futtassa a **Publikálás: Változtatások publikálása...** parancsot.
 2. A **Változtatások publikálása** párbeszédablakban kattintson a **Webhely beállításainak módosítása** ![[lucide-cog.svg#icon]] gombra.
 3. Az **Együttműködés a webhelyen** mellett válassza a **Kezelés** lehetőséget.
 4. Az eltávolítani kívánt közreműködő mellett válassza a **Felhasználó eltávolítása** ![[lucide-x.svg#icon]] lehetőséget.
@@ -31,7 +31,7 @@ Az Obsidian Publish nem szinkronizálja automatikusan a publikált változtatás
 
 Helyi jegyzet frissítése az élő webhely változtatásaival:
 
-1. A [[Szalag|szalagon]] válassza a **Változtatások publikálása** ![[lucide-send.svg#icon]] lehetőséget, vagy nyissa meg a [[Parancspaletta|parancspalettát]] és írja be: **Publish: Változtatások publikálása...**
+1. Nyissa meg a [[Parancspaletta|parancspalettát]], és futtassa a **Publikálás: Változtatások publikálása...** parancsot.
 2. Kattintson jobb gombbal vagy hosszan nyomja meg a szinkronizálni kívánt változtatást, majd válassza az **Élő verzió használata** lehetőséget. **Ez felülírja a jegyzetet a helyi széfben.**
 
 > [!tip] Javasoljuk, hogy használjon más eszközt a széfek közötti változtatások szinkronizálásához, például az [[Bevezetés az Obsidian Sync használatába|Obsidian Sync]]-et vagy a [git](https://git-scm.com/)-et.

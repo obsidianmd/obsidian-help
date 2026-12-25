@@ -21,7 +21,7 @@ Para criar uma nova nota no local padrão para novas notas:
 2. Escreva o nome da nota e pressione `Enter`.
 
 > [!tip]- Mudar o local predefinido
-> Pode mudar o local predefinido para novas notas em **[[Definições]] → [[Definições#Ficheiros & Links|Ficheiros & Links]] → [[Definições#Local padrão para novas notas|Local padrão para novas notas]]**.
+> Pode mudar o local predefinido para novas notas em **[[Definições]] → [[Definições#Ficheiros e links|Ficheiros & Links]] → [[Definições#Localização predefinida para novas notas|Local padrão para novas notas]]**.
 
 Para criar uma nova nota numa pasta específica:
 
@@ -108,7 +108,7 @@ Clique com o botão direito num ficheiro ou pasta no explorador de ficheiros.
 **Ficheiros**
 
 - **Abrir numa nova aba** e **Abrir à direita** abrem o ficheiro num novo separador ou num painel à direita.
-- **Abrir numa nova janela** abre o ficheiro na sua própria janela. Consulte [[Janelas pop-out]].
+- **Abrir numa nova janela** abre o ficheiro na sua própria janela. Consulte [[Janelas flutuantes|Janelas pop-out]].
 - **Duplicar** cria uma cópia do ficheiro.
 - **Mover ficheiro para...** move o ficheiro para outra pasta. Consulte [[#Mover um ficheiro ou pasta]].
 - **Marcar...** adiciona o ficheiro aos seus marcadores. Requer o plugin Marcadores. Consulte [[Marcadores#Adicionar um marcador]].

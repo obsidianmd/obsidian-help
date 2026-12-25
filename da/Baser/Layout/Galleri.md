@@ -25,7 +25,7 @@ Definerer kortets bredde.
 
 ### Billedegenskaber
 
-Galleri understøtter et valgfrit omslagsbillede, som er en [[Egenskaber|egenskab]], som vises som et billede ovenpå kortet. Egenskaben kan være én af følgende:
+Galleri understøtter et valgfrit omslagsbillede, som er en [[Redigering og formatering/Egenskaber|egenskab]], som vises som et billede ovenpå kortet. Egenskaben kan være én af følgende:
 
 - Et link til en lokal [[Vedhæftninger|vedhæftning]] `"[[link/til/vedhæftning.jpg]]"`
 - Et eksternt link (URL)

@@ -5,7 +5,7 @@ aliases:
 cssclasses:
   - soft-embed
 ---
-Obsidian ti permette di migrare facilmente le tue note da Evernote usando il [[Importatore|plugin Importer]]. Questo convertirà i tuoi dati di Evernote in file Markdown durevoli, che puoi usare con Obsidian e molte altre app.
+Obsidian ti permette di migrare facilmente le tue note da Evernote usando il [[Importatore|plugin Importatore]]. Questo converte i tuoi dati di Evernote in file Markdown durevoli, che puoi usare con Obsidian e molte altre app.
 
 ## Esporta i tuoi dati da Evernote
 
@@ -22,16 +22,16 @@ Puoi trovare le istruzioni di Evernote per esportare i tuoi dati [sul sito web d
 
 Avrai bisogno del plugin ufficiale di Obsidian [[Importatore]], che puoi [installare qui](obsidian://show-plugin?id=obsidian-importer).
 
-1. Apri le **[[Impostazioni|Impostazioni]]**.
-2. Vai su **Plugin della comunità** e [installa Importer](obsidian://show-plugin?id=obsidian-importer).
-3. Abilita il plugin Importer.
-4. Apri il plugin **Importer** usando la tavolozza dei comandi o l'icona nella barra degli strumenti.
+1. Apri le **[[Impostazioni]]**.
+2. Vai su **Plugin della comunità** e [installa Importatore](obsidian://show-plugin?id=obsidian-importer).
+3. Abilita il plugin Importatore.
+4. Apri Importatore nelle Impostazioni o usando il [[Riquadro comandi]].
 5. Sotto **Formattazione file** scegli **Evernote (.enex)**.
 6. Seleziona la posizione del tuo file di backup di Evernote.
-7. Fai clic su **Importa** e attendi il completamento dell'importazione.
-8. Fatto!
+7. Seleziona **Importa** per esaminare il modello generato e vedere in anteprima alcuni esempi tratti dalle tue note.
+8. Seleziona di nuovo **Importa** e attendi il completamento dell'importazione.
 
-## Opzioni di importazione avanzate
+## Opzioni di importazione
 
 ### Mantenere la gerarchia delle etichette
 
@@ -50,12 +50,14 @@ Quello che devi fare per mantenere le etichette correlate in Obsidian è:
 
 ### Gestione degli stack di taccuini
 
-Poiché il processo di esportazione è limitato a singoli taccuini, il file di esportazione predefinito non contiene informazioni sugli stack di taccuini. Tuttavia, l'importer può riconoscere pattern nel nome del file enex per ricreare gli stack di taccuini come cartelle.
+Poiché il processo di esportazione è limitato a singoli taccuini, il file di esportazione predefinito non contiene informazioni sugli stack di taccuini. Tuttavia, l'Importatore può riconoscere schemi nel nome del file enex per ricreare gli stack di taccuini come cartelle.
 
 Supponendo di avere un taccuino chiamato ```NotebookA``` in uno stack chiamato ```Stack1```, puoi ricreare uno stack di taccuini rinominando il file enex in ```Stack1@@@NotebookA```.
 
 Questo fa sì che le note convertite vengano generate all'interno della cartella Stack1/NotebookA.
 
-### Altre opzioni
+## Modelli
 
-Per opzioni di importazione più avanzate da Evernote puoi anche provare [l'importazione tramite Yarle](https://github.com/akosbalasko/yarle).
+Usa i [[Modelli per l'importazione]] per configurare in ogni dettaglio come vengono importati i tuoi dati di Evernote.
+
+![[Modelli per l'importazione#Variabili]]

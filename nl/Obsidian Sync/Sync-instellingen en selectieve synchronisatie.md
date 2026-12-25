@@ -4,7 +4,7 @@ publish: true
 mobile: true
 description: Deze pagina legt de Sync-instellingen uit en helpt je bij het selecteren welke bestanden je wilt synchroniseren.
 ---
-Wanneer je [[Abonnementen en opslaglimieten#Een nieuwe externe kluis aanmaken|een externe kluis aanmaakt]] en [[Obsidian Sync instellen#Verbinding maken met een externe kluis|er verbinding mee maakt]], wordt de Sync-kernplug-in de plek om je externe kluis te beheren.
+Wanneer je [[Abonnementen en opslaglimieten#Een nieuwe externe kluis aanmaken|een externe kluis aanmaakt]] en [[Obsidian Sync instellen#Verbinden met een externe kluis|er verbinding mee maakt]], wordt de Sync-kernplug-in de plek om je externe kluis te beheren.
 
 ## Sync-instellingen
 
@@ -92,7 +92,7 @@ Om een map van de uitsluitingslijst te verwijderen, selecteer je de ![[lucide-x.
 
 ##### Momentopnames van bestandsherstel
 
-De momentopnames in de [[Bestanden herstellen]]-plug-in worden niet gesynchroniseerd via Obsidian Sync, omdat momentopnames worden bewaard in de [[Hoe Obsidian gegevens opslaat#Globale instellingen|Globale instellingen]].
+De momentopnames in de [[Bestanden herstellen]]-plug-in worden niet gesynchroniseerd via Obsidian Sync, omdat momentopnames worden bewaard in de [[Hoe Obsidian gegevens opslaat#Algemene instellingen|Globale instellingen]].
 
 ##### Verborgen bestanden en mappen
 

@@ -49,7 +49,7 @@ För att byta namn på en aktiv anteckning:
 
 När du byter namn på en fil uppdaterar Obsidian automatiskt alla länkar till den filen.
 
-Du kan byta namn på en anteckning eller mapp utan att öppna den, genom att använda [[Filutforskare#Byt namn på en fil eller mapp|Filutforskare]]
+Du kan byta namn på en anteckning eller mapp utan att öppna den, genom att använda [[Filutforskare#Byta namn på en fil eller mapp|Filutforskare]]
 
 ## Radera en anteckning
 

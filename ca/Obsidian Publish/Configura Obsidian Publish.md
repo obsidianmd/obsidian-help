@@ -3,7 +3,7 @@ permalink: publish/setup
 mobile: true
 description: 'En aquesta guia, activareu Obsidian Publish per al vostre magatzem, creareu un lloc i hi publicareu les vostres notes.'
 ---
-En aquesta guia, activaràs [[Introducció a Obsidian Publish|Obsidian Publish]] per a la teva cambra forta, crearàs un lloc i hi publicaràs les teves notes.
+En aquesta guia, activaràs [[Introducció a Obsidian Publish|Obsidian Publish]] per a la teva arca, crearàs un lloc i hi publicaràs les teves notes.
 
 ## Requisits previs
 
@@ -22,22 +22,22 @@ En aquesta guia, activaràs [[Introducció a Obsidian Publish|Obsidian Publish]]
 ## Activa Obsidian Publish
 
 1. Obre la **[[Configuració]]**.
-2. A la barra lateral, selecciona **Connectors principals**.
-3. Activa **Publish**.
+2. A la barra lateral, selecciona **Connectors bàsics**.
+3. Activa **Publica**.
 
 ### Obre Publish
 
-Pots accedir a Publish a través de les següents opcions: la paleta d'ordres, una drecera de teclat o la barra d'eines.
+Pots obrir Publish des de la paleta d'ordres o amb una drecera de teclat. Al mòbil, també pots fer servir el menú de la cinta.
 
 #### Obre des de la paleta d'ordres
 
-> [!info] Aquesta opció requereix que el connector principal [[Paleta d'ordres]] estigui activat.
+> [!info] Aquesta opció requereix que el connector bàsic [[Paleta d'ordres]] estigui activat.
 
 **Escriptori/Tauleta** ![[lucide-monitor-check.svg#icon]]
 
 1. Obre la **Paleta d'ordres** ![[lucide-terminal.svg#icon]].
-2. Escriu "Publish".
-3. Selecciona l'opció **Publish: Publica els canvis...**.
+2. Escriu "Publica".
+3. Selecciona l'opció **Publica: Publica els canvis...**.
 
 La finestra **Publica els canvis** apareixerà en una finestra emergent nova.
 
@@ -45,32 +45,21 @@ La finestra **Publica els canvis** apareixerà en una finestra emergent nova.
 
 1. Obre la [[Cinta]] ![[lucide-menu.svg#icon]].
 2. Obre la **Paleta d'ordres** ![[lucide-terminal.svg#icon]].
-3. Escriu "Publish".
-4. Selecciona l'opció **Publish: Publica els canvis...**.
+3. Escriu "Publica".
+4. Selecciona l'opció **Publica: Publica els canvis...**.
 
 El menú **Publica els canvis** apareixerà com un panell lliscant des de baix.
 
 #### Obre amb una drecera de teclat
 
 1. Obre la **[[Configuració]]**.
-2. A la categoria **Opcions**, selecciona **Tecles d'accés ràpid**.
-3. A la barra de cerca de dreceres de teclat, escriu "Publish".
-4. Al costat de **Publish: Publica els canvis...**, assigna la drecera de teclat que prefereixis.
+2. A la categoria **Opcions**, selecciona **Dreceres de teclat**.
+3. A la barra de cerca de dreceres de teclat, escriu "Publica".
+4. Al costat de **Publica: Publica els canvis...**, assigna la drecera de teclat que prefereixis.
 5. Tanca la **[[Configuració]]**.
 6. Utilitza la teva drecera de teclat per obrir **Publica els canvis**.
 
-#### Obre des de la barra d'eines
-
-També pots accedir a Obsidian Publish des de la [[Cinta|barra d'eines]].
-
-**Escriptori/Tauleta** ![[lucide-monitor-check.svg#icon]]
-
-1. Obre la [[Barra lateral]] esquerra ![[obsidian-icon-side-bar-left.svg#icon]].
-2. Selecciona la icona **Publica els canvis** ![[lucide-send.svg#icon]].
-
-La finestra **Publica els canvis** apareixerà en una finestra emergent nova.
-
-**Mòbil** ![[obsidian-icon-smartphone.svg#icon]]
+#### Obre des del menú de la cinta al mòbil
 
 1. Obre la [[Cinta]] ![[lucide-menu.svg#icon]].
 2. Selecciona la icona **Publica els canvis** ![[lucide-send.svg#icon]].
@@ -98,7 +87,7 @@ El menú **Publica els canvis** apareixerà com un panell lliscant des de baix.
 3. Escull les notes que vols publicar.
 4. Selecciona **Publica**.
 
-> [!abstract] **Lectura addicional**: [[Publica el teu contingut]], [[Seguretat i privacitat|Seguretat i privacitat]], [[Limitacions de Publish|Limitacions de Publish]]
+> [!abstract] **Lectura addicional**: [[Publica el teu contingut]], [[Seguretat i privacitat]], [[Limitacions de Publish]]
 
 Has configurat un lloc d'Obsidian Publish i has publicat les teves primeres notes. Dirigeix-te a l'adreça del lloc que has configurat abans en aquesta guia i comença a compartir-lo amb els teus lectors.
 

@@ -13,7 +13,7 @@ Importer to oficjalna [[Wtyczki społeczności|wtyczka społeczności]] stworzon
 
 ## Instaluj Importer
 
-1. Postępuj zgodnie z instrukcjami w [[Wtyczki społeczności#Instalacja wtyczki społeczności]]
+1. Postępuj zgodnie z instrukcjami w [[Wtyczki społeczności#Instalowanie wtyczki społeczności]]
 2. Pobierz i włącz [Importer](obsidian://show-plugin?id=obsidian-importer) z listy
 
 ![[Importuj notatki#Importuj z innych aplikacji i formatów plików]]

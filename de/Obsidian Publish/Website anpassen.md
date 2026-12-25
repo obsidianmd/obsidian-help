@@ -53,7 +53,7 @@ Um eines der Community-Themen für deine Website zu verwenden:
 
 **Hinweise:**
 
-- Wenn sich der Stil nicht innerhalb weniger Minuten aktualisiert, versuche den Browser-Cache zu leeren.
+- Wenn sich der Stil nicht innerhalb weniger Minuten aktualisiert, versuche, den Browser-Cache zu aktualisieren.
 - Du kannst in den [[Websites verwalten#Website-Einstellungen anzeigen|Website-Einstellungen]] zwischen hellem und dunklem Modus wechseln.
 - Viele Community-Themen verwenden **Style Settings** für benutzerdefinierte Gestaltung, aber diese Einstellungen funktionieren nicht mit Obsidian Publish.
 
@@ -62,7 +62,7 @@ Um eines der Community-Themen für deine Website zu verwenden:
 
 ## UI-Funktionen aktivieren
 
-Du kannst verschiedene UI-Funktionen für deine Website ein- und ausschalten, wie zum Beispiel die Diagrammansicht oder ein Inhaltsverzeichnis.
+Du kannst verschiedene UI-Funktionen für deine Website ein- und ausschalten, wie zum Beispiel die Graph-Ansicht oder ein Inhaltsverzeichnis.
 
 Durchstöbere die verfügbaren UI-Funktionen in den Abschnitten **Lese-Erlebnis** und **Komponenten** in den [[Websites verwalten#Website-Einstellungen anzeigen|Website-Einstellungen]].
 
@@ -72,11 +72,11 @@ Innerhalb von Obsidian Publish hast du die Möglichkeit, die Reihenfolge und Anz
 
 #### Zugriff auf die Optionen zur Navigationsanpassung
 
-1. Wähle in der [[Menüband|Werkzeugleiste]] die Option **Änderungen veröffentlichen** ![[lucide-send.svg#icon]] oder öffne die [[Befehlspalette]] und gib **Publish: Änderungen veröffentlichen...** ein.
-2. Wähle im Dialog **Änderungen veröffentlichen** die Option **Seiteneinstellungen ändern** ![[lucide-cog.svg#icon]].
-3. Wähle unter **Komponenten-Einstellungen** neben **Navigation anpassen** die Schaltfläche **Verwalten**.
+1. Öffne die [[Befehlspalette]] und führe den Befehl **Veröffentlichen: Änderungen veröffentlichen** aus.
+2. Wähle im Dialog **Änderungen veröffentlichen** die Option **Website-Einstellungen ändern** ![[lucide-cog.svg#icon]].
+3. Wähle in den Einstellungen unter **Komponenten** neben **Navigation anpassen** die Schaltfläche **Verwalten**.
 
-Ein neues Pop-up-Fenster mit dem Titel **Navigation** erscheint über dem Fenster **Seiteneinstellungen ändern**.
+Ein neues Pop-up-Fenster mit dem Titel **Navigation** erscheint über dem Fenster **Website-Einstellungen ändern**.
 
 #### Navigationselemente anpassen
 
@@ -98,7 +98,7 @@ Wenn es Notizen oder Ordner gibt, die du veröffentlicht hast, aber nicht in dei
 
 Publish sendet deine Navigationsänderungen an deine Website.
 
-> [!tip] Du kannst **Ausgeblendete anzeigen**, indem du das Kontrollkästchen rechts neben dem Titel **Navigationsvorschau** aktivierst.
+> [!tip] Du kannst ausgeblendete Dateien anzeigen, indem du das Kontrollkästchen **Ausgeblendete anzeigen** rechts neben dem Titel **Navigationsvorschau** aktivierst.
 
 ## FAQ
 
@@ -106,11 +106,11 @@ Publish sendet deine Navigationsänderungen an deine Website.
 
 Nein. Die Datei-Navigationsstruktur für Notizen innerhalb von Ordnern muss beibehalten werden. Du kannst die Reihenfolge von Notizen innerhalb von Ordnern (einschließlich des Vault-Stammverzeichnisses) und die Reihenfolge von Ordnern innerhalb anderer Ordner anpassen.
 
-**Kann ich die Reihenfolge mehrerer Notizen und Ordner bearbeiten, bevor ich „Fertig" wähle?**
+**Kann ich die Reihenfolge mehrerer Notizen und Ordner bearbeiten, bevor ich „Fertig“ wähle?**
 
 Ja.
 
 **Wie kann ich diese Änderungen rückgängig machen?**
 
-- **Anzeigereihenfolge**: Wähle das Symbol **Standard wiederherstellen** (Pfeil mit Gegenuhrzeigersinn-Drehung) neben **Reihenfolge der angezeigten Navigationselemente**. Dies stellt die alphabetische Reihenfolge deiner Navigationselemente wieder her.
-- **Ausgeblendet-Status**: Wähle das Symbol **Standard wiederherstellen** (Pfeil mit Gegenuhrzeigersinn-Drehung) neben **Blende Seiten oder Ordner in der Navigation aus**. Dies stellt deine ausgeblendeten Navigationselemente wieder auf sichtbar.
+- **Anzeigereihenfolge**: Wähle das Symbol **Standard wiederherstellen** (Pfeil gegen den Uhrzeigersinn) neben **Reihenfolge der angezeigten Navigationselemente**. Dies stellt die alphabetische Reihenfolge deiner Navigationselemente wieder her.
+- **Sichtbarkeit**: Wähle das Symbol **Standard wiederherstellen** (Pfeil gegen den Uhrzeigersinn) neben **Blende Seiten oder Ordner in der Navigation aus**. Dadurch werden deine ausgeblendeten Navigationselemente wieder sichtbar.

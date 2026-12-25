@@ -25,8 +25,8 @@ Obsidian mendukung [CommonMark](https://commonmark.org/), [GitHub Flavored Markd
 | --------------- | ---------------------------------------------------------------------------- |
 | `[[Link]]`      | [[Tautan internal]]                                                          |
 | `![[Link]]`     | [[Sematkan file]]                                                            |
-| `![[Link#^id]]` | [[Tautan internal#Tautan ke blok dalam catatan\|Referensi blok]]              |
-| `^id`           | [[Tautan internal#Tautan ke blok dalam catatan\|Mendefinisikan blok]]         |
+| `![[Link#^id]]` | [[Tautan internal#Menautkan ke blok dalam catatan\|Referensi blok]]              |
+| `^id`           | [[Tautan internal#Menautkan ke blok dalam catatan\|Mendefinisikan blok]]         |
 | `[^id]`         | [[Sintaksis format dasar#Catatan kaki\|Catatan kaki]]                        |
 | `%%Text%%`      | [[Sintaksis format dasar#Komentar\|Komentar]]                                |
 | `~~Text~~`      | [[Sintaksis format dasar#Tebal, miring, sorotan\|Coret]]                     |

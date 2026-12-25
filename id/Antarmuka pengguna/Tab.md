@@ -119,4 +119,4 @@ Untuk membuka tampilan tertaut untuk tab catatan:
 
 ## Menyimpan tata letak
 
-Anda dapat menyimpan dan memulihkan tata letak jendela menggunakan plugin [[Ruang kerja]].
+Anda dapat menyimpan dan memulihkan tata letak jendela menggunakan plugin [[Plugin/Ruang kerja|Ruang kerja]].

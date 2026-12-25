@@ -21,7 +21,7 @@ Yeni notlar için varsayılan konumda yeni bir not oluşturmak için:
 2. Notun adını yazın ve ardından `Enter` tuşuna basın.
 
 > [!tip]- Varsayılan konumu değiştirme
-> Yeni notlar için varsayılan konumu **[[Ayarlar]] → [[Ayarlar#Dosyalar & Linkler|Dosyalar & Linkler]] → [[Ayarlar#Yeni notlar için varsayılan yer|Yeni notlar için varsayılan yer]]** altından değiştirebilirsiniz.
+> Yeni notlar için varsayılan konumu **[[Ayarlar]] → [[Ayarlar#Dosyalar ve bağlantılar|Dosyalar & Linkler]] → [[Ayarlar#Yeni notlar için varsayılan yer|Yeni notlar için varsayılan yer]]** altından değiştirebilirsiniz.
 
 Belirli bir klasörde yeni bir not oluşturmak için:
 
@@ -112,7 +112,7 @@ Dosya Gezgini'ndeki bir dosya veya klasöre sağ tıklayın.
 - **Çoğalt** dosyanın bir kopyasını oluşturur.
 - **Dosyayı şuraya taşı...** dosyayı başka bir klasöre taşır. Bkz. [[#Dosya veya klasörü taşıma]].
 - **Yer işaretleri...** dosyayı yer imlerinize ekler. Yer İmleri eklentisini gerektirir. Bkz. [[Yer İmleri#Yer imi ekleme]].
-- **Dosyayı şununla birleştir...** notu başka bir notla birleştirir. Not Oluşturucu eklentisini gerektirir. Bkz. [[Not Oluşturucu#Notları birleştirme]].
+- **Dosyayı şununla birleştir...** notu başka bir notla birleştirir. Not Oluşturucu eklentisini gerektirir. Bkz. [[Not Oluşturucu#Notları birleştir]].
 - **Mevcut dosyayı yayımla** notu sitenizde yayınlar. Obsidian Publish gerektirir. Bkz. [[Obsidian Publish'e Giriş|Publish]].
 - **Yolu kopyala** dosyanın konumunu Obsidian URL'si olarak, kasa klasöründen veya sistem kökünden kopyalar.
 - **Sürüm geçmişini aç** dosyanın önceki sürümlerini gösterir. Etkin bir Obsidian Sync aboneliği gerektirir. Bkz. [[Sürüm geçmişi]].
@@ -125,10 +125,10 @@ Dosya Gezgini'ndeki bir dosya veya klasöre sağ tıklayın.
 
 - **Yeni not** ve **Yeni klasör** klasörün içinde bir not veya klasör oluşturur. Bkz. [[#Yeni bir not oluşturma]] ve [[#Yeni bir klasör oluşturma]].
 - **Yeni tuval** klasörde bir tuval oluşturur. Bkz. [[Tuval]].
-- **Yeni taban** klasörde bir taban oluşturur. Bkz. [[Tabanlar'a Giriş]].
+- **Yeni taban** klasörde bir taban oluşturur. Bkz. [[Tabanlara giriş|Tabanlar'a Giriş]].
 - **Çoğalt** klasörün bir kopyasını oluşturur.
 - **Klasörü şuraya taşı...** klasörü başka bir klasörün içine taşır.
-- **Klasörde ara** yalnızca klasördeki dosyaları arar. Bkz. [[Arama]].
+- **Klasörde ara** yalnızca klasördeki dosyaları arar. Bkz. [[Ara|Arama]].
 - **Yer işaretleri...** klasörü yer imlerinize ekler.
 - **Yolu kopyala** klasörün konumunu kasa klasöründen veya sistem kökünden kopyalar.
 - **Dosya Sisteminde Göster** klasörü dosya yöneticinizde gösterir ve dosyalardaki ile aynı şekilde görünür.

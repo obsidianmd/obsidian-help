@@ -4,7 +4,7 @@ publish: true
 mobile: true
 description: Formatkonverterare är ett kärntillägg som låter dig konvertera Markdown från andra applikationer till Obsidian-format.
 ---
-Markdown-formatimportören migrerar [[Egenskaper#Föråldrade egenskaper|föråldrade egenskapsformat]] till det aktuella formatet som används av Obsidian.
+Markdown-formatimportören migrerar [[Egenskaper#Utfasade egenskaper|föråldrade egenskapsformat]] till det aktuella formatet som används av Obsidian.
 
 > [!warning] Säkerhetskopiera ditt valv
 > Konverteringen gäller hela ditt valv. [[Säkerhetskopiera dina Obsidian-filer]] innan du börjar.

@@ -23,11 +23,11 @@ Tässä oppaassa otat käyttöön [[Johdanto Obsidian Publishiin|Obsidian Publis
 
 1. Avaa **[[Asetukset]]**.
 2. Valitse sivupalkista **Sisäänrakennetut lisäosat**.
-3. Ota käyttöön **Publish**.
+3. Ota käyttöön **Julkaise**.
 
-### Avaa Publish
+### Avaa Julkaise
 
-Voit käyttää Publishia seuraavilla tavoilla: komentovalikolla, pikanäppäimellä tai nauhavalikolla.
+Voit avata Julkaise-toiminnon komentovalikosta tai pikanäppäimellä. Mobiilissa voit käyttää myös nauhavalikkoa.
 
 #### Avaa komentovalikon kautta
 
@@ -36,17 +36,17 @@ Voit käyttää Publishia seuraavilla tavoilla: komentovalikolla, pikanäppäime
 **Tietokone/Tabletti** ![[lucide-monitor-check.svg#icon]]
 
 1. Avaa **Komentovalikko** ![[lucide-terminal.svg#icon]].
-2. Kirjoita "Publish".
-3. Valitse **Publish: Julkaise muutokset...** -vaihtoehto.
+2. Kirjoita "Julkaise".
+3. Valitse **Julkaise: Julkaise muutokset...** -vaihtoehto.
 
 **Julkaise muutokset** -ikkuna avautuu uuteen ponnahdusikkunaan.
 
 **Mobiili** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Avaa [[Nauha|nauhavalikko]] ![[lucide-menu.svg#icon]].
+1. Avaa [[Nauha]] ![[lucide-menu.svg#icon]].
 2. Avaa **Komentovalikko** ![[lucide-terminal.svg#icon]].
-3. Kirjoita "Publish".
-4. Valitse **Publish: Julkaise muutokset...** -vaihtoehto.
+3. Kirjoita "Julkaise".
+4. Valitse **Julkaise: Julkaise muutokset...** -vaihtoehto.
 
 **Julkaise muutokset** -valikko avautuu liu'uttamalla alhaalta ylös.
 
@@ -54,37 +54,26 @@ Voit käyttää Publishia seuraavilla tavoilla: komentovalikolla, pikanäppäime
 
 1. Avaa **[[Asetukset]]**.
 2. Valitse **Asetukset**-kategoriasta **Pikanäppäimet**.
-3. Kirjoita pikanäppäinten hakupalkkiin "Publish".
-4. Määritä haluamasi pikanäppäin kohtaan **Publish: Julkaise muutokset...**.
+3. Kirjoita pikanäppäinten hakupalkkiin "Julkaise".
+4. Määritä haluamasi pikanäppäin kohdan **Julkaise: Julkaise muutokset...** vierestä.
 5. Sulje **[[Asetukset]]**.
 6. Käytä pikanäppäintäsi avataksesi **Julkaise muutokset**.
 
-#### Avaa nauhavalikosta
+#### Avaa nauhavalikosta mobiilissa
 
-Voit käyttää Obsidian Publishia myös [[Nauha|nauhavalikosta]].
-
-**Tietokone/Tabletti** ![[lucide-monitor-check.svg#icon]]
-
-1. Avaa vasen [[Sivupalkki|sivupalkki]] ![[obsidian-icon-side-bar-left.svg#icon]].
-2. Valitse **Julkaise muutokset** ![[lucide-send.svg#icon]] -kuvake.
-
-**Julkaise muutokset** -ikkuna avautuu uuteen ponnahdusikkunaan.
-
-**Mobiili** ![[obsidian-icon-smartphone.svg#icon]]
-
-1. Avaa [[Nauha|nauhavalikko]] ![[lucide-menu.svg#icon]].
+1. Avaa [[Nauha]] ![[lucide-menu.svg#icon]].
 2. Valitse **Julkaise muutokset** ![[lucide-send.svg#icon]] -kuvake.
 
 **Julkaise muutokset** -valikko avautuu liu'uttamalla alhaalta ylös.
 
 ## Luo uusi sivusto
 
-1. [[#Avaa Publish]]
+1. [[#Avaa Julkaise]]
 2. Syötä kohtaan **Sivuston tunnus** haluamasi polku sivustollesi. Esimerkiksi sivusto tunnuksella `my-amazing-site` on saatavilla osoitteessa `publish.obsidian.md/my-amazing-site`.
 3. Valitse **Luo**.
 ### Aseta sivuston nimi
 
-1. [[#Avaa Publish]]
+1. [[#Avaa Julkaise]]
 2. Valitse **Muuta sivuston asetuksia** ![[lucide-cog.svg#icon]].
 3. Kirjoita sivustosi nimi kohtaan **Sivuston nimi** kohdan **Yleiset** alla.
 4. Valitse **Tallenna sivuston asetukset**.
@@ -93,12 +82,12 @@ Voit käyttää Obsidian Publishia myös [[Nauha|nauhavalikosta]].
  
 ## Valitse julkaistavat muistiinpanot
 
-1. [[#Avaa Publish]]
-2. Valitse **Uusi** nähdäksesi kaikki muistiinpanot, joita et ole vielä julkaissut.
+1. [[#Avaa Julkaise]]
+2. Valitse **UUSI** nähdäksesi kaikki muistiinpanot, joita et ole vielä julkaissut.
 3. Valitse julkaistavat muistiinpanot.
 4. Valitse **Julkaise**.
 
-> [!abstract] **Lisälukemista**: [[Julkaise sisältösi]], [[Turvallisuus ja yksityisyys|Turvallisuus ja yksityisyys]], [[Publish-rajoitukset|Publish-rajoitukset]]
+> [!abstract] **Lisälukemista**: [[Julkaise sisältösi]], [[Turvallisuus ja yksityisyys]], [[Publish-rajoitukset]]
 
 Olet nyt määrittänyt Obsidian Publish -sivuston ja julkaissut ensimmäiset muistiinpanosi. Siirry aiemmin tässä oppaassa määrittämääsi sivuston osoitteeseen ja ala jakaa sitä lukijoillesi.
 

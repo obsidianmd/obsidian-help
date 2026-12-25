@@ -7,13 +7,13 @@ Ak chcete odkazovať na súbor pomocou rôznych názvov, zvážte pridanie _alia
 
 Aliasy použite na veci ako skratky, prezývky alebo na odkazovanie na poznámku v inom jazyku.
 
-Ak chcete len zmeniť, ako odkaz vyzerá na jednom mieste, pozrite sa namiesto toho na [[Interné odkazy#Zmena zobrazeného textu odkazu|Zmena zobrazeného textu odkazu]].
+Ak chcete len zmeniť, ako odkaz vyzerá na jednom mieste, pozrite sa namiesto toho na [[Interné odkazy#Zmena zobrazovaného textu odkazu|Zmena zobrazeného textu odkazu]].
 
 ![[Interné odkazy#^callout-internal-links-link-text]]
 
 ## Pridanie aliasu k poznámke
 
-Ak chcete pridať alias k poznámke, pridajte vlastnosť `aliases` do [[Vlastnosti|vlastností]] poznámky. Aliasy by mali byť vždy formátované ako zoznam v YAML.
+Ak chcete pridať alias k poznámke, pridajte vlastnosť `aliases` do [[Úprava a formátovanie/Vlastnosti|vlastností]] poznámky. Aliasy by mali byť vždy formátované ako zoznam v YAML.
 
 ```md
 ---

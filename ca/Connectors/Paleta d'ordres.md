@@ -1,7 +1,7 @@
 ---
 permalink: plugins/command-palette
 ---
-La [[Connectors principals|paleta d'ordres]] et permet executar qualsevol ordre directament des del teclat. També et permet explorar totes les ordres disponibles i les seves [[Tecles d'accés ràpid|dreceres de teclat]].
+El [[Connectors principals|connector]] Paleta d'ordres et permet executar qualsevol ordre directament des del teclat. També et permet explorar totes les ordres disponibles i les seves [[Tecles d'accés ràpid|dreceres de teclat]].
 
 Per executar una ordre des de la paleta d'ordres:
 
@@ -22,7 +22,7 @@ A partir de la **versió 1.8.3**, les ordres utilitzades recentment apareixen a 
 Pots fixar les ordres que utilitzes freqüentment a la part superior de la paleta d'ordres per accedir-hi ràpidament sense haver d'escriure'n el nom.
 
 > [!tip] Consell
-> Si vols executar ràpidament ordres d'ús freqüent, també pots [[Tecles d'accés ràpid#Establir una drecera de teclat|establir dreceres de teclat]] per a elles.
+> Si vols executar ràpidament ordres d'ús freqüent, també pots [[Tecles d'accés ràpid#Configurar una drecera de teclat|establir dreceres de teclat]] per a elles.
 
 ### Fixar una ordre
 

@@ -65,4 +65,4 @@ Schema.org-arvoja voidaan myös käyttää [[Muuttujat#Schema.org-muuttujat|mall
 
 ### Tulkkauksen konteksti
 
-Kun [[Tulkki|tulkki]] on käytössä, voit käyttää [[Muuttujat#Kehotemuuttujat|kehotemuuttujia]] sivun sisällön poimimiseen luonnollisella kielellä. Kullekin mallille voit määrittää [[Tulkki#Konteksti|kontekstin]], johon tulkilla on pääsy.
+Kun [[Tulkki|tulkki]] on käytössä, voit käyttää [[Muuttujat#Kehoitemuuttujat|kehotemuuttujia]] sivun sisällön poimimiseen luonnollisella kielellä. Kullekin mallille voit määrittää [[Tulkki#Konteksti|kontekstin]], johon tulkilla on pääsy.

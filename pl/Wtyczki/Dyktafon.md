@@ -9,8 +9,8 @@ Dyktafon to [[Wbudowane wtyczki|wbudowana wtyczka]], która umożliwia nagrywani
 ## Nagrywanie dźwięku w notatce
 
 1. Stwórz nową notatkę lub otwórz istniejącą.
-2. Na wstążce kliknij **Rozpocznij lub zatrzymaj nagrywanie** ![[lucide-mic.svg#icon]], aby rozpocząć nagrywanie. Nagrywanie rozpoczyna się, gdy ikona zmieni kolor.
-3. Kliknij ikonę ponownie, aby zatrzymać nagrywanie i dodać je do notatki.
+2. Otwórz [[Lista poleceń|paletę poleceń]] i uruchom polecenie **Dyktafon: Rozpocznij nagrywanie dźwięku**.
+3. Aby zatrzymać nagrywanie i dodać je do notatki, uruchom polecenie **Dyktafon: Zatrzymaj nagrywanie dźwięku**.
 
 Obsidian zapisuje nagrany plik audio w Twoim sejfie i [[Osadzanie plików|osadza]] go na końcu aktywnej notatki.
 

@@ -27,7 +27,7 @@ Sidemetadata kan tilpasses ved hjelp av [[Egenskaper#Egenskaper for Obsidian Pub
 
 | Egenskap      | Beskrivelse                                                                                                       |
 | ------------- | ----------------------------------------------------------------------------------------------------------------- |
-| `publish`     | Se [[Publiser innholdet ditt#Velg data som skal publiseres automatisk\|Velg data som skal publiseres automatisk]]. |
+| `publish`     | Se [[Publiser innholdet ditt#Velg data for publisering automatisk\|Velg data som skal publiseres automatisk]]. |
 | `permalink`   | Se [[Permalenker\|Permalenker]].                                                                                   |
 | `description` | Se [[Forhåndsvisning av lenker på sosiale medier#Beskrivelse\|Beskrivelse]].                                       |
 | `image`       | Se [[Forhåndsvisning av lenker på sosiale medier#Bilde\|Bilde]].                                                   |

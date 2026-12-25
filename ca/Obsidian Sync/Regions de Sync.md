@@ -42,7 +42,7 @@ Per canviar la regió de la teva cambra remota, hauràs de recrear la teva cambr
 
 ![[Configurar Obsidian Sync#Desconnectar d'una cambra remota]]
 
-Si tens el [[Plans i límits d'emmagatzematge|Pla Estàndard]], també hauràs de [[Configurar Obsidian Sync#Suprimir una cambra remota|suprimir la teva cambra remota]] abans de continuar.
+Si tens el [[Plans i límits d'emmagatzematge|Pla Estàndard]], també hauràs de [[Configurar Obsidian Sync#Suprimeix una cambra remota|suprimir la teva cambra remota]] abans de continuar.
 
 ![[Configurar Obsidian Sync#Crear una nova cambra remota]]
 
@@ -50,10 +50,10 @@ Si tens el [[Plans i límits d'emmagatzematge|Pla Estàndard]], també hauràs d
 
 Després que la nova cambra remota acabi de sincronitzar-se al teu primer dispositiu, canvia cada altre dispositiu que utilitzava la cambra remota antiga. Treballa amb un dispositiu a la vegada.
 
-1. Al dispositiu, [[Configurar Obsidian Sync#Desconnectar d'una cambra remota|desconnecta't de la cambra remota antiga]].
-2. [[Configurar Obsidian Sync#Sincronitzar una cambra remota en un altre dispositiu|Connecta't a la nova cambra remota]]. No seleccionis **Inicia la sincronització** encara.
+1. Al dispositiu, [[Configurar Obsidian Sync#Desconnecta d'una cambra remota|desconnecta't de la cambra remota antiga]].
+2. [[Configurar Obsidian Sync#Sincronitza una cambra remota en un altre dispositiu|Connecta't a la nova cambra remota]]. No seleccionis **Inicia la sincronització** encara.
 3. Configura la **Sincronització selectiva**, la **Configuració de sincronització de l'arca** i les **Carpetes excloses** perquè coincideixin amb la configuració que has registrat per a aquest dispositiu.
 4. Reinicia Obsidian. Al mòbil o tauleta, pot ser que hagis de forçar el tancament de l'aplicació.
 5. Selecciona **Inicia la sincronització** o **Reprendre**, i espera fins que Sync acabi abans de passar al següent dispositiu.
 
-A més, pots [[Configurar Obsidian Sync#Suprimir una cambra remota|suprimir la teva cambra remota antiga]] un cop hagis confirmat la transició a la teva nova cambra remota i la seva regió.
+A més, pots [[Configurar Obsidian Sync#Suprimeix una cambra remota|suprimir la teva cambra remota antiga]] un cop hagis confirmat la transició a la teva nova cambra remota i la seva regió.

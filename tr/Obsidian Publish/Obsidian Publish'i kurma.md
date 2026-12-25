@@ -16,66 +16,55 @@ Bu rehberde, kasanız için [[Obsidian Publish'e giriş|Obsidian Publish]]'i etk
 2. Kenar çubuğunda **Genel**'i seçin.
 3. **Hesap → Hesabınız** altında **Giriş yap**'ı seçin.
 4. **E-posta** alanına e-postanızı girin.
-5. **Parola** alanına parolanızı girin.
+5. **Şifre** alanına şifrenizi girin.
 6. **Giriş yap**'a tıklayın.
 
 ## Obsidian Publish'i etkinleştirin
 
 1. **[[Ayarlar]]**'ı açın.
-2. Kenar çubuğunda **Yerleşik Eklentiler**'i seçin.
-3. **Publish**'i etkinleştirin.
+2. Kenar çubuğunda **Çekirdek Eklentiler**'i seçin.
+3. **Yayınla**'yı etkinleştirin.
 
 ### Publish'i açın
 
-Publish'e şu yollarla erişebilirsiniz: komut paleti, klavye kısayolu veya araç çubuğu.
+Publish'i komut paletinden veya bir kısayol tuşuyla açabilirsiniz. Mobilde şerit menüsünü de kullanabilirsiniz.
 
-#### Komut paleti ile açma
+#### Komut Paleti ile açma
 
 > [!info] Bu seçenek, [[Komut Paleti]] çekirdek eklentisinin etkin olmasını gerektirir.
 
 **Masaüstü/Tablet** ![[lucide-monitor-check.svg#icon]]
 
-1. **Komut paleti**'ni açın ![[lucide-terminal.svg#icon]].
-2. "Publish" yazın.
-3. **Publish: Değişiklikleri yayınla...** seçeneğini seçin.
+1. **Komut Paleti**'ni açın ![[lucide-terminal.svg#icon]].
+2. "Yayınla" yazın.
+3. **Yayınla: Değişiklikleri yayınla** seçeneğini seçin.
 
 **Değişiklikleri yayınla** penceresi yeni bir açılır pencerede görünecektir.
 
 **Mobil** ![[obsidian-icon-smartphone.svg#icon]]
 
 1. [[Araç çubuğu]]'nu açın ![[lucide-menu.svg#icon]].
-2. **Komut paleti**'ni açın ![[lucide-terminal.svg#icon]].
-3. "Publish" yazın.
-4. **Publish: Değişiklikleri yayınla...** seçeneğini seçin.
+2. **Komut Paleti**'ni açın ![[lucide-terminal.svg#icon]].
+3. "Yayınla" yazın.
+4. **Yayınla: Değişiklikleri yayınla** seçeneğini seçin.
 
-**Değişiklikleri yayınla** menüsü alttan kaydırma olarak görünecektir.
+**Değişiklikleri yayınla** menüsü ekranın altından yukarı kayarak açılacaktır.
 
 #### Klavye kısayolu ile açma
 
 1. **[[Ayarlar]]**'ı açın.
 2. **Seçenekler** kategorisinde **Kısayol tuşları**'nı seçin.
-3. Kısayol tuşları arama çubuğuna "Publish" yazın.
-4. **Publish: Değişiklikleri yayınla...** yanına tercih ettiğiniz klavye kısayolunu atayın.
+3. Kısayol tuşları arama çubuğuna "Yayınla" yazın.
+4. **Yayınla: Değişiklikleri yayınla** yanına tercih ettiğiniz klavye kısayolunu atayın.
 5. **[[Ayarlar]]**'ı kapatın.
 6. **Değişiklikleri yayınla**'yı açmak için klavye kısayolunuzu kullanın.
 
-#### Araç çubuğu ile açma
-
-Obsidian Publish'e [[Araç çubuğu|araç çubuğu]] üzerinden de erişebilirsiniz.
-
-**Masaüstü/Tablet** ![[lucide-monitor-check.svg#icon]]
-
-1. Sol [[Kenar çubuğu]]'nu açın ![[obsidian-icon-side-bar-left.svg#icon]].
-2. **Değişiklikleri yayınla** ![[lucide-send.svg#icon]] simgesini seçin.
-
-**Değişiklikleri yayınla** penceresi yeni bir açılır pencerede görünecektir.
-
-**Mobil** ![[obsidian-icon-smartphone.svg#icon]]
+#### Mobilde şerit menüsü ile açma
 
 1. [[Araç çubuğu]]'nu açın ![[lucide-menu.svg#icon]].
 2. **Değişiklikleri yayınla** ![[lucide-send.svg#icon]] simgesini seçin.
 
-**Değişiklikleri yayınla** menüsü alttan kaydırma olarak görünecektir.
+**Değişiklikleri yayınla** menüsü ekranın altından yukarı kayarak açılacaktır.
 
 ## Yeni bir site oluşturun
 
@@ -98,7 +87,7 @@ Obsidian Publish'e [[Araç çubuğu|araç çubuğu]] üzerinden de erişebilirsi
 3. Yayınlamak istediğiniz notları seçin.
 4. **Yayınla**'yı seçin.
 
-> [!abstract] **İleri okuma**: [[İçeriğinizi yayınlayın]], [[Obsidian Publish/Güvenlik ve gizlilik|Güvenlik ve gizlilik]], [[Publish sınırlamaları|Publish sınırlamaları]]
+> [!abstract] **İleri okuma**: [[İçeriğinizi yayınlayın]], [[Güvenlik ve gizlilik]], [[Publish sınırlamaları]]
 
 Bir Obsidian Publish sitesi yapılandırdınız ve ilk notlarınızı yayınladınız. Bu rehberde daha önce yapılandırdığınız site adresine gidin ve okuyucularınızla paylaşmaya başlayın.
 

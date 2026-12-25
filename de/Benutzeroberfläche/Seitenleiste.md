@@ -6,7 +6,7 @@ description: Erfahre mehr über die linke und rechte Seitenleiste in Obsidian un
 ---
 Obsidian hat zwei Seitenleisten: eine linke und eine rechte Seitenleiste. Seitenleisten enthalten Tabs, die von Erweiterungen erstellt werden, wie [[Rückverweise]], [[Ausgehende Links]] und der [[Dateiexplorer]]. Auf dem Desktop kannst du auch Notizen in die Seitenleiste ziehen, damit sie neben deinem Haupteditor sichtbar bleiben.
 
-Auf dem Desktop und größeren Tablets enthält die linke Seitenleiste die [[Menüband|Werkzeugleiste]]. Auf Mobilgeräten und kleineren Tablets sind die Seitenleisten [[#Nicht sichtbare Seitenleisten öffnen|standardmäßig eingeklappt]].
+Auf dem Desktop und größeren Tablets kann die linke Seitenleiste auch die [[Menüband|Werkzeugleiste]] anzeigen. Auf Mobilgeräten und kleineren Tablets sind die Seitenleisten [[#Nicht sichtbare Seitenleisten öffnen|standardmäßig eingeklappt]].
 
 ## Nicht sichtbare Seitenleisten öffnen
 
@@ -34,8 +34,8 @@ In jedem Bereich kannst du zu jedem Zeitpunkt nur einen Tab sehen. Einige Aktion
 
 Es gibt mehrere Möglichkeiten, Tabs zu deinen Seitenleisten hinzuzufügen:
 
-- **Eine Erweiterung aktivieren**: Viele Erweiterungen erstellen automatisch Seitenleisten-Tabs, wenn sie aktiviert werden. Gehe zu **Einstellungen → Community-Erweiterungen** (oder **Obsidian-Erweiterungen**) und aktiviere die Erweiterung für den gewünschten Tab.
-- **Einen Befehl ausführen**: Verwende die [[Befehlspalette]], um nach Befehlen zu suchen, die bestimmte Tabs öffnen. Suche beispielsweise nach „Rückverweise" oder „Ausgehende Links", um diese Tabs zu öffnen.
+- **Eine Erweiterung aktivieren**: Viele Erweiterungen erstellen automatisch Seitenleisten-Tabs, wenn sie aktiviert werden. Gehe zu **Einstellungen → Community-Erweiterungen** (oder **Integrierte Erweiterungen**) und aktiviere die Erweiterung für den gewünschten Tab.
+- **Einen Befehl ausführen**: Verwende die [[Befehlspalette]], um nach Befehlen zu suchen, die bestimmte Tabs öffnen. Suche beispielsweise nach „Rückverweise“ oder „Ausgehende Links“, um diese Tabs zu öffnen.
 - **Eine Notiz ziehen** (nur Desktop): Auf dem Desktop kannst du eine Notiz aus dem [[Dateiexplorer]] oder aus einem Editor-Tab in die Seitenleiste ziehen, um sie dort zu öffnen.
 
 Wenn du einen Tab geschlossen hast und ihn zurückholen möchtest, kannst du ihn mit denselben Methoden erneut öffnen.
@@ -54,14 +54,14 @@ Auf dem Desktop kannst du Tabs auch aus der Seitenleiste in den Haupteditorberei
 
 Du kannst einen Tab in der Seitenleiste anheften, um zu steuern, wie er sich aktualisiert, wenn du mit anderen Teilen der App interagierst.
 
-Um einen Tab an die Seitenleiste anzuheften oder die Anheftung aufzuheben, ziehe den Tab in die oder aus der Seitenleiste.
+Um einen Tab an die Seitenleiste anzuheften oder die Anheftung aufzuheben, ziehe den Tab in die Seitenleiste oder aus ihr heraus.
 
 Das Verhalten eines angehefteten Tabs in der Seitenleiste hängt vom Inhaltstyp ab:
 
-- **Notizen und Basen**: Ein angehefteter Notiz- oder Basis-Tab bleibt an Ort und Stelle. Neue Notizen werden als separate Tabs im Haupteditor geöffnet, anstatt den angehefteten Tab zu ersetzen.
+- **Notizen und Bases**: Ein angehefteter Notiz- oder Base-Tab bleibt an Ort und Stelle. Neue Notizen werden als separate Tabs im Haupteditor geöffnet, anstatt den angehefteten Tab zu ersetzen.
 - **Bereiche** (wie [[Rückverweise]] oder [[Ausgehende Links]]): Ein angehefteter Bereich bleibt auf die zuletzt ausgewählte Notiz fokussiert. Das Auswählen einer anderen Notiz aktualisiert den angehefteten Bereich nicht.
 
-Informationen zum Anheften von Tabs im Haupteditor findest du unter [[Tabs#Tab anheften|Tab anheften]].
+Informationen zum Anheften von Tabs im Haupteditor findest du unter [[Tabs#Einen Tab anheften|Einen Tab anheften]].
 
 ## Tab-Gruppen
 
@@ -73,6 +73,6 @@ Um eine neue Tab-Gruppe zu erstellen, ziehe das Symbol eines Tabs über oder unt
 
 ### Tab-Gruppen schließen
 
-Um eine Tab-Gruppe zu schließen, kannst du [[#Tabs schließen|alle Tabs darin schließen]] oder alle Tabs in der Gruppe an ihren Symbolen ziehen und in bestehende Tab-Gruppen ablegen.
+Um eine Tab-Gruppe zu schließen, kannst du [[#Tabs schließen|alle Tabs darin schließen]] oder alle Tabs in der Gruppe an ihren Symbolen ziehen und in bestehenden Tab-Gruppen ablegen.
 
 Wenn nur der Tab-Bereich einer Tab-Gruppe hervorgehoben ist, wird der gezogene Tab mit den anderen Tabs in dieser Gruppe zusammengeführt.

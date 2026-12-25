@@ -47,10 +47,10 @@ Odată activat, Obsidian va detecta automat modificările fragmentelor CSS și l
 
 Obsidian oferă mai multe metode care fac scrierea CSS mai simplă și mai puternică.
 
-Are o gamă largă de [variabile CSS](https://docs.obsidian.md/Reference/CSS+variables/CSS+variables) pentru a modifica cu ușurință părți din Obsidian și un [[Proprietăți#Property types|tip de proprietate]] încorporat pentru a schimba aspectul uneia sau mai multor note.
+Are o gamă largă de [variabile CSS](https://docs.obsidian.md/Reference/CSS+variables/CSS+variables) pentru a modifica cu ușurință părți din Obsidian și un [[Proprietăți#Tipuri de proprietăți|tip de proprietate]] încorporat pentru a schimba aspectul uneia sau mai multor note.
 
 > [!example] Variabile
-> Creați un fișier numit `headers.css` cu următorul conținut pentru a schimba culorile celor șase [[Sintaxă de bază pentru formatare#Headings|niveluri de titlu]] într-un curcubeu:
+> Creați un fișier numit `headers.css` cu următorul conținut pentru a schimba culorile celor șase [[Sintaxă de bază pentru formatare#Titluri|niveluri de titlu]] într-un curcubeu:
 >
 > ```css
 > body {

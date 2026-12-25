@@ -99,7 +99,7 @@ For å flytte en fil eller mappe kan du bruke dra og slipp eller kontekstmenyen.
 
 ## Bruk kontekstmenyen
 
-Kontekstmenyen viser handlingene som er tilgjengelige for en fil eller mappe. Mange av filelementene vises også i [[Flere valg-menyen]].
+Kontekstmenyen viser handlingene som er tilgjengelige for en fil eller mappe. Mange av filelementene vises også i [[Flere valg-meny|Flere valg-menyen]].
 
 ### Skrivebord
 
@@ -108,10 +108,10 @@ Høyreklikk på en fil eller mappe i filutforskeren.
 **Filer**
 
 - **Åpne i ny fane** og **Åpne til høyre** åpner filen i en ny fane eller i et panel til høyre.
-- **Åpne i nytt vindu** åpner filen i sitt eget vindu. Se [[Pop-ut-vinduer]].
+- **Åpne i nytt vindu** åpner filen i sitt eget vindu. Se [[Løsrevne vinduer|Pop-ut-vinduer]].
 - **Dupliser** lager en kopi av filen.
 - **Flytt fil til...** flytter filen til en annen mappe. Se [[#Flytt en fil eller mappe]].
-- **Bokmerke...** legger filen til i bokmerkene dine. Den krever Bokmerker-tillegget. Se [[Bokmerker#Legg til et bokmerke]].
+- **Bokmerke...** legger filen til i bokmerkene dine. Den krever Bokmerker-tillegget. Se [[Bokmerker#Legg til bokmerke]].
 - **Slå sammen filen med...** kombinerer notatet med et annet. Den krever Notatkomponist-tillegget. Se [[Notatkomponist#Slå sammen notater]].
 - **Publiser gjeldende fil** publiserer notatet til nettstedet ditt. Den krever Obsidian Publish. Se [[Introduksjon til Obsidian Publish|Publish]].
 - **Kopier sti** kopierer filens plassering som en Obsidian-URL, fra hvelvmappen eller fra systemroten.

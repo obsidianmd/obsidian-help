@@ -30,7 +30,7 @@ Na desktope môžete tiež kliknúť pravým tlačidlom na kartu poznámky. Toto
 - **Zlúčiť súbor s...** skombinuje poznámku s inou. Vyžaduje plugin Zlučovač poznámok. Pozrite [[Zlučovač poznámok#Zlúčenie poznámok|Zlúčenie poznámok]].
 - **Publikovať aktuálny súbor** publikuje poznámku na vašu stránku. Vyžaduje Obsidian Publish.
 - **Kopírovať Publish URL** skopíruje adresu publikovanej poznámky. Vyžaduje Obsidian Publish.
-- **Pridať vlastnosť súboru** pridá vlastnosť k poznámke. Pozrite [[Vlastnosti]].
+- **Pridať vlastnosť súboru** pridá vlastnosť k poznámke. Pozrite [[Úprava a formátovanie/Vlastnosti|Vlastnosti]].
 - **Exportovať do PDF...** uloží poznámku ako PDF. Pozrite [[PDF súbory#Export poznámky do PDF|Export poznámky do PDF]].
 - **Odstrániť súbor** odstráni poznámku. Pozrite [[Správa poznámok#Odstránenie poznámky|Odstránenie poznámky]].
 

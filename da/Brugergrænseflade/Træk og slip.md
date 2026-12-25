@@ -6,32 +6,31 @@ aliases:
   - Træk og Slip
   - Brugergrænseflade/Træk og Slip
 ---
-Der er mange måder at trække og slippe ting i Obsidian, så det bliver en mere produktiv oplevelse:
+Der er mange måder at trække og slippe ting i Obsidian. Det omfatter faner, filer, mapper og indhold.
 
-### Træk paneler
+### Træk faner
 
-Se trække paneler
+- Du kan [[Faner#Arranger faner|arrangere faner]] og opdele fanegrupper i hovedområdet og i [[Sidebjælke|sidepaneler]].
 
-### Træk filer
+### Trækkilder
 
-- Du kan trække i en fil, eller flere filer fra [[Stifinder|stifinderen]]
-- Du kan trække en fil fra et [[Søg|søgeresultat]]
-- Du kan trække en fil fra [[Tilbagelinks|tilbagelinkspanelet]] eller en ikke-linket reference
-- Du kan trække en fil fra et link i en note i forhåndsvisning
+- Du kan trække en fil eller flere filer fra [[Filstifinder|stifinderen]].
+- Du kan trække en fil fra et [[Søg|søgeresultat]].
+- Du kan trække en fil fra [[Tilbagelinks|tilbagelinks]] eller referencer uden links.
+- Du kan trække en fil fra et link i noten i forhåndsvisning.
 
-### Slip steder
+### Slipsteder
 
-- Du kan slippe en fil på en panel titel for at åbne filen i det. Hold `Alt` (eller `Shift` på MacOS) for at slippe et sted på panelet
-- Du kan slippe en fil på en mappe i [[Stifinder|stifinderen]] for at flytte filen derhen
-- Du kan slippe en fil ind i et redigeringspanel for at indsætte et link. Det genererede link følger dine indstillinger, såsom relative stier, eller benytter markdown links
-- Du kan slippe en fil på [[Bogmærker|favoritpanelet]] for at gøre filen til en favorit
+- Du kan slippe en fil på en fanetitel for at åbne filen der. Hold `Alt` (eller `Shift` på macOS) nede for at slippe filen et vilkårligt sted i fanen.
+- Du kan slippe en fil på en mappe i [[Filstifinder|stifinderen]] for at flytte filen derhen.
+- Du kan slippe en fil i en editor for at indsætte den som et link. Det genererede link følger også dine indstillinger, f.eks. for relative stier eller brug af Markdown-links.
+- Du kan slippe en fil på fanen [[Bogmærker]] for at føje filen til dine bogmærker.
 
-### Trække ting fra andre applikationer
+### Træk indhold ind i Obsidian udefra
 
-- Du kan trække al slags HTML indhold fra en browser ind i Obsidian og det vil automatisk blive konverteret til Markdown
-- Du kan trække og slippe enhver fil fra din system stifinder, hvis du vil have Obsidian til at importere (oprette en kopi) disse filer til din vedhæftningsmappe i din boks og indsætte dem som interne links. Hold `Ctrl` nede for at oprette `file:///` absolutte links til disse filer i stedet for at importere en kopi
+- Du kan trække alt HTML-indhold fra browseren ind i Obsidian for automatisk at konvertere det til Markdown
+- Du kan trække og slippe filer fra systemets stifinder for at få Obsidian til at importere (lave en kopi af) filerne i boksens vedhæftningsmappe og indsætte dem som interne links. Hold `Ctrl` på Windows/Linux eller `Option` på macOS nede for at oprette absolutte `file:///`-links til filerne i stedet for at importere en kopi.
 
-### Slippe filer fra Obsidian i eksterne applikationer
+### Slip filer uden for Obsidian
 
-- Dette vil oprette en `obsidian://` URL til Obsidian noten i den eksterne applikation
-
+- Dette opretter en `obsidian://`-URL i den eksterne applikation til den Obsidian-note, du trak.

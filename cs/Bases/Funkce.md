@@ -16,6 +16,7 @@ Kromě [[Funkce#Globální|globálních]] funkcí závisí většina funkcí na 
 - [[Funkce#Typ číslo|Číslo]]
 - [[Funkce#Typ seznam|Seznam]]
 - [[Funkce#Typ odkaz|Odkaz]]
+- [[Funkce#Typ URL|URL]]
 - [[Funkce#Typ soubor|Soubor]]
 - [[Funkce#Typ objekt|Objekt]]
 - [[Funkce#Typ regulární výraz|Regulární výraz]]
@@ -41,8 +42,8 @@ Globální funkce se používají bez typu.
 
 `duration(value: string): duration`
 
-- Zpracuje řetězec jako dobu trvání. Formát řetězce `value` naleznete v sekci [[Syntaxe Základen#Datová aritmetika|datová aritmetika]].
-- Explicitní zpracování není potřeba při datové aritmetice (například `now() + '1d'`), ale je potřeba při provádění aritmetiky s dobami trvání (například `now() + (duration('1d') * 2)`).
+- Zpracuje řetězec jako dobu trvání. Formát řetězce `value` naleznete v sekci [[Syntaxe Základen#Aritmetika s daty|aritmetika s daty]].
+- Explicitní zpracování není potřeba při aritmetice s daty (například `now() + '1d'`), ale je potřeba při provádění aritmetiky s dobami trvání (například `now() + (duration('1d') * 2)`).
 - Při provádění aritmetiky dob trvání se skaláry musí být doba trvání vlevo. Například `duration('5h') * 2`, nikoli `2 * duration('5h')`.
 
 ### `file()`
@@ -84,9 +85,10 @@ Globální funkce se používají bez typu.
 
 ### `link()`
 
-`link(path: string | file, display?: value): Link`
+`link(path: string | file, display?: value): Link | URL`
 
 - Zpracuje řetězec `path` a vrátí objekt odkazu, který se vykreslí jako odkaz na zadanou cestu.
+- Pokud je `path` adresa URL, vrátí místo toho objekt URL.
 - Volitelně zadejte parametr `display` pro nastavení zobrazeného textu odkazu.
 
 ### `list()`
@@ -147,15 +149,15 @@ Funkce, které můžete použít s jakoukoliv hodnotou. To zahrnuje řetězce (n
 
 `any.isTruthy(): boolean`
 
-- Vrátí hodnotu převedenou na boolean.
+- Vrátí hodnotu převedenou na logickou hodnotu.
 - Příklad: `(1).isTruthy()` vrátí `true`.
 
 ### `isType()`
 
 `any.isType(type: string): boolean`
 
-- Vrátí true, pokud je hodnota zadaného typu.
-- Příklad: `"example".isType("string")` a `true.isType("boolean")` obojí vrátí true.
+- Vrátí `true`, pokud je hodnota zadaného typu.
+- Příklad: `"example".isType("string")` a `true.isType("boolean")` obojí vrátí `true`.
 
 ### `toString()`
 
@@ -166,7 +168,7 @@ Funkce, které můžete použít s jakoukoliv hodnotou. To zahrnuje řetězce (n
 
 ## Typ datum
 
-Funkce, které můžete použít s datem a časem, jako je `date("2025-05-27")`. Porovnání dat lze provádět pomocí [[Syntaxe Základen#Datová aritmetika|datové aritmetiky]].
+Funkce, které můžete použít s datem a časem, jako je `date("2025-05-27")`. Porovnání dat lze provádět pomocí [[Syntaxe Základen#Aritmetika s daty|aritmetiky s daty]].
 
 ### Pole
 
@@ -215,7 +217,7 @@ Pro data jsou k dispozici následující pole:
 
 `date.isEmpty(): boolean`
 
-- Vrátí false.
+- Vrátí `false`.
 
 ## Typ řetězec
 
@@ -232,23 +234,23 @@ Funkce, které můžete použít s posloupností znaků, jako je `"hello"`.
 `string.contains(value: string): boolean`
 
 - `value` je podřetězec, který se hledá.
-- Vrátí true, pokud řetězec obsahuje `value`.
+- Vrátí `true`, pokud řetězec obsahuje `value`.
 - Příklad: `"hello".contains("ell")` vrátí `true`.
 
 ### `containsAll()`
 
 `string.containsAll(...values: string): boolean`
 
-- `values` je jeden nebo více podřetězců k vyhledání.
-- Vrátí true, pokud řetězec obsahuje všechny `values`.
+- `values` jsou jeden nebo více podřetězců k vyhledání.
+- Vrátí `true`, pokud řetězec obsahuje všechny `values`.
 - Příklad: `"hello".containsAll("h", "e")` vrátí `true`.
 
 ### `containsAny()`
 
 `string.containsAny(...values: string): boolean`
 
-- `values` je jeden nebo více podřetězců k vyhledání.
-- Vrátí true, pokud řetězec obsahuje alespoň jednu z `values`.
+- `values` jsou jeden nebo více podřetězců k vyhledání.
+- Vrátí `true`, pokud řetězec obsahuje alespoň jeden z podřetězců v `values`.
 - Příklad: `"hello".containsAny("x", "y", "e")` vrátí `true`.
 
 ### `endsWith()`
@@ -256,14 +258,14 @@ Funkce, které můžete použít s posloupností znaků, jako je `"hello"`.
 `string.endsWith(query: string): boolean`
 
 - `query` je řetězec ke kontrole na konci.
-- Vrátí true, pokud tento řetězec končí na `query`.
+- Vrátí `true`, pokud tento řetězec končí na `query`.
 - Příklad: `"hello".endsWith("lo")` vrátí `true`.
 
 ### `isEmpty()`
 
 `string.isEmpty(): boolean`
 
-- Vrátí true, pokud řetězec nemá žádné znaky nebo není přítomen.
+- Vrátí `true`, pokud řetězec nemá žádné znaky nebo není přítomen.
 - Příklad: `"Hello world".isEmpty()` vrátí `false`.
 - Příklad: `"".isEmpty()` vrátí `true`.
 
@@ -303,7 +305,7 @@ Funkce, které můžete použít s posloupností znaků, jako je `"hello"`.
 `string.slice(start: number, end?: number): string`
 
 - `start` je počáteční index (včetně).
-- `end` je volitelný koncový index (bez něj).
+- `end` je volitelný koncový index, který se do výsledku nezahrnuje.
 - Vrátí podřetězec od `start` (včetně) do `end` (bez něj).
 - Příklad: `"hello".slice(1, 4)` vrátí `"ell"`.
 - Pokud je `end` vynechán, řez pokračuje do konce řetězce.
@@ -322,7 +324,7 @@ Funkce, které můžete použít s posloupností znaků, jako je `"hello"`.
 `string.startsWith(query: string): boolean`
 
 - `query` je řetězec ke kontrole na začátku.
-- Vrátí true, pokud tento řetězec začíná na `query`.
+- Vrátí `true`, pokud tento řetězec začíná na `query`.
 - Příklad: `"hello".startsWith("he")` vrátí `true`.
 
 ### `title()`
@@ -336,7 +338,7 @@ Funkce, které můžete použít s posloupností znaků, jako je `"hello"`.
 
 `string.trim(): string`
 
-- Odstraní mezery z obou konců řetězce.
+- Odstraní bílé znaky z obou konců řetězce.
 - Příklad: `"  hi  ".trim()` vrátí `"hi"`.
 
 ## Typ číslo
@@ -368,7 +370,7 @@ Funkce, které můžete použít s číselnými hodnotami jako `42`, `3.14`.
 
 `number.isEmpty(): boolean`
 
-- Vrátí true, pokud číslo není přítomno.
+- Vrátí `true`, pokud číslo není přítomno.
 - Příklad: `(5).isEmpty()` vrátí `false`.
 
 ### `round()`
@@ -402,23 +404,23 @@ Funkce, které můžete použít s uspořádaným seznamem prvků jako `[1, 2, 3
 `list.contains(value: any): boolean`
 
 - `value` je prvek, který se hledá.
-- Vrátí true, pokud seznam obsahuje `value`.
+- Vrátí `true`, pokud seznam obsahuje `value`.
 - Příklad: `[1,2,3].contains(2)` vrátí `true`.
 
 ### `containsAll()`
 
 `list.containsAll(...values: any): boolean`
 
-- `values` je jeden nebo více prvků k vyhledání.
-- Vrátí true, pokud seznam obsahuje všechny `values`.
+- `values` jsou jeden nebo více prvků k vyhledání.
+- Vrátí `true`, pokud seznam obsahuje všechny `values`.
 - Příklad: `[1,2,3].containsAll(2,3)` vrátí `true`.
 
 ### `containsAny()`
 
 `list.containsAny(...values: any): boolean`
 
-- `values` je jeden nebo více prvků k vyhledání.
-- Vrátí true, pokud seznam obsahuje alespoň jednu z `values`.
+- `values` jsou jeden nebo více prvků k vyhledání.
+- Vrátí `true`, pokud seznam obsahuje alespoň jeden z prvků v `values`.
 - Příklad: `[1,2,3].containsAny(3,4)` vrátí `true`.
 
 ### `filter()`
@@ -441,7 +443,7 @@ Funkce, které můžete použít s uspořádaným seznamem prvků jako `[1, 2, 3
 
 `list.isEmpty(): boolean`
 
-- Vrátí true, pokud seznam nemá žádné prvky.
+- Vrátí `true`, pokud seznam nemá žádné prvky.
 - Příklad: `[1,2,3].isEmpty()` vrátí `false`.
 
 ### `join()`
@@ -485,7 +487,7 @@ Funkce, které můžete použít s uspořádaným seznamem prvků jako `[1, 2, 3
 `list.slice(start: number, end?: number): list`
 
 - `start` je počáteční index (včetně).
-- `end` je volitelný koncový index (bez něj).
+- `end` je volitelný koncový index, který se do výsledku nezahrnuje.
 - Vrátí mělkou kopii části seznamu od `start` (včetně) do `end` (bez něj).
 - Příklad: `[1,2,3,4].slice(1,3)` vrátí `[2,3]`.
 - Pokud je `end` vynechán, řez pokračuje do konce seznamu.
@@ -522,6 +524,10 @@ Funkce, které můžete použít na odkaz. Odkazy lze vytvořit ze souboru (`fil
 
 - Vrátí `true`, pokud soubor reprezentovaný `link` má odkaz na `file`.
 
+## Typ URL
+
+Funkce, které můžete použít s adresou URL, jako je `link("https://obsidian.md")`. Adresy URL mohou používat všechny funkce [[Funkce#Typ řetězec|typu řetězec]], ale nemohou používat funkce [[Funkce#Typ odkaz|typu odkaz]].
+
 ## Typ soubor
 
 Funkce, které můžete použít se souborem v trezoru.
@@ -539,7 +545,7 @@ Pro soubory jsou k dispozici následující pole:
 | `file.ext`        | `string` | Přípona tohoto souboru.                                      |
 | `file.size`       | `number` | Velikost tohoto souboru v bajtech.                           |
 | `file.properties` | `object` | Vlastnosti poznámky tohoto souboru.                          |
-| `file.tags`       | `list`   | Štítky tohoto souboru. Zahrnuje inline štítky.               |
+| `file.tags`       | `list`   | Štítky tohoto souboru. Zahrnuje i štítky v textu.              |
 | `file.links`      | `list`   | Interní odkazy v tomto souboru.                              |
 | `file.ctime`      | `date`   | Časové razítko vytvoření tohoto souboru.                     |
 | `file.mtime`      | `date`   | Časové razítko poslední úpravy tohoto souboru.               |
@@ -557,7 +563,7 @@ Pro soubory jsou k dispozici následující pole:
 `file.hasLink(otherFile: file | string): boolean`
 
 - `otherFile` je jiný objekt souboru nebo řetězcová cesta ke kontrole.
-- Vrátí true, pokud `file` odkazuje na `otherFile`.
+- Vrátí `true`, pokud `file` odkazuje na `otherFile`.
 - Příklad: `file.hasLink(otherFile)` vrátí `true`, pokud existuje odkaz z `file` na `otherFile`.
 
 ### `hasProperty()`
@@ -570,8 +576,8 @@ Pro soubory jsou k dispozici následující pole:
 
 `file.hasTag(...values: string): boolean`
 
-- `values` je jeden nebo více názvů štítků.
-- Vrátí true, pokud soubor má některý ze štítků v `values`.
+- `values` jsou jeden nebo více názvů štítků.
+- Vrátí `true`, pokud soubor má některý ze štítků v `values`.
 - Příklad: `file.hasTag("tag1", "tag2")` vrátí `true`, pokud soubor má štítek `#tag1` nebo `#tag2`. Zahrnuje také všechny [[Tagy#Vnořené štítky|vnořené štítky]], jako `#tag1/a` nebo `#tag2/b`.
 
 ### `inFolder()`
@@ -579,7 +585,7 @@ Pro soubory jsou k dispozici následující pole:
 `file.inFolder(folder: string): boolean`
 
 - `folder` je název složky ke kontrole.
-- Vrátí true, pokud je soubor v zadané složce nebo jedné z jejích podsložek.
+- Vrátí `true`, pokud je soubor v zadané složce nebo jedné z jejích podsložek.
 - Příklad: `file.inFolder("notes")` vrátí `true`.
 
 ## Typ objekt
@@ -590,7 +596,7 @@ Funkce, které můžete použít s hodnotami objektů jako `file.properties`, kt
 
 `object.isEmpty(): boolean`
 
-- Vrátí true, pokud objekt nemá žádné vlastní vlastnosti.
+- Vrátí `true`, pokud objekt nemá žádné vlastní vlastnosti.
 - Příklad: `file.properties.isEmpty()` vrátí `true`, pokud soubor nemá žádné vlastnosti.
 
 ### `keys()`
@@ -614,5 +620,5 @@ Funkce, které můžete použít se vzorem regulárního výrazu. Příklad: `/a
 `regexp.matches(value: string): boolean`
 
 - `value` je řetězec k testování.
-- Vrátí true, pokud regulární výraz odpovídá `value`.
+- Vrátí `true`, pokud regulární výraz odpovídá `value`.
 - Příklad: `/abc/.matches("abcde")` vrátí `true`.

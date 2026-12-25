@@ -49,7 +49,7 @@ Jeśli usługa chmurowa obsługuje synchronizację w tle, niektóre z tych proce
 
 Obsidian Sync umożliwia utworzenie zdalnego sejfu, który służy jako scentralizowana pamięć masowa za pośrednictwem usługi [[Wprowadzenie do Obsidian Sync|Obsidian Sync]]. Pozwala to wybrać niemal dowolny folder na dowolnym urządzeniu do przechowywania plików — czy to na dysku zewnętrznym, w `C:\`, czy w pamięci aplikacji na Androidzie.
 
-Mamy jednak listę zalecanych lokalizacji dla Twojego lokalnego sejfu, jeśli korzystasz również z [[#Usługi synchronizacji oparte na plikach|usług synchronizacji opartych na plikach]] na tym samym urządzeniu — przede wszystkim powinno to być miejsce, które nie jest w [[Przejście na Obsidian Sync#Przenieś swój sejf z zewnętrznej usługi synchronizacji lub pamięci w chmurze|zewnętrznej usłudze synchronizacji]].
+Mamy jednak listę zalecanych lokalizacji dla Twojego lokalnego sejfu, jeśli korzystasz również z [[#Usługi synchronizacji oparte na plikach|usług synchronizacji opartych na plikach]] na tym samym urządzeniu — przede wszystkim powinno to być miejsce, które nie jest w [[Przejście na Obsidian Sync#Przenieś swój sejf poza usługę synchronizacji lub chmurę|zewnętrznej usłudze synchronizacji]].
 
 Poniższy diagram przedstawia uproszczony schemat działania Obsidian Sync:
 

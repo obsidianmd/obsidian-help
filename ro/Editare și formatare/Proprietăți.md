@@ -45,7 +45,7 @@ Odată ce un tip de proprietate este atribuit unui nume de proprietate, toate pr
 
 ### Căutarea proprietăților
 
-Proprietățile au propria [[Caută|sintaxă de căutare]] pe care o puteți folosi împreună cu alți termeni și operatori de căutare. [[Caută#Search properties|Consultați sintaxa de căutare pentru proprietăți]].
+Proprietățile au propria [[Caută|sintaxă de căutare]] pe care o puteți folosi împreună cu alți termeni și operatori de căutare. [[Caută#Caută proprietăți|Consultați sintaxa de căutare pentru proprietăți]].
 
 ### Șabloane
 
@@ -73,7 +73,7 @@ Puteți folosi [[Fragmente CSS|fragmente CSS]] pentru a schimba aspectul unor no
 
 Câteva funcții nu sunt momentan acceptate în Obsidian:
 
-- **Proprietăți imbricate**: Pentru a vizualiza proprietăți imbricate, vă recomandăm să folosiți [[Moduri de vizualizare și editare#Source mode|modul sursă]].
+- **Proprietăți imbricate**: Pentru a vizualiza proprietăți imbricate, vă recomandăm să folosiți [[Moduri de vizualizare și editare#Modul sursă|modul sursă]].
 - **Editarea în masă a proprietăților**: Pentru editare în masă aprofundată în afara [[Mod de vizualizare a proprietăților]], vă recomandăm să folosiți instrumente de editare în masă precum VSCode, scripturi și module ale comunității.
 - **Markdown în proprietăți**: Aceasta este o limitare intenționată, deoarece proprietățile sunt destinate unor informații mici, atomice, care sunt lizibile atât pentru oameni, cât și pentru mașini.
 
@@ -241,7 +241,7 @@ tags:
 ---
 ```
 
-Proprietatea `tags` este una dintre [[#Default properties|proprietățile implicite]] ale Obsidian. Consultați [[Etichete|Etichete]] pentru mai multe informații despre folosirea etichetelor în Obsidian.
+Proprietatea `tags` este una dintre [[#Proprietăți implicite|proprietățile implicite]] ale Obsidian. Consultați [[Etichete|Etichete]] pentru mai multe informații despre folosirea etichetelor în Obsidian.
 
 ### Proprietăți JSON
 
@@ -274,15 +274,15 @@ Următoarele proprietăți implicite pot fi folosite cu [[Introducere în Obsidi
 
 | Proprietate      | Descriere                                                                                                |
 | ------------- | ---------------------------------------------------------------------------------------------------------- |
-| `publish`     | Consultați [[Publică-ți conținutul#Automatically select data to publish\|Selectați automat datele de publicat]]. |
+| `publish`     | Consultați [[Publică-ți conținutul#Selectează automat datele de publicat\|Selectați automat datele de publicat]]. |
 | `permalink`   | Consultați [[Permalinkuri]].                                                                            |
-| `description` | Consultați [[Previzualizări pentru rețele sociale#Description\|Descriere]].                                               |
-| `image`       | Consultați [[Previzualizări pentru rețele sociale#Image\|Imagine]].                                                           |
-| `cover`       | Consultați [[Previzualizări pentru rețele sociale#Image\|Imagine]].                                                           |
+| `description` | Consultați [[Previzualizări pentru rețele sociale#Descriere\|Descriere]].                                               |
+| `image`       | Consultați [[Previzualizări pentru rețele sociale#Imagine\|Imagine]].                                                           |
+| `cover`       | Consultați [[Previzualizări pentru rețele sociale#Imagine\|Imagine]].                                                           |
 
 ### Proprietăți depreciate
 
-Aceste proprietăți au fost depreciate în Obsidian 1.4 și ar trebui înlocuite cu echivalentele lor moderne. Suportul pentru acestea ca [[#Default properties|proprietăți implicite]] este eliminat în Obsidian 1.9.
+Aceste proprietăți au fost depreciate în Obsidian 1.4 și ar trebui înlocuite cu echivalentele lor moderne. Suportul pentru acestea ca [[#Proprietăți implicite|proprietăți implicite]] este eliminat în Obsidian 1.9.
 
 | Proprietate | Descriere |
 |-|-|
@@ -290,4 +290,4 @@ Aceste proprietăți au fost depreciate în Obsidian 1.4 și ar trebui înlocuit
 | `alias` | Alias depreciat pentru `aliases`. |
 | `cssclass` | Alias depreciat pentru `cssclasses`. |
 
-> [!tip] Dacă trebuie să convertiți fișierele din seiful dvs. la formatul [[#Default properties|proprietăților implicite]], puteți folosi [[Convertor de format]] pentru a vă schimba seiful în masă.
+> [!tip] Dacă trebuie să convertiți fișierele din seiful dvs. la formatul [[#Proprietăți implicite|proprietăților implicite]], puteți folosi [[Convertor de format]] pentru a vă schimba seiful în masă.

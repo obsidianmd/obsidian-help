@@ -21,7 +21,7 @@ tags:
 
 ## Găsiți note folosind etichete
 
-Pentru a găsi note folosind modulul [[Caută|Căutare]], folosiți [[Caută#Search operators|operatorul de căutare]] `tag` în termenul dvs. de căutare, de exemplu `tag:#meeting`.
+Pentru a găsi note folosind modulul [[Caută|Căutare]], folosiți [[Caută#Operatori de căutare|operatorul de căutare]] `tag` în termenul dvs. de căutare, de exemplu `tag:#meeting`.
 
 Puteți căuta etichete și făcând clic pe ele în notele dvs.
 
@@ -37,7 +37,7 @@ Creați etichete imbricate folosind bare oblice (`/`) în numele etichetei, de e
 - În [[Panoul cu etichete|modul de vizualizare a etichetelor]], etichetele imbricate sunt afișate ca aparținând etichetei părinte.  
 - În [[Introducere în Baze|Baze]], etichetele imbricate sunt recunoscute de funcția [[Funcții#hasTag|`hasTag`]], astfel încât `file.hasTag("a")` se va potrivi atât cu `#a`, cât și cu `#a/b`.  
 
-Pentru a redenumi o etichetă sau a o muta sub alta, consultați [[Panoul cu etichete#Rename a tag|Redenumește o etichetă]] și [[Panoul cu etichete#Nest a tag|Imbrichează o etichetă]].
+Pentru a redenumi o etichetă sau a o muta sub alta, consultați [[Panoul cu etichete#Redenumește o etichetă|Redenumește o etichetă]] și [[Panoul cu etichete#Imbrichează o etichetă|Imbrichează o etichetă]].
 
 ## Formatul etichetelor
 
@@ -47,7 +47,7 @@ Puteți folosi oricare dintre următoarele caractere în etichetele dvs.:
 - Numere
 - Liniuță de subliniere (`_`)
 - Cratimă (`-`)
-- Bară oblică (`/`) pentru [[#Nested tags|etichete imbricate]]
+- Bară oblică (`/`) pentru [[#Etichete imbricate|etichete imbricate]]
 - Caractere Unicode acceptate în mod obișnuit, inclusiv emoji și alte simboluri
 
 Etichetele trebuie să conțină cel puțin un caracter nenumeric. De exemplu, #1984 nu este o etichetă validă, dar #y1984 este.

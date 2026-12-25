@@ -22,69 +22,58 @@ I denne guiden vil du aktivere [[Introduksjon til Obsidian Publish|Obsidian Publ
 ## Aktiver Obsidian Publish
 
 1. Åpne **[[Innstillinger]]**.
-2. Velg **Kjerneutvidelser** i sidefeltet.
-3. Aktiver **Publish**.
+2. Velg **Grunntillegg** i sidefeltet.
+3. Aktiver **Publiser**.
 
-### Åpne Publish
+### Åpne Publiser
 
-Du kan få tilgang til Publish gjennom følgende alternativer: kommandopaletten, en hurtigtast eller verktøylinjen.
+Du kan åpne Publiser fra kommandovelgeren eller med en hurtigtast. På mobil kan du også bruke båndmenyen.
 
-#### Åpne via kommandopaletten
+#### Åpne via kommandovelgeren
 
-> [!info] Dette alternativet krever at kjerneutvidelsen [[Kommandovelger]] er aktivert.
+> [!info] Dette alternativet krever at grunntillegget [[Kommandovelger]] er aktivert.
 
 **Skrivebord/nettbrett** ![[lucide-monitor-check.svg#icon]]
 
-1. Åpne **kommandopaletten** ![[lucide-terminal.svg#icon]].
-2. Skriv «Publish».
-3. Velg alternativet **Publish: Publish changes...**.
+1. Åpne **Kommandovelger** ![[lucide-terminal.svg#icon]].
+2. Skriv «Publiser».
+3. Velg alternativet **Publiser: Publiser endringer...**.
 
-Vinduet **Publish changes** vises i et nytt oppsprett.
+**Publiser endringer** åpnes i et nytt sprettoppvindu.
 
 **Mobil** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Åpne **verktøylinjen** ![[lucide-menu.svg#icon]].
-2. Åpne **kommandopaletten** ![[lucide-terminal.svg#icon]].
-3. Skriv «Publish».
-4. Velg alternativet **Publish: Publish changes...**.
+1. Åpne [[Verktøylinje]] ![[lucide-menu.svg#icon]].
+2. Åpne **Kommandovelger** ![[lucide-terminal.svg#icon]].
+3. Skriv «Publiser».
+4. Velg alternativet **Publiser: Publiser endringer...**.
 
-Menyen **Publish changes** vises som en glideopp.
+Menyen **Publiser endringer** glir opp fra bunnen av skjermen.
 
 #### Åpne via hurtigtast
 
 1. Åpne **[[Innstillinger]]**.
 2. I kategorien **Alternativer**, velg **Hurtigtaster**.
-3. I søkefeltet for hurtigtaster, skriv «Publish».
-4. Ved siden av **Publish: Publish changes...**, tilordne din foretrukne hurtigtast.
+3. I søkefeltet for hurtigtaster, skriv «Publiser».
+4. Ved siden av **Publiser: Publiser endringer...**, tilordne din foretrukne hurtigtast.
 5. Lukk **[[Innstillinger]]**.
-6. Bruk hurtigtasten din for å åpne **Publish changes**.
+6. Bruk hurtigtasten din for å åpne **Publiser endringer**.
 
-#### Åpne via verktøylinjen
+#### Åpne via båndmenyen på mobil
 
-Du kan også få tilgang til Obsidian Publish via [[Verktøylinje|verktøylinjen]].
+1. Åpne [[Verktøylinje]] ![[lucide-menu.svg#icon]].
+2. Velg ikonet **Publiser endringer** ![[lucide-send.svg#icon]].
 
-**Skrivebord/nettbrett** ![[lucide-monitor-check.svg#icon]]
-
-1. Åpne det venstre [[Sidefelt|sidefeltet]] ![[obsidian-icon-side-bar-left.svg#icon]].
-2. Velg ikonet **Publish changes** ![[lucide-send.svg#icon]].
-
-Vinduet **Publish changes** vises i et nytt oppsprett.
-
-**Mobil** ![[obsidian-icon-smartphone.svg#icon]]
-
-1. Åpne **verktøylinjen** ![[lucide-menu.svg#icon]].
-2. Velg ikonet **Publish changes** ![[lucide-send.svg#icon]].
-
-Menyen **Publish changes** vises som en glideopp.
+Menyen **Publiser endringer** glir opp fra bunnen av skjermen.
 
 ## Opprett et nytt nettsted
 
-1. [[#Åpne Publish]]
-2. I **Nettsted-ID**, skriv inn banen du ønsker for nettstedet ditt. For eksempel er et nettsted med ID-en `my-amazing-site` tilgjengelig fra `publish.obsidian.md/my-amazing-site`.
+1. [[#Åpne Publiser]]
+2. I **Nettsted-ID**, skriv inn stien du ønsker for nettstedet ditt. For eksempel er et nettsted med ID-en `my-amazing-site` tilgjengelig fra `publish.obsidian.md/my-amazing-site`.
 3. Velg **Opprett**.
 ### Angi et nettstedsnavn
 
-1. [[#Åpne Publish]]
+1. [[#Åpne Publiser]]
 2. Velg **Endre nettstedsalternativer** ![[lucide-cog.svg#icon]].
 3. I **Nettstedsnavn**, under **Generelt**, skriv inn navnet på nettstedet ditt.
 4. Velg **Lagre nettstedsinnstillinger**.
@@ -93,12 +82,12 @@ Menyen **Publish changes** vises som en glideopp.
  
 ## Velg notater å publisere
 
-1. [[#Åpne Publish]]
+1. [[#Åpne Publiser]]
 2. Velg **NY** for å se alle notatene du ikke har publisert ennå.
 3. Velg notatene du vil publisere.
 4. Velg **Publiser**.
 
-> [!abstract] **Videre lesning**: [[Publiser innholdet ditt]], [[Sikkerhet og personvern|Sikkerhet og personvern]], [[Publish-begrensninger|Publish-begrensninger]]
+> [!abstract] **Videre lesning**: [[Publiser innholdet ditt]], [[Sikkerhet og personvern]], [[Publish-begrensninger]]
 
 Du har konfigurert et Obsidian Publish-nettsted og publisert dine første notater. Gå til nettstedsadressen du konfigurerte tidligere i denne guiden, og begynn å dele den med leserne dine.
 

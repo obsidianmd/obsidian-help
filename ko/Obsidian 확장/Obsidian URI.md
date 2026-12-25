@@ -52,7 +52,7 @@ Obsidian은 활성 노트에 대한 `open` URI를 자동으로 생성할 수 있
 다음 방법 중 하나로 Obsidian URL을 복사할 수 있어요.
 
 - [[명령어 팔레트]]에서 **Obsidian URL 복사**를 선택하세요.
-- 노트에서 **다른 옵션** ![[lucide-more-horizontal.svg#icon]]을 선택한 다음 **경로 복사 → Obsidian URL로**를 선택하세요. [[더 보기 메뉴]]를 참조하세요.
+- 노트에서 **다른 옵션** ![[lucide-more-horizontal.svg#icon]]을 선택한 다음 **경로 복사 → Obsidian URL로**를 선택하세요. [[다른 옵션 메뉴|더 보기 메뉴]]를 참조하세요.
 - 데스크톱에서 [[파일 탐색기]]의 파일을 마우스 오른쪽 버튼으로 클릭한 다음 **경로 복사 → Obsidian URL로**를 선택하세요.
 
 ### 매개변수

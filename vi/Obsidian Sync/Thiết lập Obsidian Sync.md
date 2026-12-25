@@ -53,7 +53,7 @@ Trong phần này, bạn sẽ tạo một [[Kho lưu trữ cục bộ và từ x
 ### Kết nối với kho từ xa
 
 1. Chọn **Kết nối** bên cạnh kho vừa tạo.
-2. Nhập mật khẩu bạn đã cấu hình cho kho trong trường **Mật khẩu mã hóa** nếu bạn đã chọn [[Obsidian Sync/Bảo mật và quyền riêng tư#Mã hóa đầu cuối có nghĩa là gì?|mã hóa đầu cuối]].
+2. Nhập mật khẩu bạn đã cấu hình cho kho trong trường **Mật khẩu mã hóa** nếu bạn đã chọn [[Obsidian Sync/Bảo mật và quyền riêng tư#Mã hóa đầu cuối nghĩa là gì?|mã hóa đầu cuối]].
 3. Chọn **Mở khóa hòm lưu trữ**.
 4. **Chưa bắt đầu đồng bộ ngay.** Kiểm tra cài đặt đồng bộ trong [[#Điều chỉnh cài đặt Obsidian Sync|điều chỉnh cài đặt Obsidian Sync]].
     - Nếu bạn muốn bắt đầu đồng bộ ngay lập tức, chuyển sang [[#Bắt đầu đồng bộ với Obsidian Sync|bắt đầu đồng bộ với Obsidian Sync]].

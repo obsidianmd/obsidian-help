@@ -90,7 +90,7 @@ På mobil viser markering af tekst i en PDF din enheds standard tekstmenu. **Kop
 
 ## Indlejr en PDF
 
-For at vise en PDF inde i en note, se hvordan du [[Indlejr filer#Indlejr en PDF i en note|indlejrer en PDF i en note]]. En indlejret PDF har den samme værktøjslinje som fremviseren. Vælg **Rediger denne blok** for at ændre indlejringslinket.
+For at vise en PDF inde i en note, se hvordan du [[Indlejr filer#Indlejer et PDF dokument|indlejrer en PDF i en note]]. En indlejret PDF har den samme værktøjslinje som fremviseren. Vælg **Rediger denne blok** for at ændre indlejringslinket.
 
 ## Eksportér en note til PDF
 

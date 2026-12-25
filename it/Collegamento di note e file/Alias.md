@@ -9,7 +9,7 @@ Se vuoi fare riferimento a un file utilizzando nomi diversi, considera l'aggiunt
 
 Usa gli alias per cose come acronimi, soprannomi o per fare riferimento a una nota in una lingua diversa.
 
-Se stai solo cercando di cambiare l'aspetto di un collegamento in un punto specifico, consulta invece come [[Collegamenti interni#Modificare il testo visualizzato del collegamento|Modificare il testo visualizzato del collegamento]].
+Se stai solo cercando di cambiare l'aspetto di un collegamento in un punto specifico, consulta invece come [[Collegamenti interni#Cambiare il testo visualizzato del collegamento|Modificare il testo visualizzato del collegamento]].
 
 ![[Collegamenti interni#^callout-internal-links-link-text]]
 

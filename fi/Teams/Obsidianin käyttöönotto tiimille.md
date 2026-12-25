@@ -23,7 +23,7 @@ Näitä aiheita koskeviin tietoturvakysymyksiin löydät vastauksia sivulta [[Ti
 
 ### Asetuskansiot
 
-[[Asetuskansio]] on paikka, johon Obsidianin [[Sanasto#Holvi|holvi]] tallentaa sovelluksen asetukset. Oletuksena tämä kansio on nimeltään `.obsidian`, mutta voit joustavasti [[Asetuskansio#Vaihda asetuskansio|vaihtaa asetuskansion]] nimen mieltymyksesi mukaan.
+[[Asetuskansio]] on paikka, johon Obsidianin [[Sanasto#Holvi|holvi]] tallentaa sovelluksen asetukset. Oletuksena tämä kansio on nimeltään `.obsidian`, mutta voit joustavasti [[Asetuskansio#Asetuskansion muuttaminen|vaihtaa asetuskansion]] nimen mieltymyksesi mukaan.
 
 Suosittelemme luomaan standardoidun pohjan asetuskansiosta, joka otetaan käyttöön tiimisi laitteilla.
 
@@ -41,7 +41,7 @@ Suosittelemme luomaan standardoidun pohjan asetuskansiosta, joka otetaan käytt�
 
 ## Usein kysytyt kysymykset
 
-Tilin hallintaan ja tietoturvaan liittyvissä kysymyksissä tutustu osioon [[Tietoturvanäkökohdat tiimeille#Tilin tietoturva|tilin tietoturva]].
+Tilin hallintaan ja tietoturvaan liittyvissä kysymyksissä tutustu osioon [[Tietoturvanäkökohdat tiimeille#Tilin turvallisuus|tilin tietoturva]].
 
 ### Käyttöönotto
 

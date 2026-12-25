@@ -51,7 +51,7 @@ O Obsidian pode construir um URI `open` para a nota ativa, para que não tenha d
 
 Pode copiar o URL do Obsidian de qualquer uma destas formas.
 
-- Na [[Paleta de comandos]], selecione **Copiar endereço do Obsidian**.
+- Na [[Paleta de comando|Paleta de comandos]], selecione **Copiar endereço do Obsidian**.
 - Na nota, selecione **Mais opções** ![[lucide-more-horizontal.svg#icon]], e depois selecione **Copiar caminho → como URL do Obsidian**. Veja [[Menu de mais opções]].
 - No desktop, clique com o botão direito num ficheiro no [[Explorador de ficheiros]], e depois selecione **Copiar caminho → como URL do Obsidian**.
 

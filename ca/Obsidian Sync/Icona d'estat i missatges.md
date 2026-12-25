@@ -112,7 +112,7 @@ Aquest error pot produir-se en aquests casos:
 2. La subscripció de Sync ha estat inactiva durant més de 30 dies, provocant l'eliminació de la cambra remota.
 3. La subscripció s'ha cancel·lat o reemborsat, resultant en l'eliminació de la cambra remota.
 
-En aquests casos, hauràs de [[Configurar Obsidian Sync#Desconnectar-se d'una cambra remota|desconnectar-te de la cambra remota]] i [[Configurar Obsidian Sync#Crear una nova cambra remota|crear una nova cambra remota]], assegurant que les teves dades locals es conserven.
+En aquests casos, hauràs de [[Configurar Obsidian Sync#Desconnecta d'una cambra remota|desconnectar-te de la cambra remota]] i [[Configurar Obsidian Sync#Crea una nova cambra remota|crear una nova cambra remota]], assegurant que les teves dades locals es conserven.
 
 **Failed to authenticate: Your subscription to Obsidian Sync has expired**
 El teu compte ara es troba en un estat completament expirat perquè no hem pogut processar el pagament registrat.

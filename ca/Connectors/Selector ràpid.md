@@ -2,7 +2,7 @@
 permalink: plugins/quick-switcher
 description: Commutador ràpid és un connector bàsic que us permet cercar i obrir notes utilitzant només el teclat.
 ---
-El Selector ràpid és un [[Connectors principals|connector principal]] que et permet cercar i obrir notes utilitzant només el teclat.
+El Selector ràpid és un [[Connectors principals|connector bàsic]] que et permet cercar i obrir notes utilitzant només el teclat.
 
 ## Obrir el Selector ràpid
 
@@ -37,7 +37,7 @@ Pots obrir la nota seleccionada en una pestanya nova prement `Ctrl+Enter` (o `Cm
 Pots executar una acció sobre un fitxer, com ara canviar-li el nom o moure'l, sense obrir-lo primer.
 
 1. [[#Obrir el Selector ràpid]] i cerca el fitxer.
-2. Prem la fletxa `Dreta` per cercar al menú del fitxer. A l'iPhone amb la [[Aplicació mòbil#Native interface|interfície nativa]], llisca cap a l'esquerra sobre el fitxer.
+2. Prem la fletxa `Dreta` per cercar al menú del fitxer. A l'iPhone amb la [[Aplicació mòbil#Interfície nativa|interfície nativa]], llisca cap a l'esquerra sobre el fitxer.
 3. Escriu per trobar una acció i després selecciona-la o prem `Enter`.
 
 Per cercar al menú del fitxer actiu, executa **Selector ràpid: Cerca al menú del fitxer actual** des de la [[Paleta d'ordres|paleta d'ordres]].

@@ -18,7 +18,7 @@ Bara de instrumente a editorului este rândul de butoane de deasupra tastaturii.
 
 Implicit, aceasta conține următoarele butoane:
 
-- ![[lucide-paperclip.svg#icon]] **Inserați un atașament** adaugă un fișier, desen, scanare sau fotografie. Vezi [[Atașamente#Adaugă un atașament pe mobil|Adaugă un atașament pe mobil]].
+- ![[lucide-paperclip.svg#icon]] **Inserați un atașament** adaugă un fișier, desen, scanare sau fotografie. Vezi [[Atașamente#Adăugați un atașament pe mobil|Adaugă un atașament pe mobil]].
 - ![[lucide-command.svg#icon]] **Comenzi** deschide o listă de comenzi în care poți căuta.
 - ![[lucide-link.svg#icon]] **Adăugați legătură** adaugă o [[Legături interne|legătură internă]]. Apasă lung pe buton pentru a adăuga în schimb o încorporare sau o legătură externă.
 - ![[lucide-undo-2.svg#icon]] **Anulează** și ![[lucide-redo-2.svg#icon]] **Refă** navighează înapoi și înainte prin editările tale.

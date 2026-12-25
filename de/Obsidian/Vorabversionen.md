@@ -28,7 +28,7 @@ Um Anweisungen zur Installation von Vorabversionen auf deinem mobilen Gerät zu 
 
 1. Lade [Discord](<https://discord.com>) herunter und installiere es.
 2. Tritt dem [Obsidian Discord-Server](https://discord.gg/obsidianmd) bei.
-3. [[Catalyst-Lizenz#Dein Discord-Abzeichen erhalten|Erhalte dein Discord-Abzeichen]], um Zugang zu Insider-Kanälen zu bekommen.
+3. [[Catalyst-Lizenz#Discord-Badge erhalten|Erhalte dein Discord-Abzeichen]], um Zugang zu Insider-Kanälen zu bekommen.
 4. Im Kanal `#insider-welcome` findest du Anweisungen zum Zugriff auf deinen Download basierend auf deinem Gerätetyp.
 
 ## Probleme und anderes Feedback melden
@@ -56,7 +56,7 @@ Um Vorabversionen zu deaktivieren und zur zuletzt installierten öffentlichen Ve
    - Mac: `~/Library/Application Support/obsidian/obsidian-VERSION.asar`
    - Linux: `~/.config/obsidian/obsidian-VERSION.asar`
 4. Starte Obsidian neu.
-5. Falls Obsidian danach nicht auf der neuesten öffentlichen Version ist, aktualisiere die [[Obsidian aktualisieren#Installer-Aktualisierungen|Installer-Version]].
+5. Falls Obsidian danach nicht auf der neuesten öffentlichen Version ist, aktualisiere die [[Obsidian aktualisieren#Aktualisierungen des Installationsprogramms|Installer-Version]].
 
 ## Auf mobilen Geräten zu öffentlichen Versionen zurückkehren
 

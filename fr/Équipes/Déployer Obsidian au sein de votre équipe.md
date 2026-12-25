@@ -25,7 +25,7 @@ Pour les questions liées à la sécurité concernant ces sujets, veuillez consu
 
 ### Dossiers de configuration
 
-Le [[Dossier de configuration]] est l'endroit où un [[Glossaire#Coffre|coffre]] Obsidian stocke ses paramètres d'application. Par défaut, ce dossier est nommé `.obsidian`, mais vous avez la possibilité de [[Dossier de configuration#Modifier votre dossier de configuration|modifier le nom du dossier de configuration]] selon vos préférences.
+Le [[Dossier de configuration]] est l'endroit où un [[Glossaire#Coffre|coffre]] Obsidian stocke ses paramètres d'application. Par défaut, ce dossier est nommé `.obsidian`, mais vous avez la possibilité de [[Dossier de configuration#Changer votre dossier de configuration|modifier le nom du dossier de configuration]] selon vos préférences.
 
 Nous recommandons de créer un modèle standardisé du dossier de configuration à déployer sur les appareils de votre équipe.
 
@@ -43,7 +43,7 @@ Les [[Extraits CSS|Extraits]] sont de petits fichiers `.css` qui modifient visue
 
 ## Questions fréquentes
 
-Pour les questions sur la gestion des comptes et la sécurité, veuillez consulter [[Considérations de sécurité pour les équipes#Sécurité des comptes|sécurité des comptes]].
+Pour les questions sur la gestion des comptes et la sécurité, veuillez consulter [[Considérations de sécurité pour les équipes#Sécurité du compte|sécurité des comptes]].
 
 ### Déploiement
 

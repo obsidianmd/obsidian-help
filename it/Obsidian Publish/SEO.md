@@ -27,7 +27,7 @@ I metadati delle pagine possono essere personalizzati utilizzando le [[Propriet√
 
 | Propriet√†     | Descrizione                                                                                                       |
 | ------------- | ----------------------------------------------------------------------------------------------------------------- |
-| `publish`     | Vedi [[Pubblicare i contenuti#Selezionare automaticamente le note da pubblicare\|Selezionare automaticamente le note da pubblicare]]. |
+| `publish`     | Vedi [[Pubblicare i contenuti#Selezionare automaticamente i dati da pubblicare\|Selezionare automaticamente le note da pubblicare]]. |
 | `permalink`   | Vedi [[Permalinks\|Permalink]].                                                                                   |
 | `description` | Vedi [[Anteprime link per social media#Descrizione\|Descrizione]].                                                     |
 | `image`       | Vedi [[Anteprime link per social media#Immagine\|Immagine]].                                                           |

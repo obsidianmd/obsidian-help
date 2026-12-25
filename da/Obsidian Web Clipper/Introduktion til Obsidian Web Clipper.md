@@ -8,12 +8,9 @@ cssclasses:
   - list-cards-mobile-full
 permalink: web-clipper
 ---
-Obsidian Web Clipper er en gratis browserudvidelse, som gør dig i stand til at markere websider og gemme deres indhold i din boks.
+Obsidian Web Clipper er en gratis browserudvidelse, som gør dig i stand til at fremhæve websider og gemme deres indhold i din boks.
 
-> [!warning]- Kræver Obsidian 1.7.2 eller nyere
-> Web Clipper afhænger af funktioner, der er tilføjet til [[Obsidian URI]]-formatet i Obsidian 1.7.2. Sørg for, at du benytter Obsidian 1.7.2 eller nyere.
-
-## Installér Web Clipper
+## Installer Web Clipper
 
 Hent Obsidian Web Clipper-udvidelsen fra det officielle katalog for din browser:
 
@@ -31,15 +28,15 @@ Hent Obsidian Web Clipper-udvidelsen fra det officielle katalog for din browser:
 - [[Klip websider]]
 	- Kom i gang og lær, hvordan du gemmer indhold fra sider.
 - [[Fremhævning|Fremhævning]]
-	- Fremhæv vigtige passager og vælg elementer, du vil gemme.
+	- Fremhæv vigtige passager og markér elementer, du vil gemme.
 - [[Læser|Læser]]
 	- Læs websider i en ren, distraktionsfri visning.
 - [[Fortolker|Fortolker]]
 	- Brug naturlige sprogkommandoer til at indfange og ændre data på en side.
 - [[Fejlfinding af Web Clipper|Fejlfinding]]
 	- Løs almindelige problemer med Web Clipper.
-- [[Obsidian Web Clipper/Skabeloner|Skabeloner]]
-	- Opret tilpassede skabeloner til specifikke websteder.
+- [[Skabeloner|Skabeloner]]
+	- Opret brugerdefinerede skabeloner til specifikke websteder.
 - [[Variabler]]
 	- Forudfyld sidedata i din skabelon.
 - [[Filtre]]

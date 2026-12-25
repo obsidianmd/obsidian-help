@@ -6,7 +6,7 @@ description: Aflați despre barele laterale stânga și dreapta din Obsidian și
 ---
 Obsidian are două bare laterale: o bară laterală stângă și o bară laterală dreaptă. Barele laterale conțin file create de module, precum [[Referințe]], [[Legături de ieșire]] și [[Exploratorul de fișiere]]. Pe desktop, puteți, de asemenea, să trageți notele în bara laterală pentru a le păstra vizibile alături de editorul dvs. principal. 
 
-Pe desktop și tabletele mai mari, bara laterală stângă include [[Panglică]]. Pe mobil și tabletele mai mici, barele laterale sunt [[#Deschiderea barelor laterale ascunse|restrânse implicit]]. 
+Pe desktop și tabletele mai mari, bara laterală stângă poate afișa și [[Panglică|panglica]]. Pe mobil și tabletele mai mici, barele laterale sunt [[#Deschiderea barelor laterale ascunse|restrânse implicit]].
 
 ## Deschiderea barelor laterale ascunse
 
@@ -24,7 +24,7 @@ Pe mobil și tabletele mai mici, puteți deschide barele laterale ascunse în ur
 
 ## File
 
-Implicit, modulele creează file noi în loc de [[#Tab groups]] noi.
+Implicit, modulele creează file noi în loc de [[#Grupuri de file|grupuri de file]] noi.
 
 Puteți comuta între file selectând pictograma. Un indiciu apare pentru a vă ajuta să identificați filele.
 
@@ -34,7 +34,7 @@ Puteți comuta între file selectând pictograma. Un indiciu apare pentru a vă 
 
 Există mai multe modalități de a adăuga file în barele laterale:
 
-- **Activați un modul**: Multe module creează automat file în bara laterală atunci când sunt activate. Accesați **Setări → Module comunitare** (sau **Module de bază**) și activați modulul pentru fila pe care o doriți.
+- **Activați un modul**: Multe module creează automat file în bara laterală atunci când sunt activate. Accesați **Setări → Module comunitare** (sau **Module integrate**) și activați modulul pentru fila pe care o doriți.
 - **Rulați o comandă**: Folosiți [[Paleta de comenzi]] pentru a căuta comenzi care deschid file specifice. De exemplu, căutați „Referințe” sau „Legături de ieșire” pentru a deschide acele file.
 - **Trageți o notă** (doar pe desktop): Pe desktop, puteți trage o notă din [[Exploratorul de fișiere]] sau dintr-o filă de editor în bara laterală pentru a o deschide acolo.
 

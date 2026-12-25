@@ -23,12 +23,12 @@ Overvej at bruge [[Permalinks]] til at definere permanente URL'er på dit webste
 
 ### Metadata
 
-Sidemetadata kan tilpasses ved hjælp af [[Egenskaber#Egenskaber for Obsidian Publish|Egenskaber]], hvilket kan være nyttigt til [[Forhåndsvisning af links på sociale medier|kort til deling på sociale medier]].
+Sidemetadata kan tilpasses ved hjælp af [[Redigering og formatering/Egenskaber#Egenskaber for Obsidian Publish|Egenskaber]], hvilket kan være nyttigt til [[Forhåndsvisning af links på sociale medier|kort til deling på sociale medier]].
 
 | Egenskab      | Beskrivelse                                                                                                       |
 | ------------- | ----------------------------------------------------------------------------------------------------------------- |
-| `publish`     | Se [[Udgiv dit indhold#Automatically select data to publish\|Vælg automatisk data til udgivelse]]. |
+| `publish`     | Se [[Udgiv dit indhold#Vælg automatisk data til udgivelse\|Vælg automatisk data til udgivelse]]. |
 | `permalink`   | Se [[Permalinks\|Permalinks]].                                                                                   |
-| `description` | Se [[Forhåndsvisning af links på sociale medier#Description\|Beskrivelse]].                                                      |
-| `image`       | Se [[Forhåndsvisning af links på sociale medier#Image\|Billede]].                                                                  |
-| `cover`       | Se [[Forhåndsvisning af links på sociale medier#Image\|Billede]].                                                                  |
+| `description` | Se [[Forhåndsvisning af links på sociale medier#Beskrivelse\|Beskrivelse]].                                                      |
+| `image`       | Se [[Forhåndsvisning af links på sociale medier#Billede\|Billede]].                                                                  |
+| `cover`       | Se [[Forhåndsvisning af links på sociale medier#Billede\|Billede]].                                                                  |

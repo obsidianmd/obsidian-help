@@ -88,8 +88,8 @@ Uanset om det er offer for, eller vidne til en overtrædelse af Obsidian [[Fæll
 
 Rapporter hændelsen i et af de følgende fællesskabs kanaler:
 
-- [[Fællesskabets adfærdskodeks#Rapporter overtrædelser på Discord]]
-- [[Fællesskabets adfærdskodeks#Rapporter overtrædelser i vores forum]]
+- [[Fællesskabets adfærdskodeks#Rapportér overtrædelser på Discord]]
+- [[Fællesskabets adfærdskodeks#Rapportér overtrædelser i forummet]]
 
 ## Bidrag til Obsidian
 

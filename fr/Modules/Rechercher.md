@@ -12,6 +12,8 @@ Rechercher est un [[Modules principaux|module principal]] qui vous aide à trouv
 
 Par défaut, vous pouvez trouver Rechercher dans la barre latérale gauche ![[lucide-search.svg#icon]]. Vous pouvez également ouvrir Rechercher en appuyant sur `Ctrl+Shift+F` (Windows/Linux) ou `Command+Shift+F` (macOS).
 
+Pour rechercher uniquement dans la note active, utilisez [[Trouver et remplacer]].
+
 - **Rechercher le texte sélectionné** : Si vous sélectionnez du texte dans l'éditeur et ouvrez Rechercher avec le raccourci clavier, Rechercher vous affiche les résultats pour le texte sélectionné.
 - **Rechercher des termes récents** : Ouvrez Rechercher avec un terme de recherche vide pour lister les termes de recherche récents. Cliquez sur l'un d'entre eux pour réutiliser le terme de recherche.
 
@@ -20,10 +22,10 @@ Par défaut, vous pouvez trouver Rechercher dans la barre latérale gauche ![[lu
 
 ## Termes de recherche
 
-Un terme de recherche est le mot ou la phrase que vous saisissez dans le champ de recherche. Apprendre à écrire des termes de recherche efficacement peut vous aider à trouver rapidement ce que vous cherchez, même dans de grands coffres. Obsidian recherche uniquement dans le contenu des notes et des canvas.
+Un terme de recherche est le mot ou la phrase que vous saisissez dans le champ de recherche. Apprendre à écrire des termes de recherche efficacement peut vous aider à trouver rapidement ce que vous cherchez, même dans de grands coffres. Obsidian recherche uniquement dans le contenu des notes et des fichiers Canvas.
 
 > [!tip]- Rechercher des chemins et noms de fichiers
-> Par défaut, vous ne pouvez rechercher que les chemins et noms de fichiers des notes et des canvas. Pour rechercher un chemin ou un nom de fichier de n'importe quel fichier dans le coffre, utilisez l'opérateur `path` ou `file`.
+> Par défaut, vous ne pouvez rechercher que les chemins et noms de fichiers des notes et des fichiers Canvas. Pour rechercher un chemin ou un nom de fichier de n'importe quel fichier dans le coffre, utilisez l'opérateur `path` ou `file`.
 
 Chaque mot du terme de recherche est mis en correspondance indépendamment dans chaque fichier. Pour rechercher une expression exacte, entourez-la de guillemets, par exemple `"star wars"`. Pour rechercher du texte entre guillemets au sein d'une expression exacte, vous pouvez _échapper_ les guillemets en ajoutant une barre oblique inverse (`\`) devant le guillemet, par exemple `"they said \"hello\" to each other"`.
 
@@ -121,16 +123,16 @@ Les options suivantes sont disponibles :
 - Pertinence
 - Nom de fichier (A à Z)
 - Nom de fichier (Z à A)
-- Date de modification (récent à ancien)
-- Date de modification (ancien à récent)
-- Date de création (récent à ancien)
-- Date de création (ancien à récent)
+- Date de modification (plus récent au plus ancien)
+- Date de modification (plus ancien au plus récent)
+- Date de création (plus récent au plus ancien)
+- Date de création (plus ancien au plus récent)
 
 ## Copier les résultats de recherche
 
 1. Saisissez un [[#Termes de recherche|terme de recherche]].
 2. Sous le champ de recherche, sélectionnez l'icône des trois points à côté du nombre de résultats.
-3. Sélectionnez **Copier les résultats de recherche**.
+3. Sélectionnez **Copier le résultat de la recherche**.
 
 ## Utiliser des expressions régulières
 

@@ -231,7 +231,7 @@ Voegt twee spaties toe vóór elke enkele regelovergang, zodat de regelovergange
 Omsluit tekst met markeringsmarkeringen.
 
 - `"Remember this"|highlight` retourneert `==Remember this==`.
-- Voeg een [[Basis opmaaksyntaxis#Markeringskleuren|markeringskleur]] toe met `red`, `orange`, `yellow`, `green`, `blue` of `purple`, bijv. `"Remember this"|highlight:blue` retourneert `==🔵Remember this==`.
+- Voeg een [[Basis opmaaksyntaxis#Markeerkleuren|markeringskleur]] toe met `red`, `orange`, `yellow`, `green`, `blue` of `purple`, bijv. `"Remember this"|highlight:blue` retourneert `==🔵Remember this==`.
 
 ### `hr`
 

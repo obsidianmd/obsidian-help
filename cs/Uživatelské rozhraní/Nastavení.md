@@ -14,13 +14,13 @@ V [[Postranní panel#Otevření skrytých postranních panelů|postranním panel
 
 ### Mobilní zařízení
 
-V postranním panelu vyberte **[[Nastavení]]** ![[lucide-cog.svg#icon]]. Nastavení se otevře jako list přes aplikaci.
+V postranním panelu vyberte **[[Nastavení]]** ![[lucide-cog.svg#icon]]. Nastavení se otevře v panelu překrývajícím aplikaci.
 
 ## Organizace nastavení
 
 Nastavení jsou rozdělena do následujících kategorií:
 
-- **Nastavení** — Základní nastavení aplikace včetně [[#Obecné]], [[#Editor]], [[#Soubory a odkazy]], [[#Vzhled]] a [[#Klávesové zkratky]].
+- **Nastavení** — Základní nastavení aplikace včetně [[#Obecné]], [[#Editor]], [[#Soubory a odkazy]], [[#Vzhled]], [[#Rozhraní]] a [[#Klávesové zkratky]].
 - **[[Základní pluginy]]** — Vestavěné pluginy dodávané s Obsidian.
 - **[[Komunitní pluginy]]** — Pluginy třetích stran instalované z komunity.
 
@@ -36,7 +36,7 @@ V horní části stránky si můžete zobrazit aktuální verzi Obsidian a verzi
 
 Když je zapnuto, Obsidian automaticky kontroluje nové verze a upozorní vás, když jsou dostupné aktualizace.
 
-**Dostávat insider buildy**
+**Dostávat verze s předběžným přístupem**
 
 Automaticky aktualizovat na nejnovější [[Verze s předběžným přístupem]]. Tyto verze obsahují nové funkce, ale mohou být méně stabilní.
 
@@ -57,9 +57,9 @@ Spravujte svůj účet a licence Obsidian.
 
 **Váš účet**
 
-Zobrazte informace o svém účtu, včetně uživatelského jména a e-mailu. Vyberte **[Spravovat](https://obsidian.md/account)** pro přístup k nastavení účtu, nebo vyberte **Log Out** pro odhlášení z aplikace.
+Zobrazte informace o svém účtu, včetně uživatelského jména a e-mailu. Vyberte **[Spravovat](https://obsidian.md/account)** pro přístup k nastavení účtu, nebo vyberte **Odhlásit se** pro odhlášení z aplikace.
 
-**Licence Catalyst**
+**Catalyst licence**
 
 Zobrazte stav vaší licence Catalyst. Pokud máte aktivní [[Catalyst licence|licenci Catalyst]], zde se zobrazí vaše úroveň licence.
 
@@ -82,6 +82,10 @@ Zvolte, jak se v aplikaci zobrazují data a časy, například ve [[Vlastnosti|v
 
 Když je zapnuto, Obsidian zobrazí upozornění, pokud je spuštění neobvykle pomalé. Upozornění obsahuje diagnostické informace o tom, co způsobuje zpoždění. Vyberte ikonu časovače ![[lucide-timer.svg#icon]] vedle tohoto nastavení pro [[Nápověda a podpora#Kontrola doby spuštění|kontrolu doby spuštění]].
 
+#### Hardwarová akcelerace
+
+Zapne hardwarovou akceleraci, která využívá GPU pro plynulejší chod aplikace Obsidian. Pokud ji vypnete, výkon aplikace může být výrazně snížen, ale může to vyřešit některé vzácné problémy.
+
 ## Editor
 
 Stránka Editor obsahuje nastavení pro zobrazení a úpravu poznámek.
@@ -98,11 +102,15 @@ Výchozí zobrazení, ve kterém se otevře nová karta souboru Markdown. Možno
 - **Úpravy** — Formátuje Markdown během psaní. Viz [[Zobrazení a režim úprav#Živý náhled|Živý náhled]].
 - **Zdroj** — Zobrazí veškerou syntaxi Markdownu. Viz [[Zobrazení a režim úprav#Režim zdroje|Režim zdrojového kódu]].
 
-### Editor status
+### Zobrazit režim úprav ve stavovém řádku
 
 Zobrazí přepínač režimu úprav ve [[Stavový řádek|stavovém řádku]].
 
 ### Zobrazení
+
+#### Název v poznámce
+
+Zobrazí název souboru jako upravitelný nadpis přímo nad obsahem souboru. Název v poznámce funguje jako nadpis v rámci Obsidian, ale nepřidává nadpis do vaší poznámky.
 
 #### Čitelná délka řádku
 
@@ -110,49 +118,49 @@ Omezit maximální délku řádku. Na obrazovku se vleze méně informací, ale 
 
 #### Striktní zalomení řádku
 
-Specifikace Markdown ignorují jednoduché [[Základní syntaxe formátování#Zalomení řádku|zalomení řádku]] v režimu čtení. Vypněte toto nastavení, aby byla jednoduchá zalomení řádku viditelná.
+Specifikace Markdown ignorují jednoduché [[Základní syntaxe formátování#Zalomení řádků|zalomení řádku]] v režimu čtení. Vypněte toto nastavení, aby byla jednoduchá zalomení řádku viditelná.
 
 #### Vlastnosti v dokumentu
 
 Zvolte, jak se [[Vlastnosti|vlastnosti]] zobrazují v horní části poznámek. Vyberte **zdroj** pro zobrazení vlastností jako surový YAML.
 
-#### Srolovatelné nadpisy
+#### Sbalitelné nadpisy
 
 [[Sbalování|Sbalí]] veškerý obsah pod nadpisem po výběru ikony sbalení vedle něj.
 
-### Srolovatelné odsazení
+### Sbalitelné odsazení
 
 [[Sbalování|Sbalí]] část odsazení, například seznamy, po výběru ikony sbalení.
 
-#### Čísla řádků
+#### Zobrazit čísla řádků
 
 Zobrazení čísla řádku v levém žlábku.
 
-#### Odsazovací návod
+#### Zobrazit vodicí linku odsazení
 
 Zobrazit vertikální vztahové čáry mezi odrážkami pro vizuální orientaci.
 
-#### Zprava-doleva (RTL)
+#### Zprava doleva (RTL)
 
-Nastavuje směr poznámek, které se mají zobrazit zprava-doleva.
+Nastaví výchozí směr textu poznámek zprava doleva.
 
 #### Automatické spárování závorek
 
-Automaticky spáruje závorky a citace.
+Automaticky spáruje závorky a uvozovky.
 
-#### Automatické spárování pomocí Markdown syntaxe
+#### Automatické spárování Markdown syntaxe
 
-Automaticky spárujte symboly pro tučné písmo a kurzívu.
+Automaticky spáruje symboly pro tučné písmo, kurzívu, kód a další.
 
-#### Inteligentní odsazení seznamů
+#### Inteligentní seznamy
 
-Postará se o odsazení a očíslování seznamů za vás.
+Automaticky nastaví odsazení a správně umístí položky seznamu.
 
-#### Používat odrážky
+#### Odsazovat tabulátory
 
 Použijte tabulátory pro odsazení stisknutím klávesy Tab. Vypněte toto nastavení pro odsazení pomocí 4 mezer.
 
-#### Automaticky konvertovat HTML
+#### Konvertovat vložené HTML do Markdownu
 
 Automaticky konvertovat HTML na Markdown při vkládání a přetahování z webových stránek.
 
@@ -162,27 +170,27 @@ Použijte `Ctrl/Cmd+Shift+V` pro vložení HTML bez konverze.
 
 #### Kontrola pravopisu
 
-Spustit kontrolu pravopisu. Vyberte ikonu ozubeného kola pro odstranění uložených položek z vlastního slovníku.
+Zapnout kontrolu pravopisu. Vyberte ikonu ozubeného kola pro odstranění uložených položek z vlastního slovníku.
 
 #### Jazyky kontroly pravopisu
 
 **Windows a Linux:**
 
-Zvolte jazyk kontroly pravopisu. Vyberte ikonu plus (+) pro přidání jazyků. Pro odebrání jazyka vyberte X vedle něj.
+Zvolte jazyky kontroly pravopisu. Vyberte ikonu plus (+) pro přidání jazyků. Pro odebrání jazyka vyberte X vedle něj.
 
 **macOS:**
 
 Nativní kontrola pravopisu automaticky detekuje jazyk používaný operačním systémem.
 
-#### Velikost tabulátoru
+#### Vizuální šířka odsazení
 
-Množství mezer kterému odpovídá tabulátor.
+Množství mezer, kterému odpovídá tabulátor.
 
 ### Rozšířené
 
 #### Vim klávesové zkratky
 
-Umožní použití Vim klávesových zkratek v zdrojovém editoru.
+Umožní použití Vim klávesových zkratek při úpravách.
 
 ## Soubory a odkazy
 
@@ -190,9 +198,9 @@ Stránka Soubory a odkazy obsahuje nastavení pro správu souborů, odkazů a ch
 
 ### Výchozí umístění nové poznámky
 
-Specifikujte kde se mají vytvářet nové poznámky. Možnosti zahrnují:
+Kam se umisťují nově vytvořené poznámky. Možnosti zahrnují:
 
-- **Kořen trezoru** — Poznámky se vytvářejí v kořenu vašeho trezoru.
+- **Složka trezoru** — Poznámky se vytvářejí v kořenu vašeho trezoru.
 - **Stejná složka ve které je aktuální soubor** — Poznámky se vytvářejí ve stejné složce jako aktuálně aktivní poznámka.
 - **Ve složce specifikované níže** — Poznámky se vytvářejí v konkrétní složce, kterou zvolíte.
 
@@ -200,13 +208,13 @@ Toto nastavení se nepoužije, pokud [[Interní odkazy|interní odkaz]] obsahuje
 
 ### Výchozí šablona pro nové poznámky
 
-Vyberte poznámku, jejíž obsah se vloží do každé nové prázdné poznámky, kterou vytvoříte například příkazem **Nová poznámka**, v průzkumníku souborů, na plátně nebo pomocí odkazu na poznámku, která ještě neexistuje. [[Každodenní poznámky|Denní poznámky]] a [[Tvůrce jedinečných poznámek|unikátní poznámky]] používají vlastní šablony.
+Vyberte poznámku, jejíž obsah se vloží do každé nové prázdné poznámky, kterou vytvoříte například příkazem **Nová poznámka**, v průzkumníku souborů, v Canvas nebo pomocí odkazu na poznámku, která ještě neexistuje. [[Každodenní poznámky|Denní poznámky]] a [[Tvůrce jedinečných poznámek|unikátní poznámky]] používají vlastní šablony.
 
 ### Výchozí umístění pro nové přílohy
 
 Kam se umisťují nově přidané [[Přílohy|přílohy]]. Možnosti zahrnují:
 
-- **Kořen trezoru** — Přílohy se umisťují do kořenu vašeho trezoru.
+- **Složka trezoru** — Přílohy se umisťují do kořenu vašeho trezoru.
 - **Ve složce specifikované níže** — Přílohy se umisťují do konkrétní složky, kterou zvolíte.
 - **Stejná složka ve které je aktuální soubor** — Přílohy se umisťují do stejné složky jako aktuálně aktivní poznámka.
 - **Do podsložky v aktuální složce** — Přílohy se umisťují do podsložky v rámci složky aktuální poznámky.
@@ -221,7 +229,7 @@ Jaké odkazy vkládat při automatickém generování [[Interní odkazy|interní
 - **Relativní cesta k souboru** — Používá cestu relativní k aktuálnímu souboru.
 - **Absolutní cesta v trezoru** — Používá úplnou cestu z kořenu trezoru.
 
-#### Vždy aktualizovat interní odkazy
+#### Automaticky aktualizovat interní odkazy
 
 Když je zapnuto, Obsidian automaticky aktualizuje interní odkazy při přejmenování souboru. Vypněte toto nastavení, aby vás Obsidian vyzval k aktualizaci odkazů po přejmenování.
 
@@ -231,7 +239,7 @@ Automaticky generovat Wikilinky pro `[[odkazy]]` a `![[obrázky]]` místo Markdo
 
 #### Zobrazit všechny typy souborů
 
-Zobrazit soubory s jakoukoli příponou, přestože je Obsidian neumí nativně otevřít, abyste na ně mohli odkazovat a zobrazit je v Průzkumníku souborů nebo Rychlém přepínači.
+Zobrazit soubory s jakoukoli příponou, i když je Obsidian neumí nativně otevřít, abyste na ně mohli odkazovat a zobrazit je v Průzkumníku souborů a Rychlém přepínači.
 
 ### Koš
 
@@ -239,21 +247,21 @@ Zobrazit soubory s jakoukoli příponou, přestože je Obsidian neumí nativně 
 
 Zeptat se před smazáním souboru.
 
-#### Odstraněné soubory
+#### Smazané soubory
 
-Kam přesouvat odstraněné soubory. Možnosti zahrnují:
+Kam přesouvat smazané soubory. Možnosti zahrnují:
 
 - **Přesunout do systémového koše** — Soubory se přesunou do koše vašeho operačního systému.
 - **Přesunout do koše Obsidian** — Soubory se přesunou do složky `.trash` ve vašem trezoru.
-- **Permanentní odstranění** — Soubory se trvale odstraní a nelze je obnovit.
+- **Permanentní smazání** — Soubory se trvale odstraní a nelze je obnovit.
 
 ### Rozšířené
 
 #### Vyloučené soubory
 
-Vyloučené soubory budou skryty v [[Hledat|Hledání]], [[Graf|Zobrazení grafu]] a Neodkazovaných zmínkách ([[Zpětné odkazy]] a [[Odchozí odkazy]]) a budou méně viditelné v [[Rychlé přepínání|Rychlém přepínači]] a návrzích odkazů. Vyberte **Spravovat** pro konfiguraci vyloučených souborů.
+Vyloučené soubory budou skryty v [[Hledat|Hledání]], [[Graf|Zobrazení grafu]] a Nepropojených zmínkách ([[Zpětné odkazy]] a [[Odchozí odkazy]]) a budou méně viditelné v [[Rychlé přepínání|Rychlém přepínači]] a návrzích odkazů. Vyberte **Spravovat** pro konfiguraci vyloučených souborů.
 
-#### Override nastavení folder
+#### Použít jinou složku nastavení
 
 Použijte jinou [[Konfigurační složka|konfigurační složku]] než výchozí. Musí začínat tečkou.
 
@@ -263,15 +271,15 @@ Povolí použití x-callback-url prostřednictvím x-success nebo x-error při z
 
 #### Znovu vytvořit cache trezoru
 
-Znovu vytvoří [[Jak Obsidian ukládá data#Cache metadat|cache metadat]] trezoru. Znovuvytvoření cache může trvat od několika sekund po několik minut v závislosti na velikosti vašeho trezoru. Vyberte **Znovu vytvořit** pro zahájení procesu.
+Znovu vytvoří [[Jak Obsidian ukládá data#Mezipaměť metadat|mezipaměť metadat]] trezoru. Znovuvytvoření cache může trvat od několika sekund po několik minut v závislosti na velikosti vašeho trezoru. Vyberte **Znovu vytvořit** pro zahájení procesu.
 
 ## Vzhled
 
 Stránka Vzhled obsahuje nastavení pro přizpůsobení vizuální podoby Obsidian.
 
-### Základní motiv
+### Základní barevné schéma
 
-Zvolte výchozí odstín základního motivu aplikace Obsidian. Možnosti zahrnují:
+Zvolte výchozí barevné schéma aplikace Obsidian. Možnosti zahrnují:
 
 - **Přizpůsobit systému** — Odpovídá světlému nebo tmavému režimu vašeho operačního systému.
 - **Světlý** — Používá světlý režim.
@@ -297,15 +305,15 @@ Nastavuje základní písmo všech textů v aplikaci. Vyberte **Spravovat** pro 
 
 #### Písmo textu
 
-Nastavení písma pro režim editace a režim čtení. Vyberte **Spravovat** pro výběr vlastního písma nebo zadejte název písma.
+Nastavení písma pro režim úprav a režim čtení. Vyberte **Spravovat** pro výběr vlastního písma nebo zadejte název písma.
 
 #### Písmo Monospace
 
-Nastavení písma pro místa, jako jsou bloky kódu a frontmatter. Vyberte **Spravovat** pro výběr vlastního písma nebo zadejte název písma.
+Nastavení písma pro místa, jako jsou bloky kódu a úvodní metadata. Vyberte **Spravovat** pro výběr vlastního písma nebo zadejte název písma.
 
 #### Velikost písma
 
-Velikost písma v pixelech, které ovlivňuje editor a náhled. Velikost změníte výběrem **−** nebo **+**.
+Velikost písma v pixelech, která ovlivňuje režim úprav a režim čtení. Velikost změníte výběrem **−** nebo **+**.
 
 Velikost písma se ukládá zvlášť na každém zařízení a nesynchronizuje se přes [[Úvod do Obsidian Sync|Obsidian Sync]]. Na mobilních zařízeních se text a prvky rozhraní škálují také podle preferované velikosti textu vašeho systému, včetně velikostí pro usnadnění přístupu.
 
@@ -313,32 +321,55 @@ Velikost písma se ukládá zvlášť na každém zařízení a nesynchronizuje 
 
 Upravte velikost písma pomocí `Ctrl+Scroll` (Windows/Linux) nebo `Cmd+Scroll` (macOS), nebo pomocí gesta pinch-zoom na trackpadu. Můžete také použít příkazy **Zvětšit velikost písma** a **Zmenšit velikost písma** v [[Paleta příkazů|paletě příkazů]], nebo jim přiřadit [[Klávesové zkratky|klávesové zkratky]].
 
-### Rozhraní
+### Rozšířené
 
-#### Vložený název
+#### Vlastní ikona aplikace
 
-Zobrazí název souboru jako editovatelný nadpis v řádku s obsahem souboru. Vložený název funguje jako nadpis v rámci Obsidian, ale nepřidává nadpis do vaší poznámky.
+Nastavení vlastní ikony aplikace. Vyberte **Vybrat** pro výběr souboru ikony (`.icns`, `.ico`, `.png` nebo `.svg`). Zjistěte více o [[Vzhled#Vlastní ikona aplikace|vlastních ikonách aplikace]].
 
-#### Zobrazit nadpis karty
+#### Průhledné okno
+
+Přidá efekt průhlednosti pro navození pocitu hloubky. Vhodnější pro tmavý režim. Není podporováno na Linuxu.
+
+> [!info]+ Pouze macOS
+> Tato funkce je primárně navržena pro macOS. Zjistěte více o [[Vzhled#Průhlednost|průhlednosti]].
+
+### CSS snippety
+
+Spravujte a prohlížejte [[CSS úryvky|CSS úryvky]] uložené ve vašem trezoru. CSS úryvky jsou uloženy v `/vault/.obsidian/snippets/`. Vyberte ikonu obnovení pro znovu načtení úryvků, nebo ikonu složky ![[lucide-folder-open.svg#icon]] pro otevření složky úryvků.
+
+## Rozhraní
+
+Stránka Rozhraní obsahuje nastavení částí aplikace, které obklopují poznámky.
+
+### Zobrazit nadpis karty
 
 Zobrazit záhlaví v horní části každé karty.
 
-#### Zobrazit ribbon
+### Zobrazit panel nástrojů
 
-Zobrazit svislý nástrojový panel na boku okna. Zjistěte více o [[Postranní panel nástrojů|postranním panelu nástrojů]].
+Zobrazit svislý panel nástrojů na boku okna. V nových trezorech je panel nástrojů skrytý. Zjistěte více o [[Postranní panel nástrojů|postranním panelu nástrojů]].
 
-#### Ribbon nabídka
+### Panel nástrojů
 
-Seznam příkazů, které se zobrazují v nabídce ribbon na navigačním panelu. Na počítači se toto nastavení zobrazí, když je zapnutá možnost **Zobrazit panel nástrojů**. Na mobilních zařízeních se zobrazí na tabletech a na telefonech s vypnutou možností **Nativní rozhraní**.
+Seznam příkazů, které se zobrazují v panelu nástrojů na navigačním panelu. Na počítači se toto nastavení zobrazí, když je zapnutá možnost **Zobrazit panel nástrojů**. Na mobilních zařízeních se zobrazí na tabletech a na telefonech s vypnutou možností **Nativní rozhraní**.
 
-> [!info]+ Konfigurace ribbon na mobilním zařízení
-> Na mobilních zařízeních funguje přizpůsobení ribbon odlišně. Podrobnosti najdete v [[Postranní panel nástrojů#Mobilní zařízení|Přizpůsobení ribbon na mobilním zařízení]].
+> [!info]+ Nastavení panelu nástrojů na mobilním zařízení
+> Na mobilních zařízeních funguje přizpůsobení panelu nástrojů odlišně. Podrobnosti najdete v [[Postranní panel nástrojů#Mobilní zařízení|Přizpůsobení panelu nástrojů na mobilním zařízení]].
 
 ### Mobilní zařízení
 
 #### Nativní rozhraní
 
 Používejte systémová tlačítka, nabídky a dialogová okna. Na telefonech s iOS 26 či Androidem 12 nebo novějším je toto nastavení ve výchozím stavu zapnuté. Zjistěte více o [[Mobilní aplikace#Nativní rozhraní|nativním rozhraní]].
+
+#### Celá obrazovka
+
+Při čtení automaticky skrýt prvky rozhraní. Pouze na telefonech.
+
+#### Plovoucí navigace
+
+Navigační tlačítka plavou nad obsahem místo toho, aby byla ukotvena. V nativním rozhraní se tlačítka vždy zobrazují nad obsahem, takže je toto nastavení skryté.
 
 #### Navigace
 
@@ -368,30 +399,15 @@ Nabídky v celé aplikaci budou odpovídat operačnímu systému. Vaše motivy n
 
 #### Styl rámečku
 
-Určuje styl nadpisu oken Obsidian. Vyžaduje restart, aby se tato změna projevila. Možnosti zahrnují:
+Určuje styl záhlaví oken Obsidian. Změna se projeví až po úplném restartování aplikace. Možnosti zahrnují:
 
 - **Obsidian rámeček** — Používá vlastní rámeček okna Obsidian.
-- **Výchozí rámeček** — Používá výchozí rámeček okna vašeho operačního systému.
+- **Nativní rámeček** — Používá výchozí rámeček okna vašeho operačního systému.
 - **Skrytý rámeček** — Zcela skryje záhlaví okna.
 
-#### Vlastní ikona aplikace
+#### Otevřít nastavení v novém okně
 
-Nastavení vlastní ikony aplikace. Vyberte **Vybrat** pro výběr souboru ikony (`.icns`, `.ico`, `.png` nebo `.svg`). Zjistěte více o [[Vzhled#Vlastní ikona aplikace|vlastních ikonách aplikace]].
-
-#### Průhledné okno
-
-Přidá efekt průhlednosti pro navození pocitu hloubky. Vhodnější pro tmavý režim. Není podporováno na Linuxu.
-
-> [!info]+ Pouze macOS
-> Tato funkce je primárně navržena pro macOS. Zjistěte více o [[Vzhled#Průhlednost|průhlednosti]].
-
-#### Hardwarová akcelerace
-
-Zapne hardwarovou akceleraci, která využívá GPU pro plynulejší chod aplikace Obsidian. Pokud ji vypnete, výkon aplikace může být výrazně snížen, ale může to vyřešit některé vzácné problémy.
-
-### CSS úryvky
-
-Spravujte a prohlížejte [[CSS úryvky|CSS úryvky]] uložené ve vašem trezoru. CSS úryvky jsou uloženy v `/vault/.obsidian/snippets/`. Vyberte ikonu obnovení pro znovu načtení úryvků, nebo ikonu složky ![[lucide-folder-open.svg#icon]] pro otevření složky úryvků.
+Otevřít nastavení ve vlastním okně místo vloženého v aplikaci.
 
 ## Klávesové zkratky
 
@@ -399,7 +415,7 @@ Stránka [[Klávesové zkratky]] vám umožňuje zobrazit, nastavit a přizpůso
 
 Použijte vyhledávací lištu pro filtrování příkazů a vyberte ikonu filtru pro zobrazení pouze příkazů s přiřazenými klávesovými zkratkami. Pro přidání klávesové zkratky vyberte ikonu plus (+) vedle příkazu. Pro odebrání klávesové zkratky vyberte ikonu X vedle kombinace kláves.
 
-## Základní pluginy
+## Vestavěné pluginy
 
 [[Základní pluginy]] jsou vestavěné pluginy dodávané s Obsidian. Každý plugin přidává specifickou funkcionalitu do aplikace.
 
@@ -413,7 +429,7 @@ Použijte vyhledávací lištu pro filtrování pluginů podle názvu.
 
 ### Omezený režim
 
-[[Bezpečnost pluginů#Omezený režim|Omezený režim]] vypne všechny komunitní pluginy z bezpečnostních důvodů. Vyberte **Zapnout** pro aktivaci omezeného režimu.
+[[Bezpečnost pluginů#Omezený režim|Omezený režim]] vypne všechny komunitní pluginy z bezpečnostních důvodů. Vyberte **Zapnout a znovu načíst** pro aktivaci omezeného režimu.
 
 ### Současné pluginy
 

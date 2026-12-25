@@ -15,9 +15,9 @@ Fordi Obsidian gemmer dine data i almindelig tekst `.md`-filer, er der adskillig
 
 Med [[Introduktion til Obsidian Sync|Obsidian Sync]] kan du samarbejde i en delt boks med dit team.
 
-Alle samarbejdspartnere **skal have et aktivt Sync-abonnement** for at få adgang til en delt boks. At deltage i en delt boks tæller ikke med i din [[Abonnementer og lagergrænser#Plans|fjernboks-grænse]]. Bemærk, at Obsidian Sync ikke er inkluderet i den [[Kommerciel licens|kommercielle licens]] og skal købes separat.
+Alle samarbejdspartnere **skal have et aktivt Sync-abonnement** for at få adgang til en delt boks. At deltage i en delt boks tæller ikke med i din [[Abonnementer og lagergrænser#Abonnementer|fjernboks-grænse]]. Bemærk, at Obsidian Sync ikke er inkluderet i den [[Kommerciel licens|kommercielle licens]] og skal købes separat.
 
-Hvis fjernboksen er [[Obsidian Sync/Sikkerhed og privatliv#Encryption|slut-til-slut krypteret]], skal samarbejdspartnere indtaste krypteringsadgangskoden, når de først tilgår den delte fjernboks.
+Hvis fjernboksen er [[Obsidian Sync/Sikkerhed og privatliv#Kryptering|slut-til-slut krypteret]], skal samarbejdspartnere indtaste krypteringsadgangskoden, når de først tilgår den delte fjernboks.
 
 
 ![[Samarbejd i en delt boks#Manage users|Collaboration]]

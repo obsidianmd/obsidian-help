@@ -1,7 +1,7 @@
 ---
 permalink: plugins/audio-recorder
 ---
-Diktafon je [[Základní pluginy|základní plugin]], který umožňuje nahrávat a ukládat zvuk v poznámce Obsidian. S pluginem Diktafon můžete zaznamenat detaily z přednášky, schůzky nebo jiných důležitých situací, kdy nestíháte psát dostatečně rychle.
+Diktafon je [[Základní pluginy|vestavěný plugin]], který umožňuje nahrávat a ukládat zvuk v poznámce Obsidian. S pluginem Diktafon můžete zaznamenat detaily z přednášky, schůzky nebo jiných důležitých situací, kdy nestíháte psát dostatečně rychle.
 
 > [!note] Poznámka
 > Než začnete, ujistěte se, že váš počítač má nakonfigurovaný a připravený mikrofon.
@@ -9,8 +9,8 @@ Diktafon je [[Základní pluginy|základní plugin]], který umožňuje nahráva
 ## Nahrávání zvuku v poznámce
 
 1. Vytvořte novou poznámku nebo otevřete existující.
-2. Na postranním panelu nástrojů klikněte na **Spustit/zastavit nahrávání** ![[lucide-mic.svg#icon]] pro zahájení nahrávání. Nahrávání začne, jakmile ikona změní barvu.
-3. Klikněte na ikonu znovu pro zastavení nahrávání a jeho přidání do poznámky.
+2. Otevřete [[Paleta příkazů|paletu příkazů]] a spusťte příkaz **Diktafon: Spustit nahrávání**.
+3. Chcete-li nahrávání zastavit a přidat nahrávku do poznámky, spusťte příkaz **Diktafon: Zastavit nahrávání**.
 
 Obsidian uloží nahraný zvukový soubor do vašeho trezoru a [[Vkládání souborů|vloží]] ho na konec aktivní poznámky.
 

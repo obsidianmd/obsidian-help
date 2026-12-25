@@ -10,7 +10,7 @@ Naučte se, jak odkazovat na poznámky, přílohy a další soubory z vašich po
 
 Obsidian může automaticky aktualizovat interní odkazy ve vašem trezoru při přejmenování souboru. Pokud chcete být místo toho vyzváni, můžete tuto funkci vypnout v:
 
-**[[Nastavení]]** → **[[Nastavení#Soubory a odkazy|Soubory a odkazy]]** → **[[Nastavení#Vždy aktualizovat interní odkazy|Vždy aktualizovat interní odkazy]]**.
+**[[Nastavení]]** → **[[Nastavení#Soubory a odkazy|Soubory a odkazy]]** → **[[Nastavení#Automaticky aktualizovat interní odkazy|Vždy aktualizovat interní odkazy]]**.
 
 ## Podporované formáty interních odkazů
 

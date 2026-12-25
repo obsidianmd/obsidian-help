@@ -20,14 +20,14 @@ En Kanban-visning krever en egenskap for å gruppere resultater etter.
 Filer uten en verdi for den valgte egenskapen vises i **Ingen**-kolonnen.
 
 > [!info] 
-> Hvis du grupperer etter en formel eller en filegenskap annet enn `file.folder`, kan du ikke flytte kort eller kolonner, eller opprette notater fra kolonnene. Du kan fortsatt [[Visninger#Omorganiser, skjul og legg til grupper|administrere grupperekkefølge og synlighet]] i **Gruppe**-menyen.
+> Hvis du grupperer etter en formel eller en filegenskap annet enn `file.folder`, kan du ikke flytte kort eller kolonner, eller opprette notater fra kolonnene. Du kan fortsatt [[Visninger#Endre rekkefølge, skjul og legg til grupper|administrere grupperekkefølge og synlighet]] i **Gruppe**-menyen.
 
 ## Arbeid med kort og kolonner
 
 - Dra et kort til en annen kolonne for å oppdatere den grupperte egenskapen i det notatet. Bare Markdown-notater kan flyttes mellom kolonner, bortsett fra når du grupperer etter `file.folder`, der det å flytte et kort flytter filen til den mappen.
 - Velg pluss-ikonet i en kolonneoverskrift eller ![[lucide-plus.svg#icon]] **Ny** nederst i en kolonne for å opprette et notat med den kolonnens verdi.
 - Dra en kolonneoverskrift for å endre kolonnerekkefølgen. For å gjenopprette automatisk rekkefølge, åpne **Gruppe** og velg en automatisk sorteringsrekkefølge i stedet for **Manuell**.
-- Bruk **Gruppe** for å [[Visninger#Omorganiser, skjul og legg til grupper|omorganisere, skjule eller legge til kolonner]].
+- Bruk **Gruppe** for å [[Visninger#Endre rekkefølge, skjul og legg til grupper|omorganisere, skjule eller legge til kolonner]].
 - Bruk ![[lucide-list.svg#icon]] **Egenskaper**-menyen for å velge egenskapene som vises på hvert kort. Den første egenskapen vises som korttittelen.
 
 ## Innstillinger

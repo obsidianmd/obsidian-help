@@ -9,4 +9,4 @@ Los elementos de estado son añadidos tanto por los [[Complementos principales|c
 
 Por ejemplo, el complemento de [[Contador de palabras|conteo de palabras]] añade el recuento de palabras y caracteres que no es clicable, y el [[Introducción a Obsidian Sync|complemento de Sync]] añade un icono que tanto muestra el estado de sincronización como muestra el registro de sincronización al hacer clic en él.
 
-La versión de escritorio de la barra de estado mostrada arriba presenta información sobre los [[Complementos principales#Backlinks|enlaces entrantes]] presentes, la [[Vistas y modo de edición#Vista de edición|vista del editor]] actual, y el recuento actual de palabras y caracteres del complemento de conteo de palabras.
+La versión de escritorio de la barra de estado mostrada arriba presenta información sobre los [[Enlace de retorno#Backlinks|enlaces entrantes]] presentes, la [[Vistas y modo de edición#Vista de edición|vista del editor]] actual, y el recuento actual de palabras y caracteres del complemento de conteo de palabras.

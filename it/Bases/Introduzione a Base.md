@@ -13,7 +13,7 @@ Ogni base può avere diverse [[Viste|viste]] con diversi layout come tabelle e s
 
 ![Esempio di un base che mostra una vista tabella con un elenco di libri](bases-noshadow.png#interface)
 
-Tutti i dati in Obsidian Base sono archiviati nei tuoi file [[Sintassi di formattazione di base|Markdown]] locali e nelle loro [[Proprietà|proprietà]]. Le viste sono descritte dalla [[Sintassi di Base|Sintassi di Base]], che può essere salvata come file `.base` o [[Crea una base#Incorporare un base|incorporata]] in blocchi di codice all'interno dei tuoi file Markdown.
+Tutti i dati in Obsidian Base sono archiviati nei tuoi file [[Sintassi di formattazione di base|Markdown]] locali e nelle loro [[Proprietà|proprietà]]. Le viste sono descritte dalla [[Sintassi di Base|Sintassi di Base]], che può essere salvata come file `.base` o [[Crea una base#Incorporare una base|incorporata]] in blocchi di codice all'interno dei tuoi file Markdown.
 
 ## Come utilizzare base
 

@@ -243,6 +243,6 @@ Podmínky a smyčky lze kombinovat:
 Logika šablony se zpracovává v následujícím pořadí:
 
 1. **Logika šablony** — `{% if %}`, `{% for %}`, `{% set %}` a `{{proměnné}}` se vyhodnocují jako první
-2. **Proměnné promptu** — [[Proměnné#Proměnné promptu|Proměnné promptu]] jako `{{"summarize this"|prompt}}` se odesílají do překladače po dokončení logiky šablony
+2. **Proměnné promptu** — [[Proměnné#Promptové proměnné|Proměnné promptu]] jako `{{"summarize this"|prompt}}` se odesílají do překladače po dokončení logiky šablony
 
 To znamená, že můžete použít logiku šablony k dynamickému sestavení promptů, ale výsledky promptů nejsou k dispozici pro použití v podmínkách nebo smyčkách.

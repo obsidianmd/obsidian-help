@@ -44,7 +44,7 @@ Untuk melihat tautan balik untuk catatan yang aktif, klik tab **Backlink** ![[ob
 > Jika Anda tidak dapat melihat tab Backlink, Anda dapat menampilkannya dengan membuka [[Palet perintah]] dan menjalankan perintah **Backlinks: Tampilkan backlink**.
 
 > [!info] Berkas yang dikecualikan
-> File yang cocok dengan pola [[Pengaturan#Berkas yang dikecualikan|Berkas yang dikecualikan]] Anda tidak akan muncul di Sebutan yang belum tertaut.
+> File yang cocok dengan pola [[Pengaturan#File yang dikecualikan|Berkas yang dikecualikan]] Anda tidak akan muncul di Sebutan yang belum tertaut.
 
 ## Lihat tautan balik dari catatan tertentu
 

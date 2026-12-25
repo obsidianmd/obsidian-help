@@ -17,8 +17,8 @@ Untuk fitur seluler dan khusus sistem operasi, lihat halaman berikut:
 - [[iOS dan iPadOS]]
 - [[Android]]
 - [[Widget]]
-- [[Tangkapan cepat]]
-- [[Lembar berbagi]]
+- [[Tangkap cepat|Tangkapan cepat]]
+- [[Lembar bagikan|Lembar berbagi]]
 - [[Navigasi]]
 - [[Papan ketik]]
 

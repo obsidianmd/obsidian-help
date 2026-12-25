@@ -113,8 +113,8 @@ Nhấp chuột phải vào tệp hoặc thư mục trong Trình khám phá tệp
 - **Mở trong cửa sổ mới** mở tệp trong cửa sổ riêng. Xem [[Cửa sổ bật ra]].
 - **Nhân bản** tạo bản sao của tệp.
 - **Di chuyển tệp đến...** di chuyển tệp đến thư mục khác. Xem [[#Di chuyển tệp hoặc thư mục]].
-- **Đánh dấu...** thêm tệp vào dấu trang. Cần plugin Dấu trang. Xem [[Dấu trang#Thêm dấu trang]].
-- **Hợp nhất tệp với...** kết hợp ghi chú với ghi chú khác. Cần plugin Trình soạn thảo ghi chú. Xem [[Trình soạn thảo ghi chú#Kết hợp ghi chú]].
+- **Đánh dấu...** thêm tệp vào dấu trang. Cần plugin Dấu trang. Xem [[Plugin/Đánh dấu#Thêm dấu trang|Dấu trang]].
+- **Hợp nhất tệp với...** kết hợp ghi chú với ghi chú khác. Cần plugin Trình soạn thảo ghi chú. Xem [[Trình soạn thảo ghi chú#Hợp nhất ghi chú]].
 - **Xuất bản tệp hiện tại** xuất bản ghi chú lên trang web của bạn. Cần Obsidian Publish. Xem [[Giới thiệu về Obsidian Publish|Publish]].
 - **Sao chép đường dẫn** sao chép vị trí tệp dưới dạng URL Obsidian, từ thư mục kho, hoặc từ thư mục gốc hệ thống.
 - **Mở lịch sử phiên bản** hiển thị các phiên bản trước đó của tệp. Cần đăng ký Obsidian Sync đang hoạt động. Xem [[Lịch sử phiên bản]].
@@ -127,7 +127,7 @@ Nhấp chuột phải vào tệp hoặc thư mục trong Trình khám phá tệp
 
 - **Ghi chú mới** và **Thư mục mới** tạo ghi chú hoặc thư mục bên trong thư mục. Xem [[#Tạo ghi chú mới]] và [[#Tạo thư mục mới]].
 - **Bảng mới** tạo một canvas trong thư mục. Xem [[Canvas]].
-- **Cơ sở mới** tạo một cơ sở trong thư mục. Xem [[Giới thiệu về Bases]].
+- **Cơ sở mới** tạo một cơ sở trong thư mục. Xem [[Giới thiệu về Cơ sở|Giới thiệu về Bases]].
 - **Nhân bản** tạo bản sao của thư mục.
 - **Di chuyển thư mục đến...** di chuyển thư mục vào thư mục khác.
 - **Tìm kiếm trong thư mục** chỉ tìm kiếm các tệp trong thư mục. Xem [[Tìm kiếm]].

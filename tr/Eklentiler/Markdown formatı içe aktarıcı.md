@@ -4,7 +4,7 @@ publish: true
 mobile: true
 description: 'Biçim dönüştürücü, diğer uygulamalardan gelen Markdown''ı Obsidian biçimine dönüştürmenizi sağlayan bir çekirdek eklentidir.'
 ---
-Markdown formatı içe aktarıcı, [[Özellikler#Kullanımdan kaldırılmış özellikler|kullanımdan kaldırılmış özellik biçimlerini]] Obsidian tarafından kullanılan güncel biçime taşır.
+Markdown formatı içe aktarıcı, [[Özellikler#Kullanımdan kaldırılan özellikler|kullanımdan kaldırılmış özellik biçimlerini]] Obsidian tarafından kullanılan güncel biçime taşır.
 
 > [!warning] Kasanızı yedekleyin
 > Dönüştürme tüm kasanıza uygulanır. Başlamadan önce [[Obsidian dosyalarınızı yedekleyin]].

@@ -10,7 +10,7 @@ Obsidian vous permet de migrer facilement vos notes depuis Google Keep en utilis
 
 1. Rendez-vous sur [Google Takeout](https://takeout.google.com/settings/takeout) et connectez-vous à votre compte Google.
 2. Cliquez sur **Tout désélectionner** dans le coin supérieur droit.
-3. Faites défiler vers le bas et sélectionnez **Keep** dans la liste.
+3. Faites défiler vers le bas et sélectionnez **Conserver** dans la liste.
 4. Faites défiler jusqu'en bas de la page et cliquez sur **Étape suivante**.
 5. Sur l'écran suivant, cliquez sur le bouton **Créer l'exportation**.
 6. Téléchargez le fichier `.zip` une fois qu'il est disponible.
@@ -22,11 +22,11 @@ Vous aurez besoin du module officiel Obsidian [[Importer]], que vous pouvez [ins
 1. Ouvrez les **[[Paramètres]]**.
 2. Accédez à **Modules complémentaires** et [installez Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Activez le module Importer.
-4. Ouvrez le module **Importer** en utilisant la palette de commandes ou l'icône du ruban.
+4. Ouvrez Importer dans les Paramètres ou en utilisant la [[Palette de commandes]].
 5. Sous **Format de fichier**, choisissez **Google Keep (.zip).**
 6. Sélectionnez l'emplacement de votre fichier `.zip`.
-7. Sélectionnez **Import** pour examiner le modèle généré et prévisualiser des exemples à partir de vos notes.
-8. Sélectionnez **Import** à nouveau et attendez que l'importation soit terminée.
+7. Sélectionnez **Importer** pour examiner le modèle généré et prévisualiser des exemples à partir de vos notes.
+8. Sélectionnez **Importer** à nouveau et attendez que l'importation soit terminée.
 
 ## Limitations
 

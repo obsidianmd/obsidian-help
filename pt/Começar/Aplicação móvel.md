@@ -44,7 +44,7 @@ A barra de ferramentas do editor é a fila de botões acima do teclado. Também 
 
 ## Comando ao puxar para baixo
 
-Puxe para baixo a partir do topo de uma nota para executar um comando. Por predefinição, isto abre a [[Paleta de comandos]].
+Puxe para baixo a partir do topo de uma nota para executar um comando. Por predefinição, isto abre a [[Paleta de comando|Paleta de comandos]].
 
 Para escolher um comando diferente:
 

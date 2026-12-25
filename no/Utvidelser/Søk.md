@@ -4,9 +4,11 @@ publish: true
 mobile: true
 description: Søk er en kjerneplugin som hjelper deg med å finne data i Obsidian-hvelvet ditt ved å bruke søkeord og operatorer for å begrense resultatene.
 ---
-Søk er en [[Kjerneutvidelser|kjerneutvidelse]] som hjelper deg med å finne data i Obsidian-hvelvet ditt ved å bruke søketermer og operatorer for å begrense resultatene.
+Søk er et [[Kjerneutvidelser|grunntillegg]] som hjelper deg med å finne data i Obsidian-hvelvet ditt ved å bruke søketermer og operatorer for å begrense resultatene.
 
-Som standard finner du Søk i venstre sidefelt ![[lucide-search.svg#icon]]. Du kan også åpne Søk ved å trykke `Ctrl+Shift+F` (Windows/Linux) eller `Command+Shift+F` (macOS).
+Som standard finner du Søk i venstre sidepanel ![[lucide-search.svg#icon]]. Du kan også åpne Søk ved å trykke `Ctrl+Shift+F` (Windows/Linux) eller `Command+Shift+F` (macOS).
+
+Bruk [[Finn og erstatt]] for å søke bare i det aktive notatet.
 
 - **Søk i valgt tekst**: Hvis du markerer tekst i redigeringsprogrammet og åpner Søk med hurtigtasten, viser Søk deg søkeresultatene for den markerte teksten.
 - **Søk i nylige søketermer**: Åpne Søk med en tom søketerm for å liste opp nylige søketermer. Klikk på en av dem for å bruke søketermen igjen.
@@ -21,9 +23,9 @@ En søketerm er ordet eller frasen du skriver inn i søkefeltet. Å lære seg å
 > [!tip]- Søke i stier og filnavn
 > Som standard kan du bare søke i stier og filnavn for notater og Canvas-filer. For å søke etter en sti eller et filnavn for en hvilken som helst fil i hvelvet, bruk `path`- eller `file`-operatoren.
 
-Hvert ord i søketermen matches uavhengig i hver fil. For å søke etter en eksakt frase, omslutter du den med anførselstegn, for eksempel `"star wars"`. For å søke etter tekst med anførselstegn innenfor en eksakt frase, kan du _escape_ anførselstegnene ved å legge til en omvendt skråstrek (`\`) foran anførselstegnet, for eksempel `"they said \"hello\" to each other"`.
+Hvert ord i søketermen matches uavhengig i hver fil. For å søke etter en eksakt frase, omslutter du den med anførselstegn, for eksempel `"star wars"`. For å søke etter tekst med anførselstegn innenfor en eksakt frase, kan du _maskere_ anførselstegnene ved å legge til en omvendt skråstrek (`\`) foran anførselstegnet, for eksempel `"they said \"hello\" to each other"`.
 
-Du kan kontrollere om resultatene skal inneholde _alle_ ordene i søketermen, eller _et av_ ordene:
+Du kan kontrollere om resultatene skal inneholde _alle_ ordene i søketermen, eller _minst ett av_ ordene:
 
 - `meeting work` returnerer filer som inneholder både `meeting` og `work`.
 - `meeting OR work` returnerer filer som inneholder enten `meeting` eller `work`.
@@ -115,12 +117,12 @@ Denne innstillingen kan slås av og på. Hvis ikonet **Skill mellom store og sm�
 Følgende alternativer er tilgjengelige:
 
 - Relevans
-- Sorter etter navn (A til Å)
-- Sort etter navn (Å til A)
-- Sorter etter redigeringstid (ny til gammel)
-- Sorter etter redigeringstid (gammel til ny)
-- Sorter etter opprettelsesstid (ny til gammel)
-- Sorter etter opprettelsesstid (gammel til ny)
+- Filnavn (A til Å)
+- Filnavn (Å til A)
+- Endringstid (ny til gammel)
+- Endringstid (gammel til ny)
+- Opprettelsestid (ny til gammel)
+- Opprettelsestid (gammel til ny)
 
 ## Kopier søkeresultater
 
@@ -165,6 +167,6 @@ embed OR search
 ```
 ````
 
-[[Introduksjon til Obsidian Publish|Obsidian Publish]] støtter ikke innebygde [[Publish-begrensninger#Søk|søkeresultater]]. For å se et live gjengitt eksempel, bruk kodeblokken ovenfor i hvelvet ditt.
+[[Introduksjon til Obsidian Publish|Obsidian Publish]] støtter ikke innebygde [[Publish-begrensninger#Søk|søkeresultater]]. Bruk kodeblokken ovenfor i hvelvet ditt for å se hvordan søkeresultatene vises.
 
 ![[search-query-rendered.png]]

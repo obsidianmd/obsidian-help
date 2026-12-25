@@ -17,9 +17,9 @@ Veri klasörünü taşıdıysanız veya uygulamanın farklı bir sürümünü ku
 
 ## Tomboy veya Gnote notlarınızı içe aktarın
 
-1. **[[Ayarlar]] → Topluluk Eklentileri** bölümünü açın ve [İçe aktarıcı'yı indirin](obsidian://show-plugin?id=obsidian-importer).
+1. **[[Ayarlar]] → Topluluk Eklentileri** bölümünü açın ve [İçe aktarıcı'yı yükleyin](obsidian://show-plugin?id=obsidian-importer).
 2. İçe aktarıcı eklentisini etkinleştirin.
-3. [[Komut Paleti]] veya şerit menü simgesini kullanarak **İçe aktarıcı**'yı açın.
+3. İçe aktarıcı'yı Ayarlar'dan veya [[Komut Paleti]]'ni kullanarak açın.
 4. **Dosya biçimi** altında **Tomboy/Gnote (.note)** seçeneğini seçin.
 5. Tek tek `.note` dosyalarını veya bunları içeren klasörü seçin.
 6. İçe aktarma seçeneklerini, oluşturulan şablonu ve önizleme örneklerini gözden geçirin.

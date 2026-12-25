@@ -3,7 +3,7 @@ permalink: plugins/web-viewer
 ---
 Trình xem web là một [[Plugin cốt lõi|plugin cốt lõi]] cho phép bạn mở liên kết bên ngoài ngay trong Obsidian trên máy tính. Điều này cho phép bạn đọc nội dung liên kết mà không cần rời khỏi ứng dụng và giúp việc đa nhiệm trong các dự án nghiên cứu trên web trở nên dễ dàng hơn.
 
-Các liên kết bên ngoài mở dưới dạng [[Thẻ|thẻ]] mà bạn có thể sắp xếp lại, chia nhỏ và mở trong [[Cửa sổ bật ra|cửa sổ bật ra]]. Bất kỳ thẻ trang web nào được nhúng trong tệp [[Canvas]] đều có thể được mở dưới dạng thẻ trình xem web.
+Các liên kết bên ngoài mở dưới dạng [[Giao diện người dùng/Thẻ|thẻ]] mà bạn có thể sắp xếp lại, chia nhỏ và mở trong [[Cửa sổ bật ra|cửa sổ bật ra]]. Bất kỳ thẻ trang web nào được nhúng trong tệp [[Canvas]] đều có thể được mở dưới dạng thẻ trình xem web.
 
 Trình xem web không phải là sự thay thế cho trình duyệt chính của bạn. Trình xem web cung cấp cách nhanh chóng để truy cập các trang web phục vụ nghiên cứu trong Obsidian. Tuy nhiên, nó không cung cấp đầy đủ chức năng, kiểm soát bảo mật hoặc khả năng mở rộng của một trình duyệt chuyên dụng.
 

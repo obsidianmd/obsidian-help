@@ -18,7 +18,7 @@ Muistiinpanon upottaminen:
 ![[Sisäiset linkit]]
 ```
 
-Voit myös upottaa tiettyjä [[Sisäiset linkit#Linkki muistiinpanon otsikkoon|otsikoita]] ja [[Sisäiset linkit#Linkki muistiinpanon lohkoon|lohkoja]].
+Voit myös upottaa tiettyjä [[Sisäiset linkit#Linkitä muistiinpanon otsikkoon|otsikoita]] ja [[Sisäiset linkit#Linkitä muistiinpanon lohkoon|lohkoja]].
 
 ```md
 ![[Sisäiset linkit#^b15695]]
@@ -117,7 +117,7 @@ Lisätietoja PDF-tiedostojen katselusta ja hausta on sivulla [[PDF-tiedostot]].
 
 ## Luettelon upottaminen muistiinpanoon
 
-Upottaaksesi luettelon toisesta muistiinpanosta, lisää ensin [[Sisäiset linkit#Linkki muistiinpanon lohkoon|lohkotunniste]] luetteloosi:
+Upottaaksesi luettelon toisesta muistiinpanosta, lisää ensin [[Sisäiset linkit#Linkitä muistiinpanon lohkoon|lohkotunniste]] luetteloosi:
 
 ```md
 

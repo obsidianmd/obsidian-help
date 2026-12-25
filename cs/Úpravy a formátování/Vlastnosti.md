@@ -14,7 +14,7 @@ Existuje několik způsobů, jak přidat vlastnost do poznámky:
 
 - Použijte [[Paleta příkazů|příkaz]] **Přidat vlastnost souboru**.
 - Použijte **`Cmd/Ctrl+;`** [[Klávesové zkratky|klávesovou zkratku]].
-- Zvolte **Přidat vlastnost souboru** z [[Nabídka dalších možností]] (vyvolané ikonou tří teček nebo kliknutím pravým tlačítkem na kartu).
+- Zvolte **Přidat vlastnost souboru** z [[Více možností menu|Nabídka dalších možností]] (vyvolané ikonou tří teček nebo kliknutím pravým tlačítkem na kartu).
 - Na úplný začátek souboru napište `---`.
 
 Po přidání vlastnosti se v horní části souboru zobrazí řádek se dvěma vstupy: _název_ vlastnosti a _hodnota_ vlastnosti.
@@ -43,11 +43,11 @@ Jakmile je typ vlastnosti přiřazen k názvu vlastnosti, všechny vlastnosti s 
 
 ### Hledání vlastností
 
-Vlastnosti mají vlastní [[Hledat|syntaxi vyhledávání]], kterou můžete použít společně s dalšími vyhledávacími výrazy a operátory. [[Hledat#Hledání vlastností|Viz syntaxe vyhledávání pro vlastnosti]].
+Vlastnosti mají vlastní [[Hledat|syntaxi vyhledávání]], kterou můžete použít společně s dalšími vyhledávacími výrazy a operátory. [[Hledat#Vyhledávání vlastností|Viz syntaxe vyhledávání pro vlastnosti]].
 
 ### Šablony
 
-Do [[Šablony|šablon]] můžete přidávat vlastnosti.
+Do [[Pluginy/Šablony|šablon]] můžete přidávat vlastnosti.
 
 Když vložíte šablonu do aktivní poznámky, všechny vlastnosti ze šablony budou přidány do poznámky. Obsidian také sloučí všechny vlastnosti, které existují ve vaší poznámce, s vlastnostmi v šabloně. ^templates-properties
 

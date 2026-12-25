@@ -3,9 +3,9 @@ permalink: publish/security
 aliases:
   - Security and privacy
 ---
-Puoi scegliere le note che desideri pubblicare su [[Introduzione a Obsidian Publish|Obsidian Publish]]. Il resto delle tue note rimane al sicuro nella tua cassaforte.
+Puoi scegliere le note che desideri pubblicare su [[Introduzione a Obsidian Publish|Obsidian Publish]]. Il resto delle tue note rimane al sicuro nel tuo vault.
 
-Solo le note che scegli di pubblicare vengono inviate ai server di Obsidian, e qualsiasi nota che annulli dalla pubblicazione viene rimossa.
+Solo le note che scegli di pubblicare vengono inviate ai server di Obsidian, e qualsiasi nota di cui annulli la pubblicazione viene rimossa.
 
 ## Protezione con password
 
@@ -15,7 +15,7 @@ Per un migliore controllo degli accessi al tuo sito Publish, applica una passwor
 
 ### Aggiungere una password del sito
 
-1. Nella barra degli strumenti, a sinistra della finestra dell'applicazione, fai clic su **Pubblica modifiche** ![[lucide-send.svg#icon]].
+1. Apri il [[Riquadro comandi]] ed esegui **Pubblica: Pubblica modifiche**.
 2. Nella finestra di dialogo **Pubblica modifiche**, fai clic su **Modifica le opzioni del sito** ![[lucide-cog.svg#icon]].
 3. Sotto **Altre impostazioni**, accanto a **Password**, fai clic su **Gestisci**.
 4. Fai clic su **Nuova password**.
@@ -25,7 +25,7 @@ Per un migliore controllo degli accessi al tuo sito Publish, applica una passwor
 
 ### Rimuovere una password del sito
 
-1. Nella barra degli strumenti, a sinistra della finestra dell'applicazione, fai clic su **Pubblica modifiche** ![[lucide-send.svg#icon]].
+1. Apri il [[Riquadro comandi]] ed esegui **Pubblica: Pubblica modifiche**.
 2. Nella finestra di dialogo **Pubblica modifiche**, fai clic su **Modifica le opzioni del sito** ![[lucide-cog.svg#icon]].
 3. Sotto **Altre impostazioni**, accanto a **Password**, fai clic su **Gestisci**.
 5. Fai clic sull'icona a croce accanto alla password che desideri eliminare.

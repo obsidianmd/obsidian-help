@@ -10,7 +10,7 @@ Tìm hiểu cách liên kết đến ghi chú, tệp đính kèm và các tệp 
 
 Obsidian có thể tự động cập nhật liên kết nội bộ trong kho của bạn khi bạn đổi tên tệp. Nếu bạn muốn được hỏi trước thay vì tự động, bạn có thể vô hiệu hóa tùy chọn này tại:
 
-**[[Cài đặt]]** → **[[Cài đặt#Tệp & Liên kết|Tệp & Liên kết]]** → **[[Cài đặt#Luôn cập nhật liên kết nội bộ|Luôn cập nhật liên kết nội bộ]]**.
+**[[Cài đặt]]** → **[[Cài đặt#Tệp & Liên kết|Tệp & Liên kết]]** → **[[Cài đặt#Tự động cập nhật liên kết nội bộ|Luôn cập nhật liên kết nội bộ]]**.
 
 ## Các định dạng được hỗ trợ cho liên kết nội bộ
 
@@ -73,7 +73,7 @@ Ví dụ, `[[#Xem trước tệp được liên kết]]` sẽ tạo liên kết 
 
 Để liên kết đến tiêu đề trong ghi chú khác, thêm dấu thăng (`#`) ở cuối đích liên kết, tiếp theo là văn bản tiêu đề.
 
-Ví dụ, `[[Giới thiệu về Obsidian#Liên kết là thành phần hạng nhất]]` sẽ tạo liên kết đến [[Giới thiệu về Obsidian#Liên kết là thành phần hạng nhất]].
+Ví dụ, `[[Giới thiệu về Obsidian#Liên kết là công dân hạng nhất]]` sẽ tạo liên kết đến [[Giới thiệu về Obsidian#Liên kết là công dân hạng nhất]].
 
 **Liên kết đến tiêu đề phụ**
 

@@ -8,137 +8,136 @@ aliases:
   - Bidrag til Obsidian/Stil guide
 mobile: true
 ---
-> [!warning] Fra den danske oversætter
->Denne side er primært henvendt til brugere, der ønsker at opdatere den engelske referencedokumentation eller udvikler tredjepartsplugins på engelsk! Har du rettelser til den danske udgave, så kontakt nuværende oversætter eller lav et "pull request" på GitHub.
-
-Obsidian dokumentationen følger retningslinjerne angivet på denne side. Disse retningslinjer er baseret på branchens bedste praksis, især [Google developer documentation style guide](<https://developers.google.com/style>) og [Microsoft Style Guide](https://learn.microsoft.com/en-us/style-guide/). For tilfælde, der ikke er dækket nedenfor, se disse eksterne guider som sekundære referencer.
+Obsidian-dokumentationen følger retningslinjerne for stil på denne side. Disse retningslinjer er baseret på branchens bedste praksis, især [Google developer documentation style guide](<https://developers.google.com/style>) og [Microsoft Style Guide](https://learn.microsoft.com/en-us/style-guide/). For tilfælde, der ikke er dækket nedenfor, se disse eksterne guider som sekundære referencer.
 
 > [!tip]- Bidrag
-> Det meste dokumentation fandtes før denne stil guide. Hvis du finder brud denne stil guide, så [opret en issue på GitHub](https://github.com/obsidianmd/obsidian-docs/issues/new) eller lav et "pull request" i [obsidianmd/obsidian-docs](https://github.com/obsidianmd/obsidian-docs).
+> Det meste af dokumentationen fandtes, før denne stilguide blev skrevet.
+>
+> Hvis du finder brud på denne stilguide, så [opret en sag](https://github.com/obsidianmd/obsidian-docs/issues/new) og indsend en pull request til [obsidianmd/obsidian-docs](https://github.com/obsidianmd/obsidian-docs).
 
 ## Terminologi og grammatik
 
 ### Sprogstil
 
-Til den engelske dokumentation anbefales det at benytte [Global English](https://docs.openedx.org/en/latest/documentors/references/doc_english_writing.html) for bedre at dække hele verden og for at hjælpe med [[#Oversættelser]]. Det indebærer:
+Til den engelske dokumentation anbefales det at benytte [Global English](https://docs.openedx.org/en/latest/documentors/references/doc_english_writing.html) for at gøre dokumentationen lettere at forstå for læsere i hele verden og for at hjælpe med [[#Oversættelser]]. Det indebærer:
 
 - Undgå idiomer og kulturspecifikke udtryk
-- Brug aktiv stemme og direkte sætningskonstruktion
+- Brug aktiv form og direkte sætningskonstruktion
 - Foretræk simple, almindelige ord frem for kompleks terminologi
 - Vær eksplicit frem for implicit
-- For staveregler brug amerikansk engelsk (fx 'organize' ikke 'organise').
+- Brug amerikansk stavemåde (fx 'organize' i stedet for 'organise').
 
 ### Termer
 
-- Foretræk "keyboard shortcut" i stedet for "hotkey". Benyt "Hotkey", når det refererer til en bestemt funktion
-- Foretræk "the Obsidian app" på mobil, og "the Obsidian application" på desktop
-- Foretræk "sync" eller "syncing" fremfor "synchronise" or "synchronising".
+- Foretræk "keyboard shortcut" i stedet for "hotkey". Benyt "Hotkey", når det refererer til den specifikke funktion.
+- Foretræk "the Obsidian app" på mobil og "the Obsidian application" på desktop.
+- Foretræk "sync" eller "syncing" frem for "synchronise" eller "synchronising".
 - Foretræk "search term" fremfor "search query".
-- Foretræk "heading" fremfor "header", når der refereres til en tekst, der introducerer en sektion tekst
+- Foretræk "heading" frem for "header", når der refereres til en tekst, der introducerer et afsnit.
 - Foretræk "maximum" over "max" og "minimum" over "min".
 
 ### Produktnavne
 
-Obsidian produktnavne starter med "Obsidian", fx. "Obsidian Publish" og "Obsidian Sync".
+Obsidian-produktnavne starter med "Obsidian", fx "Obsidian Publish" og "Obsidian Sync".
 
-Hvis et afsnit indholder mange referencer til et produkt, kan du anvende kort form efter første fulde navn.
+Hvis et afsnit gentager et produktnavn for ofte, kan du bruge den korte form ved efterfølgende omtaler.
 
-Fx.
+Fx:
+
 _For at kunne tillade enhedsspecifik konfiguration, synkroniserer Obsidian Sync ikke sine egne indstillinger. Du skal derfor konfigurere Sync for hver af dine enheder._
 
-### UI (Brugergrænseflade) og interaktioner
+### Brugerflade og interaktioner
 
-- Benyt **Bold** for at indikere tekst på knapper
+- Benyt **fed** for at indikere tekst på knapper
 - Foretræk "select" fremfor "tap" eller "click".
 	- For mobilspecifikke instruktioner er "tap" acceptabelt, da "click" ikke er tilgængeligt for berøringsinteraktioner.
 - Foretræk "sidebar" fremfor "side bar".
-- Foretræk "perform" fremfor "invoke" og "execute", når der refereres til kommandoer eller aktioner
+- Foretræk "perform" frem for "invoke" og "execute", når der refereres til kommandoer eller handlinger.
 
-Når der refereres til flere UI interaktioner efter hinanden, så benyt → (U+2192) symbolet. Fx. , "**[[Indstillinger]] → Community plugins**".
+Når der refereres til flere interaktioner i brugerfladen efter hinanden, så benyt symbolet → (U+2192). Fx "**[[Indstillinger]] → Fællesskabsplugins**".
 
 ### Noter, filer og mapper
 
-- Benyt "note", når der refereres til en Markdown fil i boksen
-- Benyt "file", når der refereres til en anden fil type end Markdown
-- Foretræk "note name" fremfor "note title"
-- Benyt "active note" fremfor "current note"
-- Benyt "folder" fremfor "directory"
-- Benyt "file type" fremfor "file format" medmindre der specifikt refereres til dataformatet of filindholdet.
+- Benyt "note", når der refereres til en Markdown-fil i boksen.
+- Benyt "file", når der refereres til filer med andre filendelser end Markdown.
+- Foretræk "note name" fremfor "note title".
+- Benyt "active note" fremfor "current note".
+- Benyt "folder" fremfor "directory".
+- Benyt "file type" frem for "file format", medmindre der specifikt refereres til filindholdets dataformat.
 
-Når der skiftes mellem noter, så benyt "open" hvis destinationen er skjult, og "switch" hvis både kilde- og destinations noterne er åbne samtidig.
+Når der skiftes mellem noter, så benyt "open", hvis den note, du vil skifte til, er skjult, og "switch", hvis begge noter er åbne i hver sin rude.
 
-### Reference dokumentation for indstillinger
+### Referencedokumentation for indstillinger
 
-Alle indstillinger i Obsidian bør dokumenteres ved brug af beskrivende tekst, når det er muligt. Undgå at dokumentere en specifik indstilling i Obsidian hjælpen medmindre:
+Alle indstillinger i Obsidian bør dokumenteres ved brug af beskrivende tekst, når det er muligt. Undgå at dokumentere en specifik indstilling i Obsidian Hjælp, medmindre:
 
-- Det kræver en mere dyb viden om hvordan og hvornår den anvendes
-- Den ofte bliver brugt forkert eller spurgt til
-- Den _drastisk_ ændrer brugeroplevelsen
+- Det kræver mere indgående viden om, hvordan og hvornår den anvendes.
+- Den ofte bliver brugt forkert, eller der ofte bliver spurgt til den.
+- Den _drastisk_ ændrer brugeroplevelsen.
 
-Overvej at benytte en "tip boble", hvis du ønsker at henlede opmærksomheden på en specifik indstilling.
+Overvej at benytte en tip-callout, hvis du ønsker at henlede opmærksomheden på en specifik indstilling.
 
 ### Retningsbestemmelser
 
-Sæt bindeled på retningsbestemte udtryk, når du bruger dem som adjektiver. Undgå orddeling, når retning bruges som substantiv.
+Brug bindestreg i engelske retningsudtryk, når de bruges som adjektiver. Undgå bindestreg, når retningen bruges som substantiv.
 
 **Anbefalet:**
 
-- Select **[[Indstillinger]]** in the bottom-left corner.
-- Select **[[Indstillinger]]** in the bottom left.
+- Markér **[[Indstillinger]]** i nederste venstre hjørne ("in the bottom-left corner").
+- Markér **[[Indstillinger]]** nederst til venstre ("in the bottom left").
 
 **Ikke anbefalet:**
 
-- Select **[[Indstillinger]]** in the bottom left corner.
-- Select **[[Indstillinger]]** in the bottom-left.
+- Markér **[[Indstillinger]]** i nederste venstre hjørne ("in the bottom left corner").
+- Markér **[[Indstillinger]]** nederst til venstre ("in the bottom-left").
 
 Foretræk "upper-left" og "upper-right" i stedet for "top-left" og "top-right".
 
-Angiv ikke en retning, når der refereres til indstillinger. Indstillingerne kan befinde sig forskellige steder afhængig af enheden.
+Angiv ikke en retning, når der refereres til indstillinger. Placeringen af knappen til indstillinger afhænger af enheden.
 
 **Anbefalet:**
 
-- Next to **Pick remote vault**, select **Choose**.
+- Ud for **Vælg ekstern boks** skal du markere **Vælg**.
 
 **Ikke anbefalet:**
 
-- To the right of **Pick remote vault**, select **Choose**.
+- Til højre for **Vælg ekstern boks** skal du markere **Vælg**.
 
 Når der beskrives vertikal retning i UI-elementer, brug "above" og "below" for rumlige relationer. Undgå "up" og "down", da de er tvetydige i forskellige sammenhænge.
 
 **Anbefalet:**
 
-- The search box appears above the file list.
-- Additional options are available below.
+- Søgefeltet vises over fillisten.
+- Yderligere indstillinger er tilgængelige nedenfor.
 
 **Ikke anbefalet:**
 
-- The search box is up from the file list.
-- More options are down below.
+- Søgefeltet er oppe fra fillisten ("up from the file list").
+- Flere indstillinger findes nede nedenfor ("down below").
 
 ### Instruktioner
 
 Brug imperativer til navnene på guider, afsnitsoverskrifter og trin-for-trin instruktioner. Imperativformen er kortfattet og handlingsorienteret, hvilket gør det nemmere for brugere at følge instruktioner.
 
-- Foretræk "Set up" fremfor "Setting up"
-- Foretræk "Move a file" fremfor "Moving a file"
-- Foretræk "Import your notes" fremfor "Importing your notes"
+- Foretræk "Konfigurer" frem for "Konfiguration" ("Set up" frem for "Setting up")
+- Foretræk "Flyt en fil" frem for "Flytning af en fil" ("Move a file" frem for "Moving a file")
+- Foretræk "Importér dine noter" frem for "Import af dine noter" ("Import your notes" frem for "Importing your notes")
 
 ### Små og store bogstaver
 
-Foretræk *sentence case* fremfor *title case* for overskrifter, knapper og titler. Når der refereres til UI elementer, så bevar altid teksten med store og små bogstaver som i brugergrænsefladden.
+Brug helst stort begyndelsesbogstav som i en sætning (*sentence case*) frem for stort begyndelsesbogstav i hvert hovedord (*title case*) i overskrifter, knapper og titler. Når der refereres til elementer i brugerfladen, skal store og små bogstaver altid svare til teksten i brugerfladen.
 
 **Anbefalet:**
 
-- How Obsidian stores data
+- Sådan gemmer Obsidian data ("How Obsidian stores data")
 
 **Ikke anbefalet:**
 
-- How Obsidian Stores Data
-
+- Sådan Gemmer Obsidian Data ("How Obsidian Stores Data")
 
 ### Eksempler
 
-Foretræk realistiske eksempler i stedet for nonsens udtryk.
+Foretræk realistiske eksempler frem for betydningsløse udtryk.
 
 **Anbefalet:**
 
@@ -158,14 +157,14 @@ Når der refereres til et tegn på tastaturet med navn, så tilføj tegnet i par
 
 **Anbefalet:**
 
-- Press the hyphen (-) key to add a dash.
-- Use the question mark (?) to search.
+- Tryk på bindestregstasten (-) for at tilføje en streg.
+- Brug spørgsmålstegnet (?) til at søge.
 
 **Ikke anbefalet:**
 
-- Press the hyphen key to add a dash.
-- Use the ? to search.
-- Add a `-` in front of the word.
+- Tryk på bindestregstasten for at tilføje en streg.
+- Brug ? til at søge.
+- Sæt en `-` foran ordet.
 
 **Tastaturgenveje:**
 
@@ -173,21 +172,21 @@ Formatér tastaturgenveje uden mellemrum omkring plustegnet. Når en genvej er f
 
 **Anbefalet:**
 
-- Press `Ctrl+Z` (Windows) or `Command+Z` (macOS) to undo.
-- Press `Escape` to close this window.
-- Use `Tab` to move between fields.
+- Tryk på `Ctrl+Z` (Windows) eller `Command+Z` (macOS) for at fortryde.
+- Tryk på `Escape` for at lukke dette vindue.
+- Brug `Tab` til at skifte mellem felter.
 
 **Ikke anbefalet:**
 
-- Press `Cmd+Z` to undo.
-- Press `Ctrl + Z` (with spaces) to undo.
-- Press `Ctrl/Cmd+Z` to undo.
+- Tryk på `Cmd+Z` for at fortryde.
+- Tryk på `Ctrl + Z` (med mellemrum) for at fortryde.
+- Tryk på `Ctrl/Cmd+Z` for at fortryde.
 
 For genveje, der er identiske på alle platforme, behøver du ikke at angive operativsystemet. Hvis du er usikker på, om en genvej er forskellig mellem platforme, angiv operativsystemet for en sikkerheds skyld. Windows og Linux bruger typisk de samme genveje.
 
 ### Markdown
 
-Benyt linjeskift mellem Markdown blokke:
+Benyt linjeskift mellem Markdown-blokke:
 
 **Anbefalet:**
 
@@ -213,38 +212,38 @@ This is a section.
 
 **Tankestreger i lister:**
 
-Brug tankestreger (—) til at adskille fremhævede termer fra deres beskrivelser i punktlister. Brug ikke tankestreger i simple indrykkede punktlister med links.
+Brug tankestreger (—) til at adskille termer med fed skrift fra deres beskrivelser i punktlister. Brug ikke tankestreger i simple indrykkede punktlister med links.
 
 **Anbefalet:**
 
-- **View menu** — create, edit, and switch views.
-- **Calculate values** — add prices, compute totals, or perform math operations.
+- **Visningsmenu** — opret, rediger og skift mellem visninger.
+- **Beregn værdier** — læg priser sammen, beregn totaler, eller udfør matematiske operationer.
 
 **Ikke anbefalet:**
 
-- [[Opret en base]] — Learn how to create and embed a base.
+- [[Opret en base]] — Lær at oprette og indlejre en base.
 
 ### Billeder
 
-Benyt "**width** x **height** pixels" for at beskrive billed- eller skærmstørrelse.
+Benyt "**bredde** x **højde** pixels" for at beskrive billed- eller skærmstørrelse.
 
 **Eksempel:**
 
-Recommended image dimensions: 1920 x 1080 pixels.
+Anbefalet billedstørrelse: 1920 x 1080 pixels.
 
 ## Informationsstruktur
 
-### Bobletyper
+### Callouttyper
 
-Brug bobler strategisk til at fremhæve bestemte typer information:
+Brug callouts strategisk til at fremhæve bestemte typer information:
 
-**Tip** (`[!tip]-`) - Praktiske råd eller bedste praksis, der forbedrer brugerens arbejdsgang. Brug til genveje, workarounds eller ikke-essentiel men nyttig information. Disse bobler starter sammenfoldede.
+**Tip** (`[!tip]-`) - Praktiske råd eller bedste praksis, der forbedrer brugerens arbejdsgang. Brug dem til genveje, alternative fremgangsmåder eller nyttige oplysninger, som brugeren kan undvære. Disse callouts er foldet sammen fra start.
 
-**Info** (`[!info]+`) - Yderligere kontekst, baggrundsinformation eller afklaringer. Brug når information tilføjer forståelse, men ikke er nødvendig for at udføre en opgave. Disse bobler starter udfoldet.
+**Info** (`[!info]+`) - Yderligere kontekst, baggrundsinformation eller afklaringer. Brug dem, når oplysningerne letter forståelsen, men ikke er nødvendige for at udføre en opgave. Disse callouts er åbne fra start.
 
-**Advarsel** (`[!warning]+`) - Vigtige forholdsregler, der forhindrer datatab, fejl eller utilsigtede konsekvenser. Brug sparsomt til reelt risikable situationer. Disse bobler bør aldrig være sammenfoldede.
+**Advarsel** (`[!warning]+`) - Vigtige forholdsregler, der forhindrer datatab, fejl eller utilsigtede konsekvenser. Brug sparsomt til reelt risikable situationer. Disse callouts bør aldrig være foldet sammen.
 
-**Eksempel** (`[!example]-`) - Generelle sidebemærkninger eller supplerende detaljer. Brug til perifer information, som nogle brugere kan finde relevant. Disse bobler starter sammenfoldede.
+**Eksempel** (`[!example]-`) - Generelle sidebemærkninger eller supplerende detaljer. Brug dem til oplysninger uden for hovedemnet, som nogle brugere kan finde relevante. Disse callouts er foldet sammen fra start.
 
 **Eksempler:**
 ```md
@@ -261,9 +260,9 @@ Brug bobler strategisk til at fremhæve bestemte typer information:
 > You can also configure this setting via the Graph menu.
 ```
 
-### Lister vs. prosa
+### Lister og løbende tekst
 
-Brug lister til at præsentere diskrete elementer, der ikke har stærke sekventielle eller kausale relationer. Brug prosa og afsnit, når elementer bygger på hinanden, kræver forklaring eller drager fordel af narrativ flow.
+Brug lister til at præsentere enkeltstående punkter, der ikke har en klar rækkefølge eller årsagssammenhæng. Brug løbende tekst og afsnit, når punkterne bygger på hinanden, kræver forklaring eller er lettere at følge i en sammenhængende fremstilling.
 
 **Brug en liste til:**
 - Et sæt urelaterede funktioner
@@ -271,17 +270,17 @@ Brug lister til at præsentere diskrete elementer, der ikke har stærke sekventi
 - Konfigurationsmuligheder
 - Fejlfindingstrin
 
-**Brug prosa til:**
+**Brug løbende tekst til:**
 - Forklaringer af hvordan noget fungerer
 - Arbejdsgange med afhængigheder
-- Konceptuelle overblik
+- Overblik over begreber
 - Vejledning, der kræver kontekst
 
 ### Tabeller
 
-Brug tabeller til at sammenligne funktioner, versioner eller relaterede datapunkter, hvor justering letter forståelsen. Undgå tabeller til simple lister eller data i en enkelt kolonne.
+Brug tabeller til at sammenligne funktioner, versioner eller relaterede datapunkter, som er lettere at forstå, når de står ud for hinanden. Undgå tabeller til simple lister eller data i en enkelt kolonne.
 
-**Godt brugstilfælde:**
+**Godt eksempel:**
 
 | Funktion | Mobil | Desktop |
 |---------|--------|---------|
@@ -291,7 +290,7 @@ Brug tabeller til at sammenligne funktioner, versioner eller relaterede datapunk
 
 ### Krydsreferencer
 
-Brug interne wikilinks (`[[Notenavn]]`) flittigt for at hjælpe brugere med at navigere relaterede emner. Undgå dog overdreven linking:
+Brug interne wikilinks (`[[Notenavn]]`) flittigt for at hjælpe brugere med at navigere mellem relaterede emner. Undgå dog at bruge for mange links:
 
 - Link ikke den samme term flere gange på en enkelt side
 - Link kun, når den refererede side giver betydelig ekstra kontekst
@@ -324,138 +323,138 @@ I desktopversionen kan du tilpasse båndmenuen på følgende måde:
 I mobilversionen kan du tilpasse båndmenuen via indstillinger:
 
 1. Åbn **[[Indstillinger]]**.
-2. Gå til **Grænseflade**.
+2. Gå til **Brugerflade**.
 3. Klik på **Konfiguration af båndmenu**.
 ```
 
 > [!info]+ Hvornår skal der oprettes sektioner?
-> Opret kun separate sektioner, hvis indholdet er væsentligt forskelligt. Hvis instruktionerne stort set er de samme med mindre variationer, brug inline-noter i stedet.
+> Opret kun separate sektioner, hvis indholdet er væsentligt forskelligt. Hvis instruktionerne stort set er de samme med mindre variationer, så brug bemærkninger i teksten i stedet.
 
 ## Ikoner og billeder
 
-Inkluder ikoner og billeder når det er nemmere at forklare noget, som er svært at beskrive med ord, eller når du har brug for at vise vigtige dele af Obsidian brugergrænsefladen. Du kan gemme billeder i `Attachments` mappen.
+Inkluder ikoner og billeder, når de gør det nemmere at forklare noget, der er svært at beskrive med ord, eller når du har brug for at vise vigtige dele af Obsidian-applikationen. Du kan gemme billeder i mappen `Attachments`.
 
-- Et billede skal kunne få en tekst til nemmere at kunne forstås.
+- Billedet skal gøre den tilhørende tekst lettere at forstå.
 
- **Eksempel**: Once enabled, the [[Ordtælling]] plugin will create a new entry on your bottom statusbar.
+ **Eksempel**: Når pluginet [[Ordtælling]] er aktiveret, opretter det et nyt element i statuslinjen nederst.
  
 ![[Style-guide-zoomed-example.png#interface|300]]
 
-- Billeder skal være i `.png` eller `.svg` format
-- Hvis et billede ser for stort ud i en note, så gør det mindre i et billedredigeringsprogram udenfor Obsidian, eller juster billedets visuelle dimensioner, som forklaret i [[Indlejr filer#Embed an image in a note|embedding an image in a note]]
-- I sjældne tilfælde kan du placere meget store og komplekse billeder i en  [[Bobler#Foldable callouts|folded callout]]
-- Hvis du viser pop-up vinduer eller modal vinduer, så skal man kunne se hele Obsidian applikationsvinduet
-![[Style-guide-modal-example.png#interface]]
+- Billeder skal være i `.png`- eller `.svg`-format.
+- Hvis et billede ser for stort ud i en note, så gør det mindre uden for Obsidian, eller juster dets dimensioner som forklaret i [[Indlejr filer#Indlejr et billede i en note|afsnittet om at indlejre et billede i en note]].
+- I sjældne tilfælde kan du placere særligt store eller komplekse billeder i en [[Bobler#Foldbare bobler|sammenfoldet callout]].
+- Ved pop op-vinduer eller modale vinduer skal billedet vise hele Obsidian-applikationsvinduet.
+ ![[Style-guide-modal-example.png#interface]]
 
 ### Ikoner
 
-[Lucide](https://lucide.dev/icons/) og brugerdefinerede Obsidian ikoner kan bruges sideløbende med detaljerede elementer for give en feature bedre visuel repræsentation.
+[Lucide](https://lucide.dev/icons/) og brugerdefinerede Obsidian-ikoner kan bruges sammen med detaljerede elementer for at vise en funktion visuelt.
 
-**Eksempel:** I [[Stifinder|stifindren]], vælg **Opret ny mappe** ![[lucide-folder-plus.svg#icon]] for at oprette en mappe.
+**Eksempel:** I [[Filstifinder|stifinderen]] skal du markere **Ny mappe** ![[lucide-folder-plus.svg#icon]] for at oprette en mappe.
 
-**Guidelines for Ikoner**
+**Retningslinjer for ikoner**
 
-- Gem ikoner i `Attachments/icons` mappen
-- Tilføj præfiks `lucide-` i starten af navnet for et Lucide ikon
-- Tilføj præfiks `obsidian-icon-` i starten af navnet for et Obsidian ikon
+- Gem ikoner i mappen `Attachments/icons`.
+- Tilføj præfikset `lucide-` foran navnet på Lucide-ikonet.
+- Tilføj præfikset `obsidian-icon-` foran navnet på Obsidian-ikonet.
 
 **Eksempel:** Ikonet for at oprette en ny mappe bør hedde `lucide-folder-plus`.
 
-- Benyt SVG udgaver af ikonerne, hvis de er tilgængelige
-- Ikoner skal være `18` pixels brede, `18` pixels høje, og have en stregbredde på `1.5`. Du kan justere disse indstillinger i SVG filens data.
+- Brug SVG-versionen af de tilgængelige ikoner.
+- Ikoner skal være `18` pixels brede, `18` pixels høje og have en stregbredde på `1.5`. Du kan justere disse indstillinger i SVG-filens data.
 
 > [!info]- Justering af størrelse og stregbredde i et SVG billede
 > ```html
 > <svg xmlns="http://www.w3.org/2000/svg" width="WIDTH" height="HEIGHT" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="STROKE-WIDTH" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layout-dashboard"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
 >```
 
-- Brug `ikon`-ankeret i integrerede billeder til at justere afstanden omkring ikonet, så det justeres pænt i forhold til teksten i nærheden
-- Ikoner skal være angives i paranteser. ![[lucide-cog.svg#icon]]
+- Brug `icon`-ankeret i indlejrede billeder til at justere afstanden omkring ikonet, så det flugter med den omgivende tekst.
+- Sæt ikoner i parentes. ![[lucide-cog.svg#icon]]
 
 **Eksempel**: `![[lucide-cog.svg#icon]]`
 
-### Billed anker tags
+### Billedankre
 
-Det er muligt at angive billed anker tags for at tilføje ændringer til indlejrede billeder.
+Brug billedankre til at ændre udseendet af indlejrede billeder.
 
-> [!warning] Advarsel for live forhånsvisningstilstand
-> Billed anker tags bliver ikke vist korrekt i **live forhånsvisningstilstand.** Benyt **Læsningstilstand** for at tjekke, at billed tagget virker.
+> [!warning] Advarsel om live-forhåndsvisning
+> Ikonankre vises ikke korrekt i **live-forhåndsvisning.** Brug **læsevisning** til at kontrollere, at ankeret er anvendt.
 
-**Ikoner**
+**Ikon**
 
 `![[lucide-menu.svg#icon]]`
 
-Ikon anker tagget sikrer korrekt vertikal justering for ikoner, der benyttes til at indikere brugergrænseflade elementer.
+Ikonankeret sikrer korrekt lodret justering af ikoner, der viser elementer i brugerfladen.
 
-Det første menu ikon anvender anker tagget ![[lucide-menu.svg#icon]], mens det andet menu ikon ( ![[lucide-menu.svg]] ) ikke gør det.
+Det første menuikon bruger ankeret ![[lucide-menu.svg#icon]], mens det andet menuikon ( ![[lucide-menu.svg]] ) ikke gør det.
 
-**Brugergrænseflade**
+**Brugerflade**
 
 `![[Vault picker.png#interface]]`
 
-'interface' anker tagget tilføjer en skyggeboks dekoration rundt om billedet. På det første billede bliver 'interface' tagget anvendt.
+Ankeret `interface` tilføjer en dekorativ skygge omkring billedet. På det første billede er ankeret anvendt.
 ![[Vault picker.png#interface]]
-I modsætning har det andet billede ikke brugergrænseflade ankeret anvendt.
+På det andet billede er ankeret `interface` ikke anvendt.
 
 ![[Vault picker.png]]
 
-**Disposition (outline)**
+**Disposition**
 
 `![[Backlinks.png#outline]]`
 
-'outline' anker tagget tilføjer en diskret kant rundt om billedet. På det første billede bliver 'outline' tagget anvendt.
+Ankeret `outline` tilføjer en diskret kant omkring billedet. På det første billede er ankeret anvendt.
 
 > [!tip] Læg mærke til nederste venstre del af billedet for at se forskellen.
 
 ![[Backlinks.png#outline]]
 
-Det andet billede har ikke noget 'outline' anker tag.
+Det andet billede har ikke ankeret `outline`.
 
 ![[Backlinks.png]]
 
 ### Optimering
 
-Billeder forsinker en sides indlæsningstid, og fylder meget i [[Introduktion til Obsidian Publish|Publish]]. Hvis billederne bliver komprimeret kan filstørrelsen mindskes, uden helt store visuelle tab.
+Billeder gør siden langsommere at indlæse og optager værdifuld lagerplads i [[Introduktion til Obsidian Publish|Udgiv]]. Optimering af billeder kan reducere filstørrelsen og samtidig bevare billedets visuelle kvalitet.
 
-Både billeder og ikoner bør komprimeres.
+Både billeder og ikoner bør optimeres.
 
-> [!info] Værktøjer til komprimering af billeder
-> Her er nogle anbefalede progammer til at reducere størrelsen på dine billeder.
+> [!info] Værktøjer til optimering af billeder
+> Her er nogle anbefalede programmer til at reducere størrelsen på dine billeder.
 > - **Windows:** [FileOptimizer](https://sourceforge.net/projects/nikkhokkho/)
 > - **macOS:** [ImageOptim](https://imageoptim.com/)
 > - **Linux/Unix** [Trimage](https://trimage.org)
-> 
-> Vi anbefaler en komprimeringsrate på omkring 65-75%.
+>
+> Vi anbefaler en optimeringsgrad på 65-75 %.
 
 ## Layout
 
 ### Ødelagte links
 
-Før du laver et 'Pull Request' på GitHub skal du tjekke dokumentationen igennem for ødelagte links og sikre at alle links virker. Ødelagte links kan opstå hen over tid, så sørg for at verificere alle links, da det sikrer kvaliteten af dokumentationen.
+Før du indsender din pull request, skal du tjekke dokumentationen i den oversættelse, du arbejder på, for ødelagte links og rette dem. Links kan holde op med at virke over tid, så det hjælper med at bevare dokumentationens kvalitet, hvis du tjekker, at de virker.
 
-Du kan tjekke for ødelagte links ved at anvende [[Fællesskabsplugins]] eller andre værktøjer, der kan være tilgængelige i dit IDE.
+Du kan tjekke for ødelagte links ved at anvende [[Fællesskabsplugins]] eller værktøjer i dit IDE.
 
 ### Beskrivelser
 
-Denne dokumentation er redigeret på GitHub og hostet online ved hjælp via  [[Introduktion til Obsidian Publish|Obsidian Publish]], som indeholder  [[Forhåndsvisning af links på sociale medier#Description|beskrivelser]] til social kort og andre [[SEO]] elementer.
+Denne dokumentation redigeres på GitHub og udgives online via [[Introduktion til Obsidian Publish|Obsidian Publish]], som omfatter [[Forhåndsvisning af links på sociale medier#Beskrivelse|beskrivelser]] til kort på sociale medier og andre [[SEO]]-elementer.
 
-Hvis siden du arbejder på ikke har en `description` [[Egenskaber|egenskab]], så tilføj en. Beskrivelsen skal være maximum 150 karaterer og give et objektivt sammendrag af sidens indhold.
+Hvis siden, du arbejder på, ikke har en `description`-[[Redigering og formatering/Egenskaber|egenskab]], så tilføj en. Beskrivelsen må højst være på 150 tegn og skal give et objektivt sammendrag af sidens indhold.
 
-**God beskrivelse**: Learn to create templates that capture and organize web page metadata automatically with Web Clipper.
-**Kan forbedres**: Learn how to create templates that automatically capture and organize metadata from web pages with Web Clipper.
+**God**: Lær at oprette skabeloner, der automatisk indfanger og organiserer metadata fra websider med Obsidian Web Clipper.
+**Kan forbedres**: Lær, hvordan du opretter skabeloner, der automatisk indfanger og organiserer metadata fra websider med Obsidian Web Clipper.
 
-### Retninger
+### Fremgangsmåder
 
-Når der skrives eller omskrives [[#Instruktioner]], hvordan man udfører en handling i Obsidian, så forklar med trin både for desktop- og mobilversionen.
+Når du skriver eller omskriver [[#Instruktioner]] til at udføre en handling i appen, skal du inkludere trin til både mobil- og desktopversionen.
 
-Hvis du ikke har adgang til en mobil- eller desktop enhed, så nævn det, når du indsender dit 'Pull Request'.
+Hvis du ikke har adgang til en mobil eller computer, så nævn det, når du indsender din pull request.
 
 ## Oversættelser
 
-Oversæt al indhold, når du færdiggør en oversættelse. Dette inkluderer og er ikke begrænset til:
+  Oversæt hele indholdet, når du færdiggør en oversættelse. Det omfatter blandt andet:
 
-- Note navne
-- Mappe navne
-- Aliaser
+- Notenavne
+- Mappenavne
+- Aliasser
 - Vedhæftningsnavne
-- Alternativ link tekst
+- Alternativ linktekst

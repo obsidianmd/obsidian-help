@@ -10,13 +10,13 @@ De werkruimte is de belangrijkste container voor alle onderdelen die samen de Ob
 
 In de Obsidian desktop-app bevat de werkruimte:
 
-- [[Werkbalk]] die verticaal aan de linkerzijde van de app loopt
+- [[Werkbalk]] die verticaal aan de linkerzijde van de app loopt wanneer deze is ingeschakeld
 - [[Zijbalk|Zijbalken]] aan de linker- en rechterzijde (kunnen worden ingeklapt)
     - [[Zijbalk#Tabbladgroepen|Tabbladgroepen in de zijbalk]] (kunnen verticaal worden gesplitst)
     - [[Zijbalk#Tabbladen|Tabbladen in de zijbalk]]
 - [[Tabbladen#Je tabbladen en vensters organiseren|Tabbladgroepen]] in het centrale inhoudsgebied (kunnen verticaal of horizontaal worden gesplitst)
     - [[Tabbladen]]
-    - [[Meer opties-menu]] in de rechterbovenhoek van elke notitie
+    - [[Meer opties menu]] in de rechterbovenhoek van elke notitie
 - [[Statusbalk]] in de rechteronderhoek
 
 ## Mobiel
@@ -24,8 +24,8 @@ In de Obsidian desktop-app bevat de werkruimte:
 In de mobiele Obsidian-app bevat de werkruimte:
 
 - [[Tabbladen]] beheerd via de navigatiebalk op telefoons of bovenaan het scherm op tablets
-- [[Meer opties-menu#Mobiel|Meer opties-menu]] voor de actieve notitie
-- [[Zijbalk|Zijbalken]] (geopend met links en rechts veegbewegingen)
+- [[Meer opties menu#Mobiel|Meer opties-menu]] voor de actieve notitie
+- [[Zijbalk|Zijbalken]] (geopend door naar links of rechts te vegen)
 - [[Navigatie#Navigatiebalk|Navigatiebalk]] onderaan het scherm op telefoons
-- [[Werkbalk|Lint]] aan de linkerkant op tablets
+- [[Werkbalk]] aan de linkerkant op tablets
 - [[Toetsenbord#Editorwerkbalk|Editorwerkbalk]] boven het toetsenbord tijdens het bewerken

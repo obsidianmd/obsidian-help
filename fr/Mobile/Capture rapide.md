@@ -118,7 +118,7 @@ La Capture vocale peut transcrire la parole dans les langues suivantes. Certains
 
 Pour capturer du texte :
 
-1. Ajoutez le widget **Capture rapide** à votre écran d'accueil, ou ajoutez l'une des [[Android#Tuiles Paramètres rapides|tuiles Paramètres rapides]] **Capture rapide** (**Capture rapide 1** à **Capture rapide 4**) à votre panneau de notifications.
+1. Ajoutez le widget **Capture rapide** à votre écran d'accueil, ou ajoutez l'une des [[Android#Tuiles de Réglages rapides|tuiles Paramètres rapides]] **Capture rapide** (**Capture rapide 1** à **Capture rapide 4**) à votre panneau de notifications.
 2. Appuyez sur le widget ou la tuile Paramètres rapides pour ouvrir la Capture rapide.
 3. Saisissez votre texte.
 4. Pour changer l'emplacement où le texte sera sauvegardé, appuyez sur l'emplacement de capture en haut de l'écran et sélectionnez un autre emplacement.

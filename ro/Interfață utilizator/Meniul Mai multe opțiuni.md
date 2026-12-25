@@ -24,15 +24,15 @@ Pe desktop, poți de asemenea să faci clic dreapta pe fila notiței. Acel meniu
 
 ### Gestionează notița
 
-- **Redenumește** schimbă numele notiței. Vezi [[Gestionează notițele#Redenumește o notiță|Redenumește o notiță]].
+- **Redenumește** schimbă numele notiței. Vezi [[Gestionează notițele#Redenumiți o notă|Redenumește o notiță]].
 - **Mută fițierul în...** mută notița într-un alt director. Vezi [[Exploratorul de fișiere]].
 - **Adaugă marcaj...** adaugă notița la marcajele tale. Necesită modulul Marcaje. Vezi [[Marcaje#Adaugă un marcaj|Adaugă un marcaj]].
-- **Îmbină fișierul cu...** combină notița cu alta. Necesită modulul Compozitor de însemnări. Vezi [[Compozitor de notițe#Îmbină notițe|Îmbină notițe]].
+- **Îmbină fișierul cu...** combină notița cu alta. Necesită modulul Compozitor de însemnări. Vezi [[Compozitor de notițe#Îmbină note|Îmbină notițe]].
 - **Publică fișierul curent** publică notița pe site-ul tău. Necesită Obsidian Publish.
 - **Copiază URL-ul Publish** copiază adresa notiței publicate. Necesită Obsidian Publish.
 - **Adăugați o proprietate fișierului** adaugă o proprietate notiței. Vezi [[Proprietăți]].
 - **Export PDF** salvează notița ca PDF. Vezi [[PDF-uri#Exportă o notiță ca PDF|Exportă o notiță ca PDF]].
-- **Șterge fișier** șterge notița. Vezi [[Gestionează notițele#Șterge o notiță|Șterge o notiță]].
+- **Șterge fișier** șterge notița. Vezi [[Gestionează notițele#Ștergeți o notă|Șterge o notiță]].
 
 ### Căutare
 
@@ -55,8 +55,8 @@ Pe desktop, poți de asemenea să faci clic dreapta pe fila notiței. Acel meniu
 Fă clic dreapta pe o filă pentru a vedea tot ce este mai sus, plus aceste elemente.
 
 - **Închideți** închide fila.
-- **Împarte la dreapta** și **Împarte în jos** deschid notița într-un nou panou. Vezi [[File#Împarte un grup de file|Împarte un grup de file]].
-- **Fixează** fixează fila. Vezi [[File#Fixează o filă|Fixează o filă]].
+- **Împarte la dreapta** și **Împarte în jos** deschid notița într-un nou panou. Vezi [[File#Împărțirea unui grup de file|Împarte un grup de file]].
+- **Fixează** fixează fila. Vezi [[File#Fixarea unei file|Fixează o filă]].
 - **Legați de filă...** leagă fila de o vizualizare cum ar fi graficul local sau schița, astfel încât acea vizualizare urmărește această filă.
 - **Mută în fereastră nouă** mută fila în propria fereastră.
 
@@ -65,7 +65,7 @@ Fă clic dreapta pe o filă pentru a vedea tot ce este mai sus, plus aceste elem
 Fă clic dreapta pe marginea goală de lângă o notiță pentru a schimba modul în care este afișată notița.
 
 - **Limitați lungimea rândului** și **Numerele liniilor** schimbă setarea pentru toate notițele. **Numerele liniilor** apare doar în timpul editării.
-- **Titlu în linie**, **Proprietăți** și **Referințe** afișează sau ascund acea parte a notiței în fila curentă, fără a schimba setările tale. **Proprietăți** nu apare în modul Sursă, iar **Referințe** necesită modulul Referințe. Vezi [[Referințe#Afișează linkurile inverse într-o notiță|Afișează linkurile inverse într-o notiță]].
+- **Titlu în linie**, **Proprietăți** și **Referințe** afișează sau ascund acea parte a notiței în fila curentă, fără a schimba setările tale. **Proprietăți** nu apare în modul Sursă, iar **Referințe** necesită modulul Referințe. Vezi [[Referințe#Afișează referințele într-o notă|Afișează linkurile inverse într-o notiță]].
 
 ## Mobil
 

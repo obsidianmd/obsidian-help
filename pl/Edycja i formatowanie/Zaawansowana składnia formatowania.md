@@ -21,9 +21,9 @@ Możesz tworzyć tabele, używając pionowych kresek (`|`) do rozdzielania kolum
 
 Chociaż pionowe kreski po obu stronach tabeli są opcjonalne, ich umieszczanie jest zalecane dla czytelności.
 
-> [!tip] W trybie _podglądu na żywo_ możesz kliknąć prawym przyciskiem myszy na tabeli, aby dodawać lub usuwać kolumny i wiersze. Możesz je również sortować i przenosić za pomocą menu kontekstowego. Aby usunąć całą tabelę, umieść kursor w komórce i uruchom polecenie **Tabela: Usuń tabelę** z [[paleta poleceń|palety poleceń]].
+> [!tip] W trybie _podglądu na żywo_ możesz kliknąć prawym przyciskiem myszy na tabeli, aby dodawać lub usuwać kolumny i wiersze. Możesz je również sortować i przenosić za pomocą menu kontekstowego. Aby usunąć całą tabelę, umieść kursor w komórce i uruchom polecenie **Tabela: Usuń tabelę** z [[Lista poleceń|palety poleceń]].
 
-Możesz wstawić tabelę za pomocą polecenia **Tabela** z [[paleta poleceń|Palety poleceń]] lub klikając prawym przyciskiem myszy i wybierając _Wstaw → Tabela_. Spowoduje to utworzenie podstawowej, edytowalnej tabeli:
+Możesz wstawić tabelę za pomocą polecenia **Tabela** z [[Lista poleceń|Palety poleceń]] lub klikając prawym przyciskiem myszy i wybierając _Wstaw → Tabela_. Spowoduje to utworzenie podstawowej, edytowalnej tabeli:
 
 ```md
 |     |     |

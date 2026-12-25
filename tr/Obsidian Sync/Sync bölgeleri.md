@@ -50,7 +50,7 @@ Uzak kasanızın bölgesini değiştirmek için kasanızı farklı bir Sync sunu
 
 Yeni uzak kasa ilk cihazınızda senkronizasyonu tamamladıktan sonra, eski uzak kasayı kullanan diğer tüm cihazları değiştirin. Aynı anda tek bir cihaz üzerinde çalışın.
 
-1. Cihazda [[Obsidian Sync kurulumu#Uzak kasayla bağlantıyı kesme|eski uzak kasayla bağlantıyı kesin]].
+1. Cihazda [[Obsidian Sync kurulumu#Uzak kasadan bağlantıyı kesme|eski uzak kasayla bağlantıyı kesin]].
 2. [[Obsidian Sync kurulumu#Başka bir cihazda uzak kasayı senkronize etme|Yeni uzak kasaya bağlanın]]. Henüz **Senkronizasyona başla** seçeneğini seçmeyin.
 3. **Seçici senkronizasyon**, **Kasa ayarları senkronizasyonu** ve **Hariç tutulan klasörler** ayarlarını bu cihaz için kaydettiğiniz ayarlarla eşleşecek şekilde ayarlayın.
 4. Obsidian'ı yeniden başlatın. Mobil veya tablette uygulamayı zorla kapatmanız gerekebilir.

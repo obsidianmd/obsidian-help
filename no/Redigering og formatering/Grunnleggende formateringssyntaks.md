@@ -51,7 +51,7 @@ Som standard i Obsidian vil et trykk på `Enter` opprette en ny linje i notatet 
 > [!question]- Hvorfor gir ikke flere `Enter`-trykk flere linjeskift i lesevisning?
 > I Markdown ignoreres et enkelt `Enter`, og flere påfølgende `Enter`-trykk resulterer i bare ett nytt avsnitt. Denne oppførselen er i tråd med Markdowns myk-omslags-regel, der ekstra tomme linjer ikke genererer ytterligere linjeskift eller avsnitt – de slås sammen til et enkelt avsnittskift. Slik håndterer Markdown tekst som standard, og sikrer at avsnitt flyter naturlig uten uventede brudd.
 
-Obsidian inkluderer en innstilling for **[[Innstillinger#Nøye linjeskift|Nøye linjeskift]]**, som gjør at Obsidian følger standard Markdown-spesifikasjonen for linjeskift.
+Obsidian inkluderer en innstilling for **[[Innstillinger#Strenge linjeskift|Nøye linjeskift]]**, som gjør at Obsidian følger standard Markdown-spesifikasjonen for linjeskift.
 
 For å aktivere denne funksjonen:
 

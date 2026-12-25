@@ -43,4 +43,4 @@ Po prehľadaní vyššie uvedeného na zhody vyhľadávanie následne zahrnie ob
 
 Na zlepšenie vyhľadateľnosti vašej publikovanej stránky sa odporúča používať popisné názvy súborov, začleniť viacero aliasov a vyberať názvy nadpisov, ktoré presne odrážajú obsah.
 
-Okrem toho Publish momentálne nepodporuje funkciu [[Hľadať#Vloženie výsledkov vyhľadávania do poznámky|vložených výsledkov vyhľadávania]] aplikácie.
+Okrem toho Publish momentálne nepodporuje funkciu [[Hľadať#Vloženie výsledkov hľadania do poznámky|vložených výsledkov vyhľadávania]] aplikácie.

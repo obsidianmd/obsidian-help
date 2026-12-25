@@ -339,8 +339,8 @@ Include pictograme și imagini atunci când fac mai ușoară explicarea unor luc
 ![[Style-guide-zoomed-example.png#interface|300]]
 
 - Imaginile ar trebui să fie în format `.png` sau `.svg`.
-- Dacă o imagine pare prea mare în notă, fă-o mai mică în afara Obsidian sau ajustează-i dimensiunile așa cum este explicat în [[Încorporează fișiere#Embed an image in a note|integrarea unei imagini într-o notă]].
-- În cazuri rare, s-ar putea să vrei să plasezi imagini deosebit de mari sau complexe într-o [[Explicații#Foldable callouts|explicație pliabilă]]. 
+- Dacă o imagine pare prea mare în notă, fă-o mai mică în afara Obsidian sau ajustează-i dimensiunile așa cum este explicat în [[Încorporează fișiere#Încorporează o imagine într-o însemnare|integrarea unei imagini într-o notă]].
+- În cazuri rare, s-ar putea să vrei să plasezi imagini deosebit de mari sau complexe într-o [[Explicații#Explicații pliabile|explicație pliabilă]]. 
 - Pentru ferestre pop-up sau ferestre modale, imaginea ar trebui să arate întreaga fereastră a aplicației Obsidian.
  ![[Style-guide-modal-example.png#interface]]
 
@@ -434,7 +434,7 @@ Poți verifica legăturile nefuncționale folosind [[Module comunitare]] sau ins
 
 ### Descrieri
 
-Această documentație este editată pe GitHub și găzduită online prin [[Introducere în Obsidian Publish|Obsidian Publish]], care include [[Previzualizări pentru rețele sociale#Description|descrieri]] pentru cardurile pentru rețele sociale și alte elemente de [[SEO]].
+Această documentație este editată pe GitHub și găzduită online prin [[Introducere în Obsidian Publish|Obsidian Publish]], care include [[Previzualizări pentru rețele sociale#Descriere|descrieri]] pentru cardurile pentru rețele sociale și alte elemente de [[SEO]].
 
 Dacă pagina la care lucrezi nu are o [[Proprietăți|proprietate]] `description`, te rugăm să adaugi una. Descrierea ar trebui să aibă 150 de caractere sau mai puțin și să ofere un rezumat obiectiv al conținutului paginii.
 

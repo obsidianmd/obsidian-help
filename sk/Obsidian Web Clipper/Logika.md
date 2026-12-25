@@ -243,6 +243,6 @@ Podmienky a cykly je možné kombinovať:
 Logika šablóny sa spracováva v nasledujúcom poradí:
 
 1. **Logika šablóny** — `{% if %}`, `{% for %}`, `{% set %}` a `{{variables}}` sa vyhodnocujú ako prvé
-2. **Premenné výziev** — [[Premenné#Premenné výziev|Premenné výziev]] ako `{{"summarize this"|prompt}}` sa posielajú do Interpretera po dokončení logiky šablóny
+2. **Premenné výziev** — [[Premenné#Promptové premenné|Premenné výziev]] ako `{{"summarize this"|prompt}}` sa posielajú do Interpretera po dokončení logiky šablóny
 
 To znamená, že môžete použiť logiku šablóny na dynamickú konštrukciu výziev, ale výsledky výziev nie sú dostupné na použitie v podmienkach alebo cykloch.

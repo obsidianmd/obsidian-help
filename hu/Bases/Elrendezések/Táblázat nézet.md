@@ -27,7 +27,7 @@ Az összegzések a nézethez tartoznak, nem a bázishoz. Minden nézet különb�
 2. Válaszd az ![[lucide-calculator.svg#icon]] **Összegzés…** lehetőséget.
 3. Válassz egyet a beépített összegző függvények közül, vagy válaszd az ![[lucide-square-function.svg#icon]] **Összegzés hozzáadása** lehetőséget saját összegzés meghatározásához.
 
-Az összegzés az oszlop alján jelenik meg. Ha az eredmények [[Nézetek#Eredmények rendezése és csoportosítása|csoportosítva]] vannak, az egyes csoportok összegzése a csoport tetején jelenik meg.
+Az összegzés az oszlop alján jelenik meg. Ha az eredmények [[Nézetek#Találatok rendezése és csoportosítása|csoportosítva]] vannak, az egyes csoportok összegzése a csoport tetején jelenik meg.
 
 Miután az összegző sáv megjelent, további összegzéseket adhatsz hozzá más oszlopokhoz az összegző cellára kattintva. Az összegző sáv elrejtésre kerül, ha minden összegzés eltávolításra kerül.
 

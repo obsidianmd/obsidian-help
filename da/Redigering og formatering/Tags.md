@@ -37,7 +37,7 @@ Opret indlejrede tags ved at tilføje en skråstreg (`/`) i navnet på tagget, f
 - I [[Tagsvisning|Tagsvisnings]]panelet vises indlejrede tags som tilhørende deres overordnede tag.  
 - I [[Introduktion til Baser|Baser]] genkendes indlejrede tags af funktionen [[Funktioner#hasTag|`hasTag`]], så `file.hasTag("a")` vil matche både `#a` og `#a/b`.  
 
-For at omdøbe et tag eller flytte det under et andet, se [[Tagspanel#Rename a tag|Omdøb et tag]] og [[Tagspanel#Nest a tag|Indlejr et tag]].
+For at omdøbe et tag eller flytte det under et andet, se [[Tagspanel#Omdøb et tag|Omdøb et tag]] og [[Tagspanel#Indlejr et tag|Indlejr et tag]].
 
 ## Tag formatet
 

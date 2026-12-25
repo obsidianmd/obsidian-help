@@ -6,38 +6,158 @@ aliases:
   - Vælge filer og indstillinger til Sync
   - Obsidian Sync/Vælge filer og indstillinger til Sync
 ---
-Alle filer eller indstillinger, som er synkroniseret til din [[Lokale og fjernbokse|fjernboks]] regnes med i [[Begrænsninger#Hvor stor kan hver fjernboks blive?|begrænsningen]] af, hvor stor din boks kan blive. [[Introduktion til Obsidian Sync|Obsidian Sync]] kan som standard ignorere større filer, som fx. lyd, video og PDF dokumenter.
+Når du [[Abonnementer og lagergrænser#Opret en ny ekstern boks|opretter en ekstern boks]] og [[Opsæt Obsidian Sync#Forbind til en ekstern boks|forbinder dig til den]], kan du administrere din eksterne boks i kernepluginet Sync.
 
-**Noter:**
+## Sync-indstillinger
 
-- Synkroniserede filer forbliver i din fjernboks, selvom du udelukker dem senere. Hvis det er muligt, så konfigurér de filer og indstillinger, som du vil synkronnisere, før du starter med at synkronisere din boks
-- Obsidian Sync benytter kun de opsatte indstillinger under opstart. Hvis du ændrer indstillinger på en enhed, skal du genstarte Obsidian på dine andre enheder for at nye ændringer får effekt. Fx. hvis du ændrer stien for dine daglige noter i [[Daglige noter]], bliver du nødt til at genstarte Obsidian på dine andre enheder for at anvende den nye sti
-- ==Obsidian Sync synkroniserer ikke Sync indstillinger.== Dette gør det muligt for brugere at konfigurere Sync forskelligt på hver enhed efter deres behov
+**Ekstern boks**  
+Her vises den eksterne boks, du er forbundet til. Med knappen **Afbryd forbindelse** kan du afbryde forbindelsen til den eksterne boks. Med knappen **Administrer** kan du se alle eksterne bokse, som din konto har adgang til, herunder bokse, der er delt via [[Samarbejd i en delt boks|samarbejde]].
 
-## Synkronisering af boks indstillinger
+> [!warning]+ Ekstern boks i en tredjeparts synkroniseringstjeneste
+> Hvis din eksterne boks ligger i en tredjeparts synkroniseringstjeneste, vises der en rød fejlmeddelelse. Følg trinnene i [[Skift til Obsidian Sync]] for at løse problemet.
 
-1. Åben **Indstillinger** → **Sync**
-2. Aktivér de indstillinger, du ønsker, under **Boks konfigurations synkronisering**
+**Synkroniseringsstatus**  
+Viser den aktuelle synkroniseringsstatus for den eksterne boks. Afhængigt af status vises enten knappen **Sæt på pause** eller **Fortsæt**.
 
-## Vælg de filtyper, du vil synkronisere
+**Enhedsnavn**  
+Giv den enhed, der synkroniserer, et unikt navn. Det gør det nemmere at følge aktiviteten i [[Statusikon og meddelelser#Synkroniseringsaktivitetslog|synkroniseringsloggen]]. Denne indstilling gælder for den enkelte enhed, ligesom [[#Selektiv synkronisering]].
 
-1. Åben **Indstillinger** → **Sync**
-2. Aktivér de indstillinger, du ønsker, under **Selektiv synkronisering**
+**[[#Konfliktløsning]]**
+Vælg, hvordan konflikter skal løses, når du ændrer en fil på flere enheder. Denne indstilling gælder for den enkelte enhed, ligesom [[#Selektiv synkronisering]].
 
-## Udeluk mapper fra at synkronisering
+**Slettede filer**  
+Her finder du en knap til at vælge **Visning** eller **Gendan** for slettede filer. Se [[Versionshistorik]] for flere oplysninger.
 
-Obsidian synkroniserer som standard alle filer og mapper i din boks. Hvis du ikke ønsker, at Obsidian skal synkronisere en bestemt mappe, kan du udelukke den.
+**Brugt lagerplads**  
+En statuslinje viser, hvor meget af lagerpladsen til synkronisering du bruger.
 
-1. Åben **Indstillinger** → **Sync**
-2. I sektionen **Selektiv synkronisering** vælger du **Administrer** ud for **Udelukkede mapper**
-3. Klik på afkrydsningsfeltet ud for den mappe, som du vil udelukke
-4. Klik **Færdig**
+> [!tip]- Behandlingstid på serveren
+> Serverens behandling kan betyde, at der går op til 30 minutter, før den viste lagerplads opdateres.
 
-## Opret en profil til indstillinger
+**Kontakt support**  
+Her finder du en vejledning til at [[Hjælp og support#Kontakt Obsidian support|kontakte Obsidian support]] og mulighederne **Kopiér fejlfindingsinfo** og **Send e-mail til support**.
 
-Obsidian Sync kan synkronisere flere sæt af indstillinger med udelukkede mapper til den samme fjernboks. Du kan anvende dette til at oprette forskellige profiler, fx. en til mobil enheder og en anden til din bærbare computer.
+### Konfliktløsning
 
-For at oprette en profil:
+Vælg, hvordan konflikter skal løses, når du ændrer en fil på flere enheder inden synkronisering. Du kan flette ændringerne automatisk eller oprette separate konfliktfiler til manuel gennemgang. Se [[Fejlfinding af Obsidian Sync#Konfliktløsning|Konfliktløsning]] for at læse om, hvordan konflikter håndteres, og hvordan du konfigurerer indstillingen.
 
-1. Åben **Indstillinger** → **Om**
-2. Under indstillingen **Tilsidesæt konfiguratyionsmappe** skriver du navnet på den ønskede profil, som skal starte med et punktum (`.`). For example, `.obsidian-mobil`.
+> [!warning]+ Konfigurer på hver enhed
+> Du skal konfigurere denne indstilling separat på hver enhed.
+
+---
+
+Du kan også vælge, hvad der skal synkroniseres, i indstillingerne for kernepluginet Sync. Her gennemgås **selektiv synkronisering** og **synkronisering af bokskonfiguration** samt de forhold, du skal være opmærksom på.
+
+## Selektiv synkronisering
+
+Filer, som er synkroniseret til din [[Lokale og fjernbokse|eksterne boks]], tæller med i din [[Ofte stillede spørgsmål#How large can each remote vault be|lagergrænse]]. Som standard aktiverer Obsidian Sync **selektiv synkronisering** for følgende filtyper:
+- Billeder
+- Lyd
+- Videoer
+- PDF-filer
+
+Slå indstillingen `Synkroniser alle andre typer` til for at synkronisere flere filtyper.
+
+Standardindstillingerne for **synkronisering af bokskonfiguration** omfatter:
+- Andre filtyper
+- Hovedindstillinger
+- Udseende
+- Temaer og CSS-kodestykker
+- Genvejstaster
+- Liste over aktive kerneplugins
+- Kernepluginindstillinger
+
+For at synkronisere fællesskabsplugins skal du manuelt aktivere **Liste over aktive fællesskabsplugins** og **Liste over installerede fællesskabsplugins**.
+
+### Vælg de filtyper, du vil synkronisere
+
+1. Åbn **[[Indstillinger]] → Sync**.
+2. Aktivér de filtyper, du vil synkronisere, under **Selektiv synkronisering**.
+3. Genstart appen for at anvende de nye indstillinger. På mobil eller tablet kan det være nødvendigt at tvangslukke appen.
+
+Dit [[Abonnementer og lagergrænser|Sync-abonnement]] bestemmer den maksimale filstørrelse, du kan synkronisere. Standard-abonnementet understøtter filer på op til 5 MB, mens Plus-abonnementet understøtter filer på op til 200 MB.
+
+> [!info]+ Ekskluderede filer forbliver i den eksterne boks
+> Hvis du føjer en fil til listen **Ekskluderede filer**, forbliver den i den eksterne boks, hvis den allerede er synkroniseret. Konfigurer dine Sync-indstillinger inden synkronisering for at undgå at bruge unødig lagerplads.
+
+### Ekskluder en mappe fra synkronisering
+
+Obsidian synkroniserer som standard alle filer og mapper i din boks. Sådan ekskluderer du en bestemt mappe fra synkronisering:
+1. Åbn **[[Indstillinger]] → Sync**.
+2. Vælg **Administrer** ud for **Ekskluderede mapper**.
+3. Vælg den mappe på listen, som du vil ekskludere.
+4. Vælg **Færdig**.
+
+Hvis du vil fjerne en mappe fra listen over ekskluderede mapper, skal du vælge knappen ![[lucide-x.svg#icon]] ud for mappens navn.
+
+#### Altid ekskluderet fra synkronisering
+
+##### Snapshots til filgenoprettelse
+
+Snapshots i pluginet [[Filgenoprettelse]] synkroniseres ikke via Obsidian Sync, fordi de gemmes i de [[Hvordan Obsidian gemmer data#Globale indstillinger|globale indstillinger]].
+
+##### Skjulte filer og mapper
+
+Filer og mapper, hvis navn begynder med `.`, behandles som skjulte og ekskluderes fra synkronisering. Den eneste undtagelse er boksens [[Konfigurationsmappe|konfigurationsmappe]] (`.obsidian`), som synkroniseres.
+
+Almindelige eksempler på skjulte filer og mapper, der ikke synkroniseres:
+- `.vscode`
+- `.git`
+- `.idea`
+- `.gitignore`
+
+##### Sync-indstillinger
+
+Obsidian Sync synkroniserer ikke Sync-indstillinger på tværs af enheder. Du skal konfigurere dem separat på hver enhed efter behov.
+
+## Opdatering af indstillinger for din synkroniserede boks
+
+Følg disse trin for at ændre synkroniseringsindstillingerne på flere enheder:
+
+> [!tip]- Primære og sekundære enheder
+> Betegnelserne »primær« og »sekundær« bruges kun for overskuelighedens skyld. Sync skelner ikke mellem dem.
+
+### Primær enhed
+
+Den primære enhed fungerer som kilde til indstillingerne. Ændringer på denne enhed synkroniseres til alle andre enheder.
+
+1. Gå til **[[Indstillinger]] → Sync**.
+2. Aktivér de indstillinger, du ønsker, under **Synkronisering af bokskonfiguration**.
+3. Genindlæs eller genstart Obsidian. På mobil eller tablet kan det være nødvendigt at tvangslukke appen.
+4. Vent, til indstillingerne er synkroniseret med din eksterne boks.
+
+### Sekundære enheder
+
+Sekundære enheder, f.eks. din telefon, modtager opdateringer fra den primære enhed.
+
+1. Gå til **[[Indstillinger]] → Sync**.
+2. Aktivér de nødvendige indstillinger under **Synkronisering af bokskonfiguration**.
+3. Vent, til ændringerne er hentet fra den eksterne boks.
+4. Genindlæs eller genstart appen for at anvende de synkroniserede indstillinger. På mobil eller tablet kan det være nødvendigt at tvangslukke appen.
+
+### Genindlæsning af indstillinger
+
+Nogle indstillinger kan genindlæses, mens Obsidian kører, mens andre kræver en genstart:
+
+- **Kan genindlæses under kørsel**: De fleste indstillinger i Obsidian, herunder genvejstaster og egenskaber, indstillinger for udseende og indstillinger for kerneplugins, der allerede er aktiveret.
+- **Kræver genindlæsning**: CSS-ændringer (f.eks. [[CSS-kodestykker]] og [[Temaer]]), indstillinger for grafvisning og ændringer i, hvilke kerneplugins der er aktiveret (f.eks. aktivering eller deaktivering af Daglige noter).
+
+Fællesskabsplugins understøtter typisk ikke genindlæsning under kørsel og kræver en genstart, når nye indstillinger anvendes.
+
+> [!info]+ Til pluginudviklere
+> Læs, hvordan du [integrerer genindlæsning under kørsel med Obsidian Sync](https://docs.obsidian.md/Reference/TypeScript+API/Plugin/onExternalSettingsChange).
+
+## Indstillingsprofiler
+
+Obsidian Sync kan synkronisere flere [[Konfigurationsmappe|konfigurationsmapper]] til den samme eksterne boks. Du kan anvende dette til at oprette forskellige profiler, f.eks. en til mobilen og en anden til din bærbare computer.
+
+### Opret en indstillingsprofil
+
+Sådan opretter du en ny indstillingsprofil:
+
+1. Åbn **[[Indstillinger]] → Filer og links**.
+2. Under **Tilsidesæt konfigurationsmappe** skal du indtaste et navn til din profil, der begynder med et punktum (`.`), f.eks. `.obsidian-mobile`.
+3. Genstart Obsidian for at anvende ændringerne.
+
+> [!info]+ Undgå at hente plugins og temaer igen
+> Når du skifter indstillingsprofil, skal du konfigurere dine Sync-indstillinger igen. Hvis du vil undgå at hente plugins og temaer igen, skal du kopiere din eksisterende `.obsidian`-mappe og omdøbe kopien, så navnet matcher din nye profil (f.eks. `.obsidian-mobile`), før du foretager ændringerne.

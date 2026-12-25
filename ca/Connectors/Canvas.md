@@ -2,11 +2,11 @@
 permalink: plugins/canvas
 mobile: true
 ---
-Canvas és un [[Connectors principals|connector principal]] per a la presa de notes visual. Et proporciona un espai infinit per disposar notes i connectar-les amb altres notes, adjunts i pàgines web.
+Canvas és un [[Connectors principals|connector bàsic]] per a la presa de notes visual. Et proporciona un espai infinit per disposar notes i connectar-les amb altres notes, adjunts i pàgines web.
 
-La presa de notes visual t'ajuda a donar sentit a les teves notes organitzant-les en un espai 2D. Connecta notes amb línies i agrupa notes relacionades per comprendre millor la relació entre elles.
+Disposar les notes en un espai 2D t'ajuda a veure i entendre les connexions entre elles. Connecta notes amb línies i agrupa les que estiguin relacionades.
 
-Les dades de Canvas que crees a Obsidian es desen com a fitxers `.canvas` utilitzant el format de fitxer obert [JSON Canvas](https://jsoncanvas.org/).
+Obsidian desa els llenços com a fitxers `.canvas` utilitzant el format obert [JSON Canvas](https://jsoncanvas.org/).
 
 ## Crear un nou llenç
 
@@ -21,10 +21,6 @@ Per començar a utilitzar Canvas, primer necessites crear un fitxer per contenir
 
 - A l'[[Explorador de fitxers]], fes clic dret a la carpeta on vulguis crear el llenç.
 - Selecciona **Nou llenç**.
-
-**Cinta:**
-
-- Al menú vertical de la cinta, selecciona **Crea un llenç nou** ![[lucide-layout-dashboard.svg#icon]] per crear un llenç a la mateixa carpeta que el fitxer actiu.
 
 > [!note] L'extensió de fitxer .canvas
 > Obsidian emmagatzema les dades del teu llenç com a fitxers `.canvas` utilitzant un format de fitxer obert anomenat [JSON Canvas](https://jsoncanvas.org/).
@@ -48,12 +44,12 @@ Per convertir una targeta de text a un fitxer:
 1. Fes clic dret a la targeta de text i selecciona **Converteix a fitxer...**.
 2. Introdueix el nom de la nota i selecciona **Desa**.
 
-> [!note] Nota
+> [!note] Targetes de només text i retroenllaços
 > Les targetes de només text no apareixen als [[Retroenllaços]]. Per fer-les aparèixer, necessites convertir-les a un fitxer.
 
 ### Afegir targetes des de notes
 
-Per afegir una nota de la teva cambra forta al llenç:
+Per afegir una nota de la teva arca al llenç:
 
 1. Selecciona o arrossega la icona de document a la part inferior del llenç.
 2. Selecciona la nota que vulguis afegir.
@@ -63,13 +59,13 @@ També pots afegir notes des del menú contextual del llenç:
 1. Fes clic dret al llenç i selecciona **Afegeix nota de l'arca**.
 2. Selecciona la nota que vulguis afegir.
 
-O bé, pots afegir-les al llenç arrossegant el fitxer des de l'[[Explorador de fitxers]].
+També pots arrossegar notes des de l'[[Explorador de fitxers]] fins al llenç.
 
 Per mostrar només una part d'una nota en una targeta, fes clic dret a la targeta i selecciona **Redueix a l'encapçalament...** o **Redueix al bloc...**. Després, tria l'encapçalament o el bloc.
 
 ### Afegir targetes des de mitjans
 
-Per afegir mitjans de la teva cambra forta al llenç:
+Per afegir mitjans de la teva arca al llenç:
 
 1. Selecciona o arrossega la icona de fitxer d'imatge a la part inferior del llenç.
 2. Selecciona el fitxer multimèdia que vulguis afegir.
@@ -79,7 +75,7 @@ També pots afegir mitjans des del menú contextual del llenç:
 1. Fes clic dret al llenç i selecciona **Afegeix mitjans de l'arca**.
 2. Selecciona el fitxer multimèdia que vulguis afegir.
 
-O bé, pots afegir-los al llenç arrossegant el fitxer des de l'[[Explorador de fitxers]].
+També pots arrossegar fitxers multimèdia des de l'[[Explorador de fitxers]] fins al llenç.
 
 ### Afegir targetes des de pàgines web
 
@@ -90,11 +86,11 @@ Per incrustar una pàgina web al teu llenç:
 
 També pots seleccionar un URL al teu navegador i arrossegar-lo al llenç per incrustar-lo en una targeta.
 
-Per obrir la pàgina web al navegador, prem `Ctrl` (o `Cmd` a macOS) i selecciona l'etiqueta de la targeta. O bé, fes clic dret a la targeta i selecciona **Obre en el navegador**.
+Per obrir la pàgina web al navegador, prem `Ctrl` (o `Cmd` a macOS) i selecciona l'etiqueta de la targeta. O bé, fes clic dret a la targeta i selecciona **Obre l'enllaç extern**.
 
 Fes clic dret a una targeta de pàgina web per veure més opcions.
 
-- **Copia la URL** copia l'adreça de la pàgina web.
+- **Copia l'URL** copia l'adreça de la pàgina web.
 - **Canvia la URL...** canvia l'adreça que mostra la targeta.
 - **Recarrega la pàgina** torna a carregar la pàgina web.
 
@@ -111,7 +107,7 @@ Per tornar a la vista per defecte, selecciona **Fixa la vista...** de nou i desp
 
 ### Afegir targetes des de carpetes
 
-Arrossega una carpeta des de l'explorador de fitxers per afegir tots els fitxers d'aquella carpeta al llenç.
+Arrossega una carpeta des de l'[[Explorador de fitxers]] per afegir tots els fitxers d'aquella carpeta al llenç.
 
 ### Editar una targeta
 
@@ -121,7 +117,7 @@ També pots editar una targeta fent-hi clic dret i seleccionant **Edita**. O bé
 
 ### Suprimir una targeta
 
-Elimina les targetes seleccionades fent clic dret a qualsevol d'elles i seleccionant **Elimina**. O bé, prem `Retrocés` (o `Suprimir` a macOS).
+Elimina les targetes seleccionades fent clic dret a qualsevol d'elles i seleccionant **Elimina**. O bé, prem `Backspace` (o `Delete` a macOS).
 
 També pots seleccionar **Elimina** ![[lucide-trash-2.svg#icon]] als controls de selecció sobre la teva selecció.
 
@@ -137,7 +133,7 @@ Per intercanviar una targeta de nota:
 
 ## Seleccionar targetes
 
-Selecciona targetes al llenç fent-hi clic. Pots seleccionar múltiples targetes arrossegant una selecció al seu voltant.
+Selecciona targetes individualment o arrossega una selecció al voltant de diverses targetes.
 
 També pots afegir i treure targetes d'una selecció existent prement `Shift` i seleccionant-les.
 
@@ -153,7 +149,7 @@ Prem `Alt` (o `Option` a macOS) i arrossega per duplicar la selecció.
 
 Pots prémer `Shift` mentre arrossegues per moure en una sola direcció.
 
-Prem `Espai` mentre mous una selecció per desactivar l'ajustament.
+Prem `Space` mentre mous una selecció per desactivar l'ajustament.
 
 Seleccionar una targeta la mou al davant.
 
@@ -161,7 +157,7 @@ Seleccionar una targeta la mou al davant.
 
 Arrossega qualsevol vora d'una targeta per redimensionar-la.
 
-Pots prémer `Espai` mentre redimensiones per desactivar l'ajustament.
+Pots prémer `Space` mentre redimensiones per desactivar l'ajustament.
 
 Per mantenir la relació d'aspecte mentre redimensiones, prem `Shift` mentre redimensiones.
 
@@ -177,7 +173,7 @@ Per alinear diverses targetes, selecciona dues o més targetes. Als controls de 
 
 ## Connectar targetes
 
-Dibuixa línies entre targetes per crear relacions entre elles. Utilitza colors i etiquetes per descriure com es relacionen entre si.
+Dibuixa línies entre targetes per mostrar les relacions entre elles. Afegeix colors i etiquetes per descriure com es relacionen entre si.
 
 ### Connectar dues targetes
 
@@ -186,8 +182,8 @@ Per connectar dues targetes amb una línia dirigida:
 1. Passa el cursor per sobre d'una de les vores d'una targeta fins que vegis un cercle ple.
 2. Arrossega el cercle fins a la vora d'una targeta diferent per connectar-les.
 
-> [!tip] Consell
-> Si arrossegues la línia sense connectar-la a una altra targeta, pots afegir la targeta a la qual vulguis connectar-la.
+> [!tip]- Crear una targeta a partir d'una connexió nova
+> Si arrossegues la línia sense connectar-la a una altra targeta, pots crear una targeta nova a l'altre extrem.
 
 ### Desconnectar dues targetes
 
@@ -196,7 +192,7 @@ Per eliminar la connexió entre dues targetes:
 1. Passa el cursor per sobre d'una línia de connexió fins que apareguin dos petits cercles a la línia.
 2. Arrossega un dels cercles fora de la targeta sense connectar-lo a una altra.
 
-També pots desconnectar dues targetes fent clic dret a la línia entre elles i seleccionant **Elimina**. O bé, seleccionant la línia i prement `Retrocés` (o `Suprimir` a macOS).
+També pots desconnectar dues targetes fent clic dret a la línia entre elles i seleccionant **Elimina**. O bé, seleccionant la línia i prement `Backspace` (o `Delete` a macOS).
 
 ### Connectar una targeta a una targeta diferent
 
@@ -259,13 +255,13 @@ Pots mostrar una imatge darrere les targetes d'un grup.
 
 1. Selecciona el grup.
 2. Als controls de selecció, selecciona **Estableix el fons**.
-3. Tria una imatge de la teva cambra forta.
+3. Tria una imatge de la teva arca.
 
 Per canviar el fons, selecciona el grup i després selecciona **Edita el fons**.
 
 - **Canvia el fons** tria una imatge diferent.
 - **Elimina el fons** elimina la imatge.
-- **Cobertura** fa que la imatge ompli el grup.
+- **Cobrir** fa que la imatge ompli el grup.
 - **Mantén la proporció** manté les proporcions de la imatge.
 - **Repeteix** repeteix la imatge a tot el grup.
 
@@ -277,21 +273,21 @@ Utilitza l'arrossegament panoràmic i el zoom per moure't pel llenç.
 
 Per moure el llenç vertical i horitzontalment, també conegut com a _arrossegament panoràmic_, pots utilitzar qualsevol dels enfocaments següents:
 
-- Prem `Espai` i arrossega el llenç.
+- Prem `Space` i arrossega el llenç.
 - Arrossega el llenç amb el botó central del ratolí.
 - Desplaça el ratolí per arrossegar verticalment, i prem `Shift` mentre desplaces per arrossegar horitzontalment.
 
 ### Ampliar el llenç
 
-Per ampliar el llenç, prem `Espai` o `Ctrl` (o `Cmd` a macOS) i desplaça amb la roda del ratolí. O bé, selecciona **Apropar** ![[lucide-plus.svg#icon]] i **Allunyar** ![[lucide-minus.svg#icon]] als controls de zoom a la cantonada superior dreta.
+Per canviar el zoom del llenç, prem `Space` o `Ctrl` (o `Cmd` a macOS) i desplaça amb la roda del ratolí. O bé, selecciona **Augmenta el zoom** ![[lucide-plus.svg#icon]] i **Redueix el zoom** ![[lucide-minus.svg#icon]] als controls de zoom a la cantonada superior dreta.
 
-#### Ajustar al zoom
+#### Ajustar el zoom al contingut
 
-Per ampliar el llenç de manera que cada element sigui visible, selecciona **Ajusta al zoom** ![[lucide-maximize.svg#icon]]. O bé, utilitza la drecera de teclat `Shift+1`.
+Per ajustar el zoom del llenç de manera que cada element sigui visible, selecciona **Ajusta el zoom al contingut** ![[lucide-maximize.svg#icon]]. O bé, utilitza la drecera de teclat `Shift+1`.
 
 #### Ajustar a la selecció
 
-Per ampliar el llenç de manera que tots els elements seleccionats siguin visibles, fes clic dret a una targeta seleccionada i selecciona **Ajusta a la selecció**. O bé, utilitza una drecera de teclat prement `Shift+2`.
+Per ajustar el zoom del llenç de manera que tots els elements seleccionats siguin visibles, fes clic dret a una targeta seleccionada i selecciona **Ajusta a la selecció**. O bé, utilitza una drecera de teclat prement `Shift+2`.
 
 #### Restablir el zoom
 
@@ -306,7 +302,7 @@ Per anar directament a un grup en un llenç gran, obre la paleta d'ordres i sele
 Selecciona **Configuració del llenç** ![[lucide-settings.svg#icon]] sobre els controls del llenç per canviar el comportament del teu llenç.
 
 - **Ajusta a la graella** ajusta les targetes a la graella de fons quan les mous i les redimensiones.
-- **Ajusta als objectes** ajusta les targetes als objectes propers quan les mous i les redimensiones.
+- **Ajusta als objectes** ajusta les targetes a les targetes properes quan les mous i les redimensiones.
 - **Només lectura** impedeix canvis al llenç.
 
 ## Exportar un llenç com a imatge
@@ -337,7 +333,7 @@ A l'escriptori, selecciona **Ajuda del llenç** ![[lucide-help-circle.svg#icon]]
 
 ## Incrustar un llenç
 
-Pots incrustar un llenç en una nota utilitzant la sintaxi d'incrustació estàndard. Per a més informació, consulta [[Incrustar fitxers#Embed a canvas in a note|Incrustar un llenç en una nota]].
+Pots incrustar un llenç en una nota utilitzant la sintaxi d'incrustació estàndard. Per a més informació, consulta [[Incrustar fitxers#Incrustar un Canvas en una nota|Incrustar un llenç en una nota]].
 
 ## Utilitzar Canvas al mòbil
 
@@ -352,8 +348,8 @@ Quan obres un llenç en un telèfon o tauleta, Obsidian mostra tres indicacions.
 Toca i mantén una àrea buida del llenç. El menú té els elements següents.
 
 - **Afegeix targeta** afegeix una targeta de text.
-- **Afegeix nota de l'arca** afegeix una nota de la teva cambra forta.
-- **Afegeix mitjans de l'arca** afegeix mitjans de la teva cambra forta.
+- **Afegeix nota de l'arca** afegeix una nota de la teva arca.
+- **Afegeix mitjans de l'arca** afegeix mitjans de la teva arca.
 - **Afegeix pàgina web** incrusta una pàgina web.
 - **Crea grup** crea un grup buit.
 - **Ajusta a la graella**, **Ajusta als objectes** i **Només lectura** són les mateixes opcions que a la **Configuració del llenç**.
@@ -363,8 +359,8 @@ Toca i mantén una àrea buida del llenç. El menú té els elements següents.
 Pots afegir targetes des del menú del llenç. També pots seleccionar una icona a la part inferior del llenç.
 
 - La icona de fitxer buit afegeix una targeta de text.
-- La icona de document afegeix una nota de la teva cambra forta.
-- La icona d'imatge afegeix mitjans de la teva cambra forta.
+- La icona de document afegeix una nota de la teva arca.
+- La icona d'imatge afegeix mitjans de la teva arca.
 
 ### Treballar amb una targeta seleccionada
 
@@ -392,7 +388,7 @@ Toca i mantén una targeta. El menú té els elements següents.
 - **Ajusta a la selecció** fa zoom al llenç fins a la targeta.
 - **Edita** edita la targeta.
 - **Converteix a fitxer...** converteix una targeta de text a una nota.
-- **Duplicar** fa una còpia de la targeta.
+- **Duplica** fa una còpia de la targeta.
 - **Elimina** suprimeix la targeta.
 
 ### Editar una targeta
@@ -454,9 +450,9 @@ Per canviar el nom d'un grup, fes doble toc al seu nom. S'obre el teclat. Introd
 
 Els controls al costat dret del llenç canvien la vista i la configuració.
 
-- **Apropar** i **Allunyar** canvien el nivell de zoom.
+- **Augmenta el zoom** i **Redueix el zoom** canvien el nivell de zoom.
 - **Restableix el zoom** torna el llenç al nivell de zoom per defecte.
-- **Ajusta al zoom** mostra totes les targetes del llenç.
+- **Ajusta el zoom al contingut** mostra totes les targetes del llenç.
 - **Desfés** i **Refés** reverteixen o repeteixen l'últim canvi.
 - **Configuració del llenç** té les opcions **Ajusta a la graella**, **Ajusta als objectes** i **Només lectura**.
 
@@ -464,4 +460,4 @@ Els controls al costat dret del llenç canvien la vista i la configuració.
 
 Hem creat alguns vídeos ràpids per demostrar alguns usos avançats de Canvas.
 
-Pots [consultar els 72 consells aquí](https://obsidian.md/canvas#protips). Tingues en compte que els vídeos de consells només són visibles a l'escriptori.
+Pots [consultar els 72 consells aquí](https://obsidian.md/canvas#protips). Els vídeos de consells només són visibles a l'escriptori.

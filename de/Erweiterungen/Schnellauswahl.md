@@ -19,7 +19,7 @@ Es gibt mehrere Möglichkeiten, die Schnellauswahl zu öffnen, wenn sie aktivier
 4. Drücke `Eingabe`, um die ausgewählte Notiz zu öffnen.
 
 > [!info] Unscharfe Übereinstimmung
-> Dateivorschläge stimmen mit Buchstaben in der Reihenfolge überein, auch wenn du einige überspringst. Zum Beispiel kann `tn` mit `Tägliche Notizen` übereinstimmen.
+> Dateivorschläge stimmen mit Buchstaben in der Reihenfolge überein, auch wenn du einige überspringst. Zum Beispiel kann `tn` mit `Tagesnotizen` übereinstimmen.
 
 Wenn der Text mit keiner Notiz übereinstimmt, kannst du `Eingabe` drücken, um eine Notiz mit diesem Namen zu erstellen. Selbst wenn der Text mit einer oder mehreren ähnlichen Notizen übereinstimmt, kannst du trotzdem eine Notiz mit dem exakten Namen erstellen, indem du `Umschalt+Eingabe` drückst.
 
@@ -36,7 +36,7 @@ Du kannst die ausgewählte Notiz in einem neuen Tab öffnen, indem du `Strg+Eing
 
 Du kannst eine Aktion für eine Datei ausführen, z. B. sie umbenennen oder verschieben, ohne sie vorher zu öffnen.
 
-1. [[#Schnellauswahl öffnen]] und die Datei finden.
+1. [[#Schnellauswahl öffnen]] und suche die Datei.
 2. Drücke die `Pfeil nach rechts`-Taste, um das Dateimenü zu durchsuchen. Auf dem iPhone mit der [[Mobile App#Native Benutzeroberfläche|nativen Benutzeroberfläche]] wische auf der Datei nach links.
 3. Tippe, um eine Aktion zu finden, und wähle sie aus oder drücke `Eingabe`.
 

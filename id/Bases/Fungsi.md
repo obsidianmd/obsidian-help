@@ -10,14 +10,15 @@ Fungsi Basis mengikuti perilaku JavaScript. Untuk dokumentasi referensi lengkap,
 
 Selain fungsi [[Fungsi#Global|Global]], sebagian besar fungsi bergantung pada tipe nilai yang ingin Anda modifikasi:
 
-- [[Fungsi#Tipe Any|Any]]
-- [[Fungsi#Tipe Date|Date]]
+- [[Fungsi#Tipe apa pun|Apa pun]]
+- [[Fungsi#Tipe Tanggal|Tanggal]]
 - [[Fungsi#Tipe String|String]]
-- [[Fungsi#Tipe Number|Number]]
-- [[Fungsi#Tipe List|List]]
-- [[Fungsi#Tipe Link|Link]]
+- [[Fungsi#Tipe Angka|Angka]]
+- [[Fungsi#Tipe Daftar|Daftar]]
+- [[Fungsi#Tipe Tautan|Tautan]]
+- [[Fungsi#Tipe URL|URL]]
 - [[Fungsi#Tipe File|File]]
-- [[Fungsi#Tipe Object|Object]]
+- [[Fungsi#Tipe Objek|Objek]]
 - [[Fungsi#Tipe ekspresi reguler|Ekspresi reguler]]
 
 ## Global
@@ -28,7 +29,7 @@ Fungsi global digunakan tanpa tipe.
 
 `escapeHTML(html: string): string`
 
-- Meng-escape karakter khusus dalam string agar aman untuk disertakan dalam HTML.
+- Mengodekan karakter khusus dalam string agar aman untuk disertakan dalam HTML.
 
 ### `date()`
 
@@ -41,7 +42,7 @@ Fungsi global digunakan tanpa tipe.
 
 `duration(value: string): duration`
 
-- Menguraikan string sebagai durasi. Lihat [[Sintaksis Basis#Aritmetika tanggal|bagian aritmetika tanggal]] untuk format string `value`.
+- Menguraikan string sebagai durasi. Lihat [[Sintaksis Basis#Aritmatika tanggal|bagian aritmetika tanggal]] untuk format string `value`.
 - Penguraian eksplisit tidak diperlukan untuk aritmetika tanggal (misalnya, `now() + '1d'`), tetapi diperlukan saat melakukan aritmetika pada durasi (misalnya, `now() + (duration('1d') * 2)`).
 - Saat melakukan aritmetika pada durasi dengan skalar, durasi harus berada di sisi kiri. Misalnya `duration('5h') * 2`, bukan `2 * duration('5h')`.
 
@@ -49,7 +50,7 @@ Fungsi global digunakan tanpa tipe.
 
 `file(path: string | file | url): file`
 
-- Mengembalikan objek file untuk file atau path yang diberikan.
+- Mengembalikan objek file untuk file atau jalur yang diberikan.
 - Contoh: `file(link("[[namafile]]"))` atau `file("path ke file")`.
 
 ### `html()`
@@ -63,9 +64,9 @@ Fungsi global digunakan tanpa tipe.
 `if(condition: any, trueResult: any, falseResult?: any): any`
 
 - `condition` adalah ekspresi yang akan dievaluasi.
-- `trueResult` adalah output jika `condition` bernilai benar.
-- `falseResult` adalah output opsional jika `condition` bernilai salah. Jika dihilangkan, default ke `null`.
-- Mengembalikan `trueResult` jika `condition` bernilai benar atau truthy, sebaliknya mengembalikan `falseResult`.
+- `trueResult` adalah hasil jika `condition` bernilai benar.
+- `falseResult` adalah hasil opsional jika `condition` bernilai salah. Jika tidak diberikan, nilai bawaannya adalah `null`.
+- Mengembalikan `trueResult` jika `condition` bernilai benar atau dianggap benar, sebaliknya mengembalikan `falseResult`.
 - Contoh: `if(isModified, "Modified", "Unmodified")`
 
 ### `image()`
@@ -84,9 +85,10 @@ Fungsi global digunakan tanpa tipe.
 
 ### `link()`
 
-`link(path: string | file, display?: value): Link`
+`link(path: string | file, display?: value): Link | URL`
 
-- Menguraikan string `path` dan mengembalikan objek Link yang dirender sebagai tautan ke path yang diberikan.
+- Menguraikan string `path` dan mengembalikan objek Link yang dirender sebagai tautan ke jalur yang diberikan.
+- Jika `path` adalah URL, fungsi ini mengembalikan objek URL.
 - Secara opsional berikan parameter `display` untuk mengatur teks tampilan tautan.
 
 ### `list()`
@@ -95,7 +97,7 @@ Fungsi global digunakan tanpa tipe.
 
 - Jika elemen yang diberikan adalah daftar, mengembalikannya tanpa modifikasi.
 - Jika tidak, membungkus `element` yang diberikan dalam daftar, membuat daftar dengan satu elemen.
-- Gunakan fungsi ini ketika properti berisi campuran string atau daftar di seluruh brankas.
+- Gunakan fungsi ini ketika properti berisi campuran string atau daftar di seluruh vault.
 - Contoh: `list("value")` mengembalikan `["value"]`.
 
 ### `max()`
@@ -139,7 +141,7 @@ Fungsi global digunakan tanpa tipe.
 - Mengembalikan angka acak antara 0 dan 1.
 - Pembangkitan angka diperbarui setiap kali tampilan dimuat. Berpindah antar tampilan mengubah angka acak.
 
-## Tipe Any
+## Tipe apa pun
 
 Fungsi yang dapat Anda gunakan dengan nilai apa pun. Ini termasuk string (misalnya `"hello"`), angka (misalnya `42`), daftar (misalnya `[1,2,3]`), objek, dan lainnya.
 
@@ -164,15 +166,15 @@ Fungsi yang dapat Anda gunakan dengan nilai apa pun. Ini termasuk string (misaln
 - Mengembalikan representasi string dari nilai apa pun.
 - Contoh: `(123).toString()` mengembalikan `"123"`.
 
-## Tipe Date
+## Tipe Tanggal
 
-Fungsi yang dapat Anda gunakan dengan tanggal dan waktu seperti `date("2025-05-27")`. Perbandingan tanggal dapat dilakukan menggunakan [[Sintaksis Basis#Aritmetika tanggal|aritmetika tanggal]].
+Fungsi yang dapat Anda gunakan dengan tanggal dan waktu seperti `date("2025-05-27")`. Perbandingan tanggal dapat dilakukan menggunakan [[Sintaksis Basis#Aritmatika tanggal|aritmetika tanggal]].
 
-### Field
+### Bidang
 
-Field berikut tersedia untuk tanggal:
+Bidang berikut tersedia untuk tanggal:
 
-| Field              | Tipe     | Deskripsi                      |
+| Bidang             | Tipe     | Deskripsi                      |
 | ------------------ | -------- | ------------------------------ |
 | `date.year`        | `number` | Tahun dari tanggal             |
 | `date.month`       | `number` | Bulan dari tanggal (1–12)      |
@@ -208,7 +210,7 @@ Field berikut tersedia untuk tanggal:
 
 `date.relative(): string`
 
-- Mengembalikan perbandingan tanggal yang mudah dibaca terhadap waktu saat ini.
+- Mengembalikan perbandingan yang mudah dibaca antara tanggal tersebut dan tanggal serta waktu saat ini.
 - Contoh: `file.mtime.relative()` mengembalikan nilai seperti `3 days ago`.
 
 ### `isEmpty()`
@@ -221,9 +223,9 @@ Field berikut tersedia untuk tanggal:
 
 Fungsi yang dapat Anda gunakan dengan urutan karakter seperti `"hello"`.
 
-### Field
+### Bidang
 
-| Field           | Tipe     | Deskripsi                          |
+| Bidang          | Tipe     | Deskripsi                          |
 | --------------- | -------- | ---------------------------------- |
 | `string.length` | `number` | Jumlah karakter dalam string       |
 
@@ -280,7 +282,7 @@ Fungsi yang dapat Anda gunakan dengan urutan karakter seperti `"hello"`.
 - `pattern` adalah nilai yang dicari dalam string target.
 - `replacement` adalah nilai untuk menggantikan pola yang ditemukan. Ketika `pattern` adalah Regexp, Anda dapat mereferensikan grup tangkapan dalam `replacement` menggunakan `$1`, `$2`, dan seterusnya.
 - Jika `pattern` adalah string, semua kemunculan pola akan diganti.
-- Jika `pattern` adalah Regexp, flag `g` menentukan apakah hanya kemunculan pertama atau semua kemunculan yang diganti.
+- Jika `pattern` adalah Regexp, penanda `g` menentukan apakah hanya kemunculan pertama atau semua kemunculan yang diganti.
 - Contoh: `"a:b:c:d".replace(/:/, "-")` mengembalikan `"a-b:c:d"`, sedangkan `"a:b:c:d".replace(/:/g, "-")` mengembalikan `"a-b-c-d"`.
 - Contoh dengan grup tangkapan: `"John Smith".replace(/(\w+) (\w+)/, "$2, $1")` mengembalikan `"Smith, John"`.
 
@@ -329,17 +331,17 @@ Fungsi yang dapat Anda gunakan dengan urutan karakter seperti `"hello"`.
 
 `string.title(): string`
 
-- Mengonversi string ke huruf kapital di awal setiap kata (title case).
+- Mengonversi string ke kapitalisasi judul (huruf pertama setiap kata menjadi huruf kapital).
 - Contoh: `"hello world".title()` mengembalikan `"Hello World"`.
 
 ### `trim()`
 
 `string.trim(): string`
 
-- Menghapus spasi dari kedua ujung string.
+- Menghapus karakter spasi putih dari kedua ujung string.
 - Contoh: `"  hi  ".trim()` mengembalikan `"hi"`.
 
-## Tipe Number
+## Tipe Angka
 
 Fungsi yang dapat Anda gunakan dengan nilai numerik seperti `42`, `3.14`.
 
@@ -387,13 +389,13 @@ Fungsi yang dapat Anda gunakan dengan nilai numerik seperti `42`, `3.14`.
 - Mengembalikan string dengan angka dalam notasi titik tetap.
 - Contoh: `(3.14159).toFixed(2)` mengembalikan `"3.14"`.
 
-## Tipe List
+## Tipe Daftar
 
-Fungsi yang dapat Anda gunakan dengan daftar elemen yang terurut seperti `[1, 2, 3]`.
+Fungsi yang dapat Anda gunakan dengan daftar berurutan seperti `[1, 2, 3]`.
 
-### Field
+### Bidang
 
-| Field         | Tipe     | Deskripsi                        |
+| Bidang        | Tipe     | Deskripsi                        |
 | ------------- | -------- | -------------------------------- |
 | `list.length` | `number` | Jumlah elemen dalam daftar       |
 
@@ -477,7 +479,7 @@ Fungsi yang dapat Anda gunakan dengan daftar elemen yang terurut seperti `[1, 2,
 
 `list.reverse(): list`
 
-- Membalikkan daftar di tempat.
+- Membalikkan urutan elemen langsung pada daftar itu sendiri.
 - Contoh: `[1,2,3].reverse()` mengembalikan `[3,2,1]`.
 
 ### `slice()`
@@ -505,9 +507,9 @@ Fungsi yang dapat Anda gunakan dengan daftar elemen yang terurut seperti `[1, 2,
 - Menghapus elemen duplikat.
 - Contoh: `[1,2,2,3].unique()` mengembalikan `[1,2,3]`.
 
-## Tipe Link
+## Tipe Tautan
 
-Fungsi yang dapat Anda gunakan pada tautan. Tautan dapat dibuat dari file (`file.asLink()`) atau path (`link("path")`).
+Fungsi yang dapat Anda gunakan pada tautan. Tautan dapat dibuat dari file (`file.asLink()`) atau jalur (`link("path")`).
 
 ### `asFile()`
 
@@ -522,27 +524,31 @@ Fungsi yang dapat Anda gunakan pada tautan. Tautan dapat dibuat dari file (`file
 
 - Mengembalikan `true` jika file yang direpresentasikan oleh `link` memiliki tautan ke `file`.
 
+## Tipe URL
+
+Fungsi yang dapat Anda gunakan dengan URL seperti `link("https://obsidian.md")`. URL dapat menggunakan semua fungsi [[Fungsi#Tipe String|tipe string]], tetapi tidak dapat menggunakan fungsi [[Fungsi#Tipe Tautan|tipe tautan]].
+
 ## Tipe File
 
-Fungsi yang dapat Anda gunakan dengan file di brankas.
+Fungsi yang dapat Anda gunakan dengan file di vault.
 
-### Field
+### Bidang
 
-Field berikut tersedia untuk file:
+Bidang berikut tersedia untuk file:
 
-| Field             | Tipe     | Deskripsi                                                   |
+| Bidang            | Tipe     | Deskripsi                                                   |
 | ----------------- | -------- | ----------------------------------------------------------- |
 | `file.name`       | `string` | Nama file ini.                                              |
-| `file.basename`   | `string` | Nama file ini tanpa extension.                              |
-| `file.path`       | `string` | Path lengkap ke file ini, relatif terhadap root brankas.    |
-| `file.folder`     | `string` | Path lengkap ke folder induk.                               |
-| `file.ext`        | `string` | Extension file untuk file ini.                              |
+| `file.basename`   | `string` | Nama file ini tanpa ekstensi file.                          |
+| `file.path`       | `string` | Jalur lengkap ke file ini, relatif terhadap akar vault.    |
+| `file.folder`     | `string` | Jalur lengkap ke folder induk.                             |
+| `file.ext`        | `string` | Ekstensi file ini.                                         |
 | `file.size`       | `number` | Ukuran file ini, dalam byte.                                |
 | `file.properties` | `object` | Properti catatan untuk file ini.                            |
-| `file.tags`       | `list`   | Tag untuk file ini. Termasuk tag inline.                    |
+| `file.tags`       | `list`   | Tag untuk file ini. Termasuk tag di dalam teks.             |
 | `file.links`      | `list`   | Tautan internal dalam file ini.                             |
-| `file.ctime`      | `date`   | Timestamp kapan file ini dibuat.                            |
-| `file.mtime`      | `date`   | Timestamp kapan file ini terakhir dimodifikasi.             |
+| `file.ctime`      | `date`   | Stempel waktu saat file ini dibuat.                        |
+| `file.mtime`      | `date`   | Stempel waktu saat file ini terakhir dimodifikasi.         |
 
 ### `asLink()`
 
@@ -556,7 +562,7 @@ Field berikut tersedia untuk file:
 
 `file.hasLink(otherFile: file | string): boolean`
 
-- `otherFile` adalah objek file lain atau path string yang diperiksa.
+- `otherFile` adalah objek file lain atau jalur dalam bentuk string yang diperiksa.
 - Mengembalikan true jika `file` menautkan ke `otherFile`.
 - Contoh: `file.hasLink(otherFile)` mengembalikan `true` jika ada tautan dari `file` ke `otherFile`.
 
@@ -572,7 +578,7 @@ Field berikut tersedia untuk file:
 
 - `values` adalah satu atau lebih nama tag.
 - Mengembalikan true jika file memiliki salah satu tag dalam `values`.
-- Contoh: `file.hasTag("tag1", "tag2")` mengembalikan `true` jika file memiliki tag `#tag1` atau `#tag2`. Ini juga mencakup [[Tag#Tag bersarang|tag bersarang]], seperti `#tag1/a` atau `#tag2/b`.
+- Contoh: `file.hasTag("tag1", "tag2")` mengembalikan `true` jika file memiliki tag `#tag1` atau `#tag2`. Ini juga mencakup [[Tag#Tag bertingkat|tag bertingkat]], seperti `#tag1/a` atau `#tag2/b`.
 
 ### `inFolder()`
 
@@ -582,7 +588,7 @@ Field berikut tersedia untuk file:
 - Mengembalikan true jika file berada di folder yang ditentukan atau salah satu sub-foldernya.
 - Contoh: `file.inFolder("notes")` mengembalikan `true`.
 
-## Tipe Object
+## Tipe Objek
 
 Fungsi yang dapat Anda gunakan dengan nilai objek seperti `file.properties`, yang berisi kumpulan pasangan kunci-nilai.
 

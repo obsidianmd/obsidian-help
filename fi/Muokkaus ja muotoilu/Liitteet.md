@@ -30,7 +30,7 @@ Obsidian tallentaa tiedoston liitteiden oletussijaintiin ja upottaa sen muistiin
 
 ### Piirros
 
-Piirrokset tallennetaan kuvina. Obsidian lisää upotteeseen `#invert`-tunnisteen, jotta musta muste pysyy luettavana tummassa tilassa. Katso [[Upota tiedostoja#Käännä kuvan värit tummassa tilassa|Käännä kuvan värit tummassa tilassa]].
+Piirrokset tallennetaan kuvina. Obsidian lisää upotteeseen `#invert`-tunnisteen, jotta musta muste pysyy luettavana tummassa tilassa. Katso [[Upota tiedostoja#Kuvan värien kääntäminen tummassa tilassa|Käännä kuvan värit tummassa tilassa]].
 
 ### Asiakirjan skannaaminen
 

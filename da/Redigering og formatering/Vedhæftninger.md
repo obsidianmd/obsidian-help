@@ -33,7 +33,7 @@ Obsidian gemmer filen på standardstedet for vedhæftninger og indlejrer den i n
 
 ### Tegn
 
-Tegninger gemmes som billeder. Obsidian tilføjer `#invert` til indlejringen, så sort blæk forbliver læsbar i mørk tilstand. Se [[Indlejr filer#Invert an image in dark mode|Inverter et billede i mørk tilstand]].
+Tegninger gemmes som billeder. Obsidian tilføjer `#invert` til indlejringen, så sort blæk forbliver læsbar i mørk tilstand. Se [[Indlejr filer#Invertér et billede i mørk tilstand|Inverter et billede i mørk tilstand]].
 
 ### Scan et dokument
 

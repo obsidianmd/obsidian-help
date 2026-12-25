@@ -12,14 +12,14 @@ Arbejdsområdet er hovedbeholderen for alle de komponenter, der udgør Obsidians
 
 I Obsidians desktop-app indeholder arbejdsområdet:
 
-- [[Båndmenu]] lodret i venstre side af appen
-- [[Sidepanel|Sidepaneler]] på venstre og højre side (kan skjules)
-    - [[Sidepanel#Paneler|Panelgrupper]] (kan deles vertikalt)
-    - [[Sidepanel#Faner|Faner]]
-- [[Faner#Grupper faner|Fanegrupper]] i det centrale indholdsområde (kan deles vertikalt eller horisontalt)
+- [[Båndmenu]] lodret i venstre side af appen, når den er slået til
+- [[Sidebjælke|Sidepaneler]] på venstre og højre side (kan foldes sammen)
+    - [[Sidebjælke#Fanegrupper|Fanegrupper i sidepanelet]] (kan deles vertikalt)
+    - [[Sidebjælke#Faner|Faner i sidepanelet]]
+- [[Faner#Organiser dine faner og vinduer|Fanegrupper]] i det centrale indholdsområde (kan deles vertikalt eller horisontalt)
     - [[Faner]]
     - [[Flere muligheder-menu]] i øverste højre hjørne af hver note
-- [[Statusbar]] i nederste højre hjørne
+- [[Statuslinje]] i nederste højre hjørne
 
 ## Mobil
 
@@ -27,7 +27,7 @@ I Obsidians mobil-app indeholder arbejdsområdet:
 
 - [[Faner]], som administreres fra navigationslinjen på telefoner eller fra toppen af skærmen på tablets
 - [[Flere muligheder-menu#Mobil|Flere muligheder-menu]] for den aktive note
-- [[Sidepanel|Sidepaneler]] (åbnes med swipe-bevægelser til venstre og højre)
+- [[Sidebjælke|Sidepaneler]] (åbnes med swipe-bevægelser til venstre og højre)
 - [[Navigation#Navigationslinje|Navigationslinje]] i bunden af skærmen på telefoner
 - [[Båndmenu]] i venstre side på tablets
 - [[Tastatur#Editorens værktøjslinje|Editorens værktøjslinje]] over tastaturet under redigering

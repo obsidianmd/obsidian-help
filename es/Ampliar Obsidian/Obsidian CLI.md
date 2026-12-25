@@ -30,7 +30,7 @@ Obsidian CLI admite tanto comandos individuales como una interfaz de usuario de 
 > [!info] La aplicación Obsidian debe estar en ejecución
 > Obsidian CLI requiere que la aplicación Obsidian esté en ejecución. Si Obsidian no está en ejecución, el primer comando que ejecutes iniciará Obsidian.
 >
-> ¿Buscas sincronizar sin la aplicación de escritorio? Consulta [[Sync sin interfaz gráfica|Obsidian Headless]].
+> ¿Buscas sincronizar sin la aplicación de escritorio? Consulta [[Obsidian Headless]].
 
 ### Ejecutar un comando
 

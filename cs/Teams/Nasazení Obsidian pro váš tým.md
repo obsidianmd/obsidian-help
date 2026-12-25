@@ -23,7 +23,7 @@ Pro otázky týkající se bezpečnosti v souvislosti s těmito tématy se pros�
 
 ### Konfigurační složky
 
-[[Konfigurační složka]] je místo, kde [[Slovníček pojmů#Vault|trezor]] Obsidian ukládá svá nastavení aplikace. Ve výchozím nastavení se tato složka jmenuje `.obsidian`, ale máte flexibilitu [[Konfigurační složka#Změna konfigurační složky|změnit název konfigurační složky]] podle svých preferencí.
+[[Konfigurační složka]] je místo, kde [[Slovníček pojmů#Trezor|trezor]] Obsidian ukládá svá nastavení aplikace. Ve výchozím nastavení se tato složka jmenuje `.obsidian`, ale máte flexibilitu [[Konfigurační složka#Změna konfigurační složky|změnit název konfigurační složky]] podle svých preferencí.
 
 Doporučujeme vytvořit standardizovanou šablonu konfigurační složky, která bude nasazena na zařízení vašeho týmu.
 

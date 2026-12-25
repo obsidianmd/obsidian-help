@@ -118,7 +118,7 @@ La captura de veu pot transcriure parla en els idiomes següents. Alguns disposi
 
 Per capturar text:
 
-1. Afegeix el widget de **Captura ràpida** a la pantalla d'inici, o afegeix una de les [[Android#Fitxes de configuració ràpida|fitxes de configuració ràpida]] de **Captura ràpida** (**Captura ràpida 1** fins a **Captura ràpida 4**) al panell de notificacions.
+1. Afegeix el widget de **Captura ràpida** a la pantalla d'inici, o afegeix una de les [[Android#Rajoles de Configuració ràpida|fitxes de configuració ràpida]] de **Captura ràpida** (**Captura ràpida 1** fins a **Captura ràpida 4**) al panell de notificacions.
 2. Toca el widget o la fitxa de configuració ràpida per obrir la captura ràpida.
 3. Introdueix el teu text.
 4. Per canviar on es desarà el text, toca la ubicació de captura a la part superior de la pantalla i selecciona una altra ubicació.

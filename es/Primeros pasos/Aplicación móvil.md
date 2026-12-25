@@ -30,7 +30,7 @@ En teléfonos, Obsidian puede usar la interfaz propia de tu sistema. Está activ
 
 En iPhone, la interfaz nativa usa los botones, menús, cuadros de diálogo y campos de búsqueda de iOS. Tu [[Temas|tema]] no los cambia. En Android, usa las barras, los menús y los cuadros de diálogo de Android con los colores de tu tema.
 
-Para usar la interfaz propia de Obsidian en cualquiera de los sistemas, abre **[[Ajustes]] → Interfaz** y desactiva **Interfaz nativa**.
+Para usar la interfaz propia de Obsidian en cualquiera de los sistemas, abre **[[Configuración|Ajustes]] → Interfaz** y desactiva **Interfaz nativa**.
 
 ## Navegación
 
@@ -50,6 +50,6 @@ Desliza hacia abajo desde la parte superior de una nota para ejecutar un comando
 
 Para elegir un comando diferente:
 
-1. Abre **[[Ajustes]] → Interfaz**.
+1. Abre **[[Configuración|Ajustes]] → Interfaz**.
 2. Junto a **Comando de deslizar hacia abajo**, selecciona **Configurar**.
 3. Busca el comando que deseas y luego selecciónalo.

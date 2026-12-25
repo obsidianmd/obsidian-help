@@ -24,14 +24,34 @@ Du skal bruge det officielle Obsidian [[Importér]]-plugin, som du kan [installe
 1. Åbn **[[Indstillinger]]**.
 2. Gå til **Fællesskabsplugins** og [installér Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Aktivér Importer-pluginnet.
-4. Åbn **Importer**-pluginnet ved hjælp af kommandopaletten eller værktøjslinjeikonet.
+4. Åbn Importér i Indstillinger eller via [[Fastgjorte kommandoer|kommandopaletten]].
 5. Under **Filformat** vælg **Google Keep (.zip).**
 6. Vælg placeringen af din `.zip`-fil.
-7. Klik på **Importér** og vent, indtil importen er fuldført.
-8. Så er du færdig!
+7. Vælg **Importér** for at gennemgå den genererede skabelon og se eksempler fra dine noter.
+8. Vælg **Importér** igen, og vent, indtil importen er fuldført.
 
-### Understøttede funktioner
+## Begrænsninger
 
 - Alle tjeklister vil blive importeret som elementer på øverste niveau, fordi Google Keep ikke eksporterer indrykningsinformation.
 - Påmindelser og brugertildelinger på noter vil ikke blive importeret, fordi disse funktioner ikke understøttes af Obsidian.
-- Alle andre oplysninger bør importeres som en kombination af indhold og tags.
+
+
+## Skabeloner
+
+Brug [[Importér skabeloner|Importér-skabeloner]] til at konfigurere alle aspekter af, hvordan dine Google Keep-data importeres.
+
+![[Importér skabeloner#Variabler]]
+
+Google Keep stiller desuden variabler til rådighed for den oprindelige tekst, lister, etiketter, vedhæftninger, farver, delingsoplysninger, opgaver, annoteringer og notens tilstand.
+
+| Variabel          | Beskrivelse                                     |
+| ----------------- | ----------------------------------------------- |
+| `{{isArchived}}`  | Om noten er arkiveret.                          |
+| `{{isPinned}}`    | Om noten er fastgjort.                          |
+| `{{isTrashed}}`   | Om noten ligger i papirkurven.                  |
+| `{{color}}`       | Navnet på farven i Google Keep.                 |
+| `{{labels}}`      | Array med etiketposter.                         |
+| `{{sharees}}`     | Array med personer, som noten blev delt med.    |
+| `{{annotations}}` | Array med poster for linkannoteringer.          |
+
+Den oprindelige titel fra Google Keep er tilgængelig som `{{source.title}}`. Den fælles variabel `{{title}}` indeholder den importerede notes titel.

@@ -3,11 +3,11 @@ permalink: import/notion
 cssclasses:
   - soft-embed
 ---
-Obsidian vám umožňuje jednoducho migrovať vaše poznámky z Notion pomocou [[Importér|pluginu Importér]]. Toto prekonvertuje vaše dáta z Notion do odolných Markdown súborov, ktoré môžete používať offline s Obsidian a mnohými ďalšími aplikáciami.
+Obsidian vám umožňuje jednoducho migrovať vaše dáta z Notion pomocou [[Importér|pluginu Importér]]. Toto prekonvertuje váš pracovný priestor Notion do odolných Markdown súborov, ktoré môžete používať offline s Obsidian a mnohými ďalšími aplikáciami.
 
 Obsidian ponúka dva spôsoby importu vašich dát z Notion:
 
-1. **Notion účet (odporúčané)** sa priamo pripojí k vášmu pracovnému priestoru a umožní zachovať databázy a vzorce, ktoré sa skonvertujú na [[Úvod do Databáz|Databázy]]. Vyžaduje integračný token Notion a pripojenie na internet.
+1. **Účet Notion (odporúčané)** sa priamo pripojí k vášmu pracovnému priestoru a umožní zachovať databázy a vzorce, ktoré sa skonvertujú na [[Úvod do Databáz|Databázy]]. Vyžaduje integračný token Notion a pripojenie na internet.
 2. **Import zo súboru** používa exportné `.zip` súbory z Notion. Nezachová databázy, ale nevyžaduje API token ani pripojenie na internet.
 
 ## Prispôsobenie importovaných stránok
@@ -22,24 +22,24 @@ Na prístup k vašim dátam z Notion cez API potrebujete prístupový token. Ten
 
 Token je dlhý reťazec čísel a písmen, zvyčajne začínajúci `ntn_...`, ktorý vám umožní stiahnuť vaše dáta z Notion.
 
-1. Prihláste sa do vášho panela [Notion Connections](https://app.notion.com/developers/connections).
-2. Vyberte **New connection**.
-	1. Pomenujte svoje pripojenie, napr. „Personal". Môžete použiť akékoľvek meno.
-	2. Vyberte **Access token** ako metódu autentifikácie.
-	3. Vyberte pracovný priestor, ktorý chcete exportovať, ako **Installable in**.
+1. Prihláste sa do vášho panela [Pripojenia Notion](https://app.notion.com/developers/connections).
+2. Vyberte **Nové pripojenie**.
+	1. Pomenujte svoje pripojenie, napr. „Osobné“. Môžete použiť akékoľvek meno.
+	2. Vyberte **Prístupový token** ako metódu autentifikácie.
+	3. V poli **Možno nainštalovať v** vyberte pracovný priestor, ktorý chcete exportovať.
 
 ![[notion-integration.png#interface]]
 
-3. Kliknite na **Create connection**.
-4. Na karte **Configuration** je váš API token dostupný v poli **Access token**.
-5. Vyberte **Show** a potom **Copy**.
+3. Kliknite na **Vytvoriť pripojenie**.
+4. Na karte **Konfigurácia** je váš API token dostupný v poli **Prístupový token**.
+5. Vyberte **Zobraziť** a potom **Kopírovať**.
 6. Uložte token na bezpečné miesto, napríklad do správcu hesiel.
 
 ![[notion-token.png#interface]]
 
 Ďalej dajte svojmu pripojeniu prístup k stránkam a databázam Notion, ktoré chcete importovať.
 
-1. Prejdite na kartu **Content access** pripojenia, ktoré ste práve vytvorili.
+1. Prejdite na kartu **Prístup k obsahu** pripojenia, ktoré ste práve vytvorili.
 2. Pridajte stránky a databázy, ktoré chcete importovať.
 
 ![[notion-content.png#interface]]
@@ -53,9 +53,9 @@ Budete potrebovať oficiálny plugin Obsidian [[Importér]], ktorý môžete [na
 1. Otvorte **[[Nastavenia]]**.
 2. Prejdite na **Komunitné pluginy** a [nainštalujte Importér](obsidian://show-plugin?id=obsidian-importer).
 3. Zapnite plugin Importér.
-4. Otvorte plugin **Importér** pomocou palety príkazov alebo ikony na paneli nástrojov.
-5. V časti **File format** vyberte **Notion (API)**
-6. V časti **API token** kliknite na **Prepojiť...** a pridajte nové tajomstvo. Pre **ID** zadajte názov ako `notion` a pre **Tajomstvo** vložte váš **Access token** z Notion.
+4. Otvorte Importér v nastaveniach alebo pomocou [[Paleta príkazov|palety príkazov]].
+5. V časti **Formát súboru** vyberte **Notion (API)**
+6. V časti **API token** kliknite na **Prepojiť...** a pridajte nové tajomstvo. Pre **ID** zadajte názov ako `notion` a pre **Tajomstvo** vložte váš **Prístupový token** z Notion.
 7. Kliknite na **Načítať** a vyberte databázy a stránky, ktoré chcete importovať.
 8. Skontrolujte a upravte možnosti importu.
 9. Vyberte **Import** na kontrolu vygenerovanej šablóny a náhľadu príkladov z vašich stránok.
@@ -71,8 +71,8 @@ Kvôli limitom rýchlosti Notion API môže import veľkých pracovných priesto
 Kvôli obmedzeniam Notion API niektoré dáta nie sú dostupné alebo sa nedajú konvertovať:
 
 - Zobrazenia databázy iné ako nástenky sa neimportujú a nástenky si nezachovávajú svoje filtre, triedenia ani podskupiny.
-- Na nástenke zoskupenej podľa vlastnosti s viacerým výberom, osobou alebo reláciou ide karta s viacerými hodnotami do jedného stĺpca pre danú kombináciu hodnôt.
-- [Prepojené zdroje dát](https://developers.notion.com/docs/working-with-databases#additional-types-of-databases) sa neimportujú: *„Notion API momentálne nepodporuje prepojené zdroje dát. Pri zdieľaní databázy s vašou integráciou sa uistite, že obsahuje pôvodný zdroj dát!"*
+- Na nástenke zoskupenej podľa vlastnosti typu viacnásobný výber, osoba alebo relácia ide karta s viacerými hodnotami do jedného stĺpca pre danú kombináciu hodnôt.
+- [Prepojené zdroje dát](https://developers.notion.com/docs/working-with-databases#additional-types-of-databases) sa neimportujú: *„Notion API momentálne nepodporuje prepojené zdroje dát. Pri zdieľaní databázy s vašou integráciou sa uistite, že obsahuje pôvodný zdroj dát!“*
 - Funkcie `People`: `name()` a `email()`
 - Funkcie `Text`: `style()` a `unstyle()`
 
@@ -89,12 +89,12 @@ Import zo súboru je alternatívny spôsob importu vašich dát z Notion. Táto 
 
 Na prípravu vašich dát na import budete musieť exportovať celý pracovný priestor pomocou formátu HTML exportu Notion. Odporúčame nepoužívať Markdown export Notion, pretože vynecháva dôležité dáta. Na export celého obsahu pracovného priestoru musíte mať administrátorský prístup k pracovnému priestoru Notion.
 
-1. Prejdite na **Settings** v hornej časti bočného panela Notion.
-2. V časti **Workspace** vyberte **General**.
-3. Nájdite a vyberte **Export all workspace content**.
-4. V časti **Export format** vyberte **HTML**.
-5. Vyberte **Include everything**.
-6. Zapnite **Create folders for subpages**.
+1. Prejdite na **Nastavenia** v hornej časti bočného panela Notion.
+2. V časti **Pracovný priestor** vyberte **Všeobecné**.
+3. Nájdite a vyberte **Exportovať celý obsah pracovného priestoru**.
+4. V časti **Formát exportu** vyberte **HTML**.
+5. Vyberte **Zahrnúť všetko**.
+6. Zapnite **Vytvoriť priečinky pre podstránky**.
 7. Súbor `.zip` dostanete e-mailom alebo priamo v prehliadači.
 
 ![[notion-export.png#interface]]
@@ -108,11 +108,11 @@ Budete potrebovať oficiálny plugin Obsidian [[Importér]], ktorý môžete [na
 1. Otvorte **[[Nastavenia]]**.
 2. Prejdite na **Komunitné pluginy** a [nainštalujte Importér](obsidian://show-plugin?id=obsidian-importer).
 3. Zapnite plugin Importér.
-4. Otvorte plugin **Importér** pomocou palety príkazov alebo ikony na paneli nástrojov.
-5. V časti **File format** vyberte **Notion (.zip)**
+4. Otvorte Importér v nastaveniach alebo pomocou [[Paleta príkazov|palety príkazov]].
+5. V časti **Formát súboru** vyberte **Notion (.zip)**
 6. Vyberte súbor `.zip` so súbormi z Notion, ktoré chcete importovať. *Odporúča sa importovať všetky vaše dáta z Notion naraz, aby sa interné odkazy mohli správne prepojiť.*
 7. _Voliteľne_ vyberte priečinok pre import. Vaše stránky a databázy z Notion budú vnorené do tohto priečinka.
-8. Zapnite **Save parent pages in subfolders**, aby sa zachovala štruktúra z Notion. *Všimnite si, že v Notion môžete písať obsah do priečinkov, čo v Obsidian nie je možné, a tieto stránky budú pridané ako podstránka pod priečinok.*
+8. Zapnite **Uložiť nadradené stránky do podpriečinkov**, aby sa zachovala štruktúra z Notion. *Všimnite si, že v Notion môžete písať obsah do priečinkov, čo v Obsidian nie je možné. Tieto stránky sa pridajú ako podstránky v príslušnom priečinku.*
 9. Vyberte **Import** na kontrolu vygenerovanej šablóny a náhľadu príkladov z vašich stránok.
 10. Vyberte **Import** znova a počkajte, kým sa import nedokončí.
 
@@ -139,4 +139,4 @@ Ak sa vám zobrazí táto chyba, môžete rozbaliť súbor z Notion a potom impo
 
 Použite [[Šablóny importéra|šablóny Importéra]] na úplné nastavenie spôsobu importu vašich dát z Notion.
 
-![[Šablóny importéra#Variables]]
+![[Šablóny importéra#Premenné]]

@@ -14,7 +14,7 @@ No aplicativo Obsidian para desktop, a área de trabalho inclui:
 - [[Barra lateral|Barras laterais]] nos lados esquerdo e direito (podem ser recolhidas)
     - [[Barra lateral#Grupos de abas|Grupos de abas da barra lateral]] (podem ser divididos verticalmente)
     - [[Barra lateral#Abas|Abas da barra lateral]]
-- [[Abas#Organize suas abas e janelas|Grupos de abas]] na área de conteúdo central (podem ser divididos vertical ou horizontalmente)
+- [[Abas#Organizar suas abas e janelas|Grupos de abas]] na área de conteúdo central (podem ser divididos vertical ou horizontalmente)
     - [[Abas]]
     - [[Menu de mais opções]] no canto superior direito de cada nota
 - [[Barra de status]] no canto inferior direito
@@ -24,7 +24,7 @@ No aplicativo Obsidian para desktop, a área de trabalho inclui:
 No aplicativo Obsidian para celular, a área de trabalho inclui:
 
 - [[Abas]] gerenciadas pela barra de navegação em telefones, ou no topo da tela em tablets
-- [[Menu de mais opções#Celular|Menu de mais opções]] para a nota ativa
+- [[Menu de mais opções#Dispositivo móvel|Menu de mais opções]] para a nota ativa
 - [[Barra lateral|Barras laterais]] (abertas usando gestos de deslizar para a esquerda e para a direita)
 - [[Navegação#Barra de navegação|Barra de navegação]] na parte inferior da tela, em telefones
 - [[Faixa de opções]] à esquerda, em tablets

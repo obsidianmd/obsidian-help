@@ -5,35 +5,35 @@ permalink: publish/security
 
 Yalnızca yayınlamayı seçtiğiniz notlar Obsidian sunucularına gönderilir ve yayından kaldırdığınız notlar silinir.
 
-## Parola koruması
+## Şifre koruması
 
-Publish sitenizde daha iyi erişim kontrolü sağlamak için bir site parolası uygulayın. Ziyaretçiler siteye erişmeye çalıştıklarında parola girmeleri istenecektir. Daha sonra site parolasını kaldırmaya karar verirseniz, tüm site tekrar herkese açık hale gelecektir.
+Publish sitenizde daha iyi erişim kontrolü sağlamak için bir site şifresi uygulayın. Ziyaretçilerden siteye erişmeye çalıştıklarında şifre girmeleri istenecektir. Daha sonra site şifresini kaldırmaya karar verirseniz, tüm site tekrar herkese açık hale gelecektir.
 
-> [!warning] Yayınlanan notlar için bireysel parola koruması şu anda desteklenmemektedir.
+> [!warning] Yayınlanan notlar için bireysel şifre koruması şu anda desteklenmemektedir.
 
-### Site parolası ekleme
+### Site şifresi ekleme
 
-1. Araç çubuğunda, uygulama penceresinin solunda **Değişiklikleri yayınla** ![[lucide-send.svg#icon]] düğmesine tıklayın.
+1. [[Komut Paleti]]'ni açın ve **Yayınla: Değişiklikleri yayınla** komutunu çalıştırın.
 2. **Değişiklikleri yayınla** iletişim kutusunda **Site seçeneklerini değiştir** ![[lucide-cog.svg#icon]] düğmesine tıklayın.
 3. **Diğer site ayarları** altında, **Şifreler** yanında **Yönet** düğmesine tıklayın.
 4. **Yeni şifre** düğmesine tıklayın.
-5. **Şifre** alanına siteniz için bir parola girin.
-6. (İsteğe bağlı) **Takma ad** alanına parola için bir takma ad girin, örneğin site erişimi vermek istediğiniz kişinin adı.
+5. **Şifre** alanına siteniz için bir şifre girin.
+6. (İsteğe bağlı) **Takma ad** alanına şifre için bir takma ad girin, örneğin site erişimi vermek istediğiniz kişinin adı.
 7. **Bu şifreyi ekle** düğmesine tıklayın.
 
-### Site parolasını kaldırma
+### Site şifresini kaldırma
 
-1. Araç çubuğunda, uygulama penceresinin solunda **Değişiklikleri yayınla** ![[lucide-send.svg#icon]] düğmesine tıklayın.
+1. [[Komut Paleti]]'ni açın ve **Yayınla: Değişiklikleri yayınla** komutunu çalıştırın.
 2. **Değişiklikleri yayınla** iletişim kutusunda **Site seçeneklerini değiştir** ![[lucide-cog.svg#icon]] düğmesine tıklayın.
 3. **Diğer site ayarları** altında, **Şifreler** yanında **Yönet** düğmesine tıklayın.
-5. Silmek istediğiniz parolanın yanındaki çarpı simgesine tıklayın.
+5. Silmek istediğiniz şifrenin yanındaki çarpı simgesine tıklayın.
 
 ## Veri toplama
 ### Ziyaretçi verileri
 
 Varsayılan olarak, Obsidian Publish ziyaretçi verisi **toplamaz**, çerez saklamaz veya kişisel bilgileri işlemez. Ancak [[Sitenizi özelleştirin|sitenizi özelleştirerek]] analitik uygulayabilir veya diğer kullanıcı verilerini kaydedebilirsiniz.
 
-Site sahibi olarak, bölgenizdeki GDPR ve gizlilik düzenlemelerine uymaktan siz sorumlusunuz. Bu, publish.js kullanılarak uygulanabilecek kendi bildirim bannerınızı oluşturmayı ve sitenize bir gizlilik politikası sayfası eklemeyi içerir.
+Site sahibi olarak, bölgenizdeki GDPR ve gizlilik düzenlemelerine uymaktan siz sorumlusunuz. Bu, publish.js kullanılarak uygulanabilecek kendi bildirim bandınızı oluşturmayı ve sitenize bir gizlilik politikası sayfası eklemeyi içerir.
 
 ## Erişim
 

@@ -18,7 +18,7 @@ Muokkaimen työkalupalkki on painikkeista koostuva rivi näppäimistön yläpuol
 
 Oletuksena siinä on seuraavat painikkeet:
 
-- ![[lucide-paperclip.svg#icon]] **Lisää liite** lisää tiedoston, piirroksen, skannauksen tai valokuvan. Katso [[Liitteet#Lisää liite mobiililaitteella|Lisää liite mobiililaitteella]].
+- ![[lucide-paperclip.svg#icon]] **Lisää liite** lisää tiedoston, piirroksen, skannauksen tai valokuvan. Katso [[Liitteet#Liitteen lisääminen mobiililaitteella|Lisää liite mobiililaitteella]].
 - ![[lucide-command.svg#icon]] **Komennot** avaa haettavan luettelon komennoista.
 - ![[lucide-link.svg#icon]] **Lisää linkki** lisää [[Sisäiset linkit|sisäisen linkin]]. Paina ja pidä painettuna lisätäksesi sen sijaan upoteen tai ulkoisen linkin.
 - ![[lucide-undo-2.svg#icon]] **Kumoa** ja ![[lucide-redo-2.svg#icon]] **Tee uudelleen** siirtyvät taakse- ja eteenpäin muokkaushistoriassa.

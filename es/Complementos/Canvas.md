@@ -22,10 +22,6 @@ Para comenzar a usar Canvas, primero necesitas crear un archivo que contenga tu 
 - En el [[Explorador de archivos]], haz clic derecho en la carpeta donde quieres crear el lienzo.
 - Selecciona **Nuevo lienzo**.
 
-**Menú de cinta:**
-
-- En el menú vertical del menú de cinta, selecciona **Crear nuevo lienzo** ![[lucide-layout-dashboard.svg#icon]] para crear un lienzo en la misma carpeta que el archivo activo.
-
 > [!note] La extensión de archivo .canvas
 > Obsidian almacena los datos de tu lienzo como archivos `.canvas` usando un formato de archivo abierto llamado [JSON Canvas](https://jsoncanvas.org/).
 
@@ -94,7 +90,7 @@ Para abrir la página web en tu navegador, presiona `Ctrl` (o `Cmd` en macOS) y 
 
 Haz clic derecho en una tarjeta de página web para más opciones.
 
-- **Copiar dirección URL** copia la dirección de la página web.
+- **Copiar URL** copia la dirección de la página web.
 - **Cambiar la URL...** cambia la dirección que muestra la tarjeta.
 - **Recargar página** carga la página web de nuevo.
 
@@ -171,7 +167,7 @@ Para alinear varias tarjetas, selecciona dos o más tarjetas. En los controles d
 
 - **Alinear a la izquierda**, **Alinear al centro** y **Alinear a la derecha** alinean las tarjetas en una línea vertical.
 - **Alinear arriba**, **Alinear al medio** y **Alinear abajo** alinean las tarjetas en una línea horizontal.
-- **Ordenar en una fila**, **Ordenar en una columna** y **Ordenar en una grilla** mueven las tarjetas a esa disposición.
+- **Ordenar en una fila**, **Ordenar en una columna** y **Ordenar en una cuadrícula** mueven las tarjetas a esa disposición.
 - **Distribuir horizontalmente** y **Distribuir verticalmente** espacian las tarjetas uniformemente.
 - **Justificar horizontalmente** y **Justificar verticalmente** redimensionan cada tarjeta para que coincida con el ancho o alto total de la selección.
 
@@ -265,7 +261,7 @@ Para cambiar el fondo, selecciona el grupo y luego selecciona **Editar fondo**.
 
 - **Reemplazar fondo** elige una imagen diferente.
 - **Eliminar fondo** elimina la imagen.
-- **Portada** hace que la imagen llene el grupo.
+- **Rellenar** hace que la imagen llene el grupo.
 - **Mantener relación de aspecto** mantiene las proporciones de la imagen.
 - **Repetir** repite la imagen en mosaico a lo largo del grupo.
 
@@ -285,9 +281,9 @@ Para mover el lienzo vertical y horizontalmente, también conocido como _panear_
 
 Para ampliar el lienzo, presiona `Space` o `Ctrl` (o `Cmd` en macOS) y desplaza usando la rueda del ratón. O selecciona **Acercar** ![[lucide-plus.svg#icon]] y **Alejar** ![[lucide-minus.svg#icon]] en los controles de zoom en la esquina superior derecha.
 
-#### Acercar para ajustar
+#### Ajustar zoom al contenido
 
-Para ampliar el lienzo de modo que todos los elementos sean visibles, selecciona **Acercar para ajustar** ![[lucide-maximize.svg#icon]]. O usa el atajo de teclado `Shift+1`.
+Para ampliar el lienzo de modo que todos los elementos sean visibles, selecciona **Ajustar zoom al contenido** ![[lucide-maximize.svg#icon]]. O usa el atajo de teclado `Shift+1`.
 
 #### Acercar a la selección
 
@@ -304,7 +300,7 @@ Para ir directamente a un grupo en un lienzo grande, abre la paleta de comandos 
 
 ## Ajustes de Canvas
 
-Selecciona **Ajustes de lienzo** ![[lucide-settings.svg#icon]] sobre los controles del lienzo para cambiar el comportamiento de tu lienzo.
+Selecciona **Ajustes de Canvas** ![[lucide-settings.svg#icon]] sobre los controles del lienzo para cambiar el comportamiento de tu lienzo.
 
 - **Ajustar a la cuadrícula** ajusta las tarjetas a la cuadrícula de fondo cuando las mueves y redimensionas.
 - **Ajustar a objetos** ajusta las tarjetas a las tarjetas cercanas cuando las mueves y redimensionas.
@@ -317,8 +313,8 @@ Puedes exportar un lienzo como imagen PNG en escritorio. La exportación de imag
 1. Abre el lienzo que deseas exportar.
 2. Abre la paleta de comandos y selecciona **Canvas: Exportar como imagen**.
 3. Elige tus ajustes.
-    - **Vista** establece qué exportar. Selecciona **lienzo completo** para todo el lienzo, o **Solo la vista** para la parte que puedes ver ahora.
-    - **Ampliar** establece la calidad de la imagen. Un zoom mayor produce una imagen más grande y nítida. El diálogo muestra el tamaño estimado de la imagen.
+    - **Vista** establece qué exportar. Selecciona **Lienzo completo** para todo el lienzo, o **Solo la vista** para la parte que puedes ver ahora.
+    - **Hacer zoom** establece la calidad de la imagen. Un zoom mayor produce una imagen más grande y nítida. El diálogo muestra el tamaño estimado de la imagen.
     - **Mostrar logo** agrega un logo de Obsidian en la esquina inferior izquierda. Está activado por defecto.
     - **Modo de privacidad** oculta todo el texto en tu lienzo. Está desactivado por defecto.
 4. Selecciona **Guardar**.
@@ -334,11 +330,11 @@ Para rehacer un cambio, selecciona **Rehacer**. O presiona `Ctrl+Y` o `Ctrl+Shif
 
 ## Ayuda de Canvas
 
-En escritorio, selecciona **Ayuda de lienzo** ![[lucide-help-circle.svg#icon]] debajo de los controles del lienzo para ver una lista de los atajos para panear, ampliar, seleccionar y mover tarjetas.
+En escritorio, selecciona **Ayuda de Canvas** ![[lucide-help-circle.svg#icon]] debajo de los controles del lienzo para ver una lista de los atajos para panear, hacer zoom, seleccionar y mover tarjetas.
 
 ## Incrustar un lienzo
 
-Puedes incrustar un lienzo en una nota usando la sintaxis estándar de incrustación. Para más información, consulta [[Incrustar archivos#Embed a canvas in a note|Incrustar un lienzo en una nota]].
+Puedes incrustar un lienzo en una nota usando la sintaxis estándar de incrustación. Para más información, consulta [[Incrustar archivos#Incrustar un Canvas en una nota|Incrustar un Canvas en una nota]].
 
 ## Usar Canvas en móvil
 
@@ -357,7 +353,7 @@ Pulsa y mantén en un área vacía del lienzo. El menú tiene estos elementos.
 - **Agregar medio desde la bóveda** agrega medios de tu bóveda.
 - **Agregar página web** incrusta una página web.
 - **Crear grupo** crea un grupo vacío.
-- **Ajustar a la cuadrícula**, **Ajustar a objetos** y **Solo lectura** son las mismas opciones que en **Ajustes de lienzo**.
+- **Ajustar a la cuadrícula**, **Ajustar a objetos** y **Solo lectura** son las mismas opciones que en **Ajustes de Canvas**.
 
 ### Agregar tarjetas
 
@@ -457,9 +453,9 @@ Los controles en el lado derecho del lienzo cambian la vista y tus ajustes.
 
 - **Acercar** y **Alejar** cambian el nivel de zoom.
 - **Reiniciar zoom** devuelve el lienzo al nivel de zoom predeterminado.
-- **Acercar para ajustar** muestra todas las tarjetas del lienzo.
+- **Ajustar zoom al contenido** muestra todas las tarjetas del lienzo.
 - **Deshacer** y **Rehacer** revierten o repiten tu último cambio.
-- **Ajustes de lienzo** tiene las opciones **Ajustar a la cuadrícula**, **Ajustar a objetos** y **Solo lectura**.
+- **Ajustes de Canvas** tiene las opciones **Ajustar a la cuadrícula**, **Ajustar a objetos** y **Solo lectura**.
 
 ## Consejos avanzados
 

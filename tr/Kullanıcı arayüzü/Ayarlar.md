@@ -14,13 +14,13 @@ Ayarlar, Obsidian deneyiminizi özelleştirmenize olanak tanır. Genel seçenekl
 
 ### Mobil
 
-Kenar çubuğunda, **[[Ayarlar]]** ![[lucide-cog.svg#icon]] seçeneğini seçin. Ayarlar, uygulamanın üzerinde bir sayfa olarak açılır.
+Kenar çubuğunda, **[[Ayarlar]]** ![[lucide-cog.svg#icon]] seçeneğini seçin. Ayarlar, uygulamanın üzerinde bir panel olarak açılır.
 
 ## Ayarlar düzeni
 
 Ayarlar aşağıdaki kategorilerde düzenlenmiştir:
 
-- **Seçenekler** — [[#Genel]], [[#Düzenleyici]], [[#Dosyalar ve bağlantılar]], [[#Görünüm]] ve [[#Kısayol tuşları]] dahil temel uygulama ayarları.
+- **Seçenekler** — [[#Genel]], [[#Düzenleyici]], [[#Dosyalar ve bağlantılar]], [[#Görünüm]], [[#Arayüz]] ve [[#Kısayol tuşları]] dahil temel uygulama ayarları.
 - **[[Yerleşik Eklentiler]]** — Obsidian ile birlikte gelen yerleşik eklentiler.
 - **[[Topluluk Eklentileri]]** — Topluluktan yüklenen üçüncü taraf eklentiler.
 
@@ -30,13 +30,13 @@ Genel sayfası sürüm bilgilerini, güncelleme ayarlarını, dil tercihlerini v
 
 ### Sürüm ve güncellemeler
 
-Sayfanın üst kısmında mevcut Obsidian sürümünüzü ve yükleyici sürümünüzü görüntüleyin. Yeni sürümleri manuel olarak kontrol etmek için **Güncellemeleri Denetle** seçeneğini seçin veya sürüm notlarını görüntülemek için **[Değişiklik günlüğünü oku](<https://obsidian.md/changelog/>)** seçeneğini seçin.
+Sayfanın üst kısmında mevcut Obsidian sürümünüzü ve yükleyici sürümünüzü görüntüleyin. Yeni sürümleri manuel olarak kontrol etmek için **Güncellemeleri denetle** seçeneğini seçin veya sürüm notlarını görüntülemek için **[Değişiklik günlüğünü oku](<https://obsidian.md/changelog/>)** seçeneğini seçin.
 
-**Otomatik güncelle**
+**Otomatik güncellemeler**
 
 Etkinleştirildiğinde, Obsidian otomatik olarak yeni sürümleri kontrol eder ve güncellemeler mevcut olduğunda sizi bilgilendirir.
 
-**Üye versiyonlarını kabul et.**
+**Erken erişim sürümlerini al**
 
 En son [[Erken erişim sürümleri]]ne otomatik güncelleme yapar. Bu sürümler yeni özellikler içerir ancak daha az kararlı olabilir.
 
@@ -57,7 +57,7 @@ Obsidian hesabınızı ve lisanslarınızı yönetin.
 
 **Hesabınız**
 
-Kullanıcı adı ve e-posta dahil hesap bilgilerinizi görüntüleyin. Hesap ayarlarına erişmek için **[Yönet](https://obsidian.md/account)** seçeneğini seçin veya uygulamada oturumu kapatmak için **Log Out** seçeneğini seçin.
+Kullanıcı adı ve e-posta dahil hesap bilgilerinizi görüntüleyin. Hesap ayarlarına erişmek için **[Yönet](https://obsidian.md/account)** seçeneğini seçin veya uygulamada oturumu kapatmak için **Çıkış yap** seçeneğini seçin.
 
 **Catalyst lisansı**
 
@@ -65,7 +65,7 @@ Catalyst lisans durumunuzu görüntüleyin. Etkin bir [[Katalizör lisansı]]nı
 
 **Ticari lisans**
 
-[İş için Obsidian](https://obsidian.md/blog/free-for-work/)'ı destekliyorsanız, ticari lisans anahtarı girmek için **Aktive et** seçeneğini seçin veya lisans satın almak için **[Satın Al](https://obsidian.md/account/commercial)** seçeneğini seçin. Ticari lisanslar hakkında bilgi için **[[Ticari lisans|Daha fazlasını öğrenin]]** seçeneğini seçin.
+[İş için Obsidian](<https://obsidian.md/blog/free-for-work/>)'ı destekliyorsanız, ticari lisans anahtarı girmek için **Aktive et** seçeneğini seçin veya lisans satın almak için **[Satın Al](https://obsidian.md/account/commercial)** seçeneğini seçin. Ticari lisanslar hakkında bilgi için **[[Ticari lisans|Daha fazlasını öğrenin]]** seçeneğini seçin.
 
 ### Biçimler
 
@@ -81,6 +81,10 @@ Tarih [[Özellikler|özellikleri]] dahil, uygulama genelinde tarih ve saatlerin 
 #### Başlangıç beklenenden uzun sürerse bildir
 
 Etkinleştirildiğinde, başlangıç alışılmadık şekilde yavaşsa Obsidian bir bildirim görüntüler. Bildirim, gecikmeye neyin neden olduğuna dair tanılama bilgisi içerir. [[Yardım ve destek#Başlangıç süresini kontrol etme|Başlangıç sürenizi kontrol etmek]] için bu ayarın yanındaki zamanlayıcı simgesini ![[lucide-timer.svg#icon]] seçin.
+
+#### Donanım hızlandırma
+
+Donanım hızlandırmayı aktifleştirir, bu sayede Obsidian GPU'yu kullanarak daha akıcı bir şekilde çalışır. Bunu kapatırsanız uygulama performansı ciddi şekilde düşebilir ancak bazı nadir sorunları çözebilir.
 
 ## Düzenleyici
 
@@ -98,15 +102,19 @@ Yeni bir Markdown dosyası sekmesinin açıldığı varsayılan görünüm. Seç
 - **Düzenleme** — Siz yazarken Markdown'ı biçimlendirir. Bkz. [[Görünümler ve düzenleme modu#Canlı Önizleme|Canlı önizleme]].
 - **Kaynak** — Tüm Markdown söz dizimini gösterir. Bkz. [[Görünümler ve düzenleme modu#Kaynak modu|Kaynak modu]].
 
-### Düzenleyici durumu
+### Düzenleme modunu durum çubuğunda göster
 
 [[Durum çubuğu|Durum çubuğunda]] düzenleme modu geçişini gösterin.
 
-### Göster
+### Görünüm
+
+#### Satır içi başlık
+
+Dosya adını dosya içerikleriyle satır içinde düzenlenebilir bir başlık olarak görüntüler. Satır içi başlık Obsidian içinde bir başlık gibi davranır ancak notunuza bir başlık eklemez.
 
 #### Okunabilir satır uzunluğu
 
-Satır uzunluğunu kısıtla. Ekrana daha az yazı sığar ama uzun paragraflar daha okunabilir olur.
+Maksimum satır uzunluğunu kısıtla. Ekrana daha az yazı sığar ama uzun metin blokları daha okunabilir olur.
 
 #### Katı kurallı yeni satırlar
 
@@ -120,39 +128,39 @@ Markdown spesifikasyonları okuma görünümünde tekli [[Temel biçimlendirme s
 
 Bir başlığın yanındaki daraltma simgesini seçerek başlık altındaki tüm içeriği [[Katlama|Katlayın]].
 
-### İçerlemeleri katla
+### Girintileri katla
 
-Daraltma simgesini seçerek listeler gibi bir girintilemenin parçasını [[Katlama|Katlayın]].
+Daraltma simgesini seçerek liste gibi girintili bir bölümü [[Katlama|katlayın]].
 
-#### Satır numaraları
+#### Satır numaralarını göster
 
-Satır numaralarını en altta gösterin.
+Satır numaralarını kenar boşluğunda göster.
 
-#### Girinti kılavuzları
+#### Girinti kılavuzlarını göster
 
-Madde işaretleri arasındaki dikey ilişki çizgilerini gösterin.
+Görsel rehberlik için madde işaretleri arasındaki dikey ilişki çizgilerini gösterin.
 
 #### Sağdan sola (RTL)
 
-Notlarda metin yönünü sağdan sola şeklinde ayarlar.
+Notların varsayılan metin yönünü sağdan sola olarak ayarlar.
 
 #### Parantezleri otomatik eşle
 
 Parantez ve tırnak işaretlerini otomatik eşle.
 
-#### Markdown işaretlerini otomatik eşle
+#### Markdown işaretlerini otomatik eşle.
 
-Kalın, italik, kod ve daha fazlası için sembolleri otomatik eşle.
+Kalın, italik, kod ve diğer biçimler için simgeleri otomatik olarak eşleştirin.
 
-#### Listeleri akıllıca içerle
+#### Akıllı listeler
 
-İçerleme ve liste işaretçilerini otomatik olarak doğru şekilde ayarlar.
+Girintileri otomatik olarak ayarlar ve liste öğelerini doğru şekilde yerleştirir.
 
-#### Boşluklar için tab kullan
+#### Girinti için tab kullan
 
-Tab tuşuna basarak girintileme yapmak için sekmeleri kullanın. 4 boşluk kullanarak girintileme yapmak için bunu kapatın.
+Tab tuşuna basarak girintileme yapmak için tab karakterlerini kullanın. 4 boşluk kullanarak girintileme yapmak için bunu kapatın.
 
-#### HTML'e otomatik olarak çevir
+#### Yapıştırılan HTML'i Markdown'a dönüştür
 
 Web sayfalarından yapıştırma ve sürükle-bırak işlemlerinde HTML'yi otomatik olarak Markdown'a dönüştürün.
 
@@ -160,29 +168,29 @@ Dönüştürmeden HTML yapıştırmak için `Ctrl/Cmd+Shift+V` kullanın.
 
 ### Davranış
 
-#### İmla denetimi
+#### Yazım denetimi
 
-İmla denetimini açar. Özel sözlükten kaydedilmiş öğeleri kaldırmak için dişli simgesini seçin.
+Yazım denetimini aç. Özel sözlükten kaydedilmiş öğeleri kaldırmak için dişli simgesini seçin.
 
-#### İmla denetimi yapılan diller
+#### Yazım denetimi yapılan diller
 
 **Windows ve Linux:**
 
-İmla denetimi için kullanılmasını istediğiniz dilleri seçin. Dil eklemek için artı (+) simgesini seçin. Bir dili kaldırmak için yanındaki X simgesini seçin.
+Yazım denetimi için kullanılmasını istediğiniz dilleri seçin. Dil eklemek için artı (+) simgesini seçin. Bir dili kaldırmak için yanındaki X simgesini seçin.
 
 **macOS:**
 
-Yerel imla denetleyicisi, işletim sistemi tarafından kullanılan dili otomatik olarak algılar.
+Yerel yazım denetleyicisi, işletim sistemi tarafından kullanılan dili otomatik olarak algılar.
 
-#### Tab boyutu
+#### Girintinin görsel genişliği
 
-Bir Tab tuşunun kaç boşluğa eşit olacağını belirler.
+Bir tab karakterinin kaç boşluk olarak görüntüleneceğini belirler.
 
 ### Gelişmiş
 
 #### Vim tuş ayarları
 
-Düzenleme yaparken Vim tuş bağlamlarını kullanın.
+Düzenleme sırasında Vim tuşlarını kullanabilmenizi sağlar.
 
 ## Dosyalar ve bağlantılar
 
@@ -190,25 +198,25 @@ Dosyalar ve bağlantılar sayfası dosya yönetimi, bağlantılar ve kasa davran
 
 ### Yeni notlar için varsayılan yer
 
-Yeni oluşturulan notların yerleştirileceği konum. Seçenekler:
+Yeni yaratılan notların kaydedileceği yer. Seçenekler:
 
-- **Kasa temeli** — Notlar kasanızın kök dizininde oluşturulur.
-- **Dosyayla aynı klasör** — Notlar o anda etkin olan notla aynı klasörde oluşturulur.
+- **Kasa klasörü** — Notlar kasanızın kök dizininde oluşturulur.
+- **Geçerli dosyayla aynı klasör** — Notlar o anda etkin olan notla aynı klasörde oluşturulur.
 - **Aşağıda belirtilen klasöre** — Notlar seçtiğiniz belirli bir klasörde oluşturulur.
 
 Bu ayar, bir [[Dahili bağlantılar|dahili bağlantı]] klasör yolu içerdiğinde geçerli değildir. Örneğin, `[[Projeler/Üç hareket yasası]]` oluşturmak, notu kasa köküne göre `Projeler` klasöründe oluşturur.
 
 ### Yeni notlar için varsayılan şablon
 
-Oluşturduğunuz her boş nota içeriği eklenecek bir not seçin. Buna **Yeni not** komutuyla, dosya gezgininden, tuvalden veya henüz var olmayan bir nota giden bağlantıdan oluşturulan notlar da dahildir. [[Günlük Notlar]] ve [[Benzersiz not oluşturucu|benzersiz notlar]] kendi şablonlarını kullanır.
+Oluşturduğunuz her boş nota içeriği eklenecek bir not seçin. Buna **Yeni not** komutuyla, dosya gezgininden, Canvas'tan veya henüz var olmayan bir nota giden bağlantıdan oluşturulan notlar da dahildir. [[Günlük Notlar]] ve [[Benzersiz not oluşturucu|benzersiz notlar]] kendi şablonlarını kullanır.
 
-### Yeni eklentiler için varsayılan klasör
+### Yeni ekler için varsayılan konum
 
 Yeni eklenen [[Ekler|eklerin]] yerleştirileceği konum. Seçenekler:
 
-- **Kasa temeli** — Ekler kasanızın kök dizinine yerleştirilir.
+- **Kasa klasörü** — Ekler kasanızın kök dizinine yerleştirilir.
 - **Aşağıda belirtilen klasöre** — Ekler seçtiğiniz belirli bir klasöre yerleştirilir.
-- **Dosyayla aynı klasör** — Ekler o anda etkin olan notla aynı klasöre yerleştirilir.
+- **Geçerli dosyayla aynı klasör** — Ekler o anda etkin olan notla aynı klasöre yerleştirilir.
 - **Aynı klasörün içinde bir alt klasörde** — Ekler mevcut notun klasörü içindeki bir alt klasöre yerleştirilir.
 
 ### Bağlantılar
@@ -221,7 +229,7 @@ Yeni eklenen [[Ekler|eklerin]] yerleştirileceği konum. Seçenekler:
 - **Dosyaya göreceli yol** — Mevcut dosyaya göre göreceli bir yol kullanır.
 - **Kasadaki mutlak yol** — Kasa kökünden tam yolu kullanır.
 
-#### Bağlantıları hep güncelle
+#### Dahili bağlantıları otomatik olarak güncelle
 
 Etkinleştirildiğinde, bir dosyayı yeniden adlandırdığınızda Obsidian dahili bağlantıları otomatik olarak günceller. Yeniden adlandırmadan sonra bağlantıları güncellemeniz için sorulmasını istiyorsanız bunu kapatın.
 
@@ -231,7 +239,7 @@ Markdown bağlantıları ve görselleri yerine `[[bağlantılar]]` ve `![[görse
 
 #### Tüm dosya tiplerini göster
 
-Obsidian'ın normalde açamadığı dosya türlerini de göster. Bu sayede onlara bağlantı verebilir, Dosya Gezgini'nde ve Hızlı Geçiş'te görebilirsiniz.
+Obsidian'ın yerleşik olarak açamadıkları da dahil olmak üzere her uzantıdaki dosyaları göster. Bu sayede onlara bağlantı verebilir, Dosya Gezgini'nde ve Hızlı Geçiş'te görebilirsiniz.
 
 ### Çöp Kutusu
 
@@ -241,7 +249,7 @@ Bir dosyayı silmeden önce sor.
 
 #### Silinen dosyalar
 
-Sildikten sonra dosyayla ne yapılacağı. Seçenekler:
+Sildikten sonra silinmiş dosyalar ile ne yapılacağı. Seçenekler:
 
 - **Sistem çöp kutusuna taşı** — Dosyalar işletim sisteminizin çöp kutusuna taşınır.
 - **Obsidian çöp kutusuna taşı** — Dosyalar kasanızdaki `.trash` klasörüne taşınır.
@@ -251,9 +259,9 @@ Sildikten sonra dosyayla ne yapılacağı. Seçenekler:
 
 #### Hariç tutulan dosyalar
 
-Hariç tutulan dosyalar [[Ara|Arama]], [[Grafik Görünümü]] ve Bağlantısız bahsetmeler ([[Geri Bağlantılar]] ve [[Giden bağlantılar]]) içinde gizlenir ve [[Hızlı Geçiş]] ile bağlantı önerilerinde daha az belirgin olur. Hariç tutulan dosyaları yapılandırmak için **Yönet** seçeneğini seçin.
+Hariç tutulan dosyalar [[Ara]], [[Grafik Görünümü]] ve Bağlantısız bahsetmeler ([[Geri Bağlantılar]] ve [[Giden bağlantılar]]) içinde gizlenir ve [[Hızlı Geçiş]] ile bağlantı önerilerinde daha az belirgin olur. Hariç tutulan dosyaları yapılandırmak için **Yönet** seçeneğini seçin.
 
-#### Konfigürasyon dosyasını değiştir
+#### Konfigürasyon klasörünü değiştir
 
 Varsayılandan farklı bir [[Yapılandırma klasörü|yapılandırma klasörü]] kullanın. Bir nokta ile başlamalıdır.
 
@@ -269,7 +277,7 @@ Kasanın [[Obsidian verileri nasıl saklar#Meta veri önbelleği|meta veri önbe
 
 Görünüm sayfası, Obsidian'ın nasıl göründüğünü özelleştirmek için ayarlar içerir.
 
-### Temel tema
+### Temel renk şeması
 
 Obsidian'ın varsayılan renk modunu seçin. Seçenekler:
 
@@ -285,7 +293,7 @@ Uygulama boyunca kullanılan vurgu rengini seçin. Özelleştirmek için renk se
 
 Yüklü [[Temalar|temaları]] yönetin ve topluluk temalarına göz atın. Temaları görüntülemek ve yüklemek için **Yönet** seçeneğini seçin. Açılır menü şu anda etkin temanızı gösterir. Klasör simgesi ![[lucide-folder-open.svg#icon]] [[Yapılandırma klasörü|yapılandırma klasörünüzdeki]] temalar klasörünü açar.
 
-### Güncel topluluk temaları
+### Mevcut topluluk temaları
 
 Yüklediğiniz topluluk temalarının sayısını görüntüler.
 
@@ -305,58 +313,77 @@ Kod blokları ve başlangıç meta verileri gibi yerler için yazı tipini ayarl
 
 #### Yazı tipi boyutu
 
-Düzenleme ve okuma görünümlerini etkileyen piksel cinsinden yazı tipi boyutu. Değiştirmek için **−** veya **+** düğmesini seçin.
+Düzenleme ve okuma görünümlerini etkileyen, piksel cinsinden yazı tipi boyutu. Değiştirmek için **−** veya **+** düğmesini seçin.
 
-Yazı tipi boyutu her cihazda ayrı olarak kaydedilir ve [[Obsidian Sync'e Giriş|Obsidian Sync]] aracılığıyla senkronize edilmez. Mobil cihazlarda metin ve arayüz öğeleri, erişilebilirlik boyutları dahil olmak üzere sisteminizin tercih ettiği metin boyutuna göre de ölçeklenir.
+Yazı tipi boyutu her cihazda ayrı olarak kaydedilir ve [[Obsidian Sync'e giriş|Obsidian Sync]] aracılığıyla senkronize edilmez. Mobil cihazlarda metin ve arayüz öğeleri, erişilebilirlik boyutları dahil olmak üzere sisteminizin tercih ettiği metin boyutuna göre de ölçeklenir.
 
 #### Hızlı font boyutu ayarlama
 
-`Ctrl+Kaydır` (Windows/Linux) veya `Cmd+Kaydır` (macOS) kullanarak veya izleme dörtgeni sıkıştırma-yakınlaştırma hareketi ile yazı tipi boyutunu ayarlayın. Ayrıca [[Komut paleti|Komut paletinde]] **Yazı tipi boyutunu artır** ve **Yazı tipi boyutunu azalt** komutlarını kullanabilir veya bunlara [[Kısayol tuşları|klavye kısayolları]] atayabilirsiniz.
+`Ctrl+Kaydır` (Windows/Linux) veya `Cmd+Kaydır` (macOS) kullanarak veya izleme dörtgeni sıkıştırma-yakınlaştırma hareketi ile yazı tipi boyutunu ayarlayın. Ayrıca [[Komut Paleti|Komut paletinde]] **Yazı tipi boyutunu artır** ve **Yazı tipi boyutunu azalt** komutlarını kullanabilir veya bunlara [[Kısayol tuşları|klavye kısayolları]] atayabilirsiniz.
 
-### Arayüz
+### Gelişmiş
 
-#### Satır içi başlık
+#### Özel uygulama simgesi
 
-Dosya adını dosya içerikleriyle satır içinde düzenlenebilir bir başlık olarak görüntüler. Satır içi başlık Obsidian içinde bir başlık gibi davranır ancak notunuza bir başlık eklemez.
+Uygulama için özel bir simge ayarla. Bir simge dosyası (`.icns`, `.ico`, `.png` veya `.svg`) seçmek için **Seç** seçeneğini seçin. [[Görünüm#Özel uygulama simgesi|Özel uygulama simgeleri]] hakkında daha fazla bilgi edinin.
 
-#### Sekme başlık çubuğunu göster
+#### Yarı saydam pencere
+
+Derinlik hissini geliştirmek için yarı saydamlık efektini açın. En iyi karanlık modda kullanılır. Linux'ta desteklenmez.
+
+> [!info]+ Yalnızca macOS
+> Bu özellik öncelikle macOS için tasarlanmıştır. [[Görünüm#Saydamlık|Yarı saydamlık]] hakkında daha fazla bilgi edinin.
+
+### CSS kod parçacıkları
+
+Kasanızda depolanan [[CSS kod parçaları|CSS kod parçalarını]] yönetin ve görüntüleyin. CSS Kod Parçaları `/vault/.obsidian/snippets/` dizininde depolanır. Kod parçalarını yeniden yüklemek için yenileme simgesini veya kod parçaları klasörünü açmak için klasör simgesini ![[lucide-folder-open.svg#icon]] seçin.
+
+## Arayüz
+
+Arayüz sayfası, uygulamanın notlarınızın çevresindeki bölümlerine ilişkin ayarları içerir.
+
+### Sekme başlık çubuğunu göster
 
 Başlığı her sekmenin en üstünde görüntüleyin.
 
-#### Şeridi göster
+### Şeridi göster
 
-Dikey araç çubuğunu pencerenin yan tarafında gösterin. [[Araç çubuğu|Araç çubuğu]] hakkında daha fazla bilgi edinin.
+Dikey araç çubuğunu pencerenin yan tarafında göster. Yeni kasalarda şerit gizlidir. [[Araç çubuğu|Araç çubuğu]] hakkında daha fazla bilgi edinin.
 
-#### Şerit menüsü
+### Şerit menüsü yapılandırması
 
-Şerit menüsünde hangi komutların görüneceğini yapılandırın. Masaüstünde bu ayar **Şeridi göster** açıkken görünür. Mobilde tabletlerde ve **Yerel arayüz** kapalı olan telefonlarda görünür. Özelleştirmek için **Yönet** seçeneğini seçin.
+Şerit menüsünde hangi komutların görüneceğini yapılandırın. Masaüstünde bu ayar **Şeridi göster** açıkken görünür. Mobilde tabletlerde ve **Yerel arayüz** kapalı olan telefonlarda görünür.
 
 > [!info]+ Mobil şerit yapılandırması
 > Mobil cihazlarda şerit özelleştirmesi farklı çalışır. Ayrıntılar için [[Araç çubuğu#Mobil|Mobil cihazlarda şerit özelleştirmesi]] bölümüne bakın.
 
-#### Mobil
+### Mobil
 
-##### Yerel arayüz
+#### Yerel arayüz
 
 Sisteminizin kendi düğmelerini, menülerini ve iletişim kutularını kullanın. iOS 26 ve üzeri ya da Android 12 ve üzeri sürümleri kullanan telefonlarda varsayılan olarak etkindir. [[Mobil uygulama#Yerel arayüz|Yerel arayüz]] hakkında daha fazla bilgi edinin.
 
-##### Yüzen navigasyon
+#### Tam ekran
+
+Okurken arayüz öğelerini otomatik olarak gizle. Yalnızca telefonlarda kullanılabilir.
+
+#### Yüzen navigasyon
 
 Navigasyon düğmeleri sabitlenmek yerine içeriğin üzerinde yüzer. Yerel arayüzde düğmeler her zaman yüzer, bu nedenle ayar gizlenir.
 
-##### Navigasyon
+#### Navigasyon
 
 Ekranın alt kısmında yer alacak düğmeleri seçin. iPhone Duo hariç, **Yerel arayüz** açık olan telefonlarda kullanılabilir. [[Navigasyon#Navigasyon çubuğu|Navigasyon çubuğunu nasıl özelleştireceğinizi]] öğrenin.
 
-##### Düzenleyici araç çubuğu
+#### Düzenleyici araç çubuğu
 
 Klavyenin üstünde yer alacak düğmeleri seçin. [[Klavye#Düzenleyici araç çubuğunu özelleştirme|Düzenleyici araç çubuğunu nasıl özelleştireceğinizi]] öğrenin.
 
-##### Düzenleyici komutları
+#### Düzenleyici komutları
 
 Düzenleyici araç çubuğunda **Komutlar** altında ilk sırada listelenecek komutları seçin. [[Klavye#Komut listesini özelleştirme|Komut listesini nasıl özelleştireceğinizi]] öğrenin.
 
-##### Aşağı çekme komutu
+#### Aşağı çekme komutu
 
 Ekranın üst kısmından aşağı doğru çektiğinizde çalışacak komutu seçin. [[Mobil uygulama#Aşağı çekme komutu|Aşağı çekme komutu]] hakkında daha fazla bilgi edinin.
 
@@ -374,28 +401,13 @@ Uygulamadaki menüler işletim sistemiyle eşleşecektir. Temanızdan etkilenmey
 
 Obsidian pencerelerinin başlık çubuğunun stilini belirler. Etkili olması için tam bir yeniden başlatma gerektirir. Seçenekler:
 
-- **Obsidyen çerçeve** — Obsidian'ın özel pencere çerçevesini kullanır.
+- **Obsidian çerçevesi** — Obsidian'ın özel pencere çerçevesini kullanır.
 - **Yerel çerçeve** — İşletim sisteminizin varsayılan pencere çerçevesini kullanır.
 - **Gizli çerçeve** — Başlık çubuğunu tamamen gizler.
 
-#### Özel uygulama simgesi
+#### Ayarları yeni pencerede aç
 
-Uygulama için özel bir simge ayarlayın. Bir simge dosyası (`.icns`, `.ico`, `.png` veya `.svg`) seçmek için **Seç** seçeneğini seçin. [[Görünüm#Özel uygulama simgesi|Özel uygulama simgeleri]] hakkında daha fazla bilgi edinin.
-
-#### yarı saydam pencere
-
-Derinlik hissini geliştirmek için yarı saydamlık efektini açın. En iyi karanlık modda kullanılır. Linux'ta desteklenmez.
-
-> [!info]+ Yalnızca macOS
-> Bu özellik öncelikle macOS için tasarlanmıştır. [[Görünüm#Yarı saydamlık|Yarı saydamlık]] hakkında daha fazla bilgi edinin.
-
-#### Donanım İvmelendirici
-
-Donanım İvmelendiriciyi aktifleştirir, bu sayede Obsidian GPU'yu kullanarak daha akıcı bir şekilde çalışır. Bunu kapatırsanız uygulama performansı ciddi şekilde düşebilir ancak bazı nadir sorunları çözebilir.
-
-### CSS kod parçaları
-
-Kasanızda depolanan [[CSS kod parçaları|CSS kod parçalarını]] yönetin ve görüntüleyin. CSS Kod Parçaları `/vault/.obsidian/snippets/` dizininde depolanır. Kod parçalarını yeniden yüklemek için yenileme simgesini veya kod parçaları klasörünü açmak için klasör simgesini ![[lucide-folder-open.svg#icon]] seçin.
+Ayarları uygulamanın içine gömmek yerine kendi penceresinde aç.
 
 ## Kısayol tuşları
 
@@ -403,7 +415,7 @@ Kasanızda depolanan [[CSS kod parçaları|CSS kod parçalarını]] yönetin ve 
 
 Komutları filtrelemek için arama çubuğunu kullanın ve yalnızca atanmış kısayol tuşları olan komutları göstermek için filtre simgesini seçin. Bir kısayol tuşu eklemek için komutun yanındaki artı (+) simgesini seçin. Bir kısayol tuşunu kaldırmak için klavye kombinasyonunun yanındaki X simgesini seçin.
 
-## Yerleşik Eklentiler
+## Çekirdek Eklentiler
 
 [[Yerleşik Eklentiler]], Obsidian ile birlikte gelen yerleşik eklentilerdir. Her eklenti uygulamaya belirli işlevsellik ekler.
 
@@ -417,12 +429,12 @@ Eklentileri ada göre filtrelemek için arama çubuğunu kullanın.
 
 ### Kısıtlı mod
 
-[[Eklenti güvenliği#Kısıtlı mod|Kısıtlı mod]], güvenlik amacıyla tüm topluluk eklentilerini devre dışı bırakır. Kısıtlı modu etkinleştirmek için **Açın** seçeneğini seçin.
+[[Eklenti güvenliği#Kısıtlı mod|Kısıtlı mod]], güvenlik amacıyla tüm topluluk eklentilerini devre dışı bırakır. Kısıtlı modu etkinleştirmek için **Aç ve yeniden yükle** seçeneğini seçin.
 
-### Yüklü eklentiler
+### Yüklü Eklentiler
 
-Yüklediğiniz topluluk eklentilerinin sayısını görüntüler. Eklenti güncellemelerini kontrol etmek için **Güncellemeleri Denetle** seçeneğini seçin.
+Yüklediğiniz topluluk eklentilerinin sayısını görüntüler. Eklenti güncellemelerini kontrol etmek için **Güncellemeleri denetle** seçeneğini seçin.
 
-### Yüklü eklentiler
+### Yüklü Eklentiler
 
 Yüklü topluluk eklentilerinizi görüntüleyin ve yönetin. Eklentileri ada göre filtrelemek için arama çubuğunu kullanın. Her eklentinin ayarlar, kısayol tuşları, fonlama, kaldırma simgeleri ve etkinleştirme/devre dışı bırakma geçiş düğmesi bulunur.

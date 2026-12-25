@@ -10,7 +10,7 @@ Arbetsytan är huvudbehållaren för alla komponenter som utgör Obsidians grän
 
 I Obsidians skrivbordsapp inkluderar arbetsytan:
 
-- [[Ribbon]] som löper vertikalt på appens vänstra sida
+- [[Ribbon]] som löper vertikalt på appens vänstra sida när den är aktiverad
 - [[Sidofält]] på vänster och höger sida (kan vikas in)
     - [[Sidofält#Flikgrupper|Sidofältets flikgrupper]] (kan delas vertikalt)
     - [[Sidofält#Flikar|Sidofältets flikar]]

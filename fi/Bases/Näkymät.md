@@ -66,7 +66,7 @@ Suodattimet voidaan kohdistaa kaikkiin kannan näkymiin tai vain yksittäiseen n
 
 Suodattimissa on kolme osaa:
 
-1. **Määre** — valitsee holvisi [[Määreet|määreen]], mukaan lukien [[Kantojen syntaksi#Tiedoston määreet|tiedoston määreet]].
+1. **Määre** — valitsee holvisi [[Määreet|määreen]], mukaan lukien [[Kantojen syntaksi#Tiedostomääreet|tiedoston määreet]].
 2. **Operaattori** — valitsee vertailutavan. Käytettävissä olevat operaattorit riippuvat määreen tyypistä (teksti, päiväys, numero jne.).
 3. **Arvo** — valitsee vertailtavan arvon. Arvot voivat sisältää laskutoimituksia ja [[Funktiot|funktioita]].
 

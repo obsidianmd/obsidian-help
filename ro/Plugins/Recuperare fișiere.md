@@ -14,7 +14,7 @@ Pentru a evita ocuparea a [[#Stocare și performanță|prea mult spațiu]], Obsi
 > [!info]+ Info
 > Implicit, instantaneele sunt salvate la un interval minim de 5 minute între ele și sunt păstrate timp de 7 zile. Poți configura ambele intervale sub **[[Setări|Setări]] → Module integrate → File recovery**.
 
-Instantaneele sunt păstrate în [[Cum stochează Obsidian datele#Global settings|setările globale]], în afara seifului, pentru a ține cont de pierderea datelor legate de seif. Aceasta înseamnă că instantaneele sunt stocate cu calea absolută către notă. Dacă ți-ai mutat seiful recent, s-ar putea să fie nevoie să-l muți înapoi la locația unde se afla atunci când a fost făcut instantaneul.
+Instantaneele sunt păstrate în [[Cum stochează Obsidian datele#Setări globale|setările globale]], în afara seifului, pentru a ține cont de pierderea datelor legate de seif. Aceasta înseamnă că instantaneele sunt stocate cu calea absolută către notă. Dacă ți-ai mutat seiful recent, s-ar putea să fie nevoie să-l muți înapoi la locația unde se afla atunci când a fost făcut instantaneul.
 
 > [!tip] Dacă folosești [[Introducere în Obsidian Sync|Obsidian Sync]] sau [[Sincronizează-ți notițele pe toate dispozitivele|alte servicii de sincronizare]], instantaneele File recovery nu se vor sincroniza între dispozitive. Instantaneele sunt specifice fiecărui dispozitiv și rămân locale pe acel dispozitiv.
 
@@ -47,5 +47,5 @@ Instantaneele File recovery folosesc de obicei un spațiu minim pe disc, deoarec
 
 - **Modul blocare Apple**: Această funcție nu este disponibilă pe dispozitivele Apple cu [modul Lockdown](https://support.apple.com/en-us/105120) activat, decât dacă Obsidian este exceptat.
 - **Tipuri de fișiere**: Doar fișierele `.md` și `.canvas` pot fi restaurate folosind File recovery.
-- **Locația seifului**: Dacă îți muți seiful într-o locație diferită fără să folosești [[Gestionează seifurile#Move vault to a different folder|comutatorul de seifuri]], este posibil ca instantaneele existente să nu mai fie accesibile.
+- **Locația seifului**: Dacă îți muți seiful într-o locație diferită fără să folosești [[Gestionează seifurile#Mutați seiful într-un alt director|comutatorul de seifuri]], este posibil ca instantaneele existente să nu mai fie accesibile.
 

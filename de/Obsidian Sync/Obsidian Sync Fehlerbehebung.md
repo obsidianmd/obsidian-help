@@ -55,7 +55,7 @@ Besprechungsnotizen.sync-conflict-20241128-143022.md
 Die Konfliktdatei enthält die Änderungen des Geräts, auf dem der Konflikt erkannt wurde. Die Originaldatei behält die Remote-Version. Du kannst beide Dateien vergleichen und den Inhalt manuell zusammenführen.
 
 > [!info]+ Sync-Log prüfen
-> Um zu überprüfen, wann Konflikte aufgetreten sind, öffne das [[Statussymbol und Meldungen#Sync-Log|Sync-Log]]. Filtere nach „Konflikte beim Zusammenführen" oder suche nach „Conflict".
+> Um zu überprüfen, wann Konflikte aufgetreten sind, öffne das [[Statussymbol und Meldungen#Sync-Aktivitätsprotokoll|Sync-Log]]. Filtere nach „Konflikte beim Zusammenführen" oder suche nach „Conflict".
 
 ### Sync hat eine Notiz gelöscht, die ich gerade auf zwei Geräten erstellt habe
 
@@ -84,7 +84,7 @@ Eine weitere häufige Ursache ist die Doppelsynchronisierung. Dies geschieht, we
 
 ---
 
-Schließlich kann dies passieren, wenn du eine Datei auf einem Gerät wiederherstellst, die dann aber von einem sekundären Gerät entfernt wird. Dies geschieht, wenn der Dateiname [[Statussymbol und Meldungen#Übersprungene Meldungen|unzulässige Zeichen]] enthält.
+Schließlich kann dies passieren, wenn du eine Datei auf einem Gerät wiederherstellst, die dann aber von einem sekundären Gerät entfernt wird. Dies geschieht, wenn der Dateiname [[Statussymbol und Meldungen#Übersprungene Nachrichten|unzulässige Zeichen]] enthält.
 
 ## Android
 

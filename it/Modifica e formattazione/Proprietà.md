@@ -46,7 +46,7 @@ Una volta che un tipo di proprietà viene assegnato a un nome di proprietà, tut
 
 ### Cercare nelle proprietà
 
-Le proprietà hanno una propria [[Cerca|sintassi di ricerca]] che può essere utilizzata insieme ad altri termini di ricerca e operatori. [[Cerca#Cercare nelle proprietà|Vedi la sintassi di ricerca per le proprietà]].
+Le proprietà hanno una propria [[Cerca|sintassi di ricerca]] che può essere utilizzata insieme ad altri termini di ricerca e operatori. [[Cerca#Ricerca nelle proprietà|Vedi la sintassi di ricerca per le proprietà]].
 
 ### Modelli
 
@@ -275,11 +275,11 @@ Le seguenti proprietà predefinite possono essere usate con [[Introduzione a Obs
 
 | Proprietà     | Descrizione                                                                                                |
 | ------------- | ---------------------------------------------------------------------------------------------------------- |
-| `publish`     | Vedi [[Pubblicare i contenuti#Automatically select data to publish\|Selezionare automaticamente i dati da pubblicare]]. |
+| `publish`     | Vedi [[Pubblicare i contenuti#Selezionare automaticamente i dati da pubblicare\|Selezionare automaticamente i dati da pubblicare]]. |
 | `permalink`   | Vedi [[Permalinks\|Permalink]].                                                                            |
-| `description` | Vedi [[Anteprime link per social media#Description\|Descrizione]].                                              |
-| `image`       | Vedi [[Anteprime link per social media#Image\|Immagine]].                                                       |
-| `cover`       | Vedi [[Anteprime link per social media#Image\|Immagine]].                                                       |
+| `description` | Vedi [[Anteprime link per social media#Descrizione\|Descrizione]].                                              |
+| `image`       | Vedi [[Anteprime link per social media#Immagine\|Immagine]].                                                       |
+| `cover`       | Vedi [[Anteprime link per social media#Immagine\|Immagine]].                                                       |
 
 ### Proprietà deprecate
 

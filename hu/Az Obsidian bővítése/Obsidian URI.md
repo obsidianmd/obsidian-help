@@ -162,7 +162,7 @@ A `choose-vault` művelet megnyitja a [[Széfek kezelése|széfkezelőt]].
 
 ## Gyorsrögzítés
 
-A `capture` művelet megnyitja a [[Gyorsrögzítés]]t mobilon. iOS vagy iPadOS 26 vagy újabb, illetve Android 8.0 vagy újabb szükséges hozzá.
+A `capture` művelet megnyitja a [[Gyors rögzítés|Gyorsrögzítés]]t mobilon. iOS vagy iPadOS 26 vagy újabb, illetve Android 8.0 vagy újabb szükséges hozzá.
 
 ### Példák
 

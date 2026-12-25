@@ -51,7 +51,7 @@ Varsayılan olarak, Yorumlayıcı bağlamı olarak sayfanın tüm HTML'sini kull
 
 Yorumlayıcı **Gelişmiş ayarlar**'da varsayılan bağlamı geçersiz kılabilir ve [[Obsidian Web Clipper/Şablonlar|şablon]] başına bağlam tanımlayabilirsiniz.
 
-Daha hedefli bir bağlam tanımlamak için sayfanın bir bölümünü yorumlamak amacıyla [[Değişkenler#Seçici değişkenleri|seçici değişkenleri]] (veya diğer değişken türlerini) kullanın. Örneğin, şablonunuzun Yorumlayıcı bağlamında aşağıdaki seçici değişkeni kullanabilirsiniz:
+Daha hedefli bir bağlam tanımlamak için sayfanın bir bölümünü yorumlamak amacıyla [[Değişkenler#Seçici değişkenler|seçici değişkenleri]] (veya diğer değişken türlerini) kullanın. Örneğin, şablonunuzun Yorumlayıcı bağlamında aşağıdaki seçici değişkeni kullanabilirsiniz:
 
 ```
 {{selectorHtml:#main}}

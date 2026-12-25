@@ -12,16 +12,16 @@ Bare nettstedseieren trenger et aktivt abonnement på Obsidian Publish. Samarbei
 
 ## Legg til en samarbeidspartner på et nettsted
 
-1. I [[Verktøylinje|verktøylinjen]], velg **Publish changes** ![[lucide-send.svg#icon]] eller åpne [[Kommandovelger|kommandovelgeren]] og skriv **Publish: Publish changes...**
-2. I dialogboksen **Publish changes**, klikk på **Endre nettstedsalternativer** ![[lucide-cog.svg#icon]].
+1. Åpne [[Kommandovelger|kommandovelgeren]] og kjør **Publiser: Publiser endringer...**.
+2. I dialogboksen **Publiser endringer**, klikk på **Endre nettstedsalternativer** ![[lucide-cog.svg#icon]].
 3. Ved siden av **Samarbeid på nettsted**, velg **Administrer**.
 4. I **Inviter bruker**, skriv inn e-posten til samarbeidspartneren.
 5. Velg **Legg til**.
 
 ## Fjern en samarbeidspartner fra et nettsted
 
-1. I [[Verktøylinje|verktøylinjen]], velg **Publish changes** ![[lucide-send.svg#icon]] eller åpne [[Kommandovelger|kommandovelgeren]] og skriv **Publish: Publish changes...**
-2. I dialogboksen **Publish changes**, klikk på **Endre nettstedsalternativer** ![[lucide-cog.svg#icon]].
+1. Åpne [[Kommandovelger|kommandovelgeren]] og kjør **Publiser: Publiser endringer...**.
+2. I dialogboksen **Publiser endringer**, klikk på **Endre nettstedsalternativer** ![[lucide-cog.svg#icon]].
 3. Ved siden av **Samarbeid på nettsted**, velg **Administrer**.
 4. Ved siden av samarbeidspartneren du vil fjerne, velg **Fjern bruker** ![[lucide-x.svg#icon]].
 
@@ -31,7 +31,7 @@ Obsidian Publish synkroniserer ikke publiserte endringer mellom lokale hvelv aut
 
 For å oppdatere et lokalt notat med endringer fra det aktive nettstedet:
 
-1. I [[Verktøylinje|verktøylinjen]], velg **Publish changes** ![[lucide-send.svg#icon]] eller åpne [[Kommandovelger|kommandovelgeren]] og skriv **Publish: Publish changes...**
+1. Åpne [[Kommandovelger|kommandovelgeren]] og kjør **Publiser: Publiser endringer...**.
 2. Høyreklikk eller trykk og hold på endringen du vil synkronisere, og velg deretter **Bruk live-versjon**. **Dette vil overskrive notatet i ditt lokale hvelv.**
 
 > [!tip] Vi anbefaler at du bruker et annet verktøy for å synkronisere endringer mellom hvelv, for eksempel [[Introduksjon til Obsidian Sync|Obsidian Sync]] eller [git](https://git-scm.com/).

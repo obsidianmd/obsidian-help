@@ -51,9 +51,9 @@ Obsidian có thể tạo URI `open` cho ghi chú đang hoạt động, vì vậy
 
 Bạn có thể sao chép URL Obsidian bằng bất kỳ cách nào sau đây.
 
-- Trong [[Bảng lệnh]], chọn **Sao chép URL Obsidian cho tệp hiện tại**.
+- Trong [[Khay lệnh|Bảng lệnh]], chọn **Sao chép URL Obsidian cho tệp hiện tại**.
 - Trong ghi chú, chọn **Tùy chọn khác** ![[lucide-more-horizontal.svg#icon]], và sau đó chọn **Sao chép đường dẫn → dưới dạng URL Obsidian**. Xem [[Menu tùy chọn khác]].
-- Trên desktop, nhấp chuột phải vào một tệp trong [[Trình khám phá tệp]], và sau đó chọn **Sao chép đường dẫn → dưới dạng URL Obsidian**.
+- Trên desktop, nhấp chuột phải vào một tệp trong [[Trình quản lý tệp|Trình khám phá tệp]], và sau đó chọn **Sao chép đường dẫn → dưới dạng URL Obsidian**.
 
 ### Tham số
 

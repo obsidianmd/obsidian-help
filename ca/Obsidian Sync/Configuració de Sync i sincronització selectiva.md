@@ -4,7 +4,7 @@ publish: true
 mobile: true
 description: Aquesta pàgina explica la configuració de Sync i us guia en la selecció dels fitxers que voleu sincronitzar.
 ---
-Quan [[Plans i límits d'emmagatzematge#Crear una nova cambra remota|crees una cambra remota]] i [[Configurar Obsidian Sync#Connectar-se a una cambra remota|t'hi connectes]], el connector principal de Sync es converteix en el lloc per gestionar la teva cambra remota.
+Quan [[Plans i límits d'emmagatzematge#Crear una nova cambra remota|crees una cambra remota]] i [[Configurar Obsidian Sync#Connecta a una cambra remota|t'hi connectes]], el connector principal de Sync es converteix en el lloc per gestionar la teva cambra remota.
 
 ## Configuració de Sync
 
@@ -18,7 +18,7 @@ Aquesta secció mostra la cambra remota connectada actualment. Inclou un botó *
 Mostra l'estat de sincronització actual de la cambra remota. Aquesta secció inclou un botó **Pausa** o **Reprendre**, segons l'estat.
 
 **Nom del dispositiu**  
-Assigna un nom únic al dispositiu que s'està sincronitzant. Això ajuda a fer seguiment de l'activitat al [[Icona d'estat i missatges#Registre d'activitat de sincronització|registre de sincronització]]. Aquesta configuració és específica del dispositiu, igual que la [[#Sincronització selectiva]].
+Assigna un nom únic al dispositiu que s'està sincronitzant. Això ajuda a fer seguiment de l'activitat al [[Icona d'estat i missatges#Registre d'activitat de Sync|registre de sincronització]]. Aquesta configuració és específica del dispositiu, igual que la [[#Sincronització selectiva]].
 
 **[[#Resolució de conflictes]]**
 Escull com resoldre els conflictes quan modifiques un fitxer en diversos dispositius. Aquesta configuració és específica del dispositiu, igual que la [[#Sincronització selectiva]].

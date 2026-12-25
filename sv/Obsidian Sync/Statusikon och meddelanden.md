@@ -44,19 +44,19 @@ Loggen kategoriserar meddelanden i följande typer:
 
 Du kan filtrera Sync-loggen efter **Alla**, **Fel**, **Hoppade över** och **Sammanfogningskonflikter**. Dessutom kan du söka i Sync-loggen med sökrutan i Sync-fönstret.
 
-> [!summary] Vi har inkluderat några av de troligaste meddelandena du kan ha stött på nedan. Listan är inte uttömmande. Om du upplever ett problem och har ett sync-loggmeddelande som du är osäker på, [[Hjälp och support#Kontakta Obsidians support|kontakta Obsidians support]].
+> [!summary] Vi har inkluderat några av de troligaste meddelandena du kan ha stött på nedan. Listan är inte uttömmande. Om du upplever ett problem och har ett sync-loggmeddelande som du är osäker på, [[Hjälp och support#Kontakta Obsidian-support|kontakta Obsidians support]].
 
 ### Allmänna meddelanden
 
 Dessa är vanliga dagliga meddelanden du kan stöta på.
 
 **Connecting to server**
-Obsidian försöker ansluta till ditt fjärrvalvs [[Obsidian Sync/Säkerhet och integritet#Var kan jag hitta min nuvarande Sync-server och var finns den?|Sync-server]].
+Obsidian försöker ansluta till ditt fjärrvalvs [[Obsidian Sync/Säkerhet och integritet#Var hittar jag min nuvarande Sync-server och var är den värd?|Sync-server]].
 
 **Connected to server. Detecting changes...**
 Obsidian har upprättat en anslutning och jämför det lokala valvet med fjärrvalvet för att avgöra om ändringar behövs.
 
-> [!info] Detta meddelande kan också indikera andra potentiella Sync-problem. Om du ser det upprepade gånger och tror att det fortfarande finns objekt att synkronisera, [[Hjälp och support#Kontakta Obsidians support|kontakta Obsidians support]].
+> [!info] Detta meddelande kan också indikera andra potentiella Sync-problem. Om du ser det upprepade gånger och tror att det fortfarande finns objekt att synkronisera, [[Hjälp och support#Kontakta Obsidian-support|kontakta Obsidians support]].
 
 **Fully synced**
 - Det lokala valvet och fjärrvalvet är fullständigt synkroniserade.

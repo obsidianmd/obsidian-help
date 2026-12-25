@@ -14,67 +14,56 @@ aliases:
 
 ## Autentifică-te cu contul tău Obsidian
 
-1. Deschide **[[Setări|Setări]]**.
+1. Deschide **[[Setări]]**.
 2. În bara laterală, selectează **General**.
-3. Sub **Cont → Contul tău**, selectează **Autentificare**.
+3. Sub **Cont → Contul dvs.**, selectează **Autentificare**.
 4. La **E-mail**, introdu adresa ta de e-mail.
 5. La **Parolă**, introdu parola ta.
 6. Apasă pe **Autentificare**.
 
 ## Activează Obsidian Publish
 
-1. Deschide **[[Setări|Setări]]**.
+1. Deschide **[[Setări]]**.
 2. În bara laterală, selectează **Module integrate**.
-3. Activează **Publish**.
+3. Activează **Publică**.
 
 ### Deschide Publish
 
-Poți accesa Publish prin următoarele opțiuni: paleta de comenzi, o combinație de taste sau panglica.
+Poți deschide Publică din paleta de comenzi sau cu o combinație de taste. Pe mobil, poți folosi și meniul panglică.
 
 #### Deschide prin Paleta de comenzi
 
-> [!info] Această opțiune necesită ca modulul integrat [[Paleta de comenzi|Paleta de comenzi]] să fie activat.
+> [!info] Această opțiune necesită ca modulul integrat [[Paleta de comenzi]] să fie activat.
 
-**Desktop/Tabletă** ![[lucide-monitor-check.svg#icon]]
+**Computer/Tabletă** ![[lucide-monitor-check.svg#icon]]
 
 1. Deschide **Paleta de comenzi** ![[lucide-terminal.svg#icon]].
-2. Scrie „Publish”.
-3. Selectează opțiunea **Publish: Publish changes...**.
+2. Scrie „Publică”.
+3. Selectează opțiunea **Publică: Publică schimbările**.
 
 Fereastra **Publică schimbările** va apărea într-un nou pop-up.
 
 **Mobil** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Deschide [[Panglică|Panglica]] ![[lucide-menu.svg#icon]].
+1. Deschide [[Panglică|panglica]] ![[lucide-menu.svg#icon]].
 2. Deschide **Paleta de comenzi** ![[lucide-terminal.svg#icon]].
-3. Scrie „Publish”.
-4. Selectează opțiunea **Publish: Publish changes...**.
+3. Scrie „Publică”.
+4. Selectează opțiunea **Publică: Publică schimbările**.
 
 Meniul **Publică schimbările** va apărea ca un panou glisant.
 
 #### Deschide prin combinație de taste
 
-1. Deschide **[[Setări|Setări]]**.
+1. Deschide **[[Setări]]**.
 2. În categoria **Opțiuni**, selectează **Combinații de taste**.
-3. În bara de căutare a combinațiilor de taste, scrie „Publish”.
-4. Lângă **Publish: Publish changes...**, atribuie combinația de taste preferată.
-5. Închide **[[Setări|Setări]]**.
+3. În bara de căutare a combinațiilor de taste, scrie „Publică”.
+4. Lângă **Publică: Publică schimbările**, atribuie combinația de taste preferată.
+5. Închide **[[Setări]]**.
 6. Folosește combinația de taste pentru a deschide **Publică schimbările**.
 
-#### Deschide prin panglică
+#### Deschide din meniul panglică pe mobil
 
-Poți accesa Obsidian Publish și prin [[Panglică|panglică]].
-
-**Desktop/Tabletă** ![[lucide-monitor-check.svg#icon]]
-
-1. Deschide [[Bara laterală|bara laterală]] stângă ![[obsidian-icon-side-bar-left.svg#icon]].
-2. Selectează pictograma **Publică schimbările** ![[lucide-send.svg#icon]].
-
-Fereastra **Publică schimbările** va apărea într-un nou pop-up.
-
-**Mobil** ![[obsidian-icon-smartphone.svg#icon]]
-
-1. Deschide [[Panglică|Panglica]] ![[lucide-menu.svg#icon]].
+1. Deschide [[Panglică|panglica]] ![[lucide-menu.svg#icon]].
 2. Selectează pictograma **Publică schimbările** ![[lucide-send.svg#icon]].
 
 Meniul **Publică schimbările** va apărea ca un panou glisant.
@@ -91,7 +80,7 @@ Meniul **Publică schimbările** va apărea ca un panou glisant.
 3. La **Numele siteului**, sub **General**, introdu numele site-ului tău.
 4. Selectează **Salvează setările siteului**.
 
-> [!abstract] **Lectură suplimentară**: [[Gestionează site-urile|Administrează siteurile]], [[Personalizează-ți site-ul|Personalizează-ți site-ul]]
+> [!abstract] **Lectură suplimentară**: [[Gestionează site-urile]], [[Personalizează-ți site-ul]]
  
 ## Selectează notele de publicat
 
@@ -100,13 +89,13 @@ Meniul **Publică schimbările** va apărea ca un panou glisant.
 3. Alege notele pe care vrei să le publici.
 4. Selectează **Publică**.
 
-> [!abstract] **Lectură suplimentară**: [[Publică-ți conținutul|Publică-ți conținutul]], [[Obsidian Publish/Securitate și confidențialitate|Securitate și confidențialitate]], [[Limitări Publish|Limitările Publish]]
+> [!abstract] **Lectură suplimentară**: [[Publică-ți conținutul]], [[Securitate și confidențialitate]], [[Limitări Publish]]
 
 Ai configurat un site Obsidian Publish și ți-ai publicat primele note. Mergi la adresa site-ului pe care ai configurat-o mai devreme în acest ghid și începe să-l împărtășești cu cititorii tăi.
 
 ## Pași următori
 
 Acum că ți-ai publicat primele note, ai putea vrea să:
-- Configurezi un domeniu personalizat pentru site-ul tău: [[Domenii personalizate|Domenii personalizate]]
-- Afli despre personalizarea avansată a site-ului: [[Personalizează-ți site-ul|Personalizează-ți site-ul]]
-- Afli cum să adaugi carduri pentru rețele sociale: [[Previzualizări pentru rețele sociale|Previzualizări pentru rețele sociale]]
+- Configurezi un domeniu personalizat pentru site-ul tău: [[Domenii personalizate]]
+- Afli despre personalizarea avansată a site-ului: [[Personalizează-ți site-ul]]
+- Afli cum să adaugi carduri pentru rețele sociale: [[Previzualizări pentru rețele sociale]]

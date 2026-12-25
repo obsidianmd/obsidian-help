@@ -36,7 +36,7 @@ Ansichten können mit verschiedenen Layouts dargestellt werden. Zusätzliche Lay
 	- Zeige Dateien als Liste mit Aufzählungszeichen oder nummerierten Markern an.
 - [[Galerie|Galerie]]
 	- Zeige Dateien als Raster an. Ermöglicht die Erstellung galerieähnlicher Ansichten mit Bildern.
-- [[Kanban|Kanban]]
+- [[Kanban-Sicht|Kanban]]
 	- Zeige Dateien als Karten an, die basierend auf einer gruppierten Eigenschaft in Spalten organisiert sind.
 - [[Karte|Karte]]
 	- Zeige Dateien als Marker auf einer interaktiven Karte an.

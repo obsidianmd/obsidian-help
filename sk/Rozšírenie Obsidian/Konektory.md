@@ -10,7 +10,7 @@ Konektory vám umožňujú jednoducho poskytnúť agentom prístup k Obsidianu, 
 
 To znamená, že vaši agenti sa môžu naučiť:
 
-- Písať poznámky v [[Obsidian Flavored Markdown]] s [[Interné odkazy|wiki odkazmi]], vloženiami, zvýraznenými blokmi a [[Vlastnosti|vlastnosťami]].
+- Písať poznámky v [[Obsidian Flavored Markdown]] s [[Interné odkazy|wiki odkazmi]], vloženiami, zvýraznenými blokmi a [[Úprava a formátovanie/Vlastnosti|vlastnosťami]].
 - Vytvárať a upravovať súbory [[Úvod do Databáz|Databáz]] a [[Canvas|Canvas]].
 - Hľadať, čítať a spravovať poznámky v bežiacej aplikácii pomocou [[Obsidian CLI]].
 - Synchronizovať a publikovať trezory bez desktopovej aplikácie pomocou [[Obsidian Headless]].

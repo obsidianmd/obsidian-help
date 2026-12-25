@@ -18,7 +18,7 @@ Para incorporar uma nota:
 ![[Ligações internas]]
 ```
 
-Também pode incorporar [[Ligações internas#Ligar a um cabeçalho numa nota|cabeçalhos]] e [[Ligações internas#Ligar a um bloco numa nota|blocos]] específicos.
+Também pode incorporar [[Ligações internas#Criar ligação para um cabeçalho numa nota|cabeçalhos]] e [[Ligações internas#Criar ligação para um bloco numa nota|blocos]] específicos.
 
 ```md
 ![[Ligações internas#^b15695]]
@@ -117,7 +117,7 @@ Para incorporar um [[Canvas|canvas]]:
 
 ## Incorporar uma lista numa nota
 
-Para incorporar uma lista de uma nota diferente, primeiro adicione um [[Ligações internas#Ligar a um bloco numa nota|identificador de bloco]] à sua lista:
+Para incorporar uma lista de uma nota diferente, primeiro adicione um [[Ligações internas#Criar ligação para um bloco numa nota|identificador de bloco]] à sua lista:
 
 ```md
 

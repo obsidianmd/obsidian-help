@@ -12,7 +12,7 @@ Només el propietari del lloc necessita una subscripció activa d'Obsidian Publi
 
 ## Afegir un col·laborador a un lloc
 
-1. A la [[Cinta]], selecciona **Publica els canvis** ![[lucide-send.svg#icon]] o obre la [[Paleta d'ordres]] i escriu **Publish: Publica els canvis...**
+1. Obre la [[Paleta d'ordres]] i executa **Publica: Publica els canvis...**.
 2. Al diàleg de **Publica els canvis**, fes clic a **Canvia les opcions del lloc** ![[lucide-cog.svg#icon]].
 3. Al costat de **Col·laboració al lloc**, selecciona **Gestionar**.
 4. A **Convida un usuari**, introdueix el correu electrònic del col·laborador.
@@ -20,21 +20,21 @@ Només el propietari del lloc necessita una subscripció activa d'Obsidian Publi
 
 ## Eliminar un col·laborador d'un lloc
 
-1. A la [[Cinta]], selecciona **Publica els canvis** ![[lucide-send.svg#icon]] o obre la [[Paleta d'ordres]] i escriu **Publish: Publica els canvis...**
+1. Obre la [[Paleta d'ordres]] i executa **Publica: Publica els canvis...**.
 2. Al diàleg de **Publica els canvis**, fes clic a **Canvia les opcions del lloc** ![[lucide-cog.svg#icon]].
 3. Al costat de **Col·laboració al lloc**, selecciona **Gestionar**.
 4. Al costat del col·laborador que vols eliminar, selecciona **Elimina l'usuari** ![[lucide-x.svg#icon]].
 
 ## Sincronitzar canvis entre col·laboradors
 
-Obsidian Publish no sincronitza automàticament els canvis publicats entre les cambres fortes locals. En canvi, els col·laboradors han de sincronitzar manualment els canvis d'altres col·laboradors.
+Obsidian Publish no sincronitza automàticament els canvis publicats entre les arques locals. En canvi, els col·laboradors han de sincronitzar manualment els canvis d'altres col·laboradors.
 
 Per actualitzar una nota local amb els canvis del lloc en directe:
 
-1. A la [[Cinta]], selecciona **Publica els canvis** ![[lucide-send.svg#icon]] o obre la [[Paleta d'ordres]] i escriu **Publish: Publica els canvis...**
-2. Fes clic dret o mantén premut el canvi que vols sincronitzar i selecciona **Utilitza la versió en directe**. **Això sobreescriurà la nota a la teva cambra forta local.**
+1. Obre la [[Paleta d'ordres]] i executa **Publica: Publica els canvis...**.
+2. Fes clic dret o mantén premut el canvi que vols sincronitzar i selecciona **Utilitza la versió en directe**. **Això sobreescriurà la nota a la teva arca local.**
 
-> [!tip] Recomanem que utilitzis una altra eina per sincronitzar els canvis entre cambres fortes, com ara [[Introducció a Obsidian Sync|Obsidian Sync]] o [git](https://git-scm.com/).
+> [!tip] Recomanem que utilitzis una altra eina per sincronitzar els canvis entre arques, com ara [[Introducció a Obsidian Sync|Obsidian Sync]] o [git](https://git-scm.com/).
 
 ## Permisos
 

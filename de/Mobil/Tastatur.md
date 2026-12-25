@@ -18,7 +18,7 @@ Die Editor-Symbolleiste ist die Reihe von Schaltflächen über der Tastatur. Wis
 
 Standardmäßig enthält sie diese Schaltflächen:
 
-- ![[lucide-paperclip.svg#icon]] **Anhang hinzufügen** fügt eine Datei, Zeichnung, einen Scan oder ein Foto hinzu. Siehe [[Anhänge#Anhang auf Mobilgeräten hinzufügen|Anhang auf Mobilgeräten hinzufügen]].
+- ![[lucide-paperclip.svg#icon]] **Anhang hinzufügen** fügt eine Datei, Zeichnung, einen Scan oder ein Foto hinzu. Siehe [[Anhänge#Einen Anhang auf Mobilgeräten hinzufügen|Anhang auf Mobilgeräten hinzufügen]].
 - ![[lucide-command.svg#icon]] **Befehle** öffnet eine durchsuchbare Liste von Befehlen.
 - ![[lucide-link.svg#icon]] **Link hinzufügen** fügt einen [[Interne Links|internen Link]] hinzu. Halte die Schaltfläche gedrückt, um stattdessen eine Einbettung oder einen externen Link hinzuzufügen.
 - ![[lucide-undo-2.svg#icon]] **Rückgängig** und ![[lucide-redo-2.svg#icon]] **Wiederholen** navigieren durch deine Bearbeitungen vor und zurück.

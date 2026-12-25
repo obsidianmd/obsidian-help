@@ -20,14 +20,14 @@ Potrzebujesz oficjalnej wtyczki Obsidian [[Importer]], którą możesz [zainstal
 1. Otwórz **[[Ustawienia]]**.
 2. Przejdź do **Wtyczki społeczności** i [zainstaluj Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Włącz wtyczkę Importer.
-4. Otwórz wtyczkę **Importer** za pomocą palety poleceń lub ikony na wstążce.
-5. W polu **Format** wybierz **Microsoft OneNote**.
+4. Otwórz Importer w ustawieniach lub za pomocą [[Lista poleceń|palety poleceń]].
+5. W polu **Format pliku** wybierz **Microsoft OneNote**.
 6. Kliknij **Zaloguj się**, aby otworzyć przeglądarkę internetową na stronie logowania Microsoft. Wprowadź dane logowania do konta Microsoft, na którym znajdują się Twoje notatniki OneNote. Więcej informacji o procesie logowania Microsoft znajduje się poniżej.
-7. Kliknij **Accept**, aby przyznać Obsidian uprawnienia do przeglądania Twoich notatników OneNote.
+7. Kliknij **Zaakceptuj**, aby przyznać Obsidian uprawnienia do przeglądania Twoich notatników OneNote.
 8. Kliknij **Otwórz łącze**, aby pozwolić przeglądarce przekierować Cię do aplikacji Obsidian.
 9. W aplikacji Obsidian okno dialogowe Importera wyświetli teraz informację, że jesteś zalogowany, oraz listę Twoich notatników i sekcji OneNote. Zaznacz sekcje, które chcesz zaimportować.
-10. Kliknij **Importuj** i poczekaj, aż import się zakończy.
-11. Gotowe!
+10. Wybierz **Importuj**, aby sprawdzić wygenerowany szablon i zobaczyć podgląd przykładowych stron.
+11. Ponownie wybierz **Importuj** i poczekaj, aż import się zakończy.
 
 Jeśli Twoje notatniki należą do konta służbowego lub szkolnego, OneNote może odmówić wtyczce dostępu do nich po zalogowaniu. W takim przypadku obok przycisku **Wyloguj się** pojawi się przycisk **Użyj dostępu służbowego lub szkolnego**. Użyj go, aby zalogować się ponownie z szerszymi uprawnieniami wymaganymi przez takie konta. Twoja organizacja może być zmuszona zatwierdzić te uprawnienia, zanim zadziałają.
 
@@ -47,7 +47,7 @@ Ten problem może wystąpić w przypadku notatników, z których rzadko korzysta
 
 1. Otwórz [OneNote Web](https://onenote.com/notebooks) w przeglądarce.
 2. **Kliknij prawym przyciskiem myszy** na notatniki, w których brakuje treści.
-3. Wybierz **Export Notebook** z menu.
+3. Wybierz **Eksportuj notatnik** z menu.
 4. **Rozpakuj** pobrany plik do folderu.
 5. Prześlij swoje notatniki OneNote [tutaj](https://www.onenote.com/notebooks/exportimport?toImport=true).
 6. Otwórz **Obsidian Importer** i spróbuj zaimportować ponownie.
@@ -85,13 +85,13 @@ Potrzebujesz oficjalnej wtyczki Obsidian [[Importer]], którą możesz [zainstal
 1. Otwórz **[[Ustawienia]]**.
 2. Przejdź do **Wtyczki społeczności** i [zainstaluj Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Włącz wtyczkę Importer.
-4. Otwórz wtyczkę **Importer** za pomocą palety poleceń lub ikony na wstążce.
-5. W polu **Format** wybierz **Microsoft OneNote (.one, .onepkg)**.
+4. Otwórz Importer w ustawieniach lub za pomocą [[Lista poleceń|palety poleceń]].
+5. W polu **Format pliku** wybierz **Microsoft OneNote (.one, .onepkg)**.
 6. Wybierz pliki `.onepkg` i `.one`, które chcesz zaimportować. Możesz wybrać więcej niż jeden plik naraz, dzięki czemu wszystkie notatniki mogą być zaimportowane razem.
 7. W sekcji **Sekcje do importu** wyświetlone są sekcje znalezione w tych plikach, wszystkie zaznaczone. Odznacz te, których nie chcesz.
 8. Opcjonalnie wybierz **Folder docelowy** dla importu, miejsce zapisu załączników oraz sposób postępowania z **Istniejącymi notatkami**, jeśli importujesz ten sam notatnik ponownie.
-9. Kliknij **Importuj** i poczekaj, aż import się zakończy.
-10. Gotowe!
+9. Wybierz **Importuj**, aby sprawdzić wygenerowany szablon i zobaczyć podgląd przykładowych stron.
+10. Ponownie wybierz **Importuj** i poczekaj, aż import się zakończy.
 
 Każda sekcja staje się folderem, a każda strona w niej — notatką. Podstrona jest zapisywana w folderze nazwanym jak strona nadrzędna, co zachowuje strukturę wyświetlaną w OneNote i zapobiega kolizji dwóch podstron o tej samej nazwie. Strony w koszu notatnika nie są importowane.
 
@@ -99,6 +99,12 @@ Każda sekcja staje się folderem, a każda strona w niej — notatką. Podstron
 
 - Sekcje chronione hasłem są przechowywane w postaci zaszyfrowanej, a ich strony są pomijane. Usuń hasło w OneNote i wyeksportuj ponownie, aby je zaimportować.
 - Pliki chronione prawami dostępu mogą być otwierane tylko przez konto dozwolone przez politykę i nie mogą być odczytane przez Importer.
+
+## Szablony
+
+Użyj [[Szablony importera|szablonów importera]], aby w pełni skonfigurować sposób importowania danych z OneNote.
+
+![[Szablony importera#Zmienne]]
 
 ## Prywatność
 

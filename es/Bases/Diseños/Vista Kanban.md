@@ -20,14 +20,14 @@ Una vista Kanban requiere una propiedad para agrupar los resultados.
 Los archivos sin un valor para la propiedad seleccionada aparecen en la columna **Ninguno**.
 
 > [!info] 
-> Si agrupas por una fórmula o una propiedad de archivo distinta de `file.folder`, no puedes mover tarjetas ni columnas, ni crear notas desde las columnas. Aún puedes [[Vistas#Reordenar, ocultar y agregar grupos|gestionar el orden y la visibilidad de los grupos]] en el menú **Grupo**.
+> Si agrupas por una fórmula o una propiedad de archivo distinta de `file.folder`, no puedes mover tarjetas ni columnas, ni crear notas desde las columnas. Aún puedes [[Vistas#Reordenar, ocultar y añadir grupos|gestionar el orden y la visibilidad de los grupos]] en el menú **Grupo**.
 
 ## Trabajar con tarjetas y columnas
 
 - Arrastra una tarjeta a otra columna para actualizar la propiedad agrupada en esa nota. Solo las notas Markdown pueden moverse entre columnas, excepto cuando se agrupa por `file.folder`, donde mover una tarjeta mueve el archivo a esa carpeta.
 - Selecciona el icono de más en el encabezado de una columna o ![[lucide-plus.svg#icon]] **Nuevo** en la parte inferior de una columna para crear una nota con el valor de esa columna.
 - Arrastra el encabezado de una columna para cambiar el orden de las columnas. Para restaurar el orden automático, abre **Grupo** y elige un orden automático en lugar de **Manual**.
-- Usa **Grupo** para [[Vistas#Reordenar, ocultar y agregar grupos|reordenar, ocultar o agregar columnas]].
+- Usa **Grupo** para [[Vistas#Reordenar, ocultar y añadir grupos|reordenar, ocultar o agregar columnas]].
 - Usa el menú ![[lucide-list.svg#icon]] **Propiedades** para elegir las propiedades que se muestran en cada tarjeta. La primera propiedad se muestra como el título de la tarjeta.
 
 ## Ajustes

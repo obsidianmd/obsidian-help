@@ -24,7 +24,7 @@ Op desktop kun je ook met de rechtermuisknop op het tabblad van de notitie klikk
 
 ### De notitie beheren
 
-- **Hernoemen** wijzigt de naam van de notitie. Zie [[Notities beheren#Een notitie hernoemen|Een notitie hernoemen]].
+- **Hernoemen** wijzigt de naam van de notitie. Zie [[Notities beheren#Naam van een notitie wijzigen|Een notitie hernoemen]].
 - **Verplaats bestand naar ...** verplaatst de notitie naar een andere map. Zie [[Bestandsverkenner]].
 - **Bladwijzer...** voegt de notitie toe aan je bladwijzers. Hiervoor is de Bladwijzers-plug-in nodig. Zie [[Bladwijzers#Een bladwijzer toevoegen|Een bladwijzer toevoegen]].
 - **Bestand samenvoegen met...** combineert de notitie met een andere. Hiervoor is de Notitiesamensteller-plug-in nodig. Zie [[Notitiesamensteller#Notities samenvoegen|Notities samenvoegen]].
@@ -65,7 +65,7 @@ Klik met de rechtermuisknop op een tabblad om alles hierboven te zien, plus deze
 Klik met de rechtermuisknop op de lege marge naast een notitie om te veranderen hoe de notitie wordt weergegeven.
 
 - **Leesbare regellengte** en **Regelnummers** veranderen de instelling voor elke notitie. **Regelnummers** verschijnt alleen tijdens het bewerken.
-- **Titelregel**, **Eigenschappen** en **Terugverwijzingen** tonen of verbergen dat onderdeel van de notitie in het huidige tabblad, zonder je instellingen te wijzigen. **Eigenschappen** verschijnt niet in bronmodus, en **Terugverwijzingen** vereist de Terugverwijzingen-plug-in. Zie [[Terugverwijzing#Teruglinks weergeven in een notitie|Teruglinks weergeven in een notitie]].
+- **Titelregel**, **Eigenschappen** en **Terugverwijzingen** tonen of verbergen dat onderdeel van de notitie in het huidige tabblad, zonder je instellingen te wijzigen. **Eigenschappen** verschijnt niet in bronmodus, en **Terugverwijzingen** vereist de Terugverwijzingen-plug-in. Zie [[Terugverwijzing#Teruglinks in een notitie tonen|Teruglinks weergeven in een notitie]].
 
 ## Mobiel
 

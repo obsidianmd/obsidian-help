@@ -4,9 +4,11 @@ publish: true
 mobile: true
 description: Sök är ett kärnplugin som hjälper dig att hitta data i ditt Obsidian-valv genom att använda söktermer och operatorer för att begränsa resultaten.
 ---
-Sök är ett [[Kärntillägg|kärntillägg]] som hjälper dig hitta data i ditt Obsidian-valv genom att använda söktermer och operatorer för att begränsa resultaten.
+Sök är ett [[Kärntillägg|grundtillägg]] som hjälper dig hitta data i ditt Obsidian-valv genom att använda söktermer och operatorer för att begränsa resultaten.
 
 Som standard hittar du Sök i vänster sidofält ![[lucide-search.svg#icon]]. Du kan också öppna Sök genom att trycka på `Ctrl+Shift+F` (Windows/Linux) eller `Command+Shift+F` (macOS).
+
+Om du bara vill söka i den aktiva anteckningen, använd [[Sök och ersätt]].
 
 - **Sök markerad text**: Om du markerar text i redigeraren och öppnar Sök med tangentbordsgenvägen visar Sök sökresultaten för den markerade texten.
 - **Sök bland senaste söktermer**: Öppna Sök med en tom sökterm för att lista senaste söktermer. Klicka på någon av dem för att använda söktermen igen.
@@ -96,7 +98,7 @@ Använd `null` som värde för att hitta egenskaper som inte har något värde:
 > [!info]+ Tomma värden
 > Operatorn `null` fungerar när en egenskap är tom (t.ex. `aliases: `), men inte när egenskapen innehåller tomma citattecken (`""`) eller tomma hakparenteser (`[]`).
 
-Både egenskap och värde tillåter underfrågor, som parenteser för gruppering, operatorn `OR`, dubbla citattecken för exakt matchning och regex.
+Både egenskap och värde tillåter underfrågor, som parenteser för gruppering, operatorn `OR`, dubbla citattecken för exakt matchning och reguljära uttryck.
 
 - `[status:Draft OR Published]` returnerar filer där egenskapsvärdet `status` är `Draft` eller `Published`
 
@@ -138,7 +140,7 @@ Du kan till och med kombinera reguljära uttryck med sökoperatorer:
 
 - `path:/\d{4}-\d{2}-\d{2}/` returnerar filer med ett datum i filsökvägen.
 
-För mer information om hur du skriver reguljära uttryck, se FreeCodeCamps [Practical Regex guide](https://www.freecodecamp.org/news/practical-regex-guide-with-real-life-examples/) eller Mozillas [Regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions).
+För mer information om hur du skriver reguljära uttryck, se FreeCodeCamps [Praktisk guide till reguljära uttryck](https://www.freecodecamp.org/news/practical-regex-guide-with-real-life-examples/) eller Mozillas [Reguljära uttryck](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions).
 
 > [!info]+ JavaScript-baserade reguljära uttryck
 > Reguljära uttryck finns i olika varianter som kan se olika ut. Obsidian använder JavaScript-baserade reguljära uttryck.

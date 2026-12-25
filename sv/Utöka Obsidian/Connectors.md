@@ -106,7 +106,7 @@ För att installera manuellt, kopiera mapparna i `plugins/obsidian/skills/` till
 
 ## Krav
 
-Färdigheten `obsidian-cli` kräver att Obsidian-skrivbordsappen körs med [[Obsidian CLI#Install Obsidian CLI|Obsidian CLI aktiverat]], och en agent som kan köra kommandon på din dator.
+Färdigheten `obsidian-cli` kräver att Obsidian-skrivbordsappen körs med [[Obsidian CLI#Installera Obsidian CLI|Obsidian CLI aktiverat]], och en agent som kan köra kommandon på din dator.
 
 Färdigheterna för Markdown, Bases och Canvas beskriver bara filformat, så de fungerar i vilken agent som helst som kan läsa och skriva filer i ditt valv.
 

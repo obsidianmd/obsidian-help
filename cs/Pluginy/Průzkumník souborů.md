@@ -99,7 +99,7 @@ Chcete-li přesunout soubor nebo složku, můžete použít přetažení nebo ko
 
 ## Použití kontextového menu
 
-Kontextové menu zobrazuje akce dostupné pro soubor nebo složku. Mnoho položek pro soubory se také zobrazuje v [[Nabídce dalších možností]].
+Kontextové menu zobrazuje akce dostupné pro soubor nebo složku. Mnoho položek pro soubory se také zobrazuje v [[Více možností menu|Nabídce dalších možností]].
 
 ### Desktop
 
@@ -124,11 +124,11 @@ Klikněte pravým tlačítkem na soubor nebo složku v Průzkumníku souborů.
 **Složky**
 
 - **Nová poznámka** a **Nová složka** vytvoří poznámku nebo složku uvnitř složky. Viz [[#Vytvoření nové poznámky]] a [[#Vytvoření nové složky]].
-- **Nový canvas** vytvoří plátno ve složce. Viz [[Plátno]].
+- **Nový canvas** vytvoří plátno ve složce. Viz [[Canvas|Plátno]].
 - **Nová základna** vytvoří základnu ve složce. Viz [[Úvod do základen]].
 - **Duplikovat** vytvoří kopii složky.
 - **Přesunout složku do...** přesune složku do jiné složky.
-- **Hledat ve složce** vyhledává pouze soubory ve složce. Viz [[Hledání]].
+- **Hledat ve složce** vyhledává pouze soubory ve složce. Viz [[Hledat|Hledání]].
 - **Záložky...** přidá složku do vašich záložek.
 - **Kopírovat cestu** zkopíruje umístění složky ze složky trezoru nebo od kořene systému.
 - **Zobrazit v souborovém systému** zobrazí složku ve správci souborů, pojmenování je stejné jako u souborů.

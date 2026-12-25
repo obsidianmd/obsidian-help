@@ -3,7 +3,7 @@ permalink: import/logseq
 cssclasses:
   - soft-embed
 ---
-Obsidian lar deg migrere notater fra en filbasert Logseq-graf (nå kalt «Logseq OG») ved hjelp av den offisielle [[Importer|Importer-utvidelsen]]. Importer leser Logseqs Markdown-filer direkte og konverterer Logseq-spesifikk formatering til holdbare filer som du kan bruke frakoblet med Obsidian og andre apper.
+Obsidian lar deg migrere notater fra en filbasert Logseq-graf (nå kalt «Logseq OG») ved hjelp av det offisielle [[Importer|Importer-tillegget]]. Importer leser Logseqs Markdown-filer direkte og konverterer Logseq-spesifikk formatering til holdbare filer som du kan bruke frakoblet med Obsidian og andre apper.
 
 ## Før du begynner
 
@@ -13,11 +13,11 @@ Obsidian lar deg migrere notater fra en filbasert Logseq-graf (nå kalt «Logseq
 
 ## Importer Logseq-grafen din
 
-Du trenger den offisielle Obsidian [[Importer]]-utvidelsen, som du kan [installere her](obsidian://show-plugin?id=obsidian-importer).
+Du trenger det offisielle Obsidian-tillegget [[Importer]], som du kan [installere her](obsidian://show-plugin?id=obsidian-importer).
 
-1. Åpne **[[Innstillinger]] → Community-utvidelser** og [installer Importer](obsidian://show-plugin?id=obsidian-importer).
-2. Aktiver Importer-utvidelsen.
-3. Åpne **Importer** ved hjelp av [[Kommandovelger|kommandopaletten]] eller verktøylinjeikonet.
+1. Åpne **[[Innstillinger]] → Brukertillegg** og [installer Importer](obsidian://show-plugin?id=obsidian-importer).
+2. Aktiver Importer-tillegget.
+3. Åpne Importer i Innstillinger eller ved hjelp av [[Kommandovelger|kommandovelgeren]].
 4. Under **Filformat**, velg **Logseq**.
 5. Under **Velg mapper**, velg rotmappen til grafen din. Velg mappen som inneholder `pages` og `journals`, ikke en av disse mappene individuelt.
 6. Gå gjennom de oppdagede mappene og ekskluder de du ikke ønsker å importere.
@@ -30,7 +30,7 @@ Du trenger den offisielle Obsidian [[Importer]]-utvidelsen, som du kan [installe
 - Tavler importeres ikke.
 - Spørringer bevares som kodeblokker hvis du velger å beholde dem.
 - Dynamiske Logseq-malmakroer forblir som bokstavelig tekst.
-- Logseq-flashcard-planlegging, PDF-merknader og andre appspesifikke data migreres ikke.
+- Logseqs repetisjonsplan for repetisjonskort, PDF-merknader og andre appspesifikke data migreres ikke.
 
 ## Innstillinger
 
@@ -45,7 +45,7 @@ Importer konverterer vanlige Logseq-konvensjoner, inkludert:
 
 ### Journaler
 
-Som standard er **Bruk daglige notatinnstillinger** aktivert. Importerte journaler bruker mappen og datoformatet konfigurert av kjerneutvidelsen [[Daglige notater]]. Dette kan plassere journaler utenfor utdatamappen valgt i Importer.
+Som standard er **Bruk innstillinger for daglige notater** aktivert. Importerte journaler bruker mappen og datoformatet konfigurert i grunntillegget [[Daglige notater]]. Dette kan plassere journaler utenfor utdatamappen valgt i Importer.
 
 Hvis du deaktiverer dette alternativet, skrives journaler til en `Journals`-mappe inne i den valgte utdatamappen og bruker `YYYY-MM-DD`-notatnavnformatet.
 
@@ -55,10 +55,10 @@ Logseq bruker nestede punktmerkinger som strukturen på en side. Som standard be
 
 ### Bevar inkompatible data
 
-Logseq-spørringer, flashcards og tidssporingsoppføringer har ikke direkte ekvivalenter i Obsidian. Importalternativene lar deg velge om du vil beholde hver type innhold. Når det beholdes, forblir det som ren tekst.
+Logseq-spørringer, repetisjonskort og tidssporingsoppføringer har ikke direkte ekvivalenter i Obsidian. Importalternativene lar deg velge om du vil beholde hver type innhold. Når det beholdes, forblir det som ren tekst.
 
 - **Behold spørringer** bevarer spørringer som inngjerdede kodeblokker eller innebygd kode.
-- **Behold flashcards** bevarer `#card`-markører og cloze-innpakninger som ren tekst.
+- **Behold repetisjonskort** bevarer `#card`-markører og markeringer rundt tekst som skal fylles inn, som ren tekst.
 - **Behold tidssporing** bevarer `LOGBOOK`- og `CLOCK`-oppføringer som ren tekst.
 
 ## Maler

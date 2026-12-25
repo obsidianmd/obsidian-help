@@ -47,7 +47,7 @@ Thanh công cụ trình soạn thảo là hàng nút phía trên bàn phím. Nó
 
 ## Lệnh kéo xuống
 
-Kéo xuống từ đầu ghi chú để chạy một lệnh. Theo mặc định, thao tác này mở [[Bảng lệnh]].
+Kéo xuống từ đầu ghi chú để chạy một lệnh. Theo mặc định, thao tác này mở [[Khay lệnh|Bảng lệnh]].
 
 Để chọn lệnh khác:
 

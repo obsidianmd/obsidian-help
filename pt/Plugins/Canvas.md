@@ -2,7 +2,7 @@
 permalink: plugins/canvas
 mobile: true
 ---
-Canvas é um [[Plugins Base|plugin principal]] para tomada de notas visuais. Oferece-lhe espaço infinito para dispor notas e ligá-las a outras notas, anexos e páginas web.
+Canvas é um [[Plugins Base|plugin base]] para tomada de notas visuais. Oferece-lhe espaço infinito para dispor notas e ligá-las a outras notas, anexos e páginas web.
 
 Dispor as suas notas num espaço 2D ajuda-o a ver e compreender as ligações entre elas. Ligue notas com linhas e agrupe notas relacionadas.
 
@@ -21,10 +21,6 @@ Para começar a usar o Canvas, primeiro precisa de criar um ficheiro para conter
 
 - No [[Explorador de ficheiros]], clique com o botão direito na pasta onde pretende criar o Canvas.
 - Selecione **Novo Canvas**.
-
-**Barra de ferramentas:**
-
-- Na barra de ferramentas vertical, selecione **Criar novo Canvas** ![[lucide-layout-dashboard.svg#icon]] para criar um Canvas na mesma pasta do ficheiro ativo.
 
 > [!note] A extensão de ficheiro .canvas
 > O Obsidian armazena os dados do seu Canvas como ficheiros `.canvas` utilizando um formato de ficheiro aberto chamado [JSON Canvas](https://jsoncanvas.org/).
@@ -90,11 +86,11 @@ Para incorporar uma página web no seu Canvas:
 
 Também pode selecionar um URL no seu navegador e arrastá-lo para o Canvas para o incorporar num cartão.
 
-Para abrir a página web no seu navegador, prima `Ctrl` (ou `Cmd` no macOS) e selecione a etiqueta do cartão. Ou clique com o botão direito no cartão e selecione **Abrir ligação externa**.
+Para abrir a página web no seu navegador, prima `Ctrl` (ou `Cmd` no macOS) e selecione a etiqueta do cartão. Ou clique com o botão direito no cartão e selecione **Abrir link externo**.
 
 Clique com o botão direito num cartão de página web para mais opções.
 
-- **Copiar endereço** copia o endereço da página web.
+- **Copiar URL** copia o endereço da página web.
 - **Alterar URL...** altera o endereço que o cartão mostra.
 - **Recarregar página** carrega a página web novamente.
 
@@ -117,7 +113,7 @@ Arraste uma pasta do [[Explorador de ficheiros]] para adicionar todos os ficheir
 
 Faça duplo clique num cartão de texto ou nota para começar a editá-lo. Selecione qualquer lugar fora do cartão para parar de o editar. Também pode premir `Escape` para parar de editar um cartão.
 
-Também pode editar um cartão clicando com o botão direito e selecionando **Edição**. Ou selecione o cartão e depois selecione **Edição** ![[lucide-square-pen.svg#icon]] nos controlos de seleção.
+Também pode editar um cartão clicando com o botão direito e selecionando **Editar**. Ou selecione o cartão e depois selecione **Editar** ![[lucide-square-pen.svg#icon]] nos controlos de seleção.
 
 ### Eliminar um cartão
 
@@ -218,11 +214,11 @@ Para etiquetar uma ligação:
 1. Faça duplo clique na linha.
 2. Introduza a etiqueta e prima `Escape` ou selecione qualquer lugar no Canvas.
 
-Também pode etiquetar uma ligação selecionando-a e depois selecionando **Editar etiqueta** nos controlos de seleção.
+Também pode etiquetar uma ligação selecionando-a e depois selecionando **Editar rótulo** nos controlos de seleção.
 
-Para editar a etiqueta de uma ligação, faça duplo clique na linha, ou clique com o botão direito na linha e selecione **Editar etiqueta**.
+Para editar a etiqueta de uma ligação, faça duplo clique na linha, ou clique com o botão direito na linha e selecione **Editar rótulo**.
 
-Para remover uma etiqueta, selecione a ligação e depois selecione **Remover etiqueta** nos controlos de seleção.
+Para remover uma etiqueta, selecione a ligação e depois selecione **Remover rótulo** nos controlos de seleção.
 
 ### Alterar a direção de uma ligação
 
@@ -279,19 +275,19 @@ Para mover o Canvas vertical e horizontalmente, também conhecido como _deslocam
 
 - Prima `Space` e arraste o Canvas.
 - Arraste o Canvas utilizando o botão do meio do rato.
-- Desloque o rato para deslocar verticalmente e prima `Shift` enquanto desloca para deslocar horizontalmente.
+- Rode a roda do rato para deslocar o Canvas verticalmente e mantenha `Shift` premido enquanto roda a roda para o deslocar horizontalmente.
 
 ### Ampliar o Canvas
 
-Para ampliar o Canvas, prima `Space` ou `Ctrl` (ou `Cmd` no macOS) e desloque utilizando a roda do rato. Ou selecione **Ampliar** ![[lucide-plus.svg#icon]] e **Reduzir zoom** ![[lucide-minus.svg#icon]] nos controlos de zoom no canto superior direito.
+Para ajustar o zoom do Canvas, prima `Space` ou `Ctrl` (ou `Cmd` no macOS) e desloque utilizando a roda do rato. Ou selecione **Ampliar** ![[lucide-plus.svg#icon]] e **Reduzir** ![[lucide-minus.svg#icon]] nos controlos de zoom no canto superior direito.
 
 #### Zoom para ajustar
 
-Para ampliar o Canvas de modo a que todos os itens fiquem visíveis, selecione **Zoom para ajustar** ![[lucide-maximize.svg#icon]]. Ou utilize o atalho de teclado `Shift+1`.
+Para ajustar o zoom do Canvas de modo a que todos os itens fiquem visíveis, selecione **Zoom para ajustar** ![[lucide-maximize.svg#icon]]. Ou utilize o atalho de teclado `Shift+1`.
 
 #### Zoom para a seleção
 
-Para ampliar o Canvas de modo a que todos os itens selecionados fiquem visíveis, clique com o botão direito num cartão selecionado e selecione **Zoom para a seleção**. Ou prima `Shift+2`.
+Para ajustar o zoom do Canvas de modo a que todos os itens selecionados fiquem visíveis, clique com o botão direito num cartão selecionado e selecione **Zoom para a seleção**. Ou prima `Shift+2`.
 
 #### Restaurar ampliação
 
@@ -318,7 +314,7 @@ Pode exportar um Canvas como imagem PNG no computador. A exportação de imagem 
 2. Abra a paleta de comandos e selecione **Canvas: Exportar como imagem**.
 3. Escolha as suas definições.
     - **Viewport** define o que exportar. Selecione **Canvas completo** para o Canvas inteiro, ou **Apenas viewport** para a parte que consegue ver agora.
-    - **Ampliar** define a qualidade da imagem. Um zoom mais alto produz uma imagem maior e mais nítida. O diálogo mostra o tamanho estimado da imagem.
+    - **Zoom** define a qualidade da imagem. Um zoom mais alto produz uma imagem maior e mais nítida. O diálogo mostra o tamanho estimado da imagem.
     - **Mostrar logótipo** adiciona um logótipo do Obsidian no canto inferior esquerdo. Está ativo por predefinição.
     - **Modo de privacidade** oculta todo o texto no seu Canvas. Está desativado por predefinição.
 4. Selecione **Guardar**.
@@ -338,7 +334,7 @@ No computador, selecione **Ajuda do Canvas** ![[lucide-help-circle.svg#icon]] ab
 
 ## Incorporar um Canvas
 
-Pode incorporar um Canvas numa nota utilizando a sintaxe de incorporação padrão. Para mais informações, consulte [[Incorporar ficheiros#Embed a canvas in a note|Incorporar um Canvas numa nota]].
+Pode incorporar um Canvas numa nota utilizando a sintaxe de incorporação padrão. Para mais informações, consulte [[Incorporar ficheiros#Incorporar um canvas numa nota|Incorporar um Canvas numa nota]].
 
 ## Usar o Canvas em dispositivos móveis
 
@@ -374,7 +370,7 @@ Toque num cartão para o selecionar. Uma barra de ferramentas aparece acima do c
 - **Remover** ![[lucide-trash-2.svg#icon]] elimina o cartão.
 - **Definir cor** ![[lucide-palette.svg#icon]] altera a cor do cartão.
 - **Zoom para a seleção** amplia o Canvas para o cartão.
-- **Edição** ![[lucide-square-pen.svg#icon]] edita o cartão.
+- **Editar** ![[lucide-square-pen.svg#icon]] edita o cartão.
 
 ### Mover um cartão
 
@@ -391,7 +387,7 @@ Toque num cartão para o selecionar. Uma barra de ferramentas aparece acima do c
 Toque e mantenha premido num cartão. O menu tem os seguintes itens.
 
 - **Zoom para a seleção** amplia o Canvas para o cartão.
-- **Edição** edita o cartão.
+- **Editar** edita o cartão.
 - **Converter em ficheiro...** converte um cartão de texto numa nota.
 - **Duplicar** faz uma cópia do cartão.
 - **Remover** elimina o cartão.
@@ -401,15 +397,15 @@ Toque e mantenha premido num cartão. O menu tem os seguintes itens.
 Para editar um cartão de texto ou de nota, utilize qualquer um dos métodos.
 
 - Toque no cartão para o selecionar e depois toque duas vezes nele. O teclado abre-se.
-- Toque no cartão para o selecionar e depois selecione **Edição** ![[lucide-square-pen.svg#icon]] na barra de ferramentas acima do cartão.
+- Toque no cartão para o selecionar e depois selecione **Editar** ![[lucide-square-pen.svg#icon]] na barra de ferramentas acima do cartão.
 
 ### Etiquetar uma ligação
 
 1. Toque na linha para a selecionar.
-2. Na barra de ferramentas, selecione **Editar etiqueta** ![[lucide-square-pen.svg#icon]]. O teclado abre-se.
+2. Na barra de ferramentas, selecione **Editar rótulo** ![[lucide-square-pen.svg#icon]]. O teclado abre-se.
 3. Introduza a etiqueta.
 
-Para remover uma etiqueta, toque na linha e depois selecione **Remover etiqueta** na barra de ferramentas.
+Para remover uma etiqueta, toque na linha e depois selecione **Remover rótulo** na barra de ferramentas.
 
 ### Alterar a direção de uma ligação
 
@@ -421,7 +417,7 @@ Para remover uma etiqueta, toque na linha e depois selecione **Remover etiqueta*
 
 Toque e mantenha premido numa linha que liga dois cartões. O menu tem os seguintes itens.
 
-- **Editar etiqueta** adiciona ou altera a etiqueta da linha.
+- **Editar rótulo** adiciona ou altera a etiqueta da linha.
 - **Seguir ligação** move o Canvas para o cartão na extremidade oposta da linha.
 - **Remover** elimina a ligação.
 
@@ -455,7 +451,7 @@ Para renomear um grupo, toque duas vezes no seu nome. O teclado abre-se. Introdu
 
 Os controlos no lado direito do Canvas alteram a vista e as suas definições.
 
-- **Ampliar** e **Reduzir zoom** alteram o nível de zoom.
+- **Ampliar** e **Reduzir** alteram o nível de zoom.
 - **Restaurar ampliação** restaura o Canvas para o nível de zoom predefinido.
 - **Zoom para ajustar** mostra todos os cartões no Canvas.
 - **Anular** e **Refazer** revertem ou repetem a sua última alteração.

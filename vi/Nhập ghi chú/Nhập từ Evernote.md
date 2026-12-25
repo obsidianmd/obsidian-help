@@ -11,8 +11,8 @@ Obsidian sử dụng định dạng xuất của Evernote là tệp `.enex`.
 
 Bạn có thể tìm hướng dẫn xuất dữ liệu của Evernote [trên trang web của Evernote](https://help.evernote.com/hc/en-us/articles/209005557-Export-notes-and-notebooks-as-ENEX-or-HTML). Phương pháp này cho phép bạn xuất toàn bộ sổ tay trong ứng dụng máy tính.
 
-1. Đi đến màn hình Sổ tay (Notebooks).
-2. Nhấp vào **Tùy chọn khác** ( `•••` ) và chọn **Export Notebook...**
+1. Đi đến màn hình Sổ tay.
+2. Nhấp vào **Thao tác khác** ( `•••` ) và chọn **Xuất sổ tay...**
 3. Chọn **ENEX** làm định dạng tệp.
 3. Chọn vị trí cho tệp `.enex` đã xuất của bạn.
 
@@ -21,9 +21,9 @@ Bạn có thể tìm hướng dẫn xuất dữ liệu của Evernote [trên tra
 Bạn sẽ cần plugin [[Trình nhập]] chính thức của Obsidian, bạn có thể [cài đặt tại đây](obsidian://show-plugin?id=obsidian-importer).
 
 1. Mở **[[Cài đặt]]**.
-2. Đi đến **Phần mở rộng từ cộng đồng** và [cài đặt Trình nhập](obsidian://show-plugin?id=obsidian-importer).
+2. Đi đến **Plugin cộng đồng** và [cài đặt Trình nhập](obsidian://show-plugin?id=obsidian-importer).
 3. Kích hoạt plugin Trình nhập.
-4. Mở plugin **Trình nhập** bằng bảng lệnh hoặc biểu tượng trên thanh công cụ.
+4. Mở Trình nhập trong Cài đặt hoặc bằng [[Khay lệnh|bảng lệnh]].
 5. Trong phần **Định dạng tệp** chọn **Evernote (.enex)**.
 6. Chọn vị trí của tệp sao lưu Evernote của bạn.
 7. Chọn **Nhập** để xem lại mẫu được tạo và xem trước các ví dụ từ ghi chú của bạn.
@@ -58,4 +58,4 @@ Kết quả là các ghi chú đã chuyển đổi sẽ được tạo trong th�
 
 Sử dụng [[Mẫu trình nhập|mẫu Trình nhập]] để cấu hình đầy đủ cách dữ liệu Evernote của bạn được nhập.
 
-![[Mẫu trình nhập#Variables]]
+![[Mẫu trình nhập#Biến]]

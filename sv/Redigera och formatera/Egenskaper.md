@@ -47,7 +47,7 @@ Egenskaper har sin egen [[Sök|söksyntax]] som du kan använda tillsammans med 
 
 ### Mallar
 
-Du kan lägga till egenskaper i [[Mallar|Mallar]].
+Du kan lägga till egenskaper i [[Tillägg/Mallar|Mallar]].
 
 När du infogar en mall i den aktiva anteckningen läggs alla egenskaper från mallen till i anteckningen. Obsidian kommer också att sammanfoga eventuella egenskaper som redan finns i din anteckning med egenskaperna i mallen. ^templates-properties
 
@@ -272,7 +272,7 @@ Följande standardegenskaper kan användas med [[Introduktion till Obsidian Publ
 
 | Egenskap      | Beskrivning                                                                                                |
 | ------------- | ---------------------------------------------------------------------------------------------------------- |
-| `publish`     | Se [[Publicera ditt innehåll#Automatiskt välja data att publicera\|Automatiskt välja data att publicera]]. |
+| `publish`     | Se [[Publicera ditt innehåll#Välj data att publicera automatiskt\|Automatiskt välja data att publicera]]. |
 | `permalink`   | Se [[Permalänkar\|Permalänkar]].                                                                           |
 | `description` | Se [[Förhandsvisning av länkar på sociala medier#Beskrivning\|Beskrivning]].                               |
 | `image`       | Se [[Förhandsvisning av länkar på sociala medier#Bild\|Bild]].                                             |

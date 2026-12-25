@@ -162,7 +162,7 @@ Obsidian URL'sini aşağıdaki yollardan herhangi biriyle kopyalayabilirsiniz.
 
 ## Hızlı Yakalama
 
-`capture` eylemi mobilde [[Hızlı Yakalama]]'yı açar. iOS veya iPadOS 26 ya da üstü veya Android 8.0 ya da üstü gerektirir.
+`capture` eylemi mobilde [[Hızlı yakala|Hızlı Yakalama]]'yı açar. iOS veya iPadOS 26 ya da üstü veya Android 8.0 ya da üstü gerektirir.
 
 ### Örnekler
 
