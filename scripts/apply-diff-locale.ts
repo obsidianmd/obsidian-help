@@ -20,6 +20,7 @@ import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
 import { execFileSync } from "child_process";
+import { loadLLMConfig, callLLM, isOutOfCredit } from "./llm.ts";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const SCRIPTS_DIR = import.meta.dirname;
@@ -48,55 +49,6 @@ if (!fs.existsSync(localeDir)) {
 
 // ─── LLM ─────────────────────────────────────────────────────────────────────
 
-interface LLMConfig {
-  apiEndpoint: string;
-  apiKey: string;
-  model: string;
-  delayMs?: number;
-}
-
-function tryLoadConfig(): LLMConfig | null {
-  const envPath = path.resolve(ROOT, ".env");
-  if (fs.existsSync(envPath)) {
-    for (const line of fs.readFileSync(envPath, "utf8").split("\n")) {
-      const m = line.match(/^([^#=]+)=(.*)$/);
-      if (m) process.env[m[1].trim()] = m[2].trim();
-    }
-  }
-  const configPath = path.join(SCRIPTS_DIR, "llm-config.json");
-  const file: Partial<LLMConfig> = fs.existsSync(configPath)
-    ? JSON.parse(fs.readFileSync(configPath, "utf8"))
-    : {};
-  const apiKey = process.env.ANTHROPIC_API_KEY ?? file.apiKey ?? "";
-  if (!apiKey) return null;
-  return {
-    apiEndpoint: process.env.LLM_API_ENDPOINT ?? file.apiEndpoint ?? "https://api.anthropic.com/v1/messages",
-    apiKey,
-    model: process.env.LLM_MODEL ?? file.model ?? "claude-opus-4-6",
-    delayMs: file.delayMs,
-  };
-}
-
-async function callLLM(config: LLMConfig, system: string, user: string): Promise<string> {
-  const res = await fetch(config.apiEndpoint, {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-      "x-api-key": config.apiKey,
-      "anthropic-version": "2023-06-01",
-    },
-    body: JSON.stringify({
-      model: config.model,
-      max_tokens: 16384,
-      system,
-      messages: [{ role: "user", content: user }],
-    }),
-  });
-  if (!res.ok) throw new Error(`LLM error ${res.status}: ${await res.text()}`);
-  const json = await res.json() as { content: Array<{ text: string }> };
-  return json.content[0].text;
-}
-
 const LANGUAGE_NAMES: Record<string, string> = {
   fr: "French", de: "German", es: "Spanish", it: "Italian", ja: "Japanese",
   ko: "Korean", "pt-br": "Brazilian Portuguese", ru: "Russian", zh: "Chinese",
@@ -107,68 +59,87 @@ const LANGUAGE_NAMES: Record<string, string> = {
 
 const CLIPPER_LOCALE_MAP: Record<string, string> = { zh: "zh_CN", "pt-br": "pt_BR" };
 
+const glossaryCache = new Map<string, Array<{ display: string; match: string; value: string }>>();
+
 /**
- * Load a glossary string for the given locale from obsidian-translations
- * (terms.txt + translations/<lang>.txt) and obsidian-clipper (_locales).
- * Returns empty string if repos are absent — glossary is optional here.
+ * Load glossary terms for the given locale that appear in content.
+ * Returns empty string if repos are absent.
  */
-function loadGlossary(langCode: string): string {
-  const terms = new Map<string, string>(); // lowercase EN → locale
+function loadGlossary(langCode: string, content: string): string {
+  let entries = glossaryCache.get(langCode);
+  if (!entries) {
+    entries = [];
+    const seen = new Set<string>();
 
-  // --- obsidian-translations/terms.txt ---
-  const termsPath = path.resolve(ROOT, "../obsidian-translations/terms.txt");
-  if (fs.existsSync(termsPath)) {
-    const descriptions: Record<string, string> = {};
-    const primary: Record<string, string> = {};
-    let section = "";
-    for (const line of fs.readFileSync(termsPath, "utf8").split("\n")) {
-      const trimmed = line.trim();
-      if (trimmed.startsWith("[") && trimmed.endsWith("]")) { section = trimmed.slice(1, -1); continue; }
-      const eq = trimmed.indexOf("=");
-      if (eq === -1) continue;
-      const k = trimmed.slice(0, eq), v = trimmed.slice(eq + 1);
-      if (section === "description") descriptions[k] = v;
-      else if (section === langCode && v) primary[k] = v;
-    }
-    for (const [k, v] of Object.entries(primary)) {
-      const desc = descriptions[k] ? ` (${descriptions[k]})` : "";
-      terms.set(`${k}${desc}`, v);
-    }
-  }
-
-  // --- obsidian-translations/translations/<lang>.txt ---
-  const translationsFile = path.resolve(ROOT, `../obsidian-translations/translations/${langCode}.txt`);
-  if (fs.existsSync(translationsFile)) {
-    let original = "";
-    for (const line of fs.readFileSync(translationsFile, "utf8").split("\n")) {
-      const trimmed = line.trim();
-      if (trimmed.startsWith("[") && trimmed.endsWith("]")) { original = ""; continue; }
-      const eq = trimmed.indexOf("=");
-      if (eq === -1) continue;
-      const k = trimmed.slice(0, eq), v = trimmed.slice(eq + 1);
-      if (k === "original") { original = v; }
-      else if (k === "translation" && v && original && !terms.has(original.toLowerCase())) {
-        terms.set(original.toLowerCase(), v);
+    // --- obsidian-translations/terms.txt ---
+    const termsPath = path.resolve(ROOT, "../obsidian-translations/terms.txt");
+    if (fs.existsSync(termsPath)) {
+      const descriptions: Record<string, string> = {};
+      const primary: Record<string, string> = {};
+      let section = "";
+      for (const line of fs.readFileSync(termsPath, "utf8").split("\n")) {
+        const trimmed = line.trim();
+        if (trimmed.startsWith("[") && trimmed.endsWith("]")) { section = trimmed.slice(1, -1); continue; }
+        const eq = trimmed.indexOf("=");
+        if (eq === -1) continue;
+        const k = trimmed.slice(0, eq), v = trimmed.slice(eq + 1);
+        if (section === "description") descriptions[k] = v;
+        else if (section === langCode && v) primary[k] = v;
+      }
+      for (const [k, v] of Object.entries(primary)) {
+        const desc = descriptions[k] ? ` (${descriptions[k]})` : "";
+        const match = k.toLowerCase();
+        seen.add(match);
+        entries.push({ display: `${k}${desc}`, match, value: v });
       }
     }
-  }
 
-  // --- obsidian-clipper/src/_locales/<lang>/messages.json ---
-  const clipperCode = CLIPPER_LOCALE_MAP[langCode] ?? langCode;
-  const clipperEn = path.resolve(ROOT, "../obsidian-clipper/src/_locales/en/messages.json");
-  const clipperLang = path.resolve(ROOT, `../obsidian-clipper/src/_locales/${clipperCode}/messages.json`);
-  if (fs.existsSync(clipperEn) && fs.existsSync(clipperLang)) {
-    const en = JSON.parse(fs.readFileSync(clipperEn, "utf8")) as Record<string, { message: string }>;
-    const loc = JSON.parse(fs.readFileSync(clipperLang, "utf8")) as Record<string, { message: string }>;
-    for (const [key, { message: enMsg }] of Object.entries(en)) {
-      const locMsg = loc[key]?.message;
-      if (locMsg && locMsg !== enMsg && !terms.has(enMsg.toLowerCase())) {
-        terms.set(enMsg.toLowerCase(), locMsg);
+    // --- obsidian-translations/translations/<lang>.txt ---
+    const translationsFile = path.resolve(ROOT, `../obsidian-translations/translations/${langCode}.txt`);
+    if (fs.existsSync(translationsFile)) {
+      let original = "";
+      for (const line of fs.readFileSync(translationsFile, "utf8").split("\n")) {
+        const trimmed = line.trim();
+        if (trimmed.startsWith("[") && trimmed.endsWith("]")) { original = ""; continue; }
+        const eq = trimmed.indexOf("=");
+        if (eq === -1) continue;
+        const k = trimmed.slice(0, eq), v = trimmed.slice(eq + 1);
+        if (k === "original") { original = v; }
+        else if (k === "translation" && v && original) {
+          const match = original.toLowerCase();
+          if (!seen.has(match)) {
+            seen.add(match);
+            entries.push({ display: match, match, value: v });
+          }
+        }
       }
     }
+
+    // --- obsidian-clipper/src/_locales/<lang>/messages.json ---
+    const clipperCode = CLIPPER_LOCALE_MAP[langCode] ?? langCode;
+    const clipperEn = path.resolve(ROOT, "../obsidian-clipper/src/_locales/en/messages.json");
+    const clipperLang = path.resolve(ROOT, `../obsidian-clipper/src/_locales/${clipperCode}/messages.json`);
+    if (fs.existsSync(clipperEn) && fs.existsSync(clipperLang)) {
+      const en = JSON.parse(fs.readFileSync(clipperEn, "utf8")) as Record<string, { message: string }>;
+      const loc = JSON.parse(fs.readFileSync(clipperLang, "utf8")) as Record<string, { message: string }>;
+      for (const [key, { message: enMsg }] of Object.entries(en)) {
+        const locMsg = loc[key]?.message;
+        const match = enMsg.toLowerCase();
+        if (locMsg && locMsg !== enMsg && !seen.has(match)) {
+          seen.add(match);
+          entries.push({ display: match, match, value: locMsg });
+        }
+      }
+    }
+
+    glossaryCache.set(langCode, entries);
   }
 
-  return [...terms.entries()].map(([k, v]) => `${k} = ${v}`).join("\n");
+  const lower = content.toLowerCase();
+  return entries
+    .filter(e => e.match.length > 0 && lower.includes(e.match))
+    .map(e => `${e.display} = ${e.value}`)
+    .join("\n");
 }
 
 // ─── Pending state ────────────────────────────────────────────────────────────
@@ -582,7 +553,7 @@ async function main() {
 
   console.log(`Applying EN diff to ${locale}/ (dry-run: ${dryRun})\n`);
 
-  const llmConfig = tryLoadConfig();
+  const llmConfig = loadLLMConfig();
   const localeIndex = buildLocaleIndex();
   const enToLocale = buildEnToLocaleBasename();
   let applied = 0;
@@ -666,7 +637,7 @@ async function main() {
     // ── LLM path ─────────────────────────────────────────────────────────────
 
     if (!llmConfig) {
-      console.log(`    SKIP (no API key — set ANTHROPIC_API_KEY or scripts/llm-config.json)`);
+      console.log(`    SKIP (no LLM configured: set OPENAI_API_KEY, ANTHROPIC_API_KEY, LLM_PROVIDER=codex, or scripts/llm-config.json)`);
       skipped++;
       continue;
     }
@@ -687,7 +658,7 @@ async function main() {
 
       const oldEnContent = matter(oldRaw).content;
       const langName = LANGUAGE_NAMES[locale] ?? locale;
-      const glossary = loadGlossary(locale);
+      const glossary = loadGlossary(locale, oldEnContent + "\n" + enParsed.content);
 
       const systemPrompt = [
         `You are applying a content change from an updated English source to an existing ${langName} translation of Obsidian Help documentation.`,
@@ -713,7 +684,7 @@ async function main() {
         `Apply the equivalent changes to the ${langName} content.`,
       ].join("\n");
 
-      const rawContent = await callLLM(llmConfig, systemPrompt, userMessage);
+      const rawContent = await callLLM(llmConfig, systemPrompt, userMessage, 32768);
       const updatedContent = fixFilenameLinks(rawContent, enToLocale);
       fs.writeFileSync(
         localeAbsPath,
@@ -731,10 +702,9 @@ async function main() {
       console.error(`    ERROR: ${err}`);
       skipped++;
       failed++;
-      const msg = err instanceof Error ? err.message : String(err);
-      if (msg.toLowerCase().includes("credit balance is too low")) {
+      if (isOutOfCredit(err)) {
         const remaining = fromSha ? Object.keys(pending).length : fileDiffs.length - i;
-        console.error(`\nStopping: API credit balance is too low (${remaining} page(s) left)`);
+        console.error(`\nStopping: out of LLM credit or usage limit reached (${remaining} page(s) left)`);
         process.exitCode = 1;
         break;
       }
