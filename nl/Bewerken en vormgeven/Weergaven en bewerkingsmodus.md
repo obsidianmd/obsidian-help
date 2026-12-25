@@ -9,6 +9,8 @@ Obsidian biedt je de mogelijkheid om te bepalen hoe je notities in Markdown lees
 > [!note] Opmerking
 > Standaard opent Obsidian nieuwe tabbladen in de bewerkingsmodus. Je kunt dit wijzigen onder **[[Instellingen]] → Editor → Standaardweergave voor nieuwe tabbladen**.
 
+Menu's en instellingen gebruiken kortere namen: **Lezen** voor Leesweergave, **Bewerken** voor Live voorbeeld, en **Bron** voor Bronmodus. Sommige menu's tonen alleen **Lezen** en **Bron**.
+
 ## Leesweergave
 
 *Leesweergave* toont je notitie zonder Markdown-syntaxis en biedt een schoon, leesbaar formaat voor geconcentreerd nalezen.
@@ -16,7 +18,8 @@ Obsidian biedt je de mogelijkheid om te bepalen hoe je notities in Markdown lees
 Om naar *Leesweergave* te schakelen:
 
 - Klik op de weergavewisselaar ![[lucide-book-icon.svg#icon]] in de rechterbovenhoek van de editor.
-- Of klik op het interactieve statuspictogram ![[lucide-edit-3.svg#icon]] of ![[lucide-code-xml.svg#icon]] in de statusbalk en selecteer **Leesweergave**.
+- Of klik op het interactieve statuspictogram ![[lucide-edit-3.svg#icon]] of ![[lucide-code-xml.svg#icon]] in de statusbalk en selecteer **Lezen**.
+- Of selecteer **Meer opties** ![[lucide-more-horizontal.svg#icon]] en vervolgens **Lezen**.
 - Of druk op `Ctrl+E` (`Cmd+E` op macOS).
 
 > [!note] Opmerking
@@ -40,12 +43,9 @@ In de *Bewerkingsweergave* bepaalt de *Bewerkingsmodus* hoe Markdown wordt weerg
 Om naar *Live voorbeeld* te schakelen:
 
 - Klik op de weergavewisselaar ![[lucide-edit-3.svg#icon]] in de rechterbovenhoek van de editor.
-- Of klik op het interactieve statuspictogram ![[lucide-book-icon.svg#icon]] of ![[lucide-code-xml.svg#icon]] in de statusbalk en selecteer **Live voorbeeld**.
+- Of klik op het interactieve statuspictogram ![[lucide-book-icon.svg#icon]] of ![[lucide-code-xml.svg#icon]] in de statusbalk en selecteer **Bewerken**.
 - Of druk op `Ctrl+E` (`Cmd+E` op macOS).
-- Of gebruik de [[Opdrachtenpaneel|opdracht]] **Wissel bewerk- en voorbeeldmodus**.
-
-> [!note] Opmerking
-> Standaard is de bewerkingsweergave ingesteld op *Live voorbeeld*. Je kunt dit wijzigen onder **[[Instellingen]] → Editor → Standaard bewerkingsmodus**.
+- Of gebruik de [[Opdrachtenpaneel|opdracht]] **Leesweergave aan-/uitzetten**.
 
 > [!tip] In veel gevallen kan Live voorbeeld de noodzaak om naar [[#Leesweergave]] te schakelen overbodig maken.
 
@@ -54,16 +54,13 @@ Om naar *Live voorbeeld* te schakelen:
 *Bronmodus* toont alle Markdown-syntaxis exact zoals geschreven. Gebruik dit als je de voorkeur geeft aan platte tekst of nauwkeurige controle over de opmaak nodig hebt.
 
 Om naar *Bronmodus* te schakelen:
-- Klik op het interactieve statuspictogram ![[lucide-book-icon.svg#icon]] of ![[lucide-edit-3.svg#icon]] in de statusbalk en selecteer **Bronmodus**.
+
+- Klik op het interactieve statuspictogram ![[lucide-book-icon.svg#icon]] of ![[lucide-edit-3.svg#icon]] in de statusbalk en selecteer **Bron**.
+- Of selecteer **Meer opties** ![[lucide-more-horizontal.svg#icon]] en vervolgens **Bron**.
+- Of gebruik de [[Opdrachtenpaneel|opdracht]] **Bronmodus aan/uit**.
 
 > [!note] Opmerking
-> Standaard is de bewerkingsweergave ingesteld op *Live voorbeeld*. Wijzig dit naar *Bronmodus* onder **[[Instellingen]] → Editor → Standaard bewerkingsmodus**.
-> 
-> Om naar *Bronmodus* te schakelen, kun je nu daarnaast:
-> 
-> - Klikken op de weergavewisselaar ![[lucide-edit-3.svg#icon]] in de rechterbovenhoek van je notitie.
-> - Of drukken op `Ctrl+E` (`Cmd+E` op macOS).
-> - Of de [[Opdrachtenpaneel|opdracht]] **Wissel bewerk- en voorbeeldmodus** gebruiken.
+> Om nieuwe tabbladen in *Bronmodus* te openen, stel **[[Instellingen]] → Editor → Standaardweergave voor nieuwe tabbladen** in op **Bron**.
 
 > [!tip] Wissel van *Bewerkingsmodus*
-> Om snel te wisselen tussen *Live voorbeeld* en *Bronmodus* kun je een [[Sneltoetsen|sneltoets]] instellen voor de [[Opdrachtenpaneel|opdracht]] **Wissel live-voorbeeld- en bronmodus**.
+> Om snel te wisselen tussen *Live voorbeeld* en *Bronmodus* kun je een [[Sneltoetsen|sneltoets]] instellen voor de [[Opdrachtenpaneel|opdracht]] **Bronmodus aan/uit**.

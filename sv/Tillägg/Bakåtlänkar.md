@@ -4,7 +4,7 @@ publish: true
 mobile: false
 description: Med tillägget Bakåtlänkar kan du se alla bakåtlänkar för den aktiva anteckningen.
 ---
-Med kärntillägget [[Bakåtlänkar|Bakåtlänkar]] kan du se alla _bakåtlänkar_ för den aktiva anteckningen.
+Med kärntillägget [[Kärntillägg|Bakåtlänkar]] kan du se alla _bakåtlänkar_ för den aktiva anteckningen.
 
 En bakåtlänk för en anteckning är en länk från en annan anteckning till den anteckningen. I följande exempel innehåller anteckningen "Tre rörelselagar" en länk till anteckningen "Isaac Newton". Motsvarande bakåtlänk skulle länka från "Isaac Newton" tillbaka till "Tre rörelselagar".
 
@@ -63,4 +63,6 @@ För att visa bakåtlänkar i en anteckning:
 1. Öppna [[Kommandopalett|kommandopaletten]].
 2. Välj **Bakåtlänkar: Växla bakåtlänkar i dokument**.
 
-Eller aktivera **Bakåtlänkar i dokument** under tilläggsinställningarna för Bakåtlänkar för att automatiskt växla bakåtlänkar när du öppnar en ny anteckning.
+På skrivbordet kan du också högerklicka i marginalen på anteckningen och välja **Bakåtlänkar**.
+
+För att visa bakåtlänkar i alla anteckningar, aktivera **Visa bakåtlänkar längst ned i anteckningar** i tilläggsinställningarna för Bakåtlänkar.

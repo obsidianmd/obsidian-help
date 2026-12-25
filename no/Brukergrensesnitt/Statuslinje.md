@@ -9,4 +9,4 @@ Statuselementer legges til både av [[Kjerneutvidelser|kjerneutvidelser]] og [[C
 
 For eksempel legger utvidelsen [[Antall ord]] til ord- og tegnantallet som ikke er klikkbart, og [[Introduksjon til Obsidian Sync|Sync-utvidelsen]] legger til et ikon som både viser synkroniseringsstatus og åpner Sync-loggen når man klikker på det.
 
-Skrivebordsversjonen av statuslinjen vist ovenfor viser informasjon om [[Lenker tilbake|lenker tilbake]] som finnes, gjeldende [[Visninger og redigeringsmodus#Editor|editorvisning]], og gjeldende ord- og tegnantall fra utvidelsen for antall ord.
+Skrivebordsversjonen av statuslinjen vist ovenfor viser informasjon om [[Lenker tilbake|lenker tilbake]] som finnes, gjeldende [[Visninger og redigeringsmodus#Redigeringsvisning|editorvisning]], og gjeldende ord- og tegnantall fra utvidelsen for antall ord.

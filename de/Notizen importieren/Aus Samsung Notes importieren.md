@@ -3,7 +3,7 @@ permalink: import/samsung-notes
 cssclasses:
   - soft-embed
 ---
-Obsidian ermöglicht es dir, deine Notizen aus Samsung Notes mithilfe des [[Importprogramm|Importprogramm-Plugins]] zu migrieren. Dabei werden deine Notizen in langlebige Markdown-Dateien umgewandelt, die du mit Obsidian und vielen anderen Apps verwenden kannst.
+Obsidian ermöglicht es dir, deine Notizen aus Samsung Notes mithilfe der [[Importprogramm|Importprogramm-Erweiterung]] zu migrieren. Dabei werden deine Notizen in langlebige Markdown-Dateien umgewandelt, die du mit Obsidian und vielen anderen Apps verwenden kannst.
 
 ## Notizen aus Samsung Notes exportieren
 
@@ -19,12 +19,12 @@ Wenn du viele Dateien hast, kannst du sie in eine `.zip`-Datei packen und stattd
 
 ## Samsung-Notes-Daten in Obsidian importieren
 
-Du benötigst das offizielle Obsidian-[[Importprogramm]]-Plugin, das du [hier installieren](obsidian://show-plugin?id=obsidian-importer) kannst.
+Du benötigst die offizielle Obsidian-Erweiterung [[Importprogramm]], die du [hier installieren](obsidian://show-plugin?id=obsidian-importer) kannst.
 
 1. Öffne die **[[Einstellungen]]**.
 2. Gehe zu **Community-Erweiterungen** und [installiere das Importprogramm](obsidian://show-plugin?id=obsidian-importer).
-3. Aktiviere das Importprogramm-Plugin.
-4. Öffne das **Importprogramm**-Plugin über die Befehlspalette oder das Werkzeugleisten-Symbol.
+3. Aktiviere die Importprogramm-Erweiterung.
+4. Öffne das Importprogramm in den Einstellungen oder über die [[Befehlspalette]].
 5. Wähle unter **Dateiformat** die Option **Samsung Notes (.sdocx)**.
 6. Wähle deine `.sdocx`-Dateien oder eine `.zip`-Datei, die sie enthält.
 7. Wähle **Importieren**, um die generierte Vorlage zu überprüfen und Vorschau-Beispiele deiner Notizen anzusehen.

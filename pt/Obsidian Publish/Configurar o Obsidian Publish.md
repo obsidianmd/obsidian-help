@@ -10,34 +10,34 @@ Neste guia, vai ativar o [[Introdução ao Obsidian Publish|Obsidian Publish]] p
 - Uma conta Obsidian. Se não tiver uma, [crie uma conta agora](https://obsidian.md/auth?returnto=%2Faccount%2Fpublish#signup).
 - Uma subscrição ativa do Obsidian Publish. Se não tiver uma, subscreva a partir do [painel da sua conta](https://obsidian.md/account/publish).
 
-## Entrar com a sua conta Obsidian
+## Iniciar sessão com a sua conta Obsidian
 
 1. Abra as **[[Definições]]**.
 2. Na barra lateral, selecione **Geral**.
-3. Em **Conta → A sua conta**, selecione **Entrar**.
-4. Em **E-mail**, introduza o seu e-mail.
+3. Em **Conta → A sua conta**, selecione **Iniciar sessão**.
+4. Em **e-mail**, introduza o seu e-mail.
 5. Em **Palavra-passe**, introduza a sua palavra-passe.
-6. Clique em **Entrar**.
+6. Clique em **Iniciar sessão**.
 
 ## Ativar o Obsidian Publish
 
 1. Abra as **[[Definições]]**.
 2. Na barra lateral, selecione **Plugins Base**.
-3. Ative **Publish**.
+3. Ative **Publicar**.
 
 ### Abrir o Publish
 
-Pode aceder ao Publish através das seguintes opções: a paleta de comandos, um atalho de teclado ou a barra de ferramentas.
+Pode abrir o Publish através da paleta de comandos ou com um atalho de teclado. Em dispositivos móveis, também pode usar o menu do friso.
 
 #### Abrir através da Paleta de comandos
 
-> [!info] Esta opção requer que o plugin principal [[Paleta de comando]] esteja ativado.
+> [!info] Esta opção requer que o plugin base [[Paleta de comando]] esteja ativado.
 
 **Computador/Tablet** ![[lucide-monitor-check.svg#icon]]
 
 1. Abra a **Paleta de comandos** ![[lucide-terminal.svg#icon]].
-2. Escreva "Publish".
-3. Selecione a opção **Publish: Publicar alterações...**.
+2. Escreva "Publicar".
+3. Selecione a opção **Publicar: Publicar alterações**.
 
 A janela **Publicar alterações** aparecerá numa nova janela flutuante.
 
@@ -45,8 +45,8 @@ A janela **Publicar alterações** aparecerá numa nova janela flutuante.
 
 1. Abra a [[Barra de ferramentas]] ![[lucide-menu.svg#icon]].
 2. Abra a **Paleta de comandos** ![[lucide-terminal.svg#icon]].
-3. Escreva "Publish".
-4. Selecione a opção **Publish: Publicar alterações...**.
+3. Escreva "Publicar".
+4. Selecione a opção **Publicar: Publicar alterações**.
 
 O menu **Publicar alterações** aparecerá como um painel deslizante.
 
@@ -54,23 +54,12 @@ O menu **Publicar alterações** aparecerá como um painel deslizante.
 
 1. Abra as **[[Definições]]**.
 2. Na categoria **Opções**, selecione **Atalhos de teclado**.
-3. Na barra de pesquisa de atalhos de teclado, escreva "Publish".
-4. Junto a **Publish: Publicar alterações...**, atribua o seu atalho de teclado preferido.
+3. Na barra de pesquisa de atalhos de teclado, escreva "Publicar".
+4. Junto a **Publicar: Publicar alterações**, atribua o seu atalho de teclado preferido.
 5. Feche as **[[Definições]]**.
 6. Use o seu atalho de teclado para abrir **Publicar alterações**.
 
-#### Abrir através da barra de ferramentas
-
-Também pode aceder ao Obsidian Publish através da [[Barra de ferramentas|barra de ferramentas]].
-
-**Computador/Tablet** ![[lucide-monitor-check.svg#icon]]
-
-1. Abra a [[Barra lateral]] esquerda ![[obsidian-icon-side-bar-left.svg#icon]].
-2. Selecione o ícone **Publicar alterações** ![[lucide-send.svg#icon]].
-
-A janela **Publicar alterações** aparecerá numa nova janela flutuante.
-
-**Móvel** ![[obsidian-icon-smartphone.svg#icon]]
+#### Abrir através do menu do friso em dispositivos móveis
 
 1. Abra a [[Barra de ferramentas]] ![[lucide-menu.svg#icon]].
 2. Selecione o ícone **Publicar alterações** ![[lucide-send.svg#icon]].
@@ -80,12 +69,12 @@ O menu **Publicar alterações** aparecerá como um painel deslizante.
 ## Criar um novo site
 
 1. [[#Abrir o Publish]]
-2. Em **ID do site**, introduza o caminho que pretende para o seu site. Por exemplo, um site com o ID `my-amazing-site` estará disponível em `publish.obsidian.md/my-amazing-site`.
+2. Em **ID do site**, introduza o caminho que pretende para o seu site. Por exemplo, um site com o ID `my-amazing-site` está disponível em `publish.obsidian.md/my-amazing-site`.
 3. Selecione **Criar**.
 ### Definir um nome de site
 
 1. [[#Abrir o Publish]]
-2. Selecione **Mudar configurações do site** ![[lucide-cog.svg#icon]].
+2. Selecione **Mudar opções do site** ![[lucide-cog.svg#icon]].
 3. Em **Nome do site**, sob **Geral**, introduza o nome do seu site.
 4. Selecione **Guardar definições do site**.
 
@@ -94,11 +83,11 @@ O menu **Publicar alterações** aparecerá como um painel deslizante.
 ## Selecionar notas para publicar
 
 1. [[#Abrir o Publish]]
-2. Selecione **Novo** para ver todas as notas que ainda não publicou.
+2. Selecione **NOVO** para ver todas as notas que ainda não publicou.
 3. Escolha as notas que pretende publicar.
 4. Selecione **Publicar**.
 
-> [!abstract] **Leitura adicional**: [[Publicar o seu conteúdo]], [[Segurança e privacidade|Segurança e privacidade]], [[Limitações do Publish|Limitações do Publish]]
+> [!abstract] **Leitura adicional**: [[Publicar o seu conteúdo]], [[Segurança e privacidade]], [[Limitações do Publish]]
 
 Configurou um site Obsidian Publish e publicou as suas primeiras notas. Aceda ao endereço do site que configurou anteriormente neste guia e comece a partilhá-lo com os seus leitores.
 

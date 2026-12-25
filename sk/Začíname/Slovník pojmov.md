@@ -21,7 +21,7 @@ Tento slovník obsahuje bežnú terminológiu Obsidian.
 
 ## Úvodné metadáta
 
-Úvodné metadáta sú spôsob definovania [[#vlastnosť|vlastností]] pridaním [YAML](https://yaml.org/) alebo [JSON](https://www.json.org/) na začiatok poznámky. Pozri tiež [[Vlastnosti#Formát vlastností|Formát vlastností]].
+Úvodné metadáta sú spôsob definovania [[#vlastnosť|vlastností]] pridaním [YAML](https://yaml.org/) alebo [JSON](https://www.json.org/) na začiatok poznámky. Pozri tiež [[Úprava a formátovanie/Vlastnosti#Formát vlastností|Formát vlastností]].
 
 ## Graf
 
@@ -64,7 +64,7 @@ Pozri tiež [[Vyskakovacie okná]].
 
 ## Vlastnosť
 
-[[Vlastnosti]] definujú ďalšie informácie o poznámke, ako napríklad termín alebo autora.
+[[Úprava a formátovanie/Vlastnosti|Vlastnosti]] definujú ďalšie informácie o poznámke, ako napríklad termín alebo autora.
 
 ## Panel nástrojov
 

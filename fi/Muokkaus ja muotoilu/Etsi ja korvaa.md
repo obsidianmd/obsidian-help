@@ -8,15 +8,15 @@ Käytä etsimistä ja korvaamista hakeaksesi aktiivisesta muistiinpanosta. Hakea
 
 ## Avaa etsi ja korvaa
 
-- Löytääksesi tekstiä aktiivisesta muistiinpanosta, avaa [[Komentovalikko]] ja valitse **Etsi nykyisestä tiedostosta**.
-- Löytääksesi ja korvataksesi tekstiä aktiivisesta muistiinpanosta, valitse komentovalikosta **Etsi ja korvaa nykyisessä tiedostossa**.
-- Voit myös valita muistiinpanossa **Lisää vaihtoehtoja** ![[lucide-more-horizontal.svg#icon]] ja sitten valita **Etsi...** tai **Korvaa...**. Katso [[Lisää vaihtoehtoja -valikko]].
+- Löytääksesi tekstiä aktiivisesta muistiinpanosta, avaa [[Komentovalikko]] ja valitse **Etsi näkymästä**.
+- Löytääksesi ja korvataksesi tekstiä aktiivisesta muistiinpanosta, valitse komentovalikosta **Etsi ja korvaa muistiinpanossa**.
+- Voit myös valita muistiinpanossa **Lisää vaihtoehtoja** ![[lucide-more-horizontal.svg#icon]] ja sitten valita **Etsi muistiinpanosta**. Korvataksesi tekstiä valitse hakupalkissa **Etsi ja korvaa** tai mobiilissa **Etsi tai korvaa**. Katso [[Lisää vaihtoehtoja -valikko]].
 
 > [!tip]- Pikanäppäimet
 > Nämä ovat oletuspikanäppäimet.
 >
-> - `Ctrl+F` (Windows ja Linux) tai `Command+F` (macOS) komentoon **Etsi nykyisestä tiedostosta**.
-> - `Ctrl+H` (Windows ja Linux) tai `Command+Option+F` (macOS) komentoon **Etsi ja korvaa nykyisessä tiedostossa**.
+> - `Ctrl+F` (Windows ja Linux) tai `Command+F` (macOS) komentoon **Etsi näkymästä**.
+> - `Ctrl+H` (Windows ja Linux) tai `Command+Option+F` (macOS) komentoon **Etsi ja korvaa muistiinpanossa**.
 >
 > Voit muuttaa näitä kohdassa [[Pikanäppäimet]].
 
@@ -26,6 +26,8 @@ Käytä etsimistä ja korvaamista hakeaksesi aktiivisesta muistiinpanosta. Hakea
 2. Syötä teksti, jota haluat hakea.
 3. Valitse **Edellinen** tai **Seuraava** siirtyäksesi osumien välillä.
 4. Valitse **Etsi kaikki** valitaksesi kaikki osumat aktiivisessa muistiinpanossa.
+
+Haku ei ota huomioon aksentteja, joten `cafe` löytää myös sanan `café`.
 
 ## Korvaa osumia
 

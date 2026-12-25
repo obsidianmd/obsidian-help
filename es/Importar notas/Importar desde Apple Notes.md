@@ -12,9 +12,9 @@ Actualmente, el Importador solo admite la migración desde Apple Notes en macOS.
 Necesitarás el complemento oficial de Obsidian [[Importador]], que puedes [instalar aquí](obsidian://show-plugin?id=obsidian-importer).
 
 1. Abre **[[Configuración]]**.
-2. Ve a **Complementos creados por la comunidad** e [instala Importador](obsidian://show-plugin?id=obsidian-importer).
+2. Ve a **Complementos de la comunidad** e [instala Importador](obsidian://show-plugin?id=obsidian-importer).
 3. Activa el complemento Importador.
-4. Abre el complemento **Importador** usando la paleta de comandos o el icono del menú de cinta.
+4. Abre el Importador en Ajustes o desde la [[Paleta de comandos]].
 5. En **Formato de archivo** elige **Apple Notes**.
 6. Selecciona **Importar**.
 7. Selecciona **Abrir** en la ventana emergente titulada `Select the "group.com.apple.notes" folder to allow Obsidian to read Apple Notes data`.
@@ -23,7 +23,7 @@ Necesitarás el complemento oficial de Obsidian [[Importador]], que puedes [inst
 
 ## Personalizar las notas importadas
 
-Antes de que comience la importación, el Importador muestra una vista previa generada a partir de tu selección de Apple Notes. Puedes editar la plantilla generada, las propiedades y el nombre de la nota, o elegir una plantilla Markdown de tu bóveda. Consulta [[Plantillas del Importador]].
+Antes de que comience la importación, el Importador muestra una vista previa generada a partir de tu selección de Apple Notes. Puedes editar la plantilla generada, las propiedades y el nombre de la nota, o elegir una plantilla Markdown de tu bóveda. Consulta [[Plantillas del importador]].
 
 ## Contenido compatible
 
@@ -42,9 +42,9 @@ Apple almacena los escaneos en una variedad de formatos dependiendo de cómo fue
 
 ## Plantillas
 
-Usa [[Plantillas del Importador|Plantillas del Importador]] para configurar completamente cómo se importan tus datos de Apple Notes.
+Usa [[Plantillas del importador|Plantillas del importador]] para configurar completamente cómo se importan tus datos de Apple Notes.
 
-![[Plantillas del Importador#Variables]]
+![[Plantillas del importador#Variables]]
 
 Además, Apple Notes proporciona la siguiente variable.
 

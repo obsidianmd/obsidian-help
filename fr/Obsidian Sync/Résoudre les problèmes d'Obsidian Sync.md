@@ -32,7 +32,7 @@ Pour les conflits dans les paramètres d'Obsidian, comme les paramètres des mod
 
 1. Ouvrez les **[[Paramètres]]**.
 2. Dans la barre latérale, sélectionnez **Sync**.
-3. Sous **[[Paramètres de Sync et synchronisation sélective#Résolution de conflits|Résolution de conflits]]**, choisissez votre option préférée :
+3. Sous **[[Paramètres de Sync et synchronisation sélective#Résolution des conflits|Résolution de conflits]]**, choisissez votre option préférée :
    - **Fusion automatique** (par défaut) : Obsidian Sync combine toutes les modifications provenant de différents appareils en un seul fichier. Cela préserve toutes les éditions, mais peut parfois créer du texte en double ou des problèmes de mise en forme. Vous devrez les corriger manuellement.
    - **Créer un fichier de conflit** : Lorsqu'Obsidian détecte des modifications conflictuelles, il crée un fichier de conflit séparé au lieu de fusionner automatiquement. Vous pouvez ensuite examiner les deux versions et les fusionner vous-même. Cela vous donne un contrôle total sur le résultat final.
 
@@ -66,7 +66,7 @@ Si vous créez une note localement sur un appareil et que, dans les quelques min
 
 ### Sync ne synchronise pas mes mises à jour de modules et de paramètres
 
-Obsidian [[Questions fréquentes#Obsidian Sync recharge-t-il mes paramètres en direct ?|ne recharge pas tous les paramètres en direct]]. Après avoir mis à jour vos paramètres ou modules, vous devez redémarrer Obsidian sur les autres appareils pour voir les modifications. Sur les appareils mobiles, vous devrez peut-être forcer la fermeture de l'application.
+Obsidian [[Questions fréquentes#Obsidian Sync recharge-t-il mes paramètres en temps réel ?|ne recharge pas tous les paramètres en direct]]. Après avoir mis à jour vos paramètres ou modules, vous devez redémarrer Obsidian sur les autres appareils pour voir les modifications. Sur les appareils mobiles, vous devrez peut-être forcer la fermeture de l'application.
 
 > [!example]- Changer de thème
 > - Sur votre appareil principal (généralement un ordinateur), vous revenez au thème par défaut depuis un thème personnalisé.

@@ -30,7 +30,7 @@ Obsidian CLI hem tek komutları hem de etkileşimli yardım ve otomatik tamamlam
 > [!info] Obsidian uygulaması çalışıyor olmalıdır
 > Obsidian CLI, Obsidian uygulamasının çalışıyor olmasını gerektirir. Obsidian çalışmıyorsa, çalıştırdığınız ilk komut Obsidian'ı başlatır.
 >
-> Masaüstü uygulaması olmadan senkronize mi etmek istiyorsunuz? [[Başsız Sync|Başsız Sync]]'e bakın.
+> Masaüstü uygulaması olmadan senkronize mi etmek istiyorsunuz? [[Obsidian Headless|Başsız Sync]]'e bakın.
 
 ### Komut çalıştırma
 
@@ -534,7 +534,7 @@ inline             # yeni satır olmadan ekle
 
 ### `move`
 
-Bir dosyayı taşı veya yeniden adlandır (varsayılan: etkin dosya). [[Ayarlar#Bağlantıları hep güncelle|kasa ayarlarınızda]] etkinleştirilmişse [[Dahili bağlantılar|dahili bağlantıları]] otomatik olarak günceller.
+Bir dosyayı taşı veya yeniden adlandır (varsayılan: etkin dosya). [[Ayarlar#Dahili bağlantıları otomatik olarak güncelle|kasa ayarlarınızda]] etkinleştirilmişse [[Dahili bağlantılar|dahili bağlantıları]] otomatik olarak günceller.
 
 ```bash
 file=<ad>          # dosya adı
@@ -544,7 +544,7 @@ to=<yol>           # (zorunlu) hedef klasör veya yol
 
 ### `rename`
 
-Bir dosyayı yeniden adlandır (varsayılan: etkin dosya). Yeni adda atlanırsa dosya uzantısı otomatik olarak korunur. Bir dosyayı aynı anda yeniden adlandırıp taşımak için [[#`move`|move]] kullanın. [[Ayarlar#Bağlantıları hep güncelle|kasa ayarlarınızda]] etkinleştirilmişse [[Dahili bağlantılar|dahili bağlantıları]] otomatik olarak günceller.
+Bir dosyayı yeniden adlandır (varsayılan: etkin dosya). Yeni adda atlanırsa dosya uzantısı otomatik olarak korunur. Bir dosyayı aynı anda yeniden adlandırıp taşımak için [[#`move`|move]] kullanın. [[Ayarlar#Dahili bağlantıları otomatik olarak güncelle|kasa ayarlarınızda]] etkinleştirilmişse [[Dahili bağlantılar|dahili bağlantıları]] otomatik olarak günceller.
 
 ```bash
 file=<ad>          # dosya adı

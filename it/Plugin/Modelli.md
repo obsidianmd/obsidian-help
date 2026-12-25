@@ -12,7 +12,7 @@ Modelli è un [[Plugin principali|plugin principale]] che consente di inserire f
 
 ## Impostare la cartella dei modelli
 
-1. Nell'angolo in basso a sinistra, selezionare **[[Impostazioni|Impostazioni]]** ![[lucide-cog.svg#icon]].
+1. Nell'angolo in basso a sinistra, selezionare **[[Impostazioni]]** ![[lucide-cog.svg#icon]].
 2. In **Plugin principali → Modelli → Posizione cartella dei modelli**, inserire la cartella contenente i modelli.
 
 ## Variabili dei modelli
@@ -31,10 +31,10 @@ Per impostare una stringa di formato, aggiungere i due punti (`:`) seguiti da un
 
 È possibile usare `{{date}}` e `{{time}}` con le stringhe di formato allo stesso modo, ad esempio `{{time:YYYY-MM-DD}}`.
 
-È possibile modificare i formati predefiniti di data e ora in **[[Impostazioni|Impostazioni]] → Plugin principali → Modelli → Formato data** e **[[Impostazioni|Impostazioni]] → Plugin principali → Modelli → Formato ora**. ^template-settings-date-time-formatting
+È possibile modificare i formati predefiniti di data e ora in **[[Impostazioni]] → Plugin principali → Modelli → Formato data** e **[[Impostazioni]] → Plugin principali → Modelli → Formato ora**. ^template-settings-date-time-formatting
 
 > [!tip]- Usare le variabili di data e ora in altri plugin
-> È possibile utilizzare le variabili dei modelli `{{date}}` e `{{time}}` anche nei plugin [[Note del giorno|Note del giorno]] e [[Note univoche|Note univoche]].
+> È possibile utilizzare le variabili dei modelli `{{date}}` e `{{time}}` anche nei plugin [[Note del giorno]] e [[Note univoche]].
 
 ## Creare un modello
 
@@ -72,21 +72,23 @@ tags:
 - [[]]
 ```
 
-> [!warning]+ Modificare i modelli in modalità Sorgente
-> In [[Viste e modalità di modifica#Anteprima dinamica|Anteprima dinamica]], il pannello **Proprietà nel documento** può sovrascrivere le variabili dei modelli che non hanno virgolette.
+> [!warning]+ Modificare i modelli in modalità sorgente
+> In [[Viste e modalità di modifica#Anteprima dal vivo|Anteprima dinamica]], il pannello **Proprietà nel documento** può sovrascrivere le variabili dei modelli che non hanno virgolette.
 >
-> Per evitare questo problema, modificare i modelli in [[Viste e modalità di modifica#Modalità sorgente|modalità sorgente]], oppure impostare **[[Impostazioni|Impostazioni]] → Editor → [[Impostazioni#Proprietà nel documento|Proprietà nel documento]]** su **Sorgente**.
+> Per evitare questo problema, modificare i modelli in [[Viste e modalità di modifica#Modalità sorgente|modalità sorgente]], oppure impostare **[[Impostazioni]] → Editor → [[Impostazioni#Proprietà nel documento|Proprietà nel documento]]** su **Codice sorgente**.
 
 ## Inserire un modello nella nota attiva
 
-> [!todo] [[#Impostare la cartella dei modelli]] prima di inserire un modello.
+> [!todo] [[#Impostare la cartella dei modelli]] prima di inserire un modello. Il comando **Inserisci modello** compare solo se la cartella è stata impostata e si sta modificando una nota.
 
-1. Nella barra degli strumenti, selezionare **Inserisci modello**.
+1. Aprire il [[Riquadro comandi]] ed eseguire **Modelli: Inserisci modello**.
 2. Selezionare il modello da inserire nella posizione del cursore nella nota attiva.
 
-Per inserire un modello utilizzando la [[Riquadro comandi|tavolozza dei comandi]] o [[Tasti di scelta rapida#Impostare una scorciatoia da tastiera|una scorciatoia da tastiera personalizzata]], usare il comando `Modelli: Inserisci modello`.
+Per inserire i modelli con una scorciatoia da tastiera, [[Tasti di scelta rapida#Impostare una scorciatoia da tastiera|impostare una scorciatoia da tastiera]] per `Modelli: Inserisci modello`.
 
 Il contenuto del modello viene inserito nella posizione corrente del cursore. Se il cursore non si trova nel corpo della nota, il contenuto viene inserito nell'ultima posizione del cursore.
+
+Per creare ogni nuova nota a partire dallo stesso modello, impostare un [[Impostazioni#Modello predefinito per le nuove note|modello predefinito per le nuove note]].
 
 ### Proprietà dei modelli
 
@@ -94,6 +96,6 @@ Il contenuto del modello viene inserito nella posizione corrente del cursore. Se
 
 ## Inserire la data e l'ora correnti nella nota attiva
 
-Usare i comandi `Modelli: Inserisci data corrente` e `Modelli: Inserisci ora corrente` per inserire la data e l'ora correnti nella posizione attuale del cursore. Come il comando `Inserisci modello`, è possibile eseguirli anche con il riquadro comandi o una scorciatoia da tastiera personalizzata.
+Usare i comandi `Modelli: Inserisci data attuale` e `Modelli: Inserisci ora attuale` per inserire la data e l'ora correnti nella posizione attuale del cursore. Come il comando `Inserisci modello`, è possibile eseguirli anche con il riquadro comandi o una scorciatoia da tastiera personalizzata.
 
 La data e l'ora inserite utilizzano la [[#^template-settings-date-time-formatting|formattazione impostata nelle impostazioni del plugin]].

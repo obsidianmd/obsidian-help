@@ -24,7 +24,7 @@ Du kan også opprette notater ved hjelp av [[Filutforsker#Opprett et nytt notat|
 På skrivebordet kan du åpne og redigere individuelle Markdown-filer utenfor hvelvet ditt. Filer åpnes i det gjeldende vinduet og forblir på sin opprinnelige plassering.
 
 > [!note] Krever Obsidian 1.14 og det nyeste installasjonsprogrammet
-> [[Oppdater Obsidian#Oppdateringer av installasjonsprogrammet|Oppdater installasjonsprogrammet ditt]] ved å laste ned Obsidian fra [obsidian.md/download](https://obsidian.md/download) og installere appen på nytt.
+> [[Oppdater Obsidian#Installasjonsprogram-oppdateringer|Oppdater installasjonsprogrammet ditt]] ved å laste ned Obsidian fra [obsidian.md/download](https://obsidian.md/download) og installere appen på nytt.
 
 For å åpne en Markdown-fil:
 
@@ -34,7 +34,7 @@ For å åpne en Markdown-fil:
 
 Du kan også bruke operativsystemets **Åpne med**-meny og velge **Obsidian**. For å åpne Markdown-filer i Obsidian som standard, sett det som standardappen for `.md`-filer.
 
-Bildeinnebygginger og lenker til andre lokale filer løses relativt til Markdown-filens mappe. Bruk [[Disposisjon]] for å navigere overskrifter og [[Utgående lenker]] for å bla gjennom lenkede filer.
+Bildeinnebygginger og lenker til andre lokale filer løses relativt til Markdown-filens mappe. Bruk [[Disposisjon]] for å navigere overskrifter og [[Outgoing Links|Utgående lenker]] for å bla gjennom lenkede filer.
 
 ### Forhåndsvis filer med Quick Look
 

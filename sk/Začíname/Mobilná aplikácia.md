@@ -8,7 +8,7 @@ description: 'Zistite viac o funkciách špecifických pre mobilné zariadenia v
 ---
 Mobilné aplikácie Obsidian sú dostupné pre [[iOS a iPadOS]] a [[Android]]. Môžete si ich stiahnuť z [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) a [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
-Obsidian funguje na mobile podobne ako na desktope, ale má niekoľko jedinečných funkcií, ako sú widgety, panel nástrojov a rýchla akcia.
+Obsidian funguje na mobile podobne ako na desktope, ale má niekoľko jedinečných funkcií, ako sú widgety, navigačný panel, panel nástrojov editora a príkaz potiahnutím nadol.
 
 ## Widgety, skratky a Siri
 
@@ -19,75 +19,35 @@ Funkcie špecifické pre mobilné zariadenia a operačný systém nájdete na na
 - [[Widgety]]
 - [[Rýchle zachytenie]]
 - [[Zdieľací hárok]]
+- [[Navigácia]]
+- [[Klávesnica]]
 
+## Natívne rozhranie
 
-## Mobilný panel nástrojov
+Na telefónoch môže Obsidian používať rozhranie vášho systému. Je predvolene zapnuté na iPhonoch s iOS 26 alebo novším a na telefónoch s Androidom s Androidom 12 alebo novším.
 
-Mobilný panel nástrojov je prispôsobiteľný panel nástrojov na úpravu poznámok.
+Na iPhone natívne rozhranie používa tlačidlá, ponuky, dialógové okná a vyhľadávacie polia systému iOS. Vaša [[Témy|téma]] ich nemení. Na Androide používa lišty, ponuky a dialógové okná systému Android vo farbách vašej témy.
 
-Pri úprave poznámky si všimnete rad ikon v spodnej časti aplikácie. Predvolené usporiadanie akcií poskytuje rýchly prístup k bežne používaným funkciám. Môžete si ich tiež prispôsobiť.
+Ak chcete na oboch systémoch používať vlastné rozhranie Obsidianu, otvorte **[[Nastavenia]] → Rozhranie** a vypnite **Natívne rozhranie**.
 
-> [!tip] Posúvanie panela nástrojov
-> Ak máte na paneli nástrojov veľa akcií, môžete na ňom potiahnutím doľava a doprava zobraziť ďalšie akcie.
+## Navigácia
 
-### Prispôsobenie mobilného panela nástrojov
+Na telefónoch otvorte bočné panely z hornej časti obrazovky a pomocou navigačného panela v spodnej časti prepínajte karty, hľadajte poznámky a vytvárajte nové. Pozri [[Navigácia]].
 
-V mobilnom paneli nástrojov vyberte **Konfigurovať nástrojový panel** ![[lucide-wrench.svg#icon]] na otvorenie jeho nastavení.
+## iPhone Duo
 
-Môžete tiež otvoriť **[[Nastavenia]] → Rozhranie → Konfigurovať nástrojový panel**.
+Obsidian funguje s iPhone Duo v zloženom aj rozloženom stave. Navigačné tlačidlá sú vo vertikálnom paneli v pevnom poradí. V rozloženom stave sa vedľa vašej poznámky môže zobraziť bočný panel alebo rozdelené panely.
 
-V časti **Upraviť panel nástrojov** použite úchyty na zmenu poradia akcií a tlačidlá na odstránenie na ich odobratie. Vyberte akciu v časti **Ďalšie nastavenia panela nástrojov** na jej pridanie.
+## Panel nástrojov editora
 
-### Pridanie príkazu do mobilného panela nástrojov
+Panel nástrojov editora je rad tlačidiel nad klávesnicou. Tiež otvára klávesnicu na formátovanie a Markdown Gamepad. Pozri [[Klávesnica]].
 
-Okrem editačných akcií môžete pridať globálne príkazy ako **Zmeniť tému**.
+## Príkaz potiahnutím nadol
 
-1. Otvorte **[[Nastavenia]] → Rozhranie → Konfigurovať nástrojový panel**.
-2. V časti **Upraviť panel nástrojov** vyberte **Pridať príkaz...**.
-3. Vyhľadajte príkaz, ktorý chcete pridať.
-4. Vyberte príkaz na jeho pridanie na koniec panela nástrojov.
+Potiahnutím nadol z hornej časti poznámky spustíte príkaz. Predvolene sa otvorí [[Paleta príkazov|paleta príkazov]].
 
-## Rýchla akcia
+Ak chcete vybrať iný príkaz:
 
-V mobilnej aplikácii môžete definovať jednu akciu, ktorá sa vyvolá potiahnutím zhora nadol v aplikácii, podobne ako pri potiahnutí na obnovenie v aplikáciách sociálnych sietí.
-
-Rýchla akcia je predvolene nastavená na otvorenie [[Paleta príkazov|palety príkazov]].
-
-### Prispôsobenie rýchlej akcie
-
-1. Otvorte Nastavenia.
-2. Vyberte **Rozhranie**.
-3. V časti **Konfigurovať rýchlu mobilnú akciu** klepnite na **Konfigurovať**.
-4. Zadajte názov príkazu.
-5. Vyberte príkaz, ktorý chcete nastaviť.
-6. Zatvorte stránku nastavení.
-
-Teraz, keď potiahnete zhora nadol, vyvolá sa nová rýchla akcia.
-
-## Navigačný panel
-
-Navigačný panel na mobile vám pomáha orientovať sa v aplikácii. Navigačný panel sa zobrazuje, keď neupravujete obsah v aplikácii.
-
-Pomocou možnosti panela nástrojov **Klávesnica** môžete zavrieť mobilný panel nástrojov a prepnúť sa namiesto toho na navigačný panel.
-
-### Naspäť alebo dopredu
-
-Na navigačnom paneli vám prvé dve možnosti umožňujú ísť naspäť ![[lucide-chevron-left.svg#icon]] alebo dopredu ![[lucide-chevron-right.svg#icon]]. Ak niektorá z možností nie je dostupná, ikona je sivá.
-
-### Vytvorenie alebo nájdenie poznámky
-
-Stredná ikona plus v kruhu vám umožňuje vytvoriť novú poznámku alebo prepnúť sa na existujúcu poznámku. Toto je ekvivalentné otvoreniu [[Rýchly prepínač|rýchleho prepínača]].
-
-### Správa kariet
-
-Druhá ikona sprava zobrazuje, koľko kariet je momentálne otvorených. Ikona vyzerá ako číslo v rámčeku a udáva počet otvorených kariet.
-
-Keď na ňu klepnete, budete môcť prepnúť na ľubovoľnú otvorenú kartu. Môžete tiež otvoriť novú kartu.
-
-### Akcie panela nástrojov
-
-Mobilná aplikácia nemá [[Panel nástrojov]]. Namiesto toho budú akcie panela nástrojov dostupné po klepnutí na **Otvoriť menu** ![[lucide-menu.svg#icon]], poslednú možnosť na navigačnom paneli.
-
-### Bočné panely
-
-Podrobné informácie o tom, ako fungujú bočné panely na mobile, nájdete v časti [[Bočný panel#Otvorenie skrytých bočných panelov#Mobil a menšie tablety|Otvorenie bočných panelov na mobile]].
+1. Otvorte **[[Nastavenia]] → Rozhranie**.
+2. Vedľa **Príkaz potiahnutím nadol** vyberte **Konfigurovať**.
+3. Vyhľadajte príkaz, ktorý chcete, a potom ho vyberte.

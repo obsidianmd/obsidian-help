@@ -24,28 +24,28 @@ Následující kroky používají CloudFlare ke konfiguraci vlastní domény pro
 
 **CloudFlare:**
 
-1. Otevřete Cloudflare pro doménu, na které chcete hostovat svou Publish stránku, například `mysite.com`, i když chcete subdoménu jako `notes.mysite.com`.
-2. Přejděte na **DNS** a klikněte na **Add Record**.
+1. V Cloudflare otevřete doménu, na které chcete hostovat svou stránku Obsidian Publish, například `mysite.com`, i když chcete subdoménu jako `notes.mysite.com`.
+2. Přejděte na **DNS** a klikněte na **Přidat záznam**.
 3. Vyberte **CNAME**.
-4. Do pole **name** zadejte svou doménu nebo subdoménu, například `notes.mysite.com`.
-5. Do pole **target** zadejte `publish-main.obsidian.md`. Do této hodnoty nezahrnujte svou osobní sub-URL. Obsidian Publish to řeší z vaší konfigurace.
-6. Ujistěte se, že **proxy status** je zapnutý. Měl by být zapnutý ve výchozím nastavení.
+4. Do pole **název** zadejte svou doménu nebo subdoménu, například `notes.mysite.com`.
+5. Do pole **cíl** zadejte `publish-main.obsidian.md`. Do této hodnoty nezahrnujte svou osobní sub-URL. Obsidian Publish to řeší z vaší konfigurace.
+6. Ujistěte se, že je **proxy** zapnutá. Měla by být zapnutá ve výchozím nastavení.
 7. Přejděte na **SSL/TLS** a nastavte režim šifrování SSL/TLS na "Full" pro automatickou konfiguraci SSL/TLS certifikátu.
 
 > [!note] Poznámka
-> Pro přesměrování jak `mysite.com`, tak `www.mysite.com` na Obsidian Publish musíte vytvořit [Page Rule](https://support.cloudflare.com/hc/en-us/articles/200172336-Creating-Page-Rules) s následujícím nastavením:
+> Pro přesměrování jak `mysite.com`, tak `www.mysite.com` na Obsidian Publish musíte vytvořit [pravidlo stránky](https://support.cloudflare.com/hc/en-us/articles/200172336-Creating-Page-Rules) s následujícím nastavením:
 >
-> - URL match: `www.mysite.com/*`
-> - Forward URL - 301 Permanent Redirect
-> - Redirect URL: `https://mysite.com/$1`
+> - Vzor URL: `www.mysite.com/*`
+> - Přesměrování URL – 301 Trvalé přesměrování
+> - Cílová URL: `https://mysite.com/$1`
 >
 > Po vytvoření pravidla stránky vytvořte CNAME záznam pro `www.mysite.com` stejně jako jste to udělali pro `mysite.com`.
 
 **Obsidian:**
 
 1. Otevřete Obsidian na svém počítači.
-2. V [[Postranní panel nástrojů|postranním panelu nástrojů]] vlevo klikněte na **Publikovat změny** ![[lucide-send.svg#icon]].
-3. V části **Publikovat změny** vyberte **Změna nastavení stránky** ![[lucide-cog.svg#icon]].
+2. Otevřete [[Paleta příkazů|paletu příkazů]] a spusťte příkaz **Publikovat: Publikovat změny...**.
+3. V části **Publikovat změny** vyberte **Změna nastavení webu** ![[lucide-cog.svg#icon]].
 4. Vedle **Vlastní doména** vyberte **Nastavit**.
 5. Do pole **Vlastní URL** zadejte URL své domény nebo subdomény. Ujistěte se, že do pole vlastní URL nezadáváte `www.`.
 
@@ -58,7 +58,7 @@ SSL/TLS pro svou vlastní doménu můžete také nastavit pomocí vlastního web
 
 Pokud již máte webové stránky hostované na své doméně nebo subdoméně, můžete také použít tuto možnost a nastavit svůj web tak, aby načítal stránku Obsidian Publish pod konkrétní cestou URL, namísto hostování celé stránky.
 
-Přesměrujte přes proxy všechny požadavky pod touto cestou URL na `https://publish.obsidian.md/serve?url=mysite.com/my-notes/...` a nakonfigurujte nastavení stránky v Obsidian na stejnou cestu URL nastavením **Vlastní URL** na `mysite.com/my-notes`.
+Přesměrujte přes proxy všechny požadavky pod touto cestou URL na `https://publish.obsidian.md/serve?url=mysite.com/my-notes/...` a v nastavení webu v Obsidian zadejte stejnou cestu URL tak, že nastavíte **Vlastní URL** na `mysite.com/my-notes`.
 
 Obsidian Publish můžete také nastavit jako sub-URL stránky, kterou vlastníte. Například `https://mysite.com/my-notes/`. K dosažení toho musíte hostovat vlastní server a přesměrovat přes proxy všechny požadavky na náš server na `https://publish.obsidian.md/`.
 
@@ -77,7 +77,7 @@ location /my-notes {
 ```
 
 
-Někteří uživatelé hlásili, že může být nutné přidat `$request_uri` do proxy pass:
+Někteří uživatelé hlásili, že může být nutné přidat `$request_uri` do direktivy `proxy_pass`:
 
 ```nginx
 location /my-notes {
@@ -149,7 +149,8 @@ mysite.com {
 ### Traefik
 
 Tento minimální výňatek konfigurace přesměrovává `mysite.com` na Obsidian Publish.
-Kompletní příklad naleznete v [dokumentaci Traefik](https://doc.traefik.io/traefik/routing/overview/).
+Kompletní příklad naleznete v [dokumentaci Traefik](https://doc.traefik.io/traefik/routing/overview/)
+.
 
 ```yaml
 http:
@@ -172,7 +173,7 @@ http:
           x-obsidian-custom-domain: "mysite.com"
 ```
 
-### Podporované HTTP X-Headers
+### Podporované hlavičky HTTP s předponou X-
 
 Pokud vaše proxy služba neumožňuje cesty dotazů, můžete použít `https://publish.obsidian.md/` s vlastní hlavičkou `x-obsidian-custom-domain` nastavenou na URL vaší stránky `mysite.com/my-subpath`.
 

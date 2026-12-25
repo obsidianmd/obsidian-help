@@ -19,7 +19,7 @@ A pontos hely eltérhet, ha áthelyezted az adatmappát, vagy az alkalmazás má
 
 1. Nyisd meg a **[[Beállítások]] → Közösségi bővítmények** menüt, és [telepítsd az Importálót](obsidian://show-plugin?id=obsidian-importer).
 2. Engedélyezd az Importáló bővítményt.
-3. Nyisd meg az **Importálót** a [[Parancspaletta]] vagy a szalag ikon segítségével.
+3. Nyisd meg az Importálót a Beállításokban vagy a [[Parancspaletta]] segítségével.
 4. A **Fájlformátum** alatt válaszd a **Tomboy/Gnote (.note)** lehetőséget.
 5. Válassz ki egyedi `.note` fájlokat vagy az azokat tartalmazó mappát.
 6. Tekintsd át az importálási beállításokat, a generált sablont és az előnézeti példákat.

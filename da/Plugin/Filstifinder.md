@@ -77,14 +77,14 @@ For at skjule alle mapper:
 1. Højreklik med musen på en fil eller en mappe og vælg **Slet**
 2. Hvis du bliver bedt om at bekræfte sletningen, så vælg **Slet**
 
-Læs mere i [[Administrer noter#Delete a note|Slet en note]].
+Læs mere i [[Administrer noter#Slet en note|Slet en note]].
 
 ## Omdøb en fil eller en mappe
 
 1. Højreklik med musen på en fil eller en mappe og vælg **Omdøb**
 2. Skriv det nye navn og tryk derefter `Enter`
 
-Læs mere i [[Administrer noter#Rename a note|Omdøb en note]].
+Læs mere i [[Administrer noter#Omdøb en note|Omdøb en note]].
 
 ## Flyt en fil eller en mappe
 
@@ -114,8 +114,8 @@ Højreklik på en fil eller mappe i stifinderen.
 - **Åbn i nyt vindue** åbner filen i sit eget vindue. Se [[Pop ud-vinduer|Pop-ud vinduer]].
 - **Dupliker** opretter en kopi af filen.
 - **Flyt fil til...** flytter filen til en anden mappe. Se [[#Flyt en fil eller en mappe]].
-- **Bogmærk...** tilføjer filen til dine bogmærker. Kræver Bogmærker-pluginet. Se [[Bogmærker#Add a bookmark|Bogmærker]].
-- **Flet hele filen med...** kombinerer noten med en anden. Kræver Notekomponist-pluginet. Se [[Notekomponist#Merge notes|Notekomponist]].
+- **Bogmærk...** tilføjer filen til dine bogmærker. Kræver Bogmærker-pluginet. Se [[Bogmærker#Sådan tilføjer du et bogmærke|Bogmærker]].
+- **Flet filen med...** kombinerer noten med en anden. Kræver Notekomponist-pluginet. Se [[Notekomponist#Flet noter|Notekomponist]].
 - **Udgiv nuværende fil** udgiver noten til din side. Kræver Obsidian Publish. Se [[Introduktion til Obsidian Publish|Publish]].
 - **Kopiér sti** kopierer filens placering som en Obsidian-URL, fra boksmappen eller fra systemets rodmappe.
 - **Åbn versionshistorik** viser tidligere versioner af filen. Kræver et aktivt Obsidian Sync-abonnement. Se [[Versionshistorik|Versionshistorik]].

@@ -6,7 +6,7 @@ description: 'Bu sayfa, diğer Obsidian Sync kullanıcılarıyla nasıl iş birl
 ---
 [[Obsidian Sync'e giriş|Obsidian Sync]] ile ekibinizle paylaşılan bir kasada iş birliği yapabilirsiniz.
 
-Tüm iş birlikçilerin paylaşılan bir kasaya erişebilmesi için aktif bir Sync aboneliğine sahip olması gerekir. Paylaşılan bir kasaya katılmak [[Sıkça sorulan sorular#Kaç tane uzak kasam olabilir?|kasa limitinize]] dahil edilmez.
+Tüm iş birlikçilerin paylaşılan bir kasaya erişebilmesi için aktif bir Sync aboneliğine sahip olması gerekir. Paylaşılan bir kasaya katılmak [[Sıkça sorulan sorular#Kaç uzak kasam olabilir?|kasa limitinize]] dahil edilmez.
 
 Uzak kasa [[Güvenlik ve gizlilik|uçtan uca şifrelenmiş]] ise, iş birlikçilerin kasayı kurarken şifreleme şifresini girmeleri gerekir.
 

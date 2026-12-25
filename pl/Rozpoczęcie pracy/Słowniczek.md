@@ -52,7 +52,7 @@ Markdown to język znaczników do formatowania tekstu i główny format plików 
 **Wtyczka** rozszerza Obsidian o dodatkowe funkcje.
 
 - [[Wbudowane wtyczki]] są tworzone przez zespół Obsidian i domyślnie dołączone.
-- [[Wtyczki społeczności]] są tworzone przez zewnętrznych deweloperów wtyczek i wymagają [[Wtyczki społeczności#Instalacja wtyczki społeczności|zainstalowania]] przed użyciem.
+- [[Wtyczki społeczności]] są tworzone przez zewnętrznych deweloperów wtyczek i wymagają [[Wtyczki społeczności#Instalowanie wtyczki społeczności|zainstalowania]] przed użyciem.
 
 Możesz [stworzyć własną wtyczkę](https://docs.obsidian.md/Plugins/Getting+started/Build+a+plugin).
 

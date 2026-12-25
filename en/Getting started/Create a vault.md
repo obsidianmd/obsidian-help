@@ -14,7 +14,8 @@ To create a new empty vault:
 1. To the right of **Create new vault**, click **Create**.
 2. In **Vault name**, enter the name of your vault.
 3. Click **Browse** to select where your new vault will be created.
-4. Click **Create**.
+4. To reuse the settings, plugins, themes, snippets, and hotkeys from another vault, select **Settings from a vault**, and then choose the vault. This option appears if you already have a vault on this computer.
+5. Click **Create vault**.
 
 ## Open existing folder
 

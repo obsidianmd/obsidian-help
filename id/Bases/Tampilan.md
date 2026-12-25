@@ -66,7 +66,7 @@ Filter dapat diterapkan ke semua tampilan dalam basis, atau hanya tampilan tungg
 
 Filter memiliki tiga komponen:
 
-1. **Properti** — memungkinkan Anda memilih [[Properti|properti]] di brankas Anda, termasuk [[Sintaksis Basis#Properti berkas|properti berkas]].
+1. **Properti** — memungkinkan Anda memilih [[Properti|properti]] di brankas Anda, termasuk [[Sintaksis Basis#Properti file|properti berkas]].
 2. **Operator** — memungkinkan Anda memilih cara membandingkan kondisi. Daftar operator yang tersedia bergantung pada tipe properti (teks, tanggal, angka, dll.)
 3. **Nilai** — memungkinkan Anda memilih nilai yang dibandingkan. Nilai dapat mencakup matematika dan [[Fungsi|fungsi]].
 

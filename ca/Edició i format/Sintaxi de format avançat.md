@@ -21,7 +21,7 @@ Podeu crear taules utilitzant barres verticals (`|`) per separar columnes i guio
 
 Tot i que les barres verticals als costats de la taula són opcionals, es recomana incloure-les per millorar la llegibilitat.
 
-> [!tip] A la _previsualització en viu_, podeu fer clic dret sobre una taula per afegir o suprimir columnes i files. També podeu ordenar-les i moure-les utilitzant el menú contextual.
+> [!tip] A la _previsualització en viu_, podeu fer clic dret sobre una taula per afegir o suprimir columnes i files. També podeu ordenar-les i moure-les utilitzant el menú contextual. Per suprimir tota la taula, col·loqueu el cursor en una cel·la i executeu **Taula: Suprimeix la taula** des de la [[Paleta d'ordres]].
 
 Podeu inserir una taula utilitzant l'ordre **Insereix taula** des de la [[Paleta d'ordres]] o fent clic dret i seleccionant _Insertar → Taula_. Això us donarà una taula bàsica i editable:
 

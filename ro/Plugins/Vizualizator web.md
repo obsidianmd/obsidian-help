@@ -27,4 +27,4 @@ Dacă folosești module Obsidian terțe, îți recomandăm să folosești browse
 
 Web viewer se bazează pe aceeași funcție [Chromium](https://developer.chrome.com/docs/apps/reference/webviewTag) care îți permite să încorporezi pagini web în [[Canvas]]. Web viewer a fost [auditat independent](https://obsidian.md/blog/cure53-second-client-audit/) pentru a verifica dacă a fost implementat în siguranță.
 
-Modulele Obsidian [[Securitatea modulelor#Plugin capabilities|nu sunt izolate (sandboxed)]] și au control profund asupra aplicației. Acest design permite funcționalități puternice, dar vine și cu compromisuri de securitate. În timp ce Obsidian rulează, modulele terțe au acces complet la cookie-urile din Web viewer.
+Modulele Obsidian [[Securitatea modulelor#Capabilitățile modulelor|nu sunt izolate (sandboxed)]] și au control profund asupra aplicației. Acest design permite funcționalități puternice, dar vine și cu compromisuri de securitate. În timp ce Obsidian rulează, modulele terțe au acces complet la cookie-urile din Web viewer.

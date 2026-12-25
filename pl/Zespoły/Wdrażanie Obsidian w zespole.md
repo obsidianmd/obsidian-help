@@ -11,7 +11,7 @@ Twój zespół może pobrać Obsidian z naszej [strony pobierania](https://obsid
 
 > [!tip] Dla użytkowników Windows, którzy potrzebują instalatora systemowego, uniwersalny plik `.exe` zawiera opcję instalacji Obsidian dla wszystkich użytkowników.
 
-Jeśli w aplikacji włączone są aktualizacje automatyczne, przyszłe wersje będą instalowane automatycznie po ponownym uruchomieniu Obsidian przez użytkowników. Ponadto zalecamy okresowe przeprowadzanie [[Aktualizuj Obsidian#Aktualizacje instalatora|aktualizacji instalatora]], aby otrzymywać najnowsze aktualizacje frameworka Electron, w tym poprawki bezpieczeństwa.
+Jeśli w aplikacji włączone są aktualizacje automatyczne, przyszłe wersje będą instalowane automatycznie po ponownym uruchomieniu Obsidian przez użytkowników. Ponadto zalecamy okresowe przeprowadzanie [[Aktualizuj Obsidian#Aktualizacja instalatora|aktualizacji instalatora]], aby otrzymywać najnowsze aktualizacje frameworka Electron, w tym poprawki bezpieczeństwa.
 
 Jeśli szukasz informacji o tym, jak ograniczyć dostęp sieciowy do Obsidian podczas tego procesu, zapoznaj się z sekcją [[Kwestie bezpieczeństwa dla zespołów#Sieć i dostęp|sieć i dostęp]].
 

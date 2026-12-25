@@ -6,7 +6,7 @@ description: 'Ez az oldal bemutatja, hogyan működhetsz együtt más Obsidian S
 ---
 Az [[Bevezetés az Obsidian Sync használatába|Obsidian Sync]] segítségével együttműködhetsz megosztott széfen a csapatoddal.
 
-Minden együttműködőnek aktív Sync előfizetéssel kell rendelkeznie a megosztott széf eléréséhez. A megosztott széfhez való csatlakozás nem számít bele a [[Gyakran ismételt kérdések#Hány távoli trezorom lehet?|széf korlátba]].
+Minden együttműködőnek aktív Sync előfizetéssel kell rendelkeznie a megosztott széf eléréséhez. A megosztott széfhez való csatlakozás nem számít bele a [[Gyakran ismételt kérdések#Hány távoli trezort használhatok?|széf korlátba]].
 
 Ha a távoli trezor [[Biztonság és adatvédelem|végpontok közötti titkosítással]] rendelkezik, az együttműködőknek meg kell adniuk a titkosítási jelszót a széf beállításakor.
 

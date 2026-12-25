@@ -6,7 +6,7 @@ description: 'Obsidian Sync nabízí bezobslužného klienta pro synchronizaci t
 ---
 [[Úvod do Obsidian Sync|Obsidian Sync]] nabízí bezobslužného klienta pro synchronizaci trezorů bez použití desktopové aplikace. Užitečné pro CI pipeline, agenty a automatizované pracovní postupy. Synchronizujte nejnovější změny nebo udržujte soubory průběžně aktuální.
 
-Nainstalujte [[Bezobslužný Sync|Obsidian Headless]] **(otevřená beta)** pro interakci s [[Úvod do Obsidian Sync|Obsidian Sync]] z příkazového řádku bez desktopové aplikace Obsidian. Bezobslužný Sync používá stejné [[Zabezpečení a soukromí|šifrování a ochranu soukromí]] jako desktopová aplikace, včetně end-to-end šifrování.
+Nainstalujte [[Obsidian Headless]] **(otevřená beta)** pro interakci s [[Úvod do Obsidian Sync|Obsidian Sync]] z příkazového řádku bez desktopové aplikace Obsidian. Bezobslužný Sync používá stejné [[Zabezpečení a soukromí|šifrování a ochranu soukromí]] jako desktopová aplikace, včetně end-to-end šifrování.
 
 ## Rychlý start
 
@@ -14,7 +14,7 @@ Nainstalujte [[Bezobslužný Sync|Obsidian Headless]] **(otevřená beta)** pro 
 > 1. Vždy si před začátkem zálohujte data pro případ, že by se stalo něco neočekávaného.
 > 2. Nepoužívejte *současně* synchronizaci desktopové aplikace a bezobslužný Sync na stejném zařízení, protože to může způsobit konflikty dat. Na každém zařízení používejte pouze jednu metodu synchronizace.
 
-Nainstalujte [[Bezobslužný Sync|Obsidian Headless]] **(otevřená beta)**:
+Nainstalujte [[Obsidian Headless]] **(otevřená beta)**:
 
 ```shell
 npm install -g obsidian-headless

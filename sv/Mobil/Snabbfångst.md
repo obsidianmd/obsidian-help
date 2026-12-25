@@ -118,7 +118,7 @@ Röstfångst kan transkribera tal på följande språk. Vissa enheter stöder f�
 
 För att fånga text:
 
-1. Lägg till widgeten **Snabbfångst** på din hemskärm, eller lägg till en av **Snabbfångst**-[[Android#Quick Settings tiles|snabbinställningspanelerna]] (**Snabbfångst 1** till **Snabbfångst 4**) i din aviseringsrullgardin.
+1. Lägg till widgeten **Snabbfångst** på din hemskärm, eller lägg till en av **Snabbfångst**-[[Android#Paneler för snabbinställningar|snabbinställningspanelerna]] (**Snabbfångst 1** till **Snabbfångst 4**) i din aviseringsrullgardin.
 2. Tryck på widgeten eller snabbinställningspanelen för att öppna Snabbfångst.
 3. Skriv din text.
 4. För att ändra var texten sparas, tryck på fångstplatsen längst upp på skärmen och välj en annan plats.

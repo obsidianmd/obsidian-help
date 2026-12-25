@@ -19,7 +19,7 @@ Aby osadzić notatkę:
 ![[Łącza wewnętrzne]]
 ```
 
-Możesz również osadzać łącza do [[Łącza wewnętrzne#Link do nagłówka w notatce|nagłówków]] i [[Łącza wewnętrzne#Link do bloku w notatce|bloków]].
+Możesz również osadzać łącza do [[Łącza wewnętrzne#Łącze do nagłówka w notatce|nagłówków]] i [[Łącza wewnętrzne#Łącze do bloku w notatce|bloków]].
 
 ```md
 ![[Łącza wewnętrzne#^b15695]]
@@ -56,6 +56,16 @@ Możesz również osadzić obraz hostowany zewnętrznie, używając łącza w fo
 ```
 
 ![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
+
+### Odwracanie kolorów obrazu w trybie ciemnym
+
+Dodaj `#invert` do celu łącza, aby odwrócić kolory obrazu w trybie ciemnym. Dzięki temu czarny tusz na przezroczystym tle pozostaje czytelny, na przykład w rysunkach lub diagramach.
+
+```md
+![[Drawing.png#invert]]
+```
+
+Aby jednocześnie ustawić szerokość, dodaj ją po `#invert`. Na przykład `![[Drawing.png#invert|300]]`.
 
 ## Osadzanie pliku audio w notatce
 
@@ -108,7 +118,7 @@ Aby osadzić [[Tablica|Canvas]]:
 
 ## Osadzanie listy w notatce
 
-Aby osadzić listę z innej notatki, najpierw dodaj [[Łącza wewnętrzne#Link do bloku w notatce|identyfikator bloku]] do swojej listy:
+Aby osadzić listę z innej notatki, najpierw dodaj [[Łącza wewnętrzne#Łącze do bloku w notatce|identyfikator bloku]] do swojej listy:
 
 ```md
 

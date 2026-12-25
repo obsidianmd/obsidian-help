@@ -42,7 +42,7 @@ Untuk mengubah wilayah brankas jarak jauh Anda, Anda perlu membuat ulang vault A
 
 ![[Menyiapkan Obsidian Sync#Memutuskan koneksi dari brankas jarak jauh]]
 
-Jika Anda menggunakan [[Paket dan batas penyimpanan|Paket Standard]], Anda juga perlu [[Menyiapkan Obsidian Sync#Menghapus brankas jarak jauh|menghapus brankas jarak jauh Anda]] sebelum melanjutkan.
+Jika Anda menggunakan [[Paket dan batas penyimpanan|Paket Standard]], Anda juga perlu [[Menyiapkan Obsidian Sync#Hapus brankas jarak jauh|menghapus brankas jarak jauh Anda]] sebelum melanjutkan.
 
 ![[Menyiapkan Obsidian Sync#Membuat brankas jarak jauh baru]]
 
@@ -50,10 +50,10 @@ Jika Anda menggunakan [[Paket dan batas penyimpanan|Paket Standard]], Anda juga 
 
 Setelah brankas jarak jauh baru selesai disinkronkan di perangkat pertama Anda, alihkan setiap perangkat lain yang menggunakan brankas jarak jauh lama. Kerjakan satu perangkat pada satu waktu.
 
-1. Di perangkat tersebut, [[Menyiapkan Obsidian Sync#Memutuskan koneksi dari brankas jarak jauh|putuskan koneksi dari brankas jarak jauh lama]].
-2. [[Menyiapkan Obsidian Sync#Menyinkronkan brankas jarak jauh di perangkat lain|Hubungkan ke brankas jarak jauh baru]]. Jangan pilih **Mulai menyinkronkan** dulu.
+1. Di perangkat tersebut, [[Menyiapkan Obsidian Sync#Putuskan koneksi dari brankas jarak jauh|putuskan koneksi dari brankas jarak jauh lama]].
+2. [[Menyiapkan Obsidian Sync#Sinkronisasi brankas jarak jauh di perangkat lain|Hubungkan ke brankas jarak jauh baru]]. Jangan pilih **Mulai menyinkronkan** dulu.
 3. Atur **Sinkronisasi selektif**, **Sinkronkan konfigurasi vault**, dan **Folder yang dikecualikan** agar sesuai dengan pengaturan yang Anda catat untuk perangkat ini.
 4. Mulai ulang Obsidian. Di seluler atau tablet, Anda mungkin perlu menutup paksa aplikasi.
 5. Pilih **Mulai menyinkronkan** atau **Lanjutkan**, dan tunggu hingga Sync selesai sebelum Anda beralih ke perangkat berikutnya.
 
-Selain itu, Anda dapat [[Menyiapkan Obsidian Sync#Menghapus brankas jarak jauh|menghapus brankas jarak jauh lama Anda]] setelah Anda mengonfirmasi transisi ke brankas jarak jauh baru dan wilayahnya.
+Selain itu, Anda dapat [[Menyiapkan Obsidian Sync#Hapus brankas jarak jauh|menghapus brankas jarak jauh lama Anda]] setelah Anda mengonfirmasi transisi ke brankas jarak jauh baru dan wilayahnya.

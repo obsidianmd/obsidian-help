@@ -50,7 +50,7 @@ Aby synchronizować z nowym zdalnym sejfem, wykonaj następujące kroki:
 
 1. Otwórz **[[Ustawienia]] → Sync**.
 2. Wybierz **Zarządzaj** obok **Zdalny sejf**.
-3. Wybierz **Stwórz nowy sejf** i postępuj zgodnie z instrukcjami, aby go utworzyć. Jeśli zabraknie Ci sejfów, możesz najpierw [[Konfiguracja Obsidian Sync#Rozłączanie ze zdalnym sejfem|rozłączyć się]] z bieżącym zdalnym sejfem i [[Konfiguracja Obsidian Sync#Usuwanie zdalnego sejfu|usunąć]] go.
+3. Wybierz **Stwórz nowy sejf** i postępuj zgodnie z instrukcjami, aby go utworzyć. Jeśli zabraknie Ci sejfów, możesz najpierw [[Konfiguracja Obsidian Sync#Rozłącz ze zdalnym sejfem|rozłączyć się]] z bieżącym zdalnym sejfem i [[Konfiguracja Obsidian Sync#Usuń zdalny sejf|usunąć]] go.
 4. Skonfiguruj wykluczone pliki, zanim rozpoczniesz synchronizację z nowym zdalnym sejfem.
 5. Uruchom ponownie Obsidian, aby zastosować zmiany.
 6. Otwórz **[[Ustawienia]] → Sync**.

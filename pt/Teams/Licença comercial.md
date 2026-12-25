@@ -23,7 +23,7 @@ Se precisar de uma fatura para esta transação, pode [[Introdução a licenças
 
 **Comprar usando uma ordem de compra**
 
-Para compras usando uma ordem de compra (PO), contacte o [[Ajuda e suporte#Contactar o suporte Obsidian|suporte Obsidian]].
+Para compras usando uma ordem de compra (PO), contacte o [[Ajuda e suporte#Contactar o suporte do Obsidian|suporte Obsidian]].
 
 A sua PO deve incluir:
 
@@ -49,7 +49,7 @@ Para aplicar opcionalmente uma licença comercial à sua instalação do Obsidia
 
 ## Organizações apoiantes
 
-Se a sua organização comprou pelo menos 25 licenças comerciais, pode solicitar ser destacada como uma [organização apoiante](https://obsidian.md/enterprise/). Se deseja que a sua organização seja adicionada ou removida da página, por favor [[Ajuda e suporte#Contactar o suporte Obsidian|contacte o suporte Obsidian]].
+Se a sua organização comprou pelo menos 25 licenças comerciais, pode solicitar ser destacada como uma [organização apoiante](https://obsidian.md/enterprise/). Se deseja que a sua organização seja adicionada ou removida da página, por favor [[Ajuda e suporte#Contactar o suporte do Obsidian|contacte o suporte Obsidian]].
 
 O seu logótipo deve ser fornecido como um ficheiro SVG, preenchendo um quadrado de 32 por 32 píxeis, e usando apenas branco, sem cor de fundo.
 

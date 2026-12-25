@@ -21,7 +21,7 @@ Een **opdracht** is een actie die kan worden uitgevoerd door deze te selecteren 
 
 ## Voormetadata
 
-Voormetadata is een manier om [[#eigenschap|eigenschappen]] te definiëren door [YAML](https://yaml.org/) of [JSON](https://www.json.org/) bovenaan de notitie toe te voegen. Zie ook [[Eigenschappen#Eigenschappenformaat|Eigenschappenformaat]].
+Voormetadata is een manier om [[#eigenschap|eigenschappen]] te definiëren door [YAML](https://yaml.org/) of [JSON](https://www.json.org/) bovenaan de notitie toe te voegen. Zie ook [[Eigenschappen#Eigenschapindeling|Eigenschappenformaat]].
 
 ## Grafiek
 
@@ -52,7 +52,7 @@ Een **notitie** is een Markdown-bestand in een [[#kluis]].
 Een **plug-in** breidt Obsidian uit met extra functies.
 
 - [[Ingebouwde plug-ins]] zijn geschreven door het Obsidian-team en standaard inbegrepen.
-- [[Communityplug-ins]] zijn geschreven door externe plug-inontwikkelaars en moeten [[Communityplug-ins#Een community-plugin installeren|geïnstalleerd]] worden voordat je ze kunt gebruiken.
+- [[Communityplug-ins]] zijn geschreven door externe plug-inontwikkelaars en moeten [[Communityplug-ins#Een communityplug-in installeren|geïnstalleerd]] worden voordat je ze kunt gebruiken.
 
 Je kunt [je eigen plug-in bouwen](https://docs.obsidian.md/Plugins/Getting+started/Build+a+plugin).
 

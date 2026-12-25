@@ -63,8 +63,8 @@ Poți declanșa șabloane pe baza datelor [schema.org](https://schema.org/) prez
 - `schema:@Recipe.name` se va potrivi cu paginile unde `@Recipe.name` este prezent.
 - `schema:@Recipe.name=Cookie` se va potrivi cu paginile unde `@Recipe.name` este „Cookie".
 
-Valorile schema.org pot fi de asemenea folosite pentru a [[Variabile#Schema.org variables|popula automat date în șabloane]].
+Valorile schema.org pot fi de asemenea folosite pentru a [[Variabile#Variabile Schema.org|popula automat date în șabloane]].
 
 ### Contextul Interpreter
 
-Când [[Interpretor|Interpreter]] este activat, poți folosi [[Variabile#Prompt variables|variabile prompt]] pentru a extrage conținutul paginii folosind limbaj natural. Pentru fiecare șablon poți defini [[Interpretor#Context|contextul]] la care Interpreter are acces.
+Când [[Interpretor|Interpreter]] este activat, poți folosi [[Variabile#Variabile prompt|variabile prompt]] pentru a extrage conținutul paginii folosind limbaj natural. Pentru fiecare șablon poți defini [[Interpretor#Context|contextul]] la care Interpreter are acces.

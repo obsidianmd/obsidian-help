@@ -118,7 +118,7 @@ Hlasové zachycení může přepisovat řeč v následujících jazycích. Někt
 
 Zachycení textu:
 
-1. Přidejte widget **Rychlé zachycení** na domovskou obrazovku nebo přidejte jednu z dlaždic **Rychlé zachycení** [[Android#Dlaždice Rychlého nastavení|Rychlého nastavení]] (**Rychlé zachycení 1** až **Rychlé zachycení 4**) do oznamovací lišty.
+1. Přidejte widget **Rychlé zachycení** na domovskou obrazovku nebo přidejte jednu z dlaždic **Rychlé zachycení** [[Android#Dlaždice Rychlých nastavení|Rychlého nastavení]] (**Rychlé zachycení 1** až **Rychlé zachycení 4**) do oznamovací lišty.
 2. Klepněte na widget nebo dlaždici Rychlého nastavení pro otevření Rychlého zachycení.
 3. Zadejte text.
 4. Chcete-li změnit, kam se text uloží, klepněte na umístění zachycení v horní části obrazovky a vyberte jiné umístění.

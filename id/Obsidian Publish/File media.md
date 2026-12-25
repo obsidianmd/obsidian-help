@@ -15,7 +15,7 @@ Saat mengunggah gambar langsung ke Publish, sebaiknya gunakan format `.svg`, `.w
 
 ![[Panduan gaya#Optimisasi]]
 
-Jika Anda menggunakan layanan eksternal untuk menyimpan gambar, kami tetap menyarankan untuk menyesuaikan ukuran gambar sesuai kebutuhan berdasarkan [[Sematkan file#Sematkan gambar di dalam catatan|instruksi penyematan]] kami.
+Jika Anda menggunakan layanan eksternal untuk menyimpan gambar, kami tetap menyarankan untuk menyesuaikan ukuran gambar sesuai kebutuhan berdasarkan [[Sematkan file#Menyematkan gambar di catatan|instruksi penyematan]] kami.
 
 ## PDF
 

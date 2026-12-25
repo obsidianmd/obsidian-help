@@ -274,6 +274,10 @@ translation=Unduh dan pasang Obsidian
 original=iOS and iPadOS
 translation=iOS dan iPadOS
 
+[file.keyboard]
+original=Keyboard
+translation=Papan ketik
+
 [file.language]
 original=Language settings
 translation=Pengaturan bahasa
@@ -305,6 +309,10 @@ translation=Menu opsi lain
 [file.multiple-cursors]
 original=Multiple cursors
 translation=Kursor ganda
+
+[file.navigation]
+original=Navigation
+translation=Navigasi
 
 [file.obsidian]
 original=About Obsidian

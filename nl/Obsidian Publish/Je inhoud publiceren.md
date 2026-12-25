@@ -10,12 +10,12 @@ Deze pagina legt uit hoe je je gepubliceerde inhoud beheert. Zie [[Je site aanpa
 
 - Een Obsidian-account. Als je er nog geen hebt, [schrijf je nu in](https://obsidian.md/auth?returnto=%2Faccount%2Fpublish#signup).
 - Een actief Obsidian Publish-abonnement. Als je er nog geen hebt, neem dan een abonnement via [je accountdashboard](https://obsidian.md/account/publish).
-- De **Publish**-kernplug-in is [[Obsidian Publish instellen#Obsidian Publish inschakelen|ingeschakeld]].
+- De kernplug-in **Publiceren** is [[Obsidian Publish instellen#Obsidian Publish inschakelen|ingeschakeld]].
 - Er is een [[Sites beheren#Een nieuwe site aanmaken|Publish-site]] aangemaakt.
 
 ## Notities publiceren
 
-1. Selecteer in de **werkbalk** de optie **Publiceer veranderingen** ![[lucide-send.svg#icon]].
+1. Open het [[Opdrachtenpaneel]] en voer **Publiceren: Publiceer veranderingen** uit.
 2. Selecteer in het dialoogvenster **Publiceer veranderingen** de optie **NIEUW** om alle niet-gepubliceerde notities te bekijken.
 3. Selecteer de notities die je wilt publiceren.
 4. Selecteer **Publiceren**.
@@ -24,14 +24,14 @@ Deze pagina legt uit hoe je je gepubliceerde inhoud beheert. Zie [[Je site aanpa
 
 Notities blijven in je lokale kluis, ook nadat je ze hebt gedepubliceerd.
 
-1. Selecteer in de **werkbalk** de optie **Publiceer veranderingen** ![[lucide-send.svg#icon]].
+1. Open het [[Opdrachtenpaneel]] en voer **Publiceren: Publiceer veranderingen** uit.
 2. Selecteer in het dialoogvenster **Publiceer veranderingen** de optie **ONGEWIJZIGD** om alle gepubliceerde notities te bekijken.
 3. Selecteer de notities die je wilt depubliceren.
 4. Selecteer **Publiceren**.
 
 ## Een gepubliceerde notitie bijwerken
 
-1. Selecteer in de **werkbalk** de optie **Publiceer veranderingen** ![[lucide-send.svg#icon]].
+1. Open het [[Opdrachtenpaneel]] en voer **Publiceren: Publiceer veranderingen** uit.
 2. Selecteer in het dialoogvenster **Publiceer veranderingen** de optie **GEWIJZIGD** om alle gewijzigde notities sinds de laatste publicatie te bekijken.
 3. Selecteer de notities die je wilt bijwerken.
 4. Selecteer **Publiceren**.
@@ -54,8 +54,8 @@ Stel `publish: true` in in de [[Eigenschappen]] van een notitie om deze automati
 
 Je kunt ook automatisch notities en gekoppelde afbeeldingen in specifieke mappen selecteren door ze als **Geselecteerde** mappen toe te voegen:
 
-1. Selecteer in de **werkbalk** de optie **Publiceer veranderingen** ![[lucide-send.svg#icon]] of open het [[Opdrachtenpaneel]] en typ **Publish: Publiceer veranderingen...**.
-2. Selecteer het pictogram **Publicatiefilters beheren** ![[lucide-filter.svg#icon]].
+1. Open het [[Opdrachtenpaneel]] en voer **Publiceren: Publiceer veranderingen** uit.
+2. Selecteer het icoon **Publicatiefilters beheren** ![[lucide-filter.svg#icon]].
 3. Selecteer in de sectie **Geselecteerde mappen** de optie **Beheren**.
 4. Kies de mappen die je wilt opnemen vanuit de suggestielijst.
 5. De map wordt toegevoegd aan de lijst met geselecteerde mappen.
@@ -67,8 +67,8 @@ Om een notitie in Obsidian Publish te negeren, stel `publish: false` in de [[Eig
 
 Je kunt ook automatisch notities en afbeeldingen in specifieke mappen negeren door ze als **Uitgesloten** mappen toe te voegen:
 
-1. Selecteer in de **werkbalk** de optie **Publiceer veranderingen** ![[lucide-send.svg#icon]] of open het [[Opdrachtenpaneel]] en typ **Publish: Publiceer veranderingen...**.
-2. Selecteer het pictogram **Publicatiefilters beheren** ![[lucide-filter.svg#icon]].
+1. Open het [[Opdrachtenpaneel]] en voer **Publiceren: Publiceer veranderingen** uit.
+2. Selecteer het icoon **Publicatiefilters beheren** ![[lucide-filter.svg#icon]].
 3. Selecteer in de sectie **Uitgesloten mappen** de optie **Beheren**.
 4. Kies de mappen die je wilt uitsluiten vanuit de suggestielijst.
 5. De map wordt toegevoegd aan de uitgesloten lijst.

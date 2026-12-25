@@ -55,7 +55,7 @@ Notatki ze spotkania (Conflicted copy MójMacBook2 202411281430).md
 Plik konfliktu zawiera zmiany z urządzenia, na którym wykryto konflikt. Oryginalny plik zachowuje wersję zdalną. Możesz porównać oba pliki i ręcznie scalić zawartość.
 
 > [!info]+ Sprawdź dziennik synchronizacji
-> Aby sprawdzić, kiedy wystąpiły konflikty, otwórz [[Ikona statusu i komunikaty#Dziennik synchronizacji Sync|Dziennik synchronizacji]]. Filtruj według „Scal konflikty" lub wyszukaj „Conflict".
+> Aby sprawdzić, kiedy wystąpiły konflikty, otwórz [[Ikona statusu i komunikaty#Dziennik aktywności synchronizacji|Dziennik synchronizacji]]. Filtruj według „Scal konflikty" lub wyszukaj „Conflict".
 
 ### Sync usunął notatkę, którą właśnie utworzyłem na dwóch urządzeniach
 
@@ -65,7 +65,7 @@ Jeśli utworzysz notatkę lokalnie na jednym urządzeniu, a w ciągu kilku minut
 
 ### Sync nie synchronizuje moich wtyczek i aktualizacji ustawień
 
-Obsidian [[Najczęściej zadawane pytania#Czy Obsidian Sync odświeża moje ustawienia na żywo?|nie odświeża na żywo wszystkich ustawień]]. Po zaktualizowaniu ustawień lub wtyczek musisz ponownie uruchomić Obsidian na innych urządzeniach, aby zobaczyć zmiany. Na urządzeniach mobilnych może być konieczne wymuszenie zamknięcia aplikacji.
+Obsidian [[Najczęściej zadawane pytania#Czy Obsidian Sync automatycznie przeładowuje moje ustawienia?|nie odświeża na żywo wszystkich ustawień]]. Po zaktualizowaniu ustawień lub wtyczek musisz ponownie uruchomić Obsidian na innych urządzeniach, aby zobaczyć zmiany. Na urządzeniach mobilnych może być konieczne wymuszenie zamknięcia aplikacji.
 
 > [!example]- Zmiana motywu
 > - Na głównym urządzeniu (zwykle komputerze) zmieniasz motyw z niestandardowego z powrotem na domyślny.
@@ -84,7 +84,7 @@ Inną częstą przyczyną jest podwójna synchronizacja. Dzieje się tak, gdy Ob
 
 ---
 
-Wreszcie, może się to zdarzyć, gdy przywrócisz plik na jednym urządzeniu, a następnie zostanie on usunięty z drugiego urządzenia. Dzieje się tak, gdy nazwa pliku zawiera [[Ikona statusu i komunikaty#Pominięte komunikaty|niedozwolone znaki]].
+Wreszcie, może się to zdarzyć, gdy przywrócisz plik na jednym urządzeniu, a następnie zostanie on usunięty z drugiego urządzenia. Dzieje się tak, gdy nazwa pliku zawiera [[Ikona statusu i komunikaty#Wiadomości o pominięciach|niedozwolone znaki]].
 
 ## Android
 

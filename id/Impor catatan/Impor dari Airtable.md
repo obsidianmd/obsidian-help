@@ -70,11 +70,11 @@ Airtable/
 ```
 
 - Satu catatan per rekaman, dengan bidang utama sebagai judul catatan, dan bidang lainnya sebagai [[Properti|properti]].
-- Satu file `.base` per tabel, dengan setiap tampilan Airtable dipetakan ke [[Tampilan|tampilan Basis]]:
+- Satu file `.base` per tabel, dengan setiap tampilan Airtable dipetakan ke [[Bases/Tampilan|tampilan Basis]]:
 	- **Grid** menjadi [[Tampilan tabel]].
 	- **Gallery** menjadi [[Tampilan kartu]].
 	- **List** menjadi [[Tampilan daftar]].
-	- **Kanban** menjadi [[Tampilan kanban]] di Obsidian 1.14 dan yang lebih baru. Airtable tidak menyebutkan bidang mana yang digunakan untuk pengelompokan kanban, jadi [[Tampilan kanban#Kelompokkan kartu ke dalam kolom|pilih properti untuk pengelompokan]] setelah mengimpor. Mengimpor ulang akan mempertahankan pilihan Anda.
+	- **Kanban** menjadi [[Tampilan kanban]] di Obsidian 1.14 dan yang lebih baru. Airtable tidak menyebutkan bidang mana yang digunakan untuk pengelompokan kanban, jadi [[Tampilan kanban#Mengelompokkan kartu ke dalam kolom|pilih properti untuk pengelompokan]] setelah mengimpor. Mengimpor ulang akan mempertahankan pilihan Anda.
 - Tipe bidang Airtable dipetakan ke tipe properti Obsidian, tanpa menimpa tipe yang sudah Anda atur.
 - Rekaman yang ditautkan menjadi tautan ke catatan yang sesuai.
 - Lampiran diunduh ke brankas Anda menggunakan pengaturan brankas Anda.

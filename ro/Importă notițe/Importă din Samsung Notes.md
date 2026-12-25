@@ -11,11 +11,11 @@ Samsung Notes salvează fiecare notiță ca fișier Samsung Notes (`.sdocx`).
 
 1. Deschide Samsung Notes pe telefonul sau tableta ta.
 2. Apasă lung pe o notiță, apoi selectează fiecare notiță pe care vrei să o exporți.
-3. Apasă pe **Salvează ca fișier**, apoi alege **Samsung Notes file**.
+3. Apasă pe **Salvează ca fișier**, apoi alege **Fișier Samsung Notes**.
 4. Alege un director și apasă **Salvează**.
 5. Mută fișierele `.sdocx` pe dispozitivul unde folosești Obsidian, de exemplu cu un cablu USB, Quick Share sau un serviciu de stocare în cloud.
 
-Dacă ai multe fișiere, le poți pune într-un fișier `.zip` și să-l importezi pe acesta. Samsung Notes nu include directoarele sale în fișierele pe care le salvează, dar Importatorul păstrează directoarele din interiorul fișierului `.zip`. Pentru a-ți menține notițele organizate, salvează notițele din fiecare director Samsung Notes într-un director cu același nume înainte de a le arhiva.
+Dacă ai multe fișiere, le poți pune într-un fișier `.zip` și poți importa doar arhiva. Samsung Notes nu include directoarele sale în fișierele pe care le salvează, dar Importatorul păstrează directoarele din interiorul fișierului `.zip`. Pentru a-ți menține notițele organizate, salvează notițele din fiecare director Samsung Notes într-un director cu același nume înainte de a le arhiva.
 
 ## Importă datele din Samsung Notes în Obsidian
 
@@ -24,7 +24,7 @@ Vei avea nevoie de modulul oficial Obsidian [[Importator]], pe care îl poți [i
 1. Deschide **[[Setări]]**.
 2. Mergi la **Module comunitare** și [instalează Importator](obsidian://show-plugin?id=obsidian-importer).
 3. Activează modulul Importator.
-4. Deschide modulul **Importator** folosind paleta de comenzi sau pictograma din panglică.
+4. Deschide Importatorul din Setări sau folosind [[Paleta de comenzi]].
 5. La **Format fișier**, alege **Samsung Notes (.sdocx)**.
 6. Selectează fișierele `.sdocx` sau un fișier `.zip` care le conține.
 7. Selectează **Importă** pentru a revizui șablonul generat și a previzualiza exemple din notițele tale.

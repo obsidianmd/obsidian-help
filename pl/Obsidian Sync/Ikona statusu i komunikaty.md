@@ -44,7 +44,7 @@ Dziennik kategoryzuje wiadomości na następujące typy:
 
 Możesz filtrować dziennik synchronizacji według **Wszystkie**, **Błędy**, **Pominięto** i **Scal konflikty**. Dodatkowo możesz przeszukiwać dziennik synchronizacji za pomocą pola wyszukiwania w oknie Sync.
 
-> [!summary] Poniżej zamieściliśmy niektóre z wiadomości, które prawdopodobnie napotkałeś. Lista nie jest wyczerpująca. Jeśli doświadczasz problemu i masz wiadomość z dziennika synchronizacji, co do której nie masz pewności, [[Pomoc i wsparcie#Kontakt z pomocą techniczną Obsidian|skontaktuj się z pomocą techniczną Obsidian]].
+> [!summary] Poniżej zamieściliśmy niektóre z wiadomości, które prawdopodobnie napotkałeś. Lista nie jest wyczerpująca. Jeśli doświadczasz problemu i masz wiadomość z dziennika synchronizacji, co do której nie masz pewności, [[Pomoc i wsparcie#Kontakt ze wsparciem Obsidian|skontaktuj się z pomocą techniczną Obsidian]].
 
 ### Wiadomości ogólne
 
@@ -56,7 +56,7 @@ Obsidian próbuje połączyć się z [[Obsidian Sync/Bezpieczeństwo i prywatno�
 **Connected to server. Detecting changes...**  
 Obsidian nawiązał połączenie i porównuje sejf lokalny ze zdalnym sejfem, aby określić, czy potrzebne są zmiany.
 
-> [!info] Ta wiadomość może również wskazywać na inne potencjalne problemy z Sync. Jeśli widzisz ją wielokrotnie i uważasz, że nadal są elementy do synchronizacji, [[Pomoc i wsparcie#Kontakt z pomocą techniczną Obsidian|skontaktuj się z pomocą techniczną Obsidian]].
+> [!info] Ta wiadomość może również wskazywać na inne potencjalne problemy z Sync. Jeśli widzisz ją wielokrotnie i uważasz, że nadal są elementy do synchronizacji, [[Pomoc i wsparcie#Kontakt ze wsparciem Obsidian|skontaktuj się z pomocą techniczną Obsidian]].
 
 **Fully synced**  
 - Sejf lokalny i zdalny są w pełni zsynchronizowane.
@@ -112,7 +112,7 @@ Ten błąd może wystąpić w następujących przypadkach:
 2. Subskrypcja synchronizacji była nieaktywna przez ponad 30 dni, co spowodowało usunięcie zdalnego sejfu.
 3. Subskrypcja została anulowana lub zwrócona, co spowodowało usunięcie zdalnego sejfu.
 
-W takich przypadkach musisz [[Konfiguracja Obsidian Sync#Rozłączanie ze zdalnym sejfem|rozłączyć się ze zdalnym sejfem]] i [[Konfiguracja Obsidian Sync#Tworzenie nowego zdalnego sejfu|utworzyć nowy zdalny sejf]], upewniając się, że Twoje lokalne dane są zachowane.
+W takich przypadkach musisz [[Konfiguracja Obsidian Sync#Rozłącz ze zdalnym sejfem|rozłączyć się ze zdalnym sejfem]] i [[Konfiguracja Obsidian Sync#Utwórz nowy zdalny sejf|utworzyć nowy zdalny sejf]], upewniając się, że Twoje lokalne dane są zachowane.
 
 **Failed to authenticate: Your subscription to Obsidian Sync has expired**  
 Twoje konto jest teraz w pełni wygasłe, ponieważ nie udało nam się przetworzyć płatności z zapisanej metody płatności.

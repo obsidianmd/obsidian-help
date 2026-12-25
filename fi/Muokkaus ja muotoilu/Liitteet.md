@@ -16,6 +16,26 @@ Voit lisätä liitteitä holviisi useilla tavoilla. Vain [[Hyväksytyt tiedostom
  > [!todo]- Liitteiden lataaminen holvin kansioon
  > Voit ladata liitteen suoraan holviisi, esimerkiksi jos [[Tuo muistiinpanoja#Lisää muotoja|tuot selaimestasi]] tai muista sovelluksista, jotka tallentavat tiedostoja suoraan tiedostojärjestelmääsi.
 
+## Liitteen lisääminen mobiililaitteella
+
+Kun muokkaat muistiinpanoa, valitse **Lisää liite** ![[lucide-paperclip.svg#icon]] [[Näppäimistö#Muokkaimen työkalupalkki|muokkaimen työkalupalkista]] ja valitse sitten, mitä haluat lisätä:
+
+- **Tiedostot** — Valitse tiedostoja laitteeltasi.
+- **Piirros** — Piirrä kynällä, tussilla ja pyyhekumilla. Androidilla vaaditaan versio 7 tai uudempi.
+- **Skannaa** — Skannaa paperiasiakirjoja kamerallasi. Androidilla vaaditaan Google Play -palvelut.
+- **Kamera** — Ota kuva.
+- **Kuvat** — Valitse yksi tai useampia kuvia kirjastostasi.
+
+Obsidian tallentaa tiedoston liitteiden oletussijaintiin ja upottaa sen muistiinpanoon.
+
+### Piirros
+
+Piirrokset tallennetaan kuvina. Obsidian lisää upotteeseen `#invert`-tunnisteen, jotta musta muste pysyy luettavana tummassa tilassa. Katso [[Upota tiedostoja#Kuvan värien kääntäminen tummassa tilassa|Käännä kuvan värit tummassa tilassa]].
+
+### Asiakirjan skannaaminen
+
+Kun olet skannannut sivut, valitse **Tallenna PDF-tiedostona** säilyttääksesi ne yhtenä tiedostona tai **Tallenna kuvina** tallentaaksesi jokaisen sivun erikseen.
+
 ## Liitteiden oletussijainnin muuttaminen
 
 Oletuksena liitteet lisätään holvin juurikansioon.

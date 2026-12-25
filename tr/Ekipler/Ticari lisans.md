@@ -23,7 +23,7 @@ Bu işlem için bir faturaya ihtiyacınız varsa, [[Lisanslar ve ödemeye giriş
 
 **Satın alma siparişi kullanarak satın alma**
 
-Satın alma siparişi (PO) ile yapılacak alımlar için [[Yardım ve destek#Obsidian destek ile iletişime geçin|Obsidian destek]] ile iletişime geçin.
+Satın alma siparişi (PO) ile yapılacak alımlar için [[Yardım ve destek#Obsidian desteğiyle iletişime geçin|Obsidian destek]] ile iletişime geçin.
 
 Satın alma siparişiniz şunları içermelidir:
 
@@ -49,7 +49,7 @@ Ticari lisansı isteğe bağlı olarak Obsidian kurulumunuza uygulamak için aş
 
 ## Destekleyen kuruluşlar
 
-Kuruluşunuz en az 25 ticari lisans satın aldıysa, [destekleyen kuruluş](https://obsidian.md/enterprise/) olarak yer almak için başvurabilirsiniz. Kuruluşunuzun sayfaya eklenmesini veya sayfadan kaldırılmasını istiyorsanız, lütfen [[Yardım ve destek#Obsidian destek ile iletişime geçin|Obsidian destek ile iletişime geçin]].
+Kuruluşunuz en az 25 ticari lisans satın aldıysa, [destekleyen kuruluş](https://obsidian.md/enterprise/) olarak yer almak için başvurabilirsiniz. Kuruluşunuzun sayfaya eklenmesini veya sayfadan kaldırılmasını istiyorsanız, lütfen [[Yardım ve destek#Obsidian desteğiyle iletişime geçin|Obsidian destek ile iletişime geçin]].
 
 Logonuz, 32 x 32 piksellik bir kareyi dolduran, yalnızca beyaz renk kullanan ve arka plan rengi içermeyen bir SVG dosyası olarak sağlanmalıdır.
 

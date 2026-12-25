@@ -10,12 +10,12 @@ Denna sida förklarar hur du hanterar ditt publicerade innehåll. För att lära
 
 - Ett Obsidian-konto. Om du inte har ett, [registrera dig nu](https://obsidian.md/auth?returnto=%2Faccount%2Fpublish#signup).
 - En aktiv Obsidian Publish-prenumeration. Om du inte har en, prenumerera från [din kontopanel](https://obsidian.md/account/publish).
-- Kärntillägget **Publish** är [[Konfigurera Obsidian Publish#Aktivera Obsidian Publish|aktiverat]].
-- En [[Hantera webbplatser#Skapa en ny webbplats|Publish-webbplats]] har skapats.
+- Grundtillägget **Publicera** är [[Konfigurera Obsidian Publish#Aktivera Obsidian Publish|aktiverat]].
+- En [[Hantera webbplatser#Skapa en ny webbplats|webbplats för Obsidian Publish]] har skapats.
 
 ## Publicera anteckningar
 
-1. I **Ribbon**, välj **Publicera ändringar** ![[lucide-send.svg#icon]].
+1. Öppna [[Kommandopalett|kommandopaletten]] och kör **Publicera: Publicera ändringar ...**.
 2. I dialogrutan **Publicera ändringar**, välj **NY** för att visa alla opublicerade anteckningar.
 3. Välj de anteckningar du vill publicera.
 4. Välj **Publicera**.
@@ -24,19 +24,19 @@ Denna sida förklarar hur du hanterar ditt publicerade innehåll. För att lära
 
 Anteckningar finns kvar i ditt lokala valv även efter att du avpublicerar dem.
 
-1. I **Ribbon**, välj **Publicera ändringar** ![[lucide-send.svg#icon]].
+1. Öppna [[Kommandopalett|kommandopaletten]] och kör **Publicera: Publicera ändringar ...**.
 2. I dialogrutan **Publicera ändringar**, välj **OFÖRÄNDRADE** för att visa alla publicerade anteckningar.
 3. Välj de anteckningar du vill avpublicera.
 4. Välj **Publicera**.
 
 ## Uppdatera en publicerad anteckning
 
-1. I **Ribbon**, välj **Publicera ändringar** ![[lucide-send.svg#icon]].
-2. I dialogrutan **Publicera ändringar**, välj **ÄNDRINGAR** för att visa alla modifierade anteckningar sedan senaste publiceringen.
+1. Öppna [[Kommandopalett|kommandopaletten]] och kör **Publicera: Publicera ändringar ...**.
+2. I dialogrutan **Publicera ändringar**, välj **ÄNDRADE** för att visa alla modifierade anteckningar sedan senaste publiceringen.
 3. Välj de anteckningar du vill uppdatera.
 4. Välj **Publicera**.
 
-> [!hint] Radering av omdöpta eller borttagna anteckningar och bilder från Publish sker i detta steg. Du måste manuellt markera kryssrutan för att radera dessa data, eftersom den inte väljs automatiskt av säkerhetsskäl.
+> [!hint] Radering av omdöpta eller borttagna anteckningar och bilder från Obsidian Publish sker i detta steg. Du måste manuellt markera kryssrutan för att radera dessa data, eftersom den inte väljs automatiskt av säkerhetsskäl.
 
 ## Publicera länkade data
 
@@ -54,7 +54,7 @@ Ange `publish: true` i [[Egenskaper]] för en anteckning för att automatiskt in
 
 Du kan också automatiskt välja anteckningar och länkade bilder i specifika mappar genom att lägga till dem som **Inkluderade** mappar:
 
-1. I **Ribbon**, välj **Publicera ändringar** ![[lucide-send.svg#icon]] eller öppna [[Kommandopalett|kommandopaletten]] och skriv **Publish: Publicera ändringar...**.
+1. Öppna [[Kommandopalett|kommandopaletten]] och kör **Publicera: Publicera ändringar ...**.
 2. Välj ikonen **Hantera publiceringsfilter** ![[lucide-filter.svg#icon]].
 3. I avsnittet **Inkluderade mappar**, välj **Hantera**.
 4. Välj de mappar du vill inkludera från förslagslistan.
@@ -67,7 +67,7 @@ För att ignorera en anteckning i Obsidian Publish, ange `publish: false` i [[Eg
 
 Du kan också automatiskt ignorera anteckningar och bilder i specifika mappar genom att lägga till dem som **Exkluderade** mappar:
 
-1. I **Ribbon**, välj **Publicera ändringar** ![[lucide-send.svg#icon]] eller öppna [[Kommandopalett|kommandopaletten]] och skriv **Publish: Publicera ändringar...**.
+1. Öppna [[Kommandopalett|kommandopaletten]] och kör **Publicera: Publicera ändringar ...**.
 2. Välj ikonen **Hantera publiceringsfilter** ![[lucide-filter.svg#icon]].
 3. I avsnittet **Exkluderade mappar**, välj **Hantera**.
 4. Välj de mappar du vill exkludera från förslagslistan.

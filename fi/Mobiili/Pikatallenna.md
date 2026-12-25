@@ -118,7 +118,7 @@ Voit muuttaa äänikaappauksen asetuksia napauttamalla rataskuvaketta näytön y
 
 Tekstin tallentaminen:
 
-1. Lisää **Pikatallenna**-widget aloitusnäytölle tai lisää yksi **Pikatallenna**-[[Android#Pika-asetusruudut|pika-asetusruuduista]] (**Pikatallenna 1** – **Pikatallenna 4**) ilmoitusalueelle.
+1. Lisää **Pikatallenna**-widget aloitusnäytölle tai lisää yksi **Pikatallenna**-[[Android#Pika-asetusten ruudut|pika-asetusruuduista]] (**Pikatallenna 1** – **Pikatallenna 4**) ilmoitusalueelle.
 2. Avaa pikatallenna napauttamalla widgetiä tai pika-asetusruutua.
 3. Kirjoita tekstisi.
 4. Voit muuttaa tallennuskohdetta napauttamalla tallennuskohteen nimeä näytön yläreunassa ja valitsemalla toisen kohteen.

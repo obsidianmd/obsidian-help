@@ -16,11 +16,31 @@ Je kunt op meerdere manieren bijlagen aan je kluis toevoegen. Alleen [[Geaccepte
  > [!todo]- Bijlagen downloaden naar kluismap
  > Je kunt een bijlage rechtstreeks naar je kluis downloaden, bijvoorbeeld als je [[Notities importeren#Meer formaten|importeert vanuit je browser]], of vanuit andere apps die bestanden rechtstreeks op je bestandssysteem opslaan.
 
+## Een bijlage toevoegen op mobiel
+
+Selecteer tijdens het bewerken van een notitie **Bijlage invoegen** ![[lucide-paperclip.svg#icon]] in de [[Toetsenbord#Editorwerkbalk|editorwerkbalk]] en kies vervolgens wat je wilt toevoegen:
+
+- **Bestanden** — Kies bestanden van je apparaat.
+- **Tekening** — Schets met een pen, markeerstift en gum. Op Android is versie 7 of hoger vereist.
+- **Scannen** — Scan papieren documenten met je camera. Op Android zijn Google Play-services vereist.
+- **Camera** — Maak een foto.
+- **Foto's** — Kies een of meer foto's uit je bibliotheek.
+
+Obsidian slaat het bestand op op je standaard bijlagelocatie en sluit het in de notitie in.
+
+### Tekenen
+
+Tekeningen worden opgeslagen als afbeeldingen. Obsidian voegt `#invert` toe aan de insluiting, zodat zwarte inkt leesbaar blijft in de donkere modus. Zie [[Bestanden insluiten#Een afbeelding inverteren in donkere modus|Een afbeelding inverteren in donkere modus]].
+
+### Een document scannen
+
+Nadat je de pagina's hebt gescand, kies je **Opslaan als PDF** om ze in één bestand te bewaren, of **Opslaan als afbeeldingen** om elke pagina apart op te slaan.
+
 ## Standaard bijlagelocatie wijzigen
 
 Standaard worden bijlagen toegevoegd aan de hoofdmap van je kluis.
 
-Je kunt de standaard bijlagelocatie wijzigen via **[[Instellingen]] → Bestanden & Koppelingen → Standaard locatie voor nieuwe bijlagen**.
+Je kunt de standaard bijlagelocatie wijzigen via **[[Instellingen]] → Bestanden & Links → Standaardlocatie voor nieuwe bijlagen**.
 
 - **Kluis root** voegt de bijlage toe aan de hoofdmap van je kluis.
 - **In de onderstaande map** voegt de bijlage toe aan een opgegeven map.

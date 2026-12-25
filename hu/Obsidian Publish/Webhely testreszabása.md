@@ -5,7 +5,7 @@ description: 'Ismerd meg, hogyan szabhatod testre az Obsidian Publish webhelyed 
 ---
 Ez az oldal bemutatja, hogyan szabhatod testre az [[Bevezetés az Obsidian Publish-be|Obsidian Publish]] webhelyed megjelenését és működését.
 
-## Statikus eszközök
+## Statikus fájlok
 
 A webhelyedet testreszabhatod az alábbi fájlok [[Tartalom publikálása#Jegyzetek publikálása|publikálásával]]:
 
@@ -44,7 +44,7 @@ A faviconokat rugalmasan elhelyezheted a széfen belül bárhová, amennyiben pu
 Közösségi téma használatához a webhelyeden:
 
 1. Nyisd meg a széfedet az operációs rendszered alapértelmezett fájlkezelőjében.
-2. Navigálj a széf beállítások mappájába (alapértelmezés: `.obsidian`).
+2. Navigálj a széf beállítási mappájába (alapértelmezés: `.obsidian`).
 3. Nyisd meg a `themes` mappát.
 4. Másold ki a CSS-fájlt ahhoz a témához, amelyet használni szeretnél.
 5. Illeszd be a fájlt a széfed gyökérmappájába.
@@ -53,7 +53,7 @@ Közösségi téma használatához a webhelyeden:
 
 **Megjegyzések:**
 
-- Ha a stílus nem frissül néhány percen belül, próbáld meg törölni a böngésző gyorsítótárát.
+- Ha a stílus nem frissül néhány percen belül, próbáld meg frissíteni a böngésző gyorsítótárát.
 - A világos és sötét mód között a [[Webhelyek kezelése#Webhely beállításainak megtekintése|webhely beállításaiban]] válthatsz.
 - Sok közösségi téma a **Style Settings** bővítményt használja egyéni stílusok beállításához, de ezek a beállítások nem működnek az Obsidian Publish-en.
 
@@ -62,9 +62,9 @@ Közösségi téma használatához a webhelyeden:
 
 ## Felhasználói felület funkcióinak engedélyezése
 
-Számos felhasználói felület funkciót kapcsolhatsz be a webhelyeden, például a gráf nézetet vagy a tartalomjegyzéket.
+A webhelyeden több felületi funkciót is be- és kikapcsolhatsz, például a gráf nézetet vagy a tartalomjegyzéket.
 
-Böngészd az elérhető felhasználói felület funkciókat az **Olvasási élmény** és **Komponensek** szakaszokban a [[Webhelyek kezelése#Webhely beállításainak megtekintése|webhely beállításaiban]].
+Böngészd az elérhető felületi funkciókat a [[Webhelyek kezelése#Webhely beállításainak megtekintése|webhely beállításainak]] **Olvasási élmény** és **Komponensek** szakaszaiban.
 
 ### Navigáció testreszabása
 
@@ -72,7 +72,7 @@ Az Obsidian Publish-ben lehetőséged van testreszabni a fájlok és mappák nav
 
 #### A navigáció testreszabási beállításainak elérése
 
-1. A [[Szalag|szalagon]] válaszd a **Változtatások publikálása** ![[lucide-send.svg#icon]] lehetőséget, vagy nyisd meg a [[Parancspaletta|parancspalettát]] és írd be: **Publish: Publish changes...**
+1. Nyisd meg a [[Parancspaletta|parancspalettát]], és futtasd a **Publikálás: Változtatások publikálása...** parancsot.
 2. A **Változtatások publikálása** párbeszédablakban válaszd a **Webhely beállításainak módosítása** ![[lucide-cog.svg#icon]] lehetőséget.
 3. A **Komponensek beállításai** alatt, a **Navigáció testreszabása** mellett válaszd a **Kezelés** gombot.
 
@@ -98,7 +98,7 @@ Ha vannak olyan jegyzetek vagy mappák, amelyeket publikáltál, de nem szeretn�
 
 A Publish elküldi a navigációs módosításaidat a webhelyedre.
 
-> [!tip] A **Rejtett elemek megjelenítése** jelölőnégyzet bejelölésével megjelenítheted a rejtett fájlokat, amely a **Navigáció előnézete** cím jobb oldalán található.
+> [!tip] A rejtett fájlok megjelenítéséhez jelöld be a **Rejtett elemek megjelenítése** jelölőnégyzetet a **Navigáció előnézete** cím jobb oldalán.
 
 ## GYIK
 

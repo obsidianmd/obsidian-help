@@ -91,7 +91,7 @@ Syntaksi on `{{selector:cssValitsin?attribuutti}}`, jossa `?attribuutti` on vali
 - `{{selector:a.main-link?href}}` palauttaa `main-link`-luokan ankkuritunnisteen `href`-attribuutin.
 - `{{selectorHtml:body|markdown}}` palauttaa koko `body`-elementin HTML:n, muunnettuna Markdown-muotoon `markdown`-[[Suodattimet#HTML-käsittely|suodattimella]].
 - Sisäkkäiset CSS-valitsimet ja yhdistäjät ovat tuettuja, jos tarvitset tarkempaa kohdistamista.
-- Jos useampi elementti vastaa valitsinta, palautetaan taulukko, jota voit käsitellä [[Suodattimet#Taulukot ja oliot|taulukko- ja oliosuodattimilla]] kuten `join` tai `map`.
+- Jos useampi elementti vastaa valitsinta, palautetaan taulukko, jota voit käsitellä [[Suodattimet#Taulukot ja objektit|taulukko- ja oliosuodattimilla]] kuten `join` tai `map`.
 
 Valitsinmuuttujia voidaan käyttää myös suoraan [[Logiikka|pohjatiedostojen logiikassa]]:
 
@@ -101,7 +101,7 @@ Valitsinmuuttujia voidaan käyttää myös suoraan [[Logiikka|pohjatiedostojen l
 
 ## Schema.org-muuttujat
 
-Schema-muuttujilla voidaan poimia tietoja sivun [schema.org](https://schema.org/) JSON-LD-tiedoista. Schema.org-tietoja voidaan myös käyttää [[Obsidian Web Clipper/Mallineet#Schema.org-vastaavuus|pohjatiedoston automaattiseen käynnistämiseen]].
+Schema-muuttujilla voidaan poimia tietoja sivun [schema.org](https://schema.org/) JSON-LD-tiedoista. Schema.org-tietoja voidaan myös käyttää [[Obsidian Web Clipper/Mallineet#Schema.org-täsmäytys|pohjatiedoston automaattiseen käynnistämiseen]].
 
 - `{{schema:@Tyyppi:avain}}` palauttaa avaimen arvon skeemasta.
 - `{{schema:@Tyyppi:vanhempi.lapsi}}` palauttaa sisäkkäisen ominaisuuden arvon.

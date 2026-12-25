@@ -65,4 +65,6 @@ Per mostrare i backlink in una nota:
 1. Apri la [[Riquadro comandi]].
 2. Seleziona **Riferimenti: Attiva/disattiva riferimenti nel documento**.
 
-Oppure, abilita **Riferimenti nel documento** nelle opzioni del plugin Riferimenti per attivare automaticamente i backlink quando apri una nuova nota.
+Su desktop, puoi anche fare clic con il tasto destro sul margine della nota e selezionare **Riferimenti**.
+
+Per mostrare i backlink in ogni nota, attiva **Mostra backlink in fondo alle note** nelle opzioni del plugin Riferimenti.

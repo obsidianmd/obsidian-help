@@ -4,7 +4,7 @@ publish: true
 mobile: true
 description: 'Zobrazenie vlastností je základný doplnok, ktorý pridáva dve zobrazenia v bočnom paneli, pomocou ktorých môžete spravovať vlastnosti.'
 ---
-Vlastnosti je [[Vstavané pluginy|základný plugin]], ktorý pridáva dve zobrazenia v bočnom paneli, ktoré môžete použiť na správu [[Vlastnosti|vlastností]]:
+Vlastnosti je [[Vstavané pluginy|základný plugin]], ktorý pridáva dve zobrazenia v bočnom paneli, ktoré môžete použiť na správu [[Úprava a formátovanie/Vlastnosti|vlastností]]:
 
 - **Vlastnosti súboru** zobrazuje pohľad na vlastnosti aktívnej poznámky.
 - **Všetky vlastnosti** zobrazuje zoznam všetkých vlastností vo vašom trezore a ich typ.

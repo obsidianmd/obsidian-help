@@ -15,7 +15,7 @@ Khi tải hình ảnh trực tiếp lên Publish, tốt nhất nên sử dụng 
 
 ![[Hướng dẫn kiểu dáng#Tối ưu hóa]]
 
-Nếu bạn đang sử dụng dịch vụ bên ngoài để lưu trữ hình ảnh, chúng tôi vẫn khuyến nghị điều chỉnh kích thước hình ảnh theo nhu cầu theo [[Nhúng tệp#Nhúng hình ảnh trong ghi chú|hướng dẫn nhúng]] của chúng tôi.
+Nếu bạn đang sử dụng dịch vụ bên ngoài để lưu trữ hình ảnh, chúng tôi vẫn khuyến nghị điều chỉnh kích thước hình ảnh theo nhu cầu theo [[Nhúng tệp#Nhúng hình ảnh vào ghi chú|hướng dẫn nhúng]] của chúng tôi.
 
 ## PDF
 

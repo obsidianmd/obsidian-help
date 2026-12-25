@@ -12,15 +12,15 @@ Nếu bạn đang nhập ghi chú từ một ứng dụng cụ thể, bạn có 
 Bạn sẽ cần plugin [[Trình nhập]] chính thức của Obsidian, bạn có thể [cài đặt tại đây](obsidian://show-plugin?id=obsidian-importer).
 
 1. Mở **[[Cài đặt]]**.
-2. Đi tới **Phần mở rộng từ cộng đồng** và [cài đặt Trình nhập](obsidian://show-plugin?id=obsidian-importer).
+2. Đi tới **Plugin cộng đồng** và [cài đặt Trình nhập](obsidian://show-plugin?id=obsidian-importer).
 3. Kích hoạt plugin Trình nhập.
-4. Mở plugin **Trình nhập** bằng bảng lệnh hoặc biểu tượng trên thanh công cụ.
+4. Mở Trình nhập trong Cài đặt hoặc bằng [[Khay lệnh|Bảng lệnh]].
 5. Trong phần **Định dạng tệp** chọn **HTML (.html).**
 6. Chọn vị trí của các tệp hoặc thư mục HTML của bạn.
 7. Chọn **Nhập** để xem lại mẫu được tạo và xem trước các ví dụ từ tệp của bạn.
 8. Chọn **Nhập** lần nữa và đợi cho đến khi quá trình nhập hoàn tất.
 
-### Nhập cài đặt
+### Cài đặt nhập
 
 - **Giới hạn kích thước tệp đính kèm**: Bỏ qua việc nhập tệp đính kèm lớn hơn kích thước được chỉ định.
 - **Kích thước hình ảnh tối thiểu**: Bỏ qua việc nhập hình ảnh nhỏ hơn kích thước được chỉ định ở bất kỳ chiều nào. Có thể được sử dụng để bỏ qua biểu tượng và logo.
@@ -29,7 +29,7 @@ Bạn sẽ cần plugin [[Trình nhập]] chính thức của Obsidian, bạn c�
 
 Sử dụng [[Mẫu trình nhập|mẫu Trình nhập]] để cấu hình đầy đủ cách dữ liệu của bạn được nhập.
 
-![[Mẫu trình nhập#Variables]]
+![[Mẫu trình nhập#Biến]]
 
 Ngoài ra, việc nhập HTML cung cấp nhiều biến tương tự như [[Giới thiệu về Obsidian Web Clipper|Web Clipper]]:
 

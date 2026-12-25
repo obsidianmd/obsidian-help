@@ -44,7 +44,7 @@ Untuk melihat tautan balik untuk catatan yang aktif, klik tab **Backlink** ![[ob
 > Jika Anda tidak dapat melihat tab Backlink, Anda dapat menampilkannya dengan membuka [[Palet perintah]] dan menjalankan perintah **Backlinks: Tampilkan backlink**.
 
 > [!info] Berkas yang dikecualikan
-> File yang cocok dengan pola [[Pengaturan#Berkas yang dikecualikan|Berkas yang dikecualikan]] Anda tidak akan muncul di Sebutan yang belum tertaut.
+> File yang cocok dengan pola [[Pengaturan#File yang dikecualikan|Berkas yang dikecualikan]] Anda tidak akan muncul di Sebutan yang belum tertaut.
 
 ## Lihat tautan balik dari catatan tertentu
 
@@ -66,4 +66,6 @@ Untuk menampilkan tautan balik dalam catatan:
 1. Buka [[Palet perintah]].
 2. Pilih **Backlinks: Aktifkan backlink di dokumen**.
 
-Atau, aktifkan **Tautan balik dalam dokumen** di Pengaturan plugin Backlink untuk secara otomatis mengaktifkan tautan balik saat Anda membuka catatan baru.
+Di desktop, Anda juga dapat mengklik kanan margin catatan dan memilih **Backlink**.
+
+Untuk menampilkan tautan balik di setiap catatan, aktifkan **Tampilkan backlink di bagian bawah catatan** di Pengaturan plugin Backlink.

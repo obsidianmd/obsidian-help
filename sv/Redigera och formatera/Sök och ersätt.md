@@ -8,15 +8,15 @@ Använd sök och ersätt för att söka inuti den aktiva anteckningen. För att 
 
 ## Öppna sök och ersätt
 
-- För att hitta text i den aktiva anteckningen, öppna [[Kommandopalett|kommandopaletten]] och välj **Sök i aktuell fil**.
-- För att söka och ersätta text i den aktiva anteckningen, välj **Sök och ersätt i aktuell fil** från kommandopaletten.
-- Du kan också välja **Fler alternativ** ![[lucide-more-horizontal.svg#icon]] i anteckningen och sedan välja **Sök...** eller **Ersätt...**. Se [[Fler alternativ-menyn]].
+- För att hitta text i den aktiva anteckningen, öppna [[Kommandopalett|kommandopaletten]] och välj **Hitta i vyn**.
+- För att söka och ersätta text i den aktiva anteckningen, välj **Hitta och ersätt i anteckning** från kommandopaletten.
+- Du kan också välja **Fler alternativ** ![[lucide-more-horizontal.svg#icon]] i anteckningen och sedan välja **Hitta i anteckning**. För att ersätta text därifrån, välj **Hitta och ersätt** i sökfältet, eller **Hitta eller ersätt** på mobil. Se [[Fler alternativ-menyn]].
 
 > [!tip]- Tangentbordsgenvägar
 > Detta är standardtangentbordsgenvägarna.
 >
-> - `Ctrl+F` (Windows och Linux) eller `Command+F` (macOS) för **Sök i aktuell fil**.
-> - `Ctrl+H` (Windows och Linux) eller `Command+Option+F` (macOS) för **Sök och ersätt i aktuell fil**.
+> - `Ctrl+F` (Windows och Linux) eller `Command+F` (macOS) för **Hitta i vyn**.
+> - `Ctrl+H` (Windows och Linux) eller `Command+Option+F` (macOS) för **Hitta och ersätt i anteckning**.
 >
 > Du kan ändra dessa i [[Snabbkommandon]].
 
@@ -26,6 +26,8 @@ Använd sök och ersätt för att söka inuti den aktiva anteckningen. För att 
 2. Ange texten du vill söka efter.
 3. Välj **Föregående** eller **Nästa** för att flytta mellan träffar.
 4. Välj **Hitta alla** för att markera varje träff i den aktiva anteckningen.
+
+Sök ignorerar accenter, så `cafe` hittar också `café`.
 
 ## Ersätt träffar
 

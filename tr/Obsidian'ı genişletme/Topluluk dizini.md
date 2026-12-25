@@ -2,7 +2,7 @@
 permalink: community-directory
 description: Obsidian Topluluk dizininde bir eklenti veya temanın halka açık listeleme sayfasının gösterdiği bilgiler.
 ---
-Her eklenti ve temanın [Obsidian Topluluk dizininde](https://community.obsidian.md) herkese açık bir listeleme sayfası bulunur. Listeleme sayfasını açmak için Obsidian içinden [[Topluluk Eklentileri#Topluluk eklentilerine göz atma|Tara]] bölümünden bir eklenti veya [[Temalar#Temalara göz atma|Tara]] bölümünden bir tema seçin ya da doğrudan [community.obsidian.md](https://community.obsidian.md) adresine göz atın.
+Her eklenti ve temanın [Obsidian Topluluk dizininde](https://community.obsidian.md) herkese açık bir listeleme sayfası bulunur. Listeleme sayfasını açmak için Obsidian içinden [[Topluluk Eklentileri#Topluluk eklentilerine göz atma|Tara]] bölümünden bir eklenti veya [[Temalar#Temaları tara|Tara]] bölümünden bir tema seçin ya da doğrudan [community.obsidian.md](https://community.obsidian.md) adresine göz atın.
 
 Bu sayfa, bir Obsidian kullanıcısı bakış açısıyla her bölümün ne işe yaradığını anlamanıza yardımcı olacaktır.
 

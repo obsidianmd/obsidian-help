@@ -43,7 +43,7 @@ Masz swobodę w umieszczaniu favicon w dowolnym miejscu w sejfie, pod warunkiem 
 
 Aby użyć jednego z motywów społeczności na swojej stronie:
 
-1. Otwórz swój sejf w domyślnym przeglądarce plików swojego systemu operacyjnego.
+1. Otwórz swój sejf w domyślnym eksploratorze plików swojego systemu operacyjnego.
 2. Przejdź do folderu ustawień sejfu (domyślnie: `.obsidian`).
 3. Otwórz folder `themes`.
 4. Skopiuj plik CSS motywu, którego chcesz użyć na swojej stronie.
@@ -54,7 +54,7 @@ Aby użyć jednego z motywów społeczności na swojej stronie:
 **Uwagi:**
 
 - Jeśli styl nie zaktualizuje się w ciągu kilku minut, spróbuj wyczyścić pamięć podręczną przeglądarki.
-- Możesz przełączać się między trybem jasnym i ciemnym w [[Zarządzaj stronami#Wyświetl opcje strony|opcjach strony]].
+- Możesz przełączać się między trybem jasnym i ciemnym w [[Zarządzaj stronami#Wyświetlanie opcji witryny|opcjach witryny]].
 - Wiele motywów społeczności korzysta z **Style Settings** do niestandardowego stylowania, ale te ustawienia nie działają w Obsidian Publish.
 
 > [!tip] Tworzenie motywów
@@ -62,21 +62,21 @@ Aby użyć jednego z motywów społeczności na swojej stronie:
 
 ## Włącz funkcje interfejsu
 
-Możesz przełączać kilka funkcji interfejsu na swojej stronie, takich jak podgląd grafu czy spis treści.
+Możesz włączać i wyłączać funkcje interfejsu na swojej stronie, takie jak podgląd grafu czy spis treści.
 
-Przeglądaj dostępne funkcje interfejsu w sekcjach **Przeglądanie strony** i **Komponenty** w [[Zarządzaj stronami#Wyświetl opcje strony|opcjach strony]].
+Przeglądaj dostępne funkcje interfejsu w sekcjach **Czytanie** i **Komponenty** w [[Zarządzaj stronami#Wyświetlanie opcji witryny|opcjach witryny]].
 
-### Dostosuj nawigację
+### Dostosuj menu
 
 W Obsidian Publish masz możliwość dostosowania kolejności nawigacji oraz wyświetlania plików i folderów w [[Przeglądarka plików|przeglądarce plików]] Publish. Elementy nawigacji są domyślnie wyświetlane w kolejności publikacji. Notatki, które nie zostały opublikowane, nie pojawią się w tym panelu.
 
-#### Dostęp do opcji dostosowywania nawigacji
+#### Dostęp do opcji dostosowywania menu
 
-1. Na [[Wstążka|wstążce]] wybierz **Opublikuj zmiany** ![[lucide-send.svg#icon]] lub otwórz [[Lista poleceń|paletę poleceń]] i wpisz **Publish: Opublikuj zmiany...**
-2. W oknie dialogowym **Opublikuj zmiany** wybierz **Zmień ustawienia strony** ![[lucide-cog.svg#icon]].
-3. W sekcji **Ustawienia komponentów**, obok **Dostosuj menu**, wybierz przycisk **Zarządzaj**.
+1. Otwórz [[Lista poleceń|paletę poleceń]] i uruchom polecenie **Opublikuj: Opublikuj zmiany...**.
+2. W oknie dialogowym **Opublikuj zmiany** wybierz **Zmień ustawienia witryny** ![[lucide-cog.svg#icon]].
+3. W sekcji **Komponenty**, obok **Dostosuj menu**, wybierz przycisk **Zarządzaj**.
 
-Pojawi się nowe okno pop-up zatytułowane **Menu** nad oknem **Zmień ustawienia strony**.
+Pojawi się nowe okno pop-up zatytułowane **Nawigacja** nad oknem **Zmień ustawienia witryny**.
 
 #### Dostosuj elementy nawigacji
 
@@ -84,7 +84,7 @@ W sekcji oznaczonej jako **Podgląd menu** możesz dostosować kolejność wyśw
 
 1. Wybierz folder lub notatkę, które chcesz dostosować.
 2. Przeciągnij notatkę lub folder w górę lub w dół, aż znajdzie się w pożądanym miejscu.
-3. W prawym dolnym rogu okna **Menu** wybierz **Gotowe**.
+3. W prawym dolnym rogu okna **Nawigacja** wybierz **Gotowe**.
 
 Publish wyśle zmiany nawigacji na twoją stronę.
 
@@ -93,12 +93,12 @@ Publish wyśle zmiany nawigacji na twoją stronę.
 Jeśli istnieją notatki lub foldery, które opublikowałeś, ale nie chcesz, aby były widoczne w nawigacji, możesz je ukryć.
 
 1. Wybierz folder lub notatkę, które chcesz dostosować.
-2. Kliknij prawym przyciskiem myszy i wybierz **Ukryj**. Element powinien teraz zniknąć z **Podglądu menu**.
-3. W prawym dolnym rogu okna **Menu** wybierz **Gotowe**.
+2. Kliknij prawym przyciskiem myszy i wybierz **Ukryj w menu**. Element powinien teraz zniknąć z **Podglądu menu**.
+3. W prawym dolnym rogu okna **Nawigacja** wybierz **Gotowe**.
 
 Publish wyśle zmiany nawigacji na twoją stronę.
 
-> [!tip] Możesz **Pokaż ukryte** pliki, zaznaczając pole wyboru po prawej stronie tytułu **Podgląd menu**
+> [!tip] Aby wyświetlić ukryte pliki, zaznacz pole wyboru **Pokaż ukryte** po prawej stronie tytułu **Podgląd menu**
 
 ## FAQ
 

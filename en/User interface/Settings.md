@@ -70,6 +70,15 @@ View your Catalyst license status. If you have an active [[Catalyst license]], y
 
 If you support [Obsidian for work](<https://obsidian.md/blog/free-for-work/>), select **Activate** to enter a commercial license key, or select **[Purchase](https://obsidian.md/account/commercial)** to buy a license. Select **[[Commercial license|Learn more]]** for information about Commercial licenses.
 
+### Formats
+
+Choose how dates and times appear throughout the app, such as in date [[Properties|properties]].
+
+- **Date format** — How dates are displayed. By default, dates follow your system's region.
+- **First day of week** — The day weeks start on in calendars. Desktop only, because mobile uses the system's date picker.
+- **24-hour time** — Show times as `14:00` instead of `2:00 PM`.
+- **Digits** — The digits used in daily note names, templates, and other formatted dates. This setting appears when your language has its own digits, such as Arabic or Bengali.
+
 ### Advanced
 
 #### Notify if startup takes longer than expected
@@ -90,11 +99,11 @@ When you open a link in a new tab, switch to it immediately.
 
 ### Default view for new tabs
 
-The default view that a new Markdown file tab gets opened in. Choose between [[Views and editing mode#Reading view|Reading view]] or [[Views and editing mode#Editing view|Editing view]].
+The default view that a new Markdown file tab gets opened in. Options include:
 
-### Default editing mode
-
-The default editing mode a new tab will start with. Choose between [[Views and editing mode#Live Preview|Live preview]] or [[Views and editing mode#Source mode|Source mode]].
+- **Read** — Shows the note without Markdown syntax. See [[Views and editing mode#Reading view|Reading view]].
+- **Edit** — Formats Markdown as you type. See [[Views and editing mode#Live Preview|Live Preview]].
+- **Source** — Shows all Markdown syntax. See [[Views and editing mode#Source mode|Source mode]].
 
 ### Show editing mode in status bar
 
@@ -200,6 +209,10 @@ Where newly created notes are placed. Options include:
 
 This setting doesn't apply when an [[Internal links|internal link]] includes a folder path. For example, creating `[[Projects/Three laws of motion]]` creates the note in the `Projects` folder relative to the vault root.
 
+### Default template for new notes
+
+Choose a note whose contents are added to every blank note you create, such as from **New note**, the File explorer, Canvas, or a link to a note that doesn't exist yet. [[Daily notes]] and [[Unique note creator|unique notes]] use their own templates.
+
 ### Default location for new attachments
 
 Where newly added [[Attachments|attachments]] are placed. Options include:
@@ -303,7 +316,7 @@ Set font for places like code blocks and frontmatter. Select **Manage** to choos
 
 #### Font size
 
-Font size in pixels that affects editing and reading views. Adjust using the slider.
+Font size in pixels that affects editing and reading views. Select **−** or **+** to change it.
 
 Font size is saved separately on each device and does not sync through [[Introduction to Obsidian Sync|Obsidian Sync]]. On mobile, text and interface elements also scale with your system's preferred text size, including accessibility sizes.
 
@@ -342,12 +355,16 @@ Display vertical toolbar on the side of the window. New vaults hide the ribbon. 
 
 ### Ribbon menu configuration
 
-Configure what commands appear in the ribbon menu. This setting appears when the ribbon is shown, and always on mobile.
+Configure what commands appear in the ribbon menu. On desktop, this setting appears when **Show ribbon** is on. On mobile, it appears on tablets, and on phones with **Native interface** off.
 
 > [!info]+ Mobile ribbon configuration
 > On mobile, ribbon customization works differently. See [[Ribbon#Mobile|Ribbon customization on mobile]] for details.
 
 ### Mobile
+
+#### Native interface
+
+Use your system's own buttons, menus, and dialogs. On by default on phones with iOS 26 or Android 12 and later. Learn more about the [[Mobile app#Native interface|native interface]].
 
 #### Full screen
 
@@ -355,15 +372,23 @@ Automatically hide interface elements while reading. Phones only.
 
 #### Floating navigation
 
-Navigation buttons float over the content instead of being anchored.
+Navigation buttons float over the content instead of being anchored. With the native interface, they always float, so this setting is hidden.
 
-#### Configure mobile Quick Action
+#### Navigation
 
-Choose the command that runs when you pull down from the top of the screen. Learn more about the [[Mobile app#Quick Action|Quick Action]].
+Choose the buttons along the bottom of the screen. Available on phones with **Native interface** on, except iPhone Duo. Learn how to [[Navigation#Navigation bar|customize the navigation bar]].
 
-#### Configure mobile toolbar
+#### Editor toolbar
 
-Manage the commands in the toolbar above the keyboard. Learn more about the [[Mobile app#Mobile toolbar|mobile toolbar]].
+Choose the buttons above the keyboard. Learn how to [[Keyboard#Customize the editor toolbar|customize the editor toolbar]].
+
+#### Editor commands
+
+Choose the commands listed first under **Commands** in the editor toolbar. Learn how to [[Keyboard#Customize the command list|customize the command list]].
+
+#### Pull-down command
+
+Choose the command that runs when you pull down from the top of the screen. Learn more about the [[Mobile app#Pull-down command|pull-down command]].
 
 ### Advanced
 

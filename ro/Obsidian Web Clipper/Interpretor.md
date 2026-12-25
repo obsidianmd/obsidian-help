@@ -29,13 +29,13 @@ Interpreter funcționează cu aproape orice furnizor de model de limbaj, inclusi
 
 1. Mergi la secțiunea **Interpreter** din setările Web Clipper.
 2. Activează comutatorul **Activează Interpreter**.
-3. Configurează furnizorul și modelul tău, vezi secțiunea [[Interpretor#Models|modele]] de mai jos.
+3. Configurează furnizorul și modelul tău, vezi secțiunea [[Interpretor#Modele|modele]] de mai jos.
 4. Adaugă [[Variabile|variabile prompt]] la [[Obsidian Web Clipper/Șabloane|șabloanele]] tale.
 5. Dacă șablonul tău include variabile prompt, secțiunea Interpreter va fi vizibilă atunci când [[Salvează pagini web|salvezi o pagină]]. Dă clic pe **interpretează** pentru a procesa variabilele prompt.
 
 ## Cum funcționează
 
-Când Interpreter este activat *și* șablonul tău conține [[Variabile#Prompt variables|variabile prompt]], o nouă secțiune Interpreter este afișată în fereastra extensiei, deasupra butonului **Adaugă în Obsidian**. Această secțiune îți permite să selectezi un model și să rulezi Interpreter pentru pagina curentă.
+Când Interpreter este activat *și* șablonul tău conține [[Variabile#Variabile prompt|variabile prompt]], o nouă secțiune Interpreter este afișată în fereastra extensiei, deasupra butonului **Adaugă în Obsidian**. Această secțiune îți permite să selectezi un model și să rulezi Interpreter pentru pagina curentă.
 
 Când dai clic pe **interpretează**, Interpreter trimite contextul paginii către modelul selectat, împreună cu *toate* prompturile din șablonul tău, într-o singură cerere. În funcție de furnizorul de model pe care îl alegi, aceasta poate fi un apel extern sau unul local pe dispozitivul tău. Modelul evaluează prompturile tale în raport cu contextul paginii și returnează răspunsurile sale. Interpreter apoi înlocuiește variabilele prompt cu datele din răspuns.
 
@@ -49,13 +49,13 @@ Implicit, Interpreter folosește întregul HTML al paginii ca și context, îns�
 
 Poți suprascrie contextul implicit în **Setările avansate** ale Interpreter și poți defini contextul pentru fiecare [[Obsidian Web Clipper/Șabloane|șablon]] în parte.
 
-Pentru a defini un context mai bine țintit, folosește [[Variabile#Selector variables|variabile selector]] (sau alte tipuri de variabile) pentru a interpreta o secțiune a paginii. De exemplu, ai putea folosi următoarea variabilă selector în contextul Interpreter al șablonului tău:
+Pentru a defini un context mai bine țintit, folosește [[Variabile#Variabile selector|variabile selector]] (sau alte tipuri de variabile) pentru a interpreta o secțiune a paginii. De exemplu, ai putea folosi următoarea variabilă selector în contextul Interpreter al șablonului tău:
 
 ```
 {{selectorHtml:#main}}
 ```
 
- Aceasta ar rula Interpreter doar pe elementul `#main` al unei pagini web, dacă acesta există. [[Filtre#HTML processing|Filtrele de procesare HTML]] precum `remove_html`, `strip_tags` și `strip_attr` pot fi utile pentru a reduce și mai mult lungimea contextului și a accelera procesarea.
+ Aceasta ar rula Interpreter doar pe elementul `#main` al unei pagini web, dacă acesta există. [[Filtre#Procesare HTML|Filtrele de procesare HTML]] precum `remove_html`, `strip_tags` și `strip_attr` pot fi utile pentru a reduce și mai mult lungimea contextului și a accelera procesarea.
 
 ## Modele
 

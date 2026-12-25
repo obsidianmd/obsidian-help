@@ -14,5 +14,5 @@ Zobrazení vlastností je [[Základní pluginy|základní plugin]], který přid
 V zobrazení „Všechny vlastnosti" můžete:
 
 - Seřadit vlastnosti podle názvu nebo podle četnosti (celkový počet použití ve vašem trezoru).
-- Kliknout na vlastnost pro otevření zobrazení [[Hledat|Hledání]] s předvyplněnou syntaxí [[Hledat#Hledání vlastností|hledání vlastností]].
+- Kliknout na vlastnost pro otevření zobrazení [[Hledat|Hledání]] s předvyplněnou syntaxí [[Hledat#Vyhledávání vlastností|hledání vlastností]].
 - Kliknout pravým tlačítkem na vlastnost a globálně ji přejmenovat.

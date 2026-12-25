@@ -17,12 +17,16 @@ Du skal bruge det officielle Obsidian [[Importér]]-plugin, som du kan [installe
 1. Åbn **[[Indstillinger]]**.
 2. Gå til **Fællesskabsplugins** og [installér Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Aktivér Importer-pluginet.
-4. Åbn **Importer**-pluginet via kommandopaletten eller ikonet i værktøjslinjen.
-5. Under **Formatering** vælg **Apple Notes**.
+4. Åbn Importer i Indstillinger eller via [[Fastgjorte kommandoer]].
+5. Under **Filformat** vælg **Apple Notes**.
 6. Klik **Importér**.
 7. Klik **Åbn** på den popup, der vises med titlen `Select the "group.com.apple.notes" folder to allow Obsidian to read Apple Notes data`.
-8. Vent til importen er fuldført.
-9. Du er færdig!
+8. Gennemgå den genererede skabelon, og forhåndsvis eksempler fra dine noter.
+9. Klik **Importér**, og vent til importen er fuldført.
+
+## Tilpas importerede noter
+
+Før importen begynder, viser Importer en forhåndsvisning baseret på dit valg i Apple Notes. Du kan redigere den genererede skabelon, egenskaberne og notens navn eller vælge en Markdown-skabelon fra din boks. Se [[Importér skabeloner]].
 
 ## Understøttet indhold
 
@@ -39,11 +43,14 @@ Apple gemmer scanninger i en række formater afhængigt af, hvordan de blev opre
 * Scanninger oprettet eller vist på nyere versioner af macOS eller iOS vil normalt blive eksporteret som beskårede billeder.
 * Scanninger, der er blevet redigeret med funktionerne introduceret i iOS 17, vil normalt blive eksporteret som PDF'er.
 
-## Alternative eksportmetoder
+## Skabeloner
 
-Apple tilbyder ikke en indbygget mulighed for at eksportere dine noter. Dog findes der flere tredjepartsværktøjer, såsom [Exporter](https://apps.apple.com/us/app/exporter/id1099120373) af Chintan Ghate. Vær opmærksom på, at de fleste værktøjer er begrænsede i, hvilke data de kan eksportere fra Apple Notes, og de leverer muligvis ikke de mest kompatible outputdata. Disse værktøjer fungerer bedst, hvis dine Apple Notes primært er tekstbaserede og har få vedhæftninger eller specielle funktioner som tegninger og scanninger.
+Brug [[Importér skabeloner|Importer-skabeloner]] til at konfigurere alle aspekter af, hvordan dine Apple Notes-data importeres.
 
-Afhængigt af det værktøj, du brugte, kan eksporten være i Markdown-format eller HTML-format. Følg instruktionerne baseret på det filformat, du eksporterede til:
+![[Importér skabeloner#Variabler]]
 
-- [[Importér HTML-filer]]
-- [[Importér Markdown-filer]]
+Apple Notes stiller desuden følgende variabel til rådighed.
+
+| Variabel       | Beskrivelse                  |
+| -------------- | ---------------------------- |
+| `{{isPinned}}` | Om noten er fastgjort.        |

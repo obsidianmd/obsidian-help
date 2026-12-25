@@ -8,7 +8,7 @@ description: 'Ismerd meg az Obsidian mobilspecifikus funkcióit, beleértve a mo
 ---
 Az Obsidian mobilalkalmazások elérhetők [[iOS és iPadOS|iOS-re és iPadOS-re]] valamint [[Android|Androidra]]. Letölthetők az [Apple App Store-ból](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) és a [Google Playről](https://play.google.com/store/apps/details?id=md.obsidian).
 
-Az Obsidian mobilon hasonlóan működik, mint asztali gépen, de néhány egyedi funkcióval rendelkezik, mint például a widgetek, az eszköztár és a gyorsművelet.
+Az Obsidian mobilon hasonlóan működik, mint asztali gépen, de néhány egyedi funkcióval rendelkezik, mint például a widgetek, a navigációs sáv, a szerkesztő eszköztára és a lehúzásos parancs.
 
 ## Widgetek, parancsikonok és Siri
 
@@ -18,76 +18,36 @@ A mobil és operációs rendszer-specifikus funkciókhoz lásd az alábbi oldala
 - [[Android]]
 - [[Widgetek]]
 - [[Gyors rögzítés]]
-- [[Megosztási lap]]
+- [[Megosztás lap|Megosztási lap]]
+- [[Navigáció]]
+- [[Billentyűzet]]
 
+## Natív felület
 
-## Mobil eszköztár
+Telefonokon az Obsidian képes a rendszer saját felületét használni. Alapértelmezetten be van kapcsolva az iOS 26 vagy újabb verziójú iPhone-okon, valamint az Android 12 vagy újabb verziójú Android telefonokon.
 
-A mobil eszköztár egy testreszabható eszköztár a jegyzetek szerkesztéséhez.
+iPhone-on a natív felület az iOS gombjait, menüit, párbeszédablakait és keresőmezőit használja. A [[Témák|téma]] nem változtatja meg ezeket. Androidon az Android sávjait, menüit és párbeszédablakait használja a téma színeivel.
 
-Egy jegyzet szerkesztésekor az alkalmazás alján egy ikonsor jelenik meg. A műveletek alapértelmezett elrendezése gyors hozzáférést biztosít a gyakran használt funkciókhoz. Ezeket testre is szabhatod.
+Az Obsidian saját felületének használatához bármelyik rendszeren nyisd meg a **[[Beállítások]] → Felület** menüpontot, és kapcsold ki a **Natív felület** opciót.
 
-> [!tip] Az eszköztár görgetése
-> Ha sok művelet van az eszköztáron, balra és jobbra húzhatod az eszköztárat további műveletek megjelenítéséhez.
+## Navigáció
 
-### A mobil eszköztár testreszabása
+Telefonokon az oldalsávak a képernyő tetejéről nyithatók meg, az alján lévő navigációs sávval pedig lapokat válthatsz, jegyzeteket kereshetsz és újakat hozhatsz létre. Lásd: [[Navigáció]].
 
-A mobil eszköztáron válaszd ki a **Mobil eszköztár konfigurálása** ![[lucide-wrench.svg#icon]] gombot a beállítások megnyitásához.
+## iPhone Duo
 
-Megnyithatod a **[[Beállítások]] → Felület → Mobil eszköztár konfigurálása** menüpontot is.
+Az Obsidian működik az iPhone Duo-val összecsukott és kinyitott állapotban is. A navigációs gombok a függőleges sávban vannak, rögzített sorrendben. Kinyitott állapotban egy oldalsáv vagy osztott panelek jelenhetnek meg a jegyzet mellett.
 
-Az **Eszköztár beállításainak kezelése** alatt a fogópontokkal átrendezheted a műveleteket, az eltávolítás gombokkal pedig eltávolíthatod őket. Válassz ki egy műveletet a **További eszköztár beállítások** alatt a hozzáadáshoz.
+## Szerkesztő eszköztára
 
-### Parancs hozzáadása a mobil eszköztárhoz
+A szerkesztő eszköztára a billentyűzet fölötti gombsor. Megnyitja a formázási billentyűzetet és a Markdown Gamepadet is. Lásd: [[Billentyűzet]].
 
-A szerkesztési műveleteken kívül globális parancsokat is hozzáadhatsz, mint például a **Téma váltása**.
+## Lehúzásos parancs
 
-1. Nyisd meg a **[[Beállítások]] → Felület → Mobil eszköztár konfigurálása** menüpontot.
-2. Az **Eszköztár beállításainak kezelése** alatt válaszd a **Parancs hozzáadása...** lehetőséget.
-3. Keresd meg a hozzáadni kívánt parancsot.
-4. Válaszd ki a parancsot, hogy az eszköztár végéhez kerüljön.
+Húzd le egy jegyzet tetejéről egy parancs futtatásához. Alapértelmezetten ez a [[Parancspaletta|Parancspalettát]] nyitja meg.
 
-## Gyorsművelet
+Másik parancs választásához:
 
-A mobilalkalmazásban meghatározhatsz egy műveletet, amely az alkalmazás tetejéről lefelé húzással aktiválódik, hasonlóan ahhoz, ahogy a közösségi média alkalmazásokban frissítesz.
-
-A Gyorsművelet alapértelmezés szerint a [[Parancspaletta]] megnyitása.
-
-### A Gyorsművelet testreszabása
-
-1. Nyisd meg a Beállításokat.
-2. Válaszd a **Felület** menüpontot.
-3. A **Mobil gyorsművelet konfigurálása** alatt érintsd meg a **Konfigurálás** gombot.
-4. Írd be a parancs nevét.
-5. Válaszd ki a beállítani kívánt parancsot.
-6. Zárd be a beállítások oldalt.
-
-Mostantól, ha lehúzol az alkalmazás tetejéről, az új Gyorsművelet aktiválódik.
-
-## Navigációs sáv
-
-A mobil navigációs sáv segít az alkalmazásban való navigálásban. A navigációs sáv akkor jelenik meg, amikor nem szerkeszted a jegyzetet.
-
-A **Billentyűzet váltása** eszköztár opcióval bezárhatod a mobil eszköztárat, és helyette a navigációs sávra válthatsz.
-
-### Vissza vagy előre lépés
-
-A navigációs sávon az első két opció segít visszalépni ![[lucide-chevron-left.svg#icon]] vagy előrelépni ![[lucide-chevron-right.svg#icon]]. Ha valamelyik opció nem elérhető, az ikon kiszürkül.
-
-### Jegyzet létrehozása vagy keresése
-
-A középső pluszjeles kör ikon lehetővé teszi új jegyzet létrehozását vagy meglévő jegyzetre váltást. Ez egyenértékű a [[Gyors váltó]] megnyitásával.
-
-### Lapkezelés
-
-A jobb oldali második ikon megmutatja, hány lap van jelenleg nyitva. Az ikon egy dobozban lévő számnak tűnik, és jelzi a nyitott lapok számát.
-
-Ha megérinted, bármelyik nyitott lapra válthatsz. Új lapot is nyithatsz.
-
-### Szalag műveletek
-
-A mobilalkalmazásban nincs [[Szalag]]. Ehelyett a szalag műveletei a **Menü megnyitása** ![[lucide-menu.svg#icon]] megérintésekor érhetők el, amely a navigációs sáv utolsó opciója.
-
-### Oldalsávok
-
-Az oldalsávok mobilon való működéséről részletes információkért lásd: [[Oldalsáv#Rejtett oldalsávok megnyitása#Mobil és kisebb tabletek|Oldalsávok megnyitása mobilon]].
+1. Nyisd meg a **[[Beállítások]] → Felület** menüpontot.
+2. A **Lehúzásos parancs** mellett válaszd a **Konfigurálás** lehetőséget.
+3. Keresd meg a kívánt parancsot, majd válaszd ki.

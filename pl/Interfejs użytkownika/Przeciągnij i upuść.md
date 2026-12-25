@@ -5,7 +5,7 @@ Istnieje wiele sposobów przeciągania i upuszczania elementów w Obsidian. Doty
 
 ### Przeciąganie kart
 
-- Możesz [[Karty#Ułóż karty|układać karty]] i dzielić grupy kart w głównym obszarze zawartości oraz na [[Panel boczny|panelach bocznych]].
+- Możesz [[Karty#Układanie kart|układać karty]] i dzielić grupy kart w głównym obszarze zawartości oraz na [[Panel boczny|panelach bocznych]].
 
 ### Źródła przeciągania
 

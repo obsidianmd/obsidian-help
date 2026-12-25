@@ -41,7 +41,7 @@ Aby wyświetlić linki zwrotne dla aktywnej notatki, kliknij kartę **Linki zwro
 > Jeśli nie widzisz karty Linki zwrotne, możesz ją wyświetlić, otwierając [[Lista poleceń|paletę poleceń]] i uruchamiając polecenie **Linki zwrotne: Pokaż linki zwrotne**.
 
 > [!info] Pominięte pliki
-> Pliki pasujące do wzorców [[Ustawienia#Pominięte pliki|Pominięte pliki]] nie będą wyświetlane w Niepowiązanych wzmiankach.
+> Pliki pasujące do wzorców [[Ustawienia#Wykluczone pliki|Pominięte pliki]] nie będą wyświetlane w Niepowiązanych wzmiankach.
 
 ## Wyświetl linki zwrotne konkretnej notatki
 
@@ -63,4 +63,6 @@ Aby pokazać linki zwrotne w notatce:
 1. Otwórz [[Lista poleceń|paletę poleceń]].
 2. Wybierz **Linki zwrotne: Linki zwrotne w dokumencie**.
 
-Możesz też włączyć opcję **Linki zwrotne w dokumencie** w opcjach wtyczki Linki zwrotne, aby automatycznie przełączać linki zwrotne po otwarciu nowej notatki.
+W aplikacji komputerowej możesz również kliknąć prawym przyciskiem myszy margines notatki i wybrać **Linki zwrotne**.
+
+Aby pokazywać linki zwrotne w każdej notatce, włącz opcję **Pokaż linki zwrotne na dole notatek** w opcjach wtyczki Linki zwrotne.

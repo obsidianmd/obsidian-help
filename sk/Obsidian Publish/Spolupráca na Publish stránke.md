@@ -12,15 +12,15 @@ Len vlastník stránky potrebuje aktívne predplatné na Obsidian Publish. Spolu
 
 ## Pridanie spolupracovníka na stránku
 
-1. V [[Panel nástrojov|Paneli nástrojov]] vyberte **Publikovať zmeny** ![[lucide-send.svg#icon]] alebo otvorte [[Paleta príkazov|Paletu príkazov]] a napíšte **Publish: Publish changes...**
+1. Otvorte [[Paleta príkazov|Paletu príkazov]] a spustite príkaz **Publikovať: Publikovať zmeny**.
 2. V dialógu **Publikovať zmeny** kliknite na **Zmeniť možnosti stránky** ![[lucide-cog.svg#icon]].
 3. Vedľa **Spolupracovníci stránky** vyberte **Spravovať**.
-4. Do poľa **Pozvať používateľa** zadajte e-mail spolupracovníka.
+4. Do poľa **Pozvať používateľa** zadajte email spolupracovníka.
 5. Vyberte **Pridať**.
 
 ## Odstránenie spolupracovníka zo stránky
 
-1. V [[Panel nástrojov|Paneli nástrojov]] vyberte **Publikovať zmeny** ![[lucide-send.svg#icon]] alebo otvorte [[Paleta príkazov|Paletu príkazov]] a napíšte **Publish: Publish changes...**
+1. Otvorte [[Paleta príkazov|Paletu príkazov]] a spustite príkaz **Publikovať: Publikovať zmeny**.
 2. V dialógu **Publikovať zmeny** kliknite na **Zmeniť možnosti stránky** ![[lucide-cog.svg#icon]].
 3. Vedľa **Spolupracovníci stránky** vyberte **Spravovať**.
 4. Vedľa spolupracovníka, ktorého chcete odstrániť, vyberte **Odstrániť používateľa** ![[lucide-x.svg#icon]].
@@ -31,7 +31,7 @@ Obsidian Publish automaticky nesynchronizuje publikované zmeny medzi lokálnymi
 
 Ak chcete aktualizovať lokálnu poznámku zmenami zo živej stránky:
 
-1. V [[Panel nástrojov|Paneli nástrojov]] vyberte **Publikovať zmeny** ![[lucide-send.svg#icon]] alebo otvorte [[Paleta príkazov|Paletu príkazov]] a napíšte **Publish: Publish changes...**
+1. Otvorte [[Paleta príkazov|Paletu príkazov]] a spustite príkaz **Publikovať: Publikovať zmeny**.
 2. Kliknite pravým tlačidlom alebo dlho stlačte zmenu, ktorú chcete synchronizovať, a potom vyberte **Použiť živú verziu**. **Tým sa prepíše poznámka vo vašom lokálnom trezore.**
 
 > [!tip] Odporúčame používať na synchronizáciu zmien medzi trezormi iný nástroj, napríklad [[Úvod do Obsidian Sync|Obsidian Sync]] alebo [git](https://git-scm.com/).

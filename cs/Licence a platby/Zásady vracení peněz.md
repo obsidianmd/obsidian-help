@@ -15,7 +15,7 @@ Nabízíme plné vrácení peněz do 7 dnů od zakoupení bez jakýchkoli otáze
 > - [[Obsidian kredit]] nelze vrátit, protože kredit může být převeden na jiný účet.
 
 > [!tip] Mluvte s člověkem
-> Pokud máte jakýkoli problém s transakcí, nebo potřebujete vrácení peněz po více než 7 dnech od zakoupení z výjimečných důvodů, [[Nápověda a podpora#Kontaktujte podporu Obsidian|kontaktujte podporu Obsidian]].
+> Pokud máte jakýkoli problém s transakcí, nebo potřebujete vrácení peněz po více než 7 dnech od zakoupení z výjimečných důvodů, [[Nápověda a podpora#Kontaktování podpory Obsidian|kontaktujte podporu Obsidian]].
 
 ## Žádost o vrácení peněz
 
@@ -33,7 +33,7 @@ Vrácení peněz za předplatné Obsidian Sync nebo Obsidian Publish má za nás
 Ne, vaše data jsou v takových případech uchována po dobu 30 dnů. Pokud si předplatné neobnovíte v této lhůtě, data vašeho vzdáleného trezoru nebo publish stránky budou smazána. Vaše místní data zůstanou nedotčena.
 
 **Pokud mám nárok na slevu, ale za předplatné jsem zaplatil/a v posledních 7 dnech, co mám dělat?**
-Kontaktujte prosím [[Nápověda a podpora#Kontaktujte podporu Obsidian|podporu Obsidian]], abychom mohli posoudit vaše možnosti.
+Kontaktujte prosím [[Nápověda a podpora#Kontaktování podpory Obsidian|podporu Obsidian]], abychom mohli posoudit vaše možnosti.
 ^discount-then-refund
 
 **Zakoupil/a jsem předplatné před několika týdny a nyní mám nárok na slevu. Mohu získat částečné vrácení peněz?**

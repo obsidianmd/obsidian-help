@@ -25,11 +25,11 @@ Aşağıdaki adımlar, Obsidian Publish siteniz için bir kök alan adı (`mysit
 **CloudFlare:**
 
 1. Publish sitenizi barındırmak istediğiniz alan adı için Cloudflare'i açın, örneğin `mysite.com`, `notes.mysite.com` gibi bir alt alan adı istiyorsanız bile.
-2. **DNS** bölümüne gidin ve **Add Record** (Kayıt Ekle) seçeneğine tıklayın.
+2. **DNS** bölümüne gidin ve **Kayıt Ekle** seçeneğine tıklayın.
 3. **CNAME** seçin.
-4. **name** (ad) alanına alan adınızı veya alt alan adınızı girin, örneğin `notes.mysite.com`.
-5. **target** (hedef) alanına `publish-main.obsidian.md` girin. Bu değere kişisel alt URL'nizi eklemeyin. Obsidian Publish bunu yapılandırmanızdan yönetir.
-6. **proxy status** (proxy durumu) seçeneğinin etkin olduğundan emin olun. Varsayılan olarak etkin olması gerekir.
+4. **ad** alanına alan adınızı veya alt alan adınızı girin, örneğin `notes.mysite.com`.
+5. **hedef** alanına `publish-main.obsidian.md` girin. Bu değere kişisel alt URL'nizi eklemeyin. Obsidian Publish alt URL'nizi yapılandırmanızdan alır.
+6. **proxy durumu** seçeneğinin etkin olduğundan emin olun. Varsayılan olarak etkin olması gerekir.
 7. **SSL/TLS** bölümüne gidin ve SSL/TLS sertifikasını otomatik olarak yapılandırmak için SSL/TLS şifreleme modunu "Full" olarak ayarlayın.
 
 > [!note] Not
@@ -44,9 +44,9 @@ Aşağıdaki adımlar, Obsidian Publish siteniz için bir kök alan adı (`mysit
 **Obsidian:**
 
 1. Bilgisayarınızda Obsidian'ı açın.
-2. Soldaki [[Araç çubuğu|Araç çubuğunda]] **Değişiklikleri yayınla** ![[lucide-send.svg#icon]] seçeneğine tıklayın.
+2. [[Komut Paleti]]'ni açın ve **Yayınla: Değişiklikleri yayınla** komutunu çalıştırın.
 3. **Değişiklikleri yayınla** altında **Site seçeneklerini değiştir** ![[lucide-cog.svg#icon]] seçeneğini belirleyin.
-4. **Özel alan adı** yanındaki **Yapılandırma** seçeneğini belirleyin.
+4. **Özel alan adı** yanındaki **Yapılandır** seçeneğini belirleyin.
 5. **Özel URL** alanına alan adınızın veya alt alan adınızın URL'sini girin. Özel URL kutusuna `www.` yazmadığınızdan emin olun.
 
 > [!note] Not
@@ -148,7 +148,7 @@ mysite.com {
 
 ### Traefik
 
-Bu minimal yapılandırma alıntısı `mysite.com` adresini Obsidian Publish'e yönlendirir.
+Bu minimum yapılandırma örneği `mysite.com` adresini Obsidian Publish'e yönlendirir.
 Tam bir örnek için [Traefik belgelerine](https://doc.traefik.io/traefik/routing/overview/) bakın.
 
 ```yaml
@@ -172,7 +172,7 @@ http:
           x-obsidian-custom-domain: "mysite.com"
 ```
 
-### Desteklenen HTTP X-Header'ları
+### Desteklenen HTTP X başlıkları
 
 Proxy hizmetiniz sorgu yollarına izin vermiyorsa, `https://publish.obsidian.md/` adresini özel bir `x-obsidian-custom-domain` başlığı ile kullanabilirsiniz; bu başlığı site URL'niz olan `mysite.com/my-subpath` olarak ayarlayın.
 
@@ -182,4 +182,4 @@ Ziyaretçilerinizi eski `publish.obsidian.md` sitesinden yeni özel alan adını
 
 ## Sorun giderme
 
-Özel alan adınızı kurduktan sonra, sitenizi önceki `https://publish.obsidian.md/slug` bağlantısından ziyaret ettiyseniz, belirli şeylerin (yazı tipleri, grafikler veya parola erişimi gibi) düzgün çalışması için tarayıcı önbelleğinizi temizlemeniz gerekebilir. Bu, modern tarayıcılar tarafından uygulanan etki alanları arası güvenlik kısıtlamalarından kaynaklanmaktadır. İyi haber şu ki, yalnızca ziyaretçilerin özel alan adınızı kullanmasına izin verirseniz, sitenizin okuyucuları bu sorunla asla karşılaşmamalıdır.
+Özel alan adınızı kurduktan sonra, sitenizi önceki `https://publish.obsidian.md/slug` bağlantısından ziyaret ettiyseniz, belirli şeylerin (yazı tipleri, grafikler veya şifreyle erişim gibi) düzgün çalışması için tarayıcı önbelleğinizi temizlemeniz gerekebilir. Bu, modern tarayıcılar tarafından uygulanan etki alanları arası güvenlik kısıtlamalarından kaynaklanmaktadır. İyi haber şu ki, ziyaretçilerinizin yalnızca özel alan adınızı kullanmasına izin verirseniz, sitenizin okuyucuları bu sorunla asla karşılaşmamalıdır.

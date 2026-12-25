@@ -54,7 +54,7 @@ Per impostazione predefinita, ogni campo Airtable diventa una proprietà. È pos
 
 Il campo primario di ogni tabella fornisce il nome predefinito della nota. È possibile modificare il modello del nome della nota dal passaggio di anteprima. I record vengono sempre posizionati in una cartella con il nome della tabella.
 
-Consultare [[Modelli importatore]] per personalizzare il Markdown generato.
+Consultare [[Modelli per l'importazione|Modelli importatore]] per personalizzare il Markdown generato.
 
 ## Cosa viene importato
 
@@ -74,7 +74,7 @@ Airtable/
 	- **Grid** diventa una [[Vista tabella]].
 	- **Gallery** diventa una [[Vista schede]].
 	- **List** diventa una [[Vista lista]].
-	- **Kanban** diventa una [[Vista kanban]] in Obsidian 1.14 e versioni successive. Airtable non indica in base a quale campo è raggruppato un kanban, quindi [[Vista kanban#Raggruppa le schede in colonne|scegliere una proprietà in base alla quale raggruppare]] dopo l'importazione. Importando nuovamente, la scelta viene mantenuta.
+	- **Kanban** diventa una [[Vista kanban]] in Obsidian 1.14 e versioni successive. Airtable non indica in base a quale campo è raggruppato un kanban, quindi [[Vista kanban#Raggruppare le schede in colonne|scegliere una proprietà in base alla quale raggruppare]] dopo l'importazione. Importando nuovamente, la scelta viene mantenuta.
 - I tipi di campo Airtable vengono mappati ai tipi di proprietà di Obsidian, senza sovrascrivere i tipi già impostati.
 - I record collegati diventano collegamenti alle note corrispondenti.
 - Gli allegati vengono scaricati nel vault utilizzando le impostazioni del vault.

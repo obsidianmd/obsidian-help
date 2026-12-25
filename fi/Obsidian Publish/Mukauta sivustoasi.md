@@ -7,7 +7,7 @@ Tämä sivu selittää, miten voit mukauttaa [[Johdanto Obsidian Publishiin|Obsi
 
 ## Staattiset resurssit
 
-Voit mukauttaa sivustoasi [[Julkaise sisältösi#Julkaise muistiinpanoja|julkaisemalla]] seuraavat tiedostot sivustollesi:
+Voit mukauttaa sivustoasi [[Julkaise sisältösi#Muistiinpanojen julkaiseminen|julkaisemalla]] seuraavat tiedostot sivustollesi:
 
 - `publish.css` mukautetun CSS:n lisäämiseksi
 - `publish.js` mukautetun JavaScriptin lisäämiseksi
@@ -49,11 +49,11 @@ Käyttääksesi yhtä yhteisön teemoista sivustollasi:
 4. Kopioi sen teeman CSS-tiedosto, jota haluat käyttää sivustollasi.
 5. Liitä tiedosto holvisi juurikansioon.
 6. Nimeä CSS-tiedosto uudelleen nimellä `publish.css`.
-7. [[Julkaise sisältösi#Julkaise muistiinpanoja|Julkaise]] `publish.css`.
+7. [[Julkaise sisältösi#Muistiinpanojen julkaiseminen|Julkaise]] `publish.css`.
 
 **Huomautuksia:**
 
-- Jos tyyli ei päivity muutamassa minuutissa, kokeile tyhjentää selaimesi välimuisti.
+- Jos tyyli ei päivity muutamassa minuutissa, kokeile päivittää selaimesi välimuisti.
 - Voit vaihtaa vaalean ja tumman tilan välillä [[Hallinnoi sivustoja#Näytä sivuston asetukset|sivuston asetuksissa]].
 - Monet yhteisön teemat käyttävät **Style Settings** -lisäosaa mukautettuun tyylittelyyn, mutta nämä asetukset eivät toimi Obsidian Publishissa.
 
@@ -62,7 +62,7 @@ Käyttääksesi yhtä yhteisön teemoista sivustollasi:
 
 ## Ota käyttöliittymän ominaisuuksia käyttöön
 
-Voit ottaa käyttöön useita käyttöliittymän ominaisuuksia sivustollesi, kuten verkkonäkymän tai sisällysluettelon.
+Voit ottaa sivustollasi käyttöön tai poistaa käytöstä useita käyttöliittymän ominaisuuksia, kuten verkkonäkymän tai sisällysluettelon.
 
 Selaa käytettävissä olevia käyttöliittymän ominaisuuksia **Lukukokemus**- ja **Komponentit**-osioissa [[Hallinnoi sivustoja#Näytä sivuston asetukset|sivuston asetuksissa]].
 
@@ -72,11 +72,11 @@ Obsidian Publishissa voit mukauttaa tiedostojen ja kansioiden järjestystä ja n
 
 #### Siirtymisen mukautusasetuksien käyttäminen
 
-1. Valitse [[Nauha|nauhavalikossa]] **Julkaise muutokset** ![[lucide-send.svg#icon]] tai avaa [[Komentovalikko]] ja kirjoita **Publish: Julkaise muutokset...**
+1. Avaa [[Komentovalikko]] ja suorita komento **Julkaise: Julkaise muutokset...**.
 2. Valitse **Julkaise muutokset** -valintaikkunassa **Muuta sivuston asetuksia** ![[lucide-cog.svg#icon]].
 3. Valitse **Komponenttien asetukset** -kohdassa **Mukauta siirtymistä** -kohdan vierestä **Hallinnoi**-painike.
 
-Uusi ponnahdusikkuna nimeltä **Siirtyminen** ilmestyy **Muuta sivuston asetuksia** -ikkunan päälle.
+Uusi ponnahdusikkuna nimeltä **Navigointi** ilmestyy **Muuta sivuston asetuksia** -ikkunan päälle.
 
 #### Muokkaa sivuston kohteita
 
@@ -84,7 +84,7 @@ Uusi ponnahdusikkuna nimeltä **Siirtyminen** ilmestyy **Muuta sivuston asetuksi
 
 1. Valitse kansio tai muistiinpano, jota haluat muokata.
 2. Raahaa muistiinpano tai kansio ylös tai alas haluamaasi paikkaan.
-3. Valitse **Siirtyminen**-ikkunan oikeasta alakulmasta **Valmis**.
+3. Valitse **Navigointi**-ikkunan oikeasta alakulmasta **Valmis**.
 
 Publish lähettää siirtymismuutoksesi sivustollesi.
 
@@ -94,11 +94,11 @@ Jos sinulla on julkaistuja muistiinpanoja tai kansioita, joita et halua näkyvii
 
 1. Valitse kansio tai muistiinpano, jota haluat muokata.
 2. Napsauta hiiren oikealla painikkeella ja valitse **Piilota hakemistosta**. Kohteen pitäisi nyt kadota **Hakemiston esikatselu** -näkymästä.
-3. Valitse **Siirtyminen**-ikkunan oikeasta alakulmasta **Valmis**.
+3. Valitse **Navigointi**-ikkunan oikeasta alakulmasta **Valmis**.
 
 Publish lähettää siirtymismuutoksesi sivustollesi.
 
-> [!tip] Voit **Näyttää piilotetut** tiedostot valitsemalla valintaruudun **Hakemiston esikatselu** -otsikon oikealla puolella.
+> [!tip] Voit näyttää piilotetut tiedostot valitsemalla **Näytä piilotetut** -valintaruudun **Hakemiston esikatselu** -otsikon oikealla puolella.
 
 ## UKK
 

@@ -15,7 +15,7 @@ Modèles est un [[Modules principaux|module principal]] qui vous permet d'insér
 ## Définir votre dossier de modèles
 
 1. Dans le coin inférieur gauche, sélectionnez **[[Paramètres]]** ![[lucide-cog.svg#icon]].
-2. Sous **Modules principaux → Modèles → Emplacement du dossier de modèles**, entrez le dossier contenant vos modèles.
+2. Sous **Modules principaux → Modèles → Emplacement du dossier des modèles**, entrez le dossier contenant vos modèles.
 
 ## Variables de modèle
 
@@ -33,7 +33,7 @@ Pour définir une chaîne de format, ajoutez deux-points (`:`) suivis d'une cha�
 
 Vous pouvez utiliser `{{date}}` et `{{time}}` de la même manière avec des chaînes de format, par exemple `{{time:YYYY-MM-DD}}`.
 
-Vous pouvez modifier les formats de date et d'heure par défaut sous **[[Paramètres]] → Modules principaux → Modèles → Format de date** et **[[Paramètres]] → Modules principaux → Modèles → Format d'heure**. ^template-settings-date-time-formatting
+Vous pouvez modifier les formats de date et d'heure par défaut sous **[[Paramètres]] → Modules principaux → Modèles → Format de date** et **[[Paramètres]] → Modules principaux → Modèles → Format de l'heure**. ^template-settings-date-time-formatting
 
 > [!tip]- Utiliser les variables de date et d'heure dans d'autres modules
 > Vous pouvez également utiliser les variables de modèle `{{date}}` et `{{time}}` dans les modules [[Notes quotidiennes]] et [[Créateur de note unique]].
@@ -81,14 +81,16 @@ tags:
 
 ## Insérer un modèle dans la note active
 
-> [!todo] [[#Définir votre dossier de modèles]] avant d'insérer un modèle.
+> [!todo] [[#Définir votre dossier de modèles]] avant d'insérer un modèle. La commande **Insérer le modèle** n'apparaît que si le dossier est défini et que vous modifiez une note.
 
-1. Dans le ruban, sélectionnez **Insérer un modèle**.
+1. Ouvrez la [[Palette de commandes]] et exécutez **Modèles : Insérer le modèle**.
 2. Sélectionnez le modèle à insérer à la position du curseur dans la note active.
 
-Pour insérer un modèle à l'aide de la [[Palette de commandes]] ou d'[[Raccourcis clavier#Définir un raccourci clavier|un raccourci clavier personnalisé]], utilisez la commande `Modèles : Insérer le modèle`.
+Pour insérer des modèles à l'aide d'un raccourci clavier, [[Raccourcis clavier#Définir un raccourci clavier|définissez un raccourci clavier]] pour `Modèles : Insérer le modèle`.
 
 Le contenu du modèle est inséré à la position actuelle de votre curseur. Si votre curseur n'est pas dans le corps de la note, le contenu est inséré à la dernière position de votre curseur.
+
+Pour commencer chaque nouvelle note avec le même modèle, définissez un [[Paramètres#Modèle par défaut pour les nouvelles notes|modèle par défaut pour les nouvelles notes]].
 
 ### Propriétés de modèle
 

@@ -16,6 +16,26 @@ Du kan legge til vedlegg i hvelvet ditt på flere måter. Kun [[Aksepterte filfo
  > [!todo]- Last ned vedlegg til hvelvmappen
  > Du kan laste ned et vedlegg direkte til hvelvet ditt, for eksempel hvis du [[Importer notater#Flere formater|importerer fra nettleseren din]], eller fra andre apper som lagrer filer direkte i filsystemet ditt.
 
+## Legg til et vedlegg på mobil
+
+Mens du redigerer et notat, velg **Sett inn vedlegg** ![[lucide-paperclip.svg#icon]] i [[Tastatur#Verktøylinje for redigering|verktøylinjen for redigering]], og velg deretter hva du vil legge til:
+
+- **Filer** — Velg filer fra enheten din.
+- **Tegning** — Tegn med penn, tusj og viskelær. På Android kreves versjon 7 eller nyere.
+- **Skann** — Skann papirdokumenter med kameraet. På Android kreves Google Play-tjenester.
+- **Kamera** — Ta et bilde.
+- **Bilder** — Velg ett eller flere bilder fra biblioteket ditt.
+
+Obsidian lagrer filen på standard vedleggsplassering og bygger den inn i notatet.
+
+### Tegn
+
+Tegninger lagres som bilder. Obsidian legger til `#invert` i innebyggingen, slik at svart blekk forblir lesbart i mørk modus. Se [[Bygge inn filer#Inverter et bilde i mørk modus|Inverter et bilde i mørk modus]].
+
+### Skann et dokument
+
+Etter at du har skannet sidene, velg **Lagre som PDF** for å beholde dem i én fil, eller **Lagre som bilder** for å lagre hver side separat.
+
 ## Endre standard vedleggsplassering
 
 Som standard legges vedlegg til i roten av hvelvet ditt.

@@ -24,7 +24,7 @@ Możesz także tworzyć notatki za pomocą [[Przeglądarka plików#Tworzenie now
 Na komputerze możesz otwierać i edytować pojedyncze pliki Markdown spoza sejfu. Pliki otwierają się w bieżącym oknie i pozostają w swojej oryginalnej lokalizacji.
 
 > [!note] Wymaga Obsidian 1.14 i najnowszego instalatora
-> [[Aktualizacja Obsidian#Aktualizacje instalatora|Zaktualizuj instalator]], pobierając Obsidian ze strony [obsidian.md/download](https://obsidian.md/download) i ponownie instalując aplikację.
+> [[Aktualizuj Obsidian#Aktualizacja instalatora|Zaktualizuj instalator]], pobierając Obsidian ze strony [obsidian.md/download](https://obsidian.md/download) i ponownie instalując aplikację.
 
 Aby otworzyć plik Markdown:
 

@@ -19,40 +19,40 @@ Anda dapat menyiapkan domain kustom atau subdomain untuk situs [[Pengantar Obsid
 
 Cara termudah untuk menyiapkan domain kustom atau subdomain adalah membuat akun [CloudFlare](https://cloudflare.com) dan membiarkan CloudFlare mengelola DNS domain Anda.
 
-Langkah-langkah berikut menggunakan CloudFlare untuk mengonfigurasi domain kustom untuk situs Obsidian Publish Anda, baik menggunakan domain root (`situssaya.com`) maupun subdomain (`catatan.situssaya.com`).
+Langkah-langkah berikut menggunakan CloudFlare untuk mengonfigurasi domain kustom untuk situs Obsidian Publish Anda, baik menggunakan domain akar (`mysite.com`) maupun subdomain (`notes.mysite.com`).
 
 > [!important] Penting
 > CloudFlare adalah **satu-satunya penyedia yang didukung secara resmi** untuk menyiapkan domain kustom. Menggunakan instruksi berikut dengan penyedia lain kemungkinan besar tidak akan berhasil.
 
 **CloudFlare:**
 
-1. Buka Cloudflare ke domain tempat Anda ingin meng-hosting situs Publish Anda, seperti `situssaya.com`, meskipun Anda menginginkan subdomain seperti `catatan.situssaya.com`.
-2. Buka **DNS** dan klik **Add Record**.
+1. Buka domain tempat Anda ingin meng-hosting situs Obsidian Publish Anda di Cloudflare, seperti `mysite.com`, meskipun Anda menginginkan subdomain seperti `notes.mysite.com`.
+2. Buka **DNS** dan klik **Tambah rekaman**.
 3. Pilih **CNAME**.
-4. Di **name**, masukkan domain atau subdomain Anda, misalnya `catatan.situssaya.com`.
+4. Di **nama**, masukkan domain atau subdomain Anda, misalnya `notes.mysite.com`.
 5. Di **target**, masukkan `publish-main.obsidian.md`. Jangan sertakan sub-URL pribadi Anda dalam nilai ini. Obsidian Publish menangani ini dari konfigurasi Anda.
-6. Pastikan **proxy status** diaktifkan. Seharusnya sudah diaktifkan secara bawaan.
+6. Pastikan **status proxy** diaktifkan. Seharusnya sudah diaktifkan secara bawaan.
 7. Buka **SSL/TLS** dan atur mode enkripsi SSL/TLS ke "Full" untuk mengonfigurasi sertifikat SSL/TLS secara otomatis.
 
 > [!note] Catatan
-> Untuk mengalihkan `situssaya.com` dan `www.situssaya.com` ke Obsidian Publish, Anda perlu membuat [Page Rule](https://support.cloudflare.com/hc/en-us/articles/200172336-Creating-Page-Rules) dengan pengaturan berikut:
+> Untuk mengalihkan `mysite.com` dan `www.mysite.com` ke Obsidian Publish, Anda perlu membuat [aturan halaman](https://support.cloudflare.com/hc/en-us/articles/200172336-Creating-Page-Rules) dengan pengaturan berikut:
 >
-> - URL match: `www.situssaya.com/*`
-> - Forward URL - 301 Permanent Redirect
-> - Redirect URL: `https://situssaya.com/$1`
+> - Pencocokan URL: `www.mysite.com/*`
+> - Teruskan URL - Pengalihan Permanen 301
+> - URL pengalihan: `https://mysite.com/$1`
 >
-> Setelah Anda membuat page rule, buat catatan CNAME untuk `www.situssaya.com` sama seperti yang Anda lakukan untuk `situssaya.com`.
+> Setelah Anda membuat aturan halaman, buat rekaman CNAME untuk `www.mysite.com` sama seperti yang Anda lakukan untuk `mysite.com`.
 
 **Obsidian:**
 
 1. Buka Obsidian di komputer Anda.
-2. Di [[Bilah alat]] di sebelah kiri, klik **Publish changes** ![[lucide-send.svg#icon]].
-3. Di bawah **Publish changes**, pilih **Ubah pengaturan situs** ![[lucide-cog.svg#icon]].
-4. Di samping **Custom domain**, pilih **Konfigurasi**.
-5. Di **Custom URL**, masukkan URL ke domain atau subdomain Anda. Pastikan untuk tidak memasukkan `www.` di kotak custom URL.
+2. Buka [[Palet perintah]] dan jalankan **Publikasikan: Publikasikan perubahan**.
+3. Di bawah **Publikasikan perubahan**, pilih **Ubah pengaturan situs** ![[lucide-cog.svg#icon]].
+4. Di samping **Domain kustom**, pilih **Konfigurasi**.
+5. Di **Tautan kustom**, masukkan URL ke domain atau subdomain Anda. Pastikan untuk tidak memasukkan `www.` di kotak tautan kustom.
 
 > [!note] Catatan
-> Jika pengaturan domain kustom Anda berakhir dalam pengulangan pengalihan (redirect loop), kemungkinan mode enkripsi di CloudFlare telah diatur ke "Flexible" alih-alih "Full".
+> Jika pengaturan domain kustom Anda berakhir dalam pengulangan pengalihan, kemungkinan mode enkripsi di CloudFlare telah diatur ke "Flexible" alih-alih "Full".
 
 ## Menyiapkan menggunakan proxy
 
@@ -60,9 +60,9 @@ Anda juga dapat menyiapkan SSL/TLS untuk domain kustom Anda dengan menggunakan s
 
 Jika Anda sudah meng-hosting situs web di bawah domain atau subdomain Anda, Anda juga dapat menggunakan opsi ini dan menyiapkan situs web Anda untuk memuat situs Obsidian Publish Anda di bawah jalur URL tertentu, alih-alih meng-hosting seluruh situs.
 
-Proksi semua permintaan di bawah jalur URL tersebut ke `https://publish.obsidian.md/serve?url=situssaya.com/catatan-saya/...` dan konfigurasikan opsi situs di Obsidian ke jalur URL yang sama, dengan mengatur **Custom URL** ke `situssaya.com/catatan-saya`.
+Proksi semua permintaan di bawah jalur URL tersebut ke `https://publish.obsidian.md/serve?url=mysite.com/my-notes/...` dan konfigurasikan opsi situs di Obsidian ke jalur URL yang sama, dengan mengatur **Tautan kustom** ke `mysite.com/my-notes`.
 
-Anda juga dapat menyiapkan Obsidian Publish sebagai sub-URL dari situs yang Anda miliki. Misalnya, `https://situssaya.com/catatan-saya/`. Untuk mencapai ini, Anda harus meng-hosting server Anda sendiri dan mem-proksi semua permintaan ke server kami di `https://publish.obsidian.md/`.
+Anda juga dapat menyiapkan Obsidian Publish sebagai sub-URL dari situs yang Anda miliki. Misalnya, `https://mysite.com/my-notes/`. Untuk mencapai ini, Anda harus meng-hosting server Anda sendiri dan mem-proksi semua permintaan ke server kami di `https://publish.obsidian.md/`.
 
 Contoh pengaturan proxy berikut tidak lengkap, tetapi menyediakan metode umum untuk implementasi ini.
 
@@ -115,7 +115,7 @@ Di `netlify.toml`, [konfigurasikan pengalihan](https://docs.netlify.com/routing/
 
 ### Vercel
 
-Di `vercel.json`, [konfigurasikan rewrites](https://vercel.com/docs/configuration#project/rewrites):
+Di `vercel.json`, [konfigurasikan penulisan ulang URL](https://vercel.com/docs/configuration#project/rewrites):
 
 ```json
 {

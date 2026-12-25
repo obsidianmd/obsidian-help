@@ -28,7 +28,7 @@ For å finne instruksjoner om hvordan du installerer tidlig tilgang-versjoner p�
 
 1. Last ned og installer [Discord](<https://discord.com>).
 2. Bli med i [Obsidian Discord-serveren](https://discord.gg/obsidianmd).
-3. [[Catalyst-lisens#Få Discord-merket ditt|Få Discord-merket ditt]] for å få tilgang til insider-kanaler.
+3. [[Catalyst-lisens#Få ditt Discord-merke|Få Discord-merket ditt]] for å få tilgang til insider-kanaler.
 4. I `#insider-welcome`-kanalen finner du instruksjoner for å få tilgang til nedlastingen basert på enhetstypen din.
 
 ## Rapporter problemer og annen tilbakemelding
@@ -56,7 +56,7 @@ For å deaktivere tidlig tilgang-versjoner og gå tilbake til den sist installer
    - Mac: `~/Library/Application Support/obsidian/obsidian-VERSION.asar`
    - Linux: `~/.config/obsidian/obsidian-VERSION.asar`
 4. Start Obsidian på nytt.
-5. Hvis Obsidian ikke er på den nyeste offentlige versjonen etterpå, oppdater [[Oppdater Obsidian#Installasjonsprogramoppdateringer|installasjonsprogramversjonen]].
+5. Hvis Obsidian ikke er på den nyeste offentlige versjonen etterpå, oppdater [[Oppdater Obsidian#Installasjonsprogram-oppdateringer|installasjonsprogramversjonen]].
 
 ## Bytt tilbake til offentlige versjoner på mobil
 

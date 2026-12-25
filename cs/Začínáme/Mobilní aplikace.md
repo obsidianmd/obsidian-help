@@ -8,7 +8,7 @@ description: 'Seznamte se s funkcemi specifickými pro mobilní zařízení v Ob
 ---
 Mobilní aplikace Obsidian jsou k dispozici pro [[iOS a iPadOS]] a [[Android]]. Můžete si je stáhnout z [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) a [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
-Obsidian funguje na mobilních zařízeních podobně jako na počítači, ale má několik jedinečných funkcí, jako jsou widgety, nástrojový panel a rychlá akce.
+Obsidian funguje na mobilních zařízeních podobně jako na počítači, ale má několik jedinečných funkcí, jako jsou widgety, navigační lišta, nástrojový panel editoru a příkaz při potažení dolů.
 
 ## Widgety, zkratky a Siri
 
@@ -19,75 +19,35 @@ Informace o mobilních funkcích a funkcích specifických pro daný operační 
 - [[Widgety]]
 - [[Rychlé zachycení]]
 - [[Panel sdílení]]
+- [[Navigace]]
+- [[Klávesnice]]
 
+## Nativní rozhraní
 
-## Mobilní nástrojový panel
+Na telefonech může Obsidian používat nativní rozhraní vašeho systému. Ve výchozím nastavení je zapnuté na iPhonech s iOS 26 nebo novějším a na telefonech Android s Androidem 12 nebo novějším.
 
-Mobilní nástrojový panel je přizpůsobitelný panel pro úpravu poznámek.
+Na iPhonu nativní rozhraní používá tlačítka, nabídky, dialogová okna a vyhledávací pole systému iOS. Váš [[Motivy|motiv]] je nemění. Na Androidu používá lišty, nabídky a dialogová okna systému Android v barvách aktuálního motivu.
 
-Při úpravě poznámky si všimnete řady ikon ve spodní části aplikace. Výchozí uspořádání akcí poskytuje rychlý přístup k běžně používaným funkcím. Můžete si je také přizpůsobit.
+Chcete-li používat vlastní rozhraní Obsidianu na obou systémech, otevřete **[[Nastavení]] → Rozhraní** a vypněte **Nativní rozhraní**.
 
-> [!tip] Scrollování nástrojového panelu
-> Pokud máte na nástrojovém panelu mnoho akcí, můžete na něm přejet doleva a doprava a zobrazit tak další akce.
+## Navigace
 
-### Přizpůsobení mobilního nástrojového panelu
+Na telefonech otevírejte postranní panely z horní části obrazovky a používejte navigační lištu ve spodní části pro přepínání karet, hledání poznámek a vytváření nových. Viz [[Navigace]].
 
-Na mobilním nástrojovém panelu vyberte **Nastavit nástrojový-panel** ![[lucide-wrench.svg#icon]] pro otevření jeho nastavení.
+## iPhone Duo
 
-Můžete také otevřít **[[Nastavení]] → Rozhraní → Nastavit nástrojový-panel**.
+Obsidian funguje s iPhone Duo ve složeném i rozloženém stavu. Navigační tlačítka jsou ve svislé liště v pevném pořadí. V rozloženém stavu může vedle vaší poznámky být postranní panel nebo rozdělené karty.
 
-V sekci **Upravit nástrojový-panel** použijte úchyty pro přeuspořádání akcí a tlačítka pro odstranění k jejich odebrání. Vyberte akci v sekci **Další nastavení** pro její přidání.
+## Nástrojový panel editoru
 
-### Přidání příkazu do mobilního nástrojového panelu
+Nástrojový panel editoru je řada tlačítek nad klávesnicí. Také otevírá klávesnici pro formátování a Markdown Gamepad. Viz [[Klávesnice]].
 
-Kromě editačních akcí můžete přidat globální příkazy jako **Změnit motiv**.
+## Příkaz při potažení dolů
 
-1. Otevřete **[[Nastavení]] → Rozhraní → Nastavit nástrojový-panel**.
-2. V sekci **Upravit nástrojový-panel** vyberte **Přidat příkaz...**.
-3. Vyhledejte příkaz, který chcete přidat.
-4. Vyberte příkaz pro jeho přidání na konec nástrojového panelu.
+Potáhněte dolů z horní části poznámky pro spuštění příkazu. Ve výchozím nastavení se otevře [[Paleta příkazů|paleta příkazů]].
 
-## Rychlá akce
+Chcete-li zvolit jiný příkaz:
 
-V mobilní aplikaci můžete definovat jednu akci, která se vyvolá potažením dolů z horní části aplikace, podobně jako při obnovování obsahu na sociálních sítích.
-
-Výchozí Rychlá akce otevře [[Paleta příkazů|paletu příkazů]].
-
-### Přizpůsobení Rychlé akce
-
-1. Otevřete Nastavení.
-2. Vyberte **Rozhraní**.
-3. V sekci **Nastavit mobilní Rychlou akci** klepněte na **Nastavit**.
-4. Zadejte název příkazu.
-5. Vyberte příkaz, který chcete nastavit.
-6. Zavřete stránku nastavení.
-
-Nyní, když potáhnete dolů z horní části, vyvolá se nová Rychlá akce.
-
-## Navigační lišta
-
-Navigační lišta na mobilním zařízení vám pomáhá s orientací v aplikaci. Navigační lišta se zobrazuje, když v aplikaci neupravujete obsah.
-
-Pomocí možnosti **Klávesnice** na nástrojovém panelu můžete zavřít mobilní nástrojový panel a přepnout místo toho na navigační lištu.
-
-### Jít zpět nebo vpřed
-
-Na navigační liště vám první dvě možnosti umožňují jít zpět ![[lucide-chevron-left.svg#icon]] nebo vpřed ![[lucide-chevron-right.svg#icon]]. Pokud některá z možností není dostupná, ikona je zašedlá.
-
-### Vytvoření nebo nalezení poznámky
-
-Prostřední ikona plusu v kruhu vám umožňuje vytvořit novou poznámku nebo přepnout na existující poznámku. To odpovídá otevření [[Rychlé přepínání|rychlého přepínání]].
-
-### Správa karet
-
-Druhá ikona zprava vám ukazuje, kolik karet je aktuálně otevřených. Ikona vypadá jako číslo v rámečku a udává počet otevřených karet.
-
-Když na ni klepnete, budete moci přepnout na jakoukoli otevřenou kartu. Můžete také otevřít novou kartu.
-
-### Akce postranního panelu nástrojů
-
-Mobilní aplikace nemá [[Postranní panel nástrojů]]. Místo toho budou akce postranního panelu nástrojů dostupné po klepnutí na **Otevřít nabídku** ![[lucide-menu.svg#icon]], což je poslední možnost na navigační liště.
-
-### Postranní panely
-
-Podrobné informace o fungování postranních panelů na mobilním zařízení naleznete v části [[Postranní panel#Otevření skrytých postranních panelů#Mobilní zařízení a menší tablety|Otevření postranních panelů na mobilním zařízení]].
+1. Otevřete **[[Nastavení]] → Rozhraní**.
+2. Vedle **Příkaz při potažení dolů** vyberte **Nastavit**.
+3. Vyhledejte požadovaný příkaz a poté ho vyberte.

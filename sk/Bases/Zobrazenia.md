@@ -44,10 +44,10 @@ Zobrazenia je možné zobraziť s rôznymi rozloženiami vrátane ![[lucide-tabl
 
 | Rozloženie                          | Popis                                                                                                         | Verzia&nbsp;aplikácie |
 | ----------------------------------- | ------------------------------------------------------------------------------------------------------------- | --------------------- |
-| [[Zobrazenie tabuľky\|Tabuľka]]    | Zobrazí súbory ako riadky v tabuľke. Stĺpce sú vyplnené z [[Vlastnosti\|vlastností]] vo vašich poznámkach.  | 1.9                   |
+| [[Zobrazenie tabuľky\|Tabuľka]]    | Zobrazí súbory ako riadky v tabuľke. Stĺpce sú vyplnené z [[Úprava a formátovanie/Vlastnosti\|vlastností]] vo vašich poznámkach.  | 1.9                   |
 | [[Zobrazenie kariet\|Karty]]       | Zobrazí súbory ako mriežku kariet. Umožňuje vytvárať zobrazenia typu galéria s obrázkami.                    | 1.9                   |
 | [[Zobrazenie zoznamu\|Zoznam]]     | Zobrazí súbory ako [[Základná syntax formátovania#Zoznamy\|zoznam]] s odrážkovými alebo číselnými značkami.  | 1.10                  |
-| [[Zobrazenie Kanban\|Kanban]]      | Zobrazí súbory ako karty usporiadané do stĺpcov na základe zoskupenej vlastnosti.                            | 1.14                  |
+| [[Kanban zobrazenie\|Kanban]]      | Zobrazí súbory ako karty usporiadané do stĺpcov na základe zoskupenej vlastnosti.                            | 1.14                  |
 | [[Zobrazenie mapy\|Mapa]]          | Zobrazí súbory ako špendlíky na interaktívnej mape. Vyžaduje plugin Maps.                                    | 1.10                  |
 
 
@@ -66,7 +66,7 @@ Filtre je možné aplikovať na všetky zobrazenia v databáze, alebo len na jed
 
 Filtre majú tri komponenty:
 
-1. **Vlastnosť** — umožňuje vybrať [[Vlastnosti|vlastnosť]] vo vašom trezore, vrátane [[Syntax Databáz#Vlastnosti súboru|vlastností súboru]].
+1. **Vlastnosť** — umožňuje vybrať [[Úprava a formátovanie/Vlastnosti|vlastnosť]] vo vašom trezore, vrátane [[Syntax Databáz#Vlastnosti súboru|vlastností súboru]].
 2. **Operátor** — umožňuje vybrať spôsob porovnania podmienok. Zoznam dostupných operátorov závisí od typu vlastnosti (text, dátum, číslo, atď.)
 3. **Hodnota** — umožňuje vybrať hodnotu, s ktorou porovnávate. Hodnoty môžu obsahovať matematiku a [[Funkcie|funkcie]].
 

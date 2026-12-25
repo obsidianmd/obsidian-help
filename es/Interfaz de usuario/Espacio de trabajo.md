@@ -12,11 +12,11 @@ El espacio de trabajo es el contenedor principal de todos los componentes que co
 
 En la aplicación de escritorio de Obsidian, el espacio de trabajo incluye:
 
-- [[Menú de cinta]] ubicada verticalmente en el lado izquierdo de la aplicación
+- [[Menú de cinta]] ubicado verticalmente en el lado izquierdo de la aplicación, cuando está activado
 - [[Barra lateral|Barras laterales]] en el lado izquierdo y derecho (se pueden contraer)
     - [[Barra lateral#Grupos de pestañas|Grupos de pestañas de la barra lateral]] (se pueden dividir verticalmente)
     - [[Barra lateral#Pestañas|Pestañas de la barra lateral]]
-- [[Pestañas#Organiza tus pestañas y ventanas|Grupos de pestañas]] en el área de contenido central (se pueden dividir vertical u horizontalmente)
+- [[Pestañas#Organizar tus pestañas y ventanas|Grupos de pestañas]] en el área de contenido central (se pueden dividir vertical u horizontalmente)
     - [[Pestañas]]
     - [[Menú de más opciones]] en la esquina superior derecha de cada nota
 - [[Barra de estado]] en la esquina inferior derecha
@@ -25,9 +25,9 @@ En la aplicación de escritorio de Obsidian, el espacio de trabajo incluye:
 
 En la aplicación móvil de Obsidian, el espacio de trabajo incluye:
 
-- [[Pestañas]] gestionadas desde el contador de pestañas en la [[Aplicación móvil#Barra de navegación|Barra de navegación]]
+- [[Pestañas]] gestionadas desde la barra de navegación en teléfonos o desde la parte superior de la pantalla en tabletas
 - [[Menú de más opciones#Móvil|Menú de más opciones]] para la nota activa
 - [[Barra lateral|Barras laterales]] (se abren con gestos de deslizamiento hacia la izquierda y la derecha)
-- [[Aplicación móvil#Barra de navegación|Barra de navegación]] en la parte inferior de la pantalla
-- [[Menú de cinta|Menú de cinta]] en la Barra de navegación (contiene acciones personalizables)
-- [[Aplicación móvil|Barra de herramientas del editor]] sobre el teclado al editar
+- [[Navegación#Barra de navegación|Barra de navegación]] en la parte inferior de la pantalla en teléfonos
+- [[Menú de cinta]] en el lado izquierdo en tabletas
+- [[Teclado#Barra de herramientas del editor|Barra de herramientas del editor]] sobre el teclado al editar

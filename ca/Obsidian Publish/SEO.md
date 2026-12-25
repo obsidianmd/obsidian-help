@@ -27,7 +27,7 @@ Les metadades de la pàgina es poden personalitzar utilitzant [[Propietats#Propi
 
 | Propietat     | Descripció                                                                                                        |
 | ------------- | ----------------------------------------------------------------------------------------------------------------- |
-| `publish`     | Consulta [[Publica el teu contingut#Seleccionar automàticament les dades a publicar\|Seleccionar automàticament les dades a publicar]]. |
+| `publish`     | Consulta [[Publica el teu contingut#Seleccionar automàticament dades per publicar\|Seleccionar automàticament les dades a publicar]]. |
 | `permalink`   | Consulta [[Enllaços permanents\|Enllaços permanents]].                                                            |
 | `description` | Consulta [[Previsualitzacions d'enllaços a xarxes socials#Descripció\|Descripció]].                               |
 | `image`       | Consulta [[Previsualitzacions d'enllaços a xarxes socials#Imatge\|Imatge]].                                       |

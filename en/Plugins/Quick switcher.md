@@ -9,7 +9,7 @@ Quick switcher is a [[Core plugins|core plugin]] that lets you search and open n
 There are several ways to open Quick Switcher, when it's enabled:
 - Press `Ctrl+O` (or `Cmd+O` on macOS) to open the Quick switcher;
 - On desktop, select **File** → **Open Quickly...** in the app menu;
-- On mobile, when you're not editing a note, tap the plus icon at bottom center of the app.
+- On phones, when you're not editing a note, select ![[lucide-search.svg#icon]] in the [[Navigation#Navigation bar|navigation bar]].
 
 ## Open a note with Quick switcher
 
@@ -31,3 +31,13 @@ You can open the selected note in a new tab by pressing `Ctrl+Enter` (or `Cmd+En
 
 > [!info] Excluded files
 > Files matching your [[Settings#Excluded files|Excluded files]] patterns are deprioritized in Quick switcher results.
+
+## Search a file's menu
+
+You can run an action on a file, such as renaming or moving it, without opening it first.
+
+1. [[#Open Quick switcher]] and find the file.
+2. Press the `Right` arrow to search the file's menu. On iPhone with the [[Mobile app#Native interface|native interface]], swipe left on the file.
+3. Type to find an action, and then select it or press `Enter`.
+
+To search the menu of the active file, run **Quick switcher: Search current file menu** from the [[Command palette]].

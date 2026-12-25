@@ -19,9 +19,7 @@ På skrivbordet kan du även högerklicka på anteckningens flik. Den menyn har 
 
 ### Vy och layout
 
-- **Bakåtlänkar i dokument** visar anteckningens bakåtlänkar inuti anteckningen. Det kräver tillägget Bakåtlänkar. Se [[Bakåtlänkar#Visa bakåtlänkar i en anteckning|Visa bakåtlänkar i en anteckning]].
-- **Läsvy** och **Källkodsläge** ändrar hur anteckningen ser ut och hur du redigerar den. Se [[Vyer och redigeringsläge]].
-- **Dela till höger** och **Dela nedåt** öppnar anteckningen i en ny panel. Se [[Flikar]].
+- **Läsläge** och **Källkod** ändrar hur anteckningen ser ut och hur du redigerar den. Se [[Vyer och redigeringsläge]].
 - **Öppna i nytt fönster** öppnar anteckningen i ett eget fönster. Se [[Fristående fönster]].
 
 ### Hantera anteckningen
@@ -29,7 +27,7 @@ På skrivbordet kan du även högerklicka på anteckningens flik. Den menyn har 
 - **Byt namn** ändrar anteckningens namn. Se [[Hantera anteckningar#Byt namn på en anteckning|Byt namn på en anteckning]].
 - **Flytta fil till...** flyttar anteckningen till en annan mapp. Se [[Filutforskare]].
 - **Bokmärk...** lägger till anteckningen bland dina bokmärken. Det kräver tillägget Bokmärken. Se [[Bokmärken#Lägg till ett bokmärke|Lägg till ett bokmärke]].
-- **Slå samman hela filen med...** kombinerar anteckningen med en annan. Det kräver tillägget Anteckningshantering. Se [[Anteckningskompositör#Sammanfoga anteckningar|Sammanfoga anteckningar]].
+- **Sammanfoga filen med...** kombinerar anteckningen med en annan. Det kräver tillägget Anteckningshantering. Se [[Anteckningskompositör#Sammanfoga anteckningar|Sammanfoga anteckningar]].
 - **Publicera aktuell fil** publicerar anteckningen på din webbplats. Det kräver Obsidian Publish.
 - **Kopiera Publish-URL** kopierar adressen till den publicerade anteckningen. Det kräver Obsidian Publish.
 - **Lägg till filegenskap** lägger till en egenskap i anteckningen. Se [[Egenskaper]].
@@ -38,7 +36,7 @@ På skrivbordet kan du även högerklicka på anteckningens flik. Den menyn har 
 
 ### Hitta
 
-- **Sök...** och **Ersätt...** söker i anteckningen efter text och ersätter den. Se [[Sök och ersätt]].
+- **Hitta i anteckningen** söker i anteckningen efter text och kan ersätta den. Se [[Sök och ersätt]].
 
 ### Sökvägar, historik och länkade vyer
 
@@ -57,9 +55,17 @@ På skrivbordet kan du även högerklicka på anteckningens flik. Den menyn har 
 Högerklicka på en flik för att se allt ovan, plus dessa alternativ.
 
 - **Stäng** stänger fliken.
+- **Dela till höger** och **Dela nedåt** öppnar anteckningen i en ny panel. Se [[Flikar#Dela en flikgrupp|Dela en flikgrupp]].
 - **Fäst** fäster fliken. Se [[Flikar#Fäst en flik|Fäst en flik]].
 - **Länka med flik...** länkar fliken med en vy som den lokala grafen eller dispositionen, så att den vyn följer denna flik.
 - **Flytta till nytt fönster** flyttar fliken till ett eget fönster.
+
+### Marginalmeny
+
+Högerklicka på den tomma marginalen bredvid en anteckning för att ändra hur anteckningen visas.
+
+- **Läsbar radlängd** och **Radnummer** ändrar inställningen för alla anteckningar. **Radnummer** visas bara under redigering.
+- **Inbäddad titel**, **Egenskaper** och **Bakåtlänkar** visar eller döljer den delen av anteckningen i den aktuella fliken, utan att ändra dina inställningar. **Egenskaper** visas inte i källkodsläge, och **Bakåtlänkar** kräver tillägget Bakåtlänkar. Se [[Bakåtlänkar#Visa bakåtlänkar i en anteckning|Visa bakåtlänkar i en anteckning]].
 
 ## Mobil
 
@@ -67,12 +73,12 @@ På mobil, välj **Fler alternativ** i anteckningen. Menyn blandar alternativ fr
 
 Dessa alternativ fungerar som på skrivbordet.
 
-- **Läsvy** och **Källkodsläge**
+- **Läsläge** och **Källkod**
 - **Byt namn**
 - **Flytta fil till...**
-- **Slå samman hela filen med...**
+- **Sammanfoga filen med...**
 - **Lägg till filegenskap**
-- **Sök...** och **Ersätt...**
+- **Hitta i anteckningen**
 - **Kopiera sökväg**, med valen **som Obsidian-URL** och **från valvmappen**
 - **Öppna versionshistorik**
 - **Öppna länkad vy**
@@ -81,6 +87,7 @@ Dessa alternativ fungerar som på skrivbordet.
 
 Mobilmenyn har även dessa alternativ.
 
-- **Stäng** stänger anteckningen.
-- **Fäst** fäster fliken.
-- **Dela** delar anteckningen. På iOS öppnar detta delningsdialogrutan.
+- **Kopiera som Markdown** kopierar hela anteckningen, inklusive dess egenskaper.
+- **Dela** delar anteckningen via enhetens delningsdialogruta.
+
+För att stänga eller fästa en flik på en telefon, använd flikväxlaren. Se [[Navigering#Navigeringsfält|Navigeringsfält]].

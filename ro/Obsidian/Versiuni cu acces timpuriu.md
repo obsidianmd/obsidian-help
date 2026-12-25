@@ -30,7 +30,7 @@ Pentru a găsi instrucțiuni despre cum să instalezi versiuni cu acces timpuriu
 
 1. Descarcă și instalează [Discord](<https://discord.com>).
 2. Alătură-te [serverului Discord Obsidian](https://discord.gg/obsidianmd).
-3. [[Licența Catalyst#Get your Discord badge|Obține insigna ta de Discord]] pentru a accesa canalele pentru inițiați.
+3. [[Licența Catalyst#Obține insigna pe Discord|Obține insigna ta de Discord]] pentru a accesa canalele pentru inițiați.
 4. În canalul `#insider-welcome`, vei găsi instrucțiuni pentru accesarea descărcării în funcție de tipul dispozitivului tău.
 
 ## Raportează probleme și alte sugestii
@@ -58,7 +58,7 @@ Pentru a dezactiva versiunile cu acces timpuriu și a reveni la ultima versiune 
    - Mac: `~/Library/Application Support/obsidian/obsidian-VERSION.asar`
    - Linux: `~/.config/obsidian/obsidian-VERSION.asar`
 4. Repornește Obsidian.
-5. Dacă Obsidian nu este la ultima versiune publică după aceea, actualizează [[Actualizează Obsidian#Installer updates|versiunea pachetului de instalare]].
+5. Dacă Obsidian nu este la ultima versiune publică după aceea, actualizează [[Actualizează Obsidian#Actualizări ale instalatorului|versiunea pachetului de instalare]].
 
 ## Revino la versiunile publice pe mobil
 

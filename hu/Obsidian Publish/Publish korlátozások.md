@@ -43,4 +43,4 @@ A fentiek egyezéseinek keresése után a keresés a publikált jegyzetek egysze
 
 A publikált webhely kereshetőségének javítása érdekében ajánlott leíró fájlneveket használni, több alternatív nevet megadni, és olyan fejlécneveket választani, amelyek pontosan tükrözik a tartalmat.
 
-Emellett a Publish jelenleg nem támogatja az alkalmazás [[Keresés#Keresési eredmények beágyazása egy jegyzetbe|beágyazott keresési eredmények]] funkcióját.
+Emellett a Publish jelenleg nem támogatja az alkalmazás [[Keresés#Keresési találatok beágyazása egy jegyzetbe|beágyazott keresési eredmények]] funkcióját.

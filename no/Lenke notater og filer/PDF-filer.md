@@ -90,7 +90,7 @@ På mobil viser markering av tekst i en PDF enhetens standard tekstmeny. **Kopie
 
 ## Bygge inn en PDF
 
-For å vise en PDF inne i et notat, se hvordan du [[Bygge inn filer#Bygge inn en PDF i et notat|bygger inn en PDF i et notat]]. En innebygd PDF har den samme verktøylinjen som visningen. Velg **Rediger denne blokken** for å endre innbyggingslenken.
+For å vise en PDF inne i et notat, se hvordan du [[Bygge inn filer#Bygg inn en PDF i et notat|bygger inn en PDF i et notat]]. En innebygd PDF har den samme verktøylinjen som visningen. Velg **Rediger denne blokken** for å endre innbyggingslenken.
 
 ## Eksportere et notat til PDF
 

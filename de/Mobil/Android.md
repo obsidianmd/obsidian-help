@@ -6,13 +6,13 @@ aliases:
 Die mobile Obsidian-App für Android bringt leistungsstarke Notizfunktionen auf dein Android-Gerät. Du kannst sie von [Google Play](https://play.google.com/store/apps/details?id=md.obsidian) oder als [APK-Datei](https://obsidian.md/download) herunterladen.
 Sie unterstützt Android-Versionen ab 6.0.
 
-Diese Seite behandelt Android-spezifische Funktionen, darunter Widgets, Quick-Settings-Kacheln und Shortcuts.
+Diese Seite behandelt Android-spezifische Funktionen, darunter Speicheroptionen für Vaults, Quick-Settings-Kacheln und App-Shortcuts. Siehe auch [[Widgets]] und [[Schnellerfassung]].
 
 ## Sync
 
 Um deine Notizen mit Obsidian auf Android zu synchronisieren, siehe [[Notizen geräteübergreifend synchronisieren]].
 
-## Vault-Speicherort
+## Speicherort des Vaults
 
 Wenn du Obsidian auf Android startest, wirst du gefragt, wo deine Vault-Daten gespeichert werden sollen. Du kannst **Gerätespeicher** (empfohlen) oder **App-Speicher** wählen.
 
@@ -37,73 +37,23 @@ Mit dieser Option kannst du [[Einführung in Obsidian Sync|Obsidian Sync]] und D
 > [!warning] Das Deinstallieren von Obsidian löscht deine lokalen Notizen, wenn du den App-Speicher verwendest
 > Wenn du die Option **App-Speicher** verwendest, werden deine lokalen Vault-Daten gelöscht, wenn du die App deinstallierst. Deine Obsidian-Vault-Daten auf anderen Geräten werden nicht gelöscht.
 
-## Widgets
-
-Obsidian für Android bietet mehrere Widget-Optionen, um schnell von deinem Startbildschirm auf deine Vaults und Notizen zuzugreifen. Verfügbare Widgets sind:
-
-- **Notiz anzeigen** — Zeigt eine Notiz und ihren Inhalt auf deinem Startbildschirm an. Das Widget rendert gängige Markdown-Formatierungen, blendet Frontmatter aus und begrenzt auf 500 Zeilen. Tippe auf das Widget, um die ausgewählte Notiz zu öffnen.
-- **Neue Notiz** — Eine neue Notiz in einem Vault erstellen.
-- **Tägliche Notiz** — Die heutige Tägliche Notiz öffnen.
-- **Suche** — Die Suche in einem Vault öffnen.
-- **Obsidian öffnen** — Die Obsidian-App starten.
-
-### Widget hinzufügen
-
-1. Berühre und halte eine freie Stelle auf deinem Startbildschirm.
-2. Wähle **Widgets**.
-3. Suche Obsidian und wähle das Widget aus, das du hinzufügen möchtest.
-
-> [!note] Hinweis
-> Obsidian-Widgets können in der Größe verändert werden und haben standardmäßig die Größe 2x1. Um ein Widget zu skalieren, berühre und halte es und ziehe dann die Größenänderungsgriffe.
-
-Du kannst mehrere Widgets desselben Typs hinzufügen, um verschiedene Notizen zu öffnen oder verschiedene Suchanfragen auszuführen.
-
-### Widgets anpassen
-
-Um ein Widget zu konfigurieren, berühre und halte es auf deinem Startbildschirm und wähle dann **Bearbeiten** oder **Konfigurieren**.
-
-> [!note] Hinweis
-> Wenn du einen Vault auswählst, wähle einen aus der Liste oder wähle **Aktuell geöffneter Vault**, um den Vault zu verwenden, der gerade geöffnet ist, wenn du das Widget nutzt.
->
-> **Aktuell geöffneter Vault** ist für die Widgets „Neue Notiz", „Tägliche Notiz" und „Suche" verfügbar.
->
-> ![[android-currently-open-vault-selection.png|400]]
-
-Konfigurationsoptionen für das Widget **Notiz anzeigen**:
-
-![[android-view-note-configuration.png|400]]
-
-Konfigurationsoptionen für das Widget **Neue Notiz**:
-
-![[android-new-note-configuration.png|400]]
-
-Konfigurationsoptionen für das Widget **Tägliche Notiz**:
-
-![[android-daily-note-configuration.png|400]]
-
-Konfigurationsoptionen für das Widget **Suche**:
-
-![[android-search-configuration.png|400]]
-
-> [!note] Upgrade von einer früheren Version
-> Widgets, die in einer früheren Version erstellt wurden, zeigen möglicherweise **Tippe, um Obsidian einmal zu öffnen, um zu aktualisieren** an. Öffne Obsidian, um die Aktualisierung abzuschließen.
-
 ## Quick-Settings-Kacheln
 
 Erfordert Android 7.0 oder höher.
 
 Füge eine Obsidian-Quick-Settings-Kachel hinzu, um schnell über deine Benachrichtigungsleiste auf die App zuzugreifen.
 
+- **Schnellerfassung 1–4** — Die [[Schnellerfassung]] mit einem konfigurierten Erfassungsort oder Erfassungstyp öffnen.
 - **Notiz öffnen** — Eine bestimmte Notiz öffnen.
 - **Neue Notiz** — Eine neue Notiz erstellen.
-- **Tägliche Notiz** — Die heutige Tägliche Notiz öffnen.
+- **Tagesnotiz** — Heutige Tagesnotiz öffnen.
 - **Suche** — Die Suche öffnen.
 - **Obsidian öffnen** — Die Obsidian-App starten.
 
 > [!note] Hinweis
 > Du kannst nur eine Quick-Settings-Kachel jedes Typs hinzufügen.
 
-Kacheln verwenden dieselben Optionen wie die entsprechenden Widgets. Die Kachel **Notiz öffnen** enthält **Vault**, **Notiz** und **Öffnen in**, aber nicht die Anzeigeoptionen des Widgets „Notiz anzeigen".
+Kacheln verwenden dieselben Optionen wie die entsprechenden Widgets. Die Kachel **Notiz öffnen** enthält **Vault**, **Notiz** und **Öffnen in**, aber nicht die Ansichtsoptionen von „Notiz anzeigen“.
 
 ### Kachel hinzufügen
 
@@ -112,7 +62,7 @@ Kacheln verwenden dieselben Optionen wie die entsprechenden Widgets. Die Kachel 
 3. Suche eine Obsidian-Kachel und ziehe sie an die gewünschte Position.
 4. Um eine Kachel zu konfigurieren, berühre und halte sie.
 
-Die Kacheln „Neue Notiz", „Tägliche Notiz" und „Suche" funktionieren sofort nach dem Hinzufügen. Beim Antippen wird die Aktion ausgeführt, anstatt die Konfiguration zu öffnen – dabei wird der aktuell geöffnete Vault verwendet, sofern du keinen bestimmten Vault ausgewählt hast. Beim Entfernen einer Kachel werden ihre Einstellungen zurückgesetzt.
+Die Kacheln „Neue Notiz“, „Tagesnotiz“ und „Suche“ funktionieren sofort nach dem Hinzufügen. Beim Antippen wird die Aktion ausgeführt, anstatt die Konfiguration zu öffnen – dabei wird der aktuell geöffnete Vault verwendet, sofern du keinen bestimmten Vault ausgewählt hast. Beim Entfernen einer Kachel werden ihre Einstellungen gelöscht.
 
 ![[android-tiles.png|400]]
 
@@ -130,7 +80,7 @@ Verfügbare Shortcuts:
 
 - **Neue Notiz** — Eine neue Notiz in deinem Vault erstellen.
 - **Vaults verwalten** — Die Vault-Auswahl öffnen, um zwischen Vaults zu wechseln.
-- **Heute** — Die heutige Tägliche Notiz öffnen. (Erfordert die integrierte Erweiterung „Tägliche Notizen")
+- **Heute** — Heutige Tagesnotiz öffnen. (Erfordert die integrierte Erweiterung „Tagesnotizen“)
 - **Neue eindeutige Notiz** — Eine neue eindeutige Notiz erstellen. (Erfordert die integrierte Erweiterung „Eindeutige Notizen")
 
 ![[android-app-shortcuts.png|400]]

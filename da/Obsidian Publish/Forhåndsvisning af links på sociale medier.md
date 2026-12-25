@@ -1,7 +1,7 @@
 ---
 permalink: publish/social-share
 ---
-Mange sociale netværk viser en udvidet forhåndsvisning af din hjemmeside, når en bruger deler et link til den. Ved hjælp af [[Egenskaber]] kan du tilpasse, hvordan dine noter vises i forhåndsvisningen.
+Mange sociale netværk viser en udvidet forhåndsvisning af din hjemmeside, når en bruger deler et link til den. Ved hjælp af [[Redigering og formatering/Egenskaber|Egenskaber]] kan du tilpasse, hvordan dine noter vises i forhåndsvisningen.
 
 > [!warning] Advarsel
 > De tags, der tilsidesættes i dette afsnit, er **kun** synlige for webcrawlere. Almindelige webbrowsere får vist den uændrede side af hensyn til ydeevnen.

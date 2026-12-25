@@ -1,6 +1,6 @@
 ---
 permalink: tabs
-description: Découvrez comment ouvrir, organiser et gérer les onglets dans Obsidian, y compris l'épinglage, l'empilement et les vues liées.
+description: 'Découvrez comment ouvrir, organiser et gérer les onglets dans Obsidian, y compris l''épinglage, l''empilement et les vues liées.'
 publish: true
 mobile: true
 aliases:
@@ -12,7 +12,7 @@ Les onglets dans Obsidian fonctionnent de manière très similaire aux onglets d
 Vous pouvez ouvrir autant d'onglets que vous le souhaitez dans Obsidian. Vous pouvez également organiser les onglets pour créer des dispositions personnalisées qui persistent jusqu'à la prochaine ouverture de l'application.
 
 > [!note] Onglets sur mobile
-> Sur mobile, vous pouvez gérer les onglets ouverts depuis le compteur d'onglets dans la [[Application mobile#Barre de navigation|barre de navigation]].
+> Sur téléphone, ouvrez le sélecteur d'onglets à l'aide du bouton des onglets dans la [[Navigation#Barre de navigation|barre de navigation]], ou [[Navigation#Changer d'onglet|balayez la barre de navigation]] pour changer d'onglet. Sur tablette, les onglets se trouvent en haut de l'écran, comme sur ordinateur.
 
 ## Ouvrir un nouvel onglet
 

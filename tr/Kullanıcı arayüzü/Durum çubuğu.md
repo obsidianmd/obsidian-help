@@ -9,4 +9,4 @@ Durum öğeleri hem [[Yerleşik Eklentiler|yerleşik eklentiler]] hem de [[Toplu
 
 Örneğin, [[Kelime sayısı|kelime sayısı]] eklentisi tıklanamayan kelime ve karakter sayısını eklerken, [[Obsidian Sync'e giriş|Sync eklentisi]] hem senkronizasyon durumunu gösteren hem de tıklandığında senkronizasyon günlüğünü açan bir simge ekler.
 
-Yukarıda resmedilen masaüstü sürümünün durum çubuğu, mevcut [[Geri Bağlantılar|geri bağlantılar]], güncel [[Görünümler ve düzenleme modu#Düzenleyici|düzenleyici görünümü]] ve kelime sayısı eklentisinden gelen güncel kelime ve karakter sayısı hakkında bilgi içerir.
+Yukarıda resmedilen masaüstü sürümünün durum çubuğu, mevcut [[Geri Bağlantılar|geri bağlantılar]], güncel [[Görünümler ve düzenleme modu#Düzenleme görünümü|düzenleyici görünümü]] ve kelime sayısı eklentisinden gelen güncel kelime ve karakter sayısı hakkında bilgi içerir.

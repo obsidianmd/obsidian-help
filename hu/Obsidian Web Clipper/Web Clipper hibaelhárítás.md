@@ -21,7 +21,7 @@ A Defuddle megkerüléséhez a Web Clipperben használd a következő módszerek
 
 Ha nem látsz tartalmat az Obsidianben, amikor az **Add to Obsidian** gombra kattintasz:
 
-- Ellenőrizd a hibákat az Obsidian [[Súgó és támogatás#Capture console logs|fejlesztői konzoljában]].
+- Ellenőrizd a hibákat az Obsidian [[Súgó és támogatás#Konzolnaplók rögzítése|fejlesztői konzoljában]].
 - Ellenőrizd, hogy a széf neve a Web Clipper beállításaiban pontosan megegyezik a *széf nevével* az Obsidianben, *nem a széf útvonalával*.
 - Ellenőrizd, hogy a mappa neve helyesen van formázva.
 

@@ -1,52 +1,30 @@
 ---
 permalink: plugins/workspaces
 ---
-Obszary robocze to [[Wbudowane wtyczki|wbudowana wtyczka]], która pozwala zarządzać i przełączać się między różnymi układami aplikacji w zależności od zadania, na przykład prowadzenie dziennika, czytanie lub pisanie.
+Obszary robocze to [[Wbudowane wtyczki|wbudowana wtyczka]], która pozwala zarządzać różnymi układami aplikacji i przełączać się między nimi w zależności od zadania, na przykład prowadzenia dziennika, czytania lub pisania.
 
-Przestrzeń robocza zawiera informacje o otwartych plikach i kartach oraz szerokości i widoczności każdego panelu bocznego.
+Obszar roboczy zawiera informacje o otwartych plikach i kartach oraz szerokości i widoczności każdego panelu bocznego.
 
-## Zapisywanie przestrzeni roboczej
-
-**Wstążka:**
-
-1. Na wstążce kliknij **Zarządzaj układami przestrzeni roboczej** ![[lucide-panels-top-left.svg#icon]].
-2. Wprowadź nazwę przestrzeni roboczej.
-3. Wybierz **Zapisz**.
-
-**Paleta poleceń:**
+## Zapisywanie obszaru roboczego
 
 1. Naciśnij `Ctrl+P` (lub `Cmd+P` na macOS), aby otworzyć [[Lista poleceń|paletę poleceń]].
-2. Wyszukaj polecenie **Zarządzaj układami przestrzeni roboczej**.
-3. Naciśnij `Enter`, gdy polecenie jest wybrane.
-4. Wprowadź nazwę przestrzeni roboczej.
+2. Wyszukaj polecenie **Zarządzaj układami obszaru roboczego**.
+3. Naciśnij `Enter`, gdy polecenie jest zaznaczone.
+4. Wprowadź nazwę obszaru roboczego.
 5. Wybierz **Zapisz**.
 
-Aby zaktualizować istniejący przestrzeń robocza, zapisz przestrzeń robocza z tą samą nazwą co przestrzeń robocza, który chcesz zaktualizować.
+Aby zaktualizować istniejący obszar roboczy, zapisz obszar roboczy pod tą samą nazwą co obszar roboczy, który chcesz zaktualizować.
 
-## Wczytywanie przestrzeni roboczej
-
-**Wstążka:**
-
-1. Na wstążce kliknij **Zarządzaj układami przestrzeni roboczej** ![[lucide-panels-top-left.svg#icon]].
-2. Obok przestrzeni roboczej, który chcesz wczytać, wybierz **Wczytaj**.
-
-**Paleta poleceń:**
+## Wczytywanie obszaru roboczego
 
 1. Naciśnij `Ctrl+P` (lub `Cmd+P` na macOS), aby otworzyć [[Lista poleceń|paletę poleceń]].
-2. Wyszukaj polecenie **Zarządzaj układami przestrzeni roboczej**.
-3. Naciśnij `Enter`, gdy polecenie jest wybrane.
-4. Wybierz przestrzeń robocza do wczytania.
+2. Wyszukaj polecenie **Zarządzaj układami obszaru roboczego**.
+3. Naciśnij `Enter`, gdy polecenie jest zaznaczone.
+4. Wybierz obszar roboczy do wczytania.
 
-## Usuwanie przestrzeni roboczej
-
-**Wstążka:**
-
-1. Na wstążce kliknij **Zarządzaj układami przestrzeni roboczej** ![[lucide-panels-top-left.svg#icon]].
-2. Obok przestrzeni roboczej, który chcesz usunąć, wybierz **Usuń układ** ![[lucide-x.svg#icon]].
-
-**Paleta poleceń:**
+## Usuwanie obszaru roboczego
 
 1. Naciśnij `Ctrl+P` (lub `Cmd+P` na macOS), aby otworzyć [[Lista poleceń|paletę poleceń]].
-2. Wyszukaj polecenie **Zarządzaj układami przestrzeni roboczej**.
-3. Naciśnij `Enter`, gdy polecenie jest wybrane.
-4. Obok przestrzeni roboczej, który chcesz usunąć, wybierz **Usuń układ** ![[lucide-x.svg#icon]].
+2. Wyszukaj polecenie **Zarządzaj układami obszaru roboczego**.
+3. Naciśnij `Enter`, gdy polecenie jest zaznaczone.
+4. Obok obszaru roboczego, który chcesz usunąć, wybierz **Usuń układ** ![[lucide-x.svg#icon]].

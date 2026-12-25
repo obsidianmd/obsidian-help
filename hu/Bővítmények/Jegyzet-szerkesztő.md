@@ -11,14 +11,13 @@ Amikor kiválasztja a célként szolgáló jegyzetet, a következő módszerek k
 
 - `Enter`: A forrásjegyzetet a céljegyzet _végéhez_ adja.
 - `Shift+Enter`: A forrásjegyzetet a céljegyzet _elejéhez_ adja.
-- `Ctrl+Enter` (vagy `Cmd+Enter` macOS-en): Új jegyzetet hoz létre a forrásjegyzet tartalmával.
 
 Az aktív jegyzet összevonása egy másik jegyzettel a széfben:
 
 **Fájlkezelő**
 
 1. A Fájlkezelőben kattintson jobb gombbal az összevonni kívánt jegyzetre.
-2. Kattintson a **Teljes fájl egyesítése...** lehetőségre.
+2. Kattintson a **Fájl összevonása ezzel...** lehetőségre.
 3. Válassza ki a céljegyzetet, amellyel össze szeretné vonni.
 4. Kattintson az **Összevonás** gombra a megerősítéshez.
 
@@ -29,8 +28,16 @@ Az aktív jegyzet összevonása egy másik jegyzettel a széfben:
 3. Válassza ki a céljegyzetet, amellyel össze szeretné vonni.
 4. Kattintson az **Összevonás** gombra a megerősítéshez.
 
+Az összevonás előtt a Jegyzet-összeállító megerősítést kér, és jelzi, mi történik a forrásjegyzettel. Ha mindkét jegyzetet szeretné megtartani, és az egyesített tartalmukat külön jegyzetbe szeretné tenni, az **Összevonás** helyett válassza az **Új jegyzetbe** lehetőséget.
+
 > [!tip] Tipp
-> Alapértelmezés szerint a Jegyzet-szerkesztő megerősítést kér az összevonás előtt. Ha letiltja a megerősítést, és véletlenül von össze egy jegyzetet, a [[Fájl-visszaállítás]] bővítménnyel még visszaállíthatja azt.
+> Ha véletlenül von össze egy jegyzetet, a [[Fájl-visszaállítás]] bővítménnyel visszaállíthatja azt.
+
+### Több jegyzet összevonása
+
+1. A Fájlkezelőben jelöljön ki legalább két jegyzetet. Az egyenkénti kijelöléshez tartsa lenyomva az `Alt` billentyűt (macOS-en az `Option` billentyűt), egy tartomány kijelöléséhez pedig a `Shift` billentyűt.
+2. Kattintson jobb gombbal a kijelölésre, majd válassza az **N jegyzet összevonása** lehetőséget, ahol N a jegyzetek száma.
+3. Válassza az **Összevonás** lehetőséget, ha a jegyzeteket az elsőként kijelölt jegyzetbe szeretné összevonni, vagy az **Új jegyzetbe** lehetőséget, ha új jegyzetben szeretné egyesíteni őket, és megtartaná az eredetieket.
 
 ## Jegyzet kiszervezése
 

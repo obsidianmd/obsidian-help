@@ -9,7 +9,7 @@ Alt hvad du kan gøre i Obsidian, kan du gøre fra kommandolinjen. Obsidian CLI 
 ![[obsidian-cli.mp4#interface]]
 
 > [!warning] Kræver Obsidian 1.12 installationsprogram
-> Brug af CLI kræver Obsidian 1.12 installationsprogrammet. Se [[Opdatér Obsidian#Installationsopdateringer|guiden til opdatering af installationsprogram]].
+> Brug af CLI kræver Obsidian 1.12 installationsprogrammet. Se [[Opdatér Obsidian#Opdatering af installationsfunktionen|guiden til opdatering af installationsprogram]].
 
 ## Installér Obsidian CLI
 
@@ -534,7 +534,7 @@ inline             # tilføj uden linjeskift
 
 ### `move`
 
-Flyt eller omdøb en fil (standard: aktiv fil). Dette opdaterer automatisk [[Interne links|interne links]], hvis det er slået til i dine [[Indstillinger#Opdater altid interne links|boksindstillinger]].
+Flyt eller omdøb en fil (standard: aktiv fil). Dette opdaterer automatisk [[Interne links|interne links]], hvis det er slået til i dine [[Indstillinger#Opdater automatisk interne links|boksindstillinger]].
 
 ```bash
 file=<name>        # filnavn
@@ -544,7 +544,7 @@ to=<path>          # (påkrævet) destinationsmappe eller -sti
 
 ### `rename`
 
-Omdøb en fil (standard: aktiv fil). Filendelsen bevares automatisk, hvis den udelades fra det nye navn. Brug [[#`move`|move]] til at omdøbe og flytte en fil samtidig. Dette opdaterer automatisk [[Interne links|interne links]], hvis det er slået til i dine [[Indstillinger#Opdater altid interne links|boksindstillinger]].
+Omdøb en fil (standard: aktiv fil). Filendelsen bevares automatisk, hvis den udelades fra det nye navn. Brug [[#`move`|move]] til at omdøbe og flytte en fil samtidig. Dette opdaterer automatisk [[Interne links|interne links]], hvis det er slået til i dine [[Indstillinger#Opdater automatisk interne links|boksindstillinger]].
 
 ```bash
 file=<name>        # filnavn
@@ -723,7 +723,7 @@ id=<id>            # (påkrævet) plugin-ID
 
 ## Egenskaber
 
-Kommandoer relateret til [[Egenskaber]].
+Kommandoer relateret til [[Redigering og formatering/Egenskaber|Egenskaber]].
 
 ### `aliases`
 
@@ -1088,7 +1088,7 @@ task daily line=3 done              # Markér daglig note-opgave som færdig
 
 ## Skabeloner
 
-Kommandoer til [[Skabeloner]].
+Kommandoer til [[Plugin/Skabeloner|Skabeloner]].
 
 ### `templates`
 

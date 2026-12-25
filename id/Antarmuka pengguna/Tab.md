@@ -9,7 +9,7 @@ Tab di Obsidian bekerja seperti tab di aplikasi lain, seperti peramban web.
 Anda dapat membuka sebanyak mungkin tab yang Anda inginkan di Obsidian. Anda juga dapat mengatur tab untuk membuat tata letak kustom yang bertahan hingga Anda membuka aplikasi berikutnya.
 
 > [!note] Tab seluler
-> Di perangkat seluler, Anda dapat mengelola tab yang terbuka dari penghitung tab di [[Aplikasi seluler#Bilah navigasi|Bilah navigasi]].
+> Di ponsel, buka peralih tab dengan mengetuk tombol tab di [[Navigasi#Bilah navigasi|bilah navigasi]], atau [[Navigasi#Beralih tab|usap bilah navigasi]] untuk beralih tab. Di tablet, tab berada di bagian atas layar, seperti di desktop.
 
 ## Membuka tab baru
 
@@ -119,4 +119,4 @@ Untuk membuka tampilan tertaut untuk tab catatan:
 
 ## Menyimpan tata letak
 
-Anda dapat menyimpan dan memulihkan tata letak jendela menggunakan plugin [[Ruang kerja]].
+Anda dapat menyimpan dan memulihkan tata letak jendela menggunakan plugin [[Plugin/Ruang kerja|Ruang kerja]].

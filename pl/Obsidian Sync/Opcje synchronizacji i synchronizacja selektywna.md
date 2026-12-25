@@ -33,7 +33,7 @@ Wyświetla pasek postępu pokazujący, ile miejsca w pamięci synchronizacji jes
 > Aktualizacja bieżącego użycia może zająć do 30 minut ze względu na przetwarzanie po stronie serwera.
 
 **Kontakt z pomocą techniczną**
-Zawiera instrukcje dotyczące [[Pomoc i wsparcie#Kontakt z pomocą techniczną Obsidian|kontaktu z pomocą techniczną Obsidian]], w tym opcje **Kopiuj informacje debugowania** i **Wsparcie przez email**.
+Zawiera instrukcje dotyczące [[Pomoc i wsparcie#Kontakt ze wsparciem Obsidian|kontaktu z pomocą techniczną Obsidian]], w tym opcje **Kopiuj informacje debugowania** i **Wsparcie przez email**.
 
 ### Rozwiązywanie konfliktów
 

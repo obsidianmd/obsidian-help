@@ -7,7 +7,7 @@ Als je een bestand met verschillende namen wilt aanduiden, kun je overwegen om _
 
 Gebruik aliassen voor zaken als afkortingen, bijnamen, of om naar een notitie te verwijzen in een andere taal.
 
-Als je alleen wilt veranderen hoe een koppeling eruitziet op één plek, bekijk dan hoe je de [[Interne koppelingen#De weergavetekst van de koppeling wijzigen|weergavetekst van de koppeling kunt wijzigen]].
+Als je alleen wilt veranderen hoe een koppeling eruitziet op één plek, bekijk dan hoe je de [[Interne koppelingen#De weergavetekst van een koppeling wijzigen|weergavetekst van de koppeling kunt wijzigen]].
 
 ![[Interne koppelingen#^callout-internal-links-link-text]]
 

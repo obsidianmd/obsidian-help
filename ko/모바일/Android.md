@@ -3,10 +3,10 @@ permalink: android
 aliases:
   - Android용 Obsidian
 ---
-Android용 Obsidian 모바일 앱은 강력한 노트 작성 기능을 Android 기기에서 사용할 수 있게 해줘요. [Google Play](https://play.google.com/store/apps/details?id=md.obsidian)에서 다운로드하거나 [APK 파일](https://obsidian.md/ko/download)로 받을 수 있어요.
+Android용 Obsidian 모바일 앱은 강력한 노트 작성 기능을 Android 기기에서 사용할 수 있게 해줘요. [Google Play](https://play.google.com/store/apps/details?id=md.obsidian)에서 다운로드하거나 [APK 파일](https://obsidian.md/download)로 받을 수 있어요.
 Android 6.0 이상을 지원해요.
 
-이 페이지에서는 위젯, 빠른 설정 타일, 바로가기 등 Android 전용 기능을 다뤄요.
+이 페이지에서는 보관함 저장 옵션, 빠른 설정 타일, 앱 바로가기 등 Android 전용 기능을 다뤄요. [[위젯]]과 [[빠른 캡처]]도 참고하세요.
 
 ## 동기화
 
@@ -24,7 +24,7 @@ Android에서 Obsidian을 실행하면 보관함 데이터를 저장할 위치�
 
 Android의 제한 사항으로 인해 Obsidian은 안정적으로 작동하기 위해 "모든 파일" 접근 권한을 요청해요. Google은 Obsidian과 같은 "문서 관리 앱"에 이 권한을 권장해요. [자세히 알아보기](https://developer.android.com/training/data-storage/manage-all-files).
 
-앱은 이 권한을 기기에서 데이터에 접근하는 데만 사용해요. 귀하의 데이터는 절대 저희에게 접근 가능하지 않아요. 데이터 보호 및 개인정보 보장 방법에 대해 자세히 알아보려면 [보안 페이지](https://obsidian.md/ko/security)를 방문하세요.
+앱은 이 권한을 기기에서 데이터에 접근하는 데만 사용해요. 저희는 사용자의 데이터에 절대 접근할 수 없어요. 데이터 보호 및 개인정보 보장 방법에 대해 자세히 알아보려면 [보안 페이지](https://obsidian.md/security)를 방문하세요.
 
 ### 앱 저장소
 
@@ -37,63 +37,13 @@ Android의 제한 사항으로 인해 Obsidian은 안정적으로 작동하기 �
 > [!warning] 앱 저장소를 사용하는 경우 Obsidian을 삭제하면 로컬 노트가 삭제돼요
 > **앱 저장소** 옵션을 사용하면 앱을 삭제할 때 로컬 보관함 데이터가 삭제돼요. 다른 기기의 Obsidian 보관함 데이터는 삭제되지 않아요.
 
-## 위젯
-
-Android용 Obsidian은 홈 화면에서 보관함과 노트에 빠르게 접근할 수 있는 여러 위젯 옵션을 제공해요. 사용 가능한 위젯:
-
-- **노트 보기** — 홈 화면에 노트와 그 내용을 표시해요. 위젯은 일반적인 마크다운 서식을 렌더링하고, 프런트매터를 숨기며 500줄까지 표시해요. 위젯을 탭하면 선택한 노트가 열려요.
-- **새 노트** — 보관함에 새 노트를 생성해요.
-- **일일 노트** — 오늘의 일일 노트를 열어요.
-- **검색** — 보관함에서 검색을 열어요.
-- **Obsidian 열기** — Obsidian 앱을 실행해요.
-
-### 위젯 추가
-
-1. 홈 화면의 빈 곳을 길게 눌러요.
-2. **위젯**을 선택해요.
-3. Obsidian을 찾은 다음 추가하려는 위젯을 선택해요.
-
-> [!note] 참고
-> Obsidian 위젯은 크기를 조절할 수 있으며 기본 크기는 2x1이에요. 위젯 크기를 조절하려면 위젯을 길게 누른 다음 크기 조절 핸들을 드래그하세요.
-
-같은 유형의 위젯을 여러 개 추가하여 다른 노트를 열거나 다른 검색을 실행할 수 있어요.
-
-### 위젯 사용자 지정
-
-위젯을 설정하려면 홈 화면에서 위젯을 길게 누른 다음 **편집** 또는 **설정**을 선택하세요.
-
-> [!note] 참고
-> 보관함을 선택할 때 목록에서 하나를 선택하거나, **현재 열린 보관함**을 선택하면 위젯 사용 시 열려 있는 보관함이 사용돼요.
->
-> **현재 열린 보관함**은 새 노트, 일일 노트, 검색 위젯에서 사용할 수 있어요.
->
-> ![[android-currently-open-vault-selection.png|400]]
-
-**노트 보기** 위젯 설정 옵션:
-
-![[android-view-note-configuration.png|400]]
-
-**새 노트** 위젯 설정 옵션:
-
-![[android-new-note-configuration.png|400]]
-
-**일일 노트** 위젯 설정 옵션:
-
-![[android-daily-note-configuration.png|400]]
-
-**검색** 위젯 설정 옵션:
-
-![[android-search-configuration.png|400]]
-
-> [!note] 이전 버전에서 업그레이드하는 경우
-> 이전 버전에서 생성된 위젯은 **업데이트하려면 Obsidian을 한 번 열어주세요**라고 표시될 수 있어요. Obsidian을 열어 업데이트를 완료하세요.
-
 ## 빠른 설정 타일
 
 Android 7.0 이상이 필요해요.
 
 Obsidian 빠른 설정 타일을 추가하면 알림 창에서 앱에 빠르게 접근할 수 있어요.
 
+- **빠른 캡처 1–4** — 설정한 캡처 위치 또는 캡처 유형을 사용해 [[빠른 캡처]]를 열어요.
 - **노트 열기** — 특정 노트를 열어요.
 - **새 노트** — 새 노트를 생성해요.
 - **일일 노트** — 오늘의 일일 노트를 열어요.

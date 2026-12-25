@@ -8,15 +8,15 @@ Verwende Suchen und Ersetzen, um innerhalb der aktiven Notiz zu suchen. Um im ge
 
 ## Suchen und Ersetzen öffnen
 
-- Um Text in der aktiven Notiz zu finden, öffne die [[Befehlspalette]] und wähle **In geöffneter Datei suchen**.
-- Um Text in der aktiven Notiz zu finden und zu ersetzen, wähle **In geöffneter Datei suchen & ersetzen** aus der Befehlspalette.
-- Du kannst auch **Weitere Optionen** ![[lucide-more-horizontal.svg#icon]] in der Notiz auswählen und dann **Suchen...** oder **Ersetzen...** wählen. Siehe [[Weitere Optionen Menü]].
+- Um Text in der aktiven Notiz zu finden, öffne die [[Befehlspalette]] und wähle **In dieser Ansicht suchen**.
+- Um Text in der aktiven Notiz zu finden und zu ersetzen, wähle **In Notiz suchen und ersetzen** aus der Befehlspalette.
+- Du kannst auch **Weitere Optionen** ![[lucide-more-horizontal.svg#icon]] in der Notiz auswählen und dann **In Notiz suchen** wählen. Um von dort Text zu ersetzen, wähle **Suchen und ersetzen** in der Suchleiste oder **Suchen oder ersetzen** auf Mobilgeräten. Siehe [[Weitere Optionen Menü]].
 
 > [!tip]- Tastenkürzel
 > Dies sind die Standard-Tastenkürzel.
 >
-> - `Strg+F` (Windows und Linux) oder `Befehl+F` (macOS) für **In geöffneter Datei suchen**.
-> - `Strg+H` (Windows und Linux) oder `Befehl+Option+F` (macOS) für **In geöffneter Datei suchen & ersetzen**.
+> - `Strg+F` (Windows und Linux) oder `Befehl+F` (macOS) für **In dieser Ansicht suchen**.
+> - `Strg+H` (Windows und Linux) oder `Befehl+Option+F` (macOS) für **In Notiz suchen und ersetzen**.
 >
 > Du kannst diese in [[Tastenkürzel]] ändern.
 
@@ -26,6 +26,8 @@ Verwende Suchen und Ersetzen, um innerhalb der aktiven Notiz zu suchen. Um im ge
 2. Gib den Text ein, nach dem du suchen möchtest.
 3. Wähle **Vorherige** oder **Nächste**, um zwischen den Treffern zu wechseln.
 4. Wähle **Alle suchen**, um jeden Treffer in der aktiven Notiz auszuwählen.
+
+Die Suche ignoriert Akzente, sodass `cafe` auch `café` findet.
 
 ## Treffer ersetzen
 

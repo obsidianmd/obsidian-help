@@ -5,9 +5,11 @@ cssclasses:
 aliases:
   - Embed files
 ---
-Per incorporare un file nella tua cassaforte, aggiungi un punto esclamativo (`!`) davanti a un [[Collegamenti interni|collegamento interno]]. Puoi incorporare file in qualsiasi dei [[Formati di file accettati]].
+I file incorporati mostrano il loro contenuto direttamente nella nota e si aggiornano quando il file di origine cambia.
 
-> [!tip] Incorpora con trascina e rilascia
+Per incorporare un file nel tuo vault, aggiungi un punto esclamativo (`!`) davanti a un [[Collegamenti interni|collegamento interno]]. Puoi incorporare file in uno qualsiasi dei [[Formati di file accettati]].
+
+> [!tip]- Incorpora con trascina e rilascia
 > Su desktop, puoi anche trascinare e rilasciare i file supportati direttamente nella tua nota per incorporarli automaticamente.
 
 ## Incorporare una nota in un'altra nota
@@ -18,7 +20,7 @@ Per incorporare una nota:
 ![[Collegamenti interni]]
 ```
 
-Puoi anche incorporare collegamenti a [[Collegamenti interni#Collegamento a un'intestazione in una nota|intestazioni]] e [[Collegamenti interni#Collegamento a un blocco in una nota|blocchi]].
+Puoi anche incorporare [[Collegamenti interni#Collegare un'intestazione in una nota|intestazioni]] e [[Collegamenti interni#Collegare un blocco in una nota|blocchi]] specifici.
 
 ```md
 ![[Collegamenti interni#^b15695]]
@@ -55,6 +57,16 @@ Puoi anche incorporare un'immagine ospitata esternamente utilizzando un collegam
 ```
 
 ![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
+
+### Invertire un'immagine in modalità scura
+
+Aggiungi `#invert` alla destinazione del collegamento per invertire i colori di un'immagine in modalità scura. Questo mantiene leggibile l'inchiostro nero su sfondo trasparente, ad esempio in un disegno o un diagramma.
+
+```md
+![[Drawing.png#invert]]
+```
+
+Per impostare anche la larghezza, aggiungila dopo `#invert`. Ad esempio, `![[Drawing.png#invert|300]]`.
 
 ## Incorporare un file audio in una nota
 
@@ -103,11 +115,11 @@ Per incorporare un [[Lavagna|canvas]]:
 ```
 
 > [!info]+ I canvas incorporati mostrano solo le forme
-> I canvas incorporati mostrano le forme ma non il testo all'interno delle annotazioni. Per visualizzare il canvas completo, aprilo direttamente.
+> I canvas incorporati mostrano le forme ma non il testo all'interno delle card. Per visualizzare il canvas completo, aprilo direttamente.
 
 ## Incorporare un elenco in una nota
 
-Per incorporare un elenco da una nota diversa, aggiungi prima un [[Collegamenti interni#Collegamento a un blocco in una nota|identificatore di blocco]] al tuo elenco:
+Per incorporare un elenco da una nota diversa, aggiungi prima un [[Collegamenti interni#Collegare un blocco in una nota|identificatore di blocco]] al tuo elenco:
 
 ```md
 
@@ -125,4 +137,4 @@ Poi collega all'elenco usando l'identificatore di blocco:
 
 ## Incorporare risultati di ricerca
 
-![[Cerca#Incorporare risultati di ricerca in una nota]]
+![[Cerca#Incorporare i risultati di ricerca in una nota]]

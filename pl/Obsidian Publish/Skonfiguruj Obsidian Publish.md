@@ -15,7 +15,7 @@ W tym przewodniku włączysz [[Wprowadzenie do Obsidian Publish|Obsidian Publish
 1. Otwórz **[[Ustawienia]]**.
 2. Na panelu bocznym wybierz **Ogólne**.
 3. W sekcji **Konto → Twoje konto** wybierz **Zaloguj się**.
-4. W polu **E-mail** wprowadź swój adres e-mail.
+4. W polu **Adres e-mail** wprowadź swój adres e-mail.
 5. W polu **Hasło** wprowadź swoje hasło.
 6. Kliknij **Zaloguj się**.
 
@@ -23,11 +23,11 @@ W tym przewodniku włączysz [[Wprowadzenie do Obsidian Publish|Obsidian Publish
 
 1. Otwórz **[[Ustawienia]]**.
 2. Na panelu bocznym wybierz **Wbudowane wtyczki**.
-3. Włącz **Publish**.
+3. Włącz **Opublikuj**.
 
-### Otwórz Publish
+### Otwórz funkcję publikowania
 
-Możesz uzyskać dostęp do Publish na następujące sposoby: przez paletę poleceń, skrót klawiszowy lub wstążkę.
+Możesz otworzyć funkcję publikowania z palety poleceń lub za pomocą skrótu klawiszowego. Na urządzeniach mobilnych możesz też skorzystać z menu wstążki.
 
 #### Otwieranie przez paletę poleceń
 
@@ -36,65 +36,54 @@ Możesz uzyskać dostęp do Publish na następujące sposoby: przez paletę pole
 **Komputer/Tablet** ![[lucide-monitor-check.svg#icon]]
 
 1. Otwórz **Paletę poleceń** ![[lucide-terminal.svg#icon]].
-2. Wpisz „Publish".
-3. Wybierz opcję **Publish: Opublikuj zmiany...**.
+2. Wpisz „Opublikuj”.
+3. Wybierz opcję **Opublikuj: Opublikuj zmiany...**.
 
 Okno **Opublikuj zmiany** pojawi się w nowym wyskakującym oknie.
 
-**Mobilny** ![[obsidian-icon-smartphone.svg#icon]]
+**Urządzenie mobilne** ![[obsidian-icon-smartphone.svg#icon]]
 
 1. Otwórz [[Wstążka|Wstążkę]] ![[lucide-menu.svg#icon]].
 2. Otwórz **Paletę poleceń** ![[lucide-terminal.svg#icon]].
-3. Wpisz „Publish".
-4. Wybierz opcję **Publish: Opublikuj zmiany...**.
+3. Wpisz „Opublikuj”.
+4. Wybierz opcję **Opublikuj: Opublikuj zmiany...**.
 
-Menu **Opublikuj zmiany** pojawi się jako wysuwany panel.
+Menu **Opublikuj zmiany** wysunie się od dołu.
 
 #### Otwieranie przez skrót klawiszowy
 
 1. Otwórz **[[Ustawienia]]**.
 2. W kategorii **Opcje** wybierz **Skróty klawiszowe**.
-3. W pasku wyszukiwania skrótów wpisz „Publish".
-4. Obok **Publish: Opublikuj zmiany...** przypisz preferowany skrót klawiszowy.
+3. W pasku wyszukiwania skrótów wpisz „Opublikuj”.
+4. Obok **Opublikuj: Opublikuj zmiany...** przypisz preferowany skrót klawiszowy.
 5. Zamknij **[[Ustawienia]]**.
 6. Użyj swojego skrótu klawiszowego, aby otworzyć **Opublikuj zmiany**.
 
-#### Otwieranie przez wstążkę
-
-Możesz także uzyskać dostęp do Obsidian Publish przez [[Wstążka|wstążkę]].
-
-**Komputer/Tablet** ![[lucide-monitor-check.svg#icon]]
-
-1. Otwórz lewy [[Panel boczny]] ![[obsidian-icon-side-bar-left.svg#icon]].
-2. Wybierz ikonę **Opublikuj zmiany** ![[lucide-send.svg#icon]].
-
-Okno **Opublikuj zmiany** pojawi się w nowym wyskakującym oknie.
-
-**Mobilny** ![[obsidian-icon-smartphone.svg#icon]]
+#### Otwieranie przez menu wstążki na urządzeniu mobilnym
 
 1. Otwórz [[Wstążka|Wstążkę]] ![[lucide-menu.svg#icon]].
 2. Wybierz ikonę **Opublikuj zmiany** ![[lucide-send.svg#icon]].
 
-Menu **Opublikuj zmiany** pojawi się jako wysuwany panel.
+Menu **Opublikuj zmiany** wysunie się od dołu.
 
 ## Utwórz nową stronę
 
-1. [[#Otwórz Publish]]
-2. W polu **ID strony** wprowadź ścieżkę, jakiej chcesz użyć dla swojej strony. Na przykład strona o ID `my-amazing-site` jest dostępna pod adresem `publish.obsidian.md/my-amazing-site`.
-3. Wybierz **Stwórz**.
+1. [[#Otwórz funkcję publikowania]]
+2. W polu **ID witryny** wprowadź ścieżkę, jakiej chcesz użyć dla swojej strony. Na przykład strona o ID `my-amazing-site` jest dostępna pod adresem `publish.obsidian.md/my-amazing-site`.
+3. Wybierz **Utwórz**.
 ### Ustaw nazwę strony
 
-1. [[#Otwórz Publish]]
-2. Wybierz **Zmień ustawienia strony** ![[lucide-cog.svg#icon]].
-3. W polu **Nazwa strony**, w sekcji **Ogólne**, wprowadź nazwę swojej strony.
-4. Wybierz **Zapisz ustawienia strony**.
+1. [[#Otwórz funkcję publikowania]]
+2. Wybierz **Zmień ustawienia witryny** ![[lucide-cog.svg#icon]].
+3. W polu **Nazwa witryny**, w sekcji **Ogólne**, wprowadź nazwę swojej strony.
+4. Wybierz **Zapisz ustawienia witryny**.
 
 > [!abstract] **Więcej informacji**: [[Zarządzaj stronami]], [[Dostosuj swoją stronę]]
  
 ## Wybierz notatki do publikacji
 
-1. [[#Otwórz Publish]]
-2. Wybierz **NOWE**, aby wyświetlić wszystkie notatki, których jeszcze nie opublikowano.
+1. [[#Otwórz funkcję publikowania]]
+2. Wybierz **NOWA NOTATKA**, aby wyświetlić wszystkie notatki, których jeszcze nie opublikowano.
 3. Wybierz notatki, które chcesz opublikować.
 4. Wybierz **Opublikuj**.
 

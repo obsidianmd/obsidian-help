@@ -21,16 +21,16 @@ Vous aurez besoin du module officiel Obsidian [[Importer]], que vous pouvez [ins
 1. Ouvrez les **[[Paramètres]]**.
 2. Allez dans **Modules complémentaires** et [installez Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Activez le module Importer.
-4. Ouvrez le module **Importer** en utilisant la palette de commandes ou l'icône du ruban.
+4. Ouvrez Importer dans les paramètres ou à l'aide de la [[Palette de commandes]].
 5. Sous **Format de fichier**, choisissez **Microsoft OneNote**.
-6. Cliquez sur **Sign in** pour ouvrir votre navigateur web sur la page de connexion Microsoft. Entrez les identifiants de votre compte Microsoft contenant vos blocs-notes OneNote. Plus d'informations sur le processus de connexion Microsoft sont disponibles ci-dessous.
-7. Cliquez sur **Accept** pour autoriser Obsidian à consulter vos blocs-notes OneNote.
-8. Cliquez sur **Open Link** pour permettre à votre navigateur de vous rediriger vers l'application Obsidian.
+6. Cliquez sur **Se connecter** pour ouvrir votre navigateur web sur la page de connexion Microsoft. Entrez les identifiants de votre compte Microsoft contenant vos blocs-notes OneNote. Plus d'informations sur le processus de connexion Microsoft sont disponibles ci-dessous.
+7. Cliquez sur **Accepter** pour autoriser Obsidian à consulter vos blocs-notes OneNote.
+8. Cliquez sur **Ouvrir le lien** pour permettre à votre navigateur de vous rediriger vers l'application Obsidian.
 9. Dans l'application Obsidian, la boîte de dialogue d'Importer affichera maintenant que vous êtes connecté et listera vos blocs-notes et sections OneNote. Cochez les sections que vous souhaitez importer.
-10. Sélectionnez **Import** pour examiner le modèle généré et prévisualiser des exemples de vos pages.
-11. Sélectionnez **Import** à nouveau et attendez que l'importation soit terminée.
+10. Sélectionnez **Importer** pour examiner le modèle généré et prévisualiser des exemples de vos pages.
+11. Sélectionnez **Importer** à nouveau et attendez que l'importation soit terminée.
 
-Si vos blocs-notes appartiennent à un compte professionnel ou scolaire, OneNote peut refuser l'accès du module après votre connexion. Dans ce cas, un bouton **Use work or school access** apparaît à côté de **Sign out**. Utilisez-le pour vous reconnecter avec les permissions élargies nécessaires pour ces comptes. Votre organisation devra peut-être approuver cette permission avant qu'elle ne fonctionne.
+Si vos blocs-notes appartiennent à un compte professionnel ou scolaire, OneNote peut refuser l'accès du module après votre connexion. Dans ce cas, un bouton **Utiliser l'accès professionnel ou scolaire** apparaît à côté de **Se déconnecter**. Utilisez-le pour vous reconnecter avec les permissions élargies nécessaires pour ces comptes. Votre organisation devra peut-être approuver cette permission avant qu'elle ne fonctionne.
 
 ### Dépannage
 
@@ -40,7 +40,7 @@ Assurez-vous que les blocs-notes que vous essayez d'importer sont synchronisés 
 
 Si une section spécifique est manquante, vérifiez qu'il ne s'agit pas d'une section verrouillée, car celles-ci sont invisibles tant que le verrouillage n'est pas supprimé.
 
-S'il s'agit d'un bloc-notes professionnel ou scolaire, consultez la note sur **Use work or school access** ci-dessus.
+S'il s'agit d'un bloc-notes professionnel ou scolaire, consultez la note sur **Utiliser l'accès professionnel ou scolaire** ci-dessus.
 
 #### Les notes importées sont vides ou ont du contenu manquant
 
@@ -86,13 +86,13 @@ Vous aurez besoin du module officiel Obsidian [[Importer]], que vous pouvez [ins
 1. Ouvrez les **[[Paramètres]]**.
 2. Allez dans **Modules complémentaires** et [installez Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Activez le module Importer.
-4. Ouvrez le module **Importer** en utilisant la palette de commandes ou l'icône du ruban.
+4. Ouvrez Importer dans les paramètres ou à l'aide de la [[Palette de commandes]].
 5. Sous **Format de fichier**, choisissez **Microsoft OneNote (.one, .onepkg)**.
 6. Choisissez les fichiers `.onepkg` et `.one` que vous souhaitez importer. Vous pouvez sélectionner plusieurs fichiers à la fois, afin que tous vos blocs-notes puissent être importés ensemble.
 7. Sous **Sections à importer**, les sections trouvées dans ces fichiers sont listées, toutes cochées. Décochez celles que vous ne souhaitez pas.
 8. Optionnellement, choisissez un **Dossier de sortie** pour l'importation, l'emplacement où les pièces jointes doivent être enregistrées, et ce qui doit arriver aux **Notes existantes** si vous importez le même bloc-notes à nouveau.
-9. Sélectionnez **Import** pour examiner le modèle généré et prévisualiser des exemples de vos pages.
-10. Sélectionnez **Import** à nouveau et attendez que l'importation soit terminée.
+9. Sélectionnez **Importer** pour examiner le modèle généré et prévisualiser des exemples de vos pages.
+10. Sélectionnez **Importer** à nouveau et attendez que l'importation soit terminée.
 
 Chaque section devient un dossier, et chaque page qu'elle contient devient une note. Une sous-page est enregistrée dans un dossier nommé d'après la page au-dessus d'elle, ce qui conserve la structure affichée par OneNote et évite les collisions entre deux sous-pages portant le même nom. Les pages de la corbeille du bloc-notes ne sont pas importées.
 

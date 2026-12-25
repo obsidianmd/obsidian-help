@@ -9,38 +9,38 @@ aliases:
   - opret-note
   - Kom i gang/Opret din første note
 ---
-Noter i Obsidian bliver gemt i almindelige tekstfiler. Det betyder at de er holdbare og ikke låst i et proprietært format. Når du skriver dine noter i almindelig tekst vil de overleve enhver applikations levetid - selv Obsidians.
+Noter i Obsidian bliver gemt i almindelige tekstfiler. Det betyder, at dine data er holdbare og ikke låst til et proprietært format. Når du skriver dine noter i almindelig tekst, vil de overleve enhver app – selv Obsidian.
 
 ## Opret en ny note
 
 Sådan opretter du en ny note:
 
-1. Tryk `Ctrl+N` (eller `Cmd+N` på macOS) på dit tastatur
-2. Skriv "Obsidian" som navnet på din noet og tryk på `Retur` tasten
-3. Kopier og indsæt følgende tekst ind i din note:
+1. Tryk `Ctrl+N` (eller `Cmd+N` på macOS) på dit tastatur.
+2. Skriv "Obsidian" som navnet på din note, og tryk på `Enter`.
+3. Kopiér og indsæt følgende tekst i din note:
 
 ```md
-Obsidian er en privat og fleksibel skrive applikation, som tilpasser sig til måden du tænker på.
+Obsidian er den private og fleksible skriveapp, der tilpasser sig den måde, du tænker på.
 ```
 
-![[Håndter noter#^blockquote-system-limitation]]
+![[Administrer noter#^blockquote-system-limitation]]
 
+## Formatering af tekst
 
-## Formater din tekst
-Obsidian understøtter [Markdown](https://en.wikipedia.org/wiki/Markdown), der er et makørsprog til at tilføje formattering til almindelige teksfiler.
+Obsidian understøtter [[Grundlæggende formateringssyntaks|Markdown]]-syntaks til at gøre tekst fed og kursiv og tilføje links og overskrifter.
 
-1. Kopier og indsæt den følgende tekst i toppen af din Obsidian note:
-   
+1. Kopiér og indsæt følgende tekst øverst i Obsidian-noten:
+
    > \# Sharpen your thinking.
-   
-   Hashtag tegnet (`#`) ændrer en linje tekst til en overskrift
 
-2. Vælg teksten "videnbase" i din note og tryk `Ctrl+B` (eller `Cmd+B` på macOS) for at ændre teksten til fed skrift
+   Nummertegnet (`#`) gør en tekstlinje til en overskrift.
 
-Du kan lære mere om at formatere dine noter ved hjælp af Markdown i guiden: [[Grundlæggende formateringssyntaks]].
+2. Markér et vilkårligt stykke tekst i din note, og tryk `Ctrl+B` (eller `Cmd+B` på macOS) for at gøre teksten fed.
 
-## Lær mere
+Du kan lære mere om at formatere dine noter ved hjælp af Markdown i guiden [[Grundlæggende formateringssyntaks]].
+
+## Få mere at vide
+
 Lær hvordan du kan [[Link noter|linke noter]], så du kan skabe et netværk af sammenhængende tanker.
 
-Du kan også benytte [[Sandkasseboksen|sandkassen]] til at udforske andre features i Obsidian.
-
+Du kan også prøve [[Sandkasseboks|sandkasseboksen]] for at udforske andre funktioner i appen.

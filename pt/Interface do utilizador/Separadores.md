@@ -9,7 +9,7 @@ Os separadores no Obsidian funcionam de forma semelhante aos separadores noutras
 Pode abrir quantos separadores quiser no Obsidian. Também pode organizar os separadores para criar esquemas personalizados que persistem até à próxima vez que abrir a aplicação.
 
 > [!note] Separadores no móvel
-> No móvel, pode gerir os separadores abertos a partir do contador de separadores na [[Aplicação móvel#Barra de Navegação|Barra de Navegação]].
+> Nos telemóveis, abra o seletor de separadores através do botão de separadores na [[Navegação#Barra de Navegação|barra de navegação]] ou [[Navegação#Alternar separadores|deslize o dedo sobre a barra de navegação]] para mudar de separador. Nos tablets, os separadores ficam no topo do ecrã, tal como no computador.
 
 ## Abrir um novo separador
 

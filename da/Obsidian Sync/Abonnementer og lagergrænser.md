@@ -6,35 +6,74 @@ aliases:
   - Begrænsninger
   - Obsidian Sync/Begrænsninger
 ---
-Denne side indeholder nogel at dem mest almindelige spørgsmål relateret til kvota og begrænsninger for [[Introduktion til Obsidian Sync|Obsidian Sync]].
+## Abonnementer
 
-## Hvor mange fjernbokse kan jeg have?
+For at synkronisere dine noter med [[Introduktion til Obsidian Sync|Obsidian Sync]] skal du have et abonnement. Du kan købe et Sync-abonnement ved at logge ind på [din konto](https://obsidian.md/account/sync). Se priserne på [Sync-siden](https://obsidian.md/sync).
 
-Hver Obsidian Sync konto kan have op til 5 fjernbokse.
+Her er en sammenligning af Standard- og Plus-abonnementerne:
 
-## Hvor lang tid bliver versionshistorikken gemt?
+|                                               | Sync Standard | Sync Plus      |
+| --------------------------------------------- | ------------- | -------------- |
+| Synkroniserede bokse                          | 1             | 10             |
+| Maksimal filstørrelse                         | 5 MB          | 200 MB         |
+| Samlet lagerplads                             | 1 GB          | 10 GB til 100 GB |
+| [[Versionshistorik]]                          | 1 måned       | 12 måneder     |
+| Enheder                                       | Ubegrænset    | Ubegrænset     |
+| [[Samarbejd i en delt boks\|Delte bokse]]      | Ja            | Ja             |
 
-Vi gemmer versionshistorikken for Markdown filer i op til et år før vi rydder op i den. Vedhæftninger bliver gemt i to uger.
+## Lagergrænser
 
-## Hvor stor kan hver fjernboks blive?
+Mængden af data, du kan gemme med [[Introduktion til Obsidian Sync|Obsidian Sync]], afhænger af dit abonnement. Med Sync Plus kan du købe ekstra lagerplads op til 100 GB via [din kontooversigt](https://obsidian.md/account/sync). Se [[Ofte stillede spørgsmål]] for flere oplysninger.
 
-Hver fjernboks kan i øjeblikket indholde op til 10 GB data inklusiv historik.
+Der er én fælles lagergrænse for alle noter på tværs af boksene på din konto. [[Versionshistorik]] og [[Vedhæftninger]] tæller også med i din kontos lagerforbrug.
 
+Når du når din kontos lagergrænse, holder Sync-pluginet op med at synkronisere filer, og du bliver bedt om at rydde op i dine eksterne bokse.
 
-## Hvor stor kan hvert enkel fil højst være?
+### Find og slet store filer
 
-Hver fil kan i øjeblikket være op til 100 MB.
+Sådan finder og sletter du store filer i boksen:
 
-## Hvor lang tid gemmer i min data efter at abonnementet er udløbet?
+1. Åbn **[[Indstillinger]] → Sync**.
+2. Markér **Vis de største filer** ud for **Boksstørrelse overstiger grænsen**.
+	1. Hvis du ikke kan se **Boksstørrelse overstiger grænsen**, betyder det, at ==du endnu ikke har nået størrelsesgrænsen==.
+3. Luk dialogboksen **Vis de største filer**.
+4. Slet nogle af de store filer, du ikke længere har brug for.
+5. Vent på, at Obsidian Sync bliver færdig med opgaven. Det kan tage et stykke tid.
+6. Åbn **[[Indstillinger]] → Sync**.
+7. Markér **Ryd op** ud for **Boksstørrelse overstiger grænsen**. Det fjerner de slettede filer fra den eksterne boks for at frigøre plads.
 
-Vi gemmer dine data, inklusiv historik, i dine fjernbokse i op til en måned efter, at dit abonnement udløber.
+Når oprydningen er synkroniseret med serveren, bør Obsidian Sync fungere igen.
 
-Så længe, at du fornyer abonnementet indenfor en måned, skulle det ikke få indvirkning på din adgang.
+### Opret en ny ekstern boks
 
-## Bliver mine data synkroniseret i baggrunden?
+Du kan **oprette en ny ekstern boks** for at ekskludere store filer inden synkronisering. Dine filers versionshistorik bliver nulstillet, hvis du opretter en ny ekstern boks. Sørg for, at du ikke har brug for versionshistorikken for ældre filer, før du fortsætter.
 
-Nej, filer blive rkun synkroniseret, når Obsidian er åben.
+Følg disse trin for at synkronisere med en ny ekstern boks:
 
-## Hvilke operativsystemer understøtter Obsidian Sync?
+1. Åbn **[[Indstillinger]] → Sync**.
+2. Markér **Administrer** ud for **Ekstern boks**.
+3. Vælg **Opret ny boks**, og følg trinnene for at oprette den. Hvis du har nået grænsen for antal bokse, skal du muligvis først [[Opsæt Obsidian Sync#Afbryd forbindelsen til en ekstern boks|afbryde forbindelsen]] til den nuværende eksterne boks og [[Opsæt Obsidian Sync#Slet en ekstern boks|slette]] den.
+4. Konfigurer ekskluderede filer, før du begynder at synkronisere med den nye eksterne boks.
+5. Genstart Obsidian for at anvende dine ændringer.
+6. Åbn **[[Indstillinger]] → Sync**.
+7. Markér **Fortsæt** for at begynde at synkronisere med den nye eksterne boks.
 
-Obsidian Sync understøtter alle platforme, som Obsidian kan køre på. I øjeblikket drejer det sig om Windows, nacOS, Linus, Android og iOS.
+Den nye eksterne boks bør fylde mindre end den forrige, fordi den hverken indeholder versionshistorik eller ekskluderede filer.
+
+## Opgrader dit abonnement
+
+Du kan opgradere dit abonnement ved at logge ind på [din kontooversigt](https://obsidian.md/account/sync). Derfra kan du opgradere dit abonnement fra Sync Standard til Sync Plus og øge lagerpladsen op til 100 GB.
+
+## Nedgrader dit abonnement
+
+Hvis du vil nedgradere dit Sync-abonnement, men dit lagerforbrug overstiger det nye abonnements grænse, skal du frigøre plads i din eksterne boks. I øjeblikket er der ingen direkte måde hurtigt at fjerne bestemte filer fra en eksisterende ekstern boks. Det skyldes, at vedhæftninger gemmes i versionshistorikken i op til to uger, og at versionshistorikken tæller med i dit lagerforbrug.
+
+Den hurtigste måde at reducere dit lagerforbrug i Sync på er at oprette en ny ekstern boks med vedhæftninger deaktiveret og derefter slette den gamle eksterne boks, der overstiger lagergrænserne. Vær opmærksom på, at du mister versionshistorikken, hvis du gør det.
+
+Hvis du nedgraderer fra Sync Plus til Sync Standard, skal du også reducere antallet af bokse til én, før du kan nedgradere.
+
+### Bevar versionshistorikken
+
+Vedhæftninger gemmes i din [[Versionshistorik|versionshistorik]] i op til to uger. Hvis du planlægger at nedgradere snart, kan du begynde med at fjerne vedhæftninger fra din lokale boks.
+
+Efter to uger bliver de fjernet fra den eksterne boks og tæller ikke længere med i dit lagerforbrug. Du kan derefter nedgradere dit abonnement og samtidig bevare versionshistorikken for andre filtyper, såsom Markdown-filer.

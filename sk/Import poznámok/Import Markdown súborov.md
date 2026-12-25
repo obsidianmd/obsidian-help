@@ -12,7 +12,7 @@ Existuje niekoľko spôsobov, ako pridať Markdown súbory do vášho trezoru Ob
 
 ## Import Markdown súborov pomocou Importéra
 
-Použite oficiálny [[Importér|plugin Importer]], keď chcete vybrať priečinky v rámci importu, importovať archív `.zip`, štandardizovať formátovanie, presunúť inline značky do [[Vlastnosti|vlastností]] alebo aplikovať šablónu.
+Použite oficiálny [[Importér|plugin Importer]], keď chcete vybrať priečinky v rámci importu, importovať archív `.zip`, štandardizovať formátovanie, presunúť inline značky do [[Úprava a formátovanie/Vlastnosti|vlastností]] alebo aplikovať šablónu.
 
 1. Otvorte **[[Nastavenia|Nastavenia]] → Pluginy tretích strán** a [nainštalujte Importer](obsidian://show-plugin?id=obsidian-importer).
 2. Povoľte plugin Importer.

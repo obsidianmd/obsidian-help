@@ -9,7 +9,7 @@ aliases:
   - Introduktion til Baser
   - Baser/Introduktion til Baser
 ---
-Baser er et [[Kerneplugins|kerneplugin]], som lader dig oprette databaselignende views af dine noter. Ved at benytte en base kan du se, redigere, sortere og filtrere filer og deres [[Egenskaber|egenskaber]]. Baser kan hjælpe dig med at organisere alt fra projekter til rejseplaner, læselister osv.
+Baser er et [[Kerneplugins|kerneplugin]], som lader dig oprette databaselignende views af dine noter. Ved at benytte en base kan du se, redigere, sortere og filtrere filer og deres [[Redigering og formatering/Egenskaber|egenskaber]]. Baser kan hjælpe dig med at organisere alt fra projekter til rejseplaner, læselister osv.
 
 Hver base kan have flere [[Visninger|views]] med forskellige layouts såsom tabeller og kort. Nedenunder ses et eksempel på et tabel view, hvor hver række er en fil, og hver kolonne er en egenskab i den fil.
 

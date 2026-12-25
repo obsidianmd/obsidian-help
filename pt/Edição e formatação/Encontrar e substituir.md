@@ -8,15 +8,15 @@ Utilize localizar e substituir para pesquisar dentro da nota ativa. Para pesquis
 
 ## Abrir localizar e substituir
 
-- Para localizar texto na nota ativa, abra a [[Paleta de comando]] e selecione **Localizar no ficheiro atual**.
-- Para localizar e substituir texto na nota ativa, selecione **Localizar e substituir no ficheiro atual** na paleta de comandos.
-- Também pode selecionar **Mais opções** ![[lucide-more-horizontal.svg#icon]] na nota e depois selecionar **Encontrar...** ou **Substituir...**. Consulte [[Menu de mais opções]].
+- Para localizar texto na nota ativa, abra a [[Paleta de comando]] e selecione **Localizar na vista**.
+- Para localizar e substituir texto na nota ativa, selecione **Localizar e substituir na nota** na paleta de comandos.
+- Também pode selecionar **Mais opções** ![[lucide-more-horizontal.svg#icon]] na nota e depois selecionar **Localizar na nota**. Para substituir texto a partir daí, selecione **Localizar e substituir** na barra de pesquisa, ou **Localizar ou substituir** no móvel. Consulte [[Menu de mais opções]].
 
 > [!tip]- Atalhos de teclado
 > Estes são os atalhos de teclado predefinidos.
 >
-> - `Ctrl+F` (Windows e Linux) ou `Command+F` (macOS) para **Localizar no ficheiro atual**.
-> - `Ctrl+H` (Windows e Linux) ou `Command+Option+F` (macOS) para **Localizar e substituir no ficheiro atual**.
+> - `Ctrl+F` (Windows e Linux) ou `Command+F` (macOS) para **Localizar na vista**.
+> - `Ctrl+H` (Windows e Linux) ou `Command+Option+F` (macOS) para **Localizar e substituir na nota**.
 >
 > Pode alterá-los em [[Atalhos de teclado]].
 
@@ -26,6 +26,8 @@ Utilize localizar e substituir para pesquisar dentro da nota ativa. Para pesquis
 2. Introduza o texto que pretende pesquisar.
 3. Selecione **Anterior** ou **Próximo** para navegar entre correspondências.
 4. Selecione **Localizar tudo** para selecionar todas as correspondências na nota ativa.
+
+A pesquisa ignora acentos, pelo que `cafe` também encontra `café`.
 
 ## Substituir correspondências
 

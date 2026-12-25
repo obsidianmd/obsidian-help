@@ -12,7 +12,7 @@ Untuk menggunakan analitik di situs [[Pengantar Obsidian Publish|Obsidian Publis
 
 Untuk mengaktifkan Google Analytics untuk situs Obsidian Publish Anda:
 
-1. Di bilah alat, di sebelah kiri jendela aplikasi, klik **Publikasikan perubahan** ![[lucide-send.svg#icon]].
+1. Buka [[Palet perintah]] dan jalankan **Publikasikan: Publikasikan perubahan**.
 2. Di dialog **Publikasikan perubahan**, klik **Ubah pengaturan situs** ![[lucide-cog.svg#icon]].
 3. Di **Kode pelacakan Google Analytics**, masukkan kode pelacakan Anda.
 

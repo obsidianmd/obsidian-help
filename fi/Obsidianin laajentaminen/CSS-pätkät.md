@@ -45,7 +45,7 @@ Kun pätkä on käytössä, Obsidian tunnistaa automaattisesti CSS-pätkien muut
 
 Obsidian tarjoaa useita tapoja, jotka tekevät CSS:n kirjoittamisesta helpompaa ja tehokkaampaa.
 
-Siinä on lukuisia [CSS-muuttujia](https://docs.obsidian.md/Reference/CSS+variables/CSS+variables) Obsidianin osien helpoksi muokkaamiseksi sekä sisäänrakennettu [[Määreet#Määreen tyypit|määreen tyyppi]], jolla voit muuttaa yhden tai useamman muistiinpanon ulkoasua.
+Siinä on lukuisia [CSS-muuttujia](https://docs.obsidian.md/Reference/CSS+variables/CSS+variables) Obsidianin osien helpoksi muokkaamiseksi sekä sisäänrakennettu [[Määreet#Määretyypit|määreen tyyppi]], jolla voit muuttaa yhden tai useamman muistiinpanon ulkoasua.
 
 > [!example] Muuttujat
 > Luo tiedosto nimeltä `headers.css` seuraavalla sisällöllä muuttaaksesi kuuden [[Muotoilun perussyntaksi#Otsikot|otsikkotason]] värit sateenkaaren väreiksi:

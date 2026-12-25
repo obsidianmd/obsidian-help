@@ -11,7 +11,7 @@ Vorlagen ist eine [[Obsidian-Erweiterungen|integrierte Erweiterung]], mit der du
 ## Vorlagenordner festlegen
 
 1. Klicke in der unteren linken Ecke auf **[[Einstellungen]]** ![[lucide-cog.svg#icon]].
-2. Gib unter **Obsidian-Erweiterungen → Vorlagen → Speicherort für Vorlagen** den Ordner an, der deine Vorlagen enthält.
+2. Gib unter **Integrierte Erweiterungen → Vorlagen → Speicherort für Vorlagen** den Ordner an, der deine Vorlagen enthält.
 
 ## Vorlagenvariablen
 
@@ -29,14 +29,14 @@ Um einen Formatstring festzulegen, füge einen Doppelpunkt (`:`) gefolgt von ein
 
 Du kannst `{{date}}` und `{{time}}` mit Formatstrings auf die gleiche Weise verwenden, zum Beispiel `{{time:YYYY-MM-DD}}`.
 
-Du kannst die standardmäßigen Datums- und Zeitformate unter **[[Einstellungen]] → Obsidian-Erweiterungen → Vorlagen → Datumsformat** und **[[Einstellungen]] → Obsidian-Erweiterungen → Vorlagen → Zeitformat** ändern. ^template-settings-date-time-formatting
+Du kannst die standardmäßigen Datums- und Zeitformate unter **[[Einstellungen]] → Integrierte Erweiterungen → Vorlagen → Datumsformat** und **[[Einstellungen]] → Integrierte Erweiterungen → Vorlagen → Zeitformat** ändern. ^template-settings-date-time-formatting
 
 > [!tip]- Datums- und Zeitvariablen in anderen Erweiterungen verwenden
 > Du kannst die Vorlagenvariablen `{{date}}` und `{{time}}` auch in den Erweiterungen [[Tägliche Notizen]] und [[Eindeutige Notizen]] verwenden.
 
 ## Eine Vorlage erstellen
 
-Erstelle im [[#Vorlagenordner festlegen|Vorlagenordner]] eine [[Notizen verwalten#Neue Notiz erstellen|neue Notiz]] mit dem Text, der beim Verwenden der Vorlage erscheinen soll. Du kannst [[#Vorlagenvariablen|Vorlagenvariablen]] für dynamischen Text wie das aktuelle Datum verwenden.
+Erstelle im [[#Vorlagenordner festlegen|Vorlagenordner]] eine [[Notizen verwalten#Eine neue Notiz erstellen|neue Notiz]] mit dem Text, der beim Verwenden der Vorlage erscheinen soll. Du kannst [[#Vorlagenvariablen|Vorlagenvariablen]] für dynamischen Text wie das aktuelle Datum verwenden.
 
 Hier ist zum Beispiel eine Vorlage für Lernnotizen:
 
@@ -73,18 +73,20 @@ tags:
 > [!warning]+ Vorlagen in der Quellcode-Ansicht bearbeiten
 > In der [[Ansichten und Bearbeitungsmodus#Live-Vorschau|Live-Vorschau]] kann das Panel **Eigenschaften im Dokument** Vorlagenvariablen überschreiben, die keine Anführungszeichen haben.
 >
-> Um dies zu vermeiden, bearbeite Vorlagen in der [[Ansichten und Bearbeitungsmodus#Quellcode-Ansicht|Quellcode-Ansicht]], oder setze **[[Einstellungen]] → Editor → [[Einstellungen#Eigenschaften im Dokument|Eigenschaften im Dokument]]** auf **Quelle**.
+> Um dies zu vermeiden, bearbeite Vorlagen in der [[Ansichten und Bearbeitungsmodus#Quellcode-Ansicht|Quellcode-Ansicht]], oder setze **[[Einstellungen]] → Editor → [[Einstellungen#Eigenschaften im Dokument|Eigenschaften im Dokument]]** auf **Quellcode**.
 
 ## Eine Vorlage in die aktive Notiz einfügen
 
-> [!todo] [[#Vorlagenordner festlegen]], bevor du eine Vorlage einfügst.
+> [!todo] [[#Vorlagenordner festlegen|Lege den Vorlagenordner fest]], bevor du eine Vorlage einfügst. Der Befehl **Vorlage einfügen** erscheint nur, wenn der Ordner festgelegt ist und du gerade eine Notiz bearbeitest.
 
-1. Klicke in der Werkzeugleiste auf **Vorlage einfügen**.
+1. Öffne die [[Befehlspalette]] und führe **Vorlagen: Vorlage einfügen** aus.
 2. Wähle die Vorlage aus, die an der Cursorposition in der aktiven Notiz eingefügt werden soll.
 
-Um eine Vorlage über die [[Befehlspalette]] oder ein [[Tastenkürzel#Tastenkürzel festlegen|benutzerdefiniertes Tastenkürzel]] einzufügen, verwende den Befehl `Vorlagen: Vorlage einfügen`.
+Um Vorlagen per Tastenkürzel einzufügen, lege für `Vorlagen: Vorlage einfügen` ein [[Tastenkürzel#Ein Tastenkürzel festlegen|Tastenkürzel]] fest.
 
-Der Inhalt der Vorlage wird an der aktuellen Cursorposition eingefügt. Wenn sich der Cursor nicht im Notizkörper befindet, wird der Inhalt an der letzten Cursorposition eingefügt.
+Der Inhalt der Vorlage wird an der aktuellen Cursorposition eingefügt. Wenn sich der Cursor nicht im Fließtext der Notiz befindet, wird der Inhalt an der letzten Cursorposition eingefügt.
+
+Wenn du für jede neue Notiz dieselbe Vorlage verwenden möchtest, lege eine [[Einstellungen#Standardvorlage für neue Notizen|Standardvorlage für neue Notizen]] fest.
 
 ### Vorlageneigenschaften
 

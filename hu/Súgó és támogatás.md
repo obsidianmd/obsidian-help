@@ -87,8 +87,8 @@ Akár áldozata, akár tanúja a [[Közösségi magatartási kódex]] megsérté
 
 Jelentse az esetet az alábbi közösségi csatornák egyikén:
 
-- [[Közösségi magatartási kódex#Jelentés a Discordon|Jelentés a Discordon]]
-- [[Közösségi magatartási kódex#Jelentés a fórumon|Jelentés a fórumon]]
+- [[Közösségi magatartási kódex#Bejelentés Discordon|Jelentés a Discordon]]
+- [[Közösségi magatartási kódex#Bejelentés a fórumon|Jelentés a fórumon]]
 
 ## Hozzájárulás az Obsidianhoz
 

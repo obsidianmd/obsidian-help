@@ -9,6 +9,8 @@ Obsidian pozwala kontrolować sposób czytania i edytowania notatek napisanych w
 > [!note] Uwaga
 > Domyślnie Obsidian otwiera nowe karty w trybie edycji. Możesz to zmienić w **[[Ustawienia]] → Edytor → Domyślny tryb podglądu nowych kart**.
 
+Menu i ustawienia używają krótszych nazw: **Odczyt** dla widoku czytania, **Edycja** dla podglądu na żywo i **Źródło** dla trybu źródłowego. Niektóre menu wyświetlają tylko **Odczyt** i **Źródło**.
+
 ## Widok czytania
 
 *Widok czytania* wyświetla notatkę bez składni Markdown, oferując czysty, czytelny format do skupionego przeglądania.
@@ -16,7 +18,8 @@ Obsidian pozwala kontrolować sposób czytania i edytowania notatek napisanych w
 Aby przełączyć na *widok czytania*:
 
 - Kliknij przełącznik podglądu ![[lucide-book-icon.svg#icon]] w prawym górnym rogu edytora.
-- Lub kliknij interaktywną ikonę statusu ![[lucide-edit-3.svg#icon]] lub ![[lucide-code-xml.svg#icon]] na pasku stanu i wybierz **Tryb odczytu**.
+- Lub kliknij interaktywną ikonę statusu ![[lucide-edit-3.svg#icon]] lub ![[lucide-code-xml.svg#icon]] na pasku stanu i wybierz **Odczyt**.
+- Lub wybierz **Więcej opcji** ![[lucide-more-horizontal.svg#icon]], a następnie **Odczyt**.
 - Lub naciśnij `Ctrl+E` (`Cmd+E` na macOS).
 
 > [!note] Uwaga
@@ -40,12 +43,9 @@ W *trybie edycji* *tryb edycji* określa sposób wyświetlania Markdown. Możesz
 Aby przełączyć na *podgląd na żywo*:
 
 - Kliknij przełącznik podglądu ![[lucide-edit-3.svg#icon]] w prawym górnym rogu edytora.
-- Lub kliknij interaktywną ikonę statusu ![[lucide-book-icon.svg#icon]] lub ![[lucide-code-xml.svg#icon]] na pasku stanu i wybierz **Podgląd na żywo**.
+- Lub kliknij interaktywną ikonę statusu ![[lucide-book-icon.svg#icon]] lub ![[lucide-code-xml.svg#icon]] na pasku stanu i wybierz **Edycja**.
 - Lub naciśnij `Ctrl+E` (`Cmd+E` na macOS).
-- Lub użyj [[Lista poleceń|polecenia]] **Tryb edycji lub odczytu**.
-
-> [!note] Uwaga
-> Domyślnie tryb edycji jest ustawiony na *Podgląd na żywo*. Możesz to zmienić w **[[Ustawienia]] → Edytor → Domyślny tryb edycji**.
+- Lub użyj [[Lista poleceń|polecenia]] **Włącz lub wyłącz tryb odczytu**.
 
 > [!tip] W wielu przypadkach podgląd na żywo może wyeliminować potrzebę przełączania na [[#Widok czytania]].
 
@@ -54,16 +54,13 @@ Aby przełączyć na *podgląd na żywo*:
 *Tryb źródłowy* wyświetla całą składnię Markdown dokładnie tak, jak została napisana. Używaj go, jeśli wolisz zwykły tekst lub potrzebujesz precyzyjnej kontroli formatowania.
 
 Aby przełączyć na *tryb źródłowy*:
-- Kliknij interaktywną ikonę statusu ![[lucide-book-icon.svg#icon]] lub ![[lucide-edit-3.svg#icon]] na pasku stanu i wybierz **Tryb źródłowy**.
+
+- Kliknij interaktywną ikonę statusu ![[lucide-book-icon.svg#icon]] lub ![[lucide-edit-3.svg#icon]] na pasku stanu i wybierz **Źródło**.
+- Lub wybierz **Więcej opcji** ![[lucide-more-horizontal.svg#icon]], a następnie **Źródło**.
+- Lub użyj [[Lista poleceń|polecenia]] **Przełącz tryb źródłowy**.
 
 > [!note] Uwaga
-> Domyślnie tryb edycji jest ustawiony na *Podgląd na żywo*. Zmień to na *Tryb źródłowy* w **[[Ustawienia]] → Edytor → Domyślny tryb edycji**.
-> 
-> Aby przełączyć na *tryb źródłowy*, możesz teraz dodatkowo:
-> 
-> - Kliknąć przełącznik podglądu ![[lucide-edit-3.svg#icon]] w prawym górnym rogu notatki.
-> - Lub nacisnąć `Ctrl+E` (`Cmd+E` na macOS).
-> - Lub użyć [[Lista poleceń|polecenia]] **Tryb edycji lub odczytu**.
+> Aby otwierać nowe karty w *trybie źródłowym*, ustaw **[[Ustawienia]] → Edytor → Domyślny tryb podglądu nowych kart** na **Źródło**.
 
 > [!tip] Przełączanie *trybu edycji*
-> Aby szybko przełączać między *podglądem na żywo* a *trybem źródłowym*, możesz ustawić [[Skróty klawiszowe|skrót klawiszowy]] dla [[Lista poleceń|polecenia]] **Podgląd na żywo lub tryb źródłowy**.
+> Aby szybko przełączać między *podglądem na żywo* a *trybem źródłowym*, ustaw [[Skróty klawiszowe|skrót klawiszowy]] dla [[Lista poleceń|polecenia]] **Przełącz tryb źródłowy**.

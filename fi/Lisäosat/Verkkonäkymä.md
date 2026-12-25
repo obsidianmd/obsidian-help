@@ -6,7 +6,7 @@ description: 'Graafinäkymä on ydinlaajennus, jonka avulla voit visualisoida ho
 ---
 Verkkonäkymä on [[Sisäänrakennetut lisäosat|sisäänrakennettu lisäosa]], joka mahdollistaa holvin muistiinpanojen välisten suhteiden visualisoinnin.
 
-Avaa verkkonäkymä napsauttamalla **Avaa verkkonäkymä** [[Nauha|nauhavalikossa]].
+Avaa verkkonäkymä avaamalla [[Komentovalikko]] ja suorittamalla komento **Verkkonäkymä: Avaa verkkonäkymä**.
 
 - Ympyrät edustavat muistiinpanoja eli _solmuja_.
 - Viivat edustavat kahden solmun välisiä [[Sisäiset linkit|sisäisiä linkkejä]].
@@ -57,13 +57,13 @@ Uuden ryhmän luominen:
 
 Lisätietoja kehittyneempien hakutermien kirjoittamisesta on kohdassa [[Hae]].
 
-### Näkymä
+### Näyttö
 
 Tämä osio hallitsee solmujen ja linkkien visualisointia verkkonäkymässä.
 
 - **Nuolet** näyttää tai piilottaa kunkin linkin suunnan.
 - **Tekstin piilotuskynnys** säätää kunkin muistiinpanon nimen tekstin läpinäkyvyyttä.
-- **Solmujen koko** säätää kunkin muistiinpanoa edustavan ympyrän kokoa.
+- **Solmujen koko** säätää kutakin muistiinpanoa edustavan ympyrän kokoa.
 - **Linkkien paksuus** säätää kunkin linkin viivan leveyttä.
 - **Animoi** käynnistää [[#Aikajana-animaation käynnistäminen|aikajana-animaation]].
 
@@ -73,8 +73,8 @@ Tämä osio hallitsee verkkonäkymän kunkin solmun voimia.
 
 - **Keskuksen voima** säätää verkkonäkymän kompaktiutta. Suurempi arvo luo ympyränmuotoisemman verkon.
 - **Hyljintävoima** säätää, kuinka paljon solmu työntää muita solmuja kauemmas itsestään.
-- **Linkin voima** säätää kunkin linkin vetovoimaa. Jos linkki olisi kuminauha, linkin voima säätelee nauhan kireyttä tai löysyyttä.
-- **Linkin etäisyys** säätää kunkin muistiinpanon välisten viivojen pituutta.
+- **Linkin voima** säätää kunkin linkin vetovoimaa. Jos linkki olisi kuminauha, linkin voima säätelisi nauhan kireyttä tai löysyyttä.
+- **Linkin etäisyys** säätää muistiinpanojen välisten viivojen pituutta.
 
 ## Aikajana-animaation käynnistäminen
 
@@ -82,8 +82,8 @@ Muistiinpanot ja liitteet ilmestyvät aikajärjestyksessä luomisajan perusteell
 
 ![[obsidian-graph-view.png#interface]]
 
-## Lähiverkko
+## Paikallinen verkkonäkymä
 
-Avaa lähiverkkonäkymä käyttämällä komentoa **Avaa lähiverkko**. Verkkonäkymä näyttää kaikki holvin muistiinpanot, kun taas lähiverkkonäkymä näyttää aktiiviseen muistiinpanoon yhdistetyt muistiinpanot.
+Avaa paikallinen verkkonäkymä käyttämällä komentoa **Avaa paikallinen verkkonäkymä**. Verkkonäkymä näyttää kaikki holvin muistiinpanot, kun taas paikallinen verkkonäkymä näyttää aktiiviseen muistiinpanoon yhdistetyt muistiinpanot.
 
-Lähiverkkonäkymässä voi käyttää kaikkia globaalin verkkonäkymän [[#Asetukset|asetuksia]]. Lisäksi voit muuttaa lähiverkon syvyyttä. Jokainen syvyystaso näyttää muistiinpanot, jotka on yhdistetty edellisellä syvyystasolla paljastettuihin muistiinpanoihin. Lähiverkon syvyyttä säädetään lähiverkon suodatinasetusten yläosassa olevalla liukusäätimellä.
+Paikallisessa verkkonäkymässä voi käyttää kaikkia globaalin verkkonäkymän [[#Asetukset|asetuksia]]. Lisäksi voit muuttaa paikallisen verkkonäkymän syvyyttä. Jokainen syvyystaso näyttää muistiinpanot, jotka on yhdistetty edellisellä syvyystasolla paljastettuihin muistiinpanoihin. Paikallisen verkkonäkymän syvyyttä säädetään sen suodatinasetusten yläosassa olevalla liukusäätimellä.

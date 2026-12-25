@@ -8,7 +8,7 @@ description: 'Saiba mais sobre funcionalidades específicas para dispositivos m�
 ---
 As aplicações móveis do Obsidian estão disponíveis para [[iOS e iPadOS]] e [[Android]]. Pode transferi-las a partir da [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) e do [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
-O Obsidian funciona de forma semelhante no móvel e no computador, mas tem algumas funcionalidades únicas, como widgets, barra de ferramentas e ação rápida.
+O Obsidian funciona de forma semelhante no móvel e no computador, mas tem algumas funcionalidades únicas, como widgets, uma barra de navegação, uma barra de ferramentas do editor e um comando ao puxar para baixo.
 
 ## Widgets, atalhos e Siri
 
@@ -19,75 +19,35 @@ Para funcionalidades específicas do móvel e do sistema operativo, consulte as 
 - [[Widgets]]
 - [[Captura rápida]]
 - [[Folha de partilha]]
+- [[Navegação]]
+- [[Teclado]]
 
+## Interface nativa
 
-## Barra de ferramentas móvel
+Nos telemóveis, o Obsidian pode usar a interface do seu sistema. Está ativada por predefinição em iPhones com iOS 26 ou posterior e em telemóveis Android com Android 12 ou posterior.
 
-A barra de ferramentas móvel é uma barra de ferramentas personalizável para editar notas.
+No iPhone, a interface nativa utiliza os botões, menus, caixas de diálogo e campos de pesquisa do iOS. O seu [[Temas|tema]] não os altera. No Android, utiliza as barras, os menus e as caixas de diálogo do Android com as cores do tema.
 
-Ao editar uma nota, verá uma fila de ícones na parte inferior da aplicação. A disposição predefinida de ações proporciona acesso rápido a funcionalidades comummente utilizadas. Também pode personalizá-las.
+Para usar a interface própria do Obsidian em qualquer sistema, abra **[[Definições]] → Interface** e desative **Interface nativa**.
 
-> [!tip] Deslocar a barra de ferramentas
-> Se tiver muitas ações na barra de ferramentas, pode deslizar para a esquerda e para a direita na barra de ferramentas para revelar mais ações.
+## Navegação
 
-### Personalizar a barra de ferramentas móvel
+Nos telemóveis, abra as barras laterais a partir do topo do ecrã e use a barra de navegação na parte inferior para mudar de separador, localizar notas e criar novas. Consulte [[Navegação]].
 
-Na barra de ferramentas móvel, selecione **Configurar barra de ferramentas móvel** ![[lucide-wrench.svg#icon]] para abrir as suas definições.
+## iPhone Duo
 
-Também pode abrir **[[Definições]] → Interface → Configurar barra de ferramentas móvel**.
+O Obsidian funciona com o iPhone Duo dobrado e desdobrado. Os botões de navegação estão na barra vertical, numa ordem fixa. Quando está desdobrado, uma barra lateral ou painéis divididos podem ficar ao lado da sua nota.
 
-Em **Gerir opções da barra de ferramentas**, utilize as pegas de arrastar para reordenar ações e os botões de remover para as remover. Selecione uma ação em **Mais opções da barra de ferramentas** para a adicionar.
+## Barra de ferramentas do editor
 
-### Adicionar comando à barra de ferramentas móvel
+A barra de ferramentas do editor é a fila de botões acima do teclado. Também abre o teclado de formatação e o Markdown Gamepad. Consulte [[Teclado]].
 
-Além das ações de edição, pode adicionar comandos globais como **Mudar o tema**.
+## Comando ao puxar para baixo
 
-1. Abra **[[Definições]] → Interface → Configurar barra de ferramentas móvel**.
-2. Em **Gerir opções da barra de ferramentas**, selecione **Adicionar um comando...**.
-3. Pesquise o comando que deseja adicionar.
-4. Selecione o comando para o adicionar ao final da barra de ferramentas.
+Puxe para baixo a partir do topo de uma nota para executar um comando. Por predefinição, isto abre a [[Paleta de comando|Paleta de comandos]].
 
-## Ação Rápida
+Para escolher um comando diferente:
 
-Na aplicação móvel, pode definir uma ação que é invocada ao puxar para baixo a partir do topo da aplicação, semelhante à forma como puxa para atualizar em aplicações de redes sociais.
-
-A Ação Rápida está predefinida para abrir a [[Paleta de comando]].
-
-### Personalizar a Ação Rápida
-
-1. Abra as Definições.
-2. Escolha **Interface**.
-3. Em **Configurar Ações Rápidas**, toque em **Configurar**.
-4. Escreva o nome do comando.
-5. Selecione o comando que gostaria de definir.
-6. Feche a página de definições.
-
-Agora, quando puxar para baixo a partir do topo, a nova Ação Rápida será invocada.
-
-## Barra de navegação
-
-A barra de navegação no móvel ajuda-o a navegar na aplicação. A barra de navegação aparece quando não está a editar na aplicação.
-
-Com a opção **Ativar teclado** na barra de ferramentas, pode fechar a barra de ferramentas móvel e mudar para a barra de navegação em vez disso.
-
-### Voltar ou seguinte
-
-Na barra de navegação, as duas primeiras opções ajudam-no a voltar ![[lucide-chevron-left.svg#icon]] ou avançar ![[lucide-chevron-right.svg#icon]]. Se uma das opções não estiver disponível, o ícone fica acinzentado.
-
-### Criar ou encontrar nota
-
-O ícone do meio com um sinal de mais num círculo permite-lhe criar uma nova nota ou mudar para uma nota existente. Isto é equivalente a abrir o [[Navegação rápida|Alternador rápido]].
-
-### Gestão de separadores
-
-O segundo ícone à direita mostra quantos separadores estão atualmente abertos. O ícone parece um número numa caixa e indica quantos separadores estão abertos.
-
-Quando toca nele, poderá mudar para qualquer separador aberto. Também pode abrir um novo separador.
-
-### Ações da barra de ferramentas
-
-A aplicação móvel não tem [[Barra de ferramentas]]. Em vez disso, as ações da barra de ferramentas estarão disponíveis quando tocar em **Abrir menu** ![[lucide-menu.svg#icon]], a última opção na barra de navegação.
-
-### Barras laterais
-
-Para informações detalhadas sobre como as barras laterais funcionam no móvel, consulte [[Barra lateral#Abrir barras laterais ocultas#Móvel e tablets mais pequenos|Abrir barras laterais no móvel]].
+1. Abra **[[Definições]] → Interface**.
+2. Junto a **Comando ao puxar para baixo**, selecione **Configurar**.
+3. Pesquise o comando que deseja e selecione-o.

@@ -14,5 +14,5 @@ Määrenäkymä on [[Sisäänrakennetut lisäosat|sisäänrakennettu lisäosa]],
 Kaikki määreet -näkymässä voit:
 
 - Järjestää määreitä nimen tai esiintymistiheyden (käyttökertojen kokonaismäärä holvissa) mukaan.
-- Napsauttaa määrettä avataksesi [[Hae]]-näkymän valmiiksi täytetyllä [[Hae#Hae määreitä|määrehaun]] syntaksilla.
+- Napsauttaa määrettä avataksesi [[Hae]]-näkymän valmiiksi täytetyllä [[Hae#Hakumääreet|määrehaun]] syntaksilla.
 - Napsauttaa määrettä hiiren oikealla painikkeella muuttaaksesi sen nimeä kaikkialla.

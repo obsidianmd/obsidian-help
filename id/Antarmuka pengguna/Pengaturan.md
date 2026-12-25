@@ -22,7 +22,7 @@ Di bilah samping, pilih **[[Pengaturan]]** ![[lucide-cog.svg#icon]]. Pengaturan 
 
 Pengaturan diorganisasikan ke dalam kategori berikut:
 
-- **Pengaturan** — Pengaturan inti aplikasi termasuk [[#Umum]], [[#Editor]], [[#Berkas dan tautan]], [[#Tampilan]], dan [[#Pintasan]].
+- **Pengaturan** — Pengaturan inti aplikasi termasuk [[#Umum]], [[#Editor]], [[#File & Tautan]], [[#Tampilan]], [[#Antarmuka]], dan [[#Pintasan]].
 - **[[Plugin inti]]** — Plugin bawaan yang sudah tersedia di Obsidian.
 - **[[Plugin komunitas]]** — Plugin pihak ketiga yang dipasang dari komunitas.
 
@@ -38,7 +38,7 @@ Lihat versi Obsidian dan versi penginstal Anda saat ini di bagian atas halaman. 
 
 Saat diaktifkan, Obsidian secara otomatis memeriksa versi baru dan memberi tahu Anda ketika pembaruan tersedia.
 
-**Dapatkan versi insider**
+**Dapatkan versi akses awal**
 
 Perbarui otomatis ke [[Versi akses awal]] terbaru. Versi ini mencakup fitur baru tetapi mungkin kurang stabil.
 
@@ -59,21 +59,34 @@ Kelola akun dan lisensi Obsidian Anda.
 
 **Akun Anda**
 
-Lihat informasi akun Anda, termasuk nama pengguna dan email. Pilih **[Kelola](https://obsidian.md/account)** untuk mengakses pengaturan akun, atau pilih **Log Out** untuk keluar dari aplikasi.
+Lihat informasi akun Anda, termasuk nama pengguna dan email. Pilih **[Kelola](https://obsidian.md/account)** untuk mengakses pengaturan akun, atau pilih **Keluar** untuk keluar dari aplikasi.
 
 **Lisensi Catalyst**
 
 Lihat status lisensi Catalyst Anda. Jika Anda memiliki [[Lisensi Catalyst]] aktif, tingkat lisensi Anda akan muncul di sini.
 
-**Lisensi komersial**
+**Lisensi Komersial**
 
 Jika Anda mendukung [Obsidian untuk kerja](<https://obsidian.md/blog/free-for-work/>), pilih **Aktifkan** untuk memasukkan kunci lisensi komersial, atau pilih **[Beli](https://obsidian.md/account/commercial)** untuk membeli lisensi. Pilih **[[Lisensi Komersial|Pelajari lebih lanjut]]** untuk informasi tentang lisensi komersial.
+
+### Format
+
+Pilih cara tanggal dan waktu ditampilkan di seluruh aplikasi, misalnya pada [[Properti|properti]] tanggal.
+
+- **Format tanggal** — Menentukan cara tanggal ditampilkan. Secara bawaan, tanggal mengikuti setelan wilayah sistem Anda.
+- **Hari pertama dalam seminggu** — Menentukan hari pertama dalam seminggu pada kalender. Hanya tersedia di desktop karena perangkat seluler menggunakan pemilih tanggal sistem.
+- **Format waktu 24 jam** — Menampilkan waktu sebagai `14:00` alih-alih `2:00 PM`.
+- **Digit** — Menentukan digit yang digunakan dalam nama catatan harian, template, dan tanggal lain yang diformat. Pengaturan ini muncul jika bahasa Anda memiliki digit tersendiri, seperti bahasa Arab atau Bengali.
 
 ### Lanjutan
 
 #### Beri tahu jika startup lebih lama dari perkiraan
 
-Saat diaktifkan, Obsidian menampilkan notifikasi jika startup sangat lambat. Notifikasi tersebut menyertakan informasi diagnostik tentang penyebab keterlambatan. Pilih ikon timer ![[lucide-timer.svg#icon]] di sebelah pengaturan ini untuk [[Bantuan dan dukungan#Periksa waktu startup|memeriksa waktu startup Anda]].
+Saat diaktifkan, Obsidian menampilkan notifikasi jika startup lebih lambat dari biasanya. Notifikasi tersebut menyertakan informasi diagnostik tentang penyebab keterlambatan. Pilih ikon timer ![[lucide-timer.svg#icon]] di sebelah pengaturan ini untuk [[Bantuan dan dukungan#Periksa waktu startup|memeriksa waktu startup Anda]].
+
+#### Akselerasi Perangkat Keras
+
+Aktifkan Akselerasi Perangkat Keras, menggunakan GPU Anda untuk membuat Obsidian lebih lancar. Jika Anda menonaktifkan ini, performa aplikasi dapat sangat menurun tetapi mungkin menyelesaikan beberapa masalah langka.
 
 ## Editor
 
@@ -81,21 +94,25 @@ Halaman Editor berisi pengaturan untuk cara Anda melihat dan mengedit catatan.
 
 ### Selalu fokus ke tab baru
 
-Saat membuka tautan di tab baru, langsung beralih ke tab tersebut.
+Saat Anda membuka tautan di tab baru, langsung beralih ke tab tersebut.
 
 ### Tampilan bawaan untuk tab baru
 
-Tampilan bawaan saat tab file Markdown baru dibuka. Pilih antara [[Tampilan dan mode penyuntingan#Tampilan baca|Tampilan baca]] atau [[Tampilan dan mode penyuntingan#Tampilan pengeditan|Pengubah]].
+Tampilan bawaan saat tab file Markdown baru dibuka. Pilih salah satu opsi berikut.
 
-### Mode ubah bawaan
+- **Baca** — Menampilkan catatan tanpa sintaks Markdown. Lihat [[Tampilan dan mode penyuntingan#Tampilan baca|Tampilan baca]].
+- **Edit** — Memformat Markdown saat Anda mengetik. Lihat [[Tampilan dan mode penyuntingan#Pratinjau Langsung|Pratinjau Langsung]].
+- **Sumber** — Menampilkan semua sintaks Markdown. Lihat [[Tampilan dan mode penyuntingan#Mode Sumber|Mode Sumber]].
 
-Mode bawaan pengubah pada saat tab baru dimulai. Pilih antara [[Tampilan dan mode penyuntingan#Pratinjau langsung|Pratinjau langsung]] atau [[Tampilan dan mode penyuntingan#Mode sumber|Mode sumber]].
-
-### Status Pengubah
+### Tampilkan mode pengeditan di bilah status
 
 Tampilkan tombol mode pengeditan di [[Bilah status|bilah status]].
 
 ### Tampilan
+
+#### Judul sebaris
+
+Menampilkan nama file sebagai judul yang dapat diedit secara sebaris dengan konten file. Judul sebaris berfungsi sebagai judul di dalam Obsidian tetapi tidak menambahkan judul ke catatan Anda.
 
 #### Panjang baris yang dapat dibaca
 
@@ -111,23 +128,23 @@ Pilih bagaimana [[Properti|properti]] ditampilkan di bagian atas catatan. Pilih 
 
 #### Lipat judul
 
-[[Melipat|Lipat]] semua konten di bawah judul dengan memilih ikon perkecil di sebelahnya.
+[[Melipat|Lipat]] semua konten di bawah judul dengan memilih ikon lipat di sebelahnya.
 
 ### Lipat indentasi
 
-[[Melipat|Lipat]] bagian dari indentasi, seperti daftar, dengan memilih ikon perkecil.
+[[Melipat|Lipat]] bagian dari indentasi, seperti daftar, dengan memilih ikon lipat.
 
-#### Nomor baris
+#### Tampilkan nomor baris
 
 Tampilkan nomor baris di sisi.
 
-#### Bantuan indentasi
+#### Tampilkan bantuan indentasi
 
 Tampilkan garis hubungan vertikal di antara item daftar.
 
 #### Kanan-ke-Kiri (RTL)
 
-Atur arah teks dari catatan untuk ditampilkan secara kanan-ke-kiri.
+Atur arah teks bawaan catatan menjadi kanan-ke-kiri.
 
 #### Pasangkan tanda kurung otomatis
 
@@ -141,11 +158,11 @@ Memasangkan simbol otomatis untuk tebal, miring, kode, dan lainnya.
 
 Secara otomatis mengatur indentasi dan penempatan item daftar.
 
-#### Gunakan tab
+#### Indentasi menggunakan tab
 
 Gunakan tab untuk indentasi dengan menekan tombol Tab. Matikan ini untuk menggunakan 4 spasi sebagai indentasi.
 
-#### Ubah HTML otomatis
+#### Ubah HTML yang ditempel ke Markdown
 
 Secara otomatis mengubah HTML ke Markdown saat menempel dan seret-dan-lepas dari halaman web.
 
@@ -167,37 +184,41 @@ Pilih bahasa yang digunakan oleh pemeriksa ejaan. Pilih ikon plus (+) untuk mena
 
 Pemeriksa ejaan bawaan secara otomatis mendeteksi bahasa yang digunakan oleh OS.
 
-#### Ukuran tab
+#### Lebar visual indentasi
 
-Jumlah spasi yang setara dengan tab.
+Jumlah spasi yang digunakan untuk menampilkan karakter tab.
 
 ### Lanjutan
 
 #### Key binding Vim
 
-Memungkinkan Anda untuk menggunakan key binding Vim dalam pengubah sumber.
+Gunakan key binding Vim saat mengedit.
 
-## Berkas dan tautan
+## File & Tautan
 
-Halaman Berkas dan tautan berisi pengaturan untuk manajemen file, tautan, dan perilaku brankas.
+Halaman File & Tautan berisi pengaturan untuk manajemen file, tautan, dan perilaku brankas.
 
 ### Lokasi bawaan untuk catatan baru
 
 Di mana menaruh setiap catatan yang baru dibuat. Opsi meliputi:
 
 - **Folder vault** — Catatan dibuat di root brankas Anda.
-- **Satu folder dengan berkas sekarang** — Catatan dibuat di folder yang sama dengan catatan yang sedang aktif.
-- **Dalam folder yang dikhususkan ini** — Catatan dibuat di folder spesifik yang Anda pilih.
+- **Satu folder dengan file sekarang** — Catatan dibuat di folder yang sama dengan catatan yang sedang aktif.
+- **Di folder yang ditentukan di bawah** — Catatan dibuat di folder spesifik yang Anda pilih.
 
 Pengaturan ini tidak berlaku ketika [[Tautan internal|tautan internal]] menyertakan jalur folder. Misalnya, membuat `[[Projects/Three laws of motion]]` akan membuat catatan di folder `Projects` relatif terhadap root brankas.
+
+### Template bawaan untuk catatan baru
+
+Pilih catatan yang isinya akan ditambahkan ke setiap catatan kosong yang Anda buat, misalnya melalui **Catatan baru**, penjelajah file, Canvas, atau tautan ke catatan yang belum ada. [[Catatan harian]] dan [[Pembuat catatan unik|catatan unik]] menggunakan template masing-masing.
 
 ### Lokasi bawaan untuk lampiran baru
 
 Di mana [[Lampiran|lampiran]] yang baru ditambahkan ditempatkan. Opsi meliputi:
 
 - **Folder vault** — Lampiran ditempatkan di root brankas Anda.
-- **Dalam folder yang dikhususkan ini** — Lampiran ditempatkan di folder spesifik yang Anda pilih.
-- **Satu folder dengan berkas sekarang** — Lampiran ditempatkan di folder yang sama dengan catatan yang sedang aktif.
+- **Di folder yang ditentukan di bawah** — Lampiran ditempatkan di folder spesifik yang Anda pilih.
+- **Satu folder dengan file sekarang** — Lampiran ditempatkan di folder yang sama dengan catatan yang sedang aktif.
 - **Di subfolder di bawah folder sekarang** — Lampiran ditempatkan di subfolder dalam folder catatan saat ini.
 
 ### Tautan
@@ -206,9 +227,9 @@ Di mana [[Lampiran|lampiran]] yang baru ditambahkan ditempatkan. Opsi meliputi:
 
 Tautan apa yang disisipkan saat menghasilkan [[Tautan internal|tautan internal]] secara otomatis. Opsi meliputi:
 
-- **Alur terdekat jika memungkinkan** — Menggunakan alur unik terpendek ke file yang ditautkan.
-- **Alur relatif ke file** — Menggunakan alur relatif terhadap file saat ini.
-- **Alur absolut dalam brankas** — Menggunakan alur lengkap dari root brankas.
+- **Jalur terpendek jika memungkinkan** — Menggunakan jalur unik terpendek ke file yang ditautkan.
+- **Jalur relatif ke file** — Menggunakan jalur relatif terhadap file saat ini.
+- **Jalur absolut dalam vault** — Menggunakan jalur lengkap dari root brankas.
 
 #### Secara otomatis perbarui tautan internal
 
@@ -218,9 +239,9 @@ Saat diaktifkan, Obsidian secara otomatis memperbarui tautan internal ketika And
 
 Hasilkan Wikilink secara otomatis untuk `[[tautan]]` dan `![[gambar]]` alih-alih tautan dan gambar Markdown. Nonaktifkan opsi ini untuk menghasilkan tautan Markdown sebagai gantinya.
 
-#### Tampilkan semua jenis berkas
+#### Tampilkan semua jenis file
 
-Tampilkan berkas dengan ekstensi apa pun meski jika Obsidian tidak dapat membuka mereka, jadi Anda dapat menghubungkan ke mereka dan melihat mereka di Penjelajah berkas dan Peralih cepat.
+Tampilkan file dengan ekstensi apa pun, meski Obsidian tidak dapat membukanya secara bawaan, agar Anda dapat menautkan dan melihatnya di penjelajah file dan Peralih cepat.
 
 ### Tempat sampah
 
@@ -228,9 +249,9 @@ Tampilkan berkas dengan ekstensi apa pun meski jika Obsidian tidak dapat membuka
 
 Tanyakan sebelum menghapus file.
 
-#### Berkas terhapus
+#### File terhapus
 
-Apa yang terjadi pada berkas setelah Anda hapus. Opsi meliputi:
+Apa yang terjadi pada file setelah Anda hapus. Opsi meliputi:
 
 - **Pindahkan ke tempat sampah sistem** — File dipindahkan ke tempat sampah sistem operasi Anda.
 - **Pindahkan ke tempat sampah Obsidian** — File dipindahkan ke folder `.trash` di brankas Anda.
@@ -238,9 +259,9 @@ Apa yang terjadi pada berkas setelah Anda hapus. Opsi meliputi:
 
 ### Lanjutan
 
-#### Berkas yang dikecualikan
+#### File yang dikecualikan
 
-Berkas yang dikecualikan akan disembunyikan di [[Cari]], [[Tampilan grafik]], dan Sebutan yang belum tertaut ([[Backlink]] dan [[Tautan Keluar]]), dan kurang terlihat di [[Peralih cepat]] dan saran tautan. Pilih **Kelola** untuk mengonfigurasi berkas yang dikecualikan.
+File yang dikecualikan akan disembunyikan di [[Cari]], [[Tampilan grafik]], dan Sebutan yang belum tertaut ([[Backlink]] dan [[Tautan Keluar]]), dan kurang terlihat di [[Peralih cepat]] dan saran tautan. Pilih **Kelola** untuk mengonfigurasi file yang dikecualikan.
 
 #### Timpa folder konfigurasi
 
@@ -250,7 +271,7 @@ Gunakan [[Folder konfigurasi|folder konfigurasi]] yang berbeda dari bawaan. Haru
 
 Aktifkan penggunaan x-callback-url melalui x-success atau x-error saat menangani [[Obsidian URI|URI Obsidian]].
 
-#### Bangun ulang cache brankas
+#### Bangun ulang cache vault
 
 Membangun ulang [[Cara Obsidian menyimpan data#Cache metadata|cache metadata]] brankas. Membangun ulang cache dapat memakan waktu beberapa detik hingga beberapa menit tergantung pada ukuran brankas Anda. Pilih **Bangun ulang** untuk memulai proses.
 
@@ -258,7 +279,7 @@ Membangun ulang [[Cara Obsidian menyimpan data#Cache metadata|cache metadata]] b
 
 Halaman Tampilan berisi pengaturan untuk menyesuaikan tampilan Obsidian.
 
-### Tema dasar
+### Skema warna dasar
 
 Pilih skema warna bawaan Obsidian. Opsi meliputi:
 
@@ -274,7 +295,7 @@ Pilih warna aksen yang digunakan pada aplikasi. Pilih pemilih warna atau ikon at
 
 Kelola [[Tema|tema]] yang terpasang dan telusuri tema komunitas. Pilih **Kelola** untuk melihat dan memasang tema. Dropdown menampilkan tema yang sedang aktif. Ikon folder ![[lucide-folder-open.svg#icon]] membuka folder tema di [[Folder konfigurasi|folder konfigurasi]] Anda.
 
-### Tema komunitas terkini
+### Tema komunitas saat ini
 
 Menampilkan jumlah tema komunitas yang telah Anda pasang.
 
@@ -286,7 +307,7 @@ Atur font dasar untuk semua bagian Obsidian. Pilih **Kelola** untuk memilih font
 
 #### Font teks
 
-Atur font untuk tampilan pengubah dan baca. Pilih **Kelola** untuk memilih font kustom atau masukkan nama font.
+Atur font untuk tampilan edit dan baca. Pilih **Kelola** untuk memilih font kustom atau masukkan nama font.
 
 #### Font monospace
 
@@ -294,7 +315,7 @@ Atur font untuk tempat-tempat seperti blok kode dan frontmatter. Pilih **Kelola*
 
 #### Ukuran font
 
-Ukuran font dalam piksel yang mempengaruhi editor dan pratinjau. Sesuaikan menggunakan slider.
+Ukuran font dalam piksel yang mempengaruhi tampilan edit dan baca. Pilih **−** atau **+** untuk mengubahnya.
 
 Ukuran font disimpan secara terpisah di setiap perangkat dan tidak disinkronkan melalui [[Pengantar Obsidian Sync|Obsidian Sync]]. Di seluler, teks dan elemen antarmuka juga menyesuaikan dengan ukuran teks pilihan sistem Anda, termasuk ukuran aksesibilitas.
 
@@ -302,44 +323,7 @@ Ukuran font disimpan secara terpisah di setiap perangkat dan tidak disinkronkan 
 
 Sesuaikan ukuran font menggunakan `Ctrl+Scroll` (Windows/Linux) atau `Cmd+Scroll` (macOS), atau menggunakan gerakan cubit-perbesar trackpad. Anda juga dapat menggunakan **Perbesar ukuran font** dan **Perkecil ukuran font** di [[Palet perintah]], atau menetapkan [[Pintasan|pintasan keyboard]] untuk mereka.
 
-### Antarmuka
-
-#### Judul sebaris
-
-Menampilkan nama file sebagai judul yang dapat diedit secara sebaris dengan konten file. Judul sebaris berfungsi sebagai judul di dalam Obsidian tetapi tidak menambahkan judul ke catatan Anda.
-
-#### Tampilkan tab bilah judul
-
-Menampilkan judul pada bagian atas setiap tab.
-
-#### Tampilkan bilah alat
-
-Tampilkan toolbar vertikal di sisi jendela. Pelajari lebih lanjut tentang [[Bilah alat|bilah alat]].
-
-#### Menu ribbon
-
-Atur perintah apa yang tampil pada menu ribbon. Pilih **Kelola** untuk menyesuaikan.
-
-> [!info]+ Konfigurasi ribbon seluler
-> Di seluler, kustomisasi ribbon bekerja secara berbeda. Lihat [[Bilah alat#Seluler|Kustomisasi ribbon di seluler]] untuk detail.
-
 ### Lanjutan
-
-#### Tingkat pembesaran
-
-Atur tingkat pembesaran dari keseluruhan aplikasi. Sesuaikan menggunakan slider.
-
-#### Menu bawaan
-
-Menu pada aplikasi akan menyesuaikan sistem operasi. Mereka tidak akan dipengaruhi oleh tema Anda.
-
-#### Gaya bingkai jendela
-
-Tentukan gaya bilah judul dari jendela Obsidian. Memerlukan pemuatan ulang secara penuh untuk mendapatkan hasil. Opsi meliputi:
-
-- **Bingkai Obsidian** — Menggunakan bingkai jendela kustom Obsidian.
-- **Bingkai bawaan** — Menggunakan bingkai jendela bawaan sistem operasi Anda.
-- **Bingkai tersembunyi** — Menyembunyikan bilah judul sepenuhnya.
 
 #### Ikon aplikasi kustom
 
@@ -352,13 +336,80 @@ Aktifkan efek transparan untuk memberi kesan lebih dalam. Paling baik digunakan 
 > [!info]+ Khusus macOS
 > Fitur ini terutama dirancang untuk macOS. Pelajari lebih lanjut tentang [[Tampilan#Transparansi|transparansi]].
 
-#### Akselerasi Perangkat Keras
-
-Aktifkan Akselerasi Perangkat Keras, menggunakan GPU Anda untuk membuat Obsidian lebih lancar. Jika Anda menonaktifkan ini, performa aplikasi dapat sangat menurun tetapi mungkin menyelesaikan beberapa masalah langka.
-
 ### Cuplikan CSS
 
 Kelola dan lihat [[Cuplikan CSS|cuplikan CSS]] yang tersimpan di brankas Anda. Cuplikan CSS disimpan di `/vault/.obsidian/snippets/`. Pilih ikon muat ulang untuk memuat ulang cuplikan, atau ikon folder ![[lucide-folder-open.svg#icon]] untuk membuka folder cuplikan.
+
+## Antarmuka
+
+Halaman Antarmuka berisi pengaturan untuk bagian-bagian aplikasi di sekitar catatan Anda.
+
+### Tampilkan bilah judul tab
+
+Menampilkan judul pada bagian atas setiap tab.
+
+### Tampilkan ribbon
+
+Tampilkan bilah alat vertikal di sisi jendela. Ribbon disembunyikan di vault baru. Pelajari lebih lanjut tentang [[Bilah alat|bilah alat]].
+
+### Konfigurasi menu ribbon
+
+Atur perintah apa yang tampil pada menu ribbon. Di desktop, pengaturan ini muncul saat **Tampilkan ribbon** diaktifkan. Di perangkat seluler, pengaturan ini muncul di tablet dan di ponsel dengan **Antarmuka native** dinonaktifkan.
+
+> [!info]+ Konfigurasi ribbon seluler
+> Di seluler, kustomisasi ribbon bekerja secara berbeda. Lihat [[Bilah alat#Seluler|Kustomisasi ribbon di seluler]] untuk detail.
+
+### Seluler
+
+#### Antarmuka native
+
+Gunakan tombol, menu, dan dialog bawaan sistem Anda. Pengaturan ini diaktifkan secara bawaan di ponsel dengan iOS 26 atau lebih baru maupun Android 12 atau lebih baru. Pelajari lebih lanjut tentang [[Aplikasi seluler#Antarmuka native|antarmuka native]].
+
+#### Layar penuh
+
+Sembunyikan elemen antarmuka secara otomatis saat membaca. Hanya tersedia di ponsel.
+
+#### Navigasi mengambang
+
+Tombol navigasi mengambang di atas konten alih-alih ditambatkan. Saat antarmuka native diaktifkan, tombol navigasi selalu mengambang sehingga pengaturan ini disembunyikan.
+
+#### Navigasi
+
+Pilih tombol yang ditampilkan di bagian bawah layar. Tersedia di ponsel dengan **Antarmuka native** diaktifkan, kecuali iPhone Duo. Pelajari cara [[Navigasi#Bilah navigasi|menyesuaikan bilah navigasi]].
+
+#### Bilah alat editor
+
+Pilih tombol yang ditampilkan di atas keyboard. Pelajari cara [[Papan ketik#Kustomisasi bilah alat editor|menyesuaikan bilah alat editor]].
+
+#### Perintah editor
+
+Pilih perintah yang ditampilkan paling atas dalam daftar **Perintah** di bilah alat editor. Pelajari cara [[Papan ketik#Kustomisasi daftar perintah|menyesuaikan daftar perintah]].
+
+#### Perintah tarik ke bawah
+
+Pilih perintah yang dijalankan saat Anda menarik ke bawah dari bagian atas layar. Pelajari lebih lanjut tentang [[Aplikasi seluler#Perintah tarik-turun|perintah tarik ke bawah]].
+
+### Lanjutan
+
+#### Tingkat pembesaran
+
+Atur tingkat pembesaran dari keseluruhan aplikasi. Sesuaikan menggunakan slider.
+
+#### Menu bawaan
+
+Menu pada aplikasi akan menyesuaikan sistem operasi. Menu tersebut tidak akan dipengaruhi oleh tema Anda.
+
+#### Gaya bingkai jendela
+
+Menentukan gaya bilah judul jendela Obsidian. Obsidian harus dimulai ulang sepenuhnya agar perubahan diterapkan. Opsi meliputi:
+
+- **Bingkai Obsidian** — Menggunakan bingkai jendela kustom Obsidian.
+- **Bingkai bawaan sistem** — Menggunakan bingkai jendela bawaan sistem operasi Anda.
+- **Bingkai tersembunyi** — Menyembunyikan bilah judul sepenuhnya.
+
+#### Buka pengaturan di jendela baru
+
+Buka pengaturan di jendelanya sendiri alih-alih disematkan di aplikasi.
 
 ## Pintasan
 
@@ -370,7 +421,7 @@ Gunakan bilah pencarian untuk memfilter perintah, dan pilih ikon filter untuk ha
 
 [[Plugin inti]] adalah plugin bawaan yang sudah tersedia di Obsidian. Setiap plugin menambahkan fungsionalitas spesifik ke aplikasi.
 
-Untuk mengaktifkan atau menonaktifkan plugin inti, pilih tombol toggle di sebelah nama plugin. Pilih ikon plus ![[lucide-plus-circle.svg#icon]] untuk melihat [[Pintasan]] untuk plugin tersebut. Pilih ikon pengaturan ![[lucide-settings.svg#icon]] untuk membuka halaman pengaturan plugin.
+Untuk mengaktifkan atau menonaktifkan plugin inti, pilih sakelar di sebelah nama plugin. Pilih ikon plus ![[lucide-plus-circle.svg#icon]] untuk melihat [[Pintasan]] untuk plugin tersebut. Pilih ikon pengaturan ![[lucide-settings.svg#icon]] untuk membuka halaman pengaturan plugin.
 
 Gunakan bilah pencarian untuk memfilter plugin berdasarkan nama.
 
@@ -380,7 +431,7 @@ Gunakan bilah pencarian untuk memfilter plugin berdasarkan nama.
 
 ### Mode terbatas
 
-[[Keamanan plugin#Mode terbatas|Mode terbatas]] menonaktifkan semua plugin komunitas untuk keamanan. Pilih **Nyalakan** untuk mengaktifkan mode terbatas.
+[[Keamanan plugin#Mode terbatas|Mode terbatas]] menonaktifkan semua plugin komunitas untuk keamanan. Pilih **Nyalakan dan muat ulang** untuk mengaktifkan mode terbatas.
 
 ### Plugin saat ini
 
@@ -388,4 +439,4 @@ Menampilkan jumlah plugin komunitas yang telah Anda pasang. Pilih **Cek pembarua
 
 ### Plugin terpasang
 
-Lihat dan kelola plugin komunitas yang terpasang. Gunakan bilah pencarian untuk memfilter plugin berdasarkan nama. Setiap plugin memiliki ikon untuk pengaturan, pintasan, pendanaan, penghapusan pemasangan, dan toggle untuk mengaktifkan atau menonaktifkannya.
+Lihat dan kelola plugin komunitas yang terpasang. Gunakan bilah pencarian untuk memfilter plugin berdasarkan nama. Setiap plugin memiliki ikon untuk pengaturan, pintasan, pendanaan, dan penghapusan pemasangan, serta sakelar untuk mengaktifkan atau menonaktifkannya.

@@ -63,4 +63,6 @@ For å vise tilbakelenker i et notat:
 1. Åpne [[Kommandovelger|kommandopaletten]].
 2. Velg **Lenker tilbake: Slå av/på tilbakelenker i dokument**.
 
-Eller aktiver **Tilbakelenker i dokument** under utvidelsesvalg for Lenker tilbake for å automatisk veksle tilbakelenker når du åpner et nytt notat.
+På skrivebordsversjonen kan du også høyreklikke i margen av notatet og velge **Tilbakelenker**.
+
+For å vise tilbakelenker i alle notater, slå på **Vis tilbakelenker nederst i notater** i tilleggsvalgene for Lenker tilbake.

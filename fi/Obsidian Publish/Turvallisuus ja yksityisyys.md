@@ -13,7 +13,7 @@ Parempaa pääsynhallintaa varten voit asettaa sivustollesi salasanan. Vierailij
 
 ### Sivuston salasanan lisääminen
 
-1. Napsauta nauhavalikossa sovellusikkunan vasemmassa reunassa **Julkaise muutokset** ![[lucide-send.svg#icon]].
+1. Avaa [[Komentovalikko]] ja suorita komento **Julkaise: Julkaise muutokset...**.
 2. Napsauta **Julkaise muutokset** -valintaikkunassa **Muuta sivuston asetuksia** ![[lucide-cog.svg#icon]].
 3. Napsauta kohdassa **Muut sivuston asetukset** kohdan **Salasanat** vieressä **Hallinnoi**.
 4. Napsauta **Uusi salasana**.
@@ -23,7 +23,7 @@ Parempaa pääsynhallintaa varten voit asettaa sivustollesi salasanan. Vierailij
 
 ### Sivuston salasanan poistaminen
 
-1. Napsauta nauhavalikossa sovellusikkunan vasemmassa reunassa **Julkaise muutokset** ![[lucide-send.svg#icon]].
+1. Avaa [[Komentovalikko]] ja suorita komento **Julkaise: Julkaise muutokset...**.
 2. Napsauta **Julkaise muutokset** -valintaikkunassa **Muuta sivuston asetuksia** ![[lucide-cog.svg#icon]].
 3. Napsauta kohdassa **Muut sivuston asetukset** kohdan **Salasanat** vieressä **Hallinnoi**.
 5. Napsauta poistettavan salasanan vieressä olevaa risti-kuvaketta.

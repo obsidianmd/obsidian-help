@@ -15,11 +15,11 @@ Obsidian te permite migrar notas desde un grafo de Logseq basado en archivos (ah
 
 Necesitas el complemento oficial [[Importador]] de Obsidian, que puedes [instalar aquí](obsidian://show-plugin?id=obsidian-importer).
 
-1. Abre **[[Configuración]] → Complementos creados por la comunidad** e [instala Importador](obsidian://show-plugin?id=obsidian-importer).
+1. Abre **[[Configuración]] → Complementos de la comunidad** e [instala Importador](obsidian://show-plugin?id=obsidian-importer).
 2. Activa el complemento Importador.
-3. Abre **Importador** usando la [[Paleta de comandos]] o el icono de la barra de herramientas.
-4. En **Formato**, selecciona **Logseq**.
-5. En **Elegir carpeta**, selecciona la carpeta raíz de tu grafo. Selecciona la carpeta que contiene `pages` y `journals`, no ninguna de esas carpetas individualmente.
+3. Abre Importador en Ajustes o usando la [[Paleta de comandos]].
+4. En **Formato de archivo**, selecciona **Logseq**.
+5. En **Elegir carpetas**, selecciona la carpeta raíz de tu grafo. Selecciona la carpeta que contiene `pages` y `journals` sin seleccionar ninguna de esas carpetas por separado.
 6. Revisa las carpetas detectadas y excluye las que no quieras importar.
 7. Elige una carpeta de salida y dónde se deben almacenar los adjuntos importados.
 8. Revisa las opciones de importación y previsualiza ejemplos de las notas convertidas.
@@ -30,7 +30,7 @@ Necesitas el complemento oficial [[Importador]] de Obsidian, que puedes [instala
 - Las pizarras no se importan.
 - Las consultas se conservan como bloques de código si eliges mantenerlas.
 - Las macros de plantillas dinámicas de Logseq permanecen como texto literal.
-- La programación de tarjetas de estudio, las anotaciones de PDF y otros datos específicos de la aplicación de Logseq no se migran.
+- La programación de tarjetas de estudio de Logseq, las anotaciones de PDF y otros datos específicos de la aplicación no se migran.
 
 ## Ajustes
 
@@ -57,9 +57,9 @@ Logseq usa viñetas anidadas como estructura de una página. De forma predetermi
 
 Las consultas, tarjetas de estudio y entradas de seguimiento de tiempo de Logseq no tienen equivalentes directos en Obsidian. Las opciones de importación te permiten elegir si mantener cada tipo de contenido. Cuando se mantiene, permanece como texto sin formato.
 
-- **Mantener consultas** preserva las consultas como bloques de código delimitados o código en línea.
-- **Mantener tarjetas de estudio** preserva los marcadores `#card` y los contenedores de cloze como texto sin formato.
-- **Mantener seguimiento de tiempo** preserva las entradas `LOGBOOK` y `CLOCK` como texto sin formato.
+- **Conservar consultas** preserva las consultas como bloques de código delimitados o código en línea.
+- **Conservar tarjetas de estudio** preserva los marcadores `#card` y los delimitadores de texto oculto como texto sin formato.
+- **Conservar seguimiento de tiempo** preserva las entradas `LOGBOOK` y `CLOCK` como texto sin formato.
 
 ## Plantillas
 

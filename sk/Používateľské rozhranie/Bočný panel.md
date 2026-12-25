@@ -6,7 +6,7 @@ description: 'Zistite viac o ľavom a pravom bočnom paneli Obsidianu a o tom, a
 ---
 Obsidian má dva bočné panely: ľavý bočný panel a pravý bočný panel. Bočné panely obsahujú karty vytvorené pluginmi, ako sú [[Spätné odkazy]], [[Odchádzajúce odkazy]] a [[Prieskumník súborov]]. Na desktope môžete tiež presunúť poznámky do bočného panelu, aby zostali viditeľné popri vašom hlavnom editore.
 
-Na desktope a väčších tabletoch ľavý bočný panel obsahuje [[Panel nástrojov]]. Na mobiloch a menších tabletoch sú bočné panely [[#Otvorenie skrytých bočných panelov|štandardne zbalené]].
+Na desktope a väčších tabletoch môže ľavý bočný panel zobrazovať aj [[Panel nástrojov|pás s nástrojmi]]. Na mobiloch a menších tabletoch sú bočné panely [[#Otvorenie skrytých bočných panelov|štandardne zbalené]].
 
 ## Otvorenie skrytých bočných panelov
 
@@ -18,8 +18,8 @@ Na desktope a väčších tabletoch otvorte zbalený bočný panel výberom ikon
 
 Na mobiloch a menších tabletoch môžete otvoriť skryté bočné panely nasledujúcimi spôsobmi:
 
-- Potiahnite prstom doľava alebo doprava
-- Vyberte ikonu rozbalenia ľavého panelu ![[obsidian-icon-side-bar-left.svg#icon]] (len ľavý bočný panel)
+- Potiahnutím prstom doprava otvoríte ľavý bočný panel a potiahnutím doľava pravý bočný panel
+- V hornej časti obrazovky vyberte ikonu rozbalenia ľavého ![[obsidian-icon-side-bar-left.svg#icon]] alebo pravého ![[obsidian-icon-side-bar-right.svg#icon]] bočného panelu
 - Použite možnosti *Prepnúť ľavý* alebo *Prepnúť pravý* v [[Paleta príkazov|Palete príkazov]].
 
 ## Karty
@@ -34,15 +34,15 @@ V každom paneli môžete v danom momente vidieť iba jednu kartu. Niektoré akc
 
 Existuje niekoľko spôsobov, ako pridať karty do bočných panelov:
 
-- **Povolenie pluginu**: Mnohé pluginy automaticky vytvárajú karty v bočnom paneli po povolení. Prejdite na **Nastavenia → Komunitné pluginy** (alebo **Vstavané pluginy**) a povoľte plugin pre kartu, ktorú chcete.
-- **Spustenie príkazu**: Použite [[Paleta príkazov|Paletu príkazov]] na vyhľadanie príkazov, ktoré otvárajú konkrétne karty. Napríklad vyhľadajte „Spätné odkazy" alebo „Odchádzajúce odkazy" na otvorenie týchto kariet.
+- **Zapnutie pluginu**: Mnohé pluginy automaticky vytvárajú karty v bočnom paneli po zapnutí. Prejdite na **Nastavenia → Komunitné pluginy** (alebo **Vstavané pluginy**) a zapnite plugin pre kartu, ktorú chcete.
+- **Spustenie príkazu**: Použite [[Paleta príkazov|Paletu príkazov]] na vyhľadanie príkazov, ktoré otvárajú konkrétne karty. Napríklad vyhľadajte „Spätné odkazy“ alebo „Odchádzajúce odkazy“ na otvorenie týchto kariet.
 - **Presunutie poznámky** (len desktop): Na desktope môžete presunúť poznámku z [[Prieskumník súborov|Prieskumníka súborov]] alebo z karty editora do bočného panelu a otvoriť ju tam.
 
 Ak ste zavreli kartu a chcete ju získať späť, tieto isté metódy ju znova otvoria.
 
 ### Zatváranie kariet
 
-Niektoré karty je možné zavrieť cez kontextové menu pravého tlačidla, zatiaľ čo iné nie. Ak nechcete vidieť kartu, ktorú nemožno zavrieť, zvážte deaktiváciu príslušného pluginu alebo zbalenie bočného panelu výberom ikony šípky.
+Niektoré karty je možné zavrieť cez kontextovú ponuku pravého tlačidla, zatiaľ čo iné nie. Ak nechcete vidieť kartu, ktorú nemožno zavrieť, zvážte deaktiváciu príslušného pluginu alebo zbalenie bočného panelu výberom ikony šípky.
 
 ### Preusporiadanie kariet
 
@@ -58,7 +58,7 @@ Na pripnutie alebo odopnutie karty v bočnom paneli presuňte kartu do alebo z b
 
 Správanie pripnutej karty v bočnom paneli závisí od typu jej obsahu:
 
-- **Poznámky a Databázy**: Pripnutá karta poznámky alebo bázy zostáva na mieste. Nové poznámky sa otvárajú ako samostatné karty v hlavnom editore namiesto nahradenia pripnutej karty.
+- **Poznámky a databázy**: Pripnutá karta poznámky alebo databázy zostáva na mieste. Nové poznámky sa otvárajú ako samostatné karty v hlavnom editore namiesto nahradenia pripnutej karty.
 - **Panely** (ako [[Spätné odkazy]] alebo [[Odchádzajúce odkazy]]): Pripnutý panel zostáva zameraný na posledne vybranú poznámku. Výber inej poznámky neaktualizuje pripnutý panel.
 
 Informácie o pripínaní kariet v hlavnom editore nájdete v [[Karty#Pripnutie karty|Pripnutie karty]].
@@ -73,6 +73,6 @@ Na vytvorenie novej skupiny kariet presuňte ikonu karty nad alebo pod aktuálnu
 
 ### Zatváranie skupín kariet
 
-Na zatvorenie skupiny kariet môžete [[#Zatváranie kariet|zavrieť všetky karty v nej]], alebo presunúť všetky karty v skupine za ich ikony a pustiť ich do existujúcich skupín kariet.
+Na zatvorenie skupiny kariet môžete [[#Zatváranie kariet|zavrieť všetky karty v nej]] alebo presunúť všetky karty v skupine za ich ikony a pustiť ich do existujúcich skupín kariet.
 
 Keď je zvýraznená iba oblasť kariet v skupine kariet, presúvaná karta sa zlúči s ostatnými kartami v tejto skupine.

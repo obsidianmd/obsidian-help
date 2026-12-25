@@ -99,7 +99,7 @@ Chcete-li přesunout soubor nebo složku, můžete použít přetažení nebo ko
 
 ## Použití kontextového menu
 
-Kontextové menu zobrazuje akce dostupné pro soubor nebo složku. Mnoho položek pro soubory se také zobrazuje v [[Nabídce dalších možností]].
+Kontextové menu zobrazuje akce dostupné pro soubor nebo složku. Mnoho položek pro soubory se také zobrazuje v [[Více možností menu|Nabídce dalších možností]].
 
 ### Desktop
 
@@ -112,7 +112,7 @@ Klikněte pravým tlačítkem na soubor nebo složku v Průzkumníku souborů.
 - **Duplikovat** vytvoří kopii souboru.
 - **Přesunout soubor do...** přesune soubor do jiné složky. Viz [[#Přesunutí souboru nebo složky]].
 - **Záložky...** přidá soubor do vašich záložek. Vyžaduje plugin Záložky. Viz [[Záložky#Přidání záložky]].
-- **Sloučit celý soubor s...** zkombinuje poznámku s jinou. Vyžaduje plugin Kompozitor poznámek. Viz [[Kompozitor poznámek#Sloučení poznámek]].
+- **Sloučit soubor s…** zkombinuje poznámku s jinou. Vyžaduje plugin Kompozitor poznámek. Viz [[Kompozitor poznámek#Sloučení poznámek]].
 - **Publikovat aktuální soubor** publikuje poznámku na váš web. Vyžaduje Obsidian Publish. Viz [[Úvod do Obsidian Publish|Publish]].
 - **Kopírovat cestu** zkopíruje umístění souboru jako Obsidian URL, ze složky trezoru nebo od kořene systému.
 - **Otevřít historii verzí** zobrazí starší verze souboru. Vyžaduje aktivní předplatné Obsidian Sync. Viz [[Historie verzí]].
@@ -124,11 +124,11 @@ Klikněte pravým tlačítkem na soubor nebo složku v Průzkumníku souborů.
 **Složky**
 
 - **Nová poznámka** a **Nová složka** vytvoří poznámku nebo složku uvnitř složky. Viz [[#Vytvoření nové poznámky]] a [[#Vytvoření nové složky]].
-- **Nový canvas** vytvoří plátno ve složce. Viz [[Plátno]].
+- **Nový canvas** vytvoří plátno ve složce. Viz [[Canvas|Plátno]].
 - **Nová základna** vytvoří základnu ve složce. Viz [[Úvod do základen]].
 - **Duplikovat** vytvoří kopii složky.
 - **Přesunout složku do...** přesune složku do jiné složky.
-- **Hledat ve složce** vyhledává pouze soubory ve složce. Viz [[Hledání]].
+- **Hledat ve složce** vyhledává pouze soubory ve složce. Viz [[Hledat|Hledání]].
 - **Záložky...** přidá složku do vašich záložek.
 - **Kopírovat cestu** zkopíruje umístění složky ze složky trezoru nebo od kořene systému.
 - **Zobrazit v souborovém systému** zobrazí složku ve správci souborů, pojmenování je stejné jako u souborů.

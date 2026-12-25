@@ -19,9 +19,7 @@ A l'escriptori, també pots fer clic dret a la pestanya de la nota. Aquest menú
 
 ### Vista i disposició
 
-- **Retroenllaços al document** mostra els retroenllaços de la nota dins la mateixa nota. Necessita el connector Retroenllaços. Consulta [[Retroenllaços#Mostra els retroenllaços en una nota|Mostra els retroenllaços en una nota]].
-- **Vista de lectura** i **Mode de codi font** canvien com es veu la nota i com l'edites. Consulta [[Vistes i mode d'edició]].
-- **Divideix cap a la dreta** i **Divideix cap avall** obren la nota en un nou panell. Consulta [[Pestanyes]].
+- **Lectura** i **Font** canvien com es veu la nota i com l'edites. Consulta [[Vistes i mode d'edició]].
 - **Obre en una finestra nova** obre la nota en la seva pròpia finestra. Consulta [[Finestres emergents]].
 
 ### Gestionar la nota
@@ -29,7 +27,7 @@ A l'escriptori, també pots fer clic dret a la pestanya de la nota. Aquest menú
 - **Reanomena** canvia el nom de la nota. Consulta [[Gestionar notes#Canviar el nom d'una nota|Canviar el nom d'una nota]].
 - **Mou el fitxer a...** mou la nota a una altra carpeta. Consulta [[Explorador de fitxers]].
 - **Marca...** afegeix la nota als teus marcadors. Necessita el connector Marcadors. Consulta [[Marcadors#Afegir un marcador|Afegir un marcador]].
-- **Fusiona tot el fitxer amb...** combina la nota amb una altra. Necessita el connector Compositor de notes. Consulta [[Compositor de notes#Fusionar notes|Fusionar notes]].
+- **Fusiona el fitxer amb...** combina la nota amb una altra. Necessita el connector Compositor de notes. Consulta [[Compositor de notes#Fusionar notes|Fusionar notes]].
 - **Publica el fitxer actual** publica la nota al teu lloc. Necessita Obsidian Publish.
 - **Copia la URL de Publish** copia l'adreça de la nota publicada. Necessita Obsidian Publish.
 - **Afegeix propietat a l'arxiu** afegeix una propietat a la nota. Consulta [[Propietats]].
@@ -38,7 +36,7 @@ A l'escriptori, també pots fer clic dret a la pestanya de la nota. Aquest menú
 
 ### Cerca
 
-- **Cerca...** i **Reemplaça...** cerquen text a la nota i el substitueixen. Consulta [[Cerca i reemplaça]].
+- **Cerca a la nota** cerca text a la nota i el pot substituir. Consulta [[Cerca i reemplaça]].
 
 ### Rutes, historial i vistes enllaçades
 
@@ -57,9 +55,17 @@ A l'escriptori, també pots fer clic dret a la pestanya de la nota. Aquest menú
 Fes clic dret a una pestanya per veure tot l'anterior, més aquests elements.
 
 - **Tanca** tanca la pestanya.
+- **Divideix cap a la dreta** i **Divideix cap avall** obren la nota en un nou panell. Consulta [[Pestanyes#Dividir un grup de pestanyes|Dividir un grup de pestanyes]].
 - **Fixa** fixa la pestanya. Consulta [[Pestanyes#Fixar una pestanya|Fixar una pestanya]].
 - **Enllaça amb la pestanya...** enllaça la pestanya amb una vista com ara el gràfic local o l'esquema, de manera que aquella vista segueix aquesta pestanya.
 - **Mou a una finestra nova** mou la pestanya a la seva pròpia finestra.
+
+### Menú del marge
+
+Fes clic dret al marge buit al costat d'una nota per canviar com es mostra la nota.
+
+- **Longitud de línia llegible** i **Números de línia** canvien la configuració per a totes les notes. **Números de línia** només apareix durant l'edició.
+- **Títol en línia**, **Propietats** i **Retroenllaços** mostren o amaguen aquella part de la nota a la pestanya actual, sense canviar la teva configuració. **Propietats** no apareix en mode de codi font, i **Retroenllaços** necessita el connector Retroenllaços. Consulta [[Retroenllaços#Mostra els retroenllaços dins una nota|Mostra els retroenllaços en una nota]].
 
 ## Mòbil
 
@@ -67,12 +73,12 @@ Al mòbil, selecciona **Més opcions** a la nota. El menú combina elements del 
 
 Aquests elements funcionen igual que a l'escriptori.
 
-- **Vista de lectura** i **Mode de codi font**
+- **Lectura** i **Font**
 - **Reanomena**
 - **Mou el fitxer a...**
-- **Fusiona tot el fitxer amb...**
+- **Fusiona el fitxer amb...**
 - **Afegeix propietat a l'arxiu**
-- **Cerca...** i **Reemplaça...**
+- **Cerca a la nota**
 - **Copia el camí**, amb les opcions **com a URL d'Obsidian** i **des de la carpeta de l'Arca**
 - **Obre l'historial de versions**
 - **Obre la vista enllaçada**
@@ -81,6 +87,7 @@ Aquests elements funcionen igual que a l'escriptori.
 
 El menú del mòbil també té aquests elements.
 
-- **Tanca** tanca la nota.
-- **Fixa** fixa la pestanya.
-- **Compartir** comparteix la nota. A iOS, això obre el full de compartició.
+- **Copia com a Markdown** copia tota la nota, incloses les seves propietats.
+- **Comparteix** comparteix la nota mitjançant el full de compartició del teu dispositiu.
+
+Per tancar o fixar una pestanya al telèfon, utilitza el commutador de pestanyes. Consulta [[Navegació#Barra de navegació|Barra de navegació]].

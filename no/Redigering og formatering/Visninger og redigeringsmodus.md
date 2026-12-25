@@ -9,6 +9,8 @@ Obsidian lar deg kontrollere hvordan du leser og redigerer notater skrevet i Mar
 > [!note] Merk
 > Som standard åpner Obsidian nye faner i redigeringsmodus. Du kan endre dette under **[[Innstillinger]] → Editor → Standardvisning for nye faner**.
 
+Menyer og innstillinger bruker kortere navn: **Lesevisning** for Lesevisning, **Rediger** for Live-forhåndsvisning, og **Kilde** for Kildemodus. Noen menyer viser bare **Lesevisning** og **Kilde**.
+
 ## Lesevisning
 
 *Lesevisning* viser notatet ditt uten Markdown-syntaks, og tilbyr et rent, lesbart format for fokusert gjennomgang.
@@ -17,6 +19,7 @@ For å bytte til *Lesevisning*:
 
 - Klikk på visningsbytteren ![[lucide-book-icon.svg#icon]] øverst til høyre i redigeringsprogrammet.
 - Eller klikk på det interaktive statusikonet ![[lucide-edit-3.svg#icon]] eller ![[lucide-code-xml.svg#icon]] i statuslinjen og velg **Lesevisning**.
+- Eller velg **Flere valg** ![[lucide-more-horizontal.svg#icon]] og deretter **Lesevisning**.
 - Eller trykk `Ctrl+E` (`Cmd+E` på macOS).
 
 > [!note] Merk
@@ -40,12 +43,9 @@ Mens du er i *Redigeringsvisning*, bestemmer *Redigeringsmodus* hvordan Markdown
 For å bytte til *Live-forhåndsvisning*:
 
 - Klikk på visningsbytteren ![[lucide-edit-3.svg#icon]] øverst til høyre i redigeringsprogrammet.
-- Eller klikk på det interaktive statusikonet ![[lucide-book-icon.svg#icon]] eller ![[lucide-code-xml.svg#icon]] i statuslinjen og velg **Live-forhåndsvisning**.
+- Eller klikk på det interaktive statusikonet ![[lucide-book-icon.svg#icon]] eller ![[lucide-code-xml.svg#icon]] i statuslinjen og velg **Rediger**.
 - Eller trykk `Ctrl+E` (`Cmd+E` på macOS).
-- Eller bruk [[Kommandovelger|kommandoen]] **Veksle mellom redigering- og forhåndsvisningsmodus**.
-
-> [!note] Merk
-> Som standard er redigeringsvisningen satt til *Live-forhåndsvisning*. Du kan endre dette under **[[Innstillinger]] → Editor → Standard redigeringsmodus**.
+- Eller bruk [[Kommandovelger|kommandoen]] **Veksle lesevisning**.
 
 > [!tip] I mange tilfeller kan Live-forhåndsvisning eliminere behovet for å bytte til [[#Lesevisning]].
 
@@ -54,16 +54,13 @@ For å bytte til *Live-forhåndsvisning*:
 *Kildemodus* viser all Markdown-syntaks nøyaktig slik den er skrevet. Bruk den hvis du foretrekker ren tekst eller trenger presis formateringskontroll.
 
 For å bytte til *Kildemodus*:
-- Klikk på det interaktive statusikonet ![[lucide-book-icon.svg#icon]] eller ![[lucide-edit-3.svg#icon]] i statuslinjen og velg **Kildemodus**.
+
+- Klikk på det interaktive statusikonet ![[lucide-book-icon.svg#icon]] eller ![[lucide-edit-3.svg#icon]] i statuslinjen og velg **Kilde**.
+- Eller velg **Flere valg** ![[lucide-more-horizontal.svg#icon]] og deretter **Kilde**.
+- Eller bruk [[Kommandovelger|kommandoen]] **Veksle kildemodus**.
 
 > [!note] Merk
-> Som standard er redigeringsvisningen satt til *Live-forhåndsvisning*. Endre dette til *Kildemodus* under **[[Innstillinger]] → Editor → Standard redigeringsmodus**.
-> 
-> For å bytte til *Kildemodus* kan du nå i tillegg:
-> 
-> - Klikke på visningsbytteren ![[lucide-edit-3.svg#icon]] øverst til høyre i notatet ditt.
-> - Eller trykke `Ctrl+E` (`Cmd+E` på macOS).
-> - Eller bruke [[Kommandovelger|kommandoen]] **Veksle mellom redigering- og forhåndsvisningsmodus**.
+> For å åpne nye faner i *Kildemodus*, sett **[[Innstillinger]] → Editor → Standardvisning for nye faner** til **Kilde**.
 
 > [!tip] Veksle *Redigeringsmodus*
-> For å veksle raskt mellom *Live-forhåndsvisning* og *Kildemodus* kan du sette en [[Hurtigtaster|hurtigtast]] for [[Kommandovelger|kommandoen]] **Veksle Live-forhåndsvisning/kildemodus**.
+> For å veksle raskt mellom *Live-forhåndsvisning* og *Kildemodus* kan du sette en [[Hurtigtaster|hurtigtast]] for [[Kommandovelger|kommandoen]] **Veksle kildemodus**.

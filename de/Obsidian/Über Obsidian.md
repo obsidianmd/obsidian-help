@@ -53,7 +53,7 @@ Darüber hinaus kannst du isolierte, unabhängige Bausteine hinzufügen, um dein
 
 Wir erwarten nicht, dass Erweiterungen die Wunderlösung für alle Probleme sind, aber sie bringen uns näher daran als eine monolithische Lösung, ohne all die Funktionen, die du nicht brauchst und die die Bedienung überladen.
 
-Wir unterstützen [[CSS-Bausteine]], [[Darstellung|Themen]] und [[Community-Erweiterungen]], die noch mehr Anpassungen der Bedienung ermöglichen und weniger gängige Anwendungsfälle unterstützen.
+Wir unterstützen [[CSS-Bausteine]], [[Themen]] und [[Community-Erweiterungen]], die noch mehr Anpassungen der Bedienung ermöglichen und weniger gängige Anwendungsfälle unterstützen.
 
 ## Verfolge unsere Entwicklung
 

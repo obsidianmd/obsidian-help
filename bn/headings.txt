@@ -325,3 +325,55 @@ translation=অবস্থান কাস্টমাইজ করা
 [heading.share-sheet/Using a template when sharing]
 original=Using a template when sharing
 translation=শেয়ার করার সময় টেমপ্লেট ব্যবহার
+
+[heading.keyboard/Editor toolbar]
+original=Editor toolbar
+translation=এডিটর টুলবার
+
+[heading.keyboard/Contextual options]
+original=Contextual options
+translation=প্রসঙ্গভিত্তিক বিকল্প
+
+[heading.keyboard/Customize the editor toolbar]
+original=Customize the editor toolbar
+translation=এডিটর টুলবার কাস্টমাইজ করুন
+
+[heading.keyboard/Customize the command list]
+original=Customize the command list
+translation=কমান্ড তালিকা কাস্টমাইজ করুন
+
+[heading.keyboard/Switch keyboards]
+original=Switch keyboards
+translation=কীবোর্ড পরিবর্তন করুন
+
+[heading.keyboard/Formatting keyboard]
+original=Formatting keyboard
+translation=বিন্যাসের কীবোর্ড
+
+[heading.keyboard/Select text]
+original=Select text
+translation=টেক্সট নির্বাচন
+
+[heading.keyboard/Edit tables]
+original=Edit tables
+translation=টেবিল সম্পাদনা
+
+[heading.navigation/Header]
+original=Header
+translation=হেডার
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=নেভিগেশন বার
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=সাইডবার
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=ট্যাব পরিবর্তন করুন
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=ট্যাব সুইচার

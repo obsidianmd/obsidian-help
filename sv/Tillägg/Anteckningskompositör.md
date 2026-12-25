@@ -11,14 +11,13 @@ När du väljer anteckningen att sammanfoga in i kan du välja mellan följande 
 
 - `Enter`: Lägger till källanteckningen i _slutet_ av målanteckningen.
 - `Shift+Enter`: Lägger till källanteckningen i _början_ av målanteckningen.
-- `Ctrl+Enter` (eller `Cmd+Enter` på macOS): Skapar en ny anteckning med innehållet från källanteckningen.
 
 Så här sammanfogar du den aktiva anteckningen med en annan anteckning i ditt valv:
 
 **Filutforskare**
 
 1. Högerklicka på anteckningen du vill sammanfoga i filutforskaren.
-2. Klicka på **Slå samman hela filen med...**.
+2. Klicka på **Sammanfoga filen med...**.
 3. Välj anteckningen du vill sammanfoga in i.
 4. Klicka på **Sammanfoga** för att bekräfta.
 
@@ -29,8 +28,16 @@ Så här sammanfogar du den aktiva anteckningen med en annan anteckning i ditt v
 3. Välj anteckningen du vill sammanfoga in i.
 4. Klicka på **Sammanfoga** för att bekräfta.
 
+Innan anteckningarna sammanfogas ber Anteckningshantering dig att bekräfta och visar vad som händer med källanteckningen. Om du vill behålla båda anteckningarna och lägga deras innehåll i en separat anteckning väljer du **Till ny anteckning** i stället för **Sammanfoga**.
+
 > [!tip] Tips
-> Som standard ber Anteckningskompositör dig bekräfta vid sammanfogning av anteckningar. Om du inaktiverar bekräftelsen och sammanfogar en anteckning av misstag kan du fortfarande återställa den med tillägget [[Filåterställning]].
+> Om du sammanfogar en anteckning av misstag kan du återställa den med tillägget [[Filåterställning]].
+
+### Sammanfoga flera anteckningar
+
+1. Markera två eller fler anteckningar i filutforskaren. Håll ned `Alt` (eller `Option` på macOS) för att markera dem en i taget, eller `Shift` för att markera ett intervall.
+2. Högerklicka på markeringen och välj **Sammanfoga N anteckningar**, där N är antalet anteckningar.
+3. Välj **Sammanfoga** för att lägga ihop dem i den första anteckningen du markerade, eller **Till ny anteckning** för att lägga ihop dem i en ny anteckning och behålla originalen.
 
 ## Extrahera anteckning
 

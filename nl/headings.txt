@@ -1633,3 +1633,55 @@ translation=Widgets aanpassen
 [heading.widgets/Add a widget]
 original=Add a widget
 translation=Een widget toevoegen
+
+[heading.keyboard/Editor toolbar]
+original=Editor toolbar
+translation=Editorwerkbalk
+
+[heading.keyboard/Contextual options]
+original=Contextual options
+translation=Contextafhankelijke opties
+
+[heading.keyboard/Customize the editor toolbar]
+original=Customize the editor toolbar
+translation=De editorwerkbalk aanpassen
+
+[heading.keyboard/Customize the command list]
+original=Customize the command list
+translation=De opdrachtenlijst aanpassen
+
+[heading.keyboard/Switch keyboards]
+original=Switch keyboards
+translation=Toetsenborden wisselen
+
+[heading.keyboard/Formatting keyboard]
+original=Formatting keyboard
+translation=Opmaaktoetsenbord
+
+[heading.keyboard/Select text]
+original=Select text
+translation=Tekst selecteren
+
+[heading.keyboard/Edit tables]
+original=Edit tables
+translation=Tabellen bewerken
+
+[heading.navigation/Header]
+original=Header
+translation=Kop
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=Navigatiebalk
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=Zijbalken
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=Van tabblad wisselen
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=Tabbladwisselaar

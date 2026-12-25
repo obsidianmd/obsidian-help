@@ -43,7 +43,7 @@ Bir özellik tipi bir özellik adına atandığında, kasanızdaki o ada sahip t
 
 ### Özelliklerde arama
 
-Özelliklerin, diğer arama terimleri ve operatörlerle birlikte kullanabileceğiniz kendi [[Ara|arama söz dizimi]] vardır. [[Ara#Özelliklerde arama|Özellikler için arama söz dizimine bakın]].
+Özelliklerin, diğer arama terimleri ve operatörlerle birlikte kullanabileceğiniz kendi [[Ara|arama söz dizimi]] vardır. [[Ara#Arama özellikleri|Özellikler için arama söz dizimine bakın]].
 
 ### Şablonlar
 
@@ -204,17 +204,9 @@ date: 2020-08-21
 ---
 ```
 
-Tarih seçici, işletim sisteminizin varsayılan tarih ve saat biçimini takip eder. Bunu sistem tercihlerinizden değiştirebilirsiniz:
+Masaüstünde bir tarih yazabilir veya takvimden birini seçebilirsiniz. Mobilde Obsidian, cihazınızın tarih seçicisini açar.
 
-> [!info]- Windows
-> **[[Ayarlar]] → Saat ve Dil → Dil ve Bölge → Bölgesel Biçim → Biçimleri Değiştir**
-> 
-> ![[Windows-OS-DateTime.png#interface]]
-
-> [!info]- Mac OS
-> **Sistem Tercihleri → Dil ve Bölge → Tarih biçimi**
-> 
-> ![[Mac-OS-DateTime.png|450]]
+Tarihler varsayılan olarak sisteminizin biçiminde görüntülenir. Değiştirmek için **[[Ayarlar]] → Genel** bölümünü açın ve bir **Tarih biçimi** seçin. Bu yalnızca tarihlerin nasıl göründüğünü değiştirir, nasıl saklandığını değil. Bkz. [[Ayarlar#Biçimler]].
 
 [[Günlük Notlar]] eklentisi etkinleştirildiğinde, tarih özelliği ayrıca o tarihe karşılık gelen günlük nota bir dahili bağlantı olarak işlev görecektir.
 
@@ -230,7 +222,7 @@ time: 2020-08-21T10:30:00
 ---
 ```
 
-[[#Tarih|Tarih özellikleri]] gibi, tarih ve saat seçici işletim sisteminizin varsayılan biçimini takip eder. Bunu sistem tercihlerinizden değiştirebilirsiniz.
+[[#Tarih|Tarih özellikleri]] gibi, tarihler ve saatler varsayılan olarak sisteminizin biçimini takip eder. **[[Ayarlar]] → Genel** altındaki **Tarih biçimi** ve **24 saatlik saat biçimi** ile değiştirebilirsiniz.
 
 ### Etiketler
 

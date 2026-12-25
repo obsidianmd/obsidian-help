@@ -13,14 +13,13 @@ Quando selezioni la nota in cui unire, puoi scegliere tra i seguenti metodi:
 
 - `Invio`: Aggiunge la nota sorgente alla _fine_ della nota di destinazione.
 - `Shift+Invio`: Aggiunge la nota sorgente all'_inizio_ della nota di destinazione.
-- `Ctrl+Invio` (o `Cmd+Invio` su macOS): Crea una nuova nota con il contenuto della nota sorgente.
 
 Per unire la nota attiva con un'altra nota nella cassaforte:
 
 **Esplora file**
 
 1. Nell'Esplora file, fai clic destro sulla nota che desideri unire.
-2. Fai clic su **Unisci intero file con...**.
+2. Fai clic su **Unisci file con...**.
 3. Seleziona la nota in cui desideri unire.
 4. Fai clic su **Unisci** per confermare.
 
@@ -31,8 +30,16 @@ Per unire la nota attiva con un'altra nota nella cassaforte:
 3. Seleziona la nota in cui desideri unire.
 4. Fai clic su **Unisci** per confermare.
 
+Prima di unire le note, Gestione note chiede conferma e indica cosa succederà alla nota sorgente. Per mantenere entrambe le note e riunirne il contenuto in una nota separata, seleziona **In una nuova nota** invece di **Unisci**.
+
 > [!tip] Suggerimento
-> Per impostazione predefinita, Gestione note chiede conferma durante l'unione delle note. Se disabiliti la conferma e unisci una nota per errore, puoi comunque recuperarla con il plugin [[Recupero file]].
+> Se unisci una nota per errore, puoi recuperarla con il plugin [[Recupero file]].
+
+### Unire più note
+
+1. Nell'Esplora file, seleziona due o più note. Tieni premuto `Alt` (o `Option` su macOS) per selezionarle una alla volta, oppure `Shift` per selezionare un intervallo.
+2. Fai clic destro sulla selezione, quindi seleziona **Unisci N note**, dove N è il numero di note.
+3. Seleziona **Unisci** per riunirle nella prima nota che hai selezionato, oppure **In una nuova nota** per riunirle in una nuova nota e mantenere le note originali.
 
 ## Estrarre una nota
 
@@ -72,4 +79,4 @@ Il modello può contenere le seguenti variabili:
 | `{{content}}`     | Il contenuto da unire o la selezione di testo estratta. Se non includi questa variabile, Gestione note aggiunge il contenuto in fondo al modello. |
 | `{{fromTitle}}`   | Nome della nota sorgente.                                                                                                                                 |
 | `{{newTitle}}`    | Nome della nota di destinazione. Ad esempio, per aggiungere il nome del file come intestazione in cima al file.                                                     |
-| `{{date:FORMAT}}` | Data di creazione della nuova nota. Ad esempio, `{{date:YYYY-MM-DD}}`.                                                                                       |
+| `{{date:FORMAT}}` | Data di creazione della nuova nota. Ad esempio, `{{date:YYYY-MM-DD}}`.

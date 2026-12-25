@@ -14,13 +14,13 @@ I [[Sidofält#Öppna dolda sidofält|sidofältet]], välj **[[Inställningar]]**
 
 ### Mobil
 
-I sidofältet, välj **[[Inställningar]]** ![[lucide-cog.svg#icon]]. Inställningarna öppnas i ett ark ovanpå appen.
+I sidofältet, välj **[[Inställningar]]** ![[lucide-cog.svg#icon]]. Inställningarna öppnas i en panel ovanpå appen.
 
 ## Organisation av inställningar
 
 Inställningarna är organiserade i följande kategorier:
 
-- **Inställningar** — Kärnapplikationsinställningar inklusive [[#Allmänt]], [[#Redigerare]], [[#Filer och länkar]], [[#Utseende]] och [[#Snabbkommandon]].
+- **Inställningar** — Grundläggande appinställningar, inklusive [[#Allmänt]], [[#Redigerare]], [[#Filer och länkar]], [[#Utseende]], [[#Gränssnitt]] och [[#Kortkommandon]].
 - **[[Kärntillägg]]** — Inbyggda tillägg som levereras med Obsidian.
 - **[[Gemenskapstillägg]]** — Tredjepartstillägg installerade från gemenskapen.
 
@@ -30,13 +30,13 @@ Sidan Allmänt innehåller versionsinformation, uppdateringsinställningar, spr�
 
 ### Version och uppdateringar
 
-Visa din aktuella Obsidian-version och installationsversion högst upp på sidan. Välj **Sök efter uppdateringar** för att manuellt söka efter nya versioner, eller välj **[Läs ändringsloggen](<https://obsidian.md/changelog/>)** för att visa versionsanteckningar.
+Visa din aktuella Obsidian-version och installationsprogrammets version högst upp på sidan. Välj **Sök efter uppdateringar** för att manuellt söka efter nya versioner, eller välj **[Läs ändringsloggen](<https://obsidian.md/changelog/>)** för att visa versionsanteckningar.
 
 **Automatiska uppdateringar**
 
-När aktiverat söker Obsidian automatiskt efter nya versioner och meddelar dig när uppdateringar finns tillgängliga.
+När inställningen är aktiverad söker Obsidian automatiskt efter nya versioner och meddelar dig när uppdateringar finns tillgängliga.
 
-**Få insider-byggen**
+**Få förhandsversioner**
 
 Uppdatera automatiskt till de senaste [[Tidig åtkomst-versioner|tidiga åtkomst-versionerna]]. Dessa versioner innehåller nya funktioner men kan vara mindre stabila.
 
@@ -61,91 +61,108 @@ Visa din kontoinformation, inklusive användarnamn och e-post. Välj **[Hantera]
 
 **Catalyst-licens**
 
-Visa din catalyst-licensstatus. Om du har en aktiv [[Catalyst-licens]] visas din licensnivå här.
+Visa status för din Catalyst-licens. Om du har en aktiv [[Catalyst-licens]] visas din licensnivå här.
 
 **Kommersiell licens**
 
 Om du stödjer [Obsidian för arbete](<https://obsidian.md/blog/free-for-work/>), välj **Aktivera** för att ange en kommersiell licensnyckel, eller välj **[Köp](https://obsidian.md/account/commercial)** för att köpa en licens. Välj **[[Kommersiell licens|Läs mer]]** för information om kommersiella licenser.
 
+### Format
+
+Välj hur datum och tider visas i appen, till exempel i [[Egenskaper|datumegenskaper]].
+
+- **Datumformat** — Anger hur datum visas. Som standard följer datum systemets regionala inställningar.
+- **Första veckodag** — Anger vilken dag veckan börjar på i kalendrar. Gäller bara på datorer eftersom mobila enheter använder systemets datumväljare.
+- **24-timmarsformat** — Visar tider som `14:00` i stället för `2:00 PM`.
+- **Siffror** — Anger vilka siffror som används i namn på dagliga anteckningar, i mallar och i andra formaterade datum. Inställningen visas när ditt språk har egna siffror, till exempel arabiska eller bengali.
+
 ### Avancerat
 
 #### Meddela om uppstarten tar längre tid än väntat
 
-När aktiverat visar Obsidian ett meddelande om uppstarten är ovanligt långsam. Meddelandet innehåller diagnostisk information om vad som orsakar fördröjningen. Välj timerikon ![[lucide-timer.svg#icon]] bredvid den här inställningen för att [[Hjälp och support#Kontrollera uppstartstid|kontrollera din uppstartstid]].
+När inställningen är aktiverad visar Obsidian ett meddelande om uppstarten är ovanligt långsam. Meddelandet innehåller diagnostisk information om vad som orsakar fördröjningen. Välj timerikonen ![[lucide-timer.svg#icon]] bredvid den här inställningen för att [[Hjälp och support#Kontrollera uppstartstid|kontrollera din uppstartstid]].
+
+#### Hårdvaruacceleration
+
+Sätter på hårdvaruacceleration, vilket använder grafikkortet för att göra Obsidian snabbare. Om du stänger av detta kan appens prestanda försämras avsevärt men det kan lösa vissa sällsynta problem.
 
 ## Redigerare
 
 Sidan Redigerare innehåller inställningar för hur du visar och redigerar anteckningar.
 
-### Fokusera alltid nya tabbar
+### Fokusera alltid nya flikar
 
-När du öppnar en länk i en ny flik, byt till den automatiskt.
+När en länk öppnas i en ny flik, byt till den automatiskt.
 
-### Standardvy för nya tabbar
+### Standardvy för nya flikar
 
-Standardvyn som en ny Markdown-filflik öppnas i. Välj mellan [[Vyer och redigeringsläge#Läsvy|Läsvy]] eller [[Vyer och redigeringsläge#Redigeringsvy|Redigeringsvy]].
+Standardvyn som en ny Markdown-filflik öppnas i. Alternativen inkluderar:
 
-### Normala skrivläget
+- **Läsläge** — Visar anteckningen utan Markdown-syntax. Se [[Vyer och redigeringsläge#Läsvy|Läsläge]].
+- **Redigeringsläge** — Formaterar Markdown medan du skriver. Se [[Vyer och redigeringsläge#Live-förhandsvisning|Live-förhandsvisning]].
+- **Källkod** — Visar all Markdown-syntax. Se [[Vyer och redigeringsläge#Källkodsläge|Källkodsläge]].
 
-Normala läget som en ny panel börjar med. Välj mellan [[Vyer och redigeringsläge#Live-förhandsvisning|Live-förhandsvisning]] eller [[Vyer och redigeringsläge#Källkodsläge|Källkodsläge]].
-
-### Redigerarstatus
+### Visa redigeringsläge i statusfältet
 
 Visa redigeringslägets växlare i [[Statusfält|statusfältet]].
 
-### Visa
+### Visning
+
+#### Inbäddad titel
+
+Visar filnamnet som en redigerbar titel inbäddad i filinnehållet. Den inbäddade titeln fungerar som en rubrik inom Obsidian men lägger inte till en rubrik i din anteckning.
 
 #### Läsbar radlängd
 
-Begränsa radlängd. Mindre får plats på skärmen, men långa stycken blir mer läsbara.
+Begränsa den maximala radlängden. Mindre får plats på skärmen, men långa stycken blir mer läsbara.
 
-#### Stränga radbyten
+#### Strikta radbyten
 
 Markdown-specifikationen ignorerar enkla [[Grundläggande formateringssyntax#Radbrytningar|radbrytningar]] i läsvy. Stäng av detta för att göra enkla radbrytningar synliga.
 
 #### Egenskaper i dokument
 
-Välj hur [[Egenskaper|egenskaper]] visas högst upp i anteckningar. Välj **källkod** för att visa egenskaper som rå YAML.
+Välj hur [[Egenskaper|egenskaper]] visas högst upp i anteckningar. Välj **Källkod** för att visa egenskaper som rå YAML.
 
 #### Vik in rubrik
 
-[[Vikning|Vik in]] allt innehåll under en rubrik genom att välja kollaps-ikonen bredvid den.
+[[Vikning|Vik in]] allt innehåll under en rubrik genom att välja ikonen för att vika in bredvid rubriken.
 
-### Vik in förskjutningar
+### Vik in indrag
 
-[[Vikning|Vik in]] del av en indragning, till exempel listor, genom att välja kollaps-ikonen.
+[[Vikning|Vik in]] en indragen del, till exempel en lista, genom att välja ikonen för att vika in.
 
 #### Radnummer
 
 Visa radnummer i marginalen.
 
-#### Förskjutningsmarkörer
+#### Indragslinjer
 
-Visa vertikala linjer mellan punkter som markörer.
+Visa vertikala linjer som visar hur listobjekt hör ihop.
 
-#### Skriv högerifrån (RTL)
+#### Skriv från höger till vänster (RTL)
 
-Gör så att texten går från höger till vänster.
+Ställer in höger till vänster som standardtextriktning för anteckningar.
 
-#### Para ihop paranteser automatiskt
+#### Para ihop parenteser automatiskt
 
-Para ihop paranteser och citattecken automatiskt.
+Para ihop parenteser och citattecken automatiskt.
 
-#### Para ihop Markdown syntax
+#### Para ihop Markdown-syntax automatiskt
 
-Para ihop Markdownsymboler (t.ex. fet stil, kursiv stil och sånt).
+Para ihop symboler automatiskt för fetstil, kursiv stil, kod med mera.
 
-#### Flytta fram listpunkter på ett smart sätt
+#### Smarta listor
 
-Ta hand om förskjutningar och listmarkörer åt dig.
+Ställ in indrag och placera listobjekt korrekt automatiskt.
 
-#### Använd tabbar
+#### Använd tabbar för att förskjuta text
 
 Använd tabbar för indrag genom att trycka på Tab-tangenten. Stäng av detta för att använda 4 mellanslag istället.
 
-#### Konvertera HTML automatiskt
+#### Konvertera inklistrad HTML till Markdown
 
-Konvertera HTML automatiskt till Markdown vid inklistring och dra-och-släpp från webbsidor.
+Konvertera HTML automatiskt till Markdown när du klistrar in eller drar och släpper innehåll från webbsidor.
 
 Använd `Ctrl/Cmd+Shift+V` för att klistra in HTML utan konvertering.
 
@@ -171,32 +188,36 @@ Antal mellanslag som en tabb motsvarar.
 
 ### Avancerat
 
-#### Vim tangentbindningar
+#### Vim-tangentbindningar
 
-Gör så att du använder vim tangentbindningar i redigeraren.
+Använd Vim-tangentbindningar vid redigering.
 
 ## Filer och länkar
 
 Sidan Filer och länkar innehåller inställningar för filhantering, länkar och valvets beteende.
 
-### Stället där nya anteckningar hamnar
+### Plats där nya anteckningar hamnar
 
 Var nya anteckningar hamnar. Alternativen inkluderar:
 
-- **Valvbas** — Anteckningar skapas i roten av ditt valv.
-- **Samma mapp som filen ligger i** — Anteckningar skapas i samma mapp som den för närvarande aktiva anteckningen.
-- **I mappen som visas nedan** — Anteckningar skapas i en specifik mapp du väljer.
+- **Valvmapp** — Anteckningar skapas i roten av ditt valv.
+- **Samma mapp som den aktuella filen** — Anteckningar skapas i samma mapp som den för närvarande aktiva anteckningen.
+- **I mappen som anges nedan** — Anteckningar skapas i en specifik mapp du väljer.
 
 Den här inställningen gäller inte när en [[Interna länkar|intern länk]] inkluderar en mappsökväg. Till exempel skapar `[[Projekt/Tre rörelselagar]]` anteckningen i mappen `Projekt` relativt till valvroten.
 
-### Stället där nya bilagor hamnar
+### Standardmall för nya anteckningar
+
+Välj en anteckning vars innehåll läggs till i varje tom anteckning du skapar, till exempel via **Ny anteckning**, filutforskaren, Canvas eller en länk till en anteckning som ännu inte finns. [[Dagliga anteckningar]] och [[Unik anteckningsskapare|unika anteckningar]] använder sina egna mallar.
+
+### Plats där nya bilagor hamnar
 
 Var nyligen tillagda [[Bilagor|bilagor]] placeras. Alternativen inkluderar:
 
-- **Valvbas** — Bilagor placeras i roten av ditt valv.
-- **I mappen som visas nedan** — Bilagor placeras i en specifik mapp du väljer.
-- **Samma mapp som filen ligger i** — Bilagor placeras i samma mapp som den för närvarande aktiva anteckningen.
-- **I undermappen under nuvarande mappen** — Bilagor placeras i en undermapp inom den aktuella anteckningens mapp.
+- **Valvmapp** — Bilagor placeras i roten av ditt valv.
+- **I mappen som anges nedan** — Bilagor placeras i en specifik mapp du väljer.
+- **Samma mapp som den aktuella filen** — Bilagor placeras i samma mapp som den för närvarande aktiva anteckningen.
+- **I en undermapp till den aktuella mappen** — Bilagor placeras i en undermapp inom den aktuella anteckningens mapp.
 
 ### Länkar
 
@@ -204,13 +225,13 @@ Var nyligen tillagda [[Bilagor|bilagor]] placeras. Alternativen inkluderar:
 
 Vilka länkar som infogas vid automatisk generering av [[Interna länkar|interna länkar]]. Alternativen inkluderar:
 
-- **Kortaste vägen när det går** — Använder den kortaste unika sökvägen till den länkade filen.
+- **Kortaste sökväg när det är möjligt** — Använder den kortaste unika sökvägen till den länkade filen.
 - **Relativ sökväg till fil** — Använder en sökväg relativ till den aktuella filen.
 - **Absolut sökväg i valvet** — Använder hela sökvägen från valvroten.
 
-#### Uppdatera interna länkar
+#### Uppdatera interna länkar automatiskt
 
-När aktiverat uppdaterar Obsidian automatiskt interna länkar när du byter namn på en fil. Stäng av detta för att bli tillfrågad om att uppdatera länkar efter namnbyte.
+När inställningen är aktiverad uppdaterar Obsidian automatiskt interna länkar när du byter namn på en fil. Stäng av detta för att bli tillfrågad om att uppdatera länkar efter namnbyte.
 
 #### Använd wikilänkar
 
@@ -238,9 +259,9 @@ Vad händer med filer efter att de tas bort. Alternativen inkluderar:
 
 #### Exkluderade filer
 
-Exkluderade filer döljs i [[Sök]], [[Grafvy]] och olinkade omnämnanden ([[Bakåtlänkar]] och [[Utgående länkar]]), och är mindre synliga i [[Snabbväxlare]] och länkförslag. Välj **Hantera** för att konfigurera exkluderade filer.
+Exkluderade filer döljs i [[Sök]], [[Grafvy]] och olänkade omnämnanden ([[Bakåtlänkar]] och [[Utgående länkar]]), och är mindre synliga i [[Snabbväxlare]] och länkförslag. Välj **Hantera** för att konfigurera exkluderade filer.
 
-#### Överstyr konfigurationsmappen
+#### Åsidosätt konfigurationsmappen
 
 Använd en annan [[Konfigurationsmapp|konfigurationsmapp]] än standardmappen. Måste börja med en punkt.
 
@@ -250,15 +271,15 @@ Aktivera användning av x-callback-url via x-success eller x-error vid hantering
 
 #### Bygg om valvets cache
 
-Bygger om valvets [[Hur Obsidian lagrar data#Metadata-cache|metadata-cache]]. Att bygga om cachen kan ta några sekunder till några minuter beroende på storleken på ditt valv. Välj **Bygg om** för att starta processen.
+Bygger om valvets [[Hur Obsidian lagrar data#Metadatacache|metadatacache]]. Att bygga om cachen kan ta några sekunder till några minuter beroende på storleken på ditt valv. Välj **Bygg om** för att starta processen.
 
 ## Utseende
 
 Sidan Utseende innehåller inställningar för att anpassa hur Obsidian ser ut.
 
-### Bastema
+### Färgtema
 
-Välj Obsidians standardfärgschema. Alternativen inkluderar:
+Välj Obsidians standardfärgtema. Alternativen inkluderar:
 
 - **Anpassa till system** — Matchar ditt operativsystems ljusa eller mörka läge.
 - **Ljus** — Använder ljust läge.
@@ -266,13 +287,13 @@ Välj Obsidians standardfärgschema. Alternativen inkluderar:
 
 ### Accentfärg
 
-Välj den i appen tillämpade accentfärgen. Välj färgväljaren eller återställningsikonen för att anpassa.
+Välj accentfärg som används i hela appen. Välj färgväljaren eller återställningsikonen för att anpassa.
 
 ### Teman
 
 Hantera installerade [[Teman|teman]] och bläddra bland community-teman. Välj **Hantera** för att visa och installera teman. Rullgardinsmenyn visar ditt för närvarande aktiva tema. Mappikonen ![[lucide-folder-open.svg#icon]] öppnar temamappen i din [[Konfigurationsmapp|konfigurationsmapp]].
 
-### Nuvarande community-teman
+### Installerade community-teman
 
 Visar antalet community-teman du har installerat.
 
@@ -288,56 +309,19 @@ Välj typsnitt för skrivläget och läsläget. Välj **Hantera** för att välj
 
 #### Typsnitt där alla bokstäver är lika breda
 
-Välj typsnitt för kodblock och frontmatter. Välj **Hantera** för att välja ett anpassat typsnitt eller ange ett typsnittsnamn.
+Välj typsnitt för till exempel kodblock och frontmatter. Välj **Hantera** för att välja ett anpassat typsnitt eller ange ett typsnittsnamn.
 
 #### Typsnittsstorlek
 
-Typsnittsstorlek i pixlar som påverkar skrivläget och läsläget. Justera med skjutreglaget.
+Typsnittsstorlek i pixlar som påverkar skrivläget och läsläget. Välj **−** eller **+** för att ändra storleken.
 
 Typsnittsstorleken sparas separat på varje enhet och synkroniseras inte genom [[Introduktion till Obsidian Sync|Obsidian Sync]]. På mobil skalas text och gränssnittselement även med systemets föredragna textstorlek, inklusive tillgänglighetsstorlekar.
 
 #### Snabb typsnittsstorleksändring
 
-Justera typsnittsstorleken med `Ctrl+Scroll` (Windows/Linux) eller `Cmd+Scroll` (macOS), eller med styrplattans nypzoomgest. Du kan även använda **Öka teckenstorleken** och **Minska teckenstorleken** i [[Kommandopalett|kommandopaletten]], eller tilldela dem [[Tangentbordsgenvägar|tangentbordsgenvägar]].
-
-### Gränssnitt
-
-#### Inbäddad rubrik
-
-Visar filnamnet som en redigerbar rubrik inbäddad i filinnehållet. Den inbäddade rubriken fungerar som en rubrik inom Obsidian men lägger inte till en rubrik i din anteckning.
-
-#### Visa tabbars titel-bar
-
-Visa rubriken i toppen av varje tabb.
-
-#### Visa ribbon
-
-Visa vertikal verktygsfält på sidan av fönstret. Läs mer om [[Ribbon|ribbon]].
-
-#### Ribbon-meny
-
-Ändra vilka kommandon som dyker upp i ribbon-menyn. Välj **Hantera** för att anpassa.
-
-> [!info]+ Ribbon-konfiguration på mobil
-> På mobil fungerar ribbon-anpassning annorlunda. Se [[Ribbon#Mobil|Ribbon-anpassning på mobil]] för detaljer.
+Justera typsnittsstorleken med `Ctrl+Scroll` (Windows/Linux) eller `Cmd+Scroll` (macOS), eller med styrplattans nypzoomgest. Du kan även använda **Öka teckenstorleken** och **Minska teckenstorleken** i [[Kommandopalett|kommandopaletten]], eller tilldela dem [[Snabbkommandon|tangentbordsgenvägar]].
 
 ### Avancerat
-
-#### Inzoomningsnivå
-
-Styr inzoomningsnivån i appen. Justera med skjutreglaget.
-
-#### Native-menyer
-
-Menyer i appen kommer matcha operativsystemet. De kommer inte påverkas av det valda temat.
-
-#### Fönsterramens stil
-
-Bestämmer stilen av titel-baren för Obsidian-fönster. Kräver omstart för att tillämpas. Alternativen inkluderar:
-
-- **Obsidian-ram** — Använder Obsidians anpassade fönsterram.
-- **Native-ram** — Använder ditt operativsystems standardfönsterram.
-- **Dold ram** — Döljer titelraden helt.
 
 #### Anpassad appikon
 
@@ -345,26 +329,93 @@ Sätt en anpassad ikon för appen. Välj **Välj** för att välja en ikonfil (`
 
 #### Genomskinligt fönster
 
-Slå på genomskinlighetseffekt för att förbättra en känsla av djup. Bäst använd med mörkt läge. Stöds inte på Linux.
+Slå på genomskinlighetseffekten för att förstärka känslan av djup. Fungerar bäst i mörkt läge. Stöds inte på Linux.
 
 > [!info]+ Endast macOS
 > Den här funktionen är främst utformad för macOS. Läs mer om [[Utseende#Genomskinlighet|genomskinlighet]].
 
-#### Hårdvaruacceleration
-
-Sätter på hårdvaruacceleration, vilket använder grafikkortet för att göra Obsidian snabbare. Om du stänger av detta kan appens prestanda försämras avsevärt men det kan lösa vissa sällsynta problem.
-
-### CSS-instick
+### CSS-kodfragment
 
 Hantera och visa [[CSS-instick|CSS-instick]] lagrade i ditt valv. CSS-instick lagras i `/vault/.obsidian/snippets/`. Välj uppdateringsikonen för att ladda om instick, eller mappikonen ![[lucide-folder-open.svg#icon]] för att öppna insticksmappen.
 
-## Snabbkommandon
+## Gränssnitt
 
-Sidan [[Snabbkommandon]] låter dig visa, ställa in och anpassa [[Redigeringsgenvägar|tangentbordsgenvägar]] för kommandon i Obsidian.
+Sidan Gränssnitt innehåller inställningar för de delar av appen som omger dina anteckningar.
+
+### Visa flikars titelrad
+
+Visa rubriken i toppen av varje flik.
+
+### Visa ribbon
+
+Visa vertikalt verktygsfält på sidan av fönstret. I nya valv är ribbon dolt. Läs mer om [[Ribbon|ribbon]].
+
+### Konfiguration av ribbon-menyn
+
+Konfigurera vilka kommandon som visas i ribbon-menyn. På datorer visas inställningen när **Visa ribbon** är aktiverat. På mobila enheter visas den på surfplattor och på telefoner där **Systemets gränssnitt** är avstängt.
+
+> [!info]+ Ribbon-konfiguration på mobil
+> På mobil fungerar ribbon-anpassning annorlunda. Se [[Ribbon#Mobil|Ribbon-anpassning på mobil]] för detaljer.
+
+### Mobil
+
+#### Systemets gränssnitt
+
+Använd systemets egna knappar, menyer och dialogrutor. Inställningen är aktiverad som standard på telefoner med iOS 26 eller senare eller Android 12 eller senare. Läs mer om [[Mobilapp#Systemets gränssnitt|systemets gränssnitt]].
+
+#### Fullskärm
+
+Dölj automatiskt gränssnittselement vid läsning. Gäller bara på telefoner.
+
+#### Flytande navigering
+
+Navigeringsknapparna flyter ovanpå innehållet i stället för att vara förankrade. När **Systemets gränssnitt** är aktiverat flyter knapparna alltid, så inställningen är dold.
+
+#### Navigering
+
+Välj vilka knappar som visas längst ned på skärmen. Inställningen är tillgänglig på telefoner med **Systemets gränssnitt** aktiverat, med undantag för iPhone Duo. Läs om hur du [[Navigering#Navigeringsfält|anpassar navigeringsfältet]].
+
+#### Redigerarens verktygsfält
+
+Välj vilka knappar som visas ovanför tangentbordet. Läs om hur du [[Tangentbord#Anpassa redigerarens verktygsfält|anpassar redigerarens verktygsfält]].
+
+#### Redigerarens kommandon
+
+Välj vilka kommandon som visas först under **Kommandon** i redigerarens verktygsfält. Läs om hur du [[Tangentbord#Anpassa kommandolistan|anpassar kommandolistan]].
+
+#### Kommando vid nedåtsvep
+
+Välj vilket kommando som körs när du sveper nedåt från skärmens överkant. Läs mer om [[Mobilapp#Nerdragningskommando|kommandot vid nedåtsvep]].
+
+### Avancerat
+
+#### Inzoomningsnivå
+
+Styr inzoomningsnivån i appen. Justera med skjutreglaget.
+
+#### Operativsystemets menyer
+
+Menyerna i hela appen följer operativsystemet. De påverkas inte av ditt tema.
+
+#### Fönsterramens stil
+
+Bestämmer stilen på titelraden i Obsidian-fönster. Ändringen kräver en fullständig omstart. Alternativen inkluderar:
+
+- **Obsidian-ram** — Använder Obsidians anpassade fönsterram.
+- **Operativsystemets ram** — Använder ditt operativsystems standardfönsterram.
+- **Dold ram** — Döljer titelraden helt.
+
+#### Öppna inställningar i nytt fönster
+
+Öppna inställningar i ett eget fönster i stället för inbäddat i appen.
+
+## Kortkommandon
+
+Sidan [[Snabbkommandon|Kortkommandon]] låter dig visa, ställa in och anpassa [[Redigeringsgenvägar|tangentbordsgenvägar]] för kommandon i Obsidian.
 
 Använd sökfältet för att filtrera kommandon och välj filterikonen för att bara visa kommandon med tilldelade tangentbordsgenvägar. För att lägga till en tangentbordsgenväg, välj plusikonen (+) bredvid ett kommando. För att ta bort en tangentbordsgenväg, välj X-ikonen bredvid tangentkombinationen.
 
-## Kärntillägg
+## Grundtillägg
 
 [[Kärntillägg]] är inbyggda tillägg som levereras med Obsidian. Varje tillägg lägger till specifik funktionalitet i appen.
 
@@ -372,13 +423,13 @@ För att aktivera eller inaktivera ett kärntillägg, välj reglaget bredvid til
 
 Använd sökfältet för att filtrera tillägg efter namn.
 
-## Gemenskapstillägg
+## Användartillägg
 
 [[Gemenskapstillägg]] är tredjepartstillägg skapade av Obsidian-gemenskapen. Bläddra och installera tillägg genom att välja **Bläddra**.
 
 ### Begränsat läge
 
-[[Tilläggssäkerhet#Begränsat läge|Begränsat läge]] inaktiverar alla gemenskapstillägg av säkerhetsskäl. Välj **Slå på** för att aktivera begränsat läge.
+[[Tilläggssäkerhet#Begränsat läge|Begränsat läge]] inaktiverar alla gemenskapstillägg av säkerhetsskäl. Välj **Slå på och ladda om** för att aktivera begränsat läge.
 
 ### Nuvarande tillägg
 

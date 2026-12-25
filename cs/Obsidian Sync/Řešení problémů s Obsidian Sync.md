@@ -55,7 +55,7 @@ Poznámky ze schůzky (Conflicted copy MůjMacBook2 202411281430).md
 Konfliktní soubor obsahuje změny ze zařízení, kde byl konflikt zjištěn. Původní soubor si ponechá vzdálenou verzi. Oba soubory můžete porovnat a obsah ručně sloučit.
 
 > [!info]+ Zkontrolujte záznam synchronizace
-> Chcete-li zjistit, kdy ke konfliktům došlo, otevřete [[Stavová ikona a zprávy#Záznam synchronizace|Záznam synchronizace]]. Filtrujte podle „Merge Conflicts" nebo hledejte „Conflict".
+> Chcete-li zjistit, kdy ke konfliktům došlo, otevřete [[Stavová ikona a zprávy#Záznam aktivity Sync|Záznam synchronizace]]. Filtrujte podle „Merge Conflicts" nebo hledejte „Conflict".
 
 ### Sync smazal poznámku, kterou jsem právě vytvořil na dvou zařízeních
 

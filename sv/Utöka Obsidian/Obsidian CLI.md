@@ -9,7 +9,7 @@ Allt du kan göra i Obsidian kan du göra från kommandoraden. Obsidian CLI inkl
 ![[obsidian-cli.mp4#interface]]
 
 > [!warning] Kräver Obsidian 1.12-installationsprogram
-> Att använda CLI kräver Obsidian 1.12-installationsprogrammet. Se [[Uppdatera Obsidian#Installationsprogramuppdateringar|uppdateringsguiden för installationsprogrammet]].
+> Att använda CLI kräver Obsidian 1.12-installationsprogrammet. Se [[Uppdatera Obsidian#Installationsuppdateringar|uppdateringsguiden för installationsprogrammet]].
 
 ## Installera Obsidian CLI
 
@@ -534,7 +534,7 @@ inline             # lägg till utan ny rad
 
 ### `move`
 
-Flytta eller byt namn på en fil (standard: aktiv fil). Detta uppdaterar automatiskt [[Interna länkar|interna länkar]] om det är aktiverat i dina [[Inställningar#Upppdatera interna länkar|valvinställningar]].
+Flytta eller byt namn på en fil (standard: aktiv fil). Detta uppdaterar automatiskt [[Interna länkar|interna länkar]] om det är aktiverat i dina [[Inställningar#Uppdatera interna länkar automatiskt|valvinställningar]].
 
 ```bash
 file=<name>        # filnamn
@@ -544,7 +544,7 @@ to=<path>          # (required) destinationsmapp eller sökväg
 
 ### `rename`
 
-Byt namn på en fil (standard: aktiv fil). Filändelsen bevaras automatiskt om den utelämnas från det nya namnet. Använd [[#`move`|move]] för att byta namn och flytta en fil samtidigt. Detta uppdaterar automatiskt [[Interna länkar|interna länkar]] om det är aktiverat i dina [[Inställningar#Upppdatera interna länkar|valvinställningar]].
+Byt namn på en fil (standard: aktiv fil). Filändelsen bevaras automatiskt om den utelämnas från det nya namnet. Använd [[#`move`|move]] för att byta namn och flytta en fil samtidigt. Detta uppdaterar automatiskt [[Interna länkar|interna länkar]] om det är aktiverat i dina [[Inställningar#Uppdatera interna länkar automatiskt|valvinställningar]].
 
 ```bash
 file=<name>        # filnamn
@@ -1088,7 +1088,7 @@ task daily line=3 done            # Markera uppgift i daglig anteckning som klar
 
 ## Mallar
 
-Kommandon för [[Mallar|Mallar]].
+Kommandon för [[Tillägg/Mallar|Mallar]].
 
 ### `templates`
 

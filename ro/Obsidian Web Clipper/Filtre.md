@@ -192,7 +192,7 @@ Creează întotdeauna un bloc de cod cu delimitatori, cu un limbaj opțional, de
 
 ### `embed`
 
-Convertește șiruri, array-uri sau obiecte în [[Încorporare fișiere|încorporări]].
+Convertește șiruri, array-uri sau obiecte în [[Încorporează fișiere|încorporări]].
 
 - Pentru șiruri: `"diagram.png"|embed` returnează `![[diagram.png]]`.
 - Pentru șiruri cu alias: `"Project Atlas"|embed:"Preview"` returnează `![[Project Atlas|Preview]]`.
@@ -292,7 +292,7 @@ Creează întotdeauna un bloc matematic, cu `$$` pe liniile dinaintea și de dup
 
 ### `table`
 
-Convertește un array sau un array de obiecte într-un [[Sintaxă avansată de formatare#Tables|tabel Markdown]]:
+Convertește un array sau un array de obiecte într-un [[Sintaxă avansată de formatare#Tabele|tabel Markdown]]:
 
 - Pentru un array de obiecte, folosește cheile obiectului ca antete.
 - Pentru un array de array-uri, creează un tabel cu fiecare array imbricat ca un rând.

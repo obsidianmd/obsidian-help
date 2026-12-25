@@ -23,7 +23,7 @@ Per creare una nuova nota nella posizione predefinita per le nuove note:
 2. Digitare il nome della nota e premere `Invio`.
 
 > [!tip]- Modificare la posizione predefinita
-> È possibile modificare la posizione predefinita per le nuove note in **[[Impostazioni|Impostazioni]] → [[Impostazioni#File e collegamenti|File e collegamenti]] → [[Impostazioni#Posizione predefinita delle note|Posizione predefinita delle note]]**.
+> È possibile modificare la posizione predefinita per le nuove note in **[[Impostazioni|Impostazioni]] → [[Impostazioni#File e collegamenti|File e collegamenti]] → [[Impostazioni#Posizione predefinita delle nuove note|Posizione predefinita delle note]]**.
 
 Per creare una nuova nota in una cartella specifica:
 
@@ -113,11 +113,11 @@ Fare clic con il tasto destro su un file o una cartella nell'Esplora file.
 - **Apri in nuova finestra** apre il file nella propria finestra. Vedi [[Finestre pop-out]].
 - **Duplica** crea una copia del file.
 - **Sposta file in...** sposta il file in un'altra cartella. Vedi [[#Spostare un file o una cartella]].
-- **Segnalibro...** aggiunge il file ai segnalibri. Richiede il plugin Segnalibri. Vedi [[Segnalibri#Aggiungere un segnalibro]].
-- **Unisci intero file con...** combina la nota con un'altra. Richiede il plugin Gestione note. Vedi [[Gestione note#Unire le note]].
+- **Segnalibro...** aggiunge il file ai segnalibri. Richiede il plugin Segnalibri. Vedi [[Segnalibri#Aggiungi un segnalibro]].
+- **Unisci file con...** combina la nota con un'altra. Richiede il plugin Gestione note. Vedi [[Gestione note#Unire le note]].
 - **Pubblica file attuale** pubblica la nota sul sito. Richiede Obsidian Publish. Vedi [[Introduzione a Obsidian Publish|Publish]].
 - **Copia percorso** copia la posizione del file come URL Obsidian, dalla cartella del vault o dalla radice di sistema.
-- **Apri cronologia delle versioni** mostra le versioni precedenti del file. Richiede un abbonamento attivo a Obsidian Sync. Vedi [[Cronologia delle versioni]].
+- **Apri cronologia delle versioni** mostra le versioni precedenti del file. Richiede un abbonamento attivo a Obsidian Sync. Vedi [[Cronologia versioni|Cronologia delle versioni]].
 - **Apri con l'app predefinita** apre il file nell'app che il computer utilizza per quel tipo di file.
 - **Mostra nel file system** mostra il file nel gestore di file. Su macOS la voce è **Mostra nel Finder**. Su Windows e Linux è **Mostra in Esplora file di sistema**.
 - **Rinomina...** modifica il nome del file. Vedi [[#Rinominare un file o una cartella]].
@@ -127,10 +127,10 @@ Fare clic con il tasto destro su un file o una cartella nell'Esplora file.
 
 - **Nuova nota** e **Nuova cartella** creano una nota o una cartella all'interno della cartella. Vedi [[#Creare una nuova nota]] e [[#Creare una nuova cartella]].
 - **Nuova lavagna** crea una lavagna nella cartella. Vedi [[Lavagna]].
-- **Nuova Base** crea una base nella cartella. Vedi [[Introduzione alle Basi]].
+- **Nuova Base** crea una base nella cartella. Vedi [[Introduzione a Base|Introduzione alle Basi]].
 - **Duplica** crea una copia della cartella.
 - **Sposta cartella in...** sposta la cartella in un'altra cartella.
-- **Cerca nella cartella** cerca solo i file nella cartella. Vedi [[Ricerca]].
+- **Cerca nella cartella** cerca solo i file nella cartella. Vedi [[Cerca|Ricerca]].
 - **Segnalibro...** aggiunge la cartella ai segnalibri.
 - **Copia percorso** copia la posizione della cartella dalla cartella del vault o dalla radice di sistema.
 - **Mostra nel file system** mostra la cartella nel gestore di file, con la stessa dicitura usata per i file.

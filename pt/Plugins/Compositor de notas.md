@@ -11,14 +11,13 @@ Quando seleciona a nota na qual pretende mesclar, pode escolher entre os seguint
 
 - `Enter`: Adiciona a nota de origem no _final_ da nota de destino.
 - `Shift+Enter`: Adiciona a nota de origem no _início_ da nota de destino.
-- `Ctrl+Enter` (ou `Cmd+Enter` no macOS): Cria uma nova nota com o conteúdo da nota de origem.
 
 Para mesclar a nota ativa com outra nota no seu cofre:
 
 **Explorador de ficheiros**
 
 1. No explorador de ficheiros, clique com o botão direito na nota que pretende mesclar.
-2. Clique em **Fundir o ficheiro inteiro com...**.
+2. Clique em **Fundir o ficheiro com...**.
 3. Selecione a nota na qual pretende mesclar.
 4. Clique em **Mesclar** para confirmar.
 
@@ -29,8 +28,16 @@ Para mesclar a nota ativa com outra nota no seu cofre:
 3. Selecione a nota na qual pretende mesclar.
 4. Clique em **Mesclar** para confirmar.
 
+Antes de mesclar, o compositor de notas pede-lhe confirmação e informa-o sobre o que acontece à nota de origem. Para manter ambas as notas e colocar o conteúdo combinado numa nota separada, selecione **Numa nova nota** em vez de **Fundir**.
+
 > [!tip] Dica
-> Por predefinição, o compositor de notas pede-lhe confirmação ao mesclar notas. Se desativar a confirmação e mesclar uma nota por engano, ainda pode recuperá-la com o plugin [[Recuperação de ficheiros]].
+> Se mesclar uma nota por engano, pode recuperá-la com o plugin [[Recuperação de ficheiros]].
+
+### Mesclar várias notas
+
+1. No explorador de ficheiros, selecione duas ou mais notas. Mantenha premido `Alt` (ou `Option` no macOS) para as selecionar uma a uma, ou `Shift` para selecionar um intervalo.
+2. Clique com o botão direito na seleção e selecione **Fundir N notas**, onde N é o número de notas.
+3. Selecione **Fundir** para as combinar na primeira nota que selecionou, ou **Numa nova nota** para as combinar numa nova nota e manter as originais.
 
 ## Extrair nota
 

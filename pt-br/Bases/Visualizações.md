@@ -55,7 +55,7 @@ As visualizações podem ser exibidas com diferentes leiautes, incluindo ![[luci
 
 Abra o menu ![[lucide-list-filter.svg#icon]] **Filtro** no topo de uma base para adicionar filtros.
 
-Uma base sem filtros mostra todos os arquivos no seu cofre. Os filtros restringem os resultados para mostrar apenas arquivos que atendem a critérios específicos. Por exemplo, você pode usar filtros para exibir apenas arquivos com uma [[Visão de tags|etiqueta]] específica ou dentro de uma pasta específica. Muitos tipos de filtros estão disponíveis.
+Uma base sem filtros mostra todos os arquivos no seu cofre. Os filtros restringem os resultados para mostrar apenas arquivos que atendem a critérios específicos. Por exemplo, você pode usar filtros para exibir apenas arquivos com uma [[Etiquetas|etiqueta]] específica ou dentro de uma pasta específica. Muitos tipos de filtros estão disponíveis.
 
 Os filtros podem ser aplicados a todas as visualizações em uma base, ou apenas a uma única visualização, escolhendo entre as duas seções no menu ![[lucide-list-filter.svg#icon]] **Filtro**.
 

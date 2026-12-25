@@ -118,7 +118,7 @@ Stemmeindfangning kan transskribere tale på følgende sprog. Nogle enheder unde
 
 For at indfange tekst:
 
-1. Tilføj **Hurtig indfangning**-widgetten til din startskærm, eller tilføj en af **Hurtig indfangning** [[Android#Quick Settings tiles|Hurtige indstillinger-felter]] (**Hurtig indfangning 1** til **Hurtig indfangning 4**) til dit notifikationspanel.
+1. Tilføj **Hurtig indfangning**-widgetten til din startskærm, eller tilføj en af **Hurtig indfangning** [[Android#Quick Settings-fliser|Hurtige indstillinger-felter]] (**Hurtig indfangning 1** til **Hurtig indfangning 4**) til dit notifikationspanel.
 2. Tryk på widgetten eller Hurtige indstillinger-feltet for at åbne Hurtig indfangning.
 3. Indtast din tekst.
 4. For at ændre, hvor teksten gemmes, tryk på indfangningsplaceringen øverst på skærmen og vælg en anden placering.

@@ -25,18 +25,18 @@ Poniższe kroki opisują użycie CloudFlare do konfiguracji niestandardowej dome
 **CloudFlare:**
 
 1. Otwórz Cloudflare dla domeny, na której chcesz hostować swoją stronę Publish, np. `mysite.com`, nawet jeśli chcesz użyć subdomeny takiej jak `notes.mysite.com`.
-2. Przejdź do **DNS** i kliknij **Add Record**.
+2. Przejdź do **DNS** i kliknij **Dodaj rekord**.
 3. Wybierz **CNAME**.
-4. W polu **name** wpisz swoją domenę lub subdomenę, na przykład `notes.mysite.com`.
-5. W polu **target** wpisz `publish-main.obsidian.md`. Nie dołączaj w tej wartości swojego osobistego sub-URL. Obsidian Publish obsługuje to na podstawie Twojej konfiguracji.
-6. Upewnij się, że **proxy status** jest włączony. Powinien być włączony domyślnie.
+4. W polu **Nazwa** wpisz swoją domenę lub subdomenę, na przykład `notes.mysite.com`.
+5. W polu **Cel** wpisz `publish-main.obsidian.md`. Nie dołączaj w tej wartości swojego osobistego sub-URL. Obsidian Publish obsługuje to na podstawie Twojej konfiguracji.
+6. Upewnij się, że **stan proxy** jest włączony. Powinien być włączony domyślnie.
 7. Przejdź do **SSL/TLS** i ustaw tryb szyfrowania SSL/TLS na "Full", aby automatycznie skonfigurować certyfikat SSL/TLS.
 
 > [!note] Uwaga
 > Aby przekierować zarówno `mysite.com`, jak i `www.mysite.com` do Obsidian Publish, musisz utworzyć [regułę strony (Page Rule)](https://support.cloudflare.com/hc/en-us/articles/200172336-Creating-Page-Rules) z następującymi ustawieniami:
 >
 > - Dopasowanie URL: `www.mysite.com/*`
-> - Przekierowanie URL - 301 Permanent Redirect
+> - Przekierowanie URL - 301 Przekierowanie stałe
 > - URL przekierowania: `https://mysite.com/$1`
 >
 > Po utworzeniu reguły strony utwórz rekord CNAME dla `www.mysite.com` tak samo, jak zrobiłeś to dla `mysite.com`.
@@ -44,10 +44,10 @@ Poniższe kroki opisują użycie CloudFlare do konfiguracji niestandardowej dome
 **Obsidian:**
 
 1. Otwórz Obsidian na swoim komputerze.
-2. Na [[Wstążka|wstążce]] po lewej stronie kliknij **Opublikuj zmiany** ![[lucide-send.svg#icon]].
-3. W sekcji **Opublikuj zmiany** wybierz **Zmień ustawienia strony** ![[lucide-cog.svg#icon]].
-4. Obok **Niestandardowa domena** wybierz **Ustaw**.
-5. W polu **Niestandardowy URL** wpisz adres URL swojej domeny lub subdomeny. Upewnij się, że nie wpisujesz `www.` w polu niestandardowego URL.
+2. Otwórz [[Lista poleceń|listę poleceń]] i uruchom polecenie **Opublikuj: Opublikuj zmiany...**.
+3. W sekcji **Opublikuj zmiany** wybierz **Zmień ustawienia witryny** ![[lucide-cog.svg#icon]].
+4. Obok opcji **Własna domena** wybierz **Skonfiguruj**.
+5. W polu **Własny URL** wpisz adres URL swojej domeny lub subdomeny. Upewnij się, że nie wpisujesz `www.` w polu **Własny URL**.
 
 > [!note] Uwaga
 > Jeśli konfiguracja niestandardowej domeny kończy się pętlą przekierowań, prawdopodobnie tryb szyfrowania w CloudFlare został ustawiony na "Flexible" zamiast "Full".
@@ -58,7 +58,7 @@ Możesz również skonfigurować SSL/TLS dla swojej niestandardowej domeny, uży
 
 Jeśli już hostujesz stronę internetową pod swoją domeną lub subdomeną, możesz również użyć tej opcji i skonfigurować swoją stronę tak, aby ładowała stronę Obsidian Publish pod określoną ścieżką URL, zamiast hostować pełną stronę.
 
-Przekieruj (proxy) wszystkie żądania pod tą ścieżką URL do `https://publish.obsidian.md/serve?url=mysite.com/my-notes/...` i skonfiguruj opcje strony w Obsidian na tę samą ścieżkę URL, ustawiając **Niestandardowy URL** na `mysite.com/my-notes`.
+Przekieruj (proxy) wszystkie żądania pod tą ścieżką URL do `https://publish.obsidian.md/serve?url=mysite.com/my-notes/...` i skonfiguruj opcje witryny w Obsidian na tę samą ścieżkę URL, ustawiając **Własny URL** na `mysite.com/my-notes`.
 
 Możesz również skonfigurować Obsidian Publish jako sub-URL strony, którą posiadasz. Na przykład `https://mysite.com/my-notes/`. Aby to osiągnąć, musisz hostować własny serwer i przekierować (proxy) wszystkie żądania do naszego serwera pod adresem `https://publish.obsidian.md/`.
 
@@ -173,13 +173,13 @@ http:
           x-obsidian-custom-domain: "mysite.com"
 ```
 
-### Obsługiwane nagłówki HTTP X-Headers
+### Obsługiwane nagłówki HTTP z prefiksem X-
 
 Jeśli Twoja usługa proxy nie pozwala na ścieżki zapytań, możesz użyć `https://publish.obsidian.md/` z niestandardowym nagłówkiem `x-obsidian-custom-domain` ustawionym na adres URL Twojej strony `mysite.com/my-subpath`.
 
 ## Przekierowanie starej strony na niestandardową domenę
 
-Jeśli chcesz przekierować odwiedzających ze starej strony `publish.obsidian.md` na nową niestandardową domenę, włącz opcję **Przekieruj do swojej domeny niestandardowej** podczas konfigurowania niestandardowej domeny.
+Jeśli chcesz przekierować odwiedzających ze starej strony `publish.obsidian.md` na nową niestandardową domenę, włącz opcję **Przekierowuj na własną domenę** podczas konfigurowania niestandardowej domeny.
 
 ## Rozwiązywanie problemów
 

@@ -2,23 +2,19 @@
 permalink: ribbon
 publish: true
 mobile: true
-description: Aprenda como usar a faixa de opções, um espaço para comandos comuns no Obsidian, e personalizá-la no desktop e no celular.
+description: 'Aprenda como usar a faixa de opções, um espaço para comandos comuns no Obsidian, e personalizá-la no desktop e no celular.'
 ---
 A faixa de opções funciona como um espaço para comandos comuns dentro do Obsidian.
 
-No desktop, ela está localizada na [[Barra lateral#Abrir barras laterais escondidas|barra lateral esquerda]] e permanece visível mesmo quando a barra lateral esquerda está fechada.
+No desktop, ela está localizada na [[Barra lateral#Abrir barras laterais escondidas|barra lateral esquerda]] e permanece visível mesmo quando a barra lateral esquerda está fechada. Novos cofres ocultam a faixa de opções no desktop. Para ativá-la, consulte [[#Mostrar a faixa de opções]].
 
-No celular, você pode acessar as [[Aplicativo móvel#Ações do menu lateral|Ações da faixa de opções]] tocando na **opção Menu** ![[lucide-menu.svg#icon]] no canto inferior direito do aplicativo quando você não está editando uma nota.
+Em tablets, ela fica à esquerda, como no desktop, quando **Mostrar a faixa de opções** está ativado. Celulares não possuem faixa de opções por padrão. Execute suas ações a partir da [[Paleta de comandos]], ou adicione-as à [[Navegação#Barra de navegação|barra de navegação]].
 
 ## Ações
 
 Cada ação é representada por um ícone na faixa de opções. Passar o mouse sobre esses ícones exibirá uma dica de ferramenta, enquanto selecioná-los ativará a ação associada. No celular, você pode tocar nesses ícones para ativá-los.
 
-1. Abrir o **[[Gerenciar cofres|Alternador de cofres]]** ![[obsidian-icon-vault-switcher.svg#icon]].
-2. Acessar a **ajuda** ![[lucide-help-circle.svg#icon]].
-3. Abrir as **[[Configurações]]** ![[lucide-settings.svg#icon]].
-
-Na versão móvel, você pode configurar uma ação de acesso rápido na faixa de opções. Para mais informações, consulte a [[#Celular|seção móvel]] e [[Aplicativo móvel]].
+Quando a faixa de opções está oculta, você pode executar a maioria de suas ações a partir da [[Paleta de comandos]]. O alternador de cofres, a ajuda e as [[Configurações]] estão no [[Gerenciar cofres|Perfil do cofre]] na parte inferior da barra lateral esquerda.
 
 ## Personalizar a faixa de opções
 
@@ -33,35 +29,37 @@ Na versão desktop, você pode personalizar a faixa de opções da seguinte form
 
 #### Esconder a faixa de opções
 
-Você pode esconder a faixa de opções de duas maneiras:
+Você pode esconder a faixa de opções de qualquer uma destas maneiras:
 
-- Clique com o botão direito na faixa de opções e selecione **Esconder fita**.
-- Abra **[[Configurações]]** → **Aparência**, role até **Avançado** e desative **Mostrar o menu lateral**.
+- Clique com o botão direito na faixa de opções e selecione **Esconder faixa de opções**.
+- No menu do aplicativo, selecione **Visualização** → **Faixa de opções**.
+- Abra **[[Configurações]]** → **Interface**, e desative **Mostrar a faixa de opções**.
 
 #### Mostrar a faixa de opções
 
-Se você ocultou a faixa de opções e deseja exibi-la novamente:
+Para mostrar a faixa de opções no lado esquerdo da janela, use qualquer uma destas opções:
 
-1. Abra **[[Configurações]]** → **Aparência**.
-2. Role até **Avançado**.
-3. Ative **Mostrar o menu lateral**.
-4. A faixa de opções aparecerá novamente no lado esquerdo da janela.
+- No menu do aplicativo, selecione **Visualização** → **Faixa de opções**.
+- Clique com o botão direito no botão de alternância da barra lateral esquerda ![[obsidian-icon-side-bar-left.svg#icon]] e selecione **Faixa de opções**.
+- Abra **[[Configurações]]** → **Interface**, e ative **Mostrar a faixa de opções**.
 
 > [!tip] CSS personalizado
 > Se você está usando um tema da comunidade ou CSS personalizado, certifique-se de que ele não oculte a faixa de opções por meio de regras de estilo personalizadas.
 
 ### Celular
 
+> [!note] Interface nativa
+> Em celulares, essas configurações só aparecem quando a [[Aplicativo móvel#Interface nativa|interface nativa]] está desativada. Para abrir o menu da faixa de opções, selecione **Abrir menu** ![[lucide-menu.svg#icon]] no final da barra de navegação.
+
 Na versão móvel do Obsidian, você pode realizar ações de acesso rápido, reorganizar itens e personalizar o menu da faixa de opções. Para acessar essas personalizações, siga estes passos:
 
 1. Abra as **[[Configurações]]** do Obsidian ![[lucide-cog.svg#icon]].
-2. Navegue até a seção **Aparência**.
-3. Role até as opções **Avançado**.
-4. Selecione o botão **Administrar** sob o item **Configuração da faixa de opções**.
+2. Selecione **Interface**.
+3. Selecione **Configuração da faixa de opções**.
 
 #### Acesso rápido
 
-Por padrão, a opção de acesso rápido está definida como "Abrir o menu lateral" com um *toque curto*. Se você escolher outra opção como seu acesso rápido:
+Por padrão, a opção de acesso rápido está definida como "Abrir a faixa de opções" com um *toque curto*. Se você escolher outra opção como seu acesso rápido:
 
 - A opção selecionada será acionada com um *toque curto*.
 - O acesso ao menu da faixa de opções mudará para um *toque longo*.

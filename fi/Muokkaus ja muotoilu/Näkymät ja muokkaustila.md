@@ -9,6 +9,8 @@ Obsidian antaa sinun hallita, miten luet ja muokkaat Markdown-muotoisia muistiin
 > [!note] Huom
 > Oletuksena Obsidian avaa uudet välilehdet muokkaustilassa. Voit muuttaa tämän kohdassa **[[Asetukset]] → Muokkain → Uusien välilehtien oletusnäkymä**.
 
+Valikot ja asetukset käyttävät lyhyempiä nimiä: **Luku** lukutilalle, **Muokkaus** visuaaliselle muokkaukselle ja **Lähdekoodi** lähdekooditilalle. Joissakin valikoissa näkyy vain **Luku** ja **Lähdekoodi**.
+
 ## Lukutila
 
 *Lukutila* näyttää muistiinpanosi ilman Markdown-syntaksia tarjoten siistin, luettavan muodon keskittyneeseen tarkasteluun.
@@ -16,7 +18,8 @@ Obsidian antaa sinun hallita, miten luet ja muokkaat Markdown-muotoisia muistiin
 Vaihtaaksesi *lukutilaan*:
 
 - Napsauta näkymänvaihtajaa ![[lucide-book-icon.svg#icon]] muokkaimen oikeassa yläkulmassa.
-- Tai napsauta interaktiivista tilakuvaketta ![[lucide-edit-3.svg#icon]] tai ![[lucide-code-xml.svg#icon]] tilarivissä ja valitse **Lukunäkymä**.
+- Tai napsauta interaktiivista tilakuvaketta ![[lucide-edit-3.svg#icon]] tai ![[lucide-code-xml.svg#icon]] tilarivissä ja valitse **Luku**.
+- Tai valitse **Lisää vaihtoehtoja** ![[lucide-more-horizontal.svg#icon]] ja sitten **Luku**.
 - Tai paina `Ctrl+E` (`Cmd+E` macOS:ssä).
 
 > [!note] Huom
@@ -40,12 +43,9 @@ Vaihtaaksesi *lukutilaan*:
 Vaihtaaksesi *visuaaliseen muokkaukseen*:
 
 - Napsauta näkymänvaihtajaa ![[lucide-edit-3.svg#icon]] muokkaimen oikeassa yläkulmassa.
-- Tai napsauta interaktiivista tilakuvaketta ![[lucide-book-icon.svg#icon]] tai ![[lucide-code-xml.svg#icon]] tilarivissä ja valitse **Visuaalinen muokkaus**.
+- Tai napsauta interaktiivista tilakuvaketta ![[lucide-book-icon.svg#icon]] tai ![[lucide-code-xml.svg#icon]] tilarivissä ja valitse **Muokkaus**.
 - Tai paina `Ctrl+E` (`Cmd+E` macOS:ssä).
 - Tai käytä [[Komentovalikko|komentoa]] **Vaihda luku-/muokkaustilaan**.
-
-> [!note] Huom
-> Oletuksena muokkausnäkymä on asetettu *visuaaliseen muokkaukseen*. Voit muuttaa tämän kohdassa **[[Asetukset]] → Muokkain → Oletusmuokkaustila**.
 
 > [!tip] Monissa tapauksissa visuaalinen muokkaus voi poistaa tarpeen vaihtaa [[#Lukutila|lukutilaan]].
 
@@ -54,16 +54,13 @@ Vaihtaaksesi *visuaaliseen muokkaukseen*:
 *Lähdekooditila* näyttää kaiken Markdown-syntaksin täsmälleen kirjoitetun mukaisena. Käytä sitä, jos suosit tekstiä ilman muotoilua tai tarvitset tarkkaa muotoilun hallintaa.
 
 Vaihtaaksesi *lähdekooditilaan*:
-- Napsauta interaktiivista tilakuvaketta ![[lucide-book-icon.svg#icon]] tai ![[lucide-edit-3.svg#icon]] tilarivissä ja valitse **Lähdekooditila**.
+
+- Napsauta interaktiivista tilakuvaketta ![[lucide-book-icon.svg#icon]] tai ![[lucide-edit-3.svg#icon]] tilarivissä ja valitse **Lähdekoodi**.
+- Tai valitse **Lisää vaihtoehtoja** ![[lucide-more-horizontal.svg#icon]] ja sitten **Lähdekoodi**.
+- Tai käytä [[Komentovalikko|komentoa]] **Vaihda lähdekooditilaan tai pois siitä**.
 
 > [!note] Huom
-> Oletuksena muokkausnäkymä on asetettu *visuaaliseen muokkaukseen*. Vaihda tämä *lähdekooditilaan* kohdassa **[[Asetukset]] → Muokkain → Oletusmuokkaustila**.
-> 
-> Vaihtaaksesi *lähdekooditilaan* voit nyt lisäksi:
-> 
-> - Napsauttaa näkymänvaihtajaa ![[lucide-edit-3.svg#icon]] muistiinpanon oikeassa yläkulmassa.
-> - Tai painaa `Ctrl+E` (`Cmd+E` macOS:ssä).
-> - Tai käyttää [[Komentovalikko|komentoa]] **Vaihda luku-/muokkaustilaan**.
+> Avataksesi uudet välilehdet *lähdekooditilassa* aseta **[[Asetukset]] → Muokkain → Uusien välilehtien oletusnäkymä** arvoon **Lähdekoodi**.
 
 > [!tip] Vaihda *muokkaustilaa*
-> Vaihtaaksesi nopeasti *visuaalisen muokkauksen* ja *lähdekooditilan* välillä voit asettaa [[Pikanäppäimet|pikanäppäimen]] [[Komentovalikko|komennolle]] **Vaihda visuaalisen ja lähdekooditilan välillä**.
+> Vaihtaaksesi nopeasti *visuaalisen muokkauksen* ja *lähdekooditilan* välillä aseta [[Pikanäppäimet|pikanäppäin]] [[Komentovalikko|komennolle]] **Vaihda lähdekooditilaan tai pois siitä**.

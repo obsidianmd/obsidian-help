@@ -138,7 +138,7 @@ Sekundäre Geräte (z. B. dein Handy) empfangen Aktualisierungen vom primären G
 Bestimmte Einstellungen können im laufenden Betrieb neu geladen werden, während andere einen Neustart erfordern:
 
 - **Im laufenden Betrieb neu ladbar**: Die meisten Obsidian-Konfigurationen, einschließlich Tastenkürzel und Eigenschaften, Darstellungseinstellungen und Konfigurationen für bereits aktivierte integrierte Erweiterungen.
-- **Erfordert Neuladen**: CSS-Änderungen (z. B. [[CSS-Bausteine]], [[Darstellung|Themen]]), Diagrammansicht-Konfigurationen und Zustände integrierter Erweiterungen (z. B. Aktivieren/Deaktivieren von Tägliche Notizen).
+- **Erfordert Neuladen**: CSS-Änderungen (z. B. [[CSS-Bausteine]], [[Themen]]), Diagrammansicht-Konfigurationen und Zustände integrierter Erweiterungen (z. B. Aktivieren/Deaktivieren von Tägliche Notizen).
 
 Community-Erweiterungen unterstützen in der Regel kein Neuladen im laufenden Betrieb und erfordern einen Neustart, wenn neue Einstellungen angewendet werden.
 

@@ -10,7 +10,7 @@ Aprèn com enllaçar notes, adjunts i altres fitxers des de les teves notes, uti
 
 Obsidian pot actualitzar automàticament els enllaços interns a la teva cambra forta quan canvies el nom d'un fitxer. Si prefereixes que se't demani confirmació, pots desactivar-ho a:
 
-**[[Configuració]]** → **[[Configuració#Fitxers i Enllaços|Fitxers i Enllaços]]** → **[[Configuració#Sempre actualitza els enllaços interns|Sempre actualitza els enllaços interns]]**.
+**[[Configuració]]** → **[[Configuració#Fitxers i Enllaços|Fitxers i Enllaços]]** → **[[Configuració#Actualitza automàticament els enllaços interns|Sempre actualitza els enllaços interns]]**.
 
 ## Formats compatibles per als enllaços interns
 
@@ -49,6 +49,8 @@ Per crear un enllaç mentre estàs en vista d'edició, utilitza qualsevol dels m
 - Escriu `[[` a l'editor i després selecciona el fitxer al qual vols crear un enllaç.
 - Selecciona text a l'editor i després escriu `[[`.
 - Obre la [[Paleta d'ordres]] i després selecciona Afegeix un enllaç intern.
+
+Per reutilitzar un enllaç, fes clic dret sobre ell i selecciona **Copia l'enllaç**. L'enllaç copiat utilitza el format d'enllaç de la teva arca.
 
 Tot i que pots enllaçar a qualsevol dels [[Formats de fitxer acceptats]], els enllaços a formats de fitxer que no siguin Markdown necessiten incloure una extensió de fitxer, com ara `[[Figure 1.png]]`.
 

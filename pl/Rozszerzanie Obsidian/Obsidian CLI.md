@@ -9,7 +9,7 @@ Wszystko, co możesz zrobić w Obsidian, możesz zrobić z wiersza poleceń. Obs
 ![[obsidian-cli.mp4#interface]]
 
 > [!warning] Wymaga instalatora Obsidian 1.12
-> Korzystanie z CLI wymaga instalatora Obsidian 1.12. Zapoznaj się z [[Aktualizuj Obsidian#Aktualizacje instalatora|przewodnikiem aktualizacji wersji instalatora]].
+> Korzystanie z CLI wymaga instalatora Obsidian 1.12. Zapoznaj się z [[Aktualizuj Obsidian#Aktualizacja instalatora|przewodnikiem aktualizacji wersji instalatora]].
 
 ## Instalacja Obsidian CLI
 
@@ -30,7 +30,7 @@ Obsidian CLI obsługuje zarówno pojedyncze polecenia, jak i terminalowy interfe
 > [!info] Aplikacja Obsidian musi być uruchomiona
 > Obsidian CLI wymaga, aby aplikacja Obsidian była uruchomiona. Jeśli Obsidian nie jest uruchomiony, pierwsze wykonane polecenie uruchomi Obsidian.
 >
-> Szukasz synchronizacji bez aplikacji desktopowej? Zobacz [[Bezobsługowy Sync|Obsidian Headless]].
+> Szukasz synchronizacji bez aplikacji desktopowej? Zobacz [[Obsidian Headless]].
 
 ### Uruchomienie polecenia
 
@@ -534,7 +534,7 @@ inline             # dołącz bez nowej linii
 
 ### `move`
 
-Przenieś lub zmień nazwę pliku (domyślnie: aktywny plik). Automatycznie zaktualizuje [[Łącza wewnętrzne|łącza wewnętrzne]], jeśli jest to włączone w [[Ustawienia#Zawsze aktualizuj łącza wewnętrzne|ustawieniach sejfu]].
+Przenieś lub zmień nazwę pliku (domyślnie: aktywny plik). Automatycznie zaktualizuje [[Łącza wewnętrzne|łącza wewnętrzne]], jeśli jest to włączone w [[Ustawienia#Automatycznie aktualizuj łącza wewnętrzne|ustawieniach sejfu]].
 
 ```bash
 file=<name>        # nazwa pliku
@@ -544,7 +544,7 @@ to=<path>          # (required) folder docelowy lub ścieżka
 
 ### `rename`
 
-Zmień nazwę pliku (domyślnie: aktywny plik). Rozszerzenie pliku jest zachowywane automatycznie, jeśli zostanie pominięte w nowej nazwie. Użyj [[#`move`|move]], aby zmienić nazwę i przenieść plik jednocześnie. Automatycznie zaktualizuje [[Łącza wewnętrzne|łącza wewnętrzne]], jeśli jest to włączone w [[Ustawienia#Zawsze aktualizuj łącza wewnętrzne|ustawieniach sejfu]].
+Zmień nazwę pliku (domyślnie: aktywny plik). Rozszerzenie pliku jest zachowywane automatycznie, jeśli zostanie pominięte w nowej nazwie. Użyj [[#`move`|move]], aby zmienić nazwę i przenieść plik jednocześnie. Automatycznie zaktualizuje [[Łącza wewnętrzne|łącza wewnętrzne]], jeśli jest to włączone w [[Ustawienia#Automatycznie aktualizuj łącza wewnętrzne|ustawieniach sejfu]].
 
 ```bash
 file=<name>        # nazwa pliku
@@ -1088,7 +1088,7 @@ task daily line=3 done             # Oznacz zadanie z dziennika jako ukończone
 
 ## Szablony
 
-Polecenia dla [[Szablony]].
+Polecenia dla [[Wtyczki/Szablony|Szablony]].
 
 ### `templates`
 

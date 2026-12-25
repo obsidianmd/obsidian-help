@@ -6,23 +6,23 @@ aliases:
 L'aplicació mòbil d'Obsidian per a Android porta potents capacitats de presa de notes al teu dispositiu Android. Pots descarregar-la des de [Google Play](https://play.google.com/store/apps/details?id=md.obsidian) o com a [fitxer APK](https://obsidian.md/download).
 Suporta versions d'Android 6.0 i superiors.
 
-Aquesta pàgina cobreix funcionalitats específiques d'Android, incloent-hi ginys, rajoles de Configuració ràpida i dreceres.
+Aquesta pàgina cobreix funcionalitats específiques d'Android, incloent-hi les opcions d'emmagatzematge de les arques, les rajoles de Configuració ràpida i les dreceres d'aplicació. Consulta també [[Widgets]] i [[Captura ràpida]].
 
 ## Sincronització
 
 Per sincronitzar les teves notes amb Obsidian a Android, consulta [[Sincronitza les teves notes entre dispositius]].
 
-## Ubicació de la cambra forta
+## Ubicació de l'Arca
 
-Quan inicies Obsidian a Android, se't demanarà que escullis on s'han d'emmagatzemar les dades de la teva cambra forta. Pots escollir **emmagatzematge del dispositiu** (recomanat) o **emmagatzematge de l'aplicació**.
+Quan inicies Obsidian a Android, se't demanarà que escullis on s'han d'emmagatzemar les dades de la teva arca. Pots escollir **emmagatzematge del dispositiu** (recomanat) o **emmagatzematge de l'aplicació**.
 
 ### Emmagatzematge del dispositiu
 
-Amb l'opció d'**emmagatzematge del dispositiu**, les teves dades s'emmagatzemen en una ubicació compartida al teu dispositiu. Això permet que la teva cambra forta d'Obsidian sigui accessible per altres aplicacions i serveis, com ara eines de [[Sincronitza les teves notes entre dispositius|sincronització]] de tercers.
+Amb l'opció d'**emmagatzematge del dispositiu**, les teves dades s'emmagatzemen en una ubicació compartida al teu dispositiu. Això permet que la teva arca d'Obsidian sigui accessible per altres aplicacions i serveis, com ara eines de [[Sincronitza les teves notes entre dispositius|sincronització]] de tercers.
 
 Aquesta és l'opció recomanada perquè ofereix millor compatibilitat amb eines de sincronització i assegura que les teves dades persisteixin fins i tot si desintal·les l'aplicació. No obstant això, aquesta opció requereix permisos addicionals per accedir als fitxers del teu dispositiu.
 
-A causa de limitacions d'Android, Obsidian sol·licitarà accés a "Tots els fitxers" per funcionar de manera fiable. Google recomana això per a aplicacions com Obsidian que es consideren "aplicacions de gestió de documents". [Aprèn'n més](https://developer.android.com/training/data-storage/manage-all-files).
+A causa de limitacions d'Android, Obsidian sol·licitarà accés a "Tots els fitxers" per funcionar de manera fiable. Google recomana això per a aplicacions com Obsidian que es consideren "aplicacions de gestió de documents". [Aprèn-ne més](https://developer.android.com/training/data-storage/manage-all-files).
 
 L'aplicació només utilitza aquest permís per ajudar-te a accedir a les teves dades al teu dispositiu. Les teves dades mai són accessibles per a nosaltres. Per saber més sobre com protegim les teves dades i assegurem la teva privacitat, visita la nostra [pàgina de Seguretat](https://obsidian.md/security).
 
@@ -35,58 +35,7 @@ Aquesta és una bona opció si no utilitzes cap eina de sincronització externa 
 Amb aquesta opció pots utilitzar [[Introducció a Obsidian Sync|Obsidian Sync]] i connectors de sincronització de tercers disponibles a través dels [[Connectors de la comunitat]], però no pots utilitzar eines com Syncthing que depenen de l'emmagatzematge compartit.
 
 > [!warning] Desinstal·lar Obsidian suprimirà les teves notes locals si utilitzes l'emmagatzematge de l'aplicació
-> Si utilitzes l'opció d'**Emmagatzematge de l'aplicació**, les dades de la teva cambra forta local se suprimiran si desintal·les l'aplicació. Les dades de la teva cambra forta d'Obsidian en altres dispositius no se suprimiran.
-
-## Ginys
-
-Obsidian per a Android ofereix diverses opcions de ginys per accedir ràpidament a les teves cambres fortes i notes des de la pantalla d'inici. Els ginys disponibles inclouen:
-
-- **Veure nota** — Mostra una nota i el seu contingut a la pantalla d'inici. El giny renderitza el format Markdown comú, amaga les metadades inicials i es limita a 500 línies. Toca el giny per obrir la nota seleccionada.
-- **Nota nova** — Crear una nota nova a una cambra forta.
-- **Nota diària** — Obrir la nota diària d'avui.
-- **Cerca** — Obrir la cerca a una cambra forta.
-- **Obrir Obsidian** — Llançar l'aplicació Obsidian.
-
-### Afegir un giny
-
-1. Toca i mantén premuda una àrea buida de la pantalla d'inici.
-2. Selecciona **Ginys**.
-3. Cerca Obsidian i selecciona el giny que vulguis afegir.
-
-> [!note] Nota
-> Els ginys d'Obsidian es poden redimensionar i per defecte són de 2x1. Per redimensionar un giny, toca'l i mantén-lo premut, després arrossega les nanses de redimensionament.
-
-Pots afegir múltiples ginys del mateix tipus per obrir notes diferents o executar cerques diferents.
-
-### Personalització dels ginys
-
-Per configurar un giny, toca'l i mantén-lo premut a la pantalla d'inici, després selecciona **Edita** o **Configura**.
-
-> [!note] Nota
-> Quan seleccionis una cambra forta, escull-ne una de la llista, o selecciona **Cambra forta oberta actualment** per utilitzar la cambra forta que estigui oberta quan facis servir el giny.
->
-> **Cambra forta oberta actualment** està disponible per als ginys de Nota nova, Nota diària i Cerca.
->
-> ![[android-currently-open-vault-selection.png|400]]
-
-Opcions de configuració del giny **Veure nota**:
-
-![[android-view-note-configuration.png|400]]
-
-Opcions de configuració del giny **Nota nova**:
-
-![[android-new-note-configuration.png|400]]
-
-Opcions de configuració del giny **Nota diària**:
-
-![[android-daily-note-configuration.png|400]]
-
-Opcions de configuració del giny **Cerca**:
-
-![[android-search-configuration.png|400]]
-
-> [!note] Actualització des d'una versió anterior
-> Els ginys creats en una versió anterior poden mostrar **Toca per obrir Obsidian una vegada per actualitzar**. Obre Obsidian per acabar d'actualitzar-los.
+> Si utilitzes l'opció d'**Emmagatzematge de l'aplicació**, les dades de la teva arca local se suprimiran si desinstal·les l'aplicació. Les dades de la teva arca d'Obsidian en altres dispositius no se suprimiran.
 
 ## Rajoles de Configuració ràpida
 
@@ -94,6 +43,7 @@ Requereix Android 7.0 o superior.
 
 Afegeix una rajola de Configuració ràpida d'Obsidian per accedir ràpidament a l'aplicació des del panell de notificacions.
 
+- **Captura ràpida 1–4** — Obrir [[Captura ràpida]] amb una ubicació de captura o un tipus de captura configurat.
 - **Obrir nota** — Obrir una nota específica.
 - **Nota nova** — Crear una nota nova.
 - **Nota diària** — Obrir la nota diària d'avui.
@@ -103,7 +53,7 @@ Afegeix una rajola de Configuració ràpida d'Obsidian per accedir ràpidament a
 > [!note] Nota
 > Només pots afegir una rajola de Configuració ràpida de cada tipus.
 
-Les rajoles utilitzen les mateixes opcions que els ginys corresponents. La rajola **Obrir nota** inclou **Cambra forta**, **Nota** i **Obrir a**, però no les opcions de visualització de Veure nota.
+Les rajoles utilitzen les mateixes opcions que els ginys corresponents. La rajola **Obrir nota** inclou **Arca**, **Nota** i **Obrir a**, però no les opcions de visualització de Veure nota.
 
 ### Afegir una rajola
 
@@ -112,7 +62,7 @@ Les rajoles utilitzen les mateixes opcions que els ginys corresponents. La rajol
 3. Cerca una rajola d'Obsidian i arrossega-la on vulguis.
 4. Per configurar una rajola, toca-la i mantén-la premuda.
 
-Les rajoles de Nota nova, Nota diària i Cerca funcionen tan bon punt les afegeixes. Tocar-ne una executa la seva acció en lloc d'obrir la seva configuració, utilitzant la cambra forta oberta actualment tret que hagis escollit una cambra forta específica. Eliminar una rajola esborra la seva configuració.
+Les rajoles de Nota nova, Nota diària i Cerca funcionen tan bon punt les afegeixes. Tocar-ne una executa la seva acció en lloc d'obrir la seva configuració, utilitzant l'arca oberta actualment tret que hagis escollit una arca específica. Eliminar una rajola esborra la seva configuració.
 
 ![[android-tiles.png|400]]
 
@@ -120,7 +70,7 @@ Les rajoles de Nota nova, Nota diària i Cerca funcionen tan bon punt les afegei
 
 Requereix Android 7.1 o superior.
 
-Obsidian proporciona dreceres d'aplicació que pots accedir de diverses maneres:
+Obsidian proporciona dreceres d'aplicació a les quals pots accedir de diverses maneres:
 
 - Toca i mantén premuda la icona de l'aplicació Obsidian.
 - Arrossega una drecera a la pantalla d'inici.
@@ -128,10 +78,10 @@ Obsidian proporciona dreceres d'aplicació que pots accedir de diverses maneres:
 
 Dreceres disponibles:
 
-- **Nota nova** — Crear una nota nova a la teva cambra forta.
-- **Gestiona les cambres fortes** — Obrir el selector de cambres fortes per canviar de cambra forta.
-- **Avui** — Obrir la nota diària d'avui. (Requereix el connector principal Notes diàries)
-- **Nota única nova** — Crear una nota única nova. (Requereix el connector principal Creador de notes úniques)
+- **Nota nova** — Crear una nota nova a la teva arca.
+- **Gestiona les arques** — Obrir el selector d'arques per canviar d'arca.
+- **Avui** — Obrir la nota diària d'avui. (Requereix el connector bàsic Notes diàries)
+- **Nota única nova** — Crear una nota única nova. (Requereix el connector bàsic Creador de notes úniques)
 
 ![[android-app-shortcuts.png|400]]
 

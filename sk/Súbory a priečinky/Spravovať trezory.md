@@ -78,4 +78,4 @@ Ak chcete použiť rovnaké nastavenia v inom trezore, pomocou vášho preferova
 Na aplikovanie zmien môže byť potrebné reštartovať Obsidian.
 
 > [!note] Kde nájdem priečinok `.obsidian`?
-> Väčšina operačných systémov predvolene skrýva priečinky začínajúce bodkou (`.`). Viac informácií o priečinku `.obsidian` a o tom, ako k nemu pristupovať, nájdete v častiach [[Ako Obsidian ukladá dáta#Nastavenia trezoru|nastavenia trezoru]] a [[Konfiguračný priečinok|konfiguračné priečinky]].
+> Väčšina operačných systémov predvolene skrýva priečinky začínajúce bodkou (`.`). Viac informácií o priečinku `.obsidian` a o tom, ako k nemu pristupovať, nájdete v častiach [[Ako Obsidian ukladá dáta#Nastavenia trezora|nastavenia trezoru]] a [[Konfiguračný priečinok|konfiguračné priečinky]].

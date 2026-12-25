@@ -36,7 +36,7 @@ Para abrir um arquivo Markdown:
 
 Você também pode usar o menu **Abrir com** do seu sistema operacional e selecionar **Obsidian**. Para abrir arquivos Markdown no Obsidian por padrão, defina-o como o aplicativo padrão para arquivos `.md`.
 
-Incorporações de imagens e links para outros arquivos locais são resolvidos relativamente à pasta do arquivo Markdown. Use [[Sumário]] para navegar pelos cabeçalhos e [[Links de saída]] para explorar arquivos vinculados.
+Incorporações de imagens e links para outros arquivos locais são resolvidos relativamente à pasta do arquivo Markdown. Use [[Sumário|Esboço]] para navegar pelos cabeçalhos e [[Links de saída]] para explorar arquivos vinculados.
 
 ### Pré-visualizar arquivos com Quick Look
 

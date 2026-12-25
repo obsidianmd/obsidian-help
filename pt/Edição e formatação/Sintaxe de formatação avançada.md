@@ -21,7 +21,7 @@ Pode criar tabelas usando barras verticais (`|`) para separar colunas e hífenes
 
 Embora as barras verticais em ambos os lados da tabela sejam opcionais, é recomendável incluí-las para melhor legibilidade.
 
-> [!tip] Na _Pré-visualização em direto_, pode clicar com o botão direito numa tabela para adicionar ou eliminar colunas e linhas. Também pode ordená-las e movê-las usando o menu de contexto.
+> [!tip] Na _Pré-visualização em direto_, pode clicar com o botão direito numa tabela para adicionar ou eliminar colunas e linhas. Também pode ordená-las e movê-las usando o menu de contexto. Para eliminar a tabela inteira, coloque o cursor numa célula e execute **Tabela: Eliminar tabela** a partir da [[Paleta de comando|paleta de comandos]].
 
 Pode inserir uma tabela usando o comando **Inserir tabela** a partir da [[Paleta de comando|Paleta de Comandos]] ou clicando com o botão direito e selecionando _Inserir → Tabela_. Isto dará uma tabela básica e editável:
 

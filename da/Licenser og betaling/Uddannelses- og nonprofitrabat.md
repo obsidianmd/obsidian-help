@@ -37,7 +37,7 @@ Tak fordi du var en early bird! Ingen af disse rabatter kan kombineres med early
 Hvis du allerede er early bird, er der generelt ingen grund til at ansøge om rabatter. Men husk at early bird-priser er separate for Sync og Publish, så hvis du missede early bird-priser for en af dem, kan du stadig ønske at ansøge om en rabat.
 
 **Hvad hvis min uddannelses- eller nonprofitorganisation ikke udleverer en e-mailadresse?**
-I så fald kan du sende andre former for verificering som studiekort, karakterudskrift eller medarbejder-ID-kort til [[Hjælp og support#Contact Obsidian support|Obsidian support]]. Sørg for også at inkludere din Obsidian konto-e-mailadresse. Vores team vil gennemgå din ansøgning og vende tilbage til dig. Tak for din tålmodighed!
+I så fald kan du sende andre former for verificering som studiekort, karakterudskrift eller medarbejder-ID-kort til [[Hjælp og support#Kontakt Obsidian support|Obsidian support]]. Sørg for også at inkludere din Obsidian konto-e-mailadresse. Vores team vil gennemgå din ansøgning og vende tilbage til dig. Tak for din tålmodighed!
 
 ### Refusioner
 

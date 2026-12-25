@@ -12,16 +12,16 @@ Obsidian có thể sử dụng các định dạng sao lưu `.bear2bk` hoặc `A
 ### iOS
 
 1. Mở Bear.
-2. Đi tới **Settings** → **Advanced** → **Share Application Data**.
+2. Đi tới **Cài đặt** → **Nâng cao** → **Chia sẻ dữ liệu ứng dụng**.
 3. Chọn vị trí cho tệp sao lưu của bạn.
 4. Bây giờ bạn sẽ có một tệp `ApplicationData.zip` chứa tất cả ghi chú của bạn.
 
 ### macOS
 
 1. Mở Bear.
-2. Đi tới **File** → **Backup notes**.
+2. Đi tới **Tệp** → **Sao lưu ghi chú**.
 3. Chọn vị trí cho tệp sao lưu của bạn.
-4. Nhấp **Export notes**.
+4. Nhấp **Xuất ghi chú**.
 5. Bây giờ bạn sẽ có một tệp `.bear2bk` chứa tất cả ghi chú của bạn.
 
 ## Nhập dữ liệu Bear vào Obsidian
@@ -29,9 +29,9 @@ Obsidian có thể sử dụng các định dạng sao lưu `.bear2bk` hoặc `A
 Bạn sẽ cần plugin [[Trình nhập]] chính thức của Obsidian, bạn có thể [cài đặt tại đây](obsidian://show-plugin?id=obsidian-importer).
 
 1. Mở **[[Cài đặt]]**.
-2. Đi tới **Phần mở rộng từ cộng đồng** và [cài đặt Trình nhập](obsidian://show-plugin?id=obsidian-importer).
+2. Đi tới **Plugin cộng đồng** và [cài đặt Trình nhập](obsidian://show-plugin?id=obsidian-importer).
 3. Kích hoạt plugin Trình nhập.
-4. Mở plugin **Trình nhập** bằng bảng lệnh hoặc biểu tượng trên thanh công cụ.
+4. Mở Trình nhập trong Cài đặt hoặc bằng [[Khay lệnh]].
 5. Trong **Định dạng tệp** chọn **Bear (.bear2bk, .zip)**.
 6. Chọn vị trí tệp sao lưu Bear của bạn.
 7. Chọn **Nhập** để xem lại mẫu được tạo và xem trước các ví dụ từ ghi chú của bạn.
@@ -41,4 +41,4 @@ Bạn sẽ cần plugin [[Trình nhập]] chính thức của Obsidian, bạn c�
 
 Sử dụng [[Mẫu trình nhập|mẫu Trình nhập]] để cấu hình đầy đủ cách dữ liệu Bear của bạn được nhập.
 
-![[Mẫu trình nhập#Variables]]
+![[Mẫu trình nhập#Biến]]

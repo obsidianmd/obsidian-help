@@ -6,7 +6,7 @@ aliases:
 De mobiele Obsidian-app voor Android brengt krachtige mogelijkheden voor het maken van notities naar je Android-apparaat. Je kunt deze downloaden via [Google Play](https://play.google.com/store/apps/details?id=md.obsidian) of als een [APK-bestand](https://obsidian.md/download).
 De app ondersteunt Android versie 6.0 en hoger.
 
-Deze pagina behandelt Android-specifieke functies, waaronder widgets, tegels voor Snelle instellingen en snelkoppelingen.
+Deze pagina behandelt Android-specifieke functies, waaronder opties voor kluisopslag, tegels voor Snelle instellingen en app-snelkoppelingen. Zie ook [[Widgets]] en [[Snel vastleggen]].
 
 ## Synchronisatie
 
@@ -37,66 +37,16 @@ Met deze optie kun je [[Introductie tot Obsidian Sync|Obsidian Sync]] en synchro
 > [!warning] Het verwijderen van Obsidian wist je lokale notities als je appopslag gebruikt
 > Als je de optie **Appopslag** gebruikt, worden je lokale kluisgegevens verwijderd wanneer je de app verwijdert. Je Obsidian-kluisgegevens op andere apparaten worden niet verwijderd.
 
-## Widgets
-
-Obsidian voor Android biedt verschillende widgetopties om snel toegang te krijgen tot je kluizen en notities vanaf je startscherm. Beschikbare widgets zijn:
-
-- **Notitie bekijken** — Toon een notitie en de inhoud ervan op je startscherm. De widget rendert veelgebruikte Markdown-opmaak, verbergt voormetadata en beperkt tot 500 regels. Tik op de widget om de geselecteerde notitie te openen.
-- **Nieuwe notitie** — Maak een nieuwe notitie aan in een kluis.
-- **Dagnotitie** — Open de dagelijkse notitie van vandaag.
-- **Zoeken** — Open zoeken in een kluis.
-- **Obsidian openen** — Start de Obsidian-app.
-
-### Een widget toevoegen
-
-1. Tik en houd een leeg gebied op je startscherm ingedrukt.
-2. Selecteer **Widgets**.
-3. Zoek Obsidian en selecteer vervolgens de widget die je wilt toevoegen.
-
-> [!note] Opmerking
-> Obsidian-widgets kunnen worden aangepast in grootte en zijn standaard 2x1. Om een widget te verkleinen of te vergroten, tik je erop en houd je deze ingedrukt, en sleep je vervolgens de formaatgrepen.
-
-Je kunt meerdere widgets van hetzelfde type toevoegen om verschillende notities te openen of verschillende zoekopdrachten uit te voeren.
-
-### Widgets aanpassen
-
-Om een widget te configureren, tik je erop en houd je deze ingedrukt op je startscherm, en selecteer je vervolgens **Bewerken** of **Configureren**.
-
-> [!note] Opmerking
-> Bij het selecteren van een kluis kun je er een uit de lijst kiezen, of **Momenteel geopende kluis** selecteren om de kluis te gebruiken die open is wanneer je de widget gebruikt.
->
-> **Momenteel geopende kluis** is beschikbaar voor de widgets Nieuwe notitie, Dagnotitie en Zoeken.
->
-> ![[android-currently-open-vault-selection.png|400]]
-
-Configuratieopties voor de widget **Notitie bekijken**:
-
-![[android-view-note-configuration.png|400]]
-
-Configuratieopties voor de widget **Nieuwe notitie**:
-
-![[android-new-note-configuration.png|400]]
-
-Configuratieopties voor de widget **Dagnotitie**:
-
-![[android-daily-note-configuration.png|400]]
-
-Configuratieopties voor de widget **Zoeken**:
-
-![[android-search-configuration.png|400]]
-
-> [!note] Upgraden vanaf een eerdere versie
-> Widgets die in een eerdere versie zijn aangemaakt, kunnen **Tik om Obsidian eenmaal te openen om bij te werken** tonen. Open Obsidian om het bijwerken te voltooien.
-
 ## Tegels voor Snelle instellingen
 
 Vereist Android 7.0 of hoger.
 
 Voeg een Obsidian-tegel voor Snelle instellingen toe voor snelle toegang tot de app vanuit je meldingenscherm.
 
+- **Snel vastleggen 1–4** — Open [[Snel vastleggen]] met een ingestelde vastleglocatie of een ingesteld vastlegtype.
 - **Notitie openen** — Open een specifieke notitie.
 - **Nieuwe notitie** — Maak een nieuwe notitie aan.
-- **Dagnotitie** — Open de dagelijkse notitie van vandaag.
+- **Dagnotitie** — Open de dagnotitie van vandaag.
 - **Zoeken** — Open zoeken.
 - **Obsidian openen** — Start de Obsidian-app.
 
@@ -122,7 +72,7 @@ Vereist Android 7.1 of hoger.
 
 Obsidian biedt app-snelkoppelingen die op verschillende manieren toegankelijk zijn:
 
-- Tik en houd het Obsidian-app-pictogram ingedrukt.
+- Tik op het icoon van de Obsidian-app en houd het ingedrukt.
 - Sleep een snelkoppeling naar je startscherm.
 - Zoek naar Obsidian in je launcher.
 
@@ -130,7 +80,7 @@ Beschikbare snelkoppelingen:
 
 - **Nieuwe notitie** — Maak een nieuwe notitie aan in je kluis.
 - **Kluizen beheren** — Open de kluiskiezer om van kluis te wisselen.
-- **Vandaag** — Open de dagelijkse notitie van vandaag. (Vereist de kernplug-in Dagnotities)
+- **Vandaag** — Open de dagnotitie van vandaag. (Vereist de kernplug-in Dagnotities)
 - **Nieuwe unieke notitie** — Maak een nieuwe unieke notitie aan. (Vereist de kernplug-in Uniekenotitiesmaker)
 
 ![[android-app-shortcuts.png|400]]

@@ -87,8 +87,8 @@ Niezależnie od tego, czy jesteś ofiarą, czy świadkiem naruszenia naszego [[K
 
 Zgłoś incydent na jednym z następujących kanałów społeczności:
 
-- [[Kodeks postępowania społeczności#Zgłoszenie na Discordzie|Zgłoszenie na Discordzie]]
-- [[Kodeks postępowania społeczności#Zgłoszenie na forum|Zgłoszenie na forum]]
+- [[Kodeks postępowania społeczności#Zgłaszanie na Discordzie|Zgłoszenie na Discordzie]]
+- [[Kodeks postępowania społeczności#Zgłaszanie na forum|Zgłoszenie na forum]]
 
 ## Wkład w rozwój Obsidian
 

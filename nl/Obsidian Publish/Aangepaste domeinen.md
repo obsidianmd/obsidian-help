@@ -17,35 +17,35 @@ Je kunt een aangepast domein of subdomein instellen voor je [[Inleiding tot Obsi
 
 De eenvoudigste manier om een aangepast domein of subdomein in te stellen is door een [CloudFlare](https://cloudflare.com)-account aan te maken en CloudFlare de DNS van je domein te laten beheren.
 
-De volgende stappen gebruiken CloudFlare om een aangepast domein te configureren voor je Obsidian Publish-site, ofwel met een hoofddomein (`mijnsite.com`) of een subdomein (`notities.mijnsite.com`).
+De volgende stappen gebruiken CloudFlare om een aangepast domein te configureren voor je Obsidian Publish-site, ofwel met een hoofddomein (`mysite.com`) of een subdomein (`notes.mysite.com`).
 
 > [!important] Belangrijk
 > CloudFlare is de **enige officieel ondersteunde provider** voor het instellen van aangepaste domeinen. Het gebruik van de volgende instructies met andere providers zal waarschijnlijk niet werken.
 
 **CloudFlare:**
 
-1. Open Cloudflare voor het domein waar je je Publish-site wilt hosten, zoals `mijnsite.com`, zelfs als je een subdomein wilt zoals `notities.mijnsite.com`.
-2. Ga naar **DNS** en klik op **Add Record**.
+1. Open Cloudflare voor het domein waar je je Publish-site wilt hosten, zoals `mysite.com`, zelfs als je een subdomein wilt zoals `notes.mysite.com`.
+2. Ga naar **DNS** en klik op **Record toevoegen**.
 3. Selecteer **CNAME**.
-4. Voer bij **name** je domein of subdomein in, bijvoorbeeld `notities.mijnsite.com`.
-5. Voer bij **target** `publish-main.obsidian.md` in. Voeg je persoonlijke sub-URL niet toe aan deze waarde. Obsidian Publish regelt dit vanuit je configuratie.
-6. Zorg ervoor dat **proxy status** is ingeschakeld. Dit zou standaard ingeschakeld moeten zijn.
+4. Voer bij **naam** je domein of subdomein in, bijvoorbeeld `notes.mysite.com`.
+5. Voer bij **doel** `publish-main.obsidian.md` in. Voeg je persoonlijke sub-URL niet toe aan deze waarde. Obsidian Publish regelt dit vanuit je configuratie.
+6. Zorg ervoor dat **proxystatus** is ingeschakeld. Dit zou standaard ingeschakeld moeten zijn.
 7. Ga naar **SSL/TLS** en stel de SSL/TLS-versleutelingsmodus in op "Full" om het SSL/TLS-certificaat automatisch te configureren.
 
 > [!note] Opmerking
-> Om zowel `mijnsite.com` als `www.mijnsite.com` door te verwijzen naar Obsidian Publish, moet je een [Page Rule](https://support.cloudflare.com/hc/en-us/articles/200172336-Creating-Page-Rules) aanmaken met de volgende instellingen:
+> Om zowel `mysite.com` als `www.mysite.com` door te verwijzen naar Obsidian Publish, moet je een [paginaregel](https://support.cloudflare.com/hc/en-us/articles/200172336-Creating-Page-Rules) aanmaken met de volgende instellingen:
 >
-> - URL match: `www.mijnsite.com/*`
-> - Forward URL - 301 Permanent Redirect
-> - Redirect URL: `https://mijnsite.com/$1`
+> - URL-patroon: `www.mysite.com/*`
+> - URL doorverwijzen - 301 Permanente doorverwijzing
+> - Bestemmings-URL: `https://mysite.com/$1`
 >
-> Nadat je de paginaregel hebt aangemaakt, maak je een CNAME-record aan voor `www.mijnsite.com` op dezelfde manier als voor `mijnsite.com`.
+> Nadat je de paginaregel hebt aangemaakt, maak je een CNAME-record aan voor `www.mysite.com` op dezelfde manier als voor `mysite.com`.
 
 **Obsidian:**
 
 1. Open Obsidian op je computer.
-2. Klik in de [[Werkbalk]] aan de linkerkant op **Wijzigingen publiceren** ![[lucide-send.svg#icon]].
-3. Selecteer onder **Wijzigingen publiceren** de optie **Verander site-opties** ![[lucide-cog.svg#icon]].
+2. Open het [[Opdrachtenpaneel]] en voer **Publiceren: Publiceer veranderingen** uit.
+3. Selecteer onder **Publiceer veranderingen** de optie **Verander site-opties** ![[lucide-cog.svg#icon]].
 4. Selecteer naast **Aangepast domein** de optie **Configureren**.
 5. Voer bij **Aangepaste URL** de URL naar je domein of subdomein in. Zorg ervoor dat je geen `www.` in het veld voor de aangepaste URL plaatst.
 
@@ -58,9 +58,9 @@ Je kunt ook SSL/TLS instellen voor je aangepaste domein door je eigen webserver 
 
 Als je al een website host onder je domein of subdomein, kun je ook deze optie gebruiken en je website zo instellen dat je Obsidian Publish-site wordt geladen onder een specifiek URL-pad, in plaats van de volledige site te hosten.
 
-Proxy alle verzoeken onder dat URL-pad naar `https://publish.obsidian.md/serve?url=mijnsite.com/mijn-notities/...` en configureer de site-instellingen in Obsidian met hetzelfde URL-pad, door **Aangepaste URL** in te stellen op `mijnsite.com/mijn-notities`.
+Stuur alle verzoeken onder dat URL-pad via de proxy door naar `https://publish.obsidian.md/serve?url=mysite.com/my-notes/...` en configureer de site-instellingen in Obsidian met hetzelfde URL-pad, door **Aangepaste URL** in te stellen op `mysite.com/my-notes`.
 
-Je kunt Obsidian Publish ook instellen als een sub-URL van een site die je bezit. Bijvoorbeeld `https://mijnsite.com/mijn-notities/`. Hiervoor moet je je eigen server hosten en alle verzoeken doorsturen naar onze server op `https://publish.obsidian.md/`.
+Je kunt Obsidian Publish ook instellen als een sub-URL van een site die je bezit. Bijvoorbeeld `https://mysite.com/my-notes/`. Hiervoor moet je je eigen server hosten en alle verzoeken via de proxy doorsturen naar onze server op `https://publish.obsidian.md/`.
 
 De volgende voorbeelden van proxyconfiguraties zijn niet uitputtend, maar bieden veelgebruikte methoden voor deze implementatie.
 
@@ -77,7 +77,7 @@ location /my-notes {
 ```
 
 
-Sommige gebruikers hebben gemeld dat het toevoegen van `$request_uri` aan de proxy pass nodig kan zijn:
+Sommige gebruikers hebben gemeld dat het toevoegen van `$request_uri` aan `proxy_pass` nodig kan zijn:
 
 ```nginx
 location /my-notes {
@@ -113,7 +113,7 @@ Configureer in `netlify.toml` [omleidingen](https://docs.netlify.com/routing/red
 
 ### Vercel
 
-Configureer in `vercel.json` [rewrites](https://vercel.com/docs/configuration#project/rewrites):
+Configureer in `vercel.json` [regels voor het herschrijven van URL's](https://vercel.com/docs/configuration#project/rewrites):
 
 ```json
 {
@@ -175,7 +175,7 @@ http:
 
 ### Ondersteunde HTTP X-Headers
 
-Als je proxyservice geen querypaden toestaat, kun je `https://publish.obsidian.md/` gebruiken met een aangepaste header `x-obsidian-custom-domain` ingesteld op je site-URL `mijnsite.com/mijn-subpad`.
+Als je proxyservice geen querypaden toestaat, kun je `https://publish.obsidian.md/` gebruiken met een aangepaste header `x-obsidian-custom-domain` ingesteld op je site-URL `mysite.com/my-subpath`.
 
 ## Oude site doorverwijzen naar aangepast domein
 

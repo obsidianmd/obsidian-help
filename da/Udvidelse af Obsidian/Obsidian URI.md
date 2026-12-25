@@ -23,6 +23,7 @@ Parameteren `action` er den kommando, som du have udført. De tilgængelige komm
 - `unique` for at oprette en ny unik note
 - `search` for at åbne søgefunktionen
 - `choose-vault` for at åbne boksadministratoren
+- `capture` for at åbne Hurtig optagelse (kun mobil).
 
 
 > [!warning] Kodning
@@ -55,7 +56,7 @@ Obsidian kan opbygge en `open` URI for den aktive note, så du ikke selv behøve
 
 Du kan kopiere Obsidian URL'en på følgende måder:
 
-- I [[Kommandopalet|kommandopaletten]] vælger du **Kopiér Obsidian-URL til den aktuelle fil**.
+- I [[Fastgjorte kommandoer|kommandopaletten]] vælger du **Kopiér Obsidian-URL til den aktuelle fil**.
 - I noten vælger du **Flere muligheder** ![[lucide-more-horizontal.svg#icon]] og derefter **Kopiér sti → som Obsidian-URL**. Se [[Flere muligheder-menu]].
 - På desktop kan du højreklikke på en fil i [[Stifinder|stifinder]] og derefter vælge **Kopiér sti → som Obsidian-URL**.
 
@@ -123,7 +124,7 @@ Kommandoen `daily` accepterer de samme parametre som `new` kommandoen.
 
 ## Unik note
 
-Kommandoen `unique` opretter en ny unik note i boksen. Pluginnet [[Plugins/Unik noteopretter|Unik noteopretter]] skal være aktiveret.
+Kommandoen `unique` opretter en ny unik note i boksen. Pluginnet [[Unik noteopretter]] skal være aktiveret.
 
 ### Eksempler
 
@@ -163,6 +164,29 @@ Kommandoen `choose-vault` åbner [[Administrer bokse|boksadministratoren]].
 ### Eksempler
 
 - `obsidian://choose-vault`
+
+## Hurtig optagelse
+
+Kommandoen `capture` åbner [[Hurtig indfangning|Hurtig optagelse]] på mobil. Kræver iOS eller iPadOS 26 eller nyere, eller Android 8.0 eller nyere.
+
+### Eksempler
+
+- `obsidian://capture`
+  Dette åbner Hurtig optagelse til tekstindfangning med din senest brugte optagelsesplacering.
+- `obsidian://capture?type=text&location=Inbox`
+  Dette åbner Hurtig optagelse til tekstindfangning til optagelsesplaceringen med navnet `Inbox`.
+- `obsidian://capture?type=voice&location=Daglige%20noter`
+  Dette åbner Hurtig optagelse og starter stemmeoptagelse til optagelsesplaceringen med navnet `Daglige noter`.
+- `obsidian://capture?type=showNewLocation`
+  Dette åbner Hurtig optagelse direkte med formularen til ny optagelsesplacering.
+
+### Parametre
+
+- `type` (valgfri) bestemmer optagelsestilstanden.
+  - `type=text` (standard) åbner tekstindfangning.
+  - `type=voice` åbner stemmeoptagelse og starter optagelse.
+  - `type=showNewLocation` åbner formularen til ny optagelsesplacering.
+- `location` (valgfri) navnet på en gemt optagelsesplacering. Ignoreres, når `type=showNewLocation`.
 
 ## Integration med Hook
 

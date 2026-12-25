@@ -18,11 +18,31 @@ Você pode adicionar anexos ao seu cofre de várias maneiras. Apenas [[Formatos 
  > [!todo]- Baixar anexos para a pasta do cofre
  > Você pode baixar um anexo diretamente para o seu cofre, por exemplo, se você [[Importar notas#Mais formatos|importar do seu navegador]], ou de outros aplicativos que salvam arquivos diretamente no seu sistema de arquivos.
 
+## Adicionar um anexo no celular
+
+Ao editar uma nota, selecione **Inserir anexo** ![[lucide-paperclip.svg#icon]] na [[Teclado#Barra de ferramentas do editor|barra de ferramentas do editor]] e escolha o que adicionar:
+
+- **Arquivos** — Escolha arquivos do seu dispositivo.
+- **Desenho** — Desenhe com caneta, marcador e borracha. No Android, necessita da versão 7 ou posterior.
+- **Digitalizar** — Digitalize documentos em papel com sua câmera. No Android, necessita dos serviços do Google Play.
+- **Câmera** — Tire uma foto.
+- **Fotos** — Escolha uma ou mais fotos da sua biblioteca.
+
+O Obsidian salva o arquivo na localização padrão de anexos e o incorpora na nota.
+
+### Desenhar
+
+Os desenhos são salvos como imagens. O Obsidian adiciona `#invert` à incorporação, para que a tinta preta permaneça legível no modo escuro. Veja [[Incorporar arquivos#Inverter uma imagem no modo escuro|Inverter uma imagem no modo escuro]].
+
+### Digitalizar um documento
+
+Após digitalizar as páginas, escolha **Salvar como PDF** para mantê-las em um único arquivo, ou **Salvar como imagens** para salvar cada página separadamente.
+
 ## Alterar a localização padrão de anexos
 
 Por padrão, os anexos são adicionados à raiz do seu cofre.
 
-Você pode alterar a localização padrão de anexos em **[[Configurações]] → Arquivos e Links → Pasta padrão para salvar novos arquivos**.
+Você pode alterar a localização padrão de anexos em **[[Configurações]] → Arquivos e links → Pasta padrão para salvar novos arquivos**.
 
 - **Raiz do cofre** adiciona o anexo à raiz do seu cofre.
 - **Na pasta especificada abaixo** adiciona o anexo a uma pasta especificada.

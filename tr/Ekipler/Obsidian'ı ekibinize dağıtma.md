@@ -23,7 +23,7 @@ Bu konularla ilgili güvenlik soruları için lütfen [[Ekipler için güvenlik 
 
 ### Yapılandırma klasörleri
 
-[[Yapılandırma klasörü]], bir Obsidian [[Sözlük#Kasa|kasasının]] uygulama ayarlarını sakladığı yerdir. Varsayılan olarak bu klasör `.obsidian` olarak adlandırılır, ancak tercihinize göre [[Yapılandırma klasörü#Yapılandırma klasörünüzü değiştirin|yapılandırma klasörünün adını değiştirme]] esnekliğine sahipsiniz.
+[[Yapılandırma klasörü]], bir Obsidian [[Sözlük#Kasa|kasasının]] uygulama ayarlarını sakladığı yerdir. Varsayılan olarak bu klasör `.obsidian` olarak adlandırılır, ancak tercihinize göre [[Yapılandırma klasörü#Yapılandırma klasörünüzü değiştirme|yapılandırma klasörünün adını değiştirme]] esnekliğine sahipsiniz.
 
 Ekibinizin cihazlarına dağıtılmak üzere yapılandırma klasörünün standartlaştırılmış bir şablonunu oluşturmanızı öneririz.
 

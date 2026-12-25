@@ -11,15 +11,13 @@ The ribbon functions as a space for common commands within Obsidian.
 
 On desktop, it's located in the [[Sidebar#Open hidden sidebars|left Sidebar]] and remains visible even when the left Sidebar is closed. New vaults hide the ribbon on desktop. To turn it on, see [[#Show the ribbon]].
 
-On mobile, you can access the [[Mobile app#Ribbon actions|Ribbon Actions]] by tapping the **Menu option** ![[lucide-menu.svg#icon]] at the bottom-right corner of the app when you're not editing a note.
+On tablets, it's on the left, like on desktop, when **Show ribbon** is on. Phones don't have a ribbon by default. Run its actions from the [[Command palette]], or add them to the [[Navigation#Navigation bar|navigation bar]].
 
 ## Actions
 
 Each action is represented by an icon in the ribbon. Hovering over these icons will display a tooltip, while selecting them will activate the associated action. On mobile, you can tap these icons to activate them.
 
 When the ribbon is hidden, you can run most of its actions from the [[Command palette]]. The vault switcher, help, and [[Settings]] are in the [[Manage vaults|Vault profile]] at the bottom of the left sidebar.
-
-In the mobile version, you can configure a quick access action on the ribbon. For more information, see the [[#Mobile|mobile section]] and [[Mobile app]].
 
 ## Customize the ribbon
 
@@ -52,6 +50,9 @@ To show the ribbon on the left side of the window, use any of these:
 > If you're using a community theme or custom CSS, make sure it does not hide the ribbon through custom style rules.
 
 ### Mobile
+
+> [!note] Native interface
+> On phones, these settings only appear when the [[Mobile app#Native interface|native interface]] is off. To open the ribbon menu, select **Open menu** ![[lucide-menu.svg#icon]] at the end of the navigation bar.
 
 In the mobile version of Obsidian, you can perform quick access actions, rearrange items, and customize the ribbon menu. To access these customizations, follow these steps:
 

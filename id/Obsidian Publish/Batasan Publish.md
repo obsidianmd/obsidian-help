@@ -43,4 +43,4 @@ Setelah mencari kecocokan di atas, pencarian kemudian akan menyertakan teks bias
 
 Untuk meningkatkan kemampuan pencarian situs yang dipublikasikan, disarankan untuk menggunakan nama file yang deskriptif, menambahkan beberapa alias, dan memilih nama judul yang secara akurat mencerminkan konten.
 
-Selain itu, Publish saat ini tidak mendukung fitur [[Cari#Sematkan hasil pencarian di catatan|hasil pencarian tersemat]] dari aplikasi.
+Selain itu, Publish saat ini tidak mendukung fitur [[Cari#Menyematkan hasil pencarian di catatan|hasil pencarian tersemat]] dari aplikasi.

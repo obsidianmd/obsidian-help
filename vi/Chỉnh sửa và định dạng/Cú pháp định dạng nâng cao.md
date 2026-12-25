@@ -21,7 +21,7 @@ Bạn có thể tạo bảng bằng cách sử dụng dấu gạch đứng (`|`)
 
 Mặc dù các dấu gạch đứng ở hai bên bảng là tùy chọn, nhưng nên sử dụng chúng để dễ đọc hơn.
 
-> [!tip] Trong _Xem trước trực tiếp_, bạn có thể nhấp chuột phải vào bảng để thêm hoặc xóa cột và hàng. Bạn cũng có thể sắp xếp và di chuyển chúng bằng menu ngữ cảnh.
+> [!tip] Trong _Xem trước trực tiếp_, bạn có thể nhấp chuột phải vào bảng để thêm hoặc xóa cột và hàng. Bạn cũng có thể sắp xếp và di chuyển chúng bằng menu ngữ cảnh. Để xóa toàn bộ bảng, đặt con trỏ vào một ô và chạy lệnh **Bảng: Xóa bảng** từ [[Khay lệnh|Bảng lệnh]].
 
 Bạn có thể chèn bảng bằng lệnh **Chèn bảng** từ [[Khay lệnh|Bảng lệnh]] hoặc bằng cách nhấp chuột phải và chọn _Chèn → Bảng_. Thao tác này sẽ cung cấp cho bạn một bảng cơ bản có thể chỉnh sửa:
 

@@ -242,6 +242,6 @@ Villkorssatser och loopar kan kombineras:
 Malllogik bearbetas i följande ordning:
 
 1. **Malllogik** — `{% if %}`, `{% for %}`, `{% set %}` och `{{variables}}` utvärderas först
-2. **Promptvariabler** — [[Variabler#Promptvariabler|Promptvariabler]] som `{{"summarize this"|prompt}}` skickas till tolken efter att malllogiken är klar
+2. **Promptvariabler** — [[Variabler#Prompt-variabler|Promptvariabler]] som `{{"summarize this"|prompt}}` skickas till tolken efter att malllogiken är klar
 
 Det innebär att du kan använda malllogik för att konstruera prompter dynamiskt, men promptresultat är inte tillgängliga för användning i villkorssatser eller loopar.

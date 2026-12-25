@@ -6,7 +6,7 @@ description: Obsidian Sync 提供無介面用戶端，無需使用桌面應用�
 ---
 [[Obsidian Sync 簡介|Obsidian Sync]] 提供無介面客戶端，讓您無需使用桌面應用程式即可同步保管庫。適用於 CI 管線、代理程式及自動化工作流程。可同步最新變動或持續保持檔案為最新狀態。
 
-安裝 [[無介面 Sync|Obsidian Headless]]**（開放測試版）**，即可從命令列與 [[Obsidian Sync 簡介|Obsidian Sync]] 互動，無需 Obsidian 桌面應用程式。無介面 Sync 使用與桌面應用程式相同的[[安全性與隱私|加密與隱私保護]]，包括端對端加密。
+安裝 [[Obsidian Headless]]**（開放測試版）**，即可從命令列與 [[Obsidian Sync 簡介|Obsidian Sync]] 互動，無需 Obsidian 桌面應用程式。無介面 Sync 使用與桌面應用程式相同的[[安全性與隱私|加密與隱私保護]]，包括端對端加密。
 
 ## 快速開始
 
@@ -14,7 +14,7 @@ description: Obsidian Sync 提供無介面用戶端，無需使用桌面應用�
 > 1. 務必在開始前備份資料，以防發生任何意外狀況。
 > 2. 請勿在同一裝置上*同時*使用桌面應用程式的同步功能與無介面 Sync，以免造成資料衝突。每台裝置只使用一種同步方式。
 
-安裝 [[無介面 Sync|Obsidian Headless]]**（開放測試版）**：
+安裝 [[Obsidian Headless]]**（開放測試版）**：
 
 ```shell
 npm install -g obsidian-headless

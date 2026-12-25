@@ -30,7 +30,7 @@ Vous aurez besoin du module officiel Obsidian [[Importer]], que vous pouvez [ins
 1. Ouvrez les **[[Paramètres]]**.
 2. Allez dans **Modules complémentaires** et [installez Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Activez le module Importer.
-4. Ouvrez le module **Importer** en utilisant la palette de commandes ou l'icône du ruban.
+4. Ouvrez Importer dans les paramètres ou à l'aide de la [[Palette de commandes]].
 5. Sous **Format de fichier**, choisissez **Apple Journal (HTML Export)**.
 6. Dans **Fichiers à importer**, sélectionnez le dossier contenant les données exportées, généralement _AppleJournalEntries_, ou des fichiers individuels depuis _Entries_.
 7. Vérifiez et modifiez les autres options d'importation.

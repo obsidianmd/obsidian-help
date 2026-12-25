@@ -19,6 +19,7 @@ O parâmetro `action` é a ação que você deseja realizar. As ações disponí
 - `unique` para criar uma nova nota única.
 - `search` para abrir uma pesquisa.
 - `choose-vault` para abrir o gerenciador de cofres.
+- `capture` para abrir a Captura rápida (apenas Mobile).
 
 > [!warning] Codificação
 > Certifique-se de que seus valores estejam devidamente codificados em URI. Por exemplo, caracteres de barra `/` devem ser codificados como `%2F` e caracteres de espaço devem ser codificados como `%20`.
@@ -118,7 +119,7 @@ A ação `daily` aceita os mesmos parâmetros que a ação `new`.
 
 ## Nota Única
 
-A ação `unique` cria uma nova nota única no cofre. O plugin [[Plugin/Criador de nota única|Criador de nota única]] deve estar ativado.
+A ação `unique` cria uma nova nota única no cofre. O plugin [[Criador de nota única]] deve estar ativado.
 
 ### Exemplos
 
@@ -158,6 +159,29 @@ A ação `choose-vault` abre o [[Gerenciar cofres|gerenciador de cofres]].
 ### Exemplos
 
 - `obsidian://choose-vault`
+
+## Captura rápida
+
+A ação `capture` abre a [[Captura rápida]] no mobile. Requer iOS ou iPadOS 26 ou posterior, ou Android 8.0 ou posterior.
+
+### Exemplos
+
+- `obsidian://capture`
+  Isso abre a Captura rápida para captura de texto usando o último local de captura utilizado.
+- `obsidian://capture?type=text&location=Inbox`
+  Isso abre a Captura rápida para captura de texto no local de captura chamado `Inbox`.
+- `obsidian://capture?type=voice&location=Daily%20Notes`
+  Isso abre a Captura rápida e inicia a captura de voz no local de captura chamado `Daily Notes`.
+- `obsidian://capture?type=showNewLocation`
+  Isso abre a Captura rápida diretamente no formulário de novo local de captura.
+
+### Parâmetros
+
+- `type` (opcional) determina o modo de captura.
+  - `type=text` (padrão) abre a captura de texto.
+  - `type=voice` abre a captura de voz e inicia a gravação.
+  - `type=showNewLocation` abre o formulário de novo local de captura.
+- `location` (opcional) o nome de um local de captura salvo. Ignorado quando `type=showNewLocation`.
 
 ## Integrar com Hook
 

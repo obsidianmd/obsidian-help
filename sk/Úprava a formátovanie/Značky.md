@@ -19,7 +19,7 @@ tags:
 
 ## Vyhľadávanie poznámok pomocou značiek
 
-Na vyhľadávanie poznámok pomocou pluginu [[Hľadať]] použite vo vyhľadávacom výraze [[Hľadať#Operátory vyhľadávania|operátor vyhľadávania]] `tag`, napríklad `tag:#meeting`.
+Na vyhľadávanie poznámok pomocou pluginu [[Hľadať]] použite vo vyhľadávacom výraze [[Hľadať#Operátory hľadania|operátor vyhľadávania]] `tag`, napríklad `tag:#meeting`.
 
 Značky môžete vyhľadávať aj kliknutím na ne v poznámkach.
 
@@ -34,6 +34,8 @@ Vnorené značky vytvoríte pomocou lomiek (`/`) v názve značky, napríklad `#
 - Pri [[Hľadať|vyhľadávaní]] `tag:inbox` nájde `#inbox` aj všetky vnorené značky, napríklad `#inbox/to-read`.
 - V [[Panel značiek|Paneli značiek]] sa vnorené značky zobrazujú ako patriace k nadradenej značke.
 - V [[Úvod do Databáz|Databázach]] sú vnorené značky rozpoznávané funkciou [[Funkcie#hasTag|`hasTag`]], takže `file.hasTag("a")` nájde `#a` aj `#a/b`.
+
+Ak chcete premenovať značku alebo ju presunúť pod inú, pozrite si [[Panel značiek#Premenovanie značky|Premenovanie značky]] a [[Panel značiek#Vnorenie značky|Vnorenie značky]].
 
 ## Formát značiek
 

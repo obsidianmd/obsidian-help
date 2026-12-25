@@ -242,6 +242,6 @@ Các vòng lặp có thể được lồng nhau cho các cấu trúc dữ liệu
 Logic mẫu được xử lý theo thứ tự sau:
 
 1. **Logic mẫu** — `{% if %}`, `{% for %}`, `{% set %}`, và `{{variables}}` được đánh giá trước
-2. **Biến prompt** — [[Biến#Biến prompt|Biến prompt]] như `{{"summarize this"|prompt}}` được gửi đến Thông dịch sau khi logic mẫu hoàn tất
+2. **Biến prompt** — [[Biến#Biến gợi ý|Biến prompt]] như `{{"summarize this"|prompt}}` được gửi đến Thông dịch sau khi logic mẫu hoàn tất
 
 Điều này có nghĩa là bạn có thể sử dụng logic mẫu để xây dựng prompt một cách linh hoạt, nhưng kết quả prompt không khả dụng để sử dụng trong điều kiện hoặc vòng lặp.

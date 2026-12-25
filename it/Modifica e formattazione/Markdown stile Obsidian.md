@@ -27,15 +27,15 @@ Obsidian supporta [CommonMark](https://commonmark.org/), [GitHub Flavored Markdo
 | --------------- | ------------------------------------------------------------------------------- |
 | `[[Link]]`      | [[Collegamenti interni]]                                                        |
 | `![[Link]]`     | [[Incorporare file]]                                                            |
-| `![[Link#^id]]` | [[Collegamenti interni#Collegamento a un blocco in una nota\|Riferimenti a blocchi]] |
-| `^id`           | [[Collegamenti interni#Collegamento a un blocco in una nota\|Definire un blocco]]    |
+| `![[Link#^id]]` | [[Collegamenti interni#Collegare un blocco in una nota\|Riferimenti a blocchi]] |
+| `^id`           | [[Collegamenti interni#Collegare un blocco in una nota\|Definire un blocco]]    |
 | `[^id]`         | [[Sintassi di formattazione di base#Note a piè di pagina\|Note a piè di pagina]]    |
 | `%%Testo%%`     | [[Sintassi di formattazione di base#Commenti\|Commenti]]                        |
 | `~~Testo~~`     | [[Sintassi di formattazione di base#Grassetto, corsivo, evidenziazione\|Barrato]] |
 | `==Testo==`     | [[Sintassi di formattazione di base#Grassetto, corsivo, evidenziazione\|Evidenziazione]] |
 | `` ``` ``       | [[Sintassi di formattazione di base#Blocchi di codice\|Blocchi di codice]]      |
-| `- [ ]`         | [[Sintassi di formattazione di base#Elenchi attività\|Attività incompleta]]     |
-| `- [x]`         | [[Sintassi di formattazione di base#Elenchi attività\|Attività completata]]     |
+| `- [ ]`         | [[Sintassi di formattazione di base#Elenchi di attività\|Attività incompleta]]     |
+| `- [x]`         | [[Sintassi di formattazione di base#Elenchi di attività\|Attività completata]]     |
 | `> [!note]`     | [[Riquadri]]                                                                    |
 | (vedi collegamento) | [[Sintassi di formattazione avanzata#Tabelle\|Tabelle]]                     |
 

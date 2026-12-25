@@ -1,7 +1,7 @@
 ---
 permalink: bases/views/table
 ---
-Tabel adalah jenis [[Tampilan|tampilan]] yang dapat Anda gunakan di [[Pengenalan Basis|Basis]].
+Tabel adalah jenis [[Bases/Tampilan|tampilan]] yang dapat Anda gunakan di [[Pengenalan Basis|Basis]].
 
 Pilih ![[lucide-table.svg#icon]]  **Tabel** dari menu tampilan untuk menampilkan file sebagai tabel dengan baris untuk setiap file, dan kolom untuk [[Properti]] dari file tersebut.
 
@@ -9,7 +9,7 @@ Pilih ![[lucide-table.svg#icon]]  **Tabel** dari menu tampilan untuk menampilkan
 
 ## Pengaturan
 
-Pengaturan tampilan tabel dapat dikonfigurasi di [[Tampilan#Pengaturan tampilan|Pengaturan tampilan]].
+Pengaturan tampilan tabel dapat dikonfigurasi di [[Bases/Tampilan#Pengaturan tampilan|Pengaturan tampilan]].
 
 ### Tinggi baris
 
@@ -27,7 +27,7 @@ Ringkasan terikat pada tampilan, bukan pada basis. Setiap tampilan dapat menampi
 2. Pilih ![[lucide-calculator.svg#icon]] **Ringkasan…**.
 3. Pilih salah satu fungsi ringkasan bawaan, atau pilih ![[lucide-square-function.svg#icon]] **Tambahkan ringkasan** untuk mendefinisikan milik Anda sendiri.
 
-Ringkasan muncul di bagian bawah kolom. Ketika hasil [[Tampilan#Urutkan dan kelompokkan hasil|dikelompokkan]], ringkasan untuk setiap kelompok ditampilkan di bagian atas kelompok.
+Ringkasan muncul di bagian bawah kolom. Ketika hasil [[Bases/Tampilan#Urutkan dan kelompokkan hasil|dikelompokkan]], ringkasan untuk setiap kelompok ditampilkan di bagian atas kelompok.
 
 Setelah bilah ringkasan ditambahkan, Anda dapat menambahkan lebih banyak ringkasan untuk kolom lain dengan mengklik sel ringkasan. Bilah ringkasan disembunyikan jika semua ringkasan dihapus.
 

@@ -44,19 +44,19 @@ Günlük, mesajları aşağıdaki türlere ayırır:
 
 Sync günlüğünü **Tümü**, **Hatalar**, **Atlandı** ve **Çakışmaları birleştir** seçeneklerine göre filtreleyebilirsiniz. Ayrıca Sync penceresindeki arama kutusunu kullanarak Sync günlüğünde arama yapabilirsiniz.
 
-> [!summary] Aşağıda karşılaşmış olabileceğiniz bazı olası mesajları dahil ettik. Liste kapsamlı değildir. Bir sorun yaşıyorsanız ve emin olmadığınız bir senkronizasyon günlüğü mesajınız varsa, [[Yardım ve destek#Obsidian desteğe başvurun|Obsidian desteğe başvurun]].
+> [!summary] Aşağıda karşılaşmış olabileceğiniz bazı olası mesajları dahil ettik. Liste kapsamlı değildir. Bir sorun yaşıyorsanız ve emin olmadığınız bir senkronizasyon günlüğü mesajınız varsa, [[Yardım ve destek#Obsidian desteğiyle iletişime geçin|Obsidian desteğe başvurun]].
 
 ### Genel mesajlar
 
 Bunlar günlük kullanımda karşılaşabileceğiniz yaygın mesajlardır.
 
 **Sunucuya bağlanılıyor**
-Obsidian, uzak kasanızın [[Obsidian Sync/Güvenlik ve gizlilik#Mevcut Sync sunucumu nerede bulabilirim ve nerede barındırılıyor?|Sync sunucusuna]] bağlanmaya çalışıyor.
+Obsidian, uzak kasanızın [[Obsidian Sync/Güvenlik ve gizlilik#Mevcut Sync sunucumu nasıl bulurum ve nerede barındırılıyor?|Sync sunucusuna]] bağlanmaya çalışıyor.
 
 **Sunucuya bağlandı. Değişiklikler algılanıyor...**
 Obsidian bir bağlantı kurdu ve değişiklik gerekip gerekmediğini belirlemek için yerel kasayı uzak kasa ile karşılaştırıyor.
 
-> [!info] Bu mesaj ayrıca başka potansiyel Sync sorunlarını da gösterebilir. Bunu tekrar tekrar görüyorsanız ve hâlâ senkronize edilecek öğeler olduğunu düşünüyorsanız, [[Yardım ve destek#Obsidian desteğe başvurun|Obsidian desteğe başvurun]].
+> [!info] Bu mesaj ayrıca başka potansiyel Sync sorunlarını da gösterebilir. Bunu tekrar tekrar görüyorsanız ve hâlâ senkronize edilecek öğeler olduğunu düşünüyorsanız, [[Yardım ve destek#Obsidian desteğiyle iletişime geçin|Obsidian desteğe başvurun]].
 
 **Tamamen senkronize**
 - Yerel ve uzak kasalar tamamen senkronize edilmiştir.
@@ -112,7 +112,7 @@ Bu hata şu durumlarda oluşabilir:
 2. Sync aboneliği 30 günden fazla süre etkin olmadığı için uzak kasa kaldırıldı.
 3. Abonelik iptal edildi veya iade edildi ve bu da uzak kasanın silinmesine yol açtı.
 
-Bu durumlarda, yerel verilerinizin korunduğundan emin olarak [[Obsidian Sync kurulumu#Uzak kasayla bağlantıyı kesme|uzak kasayla bağlantıyı kesmeniz]] ve [[Obsidian Sync kurulumu#Yeni bir uzak kasa oluşturma|yeni bir uzak kasa oluşturmanız]] gerekecektir.
+Bu durumlarda, yerel verilerinizin korunduğundan emin olarak [[Obsidian Sync kurulumu#Uzak kasadan bağlantıyı kesme|uzak kasayla bağlantıyı kesmeniz]] ve [[Obsidian Sync kurulumu#Yeni bir uzak kasa oluşturma|yeni bir uzak kasa oluşturmanız]] gerekecektir.
 
 **Kimlik doğrulama başarısız: Obsidian Sync aboneliğiniz sona erdi**
 Kayıtlı ödeme yöntemiyle işlem gerçekleştirelemediği için hesabınız tamamen süresi dolmuş durumundadır.

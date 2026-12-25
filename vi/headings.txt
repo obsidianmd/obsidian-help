@@ -4413,3 +4413,55 @@ translation=Tùy chỉnh widget
 [heading.widgets/Add a widget]
 original=Add a widget
 translation=Thêm widget
+
+[heading.keyboard/Editor toolbar]
+original=Editor toolbar
+translation=Thanh công cụ của trình soạn thảo
+
+[heading.keyboard/Contextual options]
+original=Contextual options
+translation=Tùy chọn theo ngữ cảnh
+
+[heading.keyboard/Customize the editor toolbar]
+original=Customize the editor toolbar
+translation=Tùy chỉnh thanh công cụ của trình soạn thảo
+
+[heading.keyboard/Customize the command list]
+original=Customize the command list
+translation=Tùy chỉnh danh sách lệnh
+
+[heading.keyboard/Switch keyboards]
+original=Switch keyboards
+translation=Chuyển đổi bàn phím
+
+[heading.keyboard/Formatting keyboard]
+original=Formatting keyboard
+translation=Bàn phím định dạng
+
+[heading.keyboard/Select text]
+original=Select text
+translation=Chọn văn bản
+
+[heading.keyboard/Edit tables]
+original=Edit tables
+translation=Chỉnh sửa bảng
+
+[heading.navigation/Header]
+original=Header
+translation=Tiêu đề
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=Thanh điều hướng
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=Thanh bên
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=Chuyển đổi tab
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=Bộ chuyển đổi tab

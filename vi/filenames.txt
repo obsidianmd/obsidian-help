@@ -274,6 +274,10 @@ translation=Tải xuống và cài đặt Obsidian
 original=iOS and iPadOS
 translation=iOS và iPadOS
 
+[file.keyboard]
+original=Keyboard
+translation=Bàn phím
+
 [file.language]
 original=Language settings
 translation=Cài đặt ngôn ngữ
@@ -305,6 +309,10 @@ translation=Menu tùy chọn khác
 [file.multiple-cursors]
 original=Multiple cursors
 translation=Nhiều con trỏ
+
+[file.navigation]
+original=Navigation
+translation=Điều hướng
 
 [file.obsidian]
 original=About Obsidian

@@ -8,7 +8,7 @@ Obsidian Sync tilbyder flere elementer til at indikere synkroniseringsstatus, pr
 
 ## Sync-statusikon
 
-Sync-statusikonet er placeret i [[Statuslinje|statuslinjen]] i desktopversionen og i den [[Sidebjælke#Åbn skjulte sidebjælker|højre sidebjælke]] på mobil og tablet. Ikonet afspejler forskellige synkroniseringstilstande:
+Sync-statusikonet er placeret i [[Statuslinje|statuslinjen]] i desktopversionen og i den [[Sidebjælke#Åbn skjulte sidepaneler|højre sidebjælke]] på mobil og tablet. Ikonet afspejler forskellige synkroniseringstilstande:
 
 - ![[obsidian-icon-sync-synced.svg#icon]] **Synkroniseret**: Obsidian Sync har fuldt synkroniseret dine filer. Dette ikon er typisk grønt.
 - ![[obsidian-icon-sync-syncing.svg#icon]] **Synkroniserer**: Obsidian opdaterer i øjeblikket fjernboksen. Dette ikon er normalt lilla.
@@ -51,7 +51,7 @@ Du kan filtrere synkroniseringsloggen efter **Alle**, **Fejl**, **Sprunget over*
 Disse er almindelige daglige meddelelser, du kan støde på.
 
 **Connecting to server**
-Obsidian forsøger at oprette forbindelse til din fjernboks' [[Obsidian Sync/Sikkerhed og privatliv#Hvor kan jeg finde min aktuelle Sync-server, og hvor er den hostet?|Sync-server]].
+Obsidian forsøger at oprette forbindelse til din fjernboks' [[Obsidian Sync/Sikkerhed og privatliv#Hvor kan jeg finde min nuværende Sync-server, og hvor er den hostet?|Sync-server]].
 
 **Connected to server. Detecting changes...**
 Obsidian har oprettet en forbindelse og sammenligner den lokale boks med fjernboksen for at afgøre, om der er behov for ændringer.
@@ -112,7 +112,7 @@ Denne fejl kan opstå i disse tilfælde:
 2. Sync-abonnementet var inaktivt i over 30 dage, hvilket medførte, at fjernboksen blev fjernet.
 3. Abonnementet blev annulleret eller refunderet, hvilket resulterede i fjernboksens sletning.
 
-I disse tilfælde skal du [[Opsæt Obsidian Sync#Afbryd forbindelsen til en fjernboks|afbryde forbindelsen til fjernboksen]] og [[Opsæt Obsidian Sync#Opret en ny fjernboks|oprette en ny fjernboks]], og sikre at dine lokale data bevares.
+I disse tilfælde skal du [[Opsæt Obsidian Sync#Afbryd forbindelsen til en ekstern boks|afbryde forbindelsen til fjernboksen]] og [[Opsæt Obsidian Sync#Opret en ny ekstern boks|oprette en ny fjernboks]], og sikre at dine lokale data bevares.
 
 **Failed to authenticate: Your subscription to Obsidian Sync has expired**
 Din konto er nu i en fuldt udløbet tilstand, da vi ikke kunne behandle betalingen på fil.

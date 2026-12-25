@@ -7,13 +7,12 @@ Ghi chú hàng ngày là một [[Plugin cốt lõi|plugin cốt lõi]] mở ghi 
 
 Để mở ghi chú hàng ngày hôm nay, bạn có thể:
 
-- Nhấp vào **Mở ghi chú hôm nay** ![[lucide-calendar.svg#icon]] trên [[Thanh công cụ|thanh công cụ]].
-- Chạy **Mở ghi chú hôm nay** từ [[Khay lệnh]].
-- [[Phím tắt#Đặt phím tắt|Sử dụng phím tắt]] cho lệnh **Mở ghi chú hôm nay**.
+- Chạy **Mở ghi chú hàng ngày của hôm nay** từ [[Khay lệnh]].
+- [[Phím tắt#Thiết lập phím tắt|Sử dụng phím tắt]] cho lệnh **Mở ghi chú hàng ngày của hôm nay**.
 
 Theo mặc định, Obsidian tạo một ghi chú trống mới được đặt tên theo ngày hôm nay ở định dạng YYYY-MM-DD.
 
-> [!tip] Nếu bạn muốn lưu ghi chú hàng ngày trong một thư mục riêng, bạn có thể đặt <u>Vị trí tập tin mới</u> trong tùy chọn plugin để thay đổi nơi Obsidian tạo ghi chú hàng ngày mới.
+> [!tip] Nếu bạn muốn lưu ghi chú hàng ngày trong một thư mục riêng, bạn có thể đặt <u>Vị trí tệp mới</u> trong tùy chọn plugin để thay đổi nơi Obsidian tạo ghi chú hàng ngày mới.
 
 > [!example]- Thư mục con tự động
 > Bạn có thể tự động sắp xếp ghi chú hàng ngày vào các thư mục bằng tính năng **Định dạng ngày**.
@@ -24,7 +23,7 @@ Theo mặc định, Obsidian tạo một ghi chú trống mới được đặt 
 
 ## Tạo ghi chú hàng ngày từ mẫu
 
-Nếu các ghi chú hàng ngày của bạn có cùng cấu trúc, bạn có thể sử dụng [[Plugin/Mẫu|mẫu]] để thêm nội dung được định nghĩa trước vào ghi chú hàng ngày khi bạn tạo chúng.
+Nếu các ghi chú hàng ngày của bạn có cùng cấu trúc, bạn có thể sử dụng [[Mẫu|mẫu]] để thêm nội dung được định nghĩa trước vào ghi chú hàng ngày khi bạn tạo chúng.
 
 1. Tạo một ghi chú mới có tên "Mẫu hàng ngày" với nội dung sau (hoặc bất cứ gì phù hợp với bạn!):
 
@@ -38,7 +37,7 @@ Nếu các ghi chú hàng ngày của bạn có cùng cấu trúc, bạn có th�
 
 2. Mở **[[Cài đặt]]**.
 3. Trong thanh bên, nhấp vào **Ghi chú hàng ngày** dưới **Tùy chọn plugin**.
-4. Trong ô văn bản bên cạnh **Vị trí tập tin mẫu**, chọn ghi chú "Mẫu hàng ngày".
+4. Trong ô văn bản bên cạnh **Vị trí tệp mẫu**, chọn ghi chú "Mẫu hàng ngày".
 
 Obsidian sẽ sử dụng mẫu này vào lần tiếp theo bạn tạo ghi chú hàng ngày mới.
 

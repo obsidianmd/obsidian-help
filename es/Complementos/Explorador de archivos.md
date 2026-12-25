@@ -114,7 +114,7 @@ Haz clic derecho en un archivo o carpeta en el Explorador de archivos.
 - **Duplicar** crea una copia del archivo.
 - **Mover archivo a...** mueve el archivo a otra carpeta. Consulta [[#Mover un archivo o carpeta]].
 - **Marcar...** agrega el archivo a tus marcadores. Requiere el complemento Marcadores. Consulta [[Marcadores#Añadir un marcador]].
-- **Combinar el archivo entero con...** combina la nota con otra. Requiere el complemento Compositor de notas. Consulta [[Compositor de notas#Combinar notas]].
+- **Combinar el archivo con...** combina la nota con otra. Requiere el complemento Compositor de notas. Consulta [[Compositor de notas#Fusionar notas]].
 - **Publicar el archivo actual** publica la nota en tu sitio. Requiere Obsidian Publish. Consulta [[Introducción a Obsidian Publish|Publish]].
 - **Copiar ruta** copia la ubicación del archivo como una URL de Obsidian, desde la carpeta de la bóveda o desde la raíz del sistema.
 - **Abrir el historial de versiones** muestra versiones anteriores del archivo. Requiere una suscripción activa a Obsidian Sync. Consulta [[Historial de versiones]].

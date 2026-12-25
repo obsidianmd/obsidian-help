@@ -9,7 +9,7 @@ Les pestanyes a Obsidian funcionen de manera molt similar a les pestanyes d'altr
 Podeu obrir tantes pestanyes com vulgueu a Obsidian. També podeu organitzar les pestanyes per crear disposicions personalitzades que es mantenen fins a la propera vegada que obriu l'aplicació.
 
 > [!note] Pestanyes al mòbil
-> Al mòbil, podeu gestionar les pestanyes obertes des del comptador de pestanyes a la [[Aplicació mòbil#Barra de navegació|Barra de navegació]].
+> Als telèfons, obriu el selector de pestanyes amb el botó de pestanyes de la [[Navegació#Barra de navegació|barra de navegació]] o [[Navegació#Canviar de pestanyes|llisca el dit per la barra de navegació]] per canviar de pestanya. A les tauletes, les pestanyes són a la part superior de la pantalla, com a l'escriptori.
 
 ## Obrir una pestanya nova
 

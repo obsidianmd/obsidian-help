@@ -23,21 +23,21 @@ Ebben az útmutatóban engedélyezni fogod az [[Bevezetés az Obsidian Publish-b
 
 1. Nyisd meg a **[[Beállítások]]** menüt.
 2. Az oldalsávban válaszd az **Alap bővítmények** lehetőséget.
-3. Engedélyezd a **Publish** bővítményt.
+3. Engedélyezd a **Publikálás** bővítményt.
 
-### A Publish megnyitása
+### A Publikálás megnyitása
 
-A Publish funkciót a következő módokon érheted el: parancspalettán, gyorsbillentyűvel vagy a szalagon keresztül.
+A Publikálást a parancspalettáról vagy gyorsbillentyűvel nyithatod meg. Mobilon a szalagmenüt is használhatod.
 
 #### Megnyitás parancspalettán keresztül
 
 > [!info] Ehhez a lehetőséghez a [[Parancspaletta]] alap bővítménynek engedélyezve kell lennie.
 
-**Asztali/Tablet** ![[lucide-monitor-check.svg#icon]]
+**Asztali gép/táblagép** ![[lucide-monitor-check.svg#icon]]
 
 1. Nyisd meg a **Parancspalettát** ![[lucide-terminal.svg#icon]].
-2. Írd be: „Publish".
-3. Válaszd a **Publish: Változtatások publikálása...** lehetőséget.
+2. Írd be: „Publikálás”.
+3. Válaszd a **Publikálás: Változtatások publikálása...** lehetőséget.
 
 A **Változtatások publikálása** ablak egy új felugró ablakban jelenik meg.
 
@@ -45,8 +45,8 @@ A **Változtatások publikálása** ablak egy új felugró ablakban jelenik meg.
 
 1. Nyisd meg a [[Szalag]]ot ![[lucide-menu.svg#icon]].
 2. Nyisd meg a **Parancspalettát** ![[lucide-terminal.svg#icon]].
-3. Írd be: „Publish".
-4. Válaszd a **Publish: Változtatások publikálása...** lehetőséget.
+3. Írd be: „Publikálás”.
+4. Válaszd a **Publikálás: Változtatások publikálása...** lehetőséget.
 
 A **Változtatások publikálása** menü felcsúszó panelként jelenik meg.
 
@@ -54,23 +54,12 @@ A **Változtatások publikálása** menü felcsúszó panelként jelenik meg.
 
 1. Nyisd meg a **[[Beállítások]]** menüt.
 2. A **Beállítások** kategóriában válaszd a **Gyorsbillentyűk** lehetőséget.
-3. A gyorsbillentyű keresősávjába írd be: „Publish".
-4. A **Publish: Változtatások publikálása...** mellett rendeld hozzá a kívánt gyorsbillentyűt.
+3. A gyorsbillentyűk keresősávjába írd be: „Publikálás”.
+4. A **Publikálás: Változtatások publikálása...** mellett rendeld hozzá a kívánt gyorsbillentyűt.
 5. Zárd be a **[[Beállítások]]** menüt.
 6. Használd a gyorsbillentyűt a **Változtatások publikálása** megnyitásához.
 
-#### Megnyitás a szalagon keresztül
-
-Az Obsidian Publish funkciót a [[Szalag|szalagon]] keresztül is elérheted.
-
-**Asztali/Tablet** ![[lucide-monitor-check.svg#icon]]
-
-1. Nyisd meg a bal oldali [[Oldalsáv]]ot ![[obsidian-icon-side-bar-left.svg#icon]].
-2. Válaszd a **Változtatások publikálása** ![[lucide-send.svg#icon]] ikont.
-
-A **Változtatások publikálása** ablak egy új felugró ablakban jelenik meg.
-
-**Mobil** ![[obsidian-icon-smartphone.svg#icon]]
+#### Megnyitás a szalagmenüből mobilon
 
 1. Nyisd meg a [[Szalag]]ot ![[lucide-menu.svg#icon]].
 2. Válaszd a **Változtatások publikálása** ![[lucide-send.svg#icon]] ikont.
@@ -79,13 +68,12 @@ A **Változtatások publikálása** menü felcsúszó panelként jelenik meg.
 
 ## Új webhely létrehozása
 
-1. [[#A Publish megnyitása]]
+1. [[#A Publikálás megnyitása]]
 2. A **Webhelyazonosító** mezőbe írd be a kívánt útvonalat a webhelyedhez. Például egy `my-amazing-site` azonosítójú webhely a `publish.obsidian.md/my-amazing-site` címen lesz elérhető.
 3. Válaszd a **Létrehozás** lehetőséget.
-
 ### Webhely nevének beállítása
 
-1. [[#A Publish megnyitása]]
+1. [[#A Publikálás megnyitása]]
 2. Válaszd a **Webhely beállításainak módosítása** ![[lucide-cog.svg#icon]] lehetőséget.
 3. A **Webhely neve** mezőbe az **Általános** rész alatt írd be a webhelyed nevét.
 4. Válaszd a **Webhely beállításainak mentése** lehetőséget.
@@ -94,12 +82,12 @@ A **Változtatások publikálása** menü felcsúszó panelként jelenik meg.
 
 ## Jegyzetek kiválasztása publikáláshoz
 
-1. [[#A Publish megnyitása]]
-2. Válaszd az **Új** lehetőséget a még nem publikált jegyzetek megtekintéséhez.
+1. [[#A Publikálás megnyitása]]
+2. Válaszd az **Új** lehetőséget az összes még nem publikált jegyzet megtekintéséhez.
 3. Válaszd ki a publikálni kívánt jegyzeteket.
 4. Válaszd a **Publikálás** lehetőséget.
 
-> [!abstract] **További olvasnivaló**: [[Tartalom publikálása]], [[Obsidian Publish/Biztonság és adatvédelem|Biztonság és adatvédelem]], [[Publish korlátozások|Publish korlátozások]]
+> [!abstract] **További olvasnivaló**: [[Tartalom publikálása]], [[Biztonság és adatvédelem]], [[Publish korlátozások]]
 
 Beállítottad az Obsidian Publish webhelyet és publikáltad az első jegyzeteidet. Látogasd meg az útmutató korábbi részében beállított webhelycímet, és kezdd el megosztani az olvasóiddal.
 

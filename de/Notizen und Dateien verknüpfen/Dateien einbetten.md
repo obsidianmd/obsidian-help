@@ -56,6 +56,16 @@ Du kannst auch ein extern gehostetes Bild mit einem Markdown-Link einbetten. Bre
 
 ![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
 
+### Ein Bild im Dunkelmodus invertieren
+
+Füge `#invert` zum Link-Ziel hinzu, um die Farben eines Bildes im Dunkelmodus zu invertieren. Damit bleibt schwarze Tinte auf transparentem Hintergrund lesbar, z. B. bei Zeichnungen oder Diagrammen.
+
+```md
+![[Drawing.png#invert]]
+```
+
+Um zusätzlich die Breite festzulegen, füge sie nach `#invert` hinzu. Zum Beispiel: `![[Drawing.png#invert|300]]`.
+
 ## Eine Audiodatei in eine Notiz einbetten
 
 Um eine Audiodatei einzubetten:

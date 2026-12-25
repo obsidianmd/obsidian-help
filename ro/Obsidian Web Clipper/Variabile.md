@@ -7,11 +7,11 @@ aliases:
 
 Folosește pictograma `...` din extensia [[Introducere în Obsidian Web Clipper|Web Clipper]] pentru a accesa variabilele paginii curente, pe care le poți folosi în șabloane. Există cinci tipuri de variabile pe care le poți folosi:
 
-- [[Variabile#Preset variables|Variabile prestabilite]]
-- [[Variabile#Prompt variables|Variabile prompt]]
-- [[Variabile#Meta variables|Variabile meta]]
-- [[Variabile#Selector variables|Variabile selector]]
-- [[Variabile#Schema.org variables|Variabile Schema.org]]
+- [[Variabile#Variabile prestabilite|Variabile prestabilite]]
+- [[Variabile#Variabile prompt|Variabile prompt]]
+- [[Variabile#Variabile meta|Variabile meta]]
+- [[Variabile#Variabile selector|Variabile selector]]
+- [[Variabile#Variabile Schema.org|Variabile Schema.org]]
 
 ## Variabile prestabilite
 
@@ -52,7 +52,7 @@ Variabilele prompt folosesc sintaxa `{{"a summary of the page"}}`. Ghilimelele d
 
 ### Când să folosești variabile prompt
 
-Variabilele prompt au avantajul de a fi extrem de flexibile și ușor de scris, dar vin cu mai multe compromisuri: rulează mai lent și pot avea implicații de cost și confidențialitate, în funcție de [[Interpretor#Models|furnizorul]] pe care îl alegi.
+Variabilele prompt au avantajul de a fi extrem de flexibile și ușor de scris, dar vin cu mai multe compromisuri: rulează mai lent și pot avea implicații de cost și confidențialitate, în funcție de [[Interpretor#Modele|furnizorul]] pe care îl alegi.
 
 Spre deosebire de alte tipuri de variabile, variabilele prompt trebuie să fie procesate de un model de limbaj extern, deci sunt înlocuite doar după ce [[Interpretor|Interpreter]] a rulat.
 
@@ -91,9 +91,9 @@ Sintaxa este `{{selector:cssSelector?attribute}}`, unde `?attribute` este opțio
 - `{{selector:.author}}` returnează conținutul text al oricăror elemente `.author` de pe pagină.
 - `{{selector:img.hero?src}}` returnează atributul `src` al imaginii cu clasa `hero`.
 - `{{selector:a.main-link?href}}` returnează atributul `href` al etichetei ancoră cu clasa `main-link`.
-- `{{selectorHtml:body|markdown}}` returnează întregul HTML al elementului `body`, convertit în Markdown folosind [[Filtre#HTML processing|filtrul]] `markdown`.
+- `{{selectorHtml:body|markdown}}` returnează întregul HTML al elementului `body`, convertit în Markdown folosind [[Filtre#Procesare HTML|filtrul]] `markdown`.
 - Selectorii CSS imbricați și combinatorii sunt acceptați dacă ai nevoie de mai multă specificitate.
-- Dacă mai multe elemente se potrivesc cu selectorul, este returnat un array, pe care îl poți procesa cu [[Filtre#Arrays and objects|filtre pentru array-uri și obiecte]] precum `join` sau `map`.
+- Dacă mai multe elemente se potrivesc cu selectorul, este returnat un array, pe care îl poți procesa cu [[Filtre#Array-uri și obiecte|filtre pentru array-uri și obiecte]] precum `join` sau `map`.
 
 Variabilele selector pot fi de asemenea folosite direct în [[Logică|logica șablonului]]:
 
@@ -103,7 +103,7 @@ Variabilele selector pot fi de asemenea folosite direct în [[Logică|logica șa
 
 ## Variabile Schema.org
 
-Variabilele schema îți permit să extragi date din JSON-LD [schema.org](https://schema.org/) prezent pe pagină. Datele schema.org pot fi de asemenea folosite pentru a [[Obsidian Web Clipper/Șabloane#Schema.org matching|declanșa automat un șablon]].
+Variabilele schema îți permit să extragi date din JSON-LD [schema.org](https://schema.org/) prezent pe pagină. Datele schema.org pot fi de asemenea folosite pentru a [[Obsidian Web Clipper/Șabloane#Potrivire schema.org|declanșa automat un șablon]].
 
 - `{{schema:@Type:key}}` returnează valoarea cheii din schemă.
 - `{{schema:@Type:parent.child}}` returnează valoarea unei proprietăți imbricate.

@@ -10,11 +10,11 @@ Työtila on pääsäilö kaikille komponenteille, jotka muodostavat Obsidianin k
 
 Obsidianin työpöytäsovelluksessa työtila sisältää:
 
-- [[Nauha]], joka kulkee pystysuunnassa sovelluksen vasemmassa laidassa
+- [[Nauha]], joka kulkee pystysuunnassa sovelluksen vasemmassa laidassa, kun se on käytössä
 - [[Sivupalkki|Sivupalkit]] vasemmalla ja oikealla puolella (voidaan kutistaa)
     - [[Sivupalkki#Välilehtiryhmät|Sivupalkin välilehtiryhmät]] (voidaan jakaa pystysuunnassa)
     - [[Sivupalkki#Välilehdet|Sivupalkin välilehdet]]
-- [[Välilehdet#Järjestä välilehdet ja ikkunat|Välilehtiryhmät]] keskimmäisellä sisältöalueella (voidaan jakaa pysty- tai vaakasuunnassa)
+- [[Välilehdet#Järjestä välilehtiä ja ikkunoita|Välilehtiryhmät]] keskimmäisellä sisältöalueella (voidaan jakaa pysty- tai vaakasuunnassa)
     - [[Välilehdet]]
     - [[Lisää vaihtoehtoja -valikko]] jokaisen muistiinpanon oikeassa yläkulmassa
 - [[Tilarivi]] oikeassa alakulmassa
@@ -23,9 +23,9 @@ Obsidianin työpöytäsovelluksessa työtila sisältää:
 
 Obsidianin mobiilisovelluksessa työtila sisältää:
 
-- [[Välilehdet]], joita hallinnoidaan välilehtilaskurista [[Mobiilisovellus#Siirtymispalkki|siirtymispalkissa]]
+- [[Välilehdet]], joita hallinnoidaan puhelimissa navigointipalkista ja tableteissa näytön yläreunasta
 - [[Lisää vaihtoehtoja -valikko#Mobiili|Lisää vaihtoehtoja -valikko]] aktiiviselle muistiinpanolle
 - [[Sivupalkki|Sivupalkit]] (avataan vasemmalle ja oikealle pyyhkäisemällä)
-- [[Mobiilisovellus#Siirtymispalkki|Siirtymispalkki]] näytön alaosassa
-- [[Nauha|Nauhavalikko]] siirtymispalkissa (sisältää mukautettavia toimintoja)
-- [[Mobiilisovellus|Muokkaimen työkalurivi]] näppäimistön yläpuolella muokkauksen aikana
+- [[Navigointi#Navigointipalkki|Navigointipalkki]] puhelimissa näytön alaosassa
+- [[Nauha]] tableteissa vasemmalla
+- [[Näppäimistö#Muokkaimen työkalupalkki|Muokkaimen työkalupalkki]] näppäimistön yläpuolella muokkauksen aikana

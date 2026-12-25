@@ -28,7 +28,7 @@ Dacă dorești să raportezi o eroare în Obsidian, mergi la [Rapoarte de erori]
 
 ### Colectează informații de depanare
 
-Când întâmpini o eroare sau ai nevoie de asistență din partea [[#Contact Obsidian support|asistenței Obsidian]], furnizarea informațiilor de depanare poate fi foarte utilă. Iată cum le poți obține:
+Când întâmpini o eroare sau ai nevoie de asistență din partea [[#Contactează asistența Obsidian|asistenței Obsidian]], furnizarea informațiilor de depanare poate fi foarte utilă. Iată cum le poți obține:
 
 1. Deschide [[Paleta de comenzi|Paleta de comenzi]].
 2. Scrie **Show debug info**.
@@ -54,7 +54,7 @@ Poți verifica cât timp îi ia lui Obsidian să pornească folosind funcția **
 
 ### Captează jurnalele consolei
 
-Când trebuie să raportezi o eroare legată de un modul Obsidian sau când ți se solicită de către [[#Contact Obsidian support|asistența Obsidian]] să furnizezi informații din jurnal, s-ar putea să fie nevoie să accesezi consola Obsidian din cadrul aplicației Obsidian. Iată cum să faci acest lucru, în funcție de sistemul de operare:
+Când trebuie să raportezi o eroare legată de un modul Obsidian sau când ți se solicită de către [[#Contactează asistența Obsidian|asistența Obsidian]] să furnizezi informații din jurnal, s-ar putea să fie nevoie să accesezi consola Obsidian din cadrul aplicației Obsidian. Iată cum să faci acest lucru, în funcție de sistemul de operare:
 
 - **Windows/Linux**: `Ctrl+Shift+I`
 - **macOS**: `Command+Option+I`
@@ -90,8 +90,8 @@ Indiferent dacă ești victimă sau martor al unei încălcări a [[Codul de con
 
 Raportează incidentul pe unul dintre următoarele canale comunitare:
 
-- [[Codul de conduită al comunității#Report on Discord|Raportează pe Discord]]
-- [[Codul de conduită al comunității#Report on the forum|Raportează pe forum]]
+- [[Codul de conduită al comunității#Raportează pe Discord|Raportează pe Discord]]
+- [[Codul de conduită al comunității#Raportează pe forum|Raportează pe forum]]
 
 ## Contribuie la Obsidian
 

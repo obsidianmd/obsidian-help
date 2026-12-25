@@ -2,11 +2,13 @@
 permalink: plugins/search
 publish: true
 mobile: true
-description: Die Suche ist eine Obsidian-Erweiterung, die dir hilft, Daten in deinem Obsidian-Vault mithilfe von Suchbegriffen und Operatoren zu finden und Ergebnisse einzugrenzen.
+description: 'Die Suche ist eine Obsidian-Erweiterung, die dir hilft, Daten in deinem Obsidian-Vault mithilfe von Suchbegriffen und Operatoren zu finden und Ergebnisse einzugrenzen.'
 ---
-Die Suche ist eine [[Obsidian-Erweiterungen|Obsidian-Erweiterung]], die dir hilft, Daten in deinem Obsidian-Vault mithilfe von Suchbegriffen und Operatoren zu finden und Ergebnisse einzugrenzen.
+Die Suche ist eine [[Obsidian-Erweiterungen|integrierte Erweiterung]], die dir hilft, Daten in deinem Obsidian-Vault mithilfe von Suchbegriffen und Operatoren zu finden und Ergebnisse einzugrenzen.
 
 Standardmäßig findest du die Suche in der linken Seitenleiste ![[lucide-search.svg#icon]]. Du kannst die Suche auch mit `Strg+Umschalt+F` (Windows/Linux) oder `Befehl+Umschalt+F` (macOS) öffnen.
+
+Um nur in der aktiven Notiz zu suchen, verwende [[Suche und Ersetze|Suchen und ersetzen]].
 
 - **Ausgewählten Text suchen**: Wenn du Text im Editor markierst und die Suche mit dem Tastenkürzel öffnest, zeigt die Suche dir die Suchergebnisse für den markierten Text an.
 - **Letzte Suchbegriffe durchsuchen**: Öffne die Suche mit einem leeren Suchbegriff, um die letzten Suchbegriffe aufzulisten. Klicke auf einen davon, um den Suchbegriff erneut zu verwenden.
@@ -50,11 +52,11 @@ Du kannst eine Kombination von Ausdrücken mit Klammern ausschließen:
 
 Um Ergebnisse mit den Operatoren kleiner als (`<`) und größer als (`>`) zu filtern, umgib sie mit eckigen Klammern (`[]`) oder Anführungszeichen (`""`):
 
-- `meeting [duration:<5]` gibt Dateien zurück, in denen meeting vorhanden ist und die Dauer kleiner als 5 ist.
-- `meeting [duration:>5]` gibt Dateien zurück, in denen meeting vorhanden ist und die Dauer größer als 5 ist.
+- `meeting [duration:<5]` gibt Dateien zurück, die das Wort `meeting` enthalten und deren Dauer kleiner als 5 ist.
+- `meeting [duration:>5]` gibt Dateien zurück, die das Wort `meeting` enthalten und deren Dauer größer als 5 ist.
 
 > [!tip]- Suchbegriff erklären
-> Wenn du einen komplexen Suchbegriff beheben musst, kannst du in der Suche auf **Suchbegriff erklären** klicken, um eine Erklärung deines Suchbegriffs zu erhalten.
+> Um eine komplexe Suche zu überprüfen, wähle **Weitere Optionen** ![[lucide-more-horizontal.svg#icon]] neben dem Suchfeld und dann **Suchbegriff erklären**. Auf Mobilgeräten befindet sich das Menü neben der Schnellauswahl für Ansichten in der Seitenleiste.
 
 ## Suchoperatoren
 
@@ -71,7 +73,7 @@ Einige Operatoren erlauben es sogar, einen verschachtelten Suchbegriff in Klamme
 | `ignore-case:`  | Groß-/Kleinschreibung ignorieren.<p/>Beispiel: `ignore-case:ikea`.                                                                                                                                                                                                                                                      |
 | `tag:`          | Tag in Datei suchen.<p/>Beispiel: `tag:#work`.<p/>Beachte, dass die Suche nach `tag:#work` keine Ergebnisse für `#myjob/work` liefert.<br /><br />**Hinweis**: Da `tag:` Übereinstimmungen in Quelltext-Blöcken und in Nicht-Markdown-Inhalten ignoriert, ist es oft schneller und genauer als eine normale Volltextsuche nach `#work`. |
 | `line:`         | Dateien finden, die mindestens eine Zeile enthalten, die mit `x` übereinstimmt.<p/>Beispiel: `line:(mix flour)`.<p/><br>**Hinweis:** Die Verwendung von `-line` negiert die Suche, d. h. es werden Dateien gefunden, in denen keine Zeile mit `x` übereinstimmt.                                                         |
-| `block:`        | Übereinstimmungen im selben Block finden.<p/>Beispiel: `block:(dog cat)`.<p/>**Hinweis**: Da `block:` erfordert, dass die Suche den Markdown-Inhalt in jeder Datei parst, kann dein Suchbegriff länger zum Abschließen brauchen.                                                                                          |
+| `block:`        | Übereinstimmungen im selben Block finden.<p/>Beispiel: `block:(dog cat)`.<p/>**Hinweis**: Da `block:` erfordert, dass die Suche den Markdown-Inhalt in jeder Datei parst, kann die Suche länger dauern. |
 | `section:`      | Übereinstimmungen im selben Abschnitt finden (Text zwischen zwei Überschriften).<p/>Beispiel: `section:(dog cat)`.                                                                                                                                                                                                       |
 | `task:`         | Übereinstimmungen in einer [[Grundlegende Formatierungssyntax#Aufgabenlisten\|Aufgabe]] auf Block-für-Block-Basis finden.<p/>Beispiel: `task:call`.                                                                                                                                                                       |
 | `task-todo:`    | Übereinstimmungen in einer *unerledigten* [[Grundlegende Formatierungssyntax#Aufgabenlisten\|Aufgabe]] auf Block-für-Block-Basis finden.<p/>Beispiel: `task-todo:call`.                                                                                                                                                   |
@@ -102,7 +104,7 @@ Sowohl Eigenschaft als auch Wert erlauben Unterabfragen, wie Klammern zur Gruppi
 
 ## Groß-/Kleinschreibung ändern
 
-Standardmäßig sind Suchbegriffe nicht groß-/kleinschreibungsabhängig. Wenn du nach der exakten Schreibweise deines Suchbegriffs suchen möchtest, wähle **Großschreibung beachten** ![[obsidian-icon-upper-lowercase.svg#icon]] in der Suchleiste.
+Standardmäßig sind Suchbegriffe nicht groß-/kleinschreibungsabhängig. Wenn du nach der exakten Schreibweise deines Suchbegriffs suchen möchtest, wähle **Großschreibung beachten** ![[obsidian-icon-upper-lowercase.svg#icon]] im Suchfeld. Du findest diese Einstellung auch unter **Weitere Optionen** ![[lucide-more-horizontal.svg#icon]].
 
 Diese Einstellung kann umgeschaltet werden. Wenn das Symbol **Großschreibung beachten** hervorgehoben ist, führst du derzeit eine Suche mit Berücksichtigung der Groß-/Kleinschreibung durch.
 
@@ -110,10 +112,11 @@ Diese Einstellung kann umgeschaltet werden. Wenn das Symbol **Großschreibung be
 
 1. Gib einen [[#Suchbegriffe|Suchbegriff]] ein.
 2. Wähle unter dem Suchfeld das Dropdown-Menü auf der rechten Seite.
-3. Wähle die gewünschte Sortierreihenfolge. Standard ist „Dateiname (A - Z)".
+3. Wähle die gewünschte Sortierreihenfolge. Standard ist „Relevanz“.
 
 Die folgenden Optionen sind verfügbar:
 
+- Relevanz
 - Dateiname (A - Z)
 - Dateiname (Z - A)
 - Letzte Bearbeitung (neu - alt)
@@ -144,13 +147,15 @@ Weitere Informationen zum Schreiben regulärer Ausdrücke findest du in FreeCode
 
 ## Sucheinstellungen konfigurieren
 
-Um die Suche zu konfigurieren, wähle **Sucheinstellungen** ![[lucide-sliders-horizontal.svg#icon]] auf der rechten Seite der Suchleiste, um die Umschalter anzuzeigen.
+Um die Suche zu konfigurieren, wähle **Weitere Optionen** ![[lucide-more-horizontal.svg#icon]] neben dem Suchfeld. Auf Mobilgeräten befindet sich das Menü neben der Schnellauswahl für Ansichten in der Seitenleiste.
 
-| Einstellung                  | Beschreibung                                                                 |
-|------------------------------|-----------------------------------------------------------------------------|
-| **Suchbegriff erklären**     | Schlüsselt die Suchbegriffe auf und erklärt sie in einfachem Text.           |
-| **Ergebnisse einklappen**    | Schaltet um, ob der Suchkontext angezeigt wird.                             |
-| **Mehr Kontext anzeigen**    | Erweitert das Suchergebnis, um mehr Text um die Übereinstimmung anzuzeigen.  |
+| Einstellung                 | Beschreibung                                                                 |
+|-----------------------------|------------------------------------------------------------------------------|
+| **Großschreibung beachten** | Findet nur Text mit derselben Groß-/Kleinschreibung.                          |
+| **Ergebnisse einklappen**   | Blendet den übereinstimmenden Text unter jedem Dateinamen aus.                |
+| **Mehr Kontext anzeigen**   | Zeigt mehr Text um jede Übereinstimmung herum an.                             |
+| **Suchbegriff erklären**    | Erklärt deinen Suchbegriff in reinem Text.                                    |
+| **Sortieren**               | Ändert die [[#Sortierreihenfolge der Ergebnisse ändern\|Reihenfolge der Ergebnisse]]. |
 
 ## Suchergebnisse in eine Notiz einbetten
 

@@ -11,14 +11,13 @@ Wenn du die Zielnotiz auswählst, kannst du zwischen folgenden Methoden wählen:
 
 - `Enter`: Fügt die Quellnotiz am _Ende_ der Zielnotiz hinzu.
 - `Shift+Enter`: Fügt die Quellnotiz am _Anfang_ der Zielnotiz hinzu.
-- `Ctrl+Enter` (oder `Cmd+Enter` unter macOS): Erstellt eine neue Notiz mit dem Inhalt der Quellnotiz.
 
 So führst du die aktive Notiz mit einer anderen Notiz in deinem Vault zusammen:
 
 **Dateiexplorer**
 
 1. Klicke im Dateiexplorer mit der rechten Maustaste auf die Notiz, die du zusammenführen möchtest.
-2. Klicke auf **Verbinde gesamte Notiz mit...**.
+2. Klicke auf **Datei zusammenführen mit …**.
 3. Wähle die Notiz aus, mit der du zusammenführen möchtest.
 4. Klicke zur Bestätigung auf **Mergen**.
 
@@ -29,8 +28,16 @@ So führst du die aktive Notiz mit einer anderen Notiz in deinem Vault zusammen:
 3. Wähle die Notiz aus, mit der du zusammenführen möchtest.
 4. Klicke zur Bestätigung auf **Mergen**.
 
+Vor dem Zusammenführen bittet dich die Notizen-Werkbank um Bestätigung und zeigt dir an, was mit der Quellnotiz geschieht. Wenn du beide Notizen behalten und ihre Inhalte in einer separaten Notiz zusammenführen möchtest, wähle **In neue Notiz** statt **Zusammenführen**.
+
 > [!tip] Tipp
-> Standardmäßig fragt die Notizen-Werkbank vor dem Zusammenführen nach einer Bestätigung. Wenn du die Bestätigung deaktivierst und versehentlich eine Notiz zusammenführst, kannst du sie mit der [[Datenwiederherstellung]]-Erweiterung wiederherstellen.
+> Wenn du versehentlich eine Notiz zusammenführst, kannst du sie mit der [[Datenwiederherstellung]]-Erweiterung wiederherstellen.
+
+### Mehrere Notizen zusammenführen
+
+1. Wähle im Dateiexplorer zwei oder mehr Notizen aus. Halte `Alt` (oder `Option` unter macOS) gedrückt, um einzelne Notizen auszuwählen, oder `Shift`, um einen Bereich auszuwählen.
+2. Klicke mit der rechten Maustaste auf die Auswahl und wähle **N Notizen zusammenführen**. N steht für die Anzahl der Notizen.
+3. Wähle **Zusammenführen**, um die Inhalte in der zuerst ausgewählten Notiz zusammenzuführen, oder **In neue Notiz**, um die Inhalte in einer neuen Notiz zusammenzuführen und die ursprünglichen Notizen zu behalten.
 
 ## Notiz extrahieren
 

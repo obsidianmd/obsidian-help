@@ -11,14 +11,13 @@ Při výběru poznámky, do které chcete sloučit, si můžete vybrat z násled
 
 - `Enter`: Přidá zdrojovou poznámku na _konec_ cílové poznámky.
 - `Shift+Enter`: Přidá zdrojovou poznámku na _začátek_ cílové poznámky.
-- `Ctrl+Enter` (nebo `Cmd+Enter` na macOS): Vytvoří novou poznámku s obsahem zdrojové poznámky.
 
 Sloučení aktivní poznámky s jinou poznámkou v trezoru:
 
 **Průzkumník souborů**
 
 1. V Průzkumníku souborů klikněte pravým tlačítkem na poznámku, kterou chcete sloučit.
-2. Klikněte na **Sloučit celý soubor s…**.
+2. Klikněte na **Sloučit soubor s…**.
 3. Vyberte poznámku, do které chcete sloučit.
 4. Klikněte na **Sloučit** pro potvrzení.
 
@@ -29,8 +28,16 @@ Sloučení aktivní poznámky s jinou poznámkou v trezoru:
 3. Vyberte poznámku, do které chcete sloučit.
 4. Klikněte na **Sloučit** pro potvrzení.
 
+Před sloučením vás Slučovač poznámek požádá o potvrzení a sdělí vám, co se stane se zdrojovou poznámkou. Pokud chcete obě poznámky ponechat a jejich sloučený obsah uložit do samostatné poznámky, vyberte **Do nové poznámky** místo **Sloučit**.
+
 > [!tip] Tip
-> Ve výchozím nastavení vás Kompozitor poznámek požádá o potvrzení při slučování poznámek. Pokud potvrzení vypnete a sloučíte poznámku omylem, stále ji můžete obnovit pomocí pluginu [[Obnovení souborů]].
+> Pokud poznámku sloučíte omylem, můžete ji obnovit pomocí pluginu [[Obnovení souborů]].
+
+### Sloučení více poznámek
+
+1. V Průzkumníku souborů vyberte dvě nebo více poznámek. Chcete-li je vybírat jednotlivě, podržte `Alt` (nebo `Option` na macOS). Chcete-li vybrat souvislý rozsah, podržte `Shift`.
+2. Klikněte pravým tlačítkem na výběr a vyberte **Sloučit N poznámek**, kde N je počet poznámek.
+3. Vyberte **Sloučit**, pokud je chcete sloučit do první vybrané poznámky, nebo **Do nové poznámky**, pokud je chcete sloučit do nové poznámky a ponechat původní poznámky.
 
 ## Extrahování poznámky
 

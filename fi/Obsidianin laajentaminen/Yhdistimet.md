@@ -106,7 +106,7 @@ Manuaalista asennusta varten kopioi kansiot hakemistosta `plugins/obsidian/skill
 
 ## Vaatimukset
 
-`obsidian-cli`-taito vaatii, että Obsidianin työpöytäsovellus on käynnissä ja [[Obsidian CLI#Install Obsidian CLI|Obsidian CLI on käytössä]], sekä agentin, joka voi suorittaa komentoja tietokoneellasi.
+`obsidian-cli`-taito vaatii, että Obsidianin työpöytäsovellus on käynnissä ja [[Obsidian CLI#Asenna Obsidian CLI|Obsidian CLI on käytössä]], sekä agentin, joka voi suorittaa komentoja tietokoneellasi.
 
 Markdown-, Bases- ja Canvas-taidot kuvaavat ainoastaan tiedostomuotoja, joten ne toimivat missä tahansa agentissa, joka voi lukea ja kirjoittaa tiedostoja holvissasi.
 

@@ -30,9 +30,9 @@ A principal variável de conteúdo é `{{content}}`, que contém o conteúdo do 
 | `{{highlights}}`    | [[Marcador\|Destaques]] com texto e marcações de tempo                         |
 | `{{image}}`         | URL da imagem de compartilhamento social                                       |
 | `{{language}}`      | Idioma da página                                                               |
-| `{{model}}`         | Nome do modelo do [[Intérprete]]                                            |
-| `{{modelId}}`       | ID do modelo do [[Intérprete]]                                              |
-| `{{modelProvider}}` | Provedor do modelo do [[Intérprete]]                                        |
+| `{{model}}`         | Nome do modelo do [[Intérprete\|Interpretador]]                                            |
+| `{{modelId}}`       | ID do modelo do [[Intérprete\|Interpretador]]                                              |
+| `{{modelProvider}}` | Provedor do modelo do [[Intérprete\|Interpretador]]                                        |
 | `{{published}}`     | Data de publicação, pode ser formatada usando o filtro `date`                  |
 | `{{selection}}`     | Seleção em formato Markdown                                                    |
 | `{{selectionHtml}}` | Seleção em formato HTML                                                        |

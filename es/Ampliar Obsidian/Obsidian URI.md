@@ -21,6 +21,7 @@ El parámetro `action` es la acción que deseas realizar. Las acciones disponibl
 - `unique` para crear una nueva nota única.
 - `search` para abrir una búsqueda.
 - `choose-vault` para abrir el gestor de bóvedas.
+- `capture` para abrir la captura rápida (solo móvil).
 
 > [!warning] Codificación
 > Asegúrate de que tus valores estén correctamente codificados para URI. Por ejemplo, los caracteres de barra diagonal `/` deben codificarse como `%2F` y los caracteres de espacio deben codificarse como `%20`.
@@ -160,6 +161,29 @@ La acción `choose-vault` abre el [[Gestionar bóvedas|gestor de bóvedas]].
 ### Ejemplos
 
 - `obsidian://choose-vault`
+
+## Captura rápida
+
+La acción `capture` abre la [[Captura rápida]] en dispositivos móviles. Requiere iOS o iPadOS 26 o posterior, o Android 8.0 o posterior.
+
+### Ejemplos
+
+- `obsidian://capture`
+  Esto abre la captura rápida para captura de texto usando la última ubicación de captura utilizada.
+- `obsidian://capture?type=text&location=Inbox`
+  Esto abre la captura rápida para captura de texto en la ubicación de captura llamada `Inbox`.
+- `obsidian://capture?type=voice&location=Daily%20Notes`
+  Esto abre la captura rápida e inicia la captura de voz en la ubicación de captura llamada `Daily Notes`.
+- `obsidian://capture?type=showNewLocation`
+  Esto abre la captura rápida directamente en el formulario de nueva ubicación de captura.
+
+### Parámetros
+
+- `type` (opcional) determina el modo de captura.
+  - `type=text` (predeterminado) abre la captura de texto.
+  - `type=voice` abre la captura de voz e inicia la grabación.
+  - `type=showNewLocation` abre el formulario de nueva ubicación de captura.
+- `location` (opcional) el nombre de una ubicación de captura guardada. Se ignora cuando `type=showNewLocation`.
 
 ## Integración con Hook
 

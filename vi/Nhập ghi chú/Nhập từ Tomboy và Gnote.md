@@ -17,9 +17,9 @@ Vị trí chính xác có thể khác nếu bạn đã di chuyển thư mục d�
 
 ## Nhập ghi chú Tomboy hoặc Gnote của bạn
 
-1. Mở **[[Cài đặt]] → Phần mở rộng từ cộng đồng** và [cài đặt Trình nhập](obsidian://show-plugin?id=obsidian-importer).
+1. Mở **[[Cài đặt]] → Plugin cộng đồng** và [cài đặt Trình nhập](obsidian://show-plugin?id=obsidian-importer).
 2. Kích hoạt plugin Trình nhập.
-3. Mở **Trình nhập** bằng [[Khay lệnh]] hoặc biểu tượng trên thanh công cụ.
+3. Mở Trình nhập trong Cài đặt hoặc bằng [[Khay lệnh]].
 4. Trong **Định dạng tệp**, chọn **Tomboy/Gnote (.note)**.
 5. Chọn các tệp `.note` riêng lẻ hoặc thư mục chứa chúng.
 6. Xem lại các tùy chọn nhập, mẫu được tạo và các ví dụ xem trước.

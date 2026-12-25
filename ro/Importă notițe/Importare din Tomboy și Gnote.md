@@ -19,7 +19,7 @@ Locația exactă poate diferi dacă ai mutat directorul de date sau folosești o
 
 1. Deschide **[[Setări]] → Module comunitare** și [instalează Importatorul](obsidian://show-plugin?id=obsidian-importer).
 2. Activează modulul Importator.
-3. Deschide **Importatorul** folosind [[Paleta de comenzi|paleta de comenzi]] sau pictograma din panglică.
+3. Deschide Importatorul din Setări sau folosind [[Paleta de comenzi|paleta de comenzi]].
 4. La **Formatare fișier**, selectează **Tomboy/Gnote (.note)**.
 5. Alege fișiere `.note` individuale sau directorul care le conține.
 6. Examinează opțiunile de import, șablonul generat și exemplele de previzualizare.

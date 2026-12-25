@@ -274,6 +274,10 @@ translation=Lataa ja asenna Obsidian
 original=iOS and iPadOS
 translation=iOS ja iPadOS
 
+[file.keyboard]
+original=Keyboard
+translation=Näppäimistö
+
 [file.language]
 original=Language settings
 translation=Kieliasetukset
@@ -305,6 +309,10 @@ translation=Lisää vaihtoehtoja -valikko
 [file.multiple-cursors]
 original=Multiple cursors
 translation=Useita kohdistimia
+
+[file.navigation]
+original=Navigation
+translation=Navigointi
 
 [file.obsidian]
 original=About Obsidian

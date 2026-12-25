@@ -25,8 +25,8 @@ Obsidian és compatible amb [CommonMark](https://commonmark.org/), [GitHub Flavo
 | --------------- | -------------------------------------------------------------------------------- |
 | `[[Enllaç]]`    | [[Enllaços interns]]                                                             |
 | `![[Enllaç]]`   | [[Incrustar fitxers]]                                                            |
-| `![[Enllaç#^id]]` | [[Enllaços interns#Enllaça a un bloc en una nota\|Referències a blocs]]        |
-| `^id`           | [[Enllaços interns#Enllaça a un bloc en una nota\|Definir un bloc]]              |
+| `![[Enllaç#^id]]` | [[Enllaços interns#Enllaçar a un bloc d'una nota\|Referències a blocs]]        |
+| `^id`           | [[Enllaços interns#Enllaçar a un bloc d'una nota\|Definir un bloc]]              |
 | `[^id]`         | [[Sintaxi de format bàsic#Notes a peu de pàgina\|Notes a peu de pàgina]]        |
 | `%%Text%%`      | [[Sintaxi de format bàsic#Comentaris\|Comentaris]]                               |
 | `~~Text~~`      | [[Sintaxi de format bàsic#Negreta, cursiva, ressaltats\|Ratllats]]               |

@@ -10,7 +10,7 @@ Tìm hiểu cách liên kết đến ghi chú, tệp đính kèm và các tệp 
 
 Obsidian có thể tự động cập nhật liên kết nội bộ trong kho của bạn khi bạn đổi tên tệp. Nếu bạn muốn được hỏi trước thay vì tự động, bạn có thể vô hiệu hóa tùy chọn này tại:
 
-**[[Cài đặt]]** → **[[Cài đặt#Tệp & Liên kết|Tệp & Liên kết]]** → **[[Cài đặt#Luôn cập nhật liên kết nội bộ|Luôn cập nhật liên kết nội bộ]]**.
+**[[Cài đặt]]** → **[[Cài đặt#Tệp & Liên kết|Tệp & Liên kết]]** → **[[Cài đặt#Tự động cập nhật liên kết nội bộ|Luôn cập nhật liên kết nội bộ]]**.
 
 ## Các định dạng được hỗ trợ cho liên kết nội bộ
 
@@ -50,6 +50,8 @@ Ngay cả khi bạn vô hiệu hóa định dạng liên kết wiki, bạn vẫn
 - Chọn văn bản trong trình chỉnh sửa và sau đó gõ `[[`.
 - Mở [[Khay lệnh]] và sau đó chọn Thêm liên kết nội bộ.
 
+Để sử dụng lại một liên kết, nhấp chuột phải vào liên kết đó và chọn **Sao chép liên kết**. Liên kết được sao chép sử dụng định dạng liên kết của kho.
+
 Mặc dù bạn có thể liên kết đến bất kỳ [[Định dạng tệp được hỗ trợ]] nào, liên kết đến các định dạng tệp khác ngoài Markdown cần bao gồm extension, chẳng hạn như `[[Figure 1.png]]`.
 
 > [!tip] Thêm dấu chấm than (!) trước liên kết nội bộ cho phép bạn nhúng nội dung được liên kết. Để biết thêm chi tiết, xem [[Nhúng tệp]].
@@ -71,7 +73,7 @@ Ví dụ, `[[#Xem trước tệp được liên kết]]` sẽ tạo liên kết 
 
 Để liên kết đến tiêu đề trong ghi chú khác, thêm dấu thăng (`#`) ở cuối đích liên kết, tiếp theo là văn bản tiêu đề.
 
-Ví dụ, `[[Giới thiệu về Obsidian#Liên kết là thành phần hạng nhất]]` sẽ tạo liên kết đến [[Giới thiệu về Obsidian#Liên kết là thành phần hạng nhất]].
+Ví dụ, `[[Giới thiệu về Obsidian#Liên kết là công dân hạng nhất]]` sẽ tạo liên kết đến [[Giới thiệu về Obsidian#Liên kết là công dân hạng nhất]].
 
 **Liên kết đến tiêu đề phụ**
 

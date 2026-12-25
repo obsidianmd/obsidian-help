@@ -37,6 +37,8 @@ Create nested tags by using forward slashes (`/`) in the tag name, for example `
 - In the [[Tags view]], nested tags are shown as belonging to their parent tag.  
 - In [[Introduction to Bases|Bases]], nested tags are recognized by the [[Functions#hasTag|`hasTag`]] function, so `file.hasTag("a")` will match both `#a` and `#a/b`.  
 
+To rename a tag or move it under another one, see [[Tags view#Rename a tag|Rename a tag]] and [[Tags view#Nest a tag|Nest a tag]].
+
 ## Tag format
 
 You can use any of the following characters in your tags:

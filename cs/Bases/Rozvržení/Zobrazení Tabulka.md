@@ -27,7 +27,7 @@ Shrnutí jsou vázána na zobrazení, nikoliv na základnu. Každé zobrazení m
 2. Vyberte ![[lucide-calculator.svg#icon]] **Sumarizovat…**.
 3. Zvolte jednu z vestavěných souhrnných funkcí, nebo vyberte ![[lucide-square-function.svg#icon]] **Přidat souhrn** pro definování vlastního.
 
-Shrnutí se zobrazí ve spodní části sloupce. Když jsou výsledky [[Zobrazení#Řazení a seskupení výsledků|seskupeny]], shrnutí pro každou skupinu se zobrazí v horní části skupiny.
+Shrnutí se zobrazí ve spodní části sloupce. Když jsou výsledky [[Zobrazení#Řazení a seskupování výsledků|seskupeny]], shrnutí pro každou skupinu se zobrazí v horní části skupiny.
 
 Jakmile je řádek shrnutí přidán, můžete přidat další shrnutí pro ostatní sloupce kliknutím na buňku shrnutí. Řádek shrnutí je skrytý, pokud jsou všechna shrnutí odstraněna.
 

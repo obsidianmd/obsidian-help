@@ -23,13 +23,13 @@ Necessitaràs el connector oficial d'Obsidian [[Importador]], que pots [instal·
 1. Obre **[[Configuració]]**.
 2. Ves a **Connectors de la comunitat** i [instal·la l'Importador](obsidian://show-plugin?id=obsidian-importer).
 3. Habilita el connector Importador.
-4. Obre el connector **Importador** utilitzant la paleta d'ordres o la icona de la barra d'eines.
+4. Obre l'Importador a Configuració o amb la [[Paleta d'ordres]].
 5. A **Format de fitxer** tria **Evernote (.enex)**.
 6. Selecciona la ubicació del teu fitxer de còpia de seguretat d'Evernote.
-7. Fes clic a **Importar** i espera fins que la importació s'hagi completat.
-8. Ja està!
+7. Selecciona **Importar** per revisar la plantilla generada i previsualitzar exemples de les teves notes.
+8. Selecciona **Importar** de nou i espera fins que la importació s'hagi completat.
 
-## Opcions d'importació avançades
+## Opcions d'importació
 
 ### Mantenir la jerarquia d'etiquetes
 
@@ -54,6 +54,8 @@ Suposant que tens una llibreta anomenada ```LlibretaA``` en una pila anomenada `
 
 Això fa que les notes convertides es generin dins de la carpeta Pila1/LlibretaA.
 
-### Més opcions
+## Plantilles
 
-Per a opcions d'importació més avançades des d'Evernote també pots provar [importar via Yarle](https://github.com/akosbalasko/yarle).
+Utilitza les [[Plantilles de l'importador|plantilles de l'importador]] per configurar completament com s'importen les teves dades d'Evernote.
+
+![[Plantilles de l'importador#Variables]]

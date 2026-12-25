@@ -47,7 +47,7 @@ Una vez activado, Obsidian detectará automáticamente los cambios en los fragme
 
 Obsidian ofrece varios métodos que hacen que escribir CSS sea más fácil y potente.
 
-Cuenta con una serie de [variables CSS](https://docs.obsidian.md/Reference/CSS+variables/CSS+variables) para modificar fácilmente partes de Obsidian y un [[Propiedades#Tipo de propiedad|tipo de propiedad]] integrado para cambiar la apariencia de una o varias notas.
+Cuenta con una serie de [variables CSS](https://docs.obsidian.md/Reference/CSS+variables/CSS+variables) para modificar fácilmente partes de Obsidian y un [[Propiedades#Tipos de propiedad|tipo de propiedad]] integrado para cambiar la apariencia de una o varias notas.
 
 > [!example] Variables
 > Crea un archivo llamado `headers.css` con el siguiente contenido para cambiar los colores de los seis [[Sintaxis de formato básico#Encabezados|niveles de encabezado]] a un arcoíris:

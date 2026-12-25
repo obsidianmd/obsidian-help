@@ -47,7 +47,7 @@ Weergaven kunnen worden weergegeven met verschillende lay-outs, waaronder ![[luc
 | [[Tabelweergave\|Tabel]]     | Bestanden weergeven als rijen in een tabel. Kolommen worden gevuld vanuit [[Eigenschappen\|eigenschappen]] in je notities. | 1.9             |
 | [[Kaartenweergave\|Kaarten]] | Bestanden weergeven als een raster van kaarten. Hiermee kun je galerijachtige weergaven met afbeeldingen maken.            | 1.9             |
 | [[Lijstweergave\|Lijst]]     | Bestanden weergeven als een [[Basis opmaaksyntaxis#Lijsten\|lijst]] met opsommingstekens of genummerde markeringen.       | 1.10            |
-| [[Kanbanweergave\|Kanban]]   | Bestanden weergeven als kaarten georganiseerd in kolommen op basis van een gegroepeerde eigenschap.                       | 1.14            |
+| [[Kanban-weergave\|Kanban]]   | Bestanden weergeven als kaarten georganiseerd in kolommen op basis van een gegroepeerde eigenschap.                       | 1.14            |
 | [[Kaartweergave\|Kaart]]     | Bestanden weergeven als punaises op een interactieve kaart. Vereist de Maps-plug-in.                                      | 1.10            |
 
 

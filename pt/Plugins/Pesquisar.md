@@ -4,9 +4,11 @@ publish: true
 mobile: true
 description: Pesquisa é um plugin principal que ajuda você a encontrar dados no seu cofre do Obsidian usando termos de pesquisa e operadores para refinar os resultados.
 ---
-Pesquisar é um [[Plugins Base|plugin principal]] que ajuda a encontrar dados no seu cofre do Obsidian utilizando termos de pesquisa e operadores para refinar os resultados.
+Pesquisar é um [[Plugins Base|plugin base]] que ajuda a encontrar dados no seu cofre do Obsidian utilizando termos de pesquisa e operadores para refinar os resultados.
 
 Por predefinição, pode encontrar a Pesquisa na barra lateral esquerda ![[lucide-search.svg#icon]]. Também pode abrir a Pesquisa premindo `Ctrl+Shift+F` (Windows/Linux) ou `Command+Shift+F` (macOS).
+
+Para pesquisar apenas na nota ativa, use [[Encontrar e substituir|Localizar e substituir]].
 
 - **Pesquisar texto selecionado**: Se selecionar texto no editor e abrir a Pesquisa com o atalho de teclado, a Pesquisa mostra-lhe os resultados para o texto selecionado.
 - **Pesquisar termos de pesquisa recentes**: Abra a Pesquisa com um termo de pesquisa vazio para listar termos de pesquisa recentes. Clique em qualquer um deles para usar o termo de pesquisa novamente.
@@ -16,10 +18,10 @@ Por predefinição, pode encontrar a Pesquisa na barra lateral esquerda ![[lucid
 
 ## Termos de pesquisa
 
-Um termo de pesquisa é a palavra ou frase que introduz no campo de pesquisa. Aprender a escrever termos de pesquisa de forma eficaz pode ajudá-lo a encontrar rapidamente o que procura, mesmo em cofres grandes. O Obsidian pesquisa apenas o conteúdo de notas e canvas.
+Um termo de pesquisa é a palavra ou frase que introduz no campo de pesquisa. Aprender a escrever termos de pesquisa de forma eficaz pode ajudá-lo a encontrar rapidamente o que procura, mesmo em cofres grandes. O Obsidian pesquisa apenas o conteúdo de notas e ficheiros Canvas.
 
 > [!tip]- Pesquisar caminhos e nomes de ficheiros
-> Por predefinição, só pode pesquisar os caminhos e nomes de ficheiros de notas e canvas. Para pesquisar um caminho ou nome de ficheiro de qualquer ficheiro no cofre, use o operador `path` ou `file`.
+> Por predefinição, só pode pesquisar os caminhos e nomes de ficheiros de notas e ficheiros Canvas. Para pesquisar um caminho ou nome de ficheiro de qualquer ficheiro no cofre, use o operador `path` ou `file`.
 
 Cada palavra no termo de pesquisa é correspondida independentemente dentro de cada ficheiro. Para pesquisar uma frase exata, envolva-a entre aspas, por exemplo `"star wars"`. Para pesquisar texto entre aspas dentro de uma frase exata, pode _escapar_ as aspas adicionando uma barra invertida (`\`) antes da aspa, por exemplo `"they said \"hello\" to each other"`.
 
@@ -34,7 +36,7 @@ Pode até combinar os dois no mesmo termo de pesquisa.
 
 Pode usar parênteses para controlar a prioridade de cada expressão.
 
-- `meeting (work OR meetup) personal` devolve ficheiros que contêm `meeting`, `personal`, e `work` ou `meetup`.
+- `meeting (work OR meetup) personal` devolve ficheiros que contêm `meeting` e `personal`, bem como `work` ou `meetup`.
 
 Para excluir, ou negar, uma palavra dos resultados da pesquisa, adicione um hífen (`-`) antes dela:
 
@@ -42,19 +44,19 @@ Para excluir, ou negar, uma palavra dos resultados da pesquisa, adicione um híf
 
 Pode excluir múltiplas expressões:
 
-- `meeting -work -meetup` devolve ficheiros que contêm `meeting` mas não `work` ou `meetup`.
+- `meeting -work -meetup` devolve ficheiros que contêm `meeting` mas não contêm `work` nem `meetup`.
 
 Pode excluir uma combinação de expressões usando parênteses:
 
-- `meeting -(work meetup)` devolve ficheiros que contêm `meeting` mas não _ambos_ `work` e `meetup`.
+- `meeting -(work meetup)` devolve ficheiros que contêm `meeting` mas não contêm `work` e `meetup` _em simultâneo_.
 
 Para filtrar resultados usando os operadores menor que (`<`) e maior que (`>`), envolva-os entre parênteses retos (`[]`) ou aspas (`""`):
 
-- `meeting [duration:<5]` devolve ficheiros onde meeting está presente e duration é menor que 5.
-- `meeting [duration:>5]` devolve ficheiros onde meeting está presente e duration é maior que 5.
+- `meeting [duration:<5]` devolve ficheiros que contêm o termo `meeting` e em que a duração é menor que 5.
+- `meeting [duration:>5]` devolve ficheiros que contêm o termo `meeting` e em que a duração é maior que 5.
 
-> [!tip]- Explicar termo de pesquisa
-> Se precisar de depurar um termo de pesquisa complexo, pode clicar em **Explicar termo de pesquisa** na Pesquisa para obter uma explicação do seu termo de pesquisa.
+> [!tip]- Explicar termos de pesquisa
+> Para diagnosticar problemas numa pesquisa complexa, selecione **Mais opções** ![[lucide-more-horizontal.svg#icon]] junto ao campo de pesquisa e depois selecione **Explicar termos de pesquisa**. Em dispositivos móveis, o menu fica junto ao seletor de vistas da barra lateral.
 
 ## Operadores de pesquisa
 
@@ -73,9 +75,9 @@ Alguns operadores permitem até adicionar um termo de pesquisa aninhado dentro d
 | `line:`              | Encontrar ficheiros que contenham pelo menos uma linha correspondente a `x`.<p/>Exemplo: `line:(mix flour)`.<p/><br>**Nota:** Usar `-line` nega a pesquisa, significando que encontrará ficheiros onde nenhuma linha corresponde a `x`.                                                                                |
 | `block:`             | Encontrar correspondências no mesmo bloco.<p/>Exemplo: `block:(dog cat)`.<p/>**Nota**: Como `block:` requer que a Pesquisa analise o conteúdo Markdown em cada ficheiro, pode fazer com que o seu termo de pesquisa demore mais tempo a concluir.                                                                     |
 | `section:`           | Encontrar correspondências na mesma secção (texto entre dois cabeçalhos).<p/>Exemplo: `section:(dog cat)`.                                                                                                                                                                                                           |
-| `task:`              | Encontrar correspondências numa [[Sintaxe de formatação básica#Listas de Tarefas\|tarefa]] numa base bloco a bloco.<p/>Exemplo: `task:call`.                                                                                                                                                                         |
-| `task-todo:`         | Encontrar correspondências numa [[Sintaxe de formatação básica#Listas de Tarefas\|tarefa]] *não concluída* numa base bloco a bloco.<p/>Exemplo: `task-todo:call`.                                                                                                                                                     |
-| `task-done:`         | Encontrar correspondências numa [[Sintaxe de formatação básica#Listas de Tarefas\|tarefa]] *concluída* numa base bloco a bloco.<p/>Exemplo: `task-done:call`.                                                                                                                                                         |
+| `task:`              | Encontrar correspondências numa [[Sintaxe de formatação básica#Listas de tarefas\|tarefa]] numa base bloco a bloco.<p/>Exemplo: `task:call`. |
+| `task-todo:`         | Encontrar correspondências numa [[Sintaxe de formatação básica#Listas de tarefas\|tarefa]] *não concluída* numa base bloco a bloco.<p/>Exemplo: `task-todo:call`. |
+| `task-done:`         | Encontrar correspondências numa [[Sintaxe de formatação básica#Listas de tarefas\|tarefa]] *concluída* numa base bloco a bloco.<p/>Exemplo: `task-done:call`. |
 
 ## Pesquisar propriedades
 
@@ -96,28 +98,29 @@ Use `null` como valor para encontrar propriedades que não têm valor:
 > [!info]+ Valores vazios
 > O operador `null` funciona quando uma propriedade está vazia (por ex., `aliases: `), mas não quando a propriedade contém aspas vazias (`""`) ou parênteses retos vazios (`[]`).
 
-Tanto a propriedade como o valor permitem sub-consultas, como parênteses para agrupamento, o operador `OR`, aspas duplas para correspondência exata e expressões regulares.
+Tanto a propriedade como o valor permitem subconsultas, como parênteses para agrupamento, o operador `OR`, aspas duplas para correspondência exata e expressões regulares.
 
 - `[status:Draft OR Published]` devolve ficheiros onde o valor da propriedade `status` é `Draft` ou `Published`
 
 ## Alterar sensibilidade a maiúsculas e minúsculas
 
-Por predefinição, os termos de pesquisa não são sensíveis a maiúsculas e minúsculas. Se quiser pesquisar pelo caso exato do seu termo de pesquisa, selecione **Correspondência** ![[obsidian-icon-upper-lowercase.svg#icon]] dentro da barra de pesquisa.
+Por predefinição, os termos de pesquisa não são sensíveis a maiúsculas e minúsculas. Se quiser pesquisar respeitando as maiúsculas e minúsculas do seu termo de pesquisa, selecione **Diferenciar maiúsculas de minúsculas** ![[obsidian-icon-upper-lowercase.svg#icon]] dentro do campo de pesquisa. Também pode encontrar esta opção em **Mais opções** ![[lucide-more-horizontal.svg#icon]].
 
-Esta definição pode ser alternada. Se o ícone de **Correspondência** estiver realçado, significa que está atualmente a fazer uma pesquisa sensível a maiúsculas e minúsculas.
+Esta definição pode ser alternada. Se o ícone de **Diferenciar maiúsculas de minúsculas** estiver realçado, significa que está atualmente a fazer uma pesquisa sensível a maiúsculas e minúsculas.
 
 ## Alterar ordem de classificação dos resultados
 
 1. Introduza um [[#Termos de pesquisa|termo de pesquisa]].
 2. Abaixo do campo de pesquisa, selecione o menu suspenso à direita.
-3. Selecione a ordem de classificação desejada. A predefinição é "Ordenar por nome (A-Z)".
+3. Selecione a ordem de classificação desejada. A predefinição é "Relevância".
 
 As seguintes opções estão disponíveis:
 
-- Ordenar por nome (A-Z)
-- Ordenar por nome (Z-A)
-- Ordenar por última edição (recentes-antigos)
-- Ordenar por última edição (antigos-recentes)
+- Relevância
+- Nome do ficheiro (A-Z)
+- Nome do ficheiro (Z-A)
+- Data de modificação (recentes-antigos)
+- Data de modificação (antigos-recentes)
 - Data de criação (recentes-antigos)
 - Data de criação (antigos-recentes)
 
@@ -144,13 +147,15 @@ Para mais informações sobre como escrever expressões regulares, consulte o [G
 
 ## Configurar definições de pesquisa
 
-Para configurar a Pesquisa, selecione **Definições de pesquisa** ![[lucide-sliders-horizontal.svg#icon]] no lado direito da barra de pesquisa para ver as opções.
+Para configurar a Pesquisa, selecione **Mais opções** ![[lucide-more-horizontal.svg#icon]] junto ao campo de pesquisa. Em dispositivos móveis, o menu fica junto ao seletor de vistas da barra lateral.
 
-| Definição                      | Descrição                                                                    |
-|-------------------------------|------------------------------------------------------------------------------|
-| **Explicar termo de pesquisa** | Decompõe os termos de pesquisa e explica-os em texto simples.                |
-| **Recolher resultados**        | Alterna se deve mostrar o contexto da pesquisa.                              |
-| **Mostrar o contexto**         | Expande o resultado da pesquisa para mostrar mais texto em torno da correspondência. |
+| Definição | Descrição |
+|-----------|-----------|
+| **Diferenciar maiúsculas de minúsculas** | Encontra apenas texto com as mesmas maiúsculas e minúsculas. |
+| **Recolher resultados** | Oculta o texto correspondente sob o nome de cada ficheiro. |
+| **Mostrar mais contexto** | Mostra mais texto em torno de cada correspondência. |
+| **Explicar termos de pesquisa** | Explica o seu termo de pesquisa em texto simples. |
+| **Ordenar** | Altera a [[#Alterar ordem de classificação dos resultados\|ordem dos resultados]]. |
 
 ## Incorporar resultados de pesquisa numa nota
 

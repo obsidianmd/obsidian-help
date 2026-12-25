@@ -25,6 +25,7 @@ The `action` parameter is the action that you would like to perform. Available a
 - `unique` to create a new unique note.
 - `search` to open a search.
 - `choose-vault` to open the vault manager.
+- `capture` to open Quick capture (Mobile only).
 
 > [!warning] Encoding
 > Ensure that your values are properly URI encoded. For example, forward slash characters `/` must be encoded as `%2F` and space characters must be encoded as `%20`.
@@ -164,6 +165,29 @@ The `choose-vault` action opens the [[Manage vaults|vault manager]].
 ### Examples
 
 - `obsidian://choose-vault`
+
+## Quick capture
+
+The `capture` action opens [[Quick capture]] on mobile. Requires iOS or iPadOS 26 or later, or Android 8.0 or later.
+
+### Examples
+
+- `obsidian://capture`
+  This opens Quick capture for text capture using your last-used capture location.
+- `obsidian://capture?type=text&location=Inbox`
+  This opens Quick capture for text capture to the capture location named `Inbox`.
+- `obsidian://capture?type=voice&location=Daily%20Notes`
+  This opens Quick capture and starts voice capture to the capture location named `Daily Notes`.
+- `obsidian://capture?type=showNewLocation`
+  This opens Quick capture directly to the new capture location form.
+
+### Parameters
+
+- `type` (optional) determines the capture mode.
+  - `type=text` (default) opens text capture.
+  - `type=voice` opens voice capture and starts recording.
+  - `type=showNewLocation` opens the new capture location form.
+- `location` (optional) the name of a saved capture location. Ignored when `type=showNewLocation`.
 
 ## Integrate with Hook
 

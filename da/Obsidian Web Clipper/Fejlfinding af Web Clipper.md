@@ -21,7 +21,7 @@ For at omgå Defuddle i Web Clipper kan du bruge følgende metoder:
 
 Hvis du ikke ser noget indhold i Obsidian, når du klikker **Tilføj til Obsidian**:
 
-- Kontrollér for fejl i Obsidians [[Hjælp og support#Capture console logs|udviklerkonsol]].
+- Kontrollér for fejl i Obsidians [[Hjælp og support#Indfang konsollogfiler|udviklerkonsol]].
 - Kontrollér, at dit boksnavn i Web Clipper-indstillingerne matcher dit *boksnavn* i Obsidian præcist — *ikke boksens sti*.
 - Kontrollér, at mappenavnet er korrekt formateret.
 
@@ -29,7 +29,7 @@ Hvis du ikke ser noget indhold i Obsidian, når du klikker **Tilføj til Obsidia
 
 #### Obsidian åbner ikke
 
-- Sørg for, at [[Obsidian URI]]-protokollen [[Obsidian URI#Register Obsidian URI|er registreret]].
+- Sørg for, at [[Obsidian URI]]-protokollen [[Obsidian URI#Registrer Obsidian URI|er registreret]].
 - Hvis du bruger Firefox, skal du muligvis [registrere den i browserindstillingerne](https://kb.mozillazine.org/Register_protocol).
 - Hvis du bruger Flatpak, skal du muligvis opdatere værdien `x-scheme-handler/obsidian` i din `.config/mimeapps.list` fra `obsidian.desktop` til `md.obsidian.Obsidian.desktop`.
 

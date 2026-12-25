@@ -34,7 +34,7 @@ Otevření Markdown souboru:
 
 Můžete také použít nabídku **Otevřít v** vašeho operačního systému a vybrat **Obsidian**. Chcete-li ve výchozím nastavení otevírat Markdown soubory v Obsidianu, nastavte jej jako výchozí aplikaci pro soubory `.md`.
 
-Embedy obrázků a odkazy na jiné lokální soubory se vyhodnocují relativně ke složce Markdown souboru. Použijte [[Osnova|osnovu]] pro navigaci nadpisů a [[Odchozí odkazy|odchozí odkazy]] pro procházení propojených souborů.
+Embedy obrázků a odkazy na jiné lokální soubory se vyhodnocují relativně ke složce Markdown souboru. Použijte [[Přehled|osnovu]] pro navigaci nadpisů a [[Odchozí odkazy|odchozí odkazy]] pro procházení propojených souborů.
 
 ### Náhled souborů pomocí Quick Look
 

@@ -64,7 +64,7 @@ Para usar um dos temas da comunidade no seu site:
 
 ## Ativar recursos de interface
 
-Você pode alternar vários recursos de interface no seu site, como a visualização em gráfico ou um índice.
+Você pode alternar vários recursos de interface no seu site, como a visualização em grafo ou um índice.
 
 Navegue pelos recursos de interface disponíveis nas seções **Experiência de leitura** e **Componentes** nas [[Gerenciar sites#Ver opções do site|opções do site]]
 
@@ -74,7 +74,7 @@ Dentro do Obsidian Publish, você tem a capacidade de personalizar a ordem de na
 
 #### Acessando opções de Customizar a navegação
 
-1. Na [[Faixa de opções]], selecione **Publicar mudanças** ![[lucide-send.svg#icon]] ou abra a [[Paleta de comandos]] e digite **Publish: Publicar mudanças...**
+1. Abra a [[Paleta de comandos]] e execute **Publicar: Publicar mudanças**.
 2. Na caixa de diálogo **Publicar mudanças**, selecione **Alterar configurações do site** ![[lucide-cog.svg#icon]].
 3. Em **Configurações de componentes**, ao lado de **Customizar a navegação**, selecione o botão **Administrar**.
 
@@ -100,7 +100,7 @@ Se houver notas ou pastas que você publicou, mas não deseja que fiquem visíve
 
 O Publish enviará suas alterações de navegação para o seu site.
 
-> [!tip] Você pode **Mostrar ocultos** selecionando a caixa de seleção à direita do título **Pré-visualização da navegação**
+> [!tip] Você pode **Mostrar ocultos** para exibir arquivos ocultos selecionando a caixa de seleção à direita do título **Pré-visualização da navegação**
 
 ## Perguntas frequentes
 

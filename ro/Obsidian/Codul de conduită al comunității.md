@@ -54,7 +54,7 @@ Aceasta este o comunitate mare și activă. Te rugăm să respecți atenția și
 
 **Module și teme ale comunității**: Pentru rapoarte de erori și cereri de funcționalități, te rugăm să deschizi un issue pe GitHub, în loc să-l „ping-uiești” pe dezvoltator pe Discord.
 
-**Probleme de securitate**: Dacă ai o problemă de securitate de raportat cu privire la aplicație, te rugăm să [[Ajutor și suport#Contact Obsidian support|contactezi suportul Obsidian]].
+**Probleme de securitate**: Dacă ai o problemă de securitate de raportat cu privire la aplicație, te rugăm să [[Ajutor și suport#Contactează asistența Obsidian|contactezi suportul Obsidian]].
 
 Instrucțiuni pentru raportarea încălcărilor codului nostru de conduită pot fi găsite mai jos, la [[#raportează încălcări]]. Îți apreciem cooperarea în respectarea acestor reguli, pentru a menține un mediu pozitiv și respectuos în cadrul comunității Obsidian.
 
@@ -76,7 +76,7 @@ Insistența repetată înseamnă a face aceleași cereri în mod continuu. Aceas
 
 #### Auto-promovare excesivă
 
-Încurajăm împărtășirea a ceea ce ai creat pentru Obsidian — ghiduri, videoclipuri, utilitare, instrumente și altele. Este minunat să vedem ce creează oamenii din comunitate. Ca și creator de conținut, este firesc să faci trimitere către propria muncă, iar noi oferim un loc pentru asta pe canalul `#content-update` de pe [[Ajutor și suport#Questions and advice|Discord-ul nostru]].
+Încurajăm împărtășirea a ceea ce ai creat pentru Obsidian — ghiduri, videoclipuri, utilitare, instrumente și altele. Este minunat să vedem ce creează oamenii din comunitate. Ca și creator de conținut, este firesc să faci trimitere către propria muncă, iar noi oferim un loc pentru asta pe canalul `#content-update` de pe [[Ajutor și suport#Întrebări și sfaturi|Discord-ul nostru]].
 
 Dar există limite.
 
@@ -120,7 +120,7 @@ Codul de conduită este aplicat de moderatorii noștri, dar nu putem monitoriza 
 
 Chiar dacă nu ești direct implicat, te încurajăm să raportezi orice comportament îngrijorător. Îți vom păstra identitatea confidențială pe cât posibil.
 
-Dacă raportul tău este legat de o problemă de securitate cu privire la Obsidian în sine, te rugăm să [[Ajutor și suport#Contact Obsidian support|trimiți direct un e-mail suportului Obsidian]].
+Dacă raportul tău este legat de o problemă de securitate cu privire la Obsidian în sine, te rugăm să [[Ajutor și suport#Contactează asistența Obsidian|trimiți direct un e-mail suportului Obsidian]].
 
 ### Raportează pe Discord
 
@@ -147,7 +147,7 @@ Dacă moderatorii noștri observă sau primesc un raport despre [[#alte încălc
 
 ## Contestarea unei excluderi
 
-Dacă crezi că ai fost exclus din greșeală, poți [[Ajutor și suport#Contact Obsidian support|contacta suportul Obsidian]] cu numele tău de utilizator de Discord, Forum sau Reddit, împreună cu data excluderii. Un membru al echipei Obsidian îți va analiza cazul împreună cu echipa de moderare și va oferi o decizie odată ce analiza este finalizată.
+Dacă crezi că ai fost exclus din greșeală, poți [[Ajutor și suport#Contactează asistența Obsidian|contacta suportul Obsidian]] cu numele tău de utilizator de Discord, Forum sau Reddit, împreună cu data excluderii. Un membru al echipei Obsidian îți va analiza cazul împreună cu echipa de moderare și va oferi o decizie odată ce analiza este finalizată.
 
 Te rugăm să reții că toate deciziile de contestare sunt finale și nu pot fi contestate din nou.
 

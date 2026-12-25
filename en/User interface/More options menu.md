@@ -24,9 +24,7 @@ On desktop, you can also right-click the note's tab. That menu has the same item
 
 ### View and layout
 
-- **Backlinks in document** shows the note's backlinks inside the note. It needs the Backlinks plugin. See [[Backlinks#Show backlinks in a note|Show backlinks in a note]].
-- **Reading view** and **Source mode** change how the note looks and how you edit it. See [[Views and editing mode]].
-- **Split right** and **Split down** open the note in a new pane. See [[Tabs]].
+- **Read** and **Source** change how the note looks and how you edit it. See [[Views and editing mode]].
 - **Open in new window** opens the note in its own window. See [[Pop-out windows]].
 
 ### Manage the note
@@ -34,7 +32,7 @@ On desktop, you can also right-click the note's tab. That menu has the same item
 - **Rename...** changes the note name. See [[Manage notes#Rename a note|Rename a note]].
 - **Move file to...** moves the note to another folder. See [[File explorer]].
 - **Bookmark...** adds the note to your bookmarks. It needs the Bookmarks plugin. See [[Bookmarks#Add a bookmark|Add a bookmark]].
-- **Merge entire file with...** combines the note with another one. It needs the Note composer plugin. See [[Note composer#Merge notes|Merge notes]].
+- **Merge file with...** combines the note with another one. It needs the Note composer plugin. See [[Note composer#Merge notes|Merge notes]].
 - **Publish current file** publishes the note to your site. It needs Obsidian Publish.
 - **Copy Publish URL** copies the address of the published note. It needs Obsidian Publish.
 - **Add file property** adds a property to the note. See [[Properties]].
@@ -43,7 +41,7 @@ On desktop, you can also right-click the note's tab. That menu has the same item
 
 ### Find
 
-- **Find...** and **Replace...** search the note for text and replace it. See [[Find and replace]].
+- **Find in note** searches the note for text, and can replace it. See [[Find and replace]].
 
 ### Paths, history, and linked views
 
@@ -62,9 +60,17 @@ On desktop, you can also right-click the note's tab. That menu has the same item
 Right-click a tab to see everything above, plus these items.
 
 - **Close** closes the tab.
+- **Split right** and **Split down** open the note in a new pane. See [[Tabs#Split a tab group|Split a tab group]].
 - **Pin** pins the tab. See [[Tabs#Pin a tab|Pin a tab]].
 - **Link with tab...** links the tab with a view such as the local graph or outline, so that view follows this tab.
 - **Move to new window** moves the tab into its own window.
+
+### Margin menu
+
+Right-click the empty margin next to a note to change how the note is displayed.
+
+- **Readable line length** and **Line numbers** change the setting for every note. **Line numbers** only appears while editing.
+- **Inline title**, **Properties**, and **Backlinks** show or hide that part of the note in the current tab, without changing your settings. **Properties** doesn't appear in Source mode, and **Backlinks** needs the Backlinks plugin. See [[Backlinks#Show backlinks in a note|Show backlinks in a note]].
 
 ## Mobile
 
@@ -72,12 +78,12 @@ On mobile, select **More options** in the note. The menu mixes items from the de
 
 These items work as they do on desktop.
 
-- **Reading view** and **Source mode**
+- **Read** and **Source**
 - **Rename...**
 - **Move file to...**
-- **Merge entire file with...**
+- **Merge file with...**
 - **Add file property**
-- **Find...** and **Replace...**
+- **Find in note**
 - **Copy path**, with the choices **as Obsidian URL** and **from vault folder**
 - **Open version history**
 - **Open linked view**
@@ -86,6 +92,7 @@ These items work as they do on desktop.
 
 The mobile menu also has these items.
 
-- **Close** closes the note.
-- **Pin** pins the tab.
-- **Share** shares the note. On iOS, this opens the share sheet.
+- **Copy as Markdown** copies the whole note, including its properties.
+- **Share** shares the note using your device's share sheet.
+
+To close or pin a tab on a phone, use the tab switcher. See [[Navigation#Navigation bar|Navigation bar]].

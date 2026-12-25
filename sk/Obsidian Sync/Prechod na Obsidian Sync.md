@@ -9,7 +9,7 @@ description: 'Zistite, ako prejsť z vášho súčasného riešenia synchronizá
 Naučte sa, ako prejsť z vašej aktuálnej synchronizačnej služby na Obsidian Sync.
 
 > [!warning] Vyhnite sa používaniu viacerých riešení na synchronizáciu rovnakých súborov
-> [[Často kladené otázky#Môžem používať synchronizáciu treťou stranou spolu s Obsidian Sync?|Neodporúčame]] používať Obsidian Sync spoločne s cloudovými úložiskami (napr. iCloud, Dropbox, OneDrive, Google Drive), pretože to môže spôsobiť konflikty. Cloudové úložiská však môžu zohrávať úlohu vo vašej stratégii [[Zálohovanie súborov Obsidian|zálohovania]].
+> [[Často kladené otázky#Môžem používať synchronizáciu treťou stranou s Obsidian Sync?|Neodporúčame]] používať Obsidian Sync spoločne s cloudovými úložiskami (napr. iCloud, Dropbox, OneDrive, Google Drive), pretože to môže spôsobiť konflikty. Cloudové úložiská však môžu zohrávať úlohu vo vašej stratégii [[Zálohovanie súborov Obsidian|zálohovania]].
 
 ## Presuňte váš trezor mimo synchronizačnú službu tretej strany alebo cloudové úložisko
 
@@ -51,7 +51,7 @@ Súborové systémy Androidu sa výrazne líšia podľa zariadenia, ale vo všeo
 
 Ak chcete presunúť existujúci iCloud trezor na vaše zariadenie, postupujte podľa týchto krokov:
 
-> [!note] Ak už máte dáta na inom zariadení a máte nastavený Obsidian Sync, odporúčame namiesto toho [[Nastavenie Obsidian Sync#Synchronizácia vzdialeného trezora na inom zariadení|nastaviť nový lokálny trezor zo Sync]].
+> [!note] Ak už máte dáta na inom zariadení a máte nastavený Obsidian Sync, odporúčame namiesto toho [[Nastavenie Obsidian Sync#Synchronizácia vzdialeného trezoru na inom zariadení|nastaviť nový lokálny trezor zo Sync]].
 
 - [[Zálohovanie súborov Obsidian|Zálohujte]] váš trezor.
 - Vytvorte nový trezor na vašom zariadení a uistite sa, že možnosť **Uložiť na iCloud Drive** je vypnutá.

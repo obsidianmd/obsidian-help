@@ -37,6 +37,6 @@ Før du fortsætter, skal du oprette en [[Sikkerhedskopiér dine Obsidian-filer|
 3. Klik på **Opgrader boks**. Denne mulighed er kun synlig, hvis en opgradering er tilgængelig for din fjernboks.
 4. Dobbelttjek dine sikkerhedskopier og klik på **Fortsæt**.
 5. Indtast navnet på fjernboksen i **Boksnavn**.
-6. Vælg din server-[[Opsæt Obsidian Sync#Regionale sync-servere|region]] for din fjernboks i **Region**.
+6. Vælg din server-[[Opsæt Obsidian Sync#Regionale synkroniseringsservere|region]] for din fjernboks i **Region**.
 7. Vælg en adgangskode til din boks i **Krypteringsadgangskode**. Dette opretter en slut-til-slut krypteret boks. Boksadgangskoden er adskilt fra din Obsidian-konto og kan være forskellig for hver af dine bokse. For mere information, se [[Sikkerhed og privatliv]].
 8. Når du har uploadet dine data igen med den nye kryptering, skal du genoprette forbindelsen til den nye Sync-boks på dine andre enheder.

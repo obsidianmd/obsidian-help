@@ -282,6 +282,10 @@ translation=下载与安装
 original=iOS and iPadOS
 translation=iOS 与 iPadOS
 
+[file.keyboard]
+original=Keyboard
+translation=键盘
+
 [file.language]
 original=Language settings
 translation=语言设置
@@ -313,6 +317,10 @@ translation=更多选项菜单
 [file.multiple-cursors]
 original=Multiple cursors
 translation=多光标模式
+
+[file.navigation]
+original=Navigation
+translation=导航
 
 [file.obsidian]
 original=About Obsidian

@@ -135,7 +135,7 @@ Du kan anvende flere forskellige typer bobler og aliaser. Hver type har forskell
 For at anvende disse standardtyper skal du erstatte `info` i de forrige eksempler med en af de nedenstående typer. En bobles type kan også ændre ved at højreklikke på en bobel i live forhåndsvisningstilstand.
 
 Med mindre du [[#Tilpas bobler|tilpasser boler]] vil enhver ikke understøttet type blive vist som en `note` type. 
-Unless you [[#Customize callouts]], any unsupported type defaults to the `note` type. Typenavnet kan skrives med både store og små bogstaver.
+Unless you [[#Tilpas bobler]], any unsupported type defaults to the `note` type. Typenavnet kan skrives med både store og små bogstaver.
 
 > [!note]
 > ```md

@@ -35,6 +35,8 @@ Crea etiquetes niades utilitzant barres inclinades (`/`) al nom de l'etiqueta, p
 - Al [[Panell d'etiquetes]], les etiquetes niades es mostren com a pertanyents a la seva etiqueta pare.  
 - A [[Introducció a Bases|Bases]], les etiquetes niades són reconegudes per la funció [[Funcions#hasTag|`hasTag`]], de manera que `file.hasTag("a")` coincidirà tant amb `#a` com amb `#a/b`.  
 
+Per canviar el nom d'una etiqueta o moure-la sota una altra, consulta [[Panell d'etiquetes#Canvia el nom d'una etiqueta|Canviar el nom d'una etiqueta]] i [[Panell d'etiquetes#Imbrica una etiqueta|Nidar una etiqueta]].
+
 ## Format d'etiqueta
 
 Pots utilitzar qualsevol dels següents caràcters a les teves etiquetes:

@@ -54,7 +54,7 @@ Por padrão, cada campo do Airtable se torna uma propriedade. Você pode renomea
 
 O campo primário de cada tabela fornece o nome padrão da nota. Você pode editar o template do nome da nota na etapa de pré-visualização. Os registros são sempre colocados em uma pasta com o nome da tabela.
 
-Consulte [[Modelos do importador]] para personalizar o Markdown gerado.
+Consulte [[Modelos do importador|Templates do Importador]] para personalizar o Markdown gerado.
 
 ## O que é importado
 

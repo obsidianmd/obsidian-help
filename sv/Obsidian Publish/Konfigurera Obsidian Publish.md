@@ -22,69 +22,58 @@ I den här guiden aktiverar du [[Introduktion till Obsidian Publish|Obsidian Pub
 ## Aktivera Obsidian Publish
 
 1. Öppna **[[Inställningar]]**.
-2. I sidofältet, välj **Kärntillägg**.
-3. Aktivera **Publish**.
+2. I sidofältet, välj **Grundtillägg**.
+3. Aktivera **Publicera**.
 
-### Öppna Publish
+### Öppna Publicera
 
-Du kan komma åt Publish via följande alternativ: kommandopaletten, en tangentbordsgenväg eller ribbon.
+Du kan öppna Publicera från kommandopaletten eller med ett kortkommando. På mobil kan du också använda ribbon-menyn.
 
 #### Öppna via kommandopaletten
 
-> [!info] Det här alternativet kräver att kärntillägget [[Kommandopalett]] är aktiverat.
+> [!info] Det här alternativet kräver att grundtillägget [[Kommandopalett]] är aktiverat.
 
 **Dator/surfplatta** ![[lucide-monitor-check.svg#icon]]
 
-1. Öppna **Kommandopaletten** ![[lucide-terminal.svg#icon]].
-2. Skriv "Publish".
-3. Välj alternativet **Publish: Publicera ändringar ...**.
+1. Öppna **Kommandopalett** ![[lucide-terminal.svg#icon]].
+2. Skriv "Publicera".
+3. Välj alternativet **Publicera: Publicera ändringar ...**.
 
 Fönstret **Publicera ändringar** visas i ett nytt popup-fönster.
 
 **Mobil** ![[obsidian-icon-smartphone.svg#icon]]
 
 1. Öppna [[Ribbon]] ![[lucide-menu.svg#icon]].
-2. Öppna **Kommandopaletten** ![[lucide-terminal.svg#icon]].
-3. Skriv "Publish".
-4. Välj alternativet **Publish: Publicera ändringar ...**.
+2. Öppna **Kommandopalett** ![[lucide-terminal.svg#icon]].
+3. Skriv "Publicera".
+4. Välj alternativet **Publicera: Publicera ändringar ...**.
 
-Menyn **Publicera ändringar** visas som en uppglid.
+Menyn **Publicera ändringar** glider upp från skärmens nederkant.
 
-#### Öppna via tangentbordsgenväg
+#### Öppna via kortkommando
 
 1. Öppna **[[Inställningar]]**.
-2. Under kategorin **Inställningar**, välj **Snabbkommandon**.
-3. I sökfältet för snabbkommandon, skriv "Publish".
-4. Bredvid **Publish: Publicera ändringar ...**, tilldela din önskade tangentbordsgenväg.
+2. Under kategorin **Inställningar**, välj **Kortkommandon**.
+3. I sökfältet för kortkommandon, skriv "Publicera".
+4. Bredvid **Publicera: Publicera ändringar ...**, tilldela det kortkommando du vill använda.
 5. Stäng **[[Inställningar]]**.
-6. Använd din tangentbordsgenväg för att öppna **Publicera ändringar**.
+6. Använd ditt kortkommando för att öppna **Publicera ändringar**.
 
-#### Öppna via ribbon
-
-Du kan också komma åt Obsidian Publish via [[Ribbon]].
-
-**Dator/surfplatta** ![[lucide-monitor-check.svg#icon]]
-
-1. Öppna det vänstra [[Sidofält|sidofältet]] ![[obsidian-icon-side-bar-left.svg#icon]].
-2. Välj ikonen **Publicera ändringar** ![[lucide-send.svg#icon]].
-
-Fönstret **Publicera ändringar** visas i ett nytt popup-fönster.
-
-**Mobil** ![[obsidian-icon-smartphone.svg#icon]]
+#### Öppna via ribbon-menyn på mobil
 
 1. Öppna [[Ribbon]] ![[lucide-menu.svg#icon]].
 2. Välj ikonen **Publicera ändringar** ![[lucide-send.svg#icon]].
 
-Menyn **Publicera ändringar** visas som en uppglid.
+Menyn **Publicera ändringar** glider upp från skärmens nederkant.
 
 ## Skapa en ny webbplats
 
-1. [[#Öppna Publish]]
-2. I **Webbplats-ID**, ange den sökväg du vill ha för din webbplats. Till exempel, en webbplats med ID:t `my-amazing-site` är tillgänglig från `publish.obsidian.md/my-amazing-site`.
+1. [[#Öppna Publicera]]
+2. I **Webbplats-ID**, ange den sökväg du vill ha för din webbplats. Till exempel är en webbplats med ID:t `my-amazing-site` tillgänglig från `publish.obsidian.md/my-amazing-site`.
 3. Välj **Skapa**.
 ### Ange ett webbplatsnamn
 
-1. [[#Öppna Publish]]
+1. [[#Öppna Publicera]]
 2. Välj **Ändra webbplatsalternativ** ![[lucide-cog.svg#icon]].
 3. I **Webbplatsnamn**, under **Allmänt**, ange namnet på din webbplats.
 4. Välj **Spara webbplatsinställningar**.
@@ -93,18 +82,18 @@ Menyn **Publicera ändringar** visas som en uppglid.
 
 ## Välj anteckningar att publicera
 
-1. [[#Öppna Publish]]
+1. [[#Öppna Publicera]]
 2. Välj **NY** för att visa alla anteckningar du inte har publicerat ännu.
 3. Välj de anteckningar du vill publicera.
 4. Välj **Publicera**.
 
-> [!abstract] **Vidare läsning**: [[Publicera ditt innehåll]], [[Säkerhet och integritet|Säkerhet och integritet]], [[Publish-begränsningar|Publish-begränsningar]]
+> [!abstract] **Vidare läsning**: [[Publicera ditt innehåll]], [[Säkerhet och integritet]], [[Publish-begränsningar]]
 
 Du har konfigurerat en Obsidian Publish-webbplats och publicerat dina första anteckningar. Gå till webbplatsadressen du konfigurerade tidigare i den här guiden och börja dela den med dina läsare.
 
 ## Nästa steg
 
 Nu när du har publicerat dina första anteckningar kanske du vill:
-- Konfigurera en anpassad domän för din webbplats: [[Anpassade domäner]]
+- Ställa in en anpassad domän för din webbplats: [[Anpassade domäner]]
 - Lära dig om avancerad webbplatsanpassning: [[Anpassa din webbplats]]
 - Ta reda på hur du lägger till kort för sociala medier: [[Förhandsvisning av länkar på sociala medier]]

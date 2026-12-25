@@ -47,7 +47,7 @@ Egenskaper har sin egen [[Sök|söksyntax]] som du kan använda tillsammans med 
 
 ### Mallar
 
-Du kan lägga till egenskaper i [[Mallar|Mallar]].
+Du kan lägga till egenskaper i [[Tillägg/Mallar|Mallar]].
 
 När du infogar en mall i den aktiva anteckningen läggs alla egenskaper från mallen till i anteckningen. Obsidian kommer också att sammanfoga eventuella egenskaper som redan finns i din anteckning med egenskaperna i mallen. ^templates-properties
 
@@ -204,17 +204,9 @@ date: 2020-08-21
 ---
 ```
 
-Datumväljaren följer ditt operativsystems standardformat för datum och tid. Du kan ändra det i dina systeminställningar:
+På skrivbordet kan du skriva ett datum eller välja ett från kalendern. På mobil öppnar Obsidian enhetens datumväljare.
 
-> [!info]- Windows
-> **[[Inställningar]] → Tid och språk → Språk och region → Regionalt format → Ändra format**
-> 
-> ![[Windows-OS-DateTime.png#interface]]
-
-> [!info]- Mac OS
-> **Systeminställningar → Språk och region → Datumformat**
-> 
-> ![[Mac-OS-DateTime.png|450]]
+Datum visas i ditt systems format som standard. För att ändra det, öppna **[[Inställningar]] → Allmänt** och välj ett **Datumformat**. Detta ändrar bara hur datum ser ut, inte hur de lagras. Se [[Inställningar#Format]].
 
 Med tillägget [[Dagliga anteckningar]] aktiverat fungerar datumegenskapen dessutom som en intern länk till motsvarande dagliga anteckning för det datumet.
 
@@ -230,7 +222,7 @@ time: 2020-08-21T10:30:00
 ---
 ```
 
-Liksom [[#Datum|datumegenskaper]] följer datum- och tidsväljaren ditt operativsystems standardformat. Du kan ändra det i dina systeminställningar.
+Liksom [[#Datum|datumegenskaper]] följer datum och tider ditt systems format som standard. Ändra det med **Datumformat** och **24-timmarsformat** under **[[Inställningar]] → Allmänt**.
 
 ### Taggar
 
@@ -280,7 +272,7 @@ Följande standardegenskaper kan användas med [[Introduktion till Obsidian Publ
 
 | Egenskap      | Beskrivning                                                                                                |
 | ------------- | ---------------------------------------------------------------------------------------------------------- |
-| `publish`     | Se [[Publicera ditt innehåll#Automatiskt välja data att publicera\|Automatiskt välja data att publicera]]. |
+| `publish`     | Se [[Publicera ditt innehåll#Välj data att publicera automatiskt\|Automatiskt välja data att publicera]]. |
 | `permalink`   | Se [[Permalänkar\|Permalänkar]].                                                                           |
 | `description` | Se [[Förhandsvisning av länkar på sociala medier#Beskrivning\|Beskrivning]].                               |
 | `image`       | Se [[Förhandsvisning av länkar på sociala medier#Bild\|Bild]].                                             |

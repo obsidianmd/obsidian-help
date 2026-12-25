@@ -19,6 +19,7 @@ O parâmetro `action` é a ação que pretende realizar. As ações disponíveis
 - `unique` para criar uma nova nota única.
 - `search` para abrir uma pesquisa.
 - `choose-vault` para abrir o gestor de cofres.
+- `capture` para abrir a Captura Rápida (apenas móvel).
 
 > [!warning] Codificação
 > Certifique-se de que os seus valores estão devidamente codificados em URI. Por exemplo, os caracteres de barra `/` devem ser codificados como `%2F` e os caracteres de espaço devem ser codificados como `%20`.
@@ -50,7 +51,7 @@ O Obsidian pode construir um URI `open` para a nota ativa, para que não tenha d
 
 Pode copiar o URL do Obsidian de qualquer uma destas formas.
 
-- Na [[Paleta de comandos]], selecione **Copiar endereço do Obsidian**.
+- Na [[Paleta de comando|Paleta de comandos]], selecione **Copiar endereço do Obsidian**.
 - Na nota, selecione **Mais opções** ![[lucide-more-horizontal.svg#icon]], e depois selecione **Copiar caminho → como URL do Obsidian**. Veja [[Menu de mais opções]].
 - No desktop, clique com o botão direito num ficheiro no [[Explorador de ficheiros]], e depois selecione **Copiar caminho → como URL do Obsidian**.
 
@@ -158,6 +159,29 @@ A ação `choose-vault` abre o [[Gerir cofres|gestor de cofres]].
 ### Exemplos
 
 - `obsidian://choose-vault`
+
+## Captura Rápida
+
+A ação `capture` abre a [[Captura Rápida]] no móvel. Requer iOS ou iPadOS 26 ou posterior, ou Android 8.0 ou posterior.
+
+### Exemplos
+
+- `obsidian://capture`
+  Isto abre a Captura Rápida para captura de texto utilizando a última localização de captura usada.
+- `obsidian://capture?type=text&location=Inbox`
+  Isto abre a Captura Rápida para captura de texto para a localização de captura chamada `Inbox`.
+- `obsidian://capture?type=voice&location=Daily%20Notes`
+  Isto abre a Captura Rápida e inicia a captura de voz para a localização de captura chamada `Daily Notes`.
+- `obsidian://capture?type=showNewLocation`
+  Isto abre a Captura Rápida diretamente no formulário de nova localização de captura.
+
+### Parâmetros
+
+- `type` (opcional) determina o modo de captura.
+  - `type=text` (predefinido) abre a captura de texto.
+  - `type=voice` abre a captura de voz e inicia a gravação.
+  - `type=showNewLocation` abre o formulário de nova localização de captura.
+- `location` (opcional) o nome de uma localização de captura guardada. Ignorado quando `type=showNewLocation`.
 
 ## Integrar com Hook
 

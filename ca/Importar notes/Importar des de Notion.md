@@ -3,7 +3,7 @@ permalink: import/notion
 cssclasses:
   - soft-embed
 ---
-Obsidian et permet migrar fàcilment les teves notes des de Notion utilitzant el [[Importador|connector Importador]]. Això convertirà les teves dades de Notion a fitxers Markdown duradors que pots utilitzar fora de línia amb Obsidian i moltes altres aplicacions.
+Obsidian et permet migrar fàcilment les teves dades des de Notion utilitzant el [[Importador|connector Importador]]. Això converteix el teu espai de treball de Notion en fitxers Markdown duradors que pots utilitzar fora de línia amb Obsidian i moltes altres aplicacions.
 
 Obsidian ofereix dues maneres d'importar les teves dades de Notion:
 
@@ -12,7 +12,7 @@ Obsidian ofereix dues maneres d'importar les teves dades de Notion:
 
 ## Personalitzar les pàgines importades
 
-Ambdós mètodes d'importació mostren una previsualització abans que comenci la importació. Pots editar la plantilla generada o escollir una plantilla Markdown de la teva cambra forta. Configuracions com la portada i els noms de propietats de la base de dades actualitzen les propietats generades que es mostren a la previsualització. Consulta [[Plantilles de l'Importador]].
+Ambdós mètodes d'importació mostren una previsualització abans que comenci la importació. Pots editar la plantilla generada o escollir una plantilla Markdown de la teva arca. Configuracions com la portada i els noms de propietats de la base de dades actualitzen les propietats generades que es mostren a la previsualització. Consulta [[Plantilles de l'importador]].
 
 ## Importar des del teu compte de Notion
 
@@ -23,23 +23,23 @@ Per accedir a les teves dades de Notion mitjançant l'API necessites un token d'
 El token és una cadena llarga de números i lletres que normalment comença amb `ntn_...` i que et permetrà descarregar les teves dades de Notion.
 
 1. Inicia la sessió al teu panell de [Connexions de Notion](https://app.notion.com/developers/connections).
-2. Escull **New connection**.
+2. Escull **Nova connexió**.
 	1. Dona un nom a la teva connexió, p. ex. "Personal". Es pot utilitzar qualsevol nom.
-	2. Escull **Access token** com a mètode d'autenticació.
-	3. Escull l'espai de treball que vols exportar com a **Installable in**.
+	2. Escull **Token d'accés** com a mètode d'autenticació.
+	3. Escull l'espai de treball que vols exportar al camp **Instal·lable a**.
 
 ![[notion-integration.png#interface]]
 
-3. Fes clic a **Create connection**.
-4. A la pestanya **Configuration** el teu token d'API és accessible al camp **Access token**.
-5. Selecciona **Show** i després **Copy**.
+3. Fes clic a **Crear connexió**.
+4. A la pestanya **Configuració** el teu token d'API és accessible al camp **Token d'accés**.
+5. Selecciona **Mostra** i després **Copia**.
 6. Desa el token en un lloc segur com el teu gestor de contrasenyes.
 
 ![[notion-token.png#interface]]
 
 A continuació, dona accés a la teva connexió a les pàgines i bases de dades de Notion que vols importar.
 
-1. Vés a la pestanya **Content access** de la connexió que acabes de crear.
+1. Vés a la pestanya **Accés al contingut** de la connexió que acabes de crear.
 2. Afegeix les pàgines i bases de dades que vols importar.
 
 ![[notion-content.png#interface]]
@@ -53,9 +53,9 @@ Necessitaràs el connector oficial d'Obsidian [[Importador]], que pots [instal·
 1. Obre **[[Configuració]]**.
 2. Vés a **Connectors de la comunitat** i [instal·la l'Importador](obsidian://show-plugin?id=obsidian-importer).
 3. Habilita el connector Importador.
-4. Obre el connector **Importador** utilitzant la paleta d'ordres o la icona de la barra d'eines.
+4. Obre l'Importador a Configuració o amb la [[Paleta d'ordres]].
 5. Sota **Format del fitxer** selecciona **Notion (API)**
-6. Sota **API token**, fes clic a **Enllaça...** per afegir un nou secret. Per a l'**ID**, dona-li un nom com `notion`, i per al **Secret** enganxa el teu **Access token** de Notion.
+6. Sota **Token d'API**, fes clic a **Enllaça...** per afegir un nou secret. Per a l'**ID**, dona-li un nom com `notion`, i per al **Secret** enganxa el teu **Token d'accés** de Notion.
 7. Fes clic a **Carrega** per escollir les bases de dades i pàgines que vols importar.
 8. Revisa i edita les opcions d'importació.
 9. Selecciona **Importar** per revisar la plantilla generada i previsualitzar exemples de les teves pàgines.
@@ -79,7 +79,7 @@ A causa de les limitacions de l'API de Notion algunes dades no estan disponibles
 A més, l'Importador farà els canvis següents:
 
 - Les pàgines sense pàgines secundàries o bases de dades s'importaran com a `[nom del fitxer].md` en lloc de `[nom del fitxer]/[nom del fitxer].md`.
-- Les bases de dades sempre es representen com a carpetes amb el nom `[nom de la base de dades]` amb un fitxer `[nom de la base de dades].base` al seu interior. La base té una vista de taula amb totes les propietats i, a Obsidian 1.14 i posteriors, una [[vista Kanban]] per a cada tauler de Notion, agrupat per la mateixa propietat.
+- Les bases de dades sempre es representen com a carpetes amb el nom `[nom de la base de dades]` amb un fitxer `[nom de la base de dades].base` al seu interior. La base té una vista de taula amb totes les propietats i, a Obsidian 1.14 i posteriors, una [[Vista Kanban]] per a cada tauler de Notion, agrupada per la mateixa propietat.
 
 ## Importar fitxers de Notion (.zip)
 
@@ -89,12 +89,12 @@ La importació per fitxer és una manera alternativa d'importar les teves dades 
 
 Per preparar les teves dades per a la importació, hauràs d'exportar tot el teu espai de treball utilitzant el format d'exportació HTML de Notion. Recomanem que no utilitzis l'exportació Markdown de Notion ja que omet dades importants. Has de tenir accés d'administrador a l'espai de treball de Notion per exportar tot el contingut de l'espai de treball.
 
-1. Vés a **Settings** a la part superior de la barra lateral de Notion.
-2. Sota **Workspace** selecciona **General**.
-3. Troba i selecciona **Export all workspace content**.
-4. Sota **Export format** selecciona **HTML**.
-5. Escull **Include everything**.
-6. Habilita **Create folders for subpages**.
+1. Vés a **Configuració** a la part superior de la barra lateral de Notion.
+2. Sota **Espai de treball** selecciona **General**.
+3. Cerca i selecciona **Exportar tot el contingut de l'espai de treball**.
+4. Sota **Format d'exportació** selecciona **HTML**.
+5. Escull **Inclou-ho tot**.
+6. Habilita **Crear carpetes per a les subpàgines**.
 7. Rebràs un fitxer `.zip` per correu electrònic o directament al navegador.
 
 ![[notion-export.png#interface]]
@@ -108,7 +108,7 @@ Necessitaràs el connector oficial d'Obsidian [[Importador]], que pots [instal·
 1. Obre **[[Configuració]]**.
 2. Vés a **Connectors de la comunitat** i [instal·la l'Importador](obsidian://show-plugin?id=obsidian-importer).
 3. Habilita el connector Importador.
-4. Obre el connector **Importador** utilitzant la paleta d'ordres o la icona de la barra d'eines.
+4. Obre l'Importador a Configuració o amb la [[Paleta d'ordres]].
 5. Sota **Format del fitxer** selecciona **Notion (.zip)**
 6. Escull el fitxer `.zip` amb els fitxers de Notion que vols importar. *Es recomana importar tot el teu Notion alhora perquè els enllaços interns es puguin conciliar correctament.*
 7. _Opcionalment_, selecciona una carpeta per a la importació. Les teves pàgines i bases de dades de Notion s'imbricaran dins d'aquesta carpeta.
@@ -137,6 +137,6 @@ Si veus aquest error, pots descomprimir el fitxer de Notion i després importar 
 
 ## Plantilles
 
-Utilitza [[Plantilles de l'Importador|Plantilles de l'Importador]] per configurar completament com s'importen les teves dades de Notion.
+Utilitza [[Plantilles de l'importador|Plantilles de l'importador]] per configurar completament com s'importen les teves dades de Notion.
 
-![[Plantilles de l'Importador#Variables]]
+![[Plantilles de l'importador#Variables]]

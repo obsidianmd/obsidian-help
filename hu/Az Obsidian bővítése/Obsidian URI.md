@@ -19,6 +19,7 @@ Az `action` paraméter a végrehajtandó művelet. Az elérhető műveletek:
 - `unique` új egyedi jegyzet létrehozásához.
 - `search` keresés megnyitásához.
 - `choose-vault` a széfkezelő megnyitásához.
+- `capture` a Gyorsrögzítés megnyitásához (csak mobilon).
 
 > [!warning] Kódolás
 > Győződj meg róla, hogy az értékek megfelelően URI-kódolva vannak. Például a perjel karaktereket `/` `%2F`-ként, a szóköz karaktereket pedig `%20`-ként kell kódolni.
@@ -158,6 +159,29 @@ A `choose-vault` művelet megnyitja a [[Széfek kezelése|széfkezelőt]].
 ### Példák
 
 - `obsidian://choose-vault`
+
+## Gyorsrögzítés
+
+A `capture` művelet megnyitja a [[Gyors rögzítés|Gyorsrögzítés]]t mobilon. iOS vagy iPadOS 26 vagy újabb, illetve Android 8.0 vagy újabb szükséges hozzá.
+
+### Példák
+
+- `obsidian://capture`
+  Ez megnyitja a Gyorsrögzítést szöveges rögzítéshez az utoljára használt rögzítési hellyel.
+- `obsidian://capture?type=text&location=Inbox`
+  Ez megnyitja a Gyorsrögzítést szöveges rögzítéshez az `Inbox` nevű rögzítési helyre.
+- `obsidian://capture?type=voice&location=Daily%20Notes`
+  Ez megnyitja a Gyorsrögzítést, és elindítja a hangrögzítést a `Daily Notes` nevű rögzítési helyre.
+- `obsidian://capture?type=showNewLocation`
+  Ez megnyitja a Gyorsrögzítést közvetlenül az új rögzítési hely űrlappal.
+
+### Paraméterek
+
+- `type` (opcionális) meghatározza a rögzítési módot.
+  - `type=text` (alapértelmezett) szöveges rögzítést nyit meg.
+  - `type=voice` hangrögzítést nyit meg, és elindítja a felvételt.
+  - `type=showNewLocation` megnyitja az új rögzítési hely űrlapot.
+- `location` (opcionális) egy mentett rögzítési hely neve. A `type=showNewLocation` esetén figyelmen kívül marad.
 
 ## Integráció a Hook alkalmazással
 

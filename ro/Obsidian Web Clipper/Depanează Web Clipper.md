@@ -23,7 +23,7 @@ Pentru a ocoli Defuddle în Web Clipper, folosește următoarele metode:
 
 Dacă nu vezi niciun conținut în Obsidian atunci când dai clic pe **Adaugă în Obsidian**:
 
-- Verifică dacă există erori în [[Ajutor și suport#Capture console logs|consola pentru dezvoltatori]] a Obsidian.
+- Verifică dacă există erori în [[Ajutor și suport#Captează jurnalele consolei|consola pentru dezvoltatori]] a Obsidian.
 - Verifică dacă numele seifului din setările Web Clipper corespunde exact cu *numele seifului* tău din Obsidian, *nu calea seifului*.
 - Verifică dacă numele directorului este formatat corect.
 
@@ -31,7 +31,7 @@ Dacă nu vezi niciun conținut în Obsidian atunci când dai clic pe **Adaugă �
 
 #### Obsidian nu se deschide
 
-- Asigură-te că protocolul [[Obsidian URI]] [[Obsidian URI#Register Obsidian URI|este înregistrat]].
+- Asigură-te că protocolul [[Obsidian URI]] [[Obsidian URI#Înregistrarea Obsidian URI|este înregistrat]].
 - Dacă folosești Firefox, s-ar putea să fie nevoie să-l [înregistrezi în setările browserului](https://kb.mozillazine.org/Register_protocol).
 - Dacă folosești Flatpak, s-ar putea să fie nevoie să actualizezi valoarea `x-scheme-handler/obsidian` din fișierul `.config/mimeapps.list` de la `obsidian.desktop` la `md.obsidian.Obsidian.desktop`.
 

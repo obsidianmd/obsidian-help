@@ -50,7 +50,7 @@ Para sincronizar con una nueva bóveda remota, sigue estos pasos:
 
 1. Abre **[[Configuración]] → Sync**.
 2. Selecciona **Administrar** junto a **Bóveda remota**.
-3. Elige **Crear nueva bóveda** y sigue los pasos para crearla. Si te quedas sin bóvedas, puede que necesites [[Configurar Obsidian Sync#Desconectar de una bóveda remota|desconectar]] de la bóveda remota actual y [[Configurar Obsidian Sync#Eliminar una bóveda remota|eliminarla]] primero.
+3. Elige **Crear nueva bóveda** y sigue los pasos para crearla. Si te quedas sin bóvedas, puede que necesites [[Configurar Obsidian Sync#Desconectarse de una bóveda remota|desconectar]] de la bóveda remota actual y [[Configurar Obsidian Sync#Eliminar una bóveda remota|eliminarla]] primero.
 4. Configura los archivos excluidos antes de comenzar a sincronizar con la nueva bóveda remota.
 5. Reinicia Obsidian para aplicar los cambios.
 6. Abre **[[Configuración]] → Sync**.

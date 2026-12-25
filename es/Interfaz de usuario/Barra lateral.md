@@ -6,7 +6,7 @@ description: Aprende sobre las barras laterales izquierda y derecha de Obsidian 
 ---
 Obsidian tiene dos barras laterales: una barra lateral izquierda y una barra lateral derecha. Las barras laterales contienen pestañas creadas por complementos, como [[Enlace de retorno]], [[Enlaces salientes]] y el [[Explorador de archivos]]. En escritorio, también puedes arrastrar notas a la barra lateral para mantenerlas visibles junto a tu editor principal.
 
-En escritorio y tabletas más grandes, la barra lateral izquierda incluye la [[Menú de cinta]]. En móvil y tabletas más pequeñas, las barras laterales están [[#Abrir barras laterales ocultas|contraídas por defecto]].
+En escritorio y tabletas más grandes, la barra lateral izquierda también puede mostrar el [[Menú de cinta]]. En móvil y tabletas más pequeñas, las barras laterales están [[#Abrir barras laterales ocultas|contraídas por defecto]].
 
 ## Abrir barras laterales ocultas
 
@@ -18,8 +18,8 @@ En escritorio y tabletas más grandes, abre una barra lateral contraída selecci
 
 En móvil y tabletas más pequeñas, puedes abrir las barras laterales ocultas de las siguientes maneras:
 
-- Deslizar hacia la izquierda o la derecha
-- Seleccionar el icono de expandir izquierda ![[obsidian-icon-side-bar-left.svg#icon]] (solo barra lateral izquierda)
+- Deslizar hacia la derecha para abrir la barra lateral izquierda o hacia la izquierda para abrir la barra lateral derecha
+- Seleccionar el ícono de expandir izquierda ![[obsidian-icon-side-bar-left.svg#icon]] o expandir derecha ![[obsidian-icon-side-bar-right.svg#icon]] en la parte superior de la pantalla
 - Usar las opciones *Alternar barra lateral izquierda* o *Alternar barra lateral derecha* de la [[Paleta de comandos]].
 
 ## Pestañas
@@ -34,7 +34,7 @@ En cada panel, solo puedes ver una pestaña a la vez. Algunas acciones muestran 
 
 Hay varias formas de añadir pestañas a tus barras laterales:
 
-- **Habilitar un complemento**: Muchos complementos crean automáticamente pestañas en la barra lateral cuando se habilitan. Ve a **Ajustes → Complementos creados por la comunidad** (o **Complementos principales**) y habilita el complemento de la pestaña que deseas.
+- **Activar un complemento**: Muchos complementos crean automáticamente pestañas en la barra lateral cuando se habilitan. Ve a **Ajustes → Complementos de la comunidad** (o **Complementos principales**) y activa el complemento de la pestaña que deseas.
 - **Ejecutar un comando**: Usa la [[Paleta de comandos]] para buscar comandos que abran pestañas específicas. Por ejemplo, busca "Enlaces entrantes" o "Enlaces salientes" para abrir esas pestañas.
 - **Arrastrar una nota** (solo escritorio): En escritorio, puedes arrastrar una nota desde el [[Explorador de archivos]] o desde una pestaña del editor a la barra lateral para abrirla allí.
 

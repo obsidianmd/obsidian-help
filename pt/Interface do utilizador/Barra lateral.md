@@ -6,7 +6,7 @@ description: Saiba mais sobre as barras laterais esquerda e direita do Obsidian 
 ---
 O Obsidian tem duas barras laterais: uma barra lateral esquerda e uma barra lateral direita. As barras laterais contêm separadores criados por plugins, como [[Links inversos]], [[Links Externos]] e o [[Explorador de ficheiros]]. No ambiente de trabalho, também pode arrastar notas para a barra lateral para as manter visíveis ao lado do seu editor principal.
 
-No ambiente de trabalho e em tablets maiores, a barra lateral esquerda inclui a [[Barra de ferramentas]]. Em dispositivos móveis e tablets mais pequenos, as barras laterais estão [[#Abrir barras laterais ocultas|recolhidas por predefinição]].
+No ambiente de trabalho e em tablets maiores, a barra lateral esquerda também pode mostrar o [[Barra de ferramentas|friso]]. Em dispositivos móveis e tablets mais pequenos, as barras laterais estão [[#Abrir barras laterais ocultas|recolhidas por predefinição]].
 
 ## Abrir barras laterais ocultas
 
@@ -18,9 +18,9 @@ No ambiente de trabalho e em tablets maiores, abra uma barra lateral recolhida s
 
 Em dispositivos móveis e tablets mais pequenos, pode abrir as barras laterais ocultas das seguintes formas:
 
-- Deslizar para a esquerda ou para a direita
-- Selecionar o ícone de expandir à esquerda ![[obsidian-icon-side-bar-left.svg#icon]] (apenas barra lateral esquerda)
-- Utilizar as opções *Alternar Barra Lateral da Esquerda* ou *Alternar Barra Lateral da Direita* da [[Paleta de comando]].
+- Deslizar para a direita para abrir a barra lateral esquerda ou para a esquerda para abrir a barra lateral direita
+- Selecionar o ícone de expandir à esquerda ![[obsidian-icon-side-bar-left.svg#icon]] ou de expandir à direita ![[obsidian-icon-side-bar-right.svg#icon]] na parte superior do ecrã
+- Utilizar as opções *Alternar barra lateral esquerda* ou *Alternar barra lateral direita* da [[Paleta de comando]].
 
 ## Separadores
 
@@ -28,14 +28,14 @@ Por predefinição, os plugins criam novos separadores em vez de novos [[#Grupos
 
 Pode alternar entre separadores selecionando o ícone. Uma dica aparece para o ajudar a identificar os separadores.
 
-Em cada painel, só pode ver um separador de cada vez. Algumas ações trazem automaticamente um separador para vista. Por exemplo, quando seleciona uma etiqueta, o seu separador abre-se.
+Em cada painel, só pode ver um separador de cada vez. Algumas ações mostram automaticamente um separador. Por exemplo, quando seleciona uma etiqueta, o seu separador abre-se.
 
 ### Abrir ou reabrir separadores
 
 Existem várias formas de adicionar separadores às suas barras laterais:
 
 - **Ativar um plugin**: Muitos plugins criam automaticamente separadores na barra lateral quando são ativados. Vá a **Definições → Plugins da comunidade** (ou **Plugins Base**) e ative o plugin para o separador que pretende.
-- **Executar um comando**: Utilize a [[Paleta de comando]] para pesquisar comandos que abrem separadores específicos. Por exemplo, pesquise "Links inversos" ou "Links Externos" para abrir esses separadores.
+- **Executar um comando**: Utilize a [[Paleta de comando]] para pesquisar comandos que abrem separadores específicos. Por exemplo, pesquise "Backlinks" ou "Links de saída" para abrir esses separadores.
 - **Arrastar uma nota** (apenas no ambiente de trabalho): No ambiente de trabalho, pode arrastar uma nota do [[Explorador de ficheiros]] ou de um separador do editor para a barra lateral para a abrir lá.
 
 Se fechou um separador e quer recuperá-lo, estes mesmos métodos irão reabri-lo.
@@ -75,4 +75,4 @@ Para criar um novo grupo de separadores, arraste o ícone de um separador acima 
 
 Para fechar um grupo de separadores, pode [[#Fechar separadores|fechar todos os separadores nele]], ou arrastar todos os separadores do grupo pelos seus ícones e largá-los em grupos de separadores existentes.
 
-Quando apenas a área de separadores de um grupo de separadores está realçada, o separador que está a ser arrastado será mesclado com outros separadores nesse grupo.
+Quando apenas a área de separadores de um grupo de separadores está realçada, o separador que está a ser arrastado será fundido com os outros separadores desse grupo.

@@ -8,7 +8,7 @@ Obsidian, [[İçe aktarıcı|İçe aktarıcı eklentisini]] kullanarak notların
 ## Verilerinizi Google Keep'ten dışa aktarın
 
 1. [Google Takeout](https://takeout.google.com/settings/takeout) adresine gidin ve Google hesabınıza giriş yapın.
-2. Sağ üst köşedeki **Hepsini kaldır** seçeneğine tıklayın.
+2. Sağ üst köşedeki **Tüm seçimleri kaldır** seçeneğine tıklayın.
 3. Aşağı kaydırın ve listeden **Keep**'i seçin.
 4. Sayfanın en altına kaydırın ve **Sonraki adım**'a tıklayın.
 5. Sonraki ekranda **Dışa aktarma oluştur** düğmesine tıklayın.
@@ -16,12 +16,12 @@ Obsidian, [[İçe aktarıcı|İçe aktarıcı eklentisini]] kullanarak notların
 
 ## Google Keep verilerinizi Obsidian'a içe aktarın
 
-Resmi Obsidian [[İçe aktarıcı]] eklentisine ihtiyacınız olacak, [buradan indirebilirsiniz](obsidian://show-plugin?id=obsidian-importer).
+Resmi Obsidian [[İçe aktarıcı]] eklentisine ihtiyacınız olacak, [buradan yükleyebilirsiniz](obsidian://show-plugin?id=obsidian-importer).
 
 1. **[[Ayarlar]]**'ı açın.
-2. **Topluluk Eklentileri**'ne gidin ve [İçe aktarıcı'yı indirin](obsidian://show-plugin?id=obsidian-importer).
+2. **Topluluk Eklentileri**'ne gidin ve [İçe aktarıcı'yı yükleyin](obsidian://show-plugin?id=obsidian-importer).
 3. İçe aktarıcı eklentisini etkinleştirin.
-4. Komut paleti veya araç çubuğu simgesini kullanarak **İçe aktarıcı** eklentisini açın.
+4. İçe aktarıcı'yı Ayarlar'dan veya [[Komut Paleti]]'ni kullanarak açın.
 5. **Dosya biçimi** altından **Google Keep (.zip)** seçeneğini seçin.
 6. `.zip` dosyanızın konumunu seçin.
 7. Oluşturulan şablonu incelemek ve notlarınızdan önizleme örnekleri görmek için **İçe aktar**'ı seçin.
@@ -37,7 +37,7 @@ Resmi Obsidian [[İçe aktarıcı]] eklentisine ihtiyacınız olacak, [buradan i
 
 Google Keep verilerinizin nasıl içe aktarılacağını tam olarak yapılandırmak için [[İçe aktarıcı şablonları|İçe aktarıcı şablonlarını]] kullanın.
 
-![[İçe aktarıcı şablonları#Variables]]
+![[İçe aktarıcı şablonları#Değişkenler]]
 
 Ayrıca Google Keep, orijinal metin, listeler, etiketler, ekler, renkler, paylaşım verileri, görevler, açıklamalar ve not durumu için değişkenler sağlar.
 

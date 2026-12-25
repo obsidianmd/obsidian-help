@@ -12,7 +12,8 @@ Uuden tyhjän holvin luominen:
 1. Napsauta **Luo uusi holvi** -kohdan oikealla puolella **Luo**.
 2. Kirjoita holvin nimi kohtaan **Holvin nimi**.
 3. Napsauta **Selaa** valitaksesi, minne uusi holvi luodaan.
-4. Napsauta **Luo**.
+4. Jos haluat käyttää toisen holvin asetuksia, lisäosia, teemoja, pätkiä ja pikanäppäimiä, valitse **Asetukset toisesta holvista** ja valitse sitten holvi. Tämä vaihtoehto näkyy, jos sinulla on jo holvi tällä tietokoneella.
+5. Napsauta **Luo holvi**.
 
 ## Olemassa olevan kansion avaaminen
 

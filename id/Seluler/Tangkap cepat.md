@@ -118,7 +118,7 @@ Tangkap Suara dapat mentranskripsi ucapan dalam bahasa-bahasa berikut. Beberapa 
 
 Untuk menangkap teks:
 
-1. Tambahkan widget **Tangkap cepat** ke layar utama Anda, atau tambahkan salah satu [[Android#Ubin Pengaturan Cepat|Ubin Pengaturan Cepat]] **Tangkap cepat** (**Tangkap cepat 1** hingga **Tangkap cepat 4**) ke panel notifikasi Anda.
+1. Tambahkan widget **Tangkap cepat** ke layar utama Anda, atau tambahkan salah satu [[Android#Ubin Setelan Cepat|Ubin Pengaturan Cepat]] **Tangkap cepat** (**Tangkap cepat 1** hingga **Tangkap cepat 4**) ke panel notifikasi Anda.
 2. Ketuk widget atau ubin Pengaturan Cepat untuk membuka Tangkap cepat.
 3. Masukkan teks Anda.
 4. Untuk mengubah tempat teks akan disimpan, ketuk lokasi tangkapan di bagian atas layar dan pilih lokasi lain.

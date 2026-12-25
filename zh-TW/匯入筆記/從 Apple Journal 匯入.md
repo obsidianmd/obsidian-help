@@ -3,8 +3,7 @@ permalink: import/apple-journal
 cssclasses:
   - soft-embed
 ---
-Obsidian 讓你可以使用[[匯入工具|匯入工具外掛]]輕鬆地從 Apple Journal 匯入日誌條目。
-這會將你的日誌轉換為持久的 Markdown 檔案，你可以在 Obsidian 和許多其他應用程式中使用。
+Obsidian 讓你可以使用[[匯入工具|匯入工具外掛程式]]輕鬆地從 Apple Journal 遷移日誌條目。這會將你的日誌轉換為持久的 Markdown 檔案，你可以在 Obsidian 和許多其他應用程式中使用。
 
 ## 從 Apple Journal 匯出資料
 
@@ -25,22 +24,24 @@ Obsidian 讓你可以使用[[匯入工具|匯入工具外掛]]輕鬆地從 Apple
 
 ## 將 Apple Journal 資料匯入 Obsidian
 
-你需要官方的 Obsidian [[匯入工具]]外掛，你可以[在此安裝](obsidian://show-plugin?id=obsidian-importer)。
+你需要官方的 Obsidian [[匯入工具]]外掛程式，你可以[在此安裝](obsidian://show-plugin?id=obsidian-importer)。
 
 1. 開啟**[[設定]]**。
 2. 前往**社群外掛程式**並[安裝匯入工具](obsidian://show-plugin?id=obsidian-importer)。
-3. 啟用匯入工具外掛。
-4. 使用命令面板或功能區圖示開啟**匯入工具**外掛。
+3. 啟用匯入工具外掛程式。
+4. 在設定中或使用[[命令面板]]開啟匯入工具。
 5. 在**檔案格式**下，選擇 **Apple Journal (HTML Export)**。
-6. 在**要匯入的檔案**中，選擇包含匯出資料的資料夾（通常是 _AppleJournalEntries_），或從 _Entries_ 中選擇個別檔案。
+6. 在**要匯入的檔案**中，選取包含匯出資料的資料夾（通常是 _AppleJournalEntries_），或從 _Entries_ 中選取個別檔案。
 7. 檢閱並編輯其他匯入選項。
-8. 選擇「匯入」並等待匯入完成。
-9. 大功告成！
+8. 選取**匯入**以檢視產生的範本，並預覽日誌條目中的範例。
+9. 再次選取**匯入**並等待匯入完成。
 
+## 範本
 
-## 支援的內容
+使用[[匯入器模板|匯入器範本]]完整設定 Apple Journal 資料的匯入方式。
 
-此外掛可以將日誌中繼資料匯入為前置中繼資料，例如_心情狀態_、_聯絡人_、_位置_和_體能訓練路線_。
+![[匯入器模板#變數]]
 
-> [!note] 備註
-> 此外掛不會匯入資源。照片、影片和錄音等附件會被忽略。
+啟用**將中繼資料新增為 frontmatter** 後，Apple Journal 的中繼資料會轉換為[[屬性|屬性]]。視條目而定，這些屬性可包含 `state-of-mind`、`contact`、`location`、`motion-activity`、`third-party-media` 和 `workout-route`。
+
+使用 `properties` 變數存取這些中繼資料。例如，使用 `{{properties.location}}` 取得位置，或使用 `{{properties["state-of-mind"]}}` 取得心情狀態。

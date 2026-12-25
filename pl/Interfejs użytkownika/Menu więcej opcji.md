@@ -19,9 +19,7 @@ Na komputerze możesz również kliknąć prawym przyciskiem myszy kartę notatk
 
 ### Podgląd i układ
 
-- **Linki zwrotne w dokumencie** wyświetla linki zwrotne notatki wewnątrz notatki. Wymaga wtyczki Linki zwrotne. Zobacz [[Linki zwrotne#Pokaż linki zwrotne w notatce|Pokaż linki zwrotne w notatce]].
-- **Tryb odczytu** i **Tryb źródłowy** zmieniają wygląd notatki i sposób jej edycji. Zobacz [[Podglądy i tryb edycji]].
-- **Podziel w prawo** i **Podziel w dół** otwierają notatkę w nowym panelu. Zobacz [[Karty]].
+- **Odczyt** i **Źródło** zmieniają wygląd notatki i sposób jej edycji. Zobacz [[Podglądy i tryb edycji]].
 - **Otwórz w nowym oknie** otwiera notatkę w osobnym oknie. Zobacz [[Okna wyskakujące]].
 
 ### Zarządzanie notatką
@@ -29,22 +27,22 @@ Na komputerze możesz również kliknąć prawym przyciskiem myszy kartę notatk
 - **Zmień nazwę** zmienia nazwę notatki. Zobacz [[Zarządzanie notatkami#Zmiana nazwy notatki|Zmiana nazwy notatki]].
 - **Przenieś plik do...** przenosi notatkę do innego folderu. Zobacz [[Przeglądarka plików]].
 - **Dodaj do ulubionych...** dodaje notatkę do ulubionych. Wymaga wtyczki Ulubione. Zobacz [[Ulubione#Dodawanie zakładki|Dodawanie zakładki]].
-- **Scal cały plik z...** łączy notatkę z inną. Wymaga wtyczki Kompozytor notatek. Zobacz [[Kompozytor notatek#Scalanie notatek|Scalanie notatek]].
+- **Scal plik z...** łączy notatkę z inną. Wymaga wtyczki Kompozytor notatek. Zobacz [[Kompozytor notatek#Scalanie notatek|Scalanie notatek]].
 - **Opublikuj aktywny plik** publikuje notatkę na Twojej stronie. Wymaga Obsidian Publish.
 - **Skopiuj adres URL Publish** kopiuje adres opublikowanej notatki. Wymaga Obsidian Publish.
 - **Dodaj atrybut** dodaje atrybut do notatki. Zobacz [[Atrybuty]].
-- **Eksportuj do PDF...** zapisuje notatkę jako PDF. Zobacz [[Pliki PDF#Eksportuj notatkę do PDF|Eksportuj notatkę do PDF]].
+- **Eksportuj do PDF...** zapisuje notatkę jako PDF. Zobacz [[Pliki PDF#Eksport notatki do PDF|Eksportuj notatkę do PDF]].
 - **Usuń plik** usuwa notatkę. Zobacz [[Zarządzanie notatkami#Usuwanie notatki|Usuwanie notatki]].
 
 ### Znajdowanie
 
-- **Znajdź...** i **Zamień...** wyszukują tekst w notatce i zastępują go. Zobacz [[Znajdź i zamień]].
+- **Znajdź w notatce** wyszukuje tekst w notatce i pozwala go zastąpić. Zobacz [[Znajdź i zamień]].
 
 ### Ścieżki, historia i połączone podglądy
 
 - **Skopiuj ścieżkę** kopiuje lokalizację notatki jako adres URL Obsidian, z folderu sejfu lub z katalogu głównego systemu.
 - **Otwórz historię wersji** wyświetla wcześniejsze wersje notatki. Wymaga aktywnej subskrypcji Obsidian Sync. Zobacz [[Historia wersji]].
-- **Otwórz widok połączony** otwiera podgląd, który podąża za notatką, taki jak graf lokalny. Zobacz [[Karty#Połączone podglądy|Połączone podglądy]].
+- **Otwórz widok połączony** otwiera podgląd, który podąża za notatką, taki jak graf lokalny. Zobacz [[Karty#Widoki połączone|Połączone podglądy]].
 
 ### Twój komputer
 
@@ -57,9 +55,17 @@ Na komputerze możesz również kliknąć prawym przyciskiem myszy kartę notatk
 Kliknij prawym przyciskiem myszy kartę, aby zobaczyć wszystko powyższe, plus te elementy.
 
 - **Zamknij** zamyka kartę.
+- **Podziel w prawo** i **Podziel w dół** otwierają notatkę w nowym panelu. Zobacz [[Karty#Dzielenie grupy kart|Podział grupy kart]].
 - **Przypnij** przypina kartę. Zobacz [[Karty#Przypinanie karty|Przypinanie karty]].
 - **Połącz kartę...** łączy kartę z podglądem, takim jak graf lokalny lub konspekt, aby ten podgląd podążał za tą kartą.
 - **Przenieś do nowego okna** przenosi kartę do osobnego okna.
+
+### Menu marginesu
+
+Kliknij prawym przyciskiem myszy pusty margines obok notatki, aby zmienić sposób wyświetlania notatki.
+
+- **Czytelna długość wiersza** i **Numery wierszy** zmieniają ustawienie dla każdej notatki. **Numery wierszy** pojawiają się tylko podczas edycji.
+- **Tytuł w notatce**, **Atrybuty** i **Linki zwrotne** pokazują lub ukrywają daną część notatki w bieżącej karcie, bez zmiany ustawień. **Atrybuty** nie pojawiają się w trybie źródłowym, a **Linki zwrotne** wymagają wtyczki Linki zwrotne. Zobacz [[Linki zwrotne#Pokaż linki zwrotne w notatce|Pokaż linki zwrotne w notatce]].
 
 ## Urządzenia mobilne
 
@@ -67,12 +73,12 @@ Na urządzeniach mobilnych wybierz **Więcej opcji** w notatce. Menu łączy ele
 
 Te elementy działają tak samo jak na komputerze.
 
-- **Tryb odczytu** i **Tryb źródłowy**
+- **Odczyt** i **Źródło**
 - **Zmień nazwę**
 - **Przenieś plik do...**
-- **Scal cały plik z...**
+- **Scal plik z...**
 - **Dodaj atrybut**
-- **Znajdź...** i **Zamień...**
+- **Znajdź w notatce**
 - **Skopiuj ścieżkę**, z opcjami **jako adres URL Obsidian** i **z folderu sejfu**
 - **Otwórz historię wersji**
 - **Otwórz widok połączony**
@@ -81,6 +87,7 @@ Te elementy działają tak samo jak na komputerze.
 
 Menu mobilne zawiera również te elementy.
 
-- **Zamknij** zamyka notatkę.
-- **Przypnij** przypina kartę.
-- **Udostępnij** udostępnia notatkę. Na iOS otwiera arkusz udostępniania.
+- **Kopiuj jako Markdown** kopiuje całą notatkę, łącznie z jej atrybutami.
+- **Udostępnij** udostępnia notatkę za pomocą arkusza udostępniania urządzenia.
+
+Aby zamknąć lub przypiąć kartę na telefonie, użyj przełącznika kart. Zobacz [[Nawigacja#Pasek nawigacji|Pasek nawigacji]].

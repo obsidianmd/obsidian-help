@@ -5,7 +5,6 @@ aliases:
   - Avanceret formaterings syntaks
   - Redigering og formatering/Avanceret formaterings syntaks
 ---
-
 I denne guide kan du lære avanceret syntaks, som du kan anvende i dine noter.
 
 ## Tabeller
@@ -26,7 +25,7 @@ Du kan oprette tabeller ved at anvende lodrette streger (`|`) til at adskille ko
 
 De lodrette streger på begge sider af tabellen er valgfrie, men det er anbefales at anvende dem, så det er lettere at læse tabellen.
 
-> [!tip] I _Forhåndvisningstilstand_, kan du højreklikke på en tabel for at tilføje eller slette kolonner og rækker. Dy kan også sortere- og flytte dem ved hjælp af kontekstmenuen.
+> [!tip] I _Forhåndvisningstilstand_, kan du højreklikke på en tabel for at tilføje eller slette kolonner og rækker. Dy kan også sortere- og flytte dem ved hjælp af kontekstmenuen. For at slette hele tabellen skal du placere markøren i en celle og køre **Tabel: Slet tabel** fra [[Kommandopaletten|kommandopaletten]].
 
 Du kan indsætte en tabel ved at anvende **Indsæt tabel** kommandoen fra [[Kommandopaletten|kommandopaletten]] eller ved at højreklikke og vælge _Indsæt → Tabel_. Dette giver dig en basal redigerbar tabel:
 

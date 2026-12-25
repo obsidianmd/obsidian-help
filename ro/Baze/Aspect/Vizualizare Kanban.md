@@ -32,7 +32,7 @@ Fișierele fără o valoare pentru proprietatea selectată apar în coloana **Ni
 
 ## Setări
 
-Setările vizualizării Kanban pot fi configurate în [[Afișaje#Setări vizualizare|Setări vizualizare]].
+Setările vizualizării Kanban pot fi configurate în [[Afișaje#Setările vizualizării|Setări vizualizare]].
 
 - Lățimea coloanei
 - Proprietate imagine
@@ -45,7 +45,7 @@ Definește lățimea fiecărei coloane și a cardurilor sale.
 
 ### Proprietate imagine
 
-Cardurile Kanban suportă o imagine de acoperire opțională care este afișată în partea de sus a cardului. Valorile de proprietate acceptate sunt aceleași ca pentru [[Afișaj carduri#Proprietate imagine|proprietatea imagine din Afișaj carduri]].
+Cardurile Kanban suportă o imagine de acoperire opțională care este afișată în partea de sus a cardului. Valorile de proprietate acceptate sunt aceleași ca pentru [[Afișaj carduri#Proprietatea de imagine|proprietatea imagine din Afișaj carduri]].
 
 ### Încadrare imagine
 

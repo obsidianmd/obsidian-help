@@ -46,7 +46,7 @@ Una volta che un tipo di proprietà viene assegnato a un nome di proprietà, tut
 
 ### Cercare nelle proprietà
 
-Le proprietà hanno una propria [[Cerca|sintassi di ricerca]] che può essere utilizzata insieme ad altri termini di ricerca e operatori. [[Cerca#Cercare nelle proprietà|Vedi la sintassi di ricerca per le proprietà]].
+Le proprietà hanno una propria [[Cerca|sintassi di ricerca]] che può essere utilizzata insieme ad altri termini di ricerca e operatori. [[Cerca#Ricerca nelle proprietà|Vedi la sintassi di ricerca per le proprietà]].
 
 ### Modelli
 
@@ -207,17 +207,9 @@ date: 2020-08-21
 ---
 ```
 
-Il selettore di data segue il formato predefinito di data e ora del sistema operativo. È possibile cambiarlo nelle preferenze di sistema:
+Su desktop, digitare una data o sceglierne una dal calendario. Su mobile, Obsidian apre il selettore di data del dispositivo.
 
-> [!info]- Windows
-> **[[Impostazioni]] → Data/ora e lingua → Lingua e area geografica → Formato regionale → Modifica formati**
-> 
-> ![[Windows-OS-DateTime.png#interface]]
-
-> [!info]- Mac OS
-> **Preferenze di Sistema → Lingua e zona → Formato data**
-> 
-> ![[Mac-OS-DateTime.png|450]]
+Le date vengono visualizzate nel formato del sistema per impostazione predefinita. Per cambiarlo, aprire **[[Impostazioni]] → Generale** e scegliere un **Formato della data**. Questo modifica solo l'aspetto delle date, non il modo in cui vengono memorizzate. Vedi [[Impostazioni#Formati]].
 
 Con il plugin [[Note del giorno]] abilitato, la proprietà data funzionerà inoltre come collegamento interno alla nota quotidiana corrispondente a quella data.
 
@@ -233,7 +225,7 @@ time: 2020-08-21T10:30:00
 ---
 ```
 
-Come le proprietà di tipo [[#Data|data]], il selettore di data e ora segue il formato predefinito del sistema operativo. È possibile cambiarlo nelle preferenze di sistema.
+Come le proprietà di tipo [[#Data|data]], le date e gli orari seguono il formato del sistema per impostazione predefinita. È possibile cambiarlo con **Formato della data** e **Formato a 24 ore** in **[[Impostazioni]] → Generale**.
 
 ### Etichette
 
@@ -283,11 +275,11 @@ Le seguenti proprietà predefinite possono essere usate con [[Introduzione a Obs
 
 | Proprietà     | Descrizione                                                                                                |
 | ------------- | ---------------------------------------------------------------------------------------------------------- |
-| `publish`     | Vedi [[Pubblicare i contenuti#Automatically select data to publish\|Selezionare automaticamente i dati da pubblicare]]. |
+| `publish`     | Vedi [[Pubblicare i contenuti#Selezionare automaticamente i dati da pubblicare\|Selezionare automaticamente i dati da pubblicare]]. |
 | `permalink`   | Vedi [[Permalinks\|Permalink]].                                                                            |
-| `description` | Vedi [[Anteprime link per social media#Description\|Descrizione]].                                              |
-| `image`       | Vedi [[Anteprime link per social media#Image\|Immagine]].                                                       |
-| `cover`       | Vedi [[Anteprime link per social media#Image\|Immagine]].                                                       |
+| `description` | Vedi [[Anteprime link per social media#Descrizione\|Descrizione]].                                              |
+| `image`       | Vedi [[Anteprime link per social media#Immagine\|Immagine]].                                                       |
+| `cover`       | Vedi [[Anteprime link per social media#Immagine\|Immagine]].                                                       |
 
 ### Proprietà deprecate
 

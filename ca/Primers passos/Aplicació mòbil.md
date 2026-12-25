@@ -8,7 +8,7 @@ description: 'Aprèn sobre les funcionalitats específiques per a mòbil a Obsid
 ---
 Les aplicacions mòbils d'Obsidian estan disponibles per a [[iOS i iPadOS]] i [[Android]]. Podeu descarregar-les des de l'[Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) i [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
-Obsidian funciona de manera similar al mòbil i a l'escriptori, però té algunes funcionalitats úniques com ara widgets, barra d'eines i acció ràpida.
+Obsidian funciona de manera similar al mòbil i a l'escriptori, però té algunes funcionalitats úniques com ara widgets, una barra de navegació, una barra d'eines de l'editor i una ordre en estirar cap avall.
 
 ## Widgets, dreceres i Siri
 
@@ -19,75 +19,35 @@ Per a funcionalitats específiques del mòbil i del sistema operatiu, consulteu 
 - [[Widgets]]
 - [[Captura ràpida]]
 - [[Full de compartició]]
+- [[Navegació]]
+- [[Teclat]]
 
+## Interfície nativa
 
-## Barra d'eines mòbil
+Als telèfons, Obsidian pot utilitzar la interfície pròpia del vostre sistema. Està activada per defecte als iPhones amb iOS 26 o posterior i als telèfons Android amb Android 12 o posterior.
 
-La barra d'eines mòbil és una barra d'eines personalitzable per editar notes.
+A l'iPhone, la interfície nativa utilitza els botons, menús, quadres de diàleg i camps de cerca d'iOS. El vostre [[Temes|tema]] no els canvia. A Android, utilitza les barres, els menús i els quadres de diàleg d'Android amb els colors del tema.
 
-Quan editeu una nota, veureu una fila d'icones a la part inferior de l'aplicació. La disposició per defecte de les accions proporciona accés ràpid a funcionalitats d'ús comú. També podeu personalitzar-les.
+Per utilitzar la interfície pròpia d'Obsidian en qualsevol dels dos sistemes, obriu **[[Configuració]] → Interfície** i desactiveu **Interfície nativa**.
 
-> [!tip] Desplaça la barra d'eines
-> Si teniu moltes accions a la barra d'eines, podeu lliscar cap a l'esquerra i la dreta per mostrar més accions.
+## Navegació
 
-### Personalitzar la barra d'eines mòbil
+Als telèfons, obriu les barres laterals des de la part superior de la pantalla i utilitzeu la barra de navegació a la part inferior per canviar de pestanya, cercar notes i crear-ne de noves. Consulteu [[Navegació]].
 
-A la barra d'eines mòbil, seleccioneu **Configura la barra d'eines mòbil** ![[lucide-wrench.svg#icon]] per obrir la seva configuració.
+## iPhone Duo
 
-També podeu obrir **[[Configuració]] → Interfície → Configura la barra d'eines mòbil**.
+Obsidian funciona amb l'iPhone Duo plegat i desplegat. Els botons de navegació es troben a la barra vertical, en un ordre fix. Quan està desplegat, una barra lateral o panells dividits poden situar-se al costat de la nota.
 
-A **Gestiona les opcions de la barra d'eines**, utilitzeu les nanses per reordenar les accions i els botons d'eliminar per treure-les. Seleccioneu una acció a **Més opcions de la barra d'eines** per afegir-la.
+## Barra d'eines de l'editor
 
-### Afegir una ordre a la barra d'eines mòbil
+La barra d'eines de l'editor és la fila de botons que apareix sobre el teclat. També obre el teclat de format i el Markdown Gamepad. Consulteu [[Teclat]].
 
-A més de les accions d'edició, podeu afegir ordres globals com ara **Canviar tema**.
+## Ordre en estirar cap avall
 
-1. Obriu **[[Configuració]] → Interfície → Configura la barra d'eines mòbil**.
-2. A **Gestiona les opcions de la barra d'eines**, seleccioneu **Afegeix una ordre...**.
-3. Cerqueu l'ordre que voleu afegir.
-4. Seleccioneu l'ordre per afegir-la al final de la barra d'eines.
+Estireu cap avall des de la part superior d'una nota per executar una ordre. Per defecte, això obre la [[Paleta d'ordres]].
 
-## Acció ràpida
+Per triar una ordre diferent:
 
-A l'aplicació mòbil, podeu definir una acció que s'invoca estirant cap avall des de la part superior de l'aplicació, de manera similar a com actualitzaríeu contingut a les aplicacions de xarxes socials.
-
-L'acció ràpida obre per defecte la [[Paleta d'ordres]].
-
-### Personalitzar l'acció ràpida
-
-1. Obriu la Configuració.
-2. Escolliu **Interfície**.
-3. A **Configura l'Acció Ràpida mòbil**, toqueu **Configurar**.
-4. Escriviu el nom de l'ordre.
-5. Seleccioneu l'ordre que voleu establir.
-6. Tanqueu la pàgina de configuració.
-
-Ara, quan estireu cap avall des de la part superior, s'invocarà la nova acció ràpida.
-
-## Barra de navegació
-
-La barra de navegació al mòbil us ajuda a navegar per l'aplicació. La barra de navegació apareix quan no esteu editant a l'aplicació.
-
-Amb l'opció de la barra d'eines **Activa/desactiva el teclat**, podeu tancar la barra d'eines mòbil i canviar a la barra de navegació.
-
-### Torna enrere o endavant
-
-A la barra de navegació, les dues primeres opcions us ajuden a tornar enrere ![[lucide-chevron-left.svg#icon]] o endavant ![[lucide-chevron-right.svg#icon]]. Si una de les opcions no està disponible, la icona es mostra en gris.
-
-### Crear o trobar una nota
-
-La icona del signe més dins d'un cercle al centre us permet crear una nota nova o canviar a una nota existent. Això és equivalent a obrir el [[Selector ràpid]].
-
-### Gestió de pestanyes
-
-La segona icona de la dreta us mostra quantes pestanyes estan obertes actualment. La icona sembla un número dins d'un quadre i indica quantes pestanyes hi ha obertes.
-
-Quan la toqueu, podreu canviar a qualsevol pestanya oberta. També podeu obrir una pestanya nova.
-
-### Accions de la cinta
-
-L'aplicació mòbil no té [[Cinta]]. En canvi, les accions de la cinta estaran disponibles quan toqueu **Obre el menú** ![[lucide-menu.svg#icon]], l'última opció de la barra de navegació.
-
-### Barres laterals
-
-Per a informació detallada sobre com funcionen les barres laterals al mòbil, consulteu [[Barra lateral#Obrir barres laterals amagades#Mòbil i tauletes més petites|Obrir barres laterals al mòbil]].
+1. Obriu **[[Configuració]] → Interfície**.
+2. Al costat d'**Ordre en estirar cap avall**, seleccioneu **Configurar**.
+3. Cerqueu l'ordre que voleu i seleccioneu-la.

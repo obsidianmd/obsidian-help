@@ -101,7 +101,7 @@ Selektorové proměnné lze také používat přímo v [[Logika|logice šablon]]
 
 ## Proměnné Schema.org
 
-Schema proměnné umožňují extrahovat data z [schema.org](https://schema.org/) JSON-LD na stránce. Data schema.org lze také použít k automatickému [[Obsidian Web Clipper/Šablony#Schema.org matching|spuštění šablony]].
+Schema proměnné umožňují extrahovat data z [schema.org](https://schema.org/) JSON-LD na stránce. Data schema.org lze také použít k automatickému [[Obsidian Web Clipper/Šablony#Porovnávání schema.org|spuštění šablony]].
 
 - `{{schema:@Type:key}}` vrací hodnotu klíče ze schématu.
 - `{{schema:@Type:parent.child}}` vrací hodnotu vnořené vlastnosti.

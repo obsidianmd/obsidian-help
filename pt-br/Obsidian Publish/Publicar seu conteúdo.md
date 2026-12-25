@@ -10,14 +10,14 @@ Esta página explica como gerenciar seu conteúdo publicado. Para aprender como 
 
 ## Pré-requisitos
 
-- Uma conta Obsidian. Se você não tem uma, [crie uma conta agora](https://obsidian.md/pt-BR/auth?returnto=%2Faccount%2Fpublish#signup).
-- Uma assinatura ativa do Obsidian Publish. Se você não tem uma, assine no [painel da sua conta](https://obsidian.md/pt-BR/account/publish).
-- O plugin nativo **Publish** está [[Configurar o Obsidian Publish#Ative o Obsidian Publish|ativado]].
+- Uma conta Obsidian. Se você não tem uma, [crie uma conta agora](https://obsidian.md/auth?returnto=%2Faccount%2Fpublish#signup).
+- Uma assinatura ativa do Obsidian Publish. Se você não tem uma, assine no [painel da sua conta](https://obsidian.md/account/publish).
+- O plugin nativo **Publicar** está [[Configurar o Obsidian Publish#Ative o Obsidian Publish|ativado]].
 - Um [[Gerenciar sites#Criar um novo site|site Publish]] foi criado.
 
 ## Publicar notas
 
-1. No **Menu lateral**, selecione **Publicar mudanças** ![[lucide-send.svg#icon]].
+1. Abra a [[Paleta de comandos]] e execute **Publicar: Publicar mudanças**.
 2. Na caixa de diálogo **Publicar mudanças**, selecione **NOVO** para visualizar todas as notas não publicadas.
 3. Selecione as notas que deseja publicar.
 4. Selecione **Publicar**.
@@ -26,15 +26,15 @@ Esta página explica como gerenciar seu conteúdo publicado. Para aprender como 
 
 As notas permanecem no seu cofre local mesmo após você despublicá-las.
 
-1. No **Menu lateral**, selecione **Publicar mudanças** ![[lucide-send.svg#icon]].
+1. Abra a [[Paleta de comandos]] e execute **Publicar: Publicar mudanças**.
 2. Na caixa de diálogo **Publicar mudanças**, selecione **SEM ALTERAÇÕES** para visualizar todas as notas publicadas.
 3. Selecione as notas que deseja despublicar.
 4. Selecione **Publicar**.
 
 ## Atualizar uma nota publicada
 
-1. No **Menu lateral**, selecione **Publicar mudanças** ![[lucide-send.svg#icon]].
-2. Na caixa de diálogo **Publicar mudanças**, selecione **MUDANÇAS** para visualizar todas as notas modificadas desde a última publicação.
+1. Abra a [[Paleta de comandos]] e execute **Publicar: Publicar mudanças**.
+2. Na caixa de diálogo **Publicar mudanças**, selecione **ALTERADO** para visualizar todas as notas modificadas desde a última publicação.
 3. Selecione as notas que deseja atualizar.
 4. Selecione **Publicar**.
 
@@ -56,7 +56,7 @@ Defina `publish: true` nas [[Propriedades]] de uma nota para incluí-la automati
 
 Você também pode selecionar automaticamente notas e imagens vinculadas em pastas específicas adicionando-as como pastas **Incluídas**:
 
-1. No **Menu lateral**, selecione **Publicar mudanças** ![[lucide-send.svg#icon]] ou abra a [[Paleta de comandos]] e digite **Publish: Publicar mudanças...**.
+1. Abra a [[Paleta de comandos]] e execute **Publicar: Publicar mudanças**.
 2. Selecione o ícone **Gerenciar filtros de publicação** ![[lucide-filter.svg#icon]].
 3. Na seção **Pastas incluídas**, selecione **Administrar**.
 4. Escolha as pastas que deseja incluir no seletor.
@@ -69,9 +69,9 @@ Para ignorar uma nota no Obsidian Publish, defina `publish: false` nas [[Proprie
 
 Você também pode ignorar automaticamente notas e imagens em pastas específicas adicionando-as como pastas **Excluídas**:
 
-1. No **Menu lateral**, selecione **Publicar mudanças** ![[lucide-send.svg#icon]] ou abra a [[Paleta de comandos]] e digite **Publish: Publicar mudanças...**.
+1. Abra a [[Paleta de comandos]] e execute **Publicar: Publicar mudanças**.
 2. Selecione o ícone **Gerenciar filtros de publicação** ![[lucide-filter.svg#icon]].
-3. Na seção **Pastas excluídas**, selecione **Administrar**.
+3. Na seção **Pastas ignoradas**, selecione **Administrar**.
 4. Escolha as pastas que deseja excluir no seletor.
 5. A pasta é adicionada à lista de excluídas.
 6. Selecione **Feito** quando terminar.

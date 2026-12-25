@@ -99,7 +99,7 @@ Na presunutie súboru alebo priečinka môžete použiť ťahanie a pustenie ale
 
 ## Použitie kontextovej ponuky
 
-Kontextová ponuka zobrazuje akcie dostupné pre súbor alebo priečinok. Mnohé položky pre súbory sa zobrazujú aj v [[Ponuka ďalších možností]].
+Kontextová ponuka zobrazuje akcie dostupné pre súbor alebo priečinok. Mnohé položky pre súbory sa zobrazujú aj v [[Menu viac možností|Ponuka ďalších možností]].
 
 ### Počítač
 
@@ -112,7 +112,7 @@ Kliknite pravým tlačidlom na súbor alebo priečinok v Prieskumníku súborov.
 - **Duplikovať** vytvorí kópiu súboru.
 - **Presunúť súbor do...** presunie súbor do iného priečinka. Pozri [[#Presunutie súboru alebo priečinka]].
 - **Záložka...** pridá súbor do vašich záložiek. Vyžaduje plugin Záložky. Pozri [[Záložky#Pridanie záložky]].
-- **Zlúčiť celý súbor s...** spojí poznámku s inou. Vyžaduje plugin Zlučovač poznámok. Pozri [[Zlučovač poznámok#Zlúčenie poznámok]].
+- **Zlúčiť súbor s...** spojí poznámku s inou. Vyžaduje plugin Zlučovač poznámok. Pozri [[Zlučovač poznámok#Zlúčenie poznámok]].
 - **Publikovať aktuálny súbor** publikuje poznámku na vašu stránku. Vyžaduje Obsidian Publish. Pozri [[Úvod do Obsidian Publish|Publish]].
 - **Kopírovať cestu** skopíruje umiestnenie súboru ako Obsidian URL, z priečinka trezora alebo zo systémového koreňa.
 - **Otvoriť históriu verzií** zobrazí predchádzajúce verzie súboru. Vyžaduje aktívne predplatné Obsidian Sync. Pozri [[História verzií]].
@@ -128,7 +128,7 @@ Kliknite pravým tlačidlom na súbor alebo priečinok v Prieskumníku súborov.
 - **Nová databáza** vytvorí databázu v priečinku. Pozri [[Úvod do databáz]].
 - **Duplikovať** vytvorí kópiu priečinka.
 - **Presunúť priečinok do...** presunie priečinok do iného priečinka.
-- **Hľadať v priečinku** hľadá iba v súboroch daného priečinka. Pozri [[Hľadanie]].
+- **Hľadať v priečinku** hľadá iba v súboroch daného priečinka. Pozri [[Hľadať|Hľadanie]].
 - **Záložka...** pridá priečinok do vašich záložiek.
 - **Kopírovať cestu** skopíruje umiestnenie priečinka z priečinka trezora alebo zo systémového koreňa.
 - **Zobraziť v súborovom systéme** zobrazí priečinok vo vašom správcovi súborov, rovnako ako pri súboroch.

@@ -8,7 +8,7 @@ Aplikace přicházejí a odcházejí, ale vaše data by měla vydržet. Obsidian
 ## Importovat z jiných aplikací a formátů souborů
 
 - <span class="icon-app icon-notion"></span> [[Importovat z Notion|Notion]]
-- <span class="icon-app icon-airtable"></span> [[Importovat z Airtable|Airtable]]
+- <span class="icon-app icon-airtable"></span> [[Import z Airtable|Airtable]]
 - <span class="icon-app icon-onenote"></span> [[Importovat z Microsoft OneNote|Microsoft OneNote]]
 - <span class="icon-app icon-evernote"></span> [[Importovat z Evernote|Evernote]]
 - <span class="icon-app icon-apple-notes"></span> [[Importovat z Apple Notes|Apple Notes]]
@@ -17,9 +17,9 @@ Aplikace přicházejí a odcházejí, ale vaše data by měla vydržet. Obsidian
 - <span class="icon-app icon-bear"></span> [[Importovat z Bear|Bear]]
 - <span class="icon-app icon-craft"></span> [[Importovat z Craft|Craft]]
 - <span class="icon-app icon-roam"></span> [[Importovat z Roam Research|Roam Research]]
-- <span class="icon-app icon-logseq"></span> [[Importovat z Logseq|Logseq]]
-- <span class="icon-app icon-md"></span> [[Importovat z Samsung Notes|Samsung Notes]]
-- <span class="icon-app icon-md"></span> [[Importovat z Tomboy a Gnote|Tomboy a Gnote]]
+- <span class="icon-app icon-logseq"></span> [[Import z Logseq|Logseq]]
+- <span class="icon-app icon-md"></span> [[Import ze Samsung Notes|Samsung Notes]]
+- <span class="icon-app icon-md"></span> [[Import z Tomboy a Gnote|Tomboy a Gnote]]
 - <span class="icon-app icon-html"></span> [[Importovat soubory HTML|HTML soubory]]
 - <span class="icon-app icon-md"></span> [[Importovat soubory CSV]]
 - <span class="icon-app icon-md"></span> [[Importovat soubory Markdown|Markdown soubory]]

@@ -14,7 +14,7 @@ Existuje několik způsobů, jak přidat vlastnost do poznámky:
 
 - Použijte [[Paleta příkazů|příkaz]] **Přidat vlastnost souboru**.
 - Použijte **`Cmd/Ctrl+;`** [[Klávesové zkratky|klávesovou zkratku]].
-- Zvolte **Přidat vlastnost souboru** z [[Nabídka dalších možností]] (vyvolané ikonou tří teček nebo kliknutím pravým tlačítkem na kartu).
+- Zvolte **Přidat vlastnost souboru** z [[Více možností menu|Nabídka dalších možností]] (vyvolané ikonou tří teček nebo kliknutím pravým tlačítkem na kartu).
 - Na úplný začátek souboru napište `---`.
 
 Po přidání vlastnosti se v horní části souboru zobrazí řádek se dvěma vstupy: _název_ vlastnosti a _hodnota_ vlastnosti.
@@ -43,11 +43,11 @@ Jakmile je typ vlastnosti přiřazen k názvu vlastnosti, všechny vlastnosti s 
 
 ### Hledání vlastností
 
-Vlastnosti mají vlastní [[Hledat|syntaxi vyhledávání]], kterou můžete použít společně s dalšími vyhledávacími výrazy a operátory. [[Hledat#Hledání vlastností|Viz syntaxe vyhledávání pro vlastnosti]].
+Vlastnosti mají vlastní [[Hledat|syntaxi vyhledávání]], kterou můžete použít společně s dalšími vyhledávacími výrazy a operátory. [[Hledat#Vyhledávání vlastností|Viz syntaxe vyhledávání pro vlastnosti]].
 
 ### Šablony
 
-Do [[Šablony|šablon]] můžete přidávat vlastnosti.
+Do [[Pluginy/Šablony|šablon]] můžete přidávat vlastnosti.
 
 Když vložíte šablonu do aktivní poznámky, všechny vlastnosti ze šablony budou přidány do poznámky. Obsidian také sloučí všechny vlastnosti, které existují ve vaší poznámce, s vlastnostmi v šabloně. ^templates-properties
 
@@ -204,17 +204,9 @@ date: 2020-08-21
 ---
 ```
 
-Výběr data se řídí výchozím formátem data a času vašeho operačního systému. Můžete jej změnit v nastavení systému:
+Na desktopu zadejte datum nebo ho vyberte z kalendáře. Na mobilním zařízení Obsidian otevře výběr data vašeho zařízení.
 
-> [!info]- Windows
-> **[[Nastavení]] → Čas a jazyk → Jazyk a oblast → Regionální formát → Změnit formáty**
-> 
-> ![[Windows-OS-DateTime.png#interface]]
-
-> [!info]- Mac OS
-> **Předvolby systému → Jazyk a oblast → Formát data**
-> 
-> ![[Mac-OS-DateTime.png|450]]
+Data se ve výchozím nastavení zobrazují ve formátu vašeho systému. Chcete-li jej změnit, otevřete **[[Nastavení]] → Všeobecné** a zvolte **Formát data**. Toto mění pouze způsob zobrazení dat, nikoli způsob jejich uložení. Viz [[Nastavení#Formáty]].
 
 Pokud je zapnutý plugin [[Každodenní poznámky]], vlastnost datum bude navíc fungovat jako interní odkaz na odpovídající denní poznámku pro dané datum.
 
@@ -230,7 +222,7 @@ time: 2020-08-21T10:30:00
 ---
 ```
 
-Stejně jako u [[#Datum|vlastností typu datum]] se výběr data a času řídí výchozím formátem vašeho operačního systému. Můžete jej změnit v nastavení systému.
+Stejně jako u [[#Datum|vlastností typu datum]] se data a časy ve výchozím nastavení řídí formátem vašeho systému. Změňte je pomocí **Formát data** a **24hodinový formát času** v **[[Nastavení]] → Všeobecné**.
 
 ### Tagy
 

@@ -6,16 +6,17 @@ description: 'Search este un modul integrat care te ajută să găsești date î
 aliases:
   - Search
 ---
+Căutare este un [[Module de bază|modul integrat]] care te ajută să găsești date în seiful tău Obsidian, folosind termeni de căutare și operatori pentru a restrânge rezultatele.
 
-Search este un [[Module de bază|modul integrat]] care te ajută să găsești date în seiful tău Obsidian, folosind termeni de căutare și operatori pentru a restrânge rezultatele.
+Implicit, poți găsi modulul Căutare în bara laterală stângă ![[lucide-search.svg#icon]]. Poți deschide și modulul Căutare apăsând `Ctrl+Shift+F` (Windows/Linux) sau `Command+Shift+F` (macOS).
 
-Implicit, poți găsi Caută în bara laterală stângă ![[lucide-search.svg#icon]]. Poți deschide și Caută apăsând `Ctrl+Shift+F` (Windows/Linux) sau `Command+Shift+F` (macOS).
+Pentru a căuta doar în nota activă, folosește [[Căutare și înlocuire]].
 
-- **Caută textul selectat**: Dacă selectezi text în editor și deschizi Caută cu combinația de taste, Caută îți arată rezultatele căutării pentru textul selectat.
-- **Caută termeni de căutare recenți**: Deschide Caută cu un termen de căutare gol pentru a lista termenii de căutare recenți. Dă clic pe oricare dintre ei pentru a-l folosi din nou.
+- **Caută textul selectat**: Dacă selectezi text în editor și deschizi modulul Căutare cu combinația de taste, acesta îți arată rezultatele căutării pentru textul selectat.
+- **Caută termeni de căutare recenți**: Deschide modulul Căutare cu un termen de căutare gol pentru a lista termenii de căutare recenți. Dă clic pe oricare dintre ei pentru a-l folosi din nou.
 
 > [!info] Fișiere excluse
-> Fișierele care corespund tiparelor tale de [[Setări#Excluded files|Fișiere excluse]] nu vor apărea în rezultatele căutării.
+> Fișierele care corespund tiparelor din [[Setări#Alegeți fișierele care să fie excluse|Alegeți fișierele care să fie excluse]] nu vor apărea în rezultatele căutării.
 
 ## Termeni de căutare
 
@@ -24,7 +25,7 @@ Un termen de căutare este cuvântul sau fraza pe care o introduci în câmpul d
 > [!tip]- Căutarea căilor și numelor de fișiere
 > Implicit, poți căuta doar căile și numele de fișiere ale notelor și pânzelor. Pentru a căuta o cale sau un nume de fișier al oricărui fișier din seif, folosește operatorul `path` sau `file`.
 
-Fiecare cuvânt din termenul de căutare este potrivit independent în fiecare fișier. Pentru a căuta o frază exactă, încadreaz-o cu ghilimele, de exemplu `"star wars"`. Pentru a căuta text cu ghilimele în interiorul unei fraze exacte, poți _evada_ ghilimelele adăugând o bară oblică inversă (`\`) în fața ghilimelei, de exemplu `"they said \"hello\" to each other"`.
+În fiecare fișier, potrivirile sunt căutate separat pentru fiecare cuvânt din termenul de căutare. Pentru a căuta o frază exactă, încadreaz-o cu ghilimele, de exemplu `"star wars"`. Pentru a căuta text cu ghilimele în interiorul unei fraze exacte, poți _escapa_ ghilimelele adăugând o bară oblică inversă (`\`) în fața ghilimelei, de exemplu `"they said \"hello\" to each other"`.
 
 Poți controla dacă se returnează fișierele care conțin _toate_ cuvintele din termenul de căutare, sau _oricare_ dintre cuvinte:
 
@@ -57,11 +58,11 @@ Pentru a filtra rezultatele folosind operatorii mai mic decât (`<`) și mai mar
 - `meeting [duration:>5]` returnează fișierele în care apare meeting, iar durata este mai mare de 5.
 
 > [!tip]- Explică termenul de căutare
-> Dacă trebuie să depanezi un termen de căutare complex, poți da clic pe **Explain search term** în Caută pentru o explicație a termenului tău de căutare.
+> Pentru a depana o căutare complexă, selectează **Mai multe opțiuni** ![[lucide-more-horizontal.svg#icon]] lângă câmpul de căutare, apoi selectează **Explică termenul de căutare**. Pe mobil, meniul se află lângă comutatorul de vizualizări din bara laterală.
 
 ## Operatori de căutare
 
-Operatorii de căutare permit termeni de căutare mai precisi, pentru a-ți filtra rezultatele și mai mult.
+Operatorii de căutare permit termeni de căutare mai preciși, pentru a-ți filtra rezultatele și mai mult.
 
 Unii operatori îți permit chiar să adaugi un termen de căutare imbricat între paranteze, de exemplu: `task:(call OR email)`.
 
@@ -74,15 +75,15 @@ Unii operatori îți permit chiar să adaugi un termen de căutare imbricat înt
 | `ignore-case:`  | Potrivire insensibilă la majuscule/minuscule.<p/>Exemplu: `ignore-case:ikea`.                                                                                                                                                                                                                                                          |
 | `tag:`          | Găsește eticheta într-un fișier.<p/>Exemplu: `tag:#work`.<p/>Ține minte că a căuta `tag:#work` nu va returna rezultate pentru `#myjob/work`.<br /><br />**Notă**: Deoarece `tag:` ignoră potrivirile din blocurile de cod și din conținutul non-Markdown, este adesea mai rapid și mai precis decât o căutare obișnuită a textului complet pentru `#work`. |
 | `line:`         | Găsește fișierele care conțin cel puțin o linie ce se potrivește cu `x`.<p/>Exemplu: `line:(mix flour)`.<p/><br>**Notă:** Folosirea `-line` neagă căutarea, adică va găsi fișierele în care nicio linie nu se potrivește cu `x`.                                                                                                                   |
-| `block:`        | Găsește potriviri în același bloc.<p/>Exemplu: `block:(dog cat)`.<p/>**Notă**: Deoarece `block:` necesită ca Caută să analizeze conținutul Markdown din fiecare fișier, poate face ca termenul tău de căutare să dureze mai mult să se finalizeze.                                                                                               |
+| `block:`        | Găsește potriviri în același bloc.<p/>Exemplu: `block:(dog cat)`.<p/>**Notă**: Deoarece `block:` impune modulului Căutare să analizeze conținutul Markdown din fiecare fișier, căutarea poate dura mai mult. |
 | `section:`      | Găsește potriviri în aceeași secțiune (textul dintre două titluri).<p/>Exemplu: `section:(dog cat)`.                                                                                                                                                                                                                     |
-| `task:`         | Găsește potriviri într-o [[Sintaxă de bază pentru formatare#Task lists\|sarcină]], analizate bloc cu bloc.<p/>Exemplu: `task:call`.                                                                                                                                                                                                 |
-| `task-todo:`    | Găsește potriviri într-o [[Sintaxă de bază pentru formatare#Task lists\|sarcină]] *neterminată*, analizate bloc cu bloc.<p/>Exemplu: `task-todo:call`.                                                                                                                                                                             |
-| `task-done:`    | Găsește potriviri într-o [[Sintaxă de bază pentru formatare#Task lists\|sarcină]] *terminată*, analizate bloc cu bloc.<p/>Exemplu: `task-done:call`.                                                                                                                                                                                |
+| `task:`         | Găsește potriviri într-o [[Sintaxă de bază pentru formatare#Liste de sarcini\|sarcină]], analizate bloc cu bloc.<p/>Exemplu: `task:call`. |
+| `task-todo:`    | Găsește potriviri într-o [[Sintaxă de bază pentru formatare#Liste de sarcini\|sarcină]] *neterminată*, analizate bloc cu bloc.<p/>Exemplu: `task-todo:call`. |
+| `task-done:`    | Găsește potriviri într-o [[Sintaxă de bază pentru formatare#Liste de sarcini\|sarcină]] *terminată*, analizate bloc cu bloc.<p/>Exemplu: `task-done:call`. |
 
 ## Caută proprietăți
 
-Poți folosi datele stocate în [[Proprietăți|Proprietăți]] în termenii tăi de căutare.
+Poți folosi datele stocate în [[Proprietăți]] în termenii tăi de căutare.
 
 Folosește paranteze pătrate în jurul unui nume de proprietate `[property]` pentru a returna fișierele cu acea proprietate:
 
@@ -105,30 +106,31 @@ Atât proprietatea, cât și valoarea permit subinterogări, precum paranteze pe
 
 ## Schimbă sensibilitatea la majuscule/minuscule
 
-Implicit, termenii de căutare nu sunt sensibili la majuscule/minuscule. Dacă vrei să cauți exact cu majusculele/minusculele termenului tău de căutare, selectează **Match case** ![[obsidian-icon-upper-lowercase.svg#icon]] în interiorul barei de căutare.
+Implicit, termenii de căutare nu sunt sensibili la majuscule/minuscule. Dacă vrei să cauți exact cu majusculele/minusculele termenului tău de căutare, selectează **Căutare exactă după minuscule sau majuscule** ![[obsidian-icon-upper-lowercase.svg#icon]] în câmpul de căutare. Găsești această opțiune și în meniul **Mai multe opțiuni** ![[lucide-more-horizontal.svg#icon]].
 
-Această setare poate fi comutată. Dacă pictograma **Match case** este evidențiată, înseamnă că faci în prezent o căutare sensibilă la majuscule/minuscule.
+Această setare poate fi comutată. Dacă pictograma **Căutare exactă după minuscule sau majuscule** este evidențiată, înseamnă că faci în prezent o căutare sensibilă la majuscule/minuscule.
 
 ## Schimbă ordinea de sortare a rezultatelor
 
 1. Introdu un [[#Termeni de căutare|termen de căutare]].
 2. Sub câmpul de căutare, selectează meniul derulant din dreapta.
-3. Selectează ordinea de sortare dorită. Implicit este „File name (A to Z)”.
+3. Selectează ordinea de sortare dorită. Implicit este „Relevanță”.
 
 Sunt disponibile următoarele opțiuni:
 
-- File name (A to Z)
-- File name (Z to A)
-- Modified time (new to old)
-- Modified time (old to new)
-- Created time (new to old)
-- Created time (old to new)
+- Relevanță
+- Numele fișierului (de la A la Z)
+- Numele fișierului (de la Z la A)
+- Momentul modificării (de la nou la vechi)
+- Momentul modificării (de la vechi la nou)
+- Momentul creării (de la nou la vechi)
+- Momentul creării (de la vechi la nou)
 
 ## Copiază rezultatele căutării
 
 1. Introdu un [[#Termeni de căutare|termen de căutare]].
 2. Sub câmpul de căutare, selectează pictograma cu trei puncte de lângă numărul de rezultate.
-3. Selectează **Copy search results**.
+3. Selectează **Copiază rezultatele căutării**.
 
 ## Folosește expresii regulate
 
@@ -140,20 +142,22 @@ Poți combina chiar și expresii regulate cu operatori de căutare:
 
 - `path:/\d{4}-\d{2}-\d{2}/` returnează fișierele cu o dată în calea fișierului.
 
-Pentru mai multe informații despre cum să scrii expresii regulate, consultă ghidul [Practical Regex guide](https://www.freecodecamp.org/news/practical-regex-guide-with-real-life-examples/) de la FreeCodeCamp sau pagina [Regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) de la Mozilla.
+Pentru mai multe informații despre cum să scrii expresii regulate, consultă [ghidul practic de expresii regulate](https://www.freecodecamp.org/news/practical-regex-guide-with-real-life-examples/) de la FreeCodeCamp sau pagina [Expresii regulate](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) de la Mozilla.
 
 > [!info]+ Expresii regulate în stil JavaScript
 > Expresiile regulate vin în diferite variante care pot arăta diferit unele față de altele. Obsidian folosește expresii regulate în stil JavaScript.
 
 ## Configurează setările de căutare
 
-Pentru a configura Caută, selectează **Search settings** ![[lucide-sliders-horizontal.svg#icon]] în partea dreaptă a barei de căutare pentru a vedea comutatoarele.
+Pentru a configura modulul Căutare, selectează **Mai multe opțiuni** ![[lucide-more-horizontal.svg#icon]] lângă câmpul de căutare. Pe mobil, meniul se află lângă comutatorul de vizualizări din bara laterală.
 
-| Setare                 | Descriere                                                                 |
-|-------------------------|-----------------------------------------------------------------------------|
-| **Explain search term** | Descompune termenii de căutare și îi explică în text simplu.                 |
-| **Collapse results**    | Comută afișarea contextului căutării.                                 |
-| **Show more context**   | Extinde rezultatul căutării pentru a arăta mai mult text în jurul potrivirii.               |
+| Setare | Descriere |
+| --- | --- |
+| **Căutare exactă după minuscule sau majuscule** | Găsește doar textul care folosește aceleași majuscule și minuscule ca termenul de căutare. |
+| **Restrânge rezultatele** | Ascunde textul găsit sub numele fiecărui fișier. |
+| **Extinde contextul** | Afișează mai mult text în jurul fiecărei potriviri. |
+| **Explică termenul de căutare** | Explică termenul tău de căutare în text simplu. |
+| **Sortează** | Schimbă [[#Schimbă ordinea de sortare a rezultatelor\|ordinea rezultatelor]]. |
 
 ## Încorporează rezultatele căutării într-o notă
 
@@ -165,6 +169,6 @@ embed OR search
 ```
 ````
 
-[[Introducere în Obsidian Publish|Obsidian Publish]] nu acceptă [[Limitări Publish#Caută|rezultate de căutare]] încorporate. Pentru a vedea un exemplu live, folosește blocul de cod de mai sus în interiorul seifului tău.
+[[Introducere în Obsidian Publish|Obsidian Publish]] nu acceptă [[Limitări Publish#Căutare|rezultate de căutare]] încorporate. Pentru a vedea un exemplu afișat, folosește blocul de cod de mai sus în interiorul seifului tău.
 
 ![[search-query-rendered.png]]

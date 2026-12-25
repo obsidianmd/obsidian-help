@@ -19,17 +19,15 @@ Su desktop, è anche possibile fare clic con il tasto destro sulla scheda della 
 
 ### Vista e layout
 
-- **Riferimenti nel documento** mostra i riferimenti della nota all'interno della nota stessa. Richiede il plugin Riferimenti. Vedi [[Riferimenti#Mostrare i riferimenti in una nota|Mostrare i riferimenti in una nota]].
-- **Vista lettura** e **Modalità sorgente** cambiano l'aspetto della nota e il modo in cui la si modifica. Vedi [[Viste e modalità di modifica]].
-- **Dividi a destra** e **Dividi sotto** aprono la nota in un nuovo pannello. Vedi [[Schede]].
+- **Lettura** e **Sorgente** cambiano l'aspetto della nota e il modo in cui la si modifica. Vedi [[Viste e modalità di modifica]].
 - **Apri in nuova finestra** apre la nota in una finestra propria. Vedi [[Finestre pop-out]].
 
 ### Gestire la nota
 
 - **Rinomina** cambia il nome della nota. Vedi [[Gestisci le note#Rinominare una nota|Rinominare una nota]].
 - **Sposta file in...** sposta la nota in un'altra cartella. Vedi [[Esplora file]].
-- **Segnalibro...** aggiunge la nota ai segnalibri. Richiede il plugin Segnalibri. Vedi [[Segnalibri#Aggiungere un segnalibro|Aggiungere un segnalibro]].
-- **Unisci intero file con...** combina la nota con un'altra. Richiede il plugin Gestione note. Vedi [[Gestione note#Unire le note|Unire le note]].
+- **Segnalibro...** aggiunge la nota ai segnalibri. Richiede il plugin Segnalibri. Vedi [[Segnalibri#Aggiungi un segnalibro|Aggiungere un segnalibro]].
+- **Unisci file con...** combina la nota con un'altra. Richiede il plugin Gestione note. Vedi [[Gestione note#Unire le note|Unire le note]].
 - **Pubblica file attuale** pubblica la nota sul proprio sito. Richiede Obsidian Publish.
 - **Copia URL Publish** copia l'indirizzo della nota pubblicata. Richiede Obsidian Publish.
 - **Aggiungi proprietà al file** aggiunge una proprietà alla nota. Vedi [[Proprietà]].
@@ -38,11 +36,11 @@ Su desktop, è anche possibile fare clic con il tasto destro sulla scheda della 
 
 ### Trova
 
-- **Trova...** e **Sostituisci...** cercano testo nella nota e lo sostituiscono. Vedi [[Trova e sostituisci]].
+- **Trova nella nota** cerca testo nella nota e può sostituirlo. Vedi [[Trova e sostituisci]].
 
 ### Percorsi, cronologia e viste collegate
 
-- **Copia percorso** copia la posizione della nota come URL Obsidian, dalla cartella della cassaforte o dalla radice del sistema.
+- **Copia percorso** copia la posizione della nota come URL Obsidian, dalla cartella del vault o dalla radice del sistema.
 - **Apri cronologia delle versioni** mostra le versioni precedenti della nota. Richiede un abbonamento attivo a Obsidian Sync. Vedi [[Cronologia versioni]].
 - **Apri vista collegata** apre una vista che segue la nota, come il grafo locale. Vedi [[Schede#Viste collegate|Viste collegate]].
 
@@ -57,9 +55,17 @@ Su desktop, è anche possibile fare clic con il tasto destro sulla scheda della 
 Fare clic con il tasto destro su una scheda per vedere tutto quanto sopra, più questi elementi.
 
 - **Chiudi** chiude la scheda.
+- **Dividi a destra** e **Dividi sotto** aprono la nota in un nuovo pannello. Vedi [[Schede#Dividere un gruppo di schede|Dividere un gruppo di schede]].
 - **Appunta** appunta la scheda. Vedi [[Schede#Appuntare una scheda|Appuntare una scheda]].
 - **Collega con scheda...** collega la scheda con una vista come il grafo locale o la struttura, in modo che quella vista segua questa scheda.
 - **Sposta in una nuova finestra** sposta la scheda in una finestra propria.
+
+### Menu del margine
+
+Fare clic con il tasto destro sul margine vuoto accanto a una nota per cambiare come la nota viene visualizzata.
+
+- **Migliora leggibilità delle righe** e **Numeri di riga** cambiano l'impostazione per ogni nota. **Numeri di riga** appare solo durante la modifica.
+- **Titolo in linea**, **Proprietà** e **Backlink** mostrano o nascondono quella parte della nota nella scheda corrente, senza modificare le impostazioni. **Proprietà** non appare in modalità sorgente, e **Backlink** richiede il plugin Backlink. Vedi [[Riferimenti#Mostra i backlink in una nota|Mostrare i riferimenti in una nota]].
 
 ## Mobile
 
@@ -67,13 +73,13 @@ Su mobile, selezionare **Altre opzioni** nella nota. Il menu combina elementi de
 
 Questi elementi funzionano come su desktop.
 
-- **Vista lettura** e **Modalità sorgente**
+- **Lettura** e **Sorgente**
 - **Rinomina**
 - **Sposta file in...**
-- **Unisci intero file con...**
+- **Unisci file con...**
 - **Aggiungi proprietà al file**
-- **Trova...** e **Sostituisci...**
-- **Copia percorso**, con le opzioni **come URL Obsidian** e **dalla cartella della cassaforte**
+- **Trova nella nota**
+- **Copia percorso**, con le opzioni **come URL Obsidian** e **dalla cartella del vault**
 - **Apri cronologia delle versioni**
 - **Apri vista collegata**
 - **Copia URL Publish**
@@ -81,6 +87,7 @@ Questi elementi funzionano come su desktop.
 
 Il menu mobile include anche questi elementi.
 
-- **Chiudi** chiude la nota.
-- **Appunta** appunta la scheda.
-- **Condividi** condivide la nota. Su iOS, apre il foglio di condivisione.
+- **Copia come Markdown** copia l'intera nota, incluse le sue proprietà.
+- **Condividi** condivide la nota utilizzando il foglio di condivisione del dispositivo.
+
+Per chiudere o appuntare una scheda su un telefono, usare il selettore delle schede. Vedi [[Navigazione#Barra di navigazione|Barra di navigazione]].

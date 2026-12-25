@@ -17,7 +17,7 @@ Por predefinição, o Web Clipper tenta extrair inteligentemente apenas o conte�
 
 - Se um modelo personalizado estiver presente, utiliza o seu modelo.
 - Se uma seleção estiver presente, utiliza a seleção. Pode usar `Ctrl/Cmd+A` para selecionar a página inteira.
-- Se existirem [[Marcador|destaques]], utiliza os destaques.
+- Se existirem [[Realçador|destaques]], utiliza os destaques.
 
 ## Transferir imagens
 
@@ -40,7 +40,7 @@ O Web Clipper inclui atalhos de teclado que pode usar para acelerar o seu fluxo 
 
 A interface do Web Clipper está dividida em quatro secções:
 
-1. **Cabeçalho** onde pode alternar modelos, ativar o [[Marcador|realce]], o [[Leitor|modo de leitura]] e aceder às definições.
+1. **Cabeçalho** onde pode alternar modelos, ativar o [[Realçador|realce]], o [[Leitor|modo de leitura]] e aceder às definições.
 2. **Propriedades** mostra os [[Propriedades|metadados]] extraídos da página que serão guardados como [[Propriedades]] no Obsidian.
 3. **Conteúdo da nota** que será guardado no Obsidian.
 4. **Rodapé** permite selecionar o cofre e a pasta, e adicionar ao Obsidian.
@@ -49,7 +49,7 @@ A funcionalidade do cabeçalho inclui:
 
 - ![[lucide-chevrons-up-down.svg#icon]] **Modelo** alternador para usar os [[Obsidian Web Clipper/Modelos|modelos]] guardados, adicionados nas definições da extensão.
 - ![[lucide-more-horizontal.svg#icon]] Botão **Mais** para apresentar variáveis da página que pode usar nos modelos.
-- ![[lucide-highlighter.svg#icon]] Botão **Marcador** para ativar o [[Marcador|realce]].
+- ![[lucide-highlighter.svg#icon]] Botão **Marcador** para ativar o [[Realçador|realce]].
 - ![[lucide-book-icon.svg#icon]] Botão **Leitor** para ativar a [[Leitor|vista de leitura]].
 - ![[lucide-picture-in-picture-2.svg#icon]] Botão **Incorporar** para mover o Web Clipper do popup para a página.
 - ![[lucide-settings.svg#icon]] Botão **Definições** para abrir as definições da extensão.
@@ -59,4 +59,4 @@ A funcionalidade do rodapé inclui:
 - Botão **Adicionar ao Obsidian** para guardar dados no Obsidian.
 - Menu suspenso de **Cofre** para alternar entre cofres guardados, adicionados nas definições do Web Clipper.
 - Campo **Pasta** para definir em que pasta guardar.
-- **Interpretador** para executar [[Interpretador|pedidos em linguagem natural]] na página.
+- **Interpretador** para executar [[Intérprete|pedidos em linguagem natural]] na página.

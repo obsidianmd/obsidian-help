@@ -45,7 +45,7 @@ Etkinleştirildiğinde, Obsidian CSS kod parçalarındaki değişiklikleri otoma
 
 Obsidian, CSS yazmayı daha kolay ve daha güçlü hale getiren çeşitli yöntemler sunar.
 
-Obsidian'ın parçalarını kolayca değiştirmek için çok sayıda [CSS değişkeni](https://docs.obsidian.md/Reference/CSS+variables/CSS+variables) ve bir veya birden fazla notun görünümünü değiştirmek için yerleşik bir [[Özellikler#Özellik tipi|özellik tipi]] bulunur.
+Obsidian'ın parçalarını kolayca değiştirmek için çok sayıda [CSS değişkeni](https://docs.obsidian.md/Reference/CSS+variables/CSS+variables) ve bir veya birden fazla notun görünümünü değiştirmek için yerleşik bir [[Özellikler#Özellik tipleri|özellik tipi]] bulunur.
 
 > [!example] Değişkenler
 > Altı [[Temel biçimlendirme söz dizimi#Başlıklar|başlık seviyesinin]] renklerini gökkuşağına değiştirmek için aşağıdaki içerikle `headers.css` adında bir dosya oluşturun:

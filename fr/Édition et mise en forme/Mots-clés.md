@@ -1,7 +1,6 @@
 ---
 permalink: tags
 localized: '2026-03-18'
-
 ---
 Les mots-clés sont des termes ou des sujets qui vous aident à retrouver rapidement les notes que vous cherchez.
 
@@ -37,6 +36,8 @@ Créez des mots-clés imbriqués en utilisant des barres obliques (`/`) dans le 
 - Dans le [[Volet de mots-clés]], les mots-clés imbriqués sont affichés comme appartenant à leur mot-clé parent.
 - Dans les [[Introduction aux Bases|Bases]], les mots-clés imbriqués sont reconnus par la fonction [[Fonctions#hasTag|`hasTag`]], ainsi `file.hasTag("a")` correspondra à la fois à `#a` et `#a/b`.
 
+Pour renommer un mot-clé ou le déplacer sous un autre, consultez [[Volet de mots-clés#Renommer un mot-clé|Renommer un mot-clé]] et [[Volet de mots-clés#Imbriquer un mot-clé|Imbriquer un mot-clé]].
+
 ## Format des mots-clés
 
 Vous pouvez utiliser n'importe lequel des caractères suivants dans vos mots-clés :
@@ -46,6 +47,7 @@ Vous pouvez utiliser n'importe lequel des caractères suivants dans vos mots-cl�
 - Tiret bas (`_`)
 - Tiret (`-`)
 - Barre oblique (`/`) pour les [[#Mots-clés imbriqués]]
+- Caractères Unicode couramment acceptés, y compris les émojis et autres symboles
 
 Les mots-clés doivent contenir au moins un caractère non numérique. Par exemple, #1984 n'est pas un mot-clé valide, mais #y1984 l'est.
 

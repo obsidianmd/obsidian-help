@@ -32,7 +32,7 @@ Filer uden en værdi for den valgte egenskab vises i kolonnen **Ingen**.
 
 ## Indstillinger
 
-Kanban-visningsindstillinger kan konfigureres i [[Visninger#Visningsindstillinger|Visningsindstillinger]].
+Kanban-visningsindstillinger kan konfigureres i [[Visninger#View indstillinger|Visningsindstillinger]].
 
 - Kolonnebredde
 - Billedegenskab
@@ -45,7 +45,7 @@ Definerer bredden af hver kolonne og dens kort.
 
 ### Billedegenskab
 
-Kanban-kort understøtter et valgfrit forsidebillede, der vises øverst på kortet. De understøttede egenskabsværdier er de samme som for [[Galleri#Billedegenskab|billedegenskaben i Galleri-visning]].
+Kanban-kort understøtter et valgfrit forsidebillede, der vises øverst på kortet. De understøttede egenskabsværdier er de samme som for [[Galleri#Billedegenskaber|billedegenskaben i Galleri-visning]].
 
 ### Billedtilpasning
 

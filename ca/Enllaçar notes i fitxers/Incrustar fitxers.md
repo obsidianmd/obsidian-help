@@ -18,7 +18,7 @@ Per incrustar una nota:
 ![[Enllaços interns]]
 ```
 
-També podeu incrustar [[Enllaços interns#Enllaçar a un encapçalament en una nota|encapçalaments]] i [[Enllaços interns#Enllaçar a un bloc en una nota|blocs]] específics.
+També podeu incrustar [[Enllaços interns#Enllaçar a un encapçalament d'una nota|encapçalaments]] i [[Enllaços interns#Enllaçar a un bloc d'una nota|blocs]] específics.
 
 ```md
 ![[Enllaços interns#^b15695]]
@@ -55,6 +55,16 @@ També podeu incrustar una imatge allotjada externament utilitzant un enllaç de
 ```
 
 ![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
+
+### Invertir una imatge en mode fosc
+
+Afegiu `#invert` a la destinació de l'enllaç per invertir els colors d'una imatge en mode fosc. Això manté la tinta negra sobre un fons transparent llegible, com ara en un dibuix o diagrama.
+
+```md
+![[Drawing.png#invert]]
+```
+
+Per establir també l'amplada, afegiu-la després de `#invert`. Per exemple, `![[Drawing.png#invert|300]]`.
 
 ## Incrustar un fitxer d'àudio en una nota
 
@@ -107,7 +117,7 @@ Per incrustar un [[Canvas|canvas]]:
 
 ## Incrustar una llista en una nota
 
-Per incrustar una llista d'una nota diferent, primer afegiu un [[Enllaços interns#Enllaçar a un bloc en una nota|identificador de bloc]] a la vostra llista:
+Per incrustar una llista d'una nota diferent, primer afegiu un [[Enllaços interns#Enllaçar a un bloc d'una nota|identificador de bloc]] a la vostra llista:
 
 ```md
 

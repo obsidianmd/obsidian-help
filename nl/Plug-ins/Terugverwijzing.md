@@ -63,4 +63,6 @@ Om teruglinks in een notitie te tonen:
 1. Open het [[Opdrachtenpaneel]].
 2. Selecteer **Terugverwijzing: Terugverwijzingen in het document aan-/uitzetten**.
 
-Of schakel **Teruglinks in document** in onder de Terugverwijzing-plug-inopties om automatisch teruglinks weer te geven wanneer je een nieuwe notitie opent.
+Op desktop kun je ook met de rechtermuisknop op de marge van de notitie klikken en **Terugverwijzingen** selecteren.
+
+Om teruglinks in elke notitie te tonen, schakel je **Toon terugverwijzingen onderaan notities** in onder de Terugverwijzing-plug-inopties.

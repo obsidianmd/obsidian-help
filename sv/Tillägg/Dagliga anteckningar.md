@@ -1,17 +1,16 @@
 ---
 permalink: plugins/daily-notes
 ---
-Dagliga anteckningar är ett [[Kärntillägg|kärntillägg]] som öppnar en anteckning baserad på dagens datum, eller skapar den om den inte finns. Använd dagliga anteckningar för att skapa journaler, att göra-listor eller dagliga loggar för saker du upptäckte under dagen.
+Dagliga anteckningar är ett [[Kärntillägg|grundtillägg]] som öppnar en anteckning baserad på dagens datum, eller skapar den om den inte finns. Använd dagliga anteckningar för att skapa journaler, att göra-listor eller dagliga loggar för saker du upptäckte under dagen.
 
 För att öppna dagens dagliga anteckning, gör antingen:
 
-- Klicka på **Öppna dagens anteckning** ![[lucide-calendar.svg#icon]] i [[Ribbon|ribbon]].
 - Kör **Öppna dagens anteckning** från [[Kommandopalett|kommandopaletten]].
-- [[Snabbkommandon#Ange en tangentbordsgenväg|Använd en tangentbordsgenväg]] för kommandot **Öppna dagens anteckning**.
+- [[Snabbkommandon#Ställa in en tangentbordsgenväg|Använd ett kortkommando]] för kommandot **Öppna dagens anteckning**.
 
-Som standard skapar Obsidian en ny tom anteckning med dagens datum som namn i formatet ÅÅÅÅ-MM-DD.
+Som standard skapar Obsidian en ny tom anteckning med dagens datum som namn i formatet YYYY-MM-DD.
 
-> [!tip] Om du föredrar att ha dina dagliga anteckningar i en separat mapp kan du ställa in <u>Ny filplats</u> under tilläggsinställningar för att ändra var Obsidian skapar nya dagliga anteckningar.
+> [!tip] Om du föredrar att ha dina dagliga anteckningar i en separat mapp kan du ställa in <u>Plats för nya filer</u> under tilläggsinställningar för att ändra var Obsidian skapar nya dagliga anteckningar.
 
 > [!example]- Automatiska undermappar
 > Du kan automatiskt organisera dina dagliga anteckningar i mappar med hjälp av funktionen **Datumformat**.

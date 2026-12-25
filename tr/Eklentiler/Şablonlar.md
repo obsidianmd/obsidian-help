@@ -6,12 +6,12 @@ publish: true
 mobile: true
 description: 'Şablonlar, etkin notunuza önceden tanımlanmış metin parçacıkları eklemenizi sağlayan bir Çekirdek eklentiler|çekirdek eklentidir.'
 ---
-[[Şablonlar]], etkin notunuza önceden tanımlanmış metin parçacıkları eklemenizi sağlayan bir [[Yerleşik Eklentiler|çekirdek eklenti]]dir.
+Şablonlar, etkin notunuza önceden tanımlanmış metin parçacıkları eklemenizi sağlayan bir [[Yerleşik Eklentiler|çekirdek eklenti]]dir.
 
 ## Şablon klasörünüzü ayarlayın
 
 1. Sol alt köşede **[[Ayarlar]]** ![[lucide-cog.svg#icon]] simgesini seçin.
-2. **Yerleşik Eklentiler → Şablonlar → Şablon klasör konumu** altında, şablonlarınızı içeren klasörü girin.
+2. **Çekirdek Eklentiler → Şablonlar → Şablon klasör konumu** altında, şablonlarınızı içeren klasörü girin.
 
 ## Şablon değişkenleri
 
@@ -29,14 +29,14 @@ Bir biçim dizesi ayarlamak için iki nokta üst üste (`:`) ve ardından [Momen
 
 `{{date}}` ve `{{time}}` ifadelerini biçim dizeleriyle aynı şekilde kullanabilirsiniz, örneğin `{{time:YYYY-MM-DD}}`.
 
-Varsayılan tarih ve saat biçimlerini **[[Ayarlar]] → Yerleşik Eklentiler → Şablonlar → Tarih biçimi** ve **[[Ayarlar]] → Yerleşik Eklentiler → Şablonlar → Zaman formatı** altından değiştirebilirsiniz. ^template-settings-date-time-formatting
+Varsayılan tarih ve saat biçimlerini **[[Ayarlar]] → Çekirdek Eklentiler → Şablonlar → Tarih biçimi** ve **[[Ayarlar]] → Çekirdek Eklentiler → Şablonlar → Zaman formatı** altından değiştirebilirsiniz. ^template-settings-date-time-formatting
 
 > [!tip]- Tarih ve saat değişkenlerini diğer eklentilerde kullanın
 > `{{date}}` ve `{{time}}` şablon değişkenlerini [[Günlük Notlar]] ve [[Benzersiz not oluşturucu]] eklentilerinde de kullanabilirsiniz.
 
 ## Şablon oluşturun
 
-[[#Şablon klasörünüzü ayarlayın|Şablon klasöründe]], şablonu kullandığınızda görünmesini istediğiniz metni içeren bir [[Notları yönet#Yeni not oluştur|not oluşturun]]. Geçerli tarih gibi dinamik metinler için [[#Şablon değişkenleri|şablon değişkenleri]] kullanabilirsiniz.
+[[#Şablon klasörünüzü ayarlayın|Şablon klasöründe]], şablonu kullandığınızda görünmesini istediğiniz metni içeren bir [[Notları yönet#Yeni bir not oluşturma|not oluşturun]]. Geçerli tarih gibi dinamik metinler için [[#Şablon değişkenleri|şablon değişkenleri]] kullanabilirsiniz.
 
 Örneğin, ders notları için bir şablon:
 
@@ -77,14 +77,16 @@ tags:
 
 ## Etkin nota şablon ekleme
 
-> [!todo] Şablon eklemeden önce [[#Şablon klasörünüzü ayarlayın|şablon klasörünüzü ayarlayın]].
+> [!todo] Şablon eklemeden önce [[#Şablon klasörünüzü ayarlayın]]. **Şablon ekle** komutu yalnızca şablon klasörünü ayarladıktan sonra bir notu düzenlerken görünür.
 
-1. Araç çubuğunda **Şablon ekle**'yi seçin.
+1. [[Komut Paleti]]'ni açın ve **Şablonlar: Şablon ekle** komutunu çalıştırın.
 2. Etkin nottaki imleç konumuna eklenecek şablonu seçin.
 
-[[Komut Paleti]] veya [[Kısayol tuşları#Klavye kısayolu ayarlama|özel klavye kısayolu]] kullanarak şablon eklemek için `Şablonlar: Şablon ekle` komutunu kullanın.
+Klavye kısayoluyla şablon eklemek için `Şablonlar: Şablon ekle` komutuna bir [[Kısayol tuşları#Klavye kısayolu ayarlama|klavye kısayolu atayın]].
 
 Şablonun içeriği geçerli imleç konumunuza eklenir. İmleciniz not gövdesinde değilse, içerik son imleç konumunuza eklenir.
+
+Her yeni nota aynı şablonla başlamak için [[Ayarlar#Yeni notlar için varsayılan şablon|Yeni notlar için varsayılan şablon]] ayarını kullanın.
 
 ### Şablon özellikleri
 

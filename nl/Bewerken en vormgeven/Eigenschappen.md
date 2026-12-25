@@ -43,11 +43,11 @@ Zodra een eigenschapstype is toegewezen aan een eigenschapnaam, zullen alle eige
 
 ### Eigenschappen zoeken
 
-Eigenschappen hebben hun eigen [[Zoeken|zoeksyntaxis]] die je kunt gebruiken samen met andere zoektermen en operatoren. [[Zoeken#Eigenschappen zoeken|Zie zoeksyntaxis voor eigenschappen]].
+Eigenschappen hebben hun eigen [[Zoeken|zoeksyntaxis]] die je kunt gebruiken samen met andere zoektermen en operatoren. [[Zoeken#Eigenschappen doorzoeken|Zie zoeksyntaxis voor eigenschappen]].
 
 ### Sjablonen
 
-Je kunt eigenschappen toevoegen aan [[Sjablonen]].
+Je kunt eigenschappen toevoegen aan [[Plug-ins/Sjablonen|Sjablonen]].
 
 Wanneer je een sjabloon invoegt in de actieve notitie, worden alle eigenschappen uit het sjabloon aan de notitie toegevoegd. Obsidian zal ook eventuele eigenschappen die al in je notitie bestaan samenvoegen met eigenschappen in het sjabloon. ^templates-properties
 
@@ -204,17 +204,9 @@ date: 2020-08-21
 ---
 ```
 
-De datumkiezer volgt de standaard datum- en tijdindeling van je besturingssysteem. Je kunt dit wijzigen in je systeeminstellingen:
+Op de desktop typ je een datum of kies je er een uit de kalender. Op mobiel opent Obsidian de datumkiezer van je apparaat.
 
-> [!info]- Windows
-> **[[Instellingen]] → Tijd en taal → Taal en regio → Regionale indeling → Indelingen wijzigen**
-> 
-> ![[Windows-OS-DateTime.png#interface]]
-
-> [!info]- Mac OS
-> **Systeemvoorkeuren → Taal en regio → Datumindeling**
-> 
-> ![[Mac-OS-DateTime.png|450]]
+Datums worden standaard weergegeven in de indeling van je systeem. Om dit te wijzigen, open je **[[Instellingen]] → Algemeen** en kies je een **Datumnotatie**. Dit verandert alleen hoe datums eruitzien, niet hoe ze worden opgeslagen. Zie [[Instellingen#Notaties]].
 
 Met de [[Dagnotities]]-plug-in ingeschakeld, zal de datumeigenschap ook fungeren als een interne koppeling naar de bijbehorende dagelijkse notitie voor die datum.
 
@@ -230,7 +222,7 @@ time: 2020-08-21T10:30:00
 ---
 ```
 
-Net als bij [[#Datum|datumeigenschappen]] volgt de datum- en tijdkiezer de standaardindeling van je besturingssysteem. Je kunt dit wijzigen in je systeeminstellingen.
+Net als bij [[#Datum|datumeigenschappen]] volgen datums en tijden standaard de indeling van je systeem. Wijzig dit met **Datumnotatie** en **24-uursnotatie** onder **[[Instellingen]] → Algemeen**.
 
 ### Labels
 
@@ -282,9 +274,9 @@ De volgende standaardeigenschappen kunnen worden gebruikt met [[Inleiding tot Ob
 | ------------- | ---------------------------------------------------------------------------------------------------------- |
 | `publish`     | Zie [[Je inhoud publiceren#Automatisch gegevens selecteren om te publiceren\|Automatisch gegevens selecteren om te publiceren]]. |
 | `permalink`   | Zie [[Permalinks\|Permalinks]].                                                                            |
-| `description` | Zie [[Linkvoorbeelden op sociale media#Description\|Beschrijving]].                                        |
-| `image`       | Zie [[Linkvoorbeelden op sociale media#Image\|Afbeelding]].                                                |
-| `cover`       | Zie [[Linkvoorbeelden op sociale media#Image\|Afbeelding]].                                                |
+| `description` | Zie [[Linkvoorbeelden op sociale media#Beschrijving\|Beschrijving]].                                        |
+| `image`       | Zie [[Linkvoorbeelden op sociale media#Afbeelding\|Afbeelding]].                                                |
+| `cover`       | Zie [[Linkvoorbeelden op sociale media#Afbeelding\|Afbeelding]].                                                |
 
 ### Verouderde eigenschappen
 

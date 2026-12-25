@@ -10,7 +10,7 @@ aliases:
 ---
 Aplicațiile mobile Obsidian sunt disponibile pentru [[iOS și iPadOS]] și [[Android]]. Le puteți descărca din [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) și [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
-Obsidian funcționează similar pe mobil ca pe desktop, dar are câteva funcții unice, precum widget-uri, bara de instrumente și acțiunea rapidă.
+Obsidian funcționează similar pe mobil ca pe desktop, dar are câteva funcții unice, precum widget-uri, o bară de navigare, o bară de instrumente a editorului și o comandă prin tragere în jos.
 
 ## Widget-uri, comenzi rapide și Siri
 
@@ -21,75 +21,35 @@ Pentru funcții specifice mobilului și sistemului de operare, consultați urmă
 - [[Widgeturi]]
 - [[Captură rapidă]]
 - [[Foaie de partajare]]
+- [[Navigare]]
+- [[Tastatură]]
 
+## Interfață nativă
 
-## Bara de instrumente mobilă
+Pe telefoane, Obsidian poate folosi interfața proprie a sistemului dumneavoastră. Este activată implicit pe iPhone-urile cu iOS 26 sau mai recent și pe telefoanele Android cu Android 12 sau mai recent.
 
-Bara de instrumente mobilă este o bară de instrumente personalizabilă pentru editarea notelor.
+Pe iPhone, interfața nativă folosește butoanele, meniurile, casetele de dialog și câmpurile de căutare din iOS. [[Teme|Tema]] dvs. nu le modifică. Pe Android, folosește barele, meniurile și casetele de dialog din Android, în culorile temei dvs.
 
-Când editați o notă, veți observa un rând de pictograme în partea de jos a aplicației. Aranjamentul implicit al acțiunilor oferă acces rapid la funcționalitățile folosite frecvent. Le puteți personaliza și dumneavoastră.
+Pentru a folosi interfața proprie a Obsidian pe oricare sistem, deschideți **[[Setări]] → Interfață** și dezactivați **Interfață nativă**.
 
-> [!tip] Derulați bara de instrumente
-> Dacă aveți multe acțiuni pe bara de instrumente, puteți glisa la stânga și la dreapta pe bară pentru a dezvălui mai multe acțiuni.
+## Navigare
 
-### Personalizați bara de instrumente mobilă
+Pe telefoane, deschideți barele laterale din partea de sus a ecranului și folosiți bara de navigare din partea de jos pentru a comuta între file, a găsi note și a crea altele noi. Consultați [[Navigare]].
 
-În bara de instrumente mobilă, selectați **Configurați bara de instrumente mobilă** ![[lucide-wrench.svg#icon]] pentru a deschide setările acesteia.
+## iPhone Duo
 
-De asemenea, puteți deschide **[[Setări]] → Interfață → Configurați bara de instrumente mobilă**.
+Obsidian funcționează cu iPhone Duo pliat și depliat. Butoanele de navigare sunt în bara verticală, într-o ordine fixă. Când este depliat, o bară laterală sau panouri împărțite pot sta lângă nota dumneavoastră.
 
-Sub **Gestionați opțiunile barei de instrumente**, folosiți mânerele de prindere pentru a reordona acțiunile și butoanele de eliminare pentru a le elimina. Selectați o acțiune sub **Mai multe opțiuni pentru bara de instrumente** pentru a o adăuga.
+## Bara de instrumente a editorului
 
-### Adăugați o comandă pe bara de instrumente mobilă
+Bara de instrumente a editorului este rândul de butoane de deasupra tastaturii. De asemenea, deschide tastatura de formatare și Markdown Gamepad. Consultați [[Tastatură]].
 
-Pe lângă acțiunile de editare, puteți adăuga comenzi globale precum **Schimbați tema**.
+## Comanda prin tragere în jos
 
-1. Deschideți **[[Setări]] → Interfață → Configurați bara de instrumente mobilă**.
-2. Sub **Gestionați opțiunile barei de instrumente**, selectați **Adaugă o comandă...**.
-3. Căutați comanda pe care doriți să o adăugați.
-4. Selectați comanda pentru a o adăuga la finalul barei de instrumente.
+Trageți în jos din partea de sus a unei note pentru a executa o comandă. Implicit, aceasta deschide [[Paleta de comenzi]].
 
-## Acțiunea rapidă
+Pentru a alege o comandă diferită:
 
-Pe aplicația mobilă, puteți defini o acțiune care este declanșată tragând în jos din partea de sus a aplicației, similar cu gestul de reîmprospătare de pe aplicațiile de socializare.
-
-Acțiunea rapidă are implicit ca funcție deschiderea [[Paleta de comenzi]].
-
-### Personalizați acțiunea rapidă
-
-1. Deschideți Setări.
-2. Alegeți **Interfață**.
-3. Sub **Configurați acțiunea rapidă mobilă**, apăsați **Configurare**.
-4. Introduceți numele comenzii.
-5. Selectați comanda pe care doriți să o setați.
-6. Închideți pagina de setări.
-
-Acum, când trageți în jos din partea de sus, noua acțiune rapidă va fi declanșată.
-
-## Bara de navigare
-
-Bara de navigare de pe mobil vă ajută să navigați prin aplicație. Bara de navigare apare atunci când nu editați în aplicație.
-
-Cu opțiunea de bară de instrumente **Comutați tastatura**, puteți închide bara de instrumente mobilă și trece la bara de navigare.
-
-### Mergeți înainte sau înapoi
-
-Pe bara de navigare, primele două opțiuni vă ajută să mergeți înapoi ![[lucide-chevron-left.svg#icon]] sau înainte ![[lucide-chevron-right.svg#icon]]. Dacă una dintre opțiuni nu este disponibilă, pictograma este estompată.
-
-### Creați sau găsiți o notă
-
-Pictograma cu plus în cerc din mijloc vă permite să creați o notă nouă sau să treceți la o notă existentă. Aceasta este echivalentă cu deschiderea [[Comutare rapidă]].
-
-### Gestionarea filelor
-
-A doua pictogramă din dreapta vă arată câte file sunt deschise în prezent. Pictograma arată ca un număr într-un chenar și indică numărul de file deschise.
-
-Când apăsați pe ea, veți putea trece la orice filă deschisă. Puteți deschide și o filă nouă.
-
-### Acțiunile panglicii
-
-Aplicația mobilă nu are [[Panglică]]. În schimb, acțiunile panglicii vor fi disponibile când apăsați **Deschideți meniul** ![[lucide-menu.svg#icon]], ultima opțiune de pe bara de navigare.
-
-### Barele laterale
-
-Pentru informații detaliate despre modul de funcționare al barelor laterale pe mobil, consultați [[Bara laterală#Deschiderea barelor laterale ascunse#Mobil și tablete mai mici|Deschiderea barelor laterale pe mobil]].
+1. Deschideți **[[Setări]] → Interfață**.
+2. Lângă **Comanda prin tragere în jos**, selectați **Configurare**.
+3. Căutați comanda pe care o doriți, apoi selectați-o.

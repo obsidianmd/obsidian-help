@@ -3,7 +3,7 @@ permalink: import/tomboy
 cssclasses:
   - soft-embed
 ---
-Obsidian vám umožňuje migrovať poznámky z Tomboy a Gnote pomocou oficiálneho [[Importér|pluginu Importér]]. Importér číta súbory `.note` priamo z aplikácií a konvertuje ich XML obsah do Markdown.
+Obsidian vám umožňuje migrovať poznámky z Tomboy a Gnote pomocou oficiálneho [[Importér|pluginu Importér]]. Importér priamo číta súbory `.note` týchto aplikácií a konvertuje ich XML obsah do Markdown.
 
 ## Nájdite svoje súbory poznámok
 
@@ -19,7 +19,7 @@ Presné umiestnenie sa môže líšiť, ak ste presunuli dátový priečinok ale
 
 1. Otvorte **[[Nastavenia]] → Komunitné pluginy** a [nainštalujte Importér](obsidian://show-plugin?id=obsidian-importer).
 2. Zapnite plugin Importér.
-3. Otvorte **Importér** pomocou [[Paleta príkazov|palety príkazov]] alebo ikony na paneli nástrojov.
+3. Otvorte Importér v nastaveniach alebo pomocou [[Paleta príkazov|palety príkazov]].
 4. V časti **Formát súboru** vyberte **Tomboy/Gnote (.note)**.
 5. Vyberte jednotlivé súbory `.note` alebo priečinok, ktorý ich obsahuje.
 6. Skontrolujte možnosti importu, vygenerovanú šablónu a ukážky náhľadov.

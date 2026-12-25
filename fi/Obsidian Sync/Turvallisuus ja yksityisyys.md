@@ -58,7 +58,7 @@ Jatkaaksesi Obsidian Syncin käyttöä suosittelemme tekemään täydellisen uud
 
 1. Tee täydellinen holvin varmuuskopio ensisijaisella laitteellasi siltä varalta, että jokin menee pieleen. Tämä voi olla yksinkertaisesti holvin kansion kopioiminen tai zip-tiedoston luominen holvista.
 2. Katkaise yhteys etäholviin jokaisella laitteellasi. Tämä tehdään valitsemalla **[[Asetukset]] → Sync → Valitse etäholvi → Katkaise yhteys**.
-3. [[Obsidian Syncin käyttöönotto#Luo uusi etäholvi|Luo uusi etäholvi]] ensisijaiselta laitteeltasi samalta Asetukset-sivulta. Vaihtoehtoisesti voit poistaa edellisen etäholvin, koska sinulla ei ole siihen salasanaa joka tapauksessa. (Saatat joutua poistamaan edellisen etäholvin, jos olet [[Usein kysytyt kysymykset#Kuinka monta etäholvia minulla voi olla?|holvirajalla]])
+3. [[Obsidian Syncin käyttöönotto#Luo uusi etäholvi|Luo uusi etäholvi]] ensisijaiselta laitteeltasi samalta Asetukset-sivulta. Vaihtoehtoisesti voit poistaa edellisen etäholvin, koska sinulla ei ole siihen salasanaa joka tapauksessa. (Saatat joutua poistamaan edellisen etäholvin, jos olet [[Usein kysytyt kysymykset#Kuinka monta etäholvia voin luoda?|holvirajalla]])
 4. Odota, että ensisijainen laitteesi synkronoituu. Seuraa synkronoinnin ilmaisinta näytön oikeassa alareunassa, kunnes se näyttää vihreän valintamerkin.
 5. Yhdistä jokainen laitteesi samaan juuri luotuun etäholviin. Yhdistettäessä näytetään varoitus holvien yhdistämisestä, tämä on odotettavissa ja voit jatkaa. Odota, että jokainen laite on täysin synkronoitunut ennen kuin siirryt seuraavaan. Tämä vähentää ongelmien mahdollisuutta.
 6. Nyt kaikkien laitteidesi pitäisi olla yhdistettyinä uuteen etäholviin.

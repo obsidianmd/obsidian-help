@@ -4313,3 +4313,51 @@ translation=Menyesuaikan widget
 [heading.widgets/Add a widget]
 original=Add a widget
 translation=Menambahkan widget
+
+[heading.keyboard/Editor toolbar]
+original=Editor toolbar
+translation=Bilah alat editor
+
+[heading.keyboard/Contextual options]
+original=Contextual options
+translation=Opsi kontekstual
+
+[heading.keyboard/Customize the editor toolbar]
+original=Customize the editor toolbar
+translation=Kustomisasi bilah alat editor
+
+[heading.keyboard/Customize the command list]
+original=Customize the command list
+translation=Kustomisasi daftar perintah
+
+[heading.keyboard/Switch keyboards]
+original=Switch keyboards
+translation=Beralih keyboard
+
+[heading.keyboard/Formatting keyboard]
+original=Formatting keyboard
+translation=Keyboard pemformatan
+
+[heading.keyboard/Select text]
+original=Select text
+translation=Memilih teks
+
+[heading.keyboard/Edit tables]
+original=Edit tables
+translation=Menyunting tabel
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=Bilah navigasi
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=Bilah sisi
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=Beralih tab
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=Peralih tab

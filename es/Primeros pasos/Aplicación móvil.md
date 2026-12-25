@@ -10,7 +10,7 @@ aliases:
 ---
 Las aplicaciones móviles de Obsidian están disponibles para [[iOS e iPadOS]] y [[Android]]. Puedes descargarlas desde la [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) y [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
-Obsidian funciona de manera similar en móvil que en escritorio, pero tiene algunas funciones únicas como widgets, barra de herramientas y acción rápida.
+Obsidian funciona de manera similar en móvil que en escritorio, pero tiene algunas funciones únicas como widgets, una barra de navegación, una barra de herramientas del editor y un comando de deslizar hacia abajo.
 
 ## Widgets, atajos y Siri
 
@@ -21,75 +21,35 @@ Para funciones específicas del móvil y del sistema operativo, consulta las sig
 - [[Widgets]]
 - [[Captura rápida]]
 - [[Hoja de compartir]]
+- [[Navegación]]
+- [[Teclado]]
 
+## Interfaz nativa
 
-## Barra de herramientas móvil
+En teléfonos, Obsidian puede usar la interfaz propia de tu sistema. Está activada de forma predeterminada en iPhones con iOS 26 o posterior, y en teléfonos Android con Android 12 o posterior.
 
-La barra de herramientas móvil es una barra de herramientas personalizable para editar notas.
+En iPhone, la interfaz nativa usa los botones, menús, cuadros de diálogo y campos de búsqueda de iOS. Tu [[Temas|tema]] no los cambia. En Android, usa las barras, los menús y los cuadros de diálogo de Android con los colores de tu tema.
 
-Al editar una nota, notarás una fila de iconos en la parte inferior de la aplicación. La disposición predeterminada de acciones proporciona acceso rápido a funcionalidades de uso común. También puedes personalizarlas.
+Para usar la interfaz propia de Obsidian en cualquiera de los sistemas, abre **[[Configuración|Ajustes]] → Interfaz** y desactiva **Interfaz nativa**.
 
-> [!tip] Desplazar la barra de herramientas
-> Si tienes muchas acciones en la barra de herramientas, puedes deslizar hacia la izquierda y derecha en la barra de herramientas para revelar más acciones.
+## Navegación
 
-### Personalizar la barra de herramientas móvil
+En teléfonos, abre las barras laterales desde la parte superior de la pantalla, y usa la barra de navegación en la parte inferior para cambiar de pestaña, buscar notas y crear nuevas. Consulta [[Navegación]].
 
-En la barra de herramientas móvil, selecciona **Configurar la barra de herramientas móvil** ![[lucide-wrench.svg#icon]] para abrir sus ajustes.
+## iPhone Duo
 
-También puedes abrir **[[Ajustes]] → Interfaz → Configurar la barra de herramientas móvil**.
+Obsidian funciona con iPhone Duo plegado y desplegado. Los botones de navegación están en la barra vertical, en un orden fijo. Cuando está desplegado, una barra lateral o paneles divididos pueden colocarse junto a tu nota.
 
-En **Administrar las opciones en la barra de herramientas móvil**, usa los controles de agarre para reordenar las acciones y los botones de eliminar para quitarlas. Selecciona una acción en **Más opciones de barra de herramientas** para añadirla.
+## Barra de herramientas del editor
 
-### Añadir comando a la barra de herramientas móvil
+La barra de herramientas del editor es la fila de botones encima del teclado. También abre el teclado de formato y el Markdown Gamepad. Consulta [[Teclado]].
 
-Además de las acciones de edición, puedes añadir comandos globales como **Cambiar tema**.
+## Comando de deslizar hacia abajo
 
-1. Abre **[[Ajustes]] → Interfaz → Configurar la barra de herramientas móvil**.
-2. En **Administrar las opciones en la barra de herramientas móvil**, selecciona **Añadir un comando...**.
-3. Busca el comando que deseas añadir.
-4. Selecciona el comando para añadirlo al final de la barra de herramientas.
+Desliza hacia abajo desde la parte superior de una nota para ejecutar un comando. De forma predeterminada, esto abre la [[Paleta de comandos]].
 
-## Acción rápida
+Para elegir un comando diferente:
 
-En la aplicación móvil, puedes definir una acción que se invoca al deslizar hacia abajo desde la parte superior de la aplicación, similar a cómo se desliza para actualizar en aplicaciones de redes sociales.
-
-La acción rápida está configurada de forma predeterminada para abrir la [[Paleta de comandos]].
-
-### Personalizar la acción rápida
-
-1. Abre los Ajustes.
-2. Elige **Interfaz**.
-3. En **Configurar acción rápida para el móvil**, toca **Configurar**.
-4. Escribe el nombre del comando.
-5. Selecciona el comando que deseas establecer.
-6. Cierra la página de ajustes.
-
-Ahora, cuando deslices hacia abajo desde la parte superior, se invocará la nueva acción rápida.
-
-## Barra de navegación
-
-La barra de navegación en móvil te ayuda a navegar por la aplicación. La barra de navegación aparece cuando no estás editando en la aplicación.
-
-Con la opción **Alternar teclado** de la barra de herramientas, puedes cerrar la barra de herramientas móvil y cambiar a la barra de navegación en su lugar.
-
-### Regresar o avanzar
-
-En la barra de navegación, las dos primeras opciones te ayudan a regresar ![[lucide-chevron-left.svg#icon]] o avanzar ![[lucide-chevron-right.svg#icon]]. Si una de las opciones no está disponible, el icono aparece en gris.
-
-### Crear o buscar nota
-
-El icono del centro con un signo más en un círculo te permite crear una nueva nota o cambiar a una nota existente. Esto es equivalente a abrir el [[Selector rápido]].
-
-### Gestión de pestañas
-
-El segundo icono a la derecha te muestra cuántas pestañas están actualmente abiertas. El icono muestra un número dentro de un cuadro e indica cuántas pestañas hay abiertas.
-
-Cuando lo toques, podrás cambiar a cualquier pestaña abierta. También puedes abrir una nueva pestaña.
-
-### Acciones del menú de cinta
-
-La aplicación móvil no tiene [[Menú de cinta]]. En su lugar, las acciones del menú de cinta estarán disponibles al tocar **Abrir menú** ![[lucide-menu.svg#icon]], la última opción en la barra de navegación.
-
-### Barras laterales
-
-Para información detallada sobre cómo funcionan las barras laterales en móvil, consulta [[Barra lateral#Abrir barras laterales ocultas#Móvil y tabletas pequeñas|Abrir barras laterales en móvil]].
+1. Abre **[[Configuración|Ajustes]] → Interfaz**.
+2. Junto a **Comando de deslizar hacia abajo**, selecciona **Configurar**.
+3. Busca el comando que deseas y luego selecciónalo.

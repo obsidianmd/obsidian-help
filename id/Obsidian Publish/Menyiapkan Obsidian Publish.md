@@ -5,7 +5,7 @@ description: 'Dalam panduan ini, Anda akan mengaktifkan Obsidian Publish untuk v
 aliases:
   - Obsidian Publish/Mengatur Obsidian Publish
 ---
-Dalam panduan ini, Anda akan mengaktifkan [[Pengantar Obsidian Publish|Obsidian Publish]] untuk brankas Anda, membuat situs, dan mempublikasikan catatan Anda ke situs tersebut.
+Dalam panduan ini, Anda akan mengaktifkan [[Pengantar Obsidian Publish|Obsidian Publish]] untuk vault Anda, membuat situs, dan mempublikasikan catatan Anda ke situs tersebut.
 
 ## Prasyarat
 
@@ -15,7 +15,7 @@ Dalam panduan ini, Anda akan mengaktifkan [[Pengantar Obsidian Publish|Obsidian 
 ## Masuk dengan akun Obsidian Anda
 
 1. Buka **[[Pengaturan]]**.
-2. Di bilah samping, pilih **Umum**.
+2. Di bilah sisi, pilih **Umum**.
 3. Di bawah **Akun → Akun Anda**, pilih **Masuk**.
 4. Di **Email**, masukkan email Anda.
 5. Di **Kata sandi**, masukkan kata sandi Anda.
@@ -24,12 +24,12 @@ Dalam panduan ini, Anda akan mengaktifkan [[Pengantar Obsidian Publish|Obsidian 
 ## Aktifkan Obsidian Publish
 
 1. Buka **[[Pengaturan]]**.
-2. Di bilah samping, pilih **Plugin inti**.
-3. Aktifkan **Publish**.
+2. Di bilah sisi, pilih **Plugin inti**.
+3. Aktifkan **Publikasikan**.
 
 ### Buka Publish
 
-Anda dapat mengakses Publish melalui opsi berikut: palet perintah, pintasan keyboard, atau bilah alat.
+Anda dapat membuka Publish dari palet perintah atau dengan pintasan. Di perangkat seluler, Anda juga dapat menggunakan menu ribbon.
 
 #### Buka melalui Palet perintah
 
@@ -38,8 +38,8 @@ Anda dapat mengakses Publish melalui opsi berikut: palet perintah, pintasan keyb
 **Desktop/Tablet** ![[lucide-monitor-check.svg#icon]]
 
 1. Buka **Palet perintah** ![[lucide-terminal.svg#icon]].
-2. Ketik "Publish".
-3. Pilih opsi **Publish: Publikasikan perubahan...**.
+2. Ketik "Publikasikan".
+3. Pilih opsi **Publikasikan: Publikasikan perubahan**.
 
 Jendela **Publikasikan perubahan** akan muncul dalam pop-up baru.
 
@@ -47,42 +47,31 @@ Jendela **Publikasikan perubahan** akan muncul dalam pop-up baru.
 
 1. Buka [[Bilah alat]] ![[lucide-menu.svg#icon]].
 2. Buka **Palet perintah** ![[lucide-terminal.svg#icon]].
-3. Ketik "Publish".
-4. Pilih opsi **Publish: Publikasikan perubahan...**.
+3. Ketik "Publikasikan".
+4. Pilih opsi **Publikasikan: Publikasikan perubahan**.
 
-Menu **Publikasikan perubahan** akan muncul sebagai slide-up.
+Menu **Publikasikan perubahan** akan muncul dari bawah.
 
-#### Buka melalui pintasan keyboard
+#### Buka melalui pintasan
 
 1. Buka **[[Pengaturan]]**.
 2. Di kategori **Pengaturan**, pilih **Pintasan**.
-3. Di bilah pencarian pintasan, ketik "Publish".
-4. Di samping **Publish: Publikasikan perubahan...**, tetapkan pintasan keyboard pilihan Anda.
+3. Di bilah pencarian pintasan, ketik "Publikasikan".
+4. Di samping **Publikasikan: Publikasikan perubahan**, tetapkan pintasan pilihan Anda.
 5. Tutup **[[Pengaturan]]**.
-6. Gunakan pintasan keyboard Anda untuk membuka **Publikasikan perubahan**.
+6. Gunakan pintasan Anda untuk membuka **Publikasikan perubahan**.
 
-#### Buka melalui bilah alat
-
-Anda juga dapat mengakses Obsidian Publish melalui [[Bilah alat|bilah alat]].
-
-**Desktop/Tablet** ![[lucide-monitor-check.svg#icon]]
-
-1. Buka [[Bilah samping]] kiri ![[obsidian-icon-side-bar-left.svg#icon]].
-2. Pilih ikon **Publikasikan perubahan** ![[lucide-send.svg#icon]].
-
-Jendela **Publikasikan perubahan** akan muncul dalam pop-up baru.
-
-**Seluler** ![[obsidian-icon-smartphone.svg#icon]]
+#### Buka melalui menu ribbon di perangkat seluler
 
 1. Buka [[Bilah alat]] ![[lucide-menu.svg#icon]].
 2. Pilih ikon **Publikasikan perubahan** ![[lucide-send.svg#icon]].
 
-Menu **Publikasikan perubahan** akan muncul sebagai slide-up.
+Menu **Publikasikan perubahan** akan muncul dari bawah.
 
 ## Buat situs baru
 
 1. [[#Buka Publish]]
-2. Di **ID situs**, masukkan alur yang Anda inginkan untuk situs Anda. Misalnya, situs dengan ID `my-amazing-site` tersedia dari `publish.obsidian.md/my-amazing-site`.
+2. Di **ID situs**, masukkan jalur yang Anda inginkan untuk situs Anda. Misalnya, situs dengan ID `my-amazing-site` tersedia dari `publish.obsidian.md/my-amazing-site`.
 3. Pilih **Buat**.
 ### Tetapkan nama situs
 
@@ -96,11 +85,11 @@ Menu **Publikasikan perubahan** akan muncul sebagai slide-up.
 ## Pilih catatan untuk dipublikasikan
 
 1. [[#Buka Publish]]
-2. Pilih **Baru** untuk melihat semua catatan yang belum Anda publikasikan.
+2. Pilih **BARU** untuk melihat semua catatan yang belum Anda publikasikan.
 3. Pilih catatan yang ingin Anda publikasikan.
 4. Pilih **Publikasikan**.
 
-> [!abstract] **Bacaan lebih lanjut**: [[Publikasikan konten Anda]], [[Keamanan dan privasi|Keamanan dan privasi]], [[Batasan Publish|Batasan Publish]]
+> [!abstract] **Bacaan lebih lanjut**: [[Publikasikan konten Anda]], [[Keamanan dan privasi]], [[Batasan Publish]]
 
 Anda telah mengonfigurasi situs Obsidian Publish dan mempublikasikan catatan pertama Anda. Kunjungi alamat situs yang telah Anda konfigurasi sebelumnya dalam panduan ini, dan mulai bagikan kepada pembaca Anda.
 

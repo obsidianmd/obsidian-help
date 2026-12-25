@@ -16,6 +16,7 @@ Bortsett fra [[Funksjoner#Globale|Globale]] funksjoner, avhenger de fleste funks
 - [[Funksjoner#Talltype|Tall]]
 - [[Funksjoner#Listetype|Liste]]
 - [[Funksjoner#Lenketype|Lenke]]
+- [[Funksjoner#URL-type|URL]]
 - [[Funksjoner#Filtype|Fil]]
 - [[Funksjoner#Objekttype|Objekt]]
 - [[Funksjoner#Regulært uttrykk-type|Regulært uttrykk]]
@@ -65,7 +66,7 @@ Globale funksjoner brukes uten en type.
 - `condition` er uttrykket som skal evalueres.
 - `trueResult` er resultatet hvis `condition` er sann.
 - `falseResult` er det valgfrie resultatet hvis `condition` er usann. Hvis utelatt, er standardverdien `null`.
-- Returnerer `trueResult` hvis `condition` er sann eller en sann verdi, ellers returneres `falseResult`.
+- Returnerer `trueResult` hvis `condition` er sann eller kan konverteres til `true`, ellers returneres `falseResult`.
 - Eksempel: `if(isModified, "Endret", "Uendret")`
 
 ### `image()`
@@ -84,9 +85,10 @@ Globale funksjoner brukes uten en type.
 
 ### `link()`
 
-`link(path: string | file, display?: value): Link`
+`link(path: string | file, display?: value): Link | URL`
 
 - Analyserer en streng `path` og returnerer et Link-objekt som gjengis som en lenke til den angitte banen.
+- Hvis `path` er en URL, returnerer funksjonen et URL-objekt i stedet.
 - Angi eventuelt `display`-parameteren for å sette visningsteksten for lenken.
 
 ### `list()`
@@ -180,7 +182,7 @@ Følgende felter er tilgjengelige for datoer:
 | `date.hour`        | `number` | Timen (0–23)                   |
 | `date.minute`      | `number` | Minuttet (0–59)                |
 | `date.second`      | `number` | Sekundet (0–59)                |
-| `date.millisecond` | `number` | Millisekunet (0–999)           |
+| `date.millisecond` | `number` | Millisekundet (0–999)          |
 
 ### `date()`
 
@@ -477,7 +479,7 @@ Funksjoner du kan bruke med en ordnet liste av elementer som `[1, 2, 3]`.
 
 `list.reverse(): list`
 
-- Reverserer listen på stedet.
+- Reverserer rekkefølgen i selve listen.
 - Eksempel: `[1,2,3].reverse()` returnerer `[3,2,1]`.
 
 ### `slice()`
@@ -486,7 +488,7 @@ Funksjoner du kan bruke med en ordnet liste av elementer som `[1, 2, 3]`.
 
 - `start` er den inkluderende startindeksen.
 - `end` er den valgfrie ekskluderende sluttindeksen.
-- Returnerer en grunn kopi av en del av listen fra `start` (inkluderende) til `end` (ekskluderende).
+- Returnerer en overflatisk kopi av en del av listen fra `start` (inkluderende) til `end` (ekskluderende).
 - Eksempel: `[1,2,3,4].slice(1,3)` returnerer `[2,3]`.
 - Hvis `end` utelates, kuttes til slutten av listen.
 
@@ -522,6 +524,10 @@ Funksjoner du kan bruke på en lenke. Lenker kan opprettes fra en fil (`file.asL
 
 - Returnerer `true` hvis filen representert av `link` har en lenke til `file`.
 
+## URL-type
+
+Funksjoner du kan bruke med en URL som `link("https://obsidian.md")`. URL-er kan bruke alle funksjonene for [[Funksjoner#Strengtype|strengtypen]], men ikke funksjonene for [[Funksjoner#Lenketype|lenketypen]].
+
 ## Filtype
 
 Funksjoner du kan bruke med en fil i hvelvet.
@@ -539,7 +545,7 @@ Følgende felter er tilgjengelige for filer:
 | `file.ext`        | `string` | Filendelsen for denne filen.                             |
 | `file.size`       | `number` | Størrelsen på denne filen, i byte.                       |
 | `file.properties` | `object` | Notatets egenskaper for denne filen.                     |
-| `file.tags`       | `list`   | Taggene for denne filen. Inkluderer innebygde tagger.    |
+| `file.tags`       | `list`   | Taggene for denne filen. Inkluderer tagger i teksten.    |
 | `file.links`      | `list`   | De interne lenkene i denne filen.                        |
 | `file.ctime`      | `date`   | Tidsstempel for når denne filen ble opprettet.           |
 | `file.mtime`      | `date`   | Tidsstempel for når denne filen sist ble endret.         |

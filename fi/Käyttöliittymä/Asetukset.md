@@ -14,15 +14,15 @@ Valitse [[Sivupalkki#Avaa piilotetut sivupalkit|sivupalkista]] **[[Asetukset]]**
 
 ### Mobiiliversio
 
-Valitse sivupalkista **[[Asetukset]]** ![[lucide-cog.svg#icon]]. Asetukset avautuvat sovelluksen päälle.
+Valitse sivupalkista **[[Asetukset]]** ![[lucide-cog.svg#icon]]. Asetukset avautuvat sovelluksen päälle avautuvassa paneelissa.
 
 ## Asetusten rakenne
 
 Asetukset on jaettu seuraaviin luokkiin:
 
-- **Asetukset** — Sovelluksen ydinasetukset, kuten [[#Yleiset]], [[#Muokkain]], [[#Tiedostot ja linkit]], [[#Ulkoasu]] ja [[#Pikanäppäimet]].
+- **Asetukset** — Sovelluksen ydinasetukset, kuten [[#Yleiset]], [[#Muokkain]], [[#Tiedostot ja linkit]], [[#Ulkoasu]], [[#Käyttöliittymä]] ja [[#Pikanäppäimet]].
 - **[[Sisäänrakennetut lisäosat]]** — Obsidianin mukana tulevat sisäänrakennetut lisäosat.
-- **[[Yhteisön lisäosat]]** — Yhteisön luomat kolmannen osapuolen lisäosat.
+- **[[Yhteisön lisäosat]]** — Yhteisöstä asennetut kolmannen osapuolen lisäosat.
 
 ## Yleiset
 
@@ -47,7 +47,7 @@ Päivitä automaattisesti uusimpaan [[Ennakkojulkaisuversiot|ennakkojulkaisuvers
 
 Valitse haluamasi kieli Obsidian-käyttöliittymälle. Valitse **[[Käännökset|Opi lisäämään uusi kieli Obsidianiin]]** osallistuaksesi käännöstyöhön.
 
-### Ohje
+### Apua
 
 Valitse **[[Etusivu|Avaa]]** päästäksesi ohjeresursseihin, kuten dokumentaatioon, yhteisöfoorumeihin ja vianmääritysoppaisiin.
 
@@ -65,13 +65,26 @@ Näet Catalyst-lisenssisi tilan. Jos sinulla on aktiivinen [[Catalyst-lisenssi]]
 
 **Kaupallinen lisenssi**
 
-Jos tuet [Obsidiania työkäytössä](<https://obsidian.md/blog/free-for-work/>), valitse **Aktivoi** syöttääksesi kaupallisen lisenssiavaimen, tai valitse **[Osto](https://obsidian.md/account/commercial)** ostaaksesi lisenssin. Valitse **[[Kaupallinen lisenssi|Lue lisää]]** saadaksesi tietoa kaupallisista lisensseistä.
+Jos tuet [Obsidiania työkäytössä](<https://obsidian.md/blog/free-for-work/>), valitse **Aktivoi** syöttääksesi kaupallisen lisenssiavaimen, tai valitse **[Osta](https://obsidian.md/account/commercial)** ostaaksesi lisenssin. Valitse **[[Kaupallinen lisenssi|Lue lisää]]** saadaksesi tietoa kaupallisista lisensseistä.
+
+### Muodot
+
+Valitse, miten päivämäärät ja kellonajat näytetään sovelluksessa, esimerkiksi päivämäärä[[Määreet|määreissä]].
+
+- **Päiväyksen muoto** — Määrittää, miten päivämäärät näytetään. Oletuksena päivämäärät noudattavat järjestelmän alueasetuksia.
+- **Viikon ensimmäinen päivä** — Määrittää, mistä päivästä viikko alkaa kalentereissa. Käytettävissä vain työpöytäversiossa, sillä mobiiliversio käyttää järjestelmän päivämäärävalitsinta.
+- **24 tunnin kello** — Näyttää kellonajat muodossa `14:00` muodon `2:00 PM` sijaan.
+- **Numeromerkit** — Määrittää päivän muistiinpanojen nimissä, mallineissa ja muissa muotoilluissa päivämäärissä käytettävät numeromerkit. Asetus näkyy, kun käyttämälläsi kielellä on omat numeromerkit, kuten arabiassa tai bengalissa.
 
 ### Lisäasetukset
 
 #### Ilmoita, jos sovellus käynnistyy hitaasti
 
 Kun käytössä, Obsidian näyttää ilmoituksen, jos käynnistys on epätavallisen hidasta. Ilmoitus sisältää diagnostiikkatietoja viiveen syystä. Valitse ajastinkuvake ![[lucide-timer.svg#icon]] tämän asetuksen vieressä [[Apua ja tuki#Tarkista käynnistysaika|tarkistaaksesi käynnistysaikasi]].
+
+#### Laitteistokiihdytys
+
+Ottaa käyttöön laitteistokiihdytyksen, joka tekee Obsidian-sovelluksen käytöstä sulavampaa näytönohjaimesi avulla. Jos poistat tämän käytöstä, sovelluksen suorituskyky voi heikentyä merkittävästi, mutta se voi ratkaista joitakin harvinaisia ongelmia.
 
 ## Muokkain
 
@@ -83,17 +96,21 @@ Kun avaat linkin uudessa välilehdessä, vaihtaa siihen välittömästi.
 
 ### Uusien välilehtien oletusnäkymä
 
-Oletusnäkymä, jossa uusi Markdown-tiedoston välilehti avataan. Valitse [[Näkymät ja muokkaustila#Lukutila|Lukutila]] tai [[Näkymät ja muokkaustila#Muokkausnäkymä|Muokkausnäkymä]].
+Oletusnäkymä, jossa uusi Markdown-tiedoston välilehti avataan. Vaihtoehdot ovat:
 
-### Oletusmuokkaustila
-
-Oletusmuokkaustila, jossa uusi välilehti aluksi on. Valitse [[Näkymät ja muokkaustila#Visuaalinen muokkaus|Visuaalinen muokkaus]] tai [[Näkymät ja muokkaustila#Lähdekooditila|Lähdekooditila]].
+- **Luku** — Näyttää muistiinpanon ilman Markdown-syntaksia. Katso [[Näkymät ja muokkaustila#Lukutila|Lukutila]].
+- **Muokkaus** — Muotoilee Markdownin kirjoittaessasi. Katso [[Näkymät ja muokkaustila#Visuaalinen muokkaus|Visuaalinen muokkaus]].
+- **Lähdekoodi** — Näyttää kaiken Markdown-syntaksin. Katso [[Näkymät ja muokkaustila#Lähdekooditila|Lähdekooditila]].
 
 ### Näytä muokkaustila tilapalkissa
 
 Näytä muokkaustilan vaihtopainike [[Tilarivi|tilapalkissa]].
 
-### Näkymä
+### Näyttö
+
+#### Otsikko asiakirjassa
+
+Näyttää tiedostonimen muokattavana otsikkona tiedoston sisällön yhteydessä. Otsikko toimii otsikkona Obsidianissa, mutta ei lisää otsikkoa muistiinpanoosi.
 
 #### Luettava rivin pituus
 
@@ -125,7 +142,7 @@ Näyttää pystysuorat yhteysviivat luettelon sarakkeiden välissä.
 
 #### Oikealta vasemmalle (RTL)
 
-Asettaa muistiinpanojen tekstin suunnan näyttämään oikealta vasemmalle.
+Asettaa muistiinpanojen tekstin oletussuunnaksi oikealta vasemmalle.
 
 #### Parita sulkeet automaattisesti
 
@@ -135,17 +152,17 @@ Parittaa sulkeet ja lainausmerkit automaattisesti.
 
 Parittaa merkit automaattisesti lihavointia, kursivointia, koodia, ym. varten.
 
-#### Älykkäät sisennykset
+#### Älykkäät luettelot
 
 Huolehtii sisennyksestä ja luettelomerkeistä puolestasi.
 
-#### Käytä sarkaimia
+#### Sisennä sarkaimilla
 
 Käytä sarkaimia sisennykseen painamalla Tab-näppäintä. Poista tämä käytöstä sisentääksesi 4 välilyönnillä.
 
-#### Muunna HTML automaattisesti
+#### Muunna liitetty HTML Markdowniksi
 
-Muuntaa automaattisesti HTML:n Markdown-muotoon liitettäessä ja raahatessa verkkosivuilta.
+Muuntaa verkkosivuilta liitetyn tai raahatun ja pudotetun HTML:n automaattisesti Markdown-muotoon.
 
 Käytä `Ctrl/Cmd+Shift+V` liittääksesi HTML:n muuntamatta sitä.
 
@@ -173,7 +190,7 @@ Välilyöntien määrä, jota sarkain vastaa.
 
 #### Vim-näppäinyhdistelmät
 
-Sallii Vim-näppäinyhdistelmien käytön lähdekoodimuokkaimessa.
+Sallii Vim-näppäinyhdistelmien käytön muokattaessa.
 
 ## Tiedostot ja linkit
 
@@ -188,6 +205,10 @@ Minne luodut muistiinpanot laitetaan. Vaihtoehdot ovat:
 - **Alla määritelty kansio** — Muistiinpanot luodaan valitsemaasi kansioon.
 
 Tämä asetus ei päde, kun [[Sisäiset linkit|sisäinen linkki]] sisältää kansiopolun. Esimerkiksi `[[Projektit/Kolme liikelakia]]` luo muistiinpanon `Projektit`-kansioon suhteessa holvin juureen.
+
+### Uusien muistiinpanojen oletusmalline
+
+Valitse muistiinpano, jonka sisältö lisätään jokaiseen luomaasi tyhjään muistiinpanoon. Tämä koskee esimerkiksi **Uusi muistiinpano** -komennolla, tiedostoselaimesta, Canvasista tai vielä luomattomaan muistiinpanoon osoittavasta linkistä luotuja muistiinpanoja. [[Päivittäiset muistiinpanot]] ja [[Uniikkien muistiinpanojen luonti|yksilölliset muistiinpanot]] käyttävät omia mallineitaan.
 
 ### Uusien liitteiden oletussijainti
 
@@ -250,7 +271,7 @@ Salli x-callback-url:n käyttö x-success- tai x-error-parametreilla käsiteltä
 
 #### Kokoa holvin välimuisti uudelleen
 
-Kokoaa holvin [[Miten Obsidian tallentaa tietoja#Metatietojen välimuisti|metatietojen välimuistin]] uudelleen. Holvin välimuistin kokoaminen voi viedä sekunneista minuutteihin koosta riippuen. Valitse **Kokoa uudelleen** aloittaaksesi prosessin.
+Kokoaa holvin [[Miten Obsidian tallentaa tietoja#Metatietovälimuisti|metatietojen välimuistin]] uudelleen. Holvin välimuistin kokoaminen voi viedä muutamasta sekunnista muutamaan minuuttiin holvin koosta riippuen. Valitse **Kokoa uudelleen** aloittaaksesi prosessin.
 
 ## Ulkoasu
 
@@ -288,75 +309,105 @@ Aseta kirjasin muokkaus- ja lukunäkymiin. Valitse **Hallinnoi** valitaksesi muk
 
 #### Tasalevyinen kirjasin
 
-Aseta kirjasin tasalevyiselle sisällölle, kuten koodilohkoille ja alkulehdille. Valitse **Hallinnoi** valitaksesi mukautetun kirjasimen tai syöttääksesi kirjasimen nimen.
+Aseta kirjasin tasalevyiselle sisällölle, kuten koodilohkoille ja metatiedoille. Valitse **Hallinnoi** valitaksesi mukautetun kirjasimen tai syöttääksesi kirjasimen nimen.
 
 #### Kirjasinkoko
 
-Kirjasimen koko pikseleissä. Vaikuttaa muokkaus- ja lukunäkymiin. Säädä liukusäätimellä.
+Kirjasimen koko pikseleissä. Vaikuttaa muokkaus- ja lukunäkymiin. Muuta kokoa valitsemalla **−** tai **+**.
 
 Kirjasinkoko tallennetaan erikseen jokaiselle laitteelle eikä synkronoidu [[Johdanto Obsidian Synciin|Obsidian Syncin]] kautta. Mobiililaitteilla teksti ja käyttöliittymän elementit skaalautuvat myös järjestelmän tekstikokoasetusten mukaan, mukaan lukien esteettömyyskoot.
 
 #### Nopea kirjasinkoon säätö
 
-Säädä kirjasinkokoa `Ctrl+vieritys` (Windows/Linux) tai `Cmd+vieritys` (macOS) -yhdistelmällä, tai ohjauslevyn nipistyseleellä. Voit myös käyttää komentoja **Suurenna fonttikokoa** ja **Pienennä fonttikokoa** [[Komentovalikko|komentovalikosta]] tai asettaa niille [[Pikanäppäimet|pikanäppäimet]].
-
-### Käyttöliittymä
-
-#### Otsikko asiakirjassa
-
-Näyttää tiedostonimen muokattavana otsikkona tiedoston sisällön yhteydessä. Otsikko toimii otsikkona Obsidianissa, mutta ei lisää otsikkoa muistiinpanoosi.
-
-#### Näytä välilehden otsikkorivi
-
-Näytä otsikko jokaisen välilehden yläosassa.
-
-#### Näytä valintanauha
-
-Näytä pystysuuntainen työkalupalkki ikkunan laidassa. Lue lisää [[Nauha|nauhavalikosta]].
-
-#### Nauhavalikko
-
-Määritä nauhavalikossa näytettävät komennot. Valitse **Hallinnoi** mukauttaaksesi.
-
-> [!info]+ Mobiiliversion nauhavalikko
-> Mobiilissa nauhavalikko toimii eri tavalla. Katso [[Nauha#Mobiili|nauhavalikko mobiilissa]] lisätietoja varten.
+Säädä kirjasinkokoa `Ctrl+vieritys` (Windows/Linux) tai `Cmd+vieritys` (macOS) -yhdistelmällä, tai ohjauslevyn nipistyseleellä. Voit myös käyttää komentoja **Suurenna kirjasinkokoa** ja **Pienennä kirjasinkokoa** [[Komentovalikko|komentovalikosta]] tai asettaa niille [[Pikanäppäimet|pikanäppäimet]].
 
 ### Lisäasetukset
 
-#### Käyttöliittymän koko
-
-Hallitsee sovelluksen yleistä suurennustasoa. Säädä liukusäätimellä.
-
-#### Natiivivalikot
-
-Sovelluksen valikot tulevat käyttöjärjestelmältä, jolloin teemat eivät vaikuta niihin.
-
-#### Ikkunan reunan tyyli
-
-Määrittää Obsidian-sovelluksen ikkunoiden otsikkorivin tyylin. Vaatii täyden uudelleenkäynnistyksen tullakseen voimaan. Vaihtoehdot ovat:
-
-- **Obsidian-reuna** — Käyttää Obsidianin mukautettua ikkunareunaa.
-- **Natiivi reuna** — Käyttää käyttöjärjestelmän oletusbikkunareunaa.
-- **Piilotettu reuna** — Piilottaa otsikkorivin kokonaan.
-
 #### Mukautettu kuvake
 
-Aseta sovellukselle mukautettu kuvake. Valitse **Valitse** valitaksesi kuvaketiedoston (`.icns`, `.ico`, `.png` tai `.svg`). Lue lisää [[Ulkoasu#Mukautettu kuvake|mukautetuista kuvakkeista]].
+Aseta sovellukselle mukautettu kuvake. Valitse **Valitse** valitaksesi kuvaketiedoston (`.icns`, `.ico`, `.png` tai `.svg`). Lue lisää [[Ulkoasu#Mukautettu sovelluskuvake|mukautetuista sovelluskuvakkeista]].
 
 #### Läpikuultava ikkuna
 
 Tee ikkunasta läpikuultava lisätäksesi syvyysvaikutelmaa. Toimii parhaiten tumman teeman kanssa. Ei tuettu Linuxilla.
 
 > [!info]+ Vain macOS
-> Tämä ominaisuus on suunniteltu ensisijaisesti macOS:lle. Lue lisää [[Ulkoasu#Läpikuultavuus|läpikuultavuudesta]].
-
-#### Laitteistokiihdytys
-
-Ottaa käyttöön laitteistokiihdytyksen, joka tekee Obsidian-sovelluksen käytöstä sulavampaa näytönohjaimesi avulla. Jos poistat tämän käytöstä, sovelluksen suorituskyky voi heikentyä merkittävästi, mutta se voi ratkaista joitakin harvinaisia ongelmia.
+> Tämä ominaisuus on suunniteltu ensisijaisesti macOS:lle. Lue lisää [[Ulkoasu#Läpinäkyvyys|läpikuultavuudesta]].
 
 ### CSS-pätkät
 
 Hallinnoi ja tarkastele holvissasi olevia [[CSS-pätkät|CSS-pätkiä]]. CSS-pätkät tallennetaan kansioon `/holvi/.obsidian/snippets/`. Valitse päivityskuvake ladataksesi pätkät uudelleen, tai kansiokuvake ![[lucide-folder-open.svg#icon]] avataksesi pätkäkansion.
+
+## Käyttöliittymä
+
+Käyttöliittymä-sivu sisältää asetukset muistiinpanoja ympäröiville käyttöliittymän osille.
+
+### Näytä välilehden otsikkorivi
+
+Näytä otsikko jokaisen välilehden yläosassa.
+
+### Näytä nauhavalikko
+
+Näytä pystysuuntainen työkalupalkki ikkunan laidassa. Uusissa holveissa nauhavalikko on piilotettu. Lue lisää [[Nauha|nauhavalikosta]].
+
+### Nauhavalikon asetukset
+
+Määritä nauhavalikossa näytettävät komennot. Työpöytäversiossa asetus näkyy, kun **Näytä nauhavalikko** on käytössä. Mobiiliversiossa se näkyy tableteilla sekä puhelimilla, joissa **Natiivi käyttöliittymä** on pois käytöstä.
+
+> [!info]+ Nauhavalikon mukauttaminen mobiilissa
+> Mobiilissa nauhavalikkoa mukautetaan eri tavalla. Katso [[Nauha#Mobiili|nauhavalikon mukauttaminen mobiilissa]].
+
+### Mobiili
+
+#### Natiivi käyttöliittymä
+
+Käytä järjestelmän omia painikkeita, valikoita ja valintaikkunoita. Oletuksena käytössä puhelimissa, joissa on iOS 26, Android 12 tai niitä uudempi versio. Lue lisää [[Mobiilisovellus#Natiivi käyttöliittymä|natiivista käyttöliittymästä]].
+
+#### Koko näyttö
+
+Piilottaa käyttöliittymän elementit automaattisesti lukemisen aikana. Käytettävissä vain puhelimilla.
+
+#### Kelluva navigointi
+
+Navigointipainikkeet kelluvat sisällön päällä sen sijaan, että ne olisivat kiinnitettyinä. Natiivissa käyttöliittymässä painikkeet kelluvat aina, joten asetus on piilotettu.
+
+#### Navigointi
+
+Valitse näytön alareunassa näkyvät painikkeet. Käytettävissä puhelimissa, joissa **Natiivi käyttöliittymä** on käytössä, iPhone Duoa lukuun ottamatta. Katso, miten voit [[Navigointi#Navigointipalkki|mukauttaa navigointipalkkia]].
+
+#### Muokkaimen työkalupalkki
+
+Valitse näppäimistön yläpuolella näkyvät painikkeet. Katso, miten voit [[Näppäimistö#Muokkaimen työkalupalkin mukauttaminen|mukauttaa muokkaimen työkalupalkkia]].
+
+#### Muokkaimen komennot
+
+Valitse komennot, jotka näkyvät ensimmäisinä muokkaimen työkalupalkin **Komennot**-luettelossa. Katso, miten voit [[Näppäimistö#Komentoluettelon mukauttaminen|mukauttaa komentoluetteloa]].
+
+#### Alaspäin pyyhkäisyn komento
+
+Valitse komento, joka suoritetaan, kun pyyhkäiset näytön yläreunasta alaspäin. Lue lisää [[Mobiilisovellus#Pikavalinta|alaspäin pyyhkäisyn komennosta]].
+
+### Lisäasetukset
+
+#### Käyttöliittymän koko
+
+Hallitsee sovelluksen yleistä suurennustasoa ja siten käyttöliittymän kokoa. Säädä liukusäätimellä.
+
+#### Natiivivalikot
+
+Sovelluksen valikot noudattavat käyttöjärjestelmän tyyliä. Teema ei vaikuta niihin.
+
+#### Ikkunan reunan tyyli
+
+Määrittää Obsidian-sovelluksen ikkunoiden otsikkorivin tyylin. Vaatii täyden uudelleenkäynnistyksen tullakseen voimaan. Vaihtoehdot ovat:
+
+- **Obsidian-reuna** — Käyttää Obsidianin mukautettua ikkunareunaa.
+- **Natiivi reuna** — Käyttää käyttöjärjestelmän oletusikkunareunaa.
+- **Piilotettu reuna** — Piilottaa otsikkorivin kokonaan.
+
+#### Avaa asetukset uudessa ikkunassa
+
+Avaa asetukset omassa ikkunassaan sovellukseen upottamisen sijaan.
 
 ## Pikanäppäimet
 
@@ -386,4 +437,4 @@ Näyttää asennettujen yhteisön lisäosien määrän. Valitse **Tarkista päiv
 
 ### Asennetut lisäosat
 
-Tarkastele ja hallinnoi asennettuja yhteisön lisäosia. Käytä hakupalkkia suodattaaksesi lisäosia nimen perusteella. Jokaisella lisäosalla on kuvakkeet asetuksille, pikanäppäimille, rahoitukselle, poistamiselle sekä kytkin käyttöönottoa ja poistamista varten.
+Tarkastele ja hallinnoi asennettuja yhteisön lisäosia. Käytä hakupalkkia suodattaaksesi lisäosia nimen perusteella. Jokaisella lisäosalla on kuvakkeet asetuksille, pikanäppäimille, rahoitukselle ja asennuksen poistamiselle sekä kytkin, jolla lisäosan voi ottaa käyttöön tai poistaa käytöstä.

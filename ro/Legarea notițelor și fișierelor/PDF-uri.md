@@ -90,7 +90,7 @@ Pe mobil, selectarea textului într-un PDF afișează meniul standard de text al
 
 ## Încorporează un PDF
 
-Pentru a afișa un PDF în interiorul unei notițe, consultă cum să [[Încorporează fișiere#Încorporează un PDF într-o notiță|încorporezi un PDF într-o notiță]]. Un PDF încorporat are aceeași bară de instrumente ca vizualizatorul. Selectează **Modificați acest bloc** pentru a schimba legătura de încorporare.
+Pentru a afișa un PDF în interiorul unei notițe, consultă cum să [[Încorporează fișiere#Încorporează un PDF într-o însemnare|încorporezi un PDF într-o notiță]]. Un PDF încorporat are aceeași bară de instrumente ca vizualizatorul. Selectează **Modificați acest bloc** pentru a schimba legătura de încorporare.
 
 ## Exportă o notiță ca PDF
 

@@ -99,7 +99,7 @@ Voit siirtää tiedoston tai kansion raahaamalla ja pudottamalla tai kontekstiva
 
 ## Kontekstivalikon käyttö
 
-Kontekstivalikossa näkyvät tiedostolle tai kansiolle saatavilla olevat toiminnot. Monet tiedostojen toiminnoista näkyvät myös [[Lisävalinnat-valikko|Lisävalinnat-valikossa]].
+Kontekstivalikossa näkyvät tiedostolle tai kansiolle saatavilla olevat toiminnot. Monet tiedostojen toiminnoista näkyvät myös [[Lisää vaihtoehtoja -valikko|Lisävalinnat-valikossa]].
 
 ### Työpöytä
 
@@ -108,12 +108,12 @@ Napsauta tiedostoa tai kansiota hiiren oikealla painikkeella tiedostoselaimessa.
 **Tiedostot**
 
 - **Avaa uudessa välilehdessä** ja **Avaa oikealle** avaavat tiedoston uudessa välilehdessä tai paneelissa oikealla puolella.
-- **Avaa uudessa ikkunassa** avaa tiedoston omassa ikkunassaan. Katso [[Ponnahdusikkunat]].
+- **Avaa uudessa ikkunassa** avaa tiedoston omassa ikkunassaan. Katso [[Irtoikkunat|Ponnahdusikkunat]].
 - **Tee kopio** luo kopion tiedostosta.
 - **Siirrä tiedosto...** siirtää tiedoston toiseen kansioon. Katso [[#Siirrä tiedosto tai kansio]].
 - **Kirjanmerkki...** lisää tiedoston kirjanmerkkeihin. Vaatii Kirjanmerkit-lisäosan. Katso [[Kirjanmerkit#Lisää kirjanmerkki]].
-- **Yhdistä tiedostoon...** yhdistää muistiinpanon toiseen. Vaatii Muistiinpanojen koostin -lisäosan. Katso [[Muistiinpanojen koostin#Yhdistä muistiinpanoja]].
-- **Julkaise nykyinen tiedosto** julkaisee muistiinpanon sivustollesi. Vaatii Obsidian Publishin. Katso [[Obsidian Publishin esittely|Publish]].
+- **Yhdistä tiedostoon...** yhdistää muistiinpanon toiseen. Vaatii Muistiinpanojen koostin -lisäosan. Katso [[Muistiinpanojen koostin#Muistiinpanojen yhdistäminen]].
+- **Julkaise nykyinen tiedosto** julkaisee muistiinpanon sivustollesi. Vaatii Obsidian Publishin. Katso [[Johdanto Obsidian Publishiin|Publish]].
 - **Kopioi polku** kopioi tiedoston sijainnin Obsidian-osoitteena, holvikansiosta tai järjestelmän juuresta.
 - **Avaa versiohistoria** näyttää tiedoston aiemmat versiot. Vaatii aktiivisen Obsidian Sync -tilauksen. Katso [[Versiohistoria]].
 - **Avaa oletussovelluksessa** avaa tiedoston tietokoneesi kyseiselle tiedostotyypille käyttämässä sovelluksessa.
@@ -124,11 +124,11 @@ Napsauta tiedostoa tai kansiota hiiren oikealla painikkeella tiedostoselaimessa.
 **Kansiot**
 
 - **Uusi muistiinpano** ja **Uusi kansio** luovat muistiinpanon tai kansion kyseisen kansion sisälle. Katso [[#Luo uusi muistiinpano]] ja [[#Luo uusi kansio]].
-- **Uusi valkotaulu** luo valkotaulun kansioon. Katso [[Valkotaulu]].
-- **Uusi kanta** luo kannan kansioon. Katso [[Kantojen esittely]].
+- **Uusi valkotaulu** luo valkotaulun kansioon. Katso [[Canvas|Valkotaulu]].
+- **Uusi kanta** luo kannan kansioon. Katso [[Johdanto kantoihin|Kantojen esittely]].
 - **Tee kopio** luo kopion kansiosta.
 - **Siirrä kansio...** siirtää kansion toiseen kansioon.
-- **Hae kansiosta** hakee vain kansion tiedostoista. Katso [[Haku]].
+- **Hae kansiosta** hakee vain kansion tiedostoista. Katso [[Hae|Haku]].
 - **Kirjanmerkki...** lisää kansion kirjanmerkkeihin.
 - **Kopioi polku** kopioi kansion sijainnin holvikansiosta tai järjestelmän juuresta.
 - **Näytä tiedostonhallinnassa** näyttää kansion tiedostonhallinnassa, samaan tapaan kuin tiedostoille.

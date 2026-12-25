@@ -19,9 +19,9 @@ Puoi personalizzare il tuo sito [[Pubblicare i contenuti#Pubblicare le note|pubb
 
 - Le [variabili CSS per Publish](https://docs.obsidian.md/Reference/CSS+variables/Publish/Publish) sono disponibili sul nostro sito di documentazione.
 - Poiché Obsidian non supporta i file CSS o JavaScript, è necessario utilizzare un'altra applicazione per crearli e modificarli.
-- Sia `publish.css` che `publish.js` devono trovarsi nella directory principale (`/`) della cassaforte.
+- Sia `publish.css` che `publish.js` devono trovarsi nella directory principale (`/`) del vault.
 - Per impostazione predefinita, `publish.css` e `publish.js` non appaiono nell'esplora file, ma è comunque possibile pubblicarli dalla finestra di dialogo **Pubblica modifiche**.
-- Per utilizzare JavaScript personalizzato con `publish.js`, è necessario configurare un [[Domini personalizzati]].
+- Per utilizzare JavaScript personalizzato con `publish.js`, è necessario configurare un [[Domini personalizzati|dominio personalizzato]].
 
 Per le favicon, Obsidian Publish supporta le seguenti convenzioni di denominazione, dove `32` rappresenta le dimensioni dell'icona in pixel:
 
@@ -39,17 +39,17 @@ Si consiglia di fornire una o più delle seguenti dimensioni:
 - `favicon-192x192.png`
 - `favicon-196x196.png`
 
-Hai la flessibilità di posizionare le favicon ovunque all'interno della cassaforte, purché vengano pubblicate sul tuo sito.
+Hai la flessibilità di posizionare le favicon ovunque all'interno del vault, purché vengano pubblicate sul tuo sito.
 
-## Utilizzare un tema della community
+## Utilizzare un tema della comunità
 
-Per utilizzare uno dei temi della community per il tuo sito:
+Per utilizzare uno dei temi della comunità per il tuo sito:
 
-1. Apri la cassaforte nell'esplora file predefinito del tuo sistema operativo.
-2. Vai alla cartella delle impostazioni della cassaforte (predefinita: `.obsidian`).
+1. Apri il vault nell'esplora file predefinito del tuo sistema operativo.
+2. Vai alla cartella delle impostazioni del vault (predefinita: `.obsidian`).
 3. Apri la cartella `themes`.
 4. Copia il file CSS del tema che desideri utilizzare per il tuo sito.
-5. Incolla il file nella cartella principale della cassaforte.
+5. Incolla il file nella cartella principale del vault.
 6. Rinomina il file CSS in `publish.css`.
 7. [[Pubblicare i contenuti#Pubblicare le note|Pubblica]] `publish.css`.
 
@@ -57,7 +57,7 @@ Per utilizzare uno dei temi della community per il tuo sito:
 
 - Se lo stile non si aggiorna entro pochi minuti, prova a svuotare la cache del browser.
 - Puoi passare dalla modalità chiara a quella scura nelle [[Gestione siti#Visualizzare le opzioni del sito|opzioni del sito]].
-- Molti temi della community utilizzano **Style Settings** per la personalizzazione dello stile, ma queste impostazioni non funzionano su Obsidian Publish.
+- Molti temi della comunità utilizzano **Style Settings** per la personalizzazione dello stile, ma queste impostazioni non funzionano su Obsidian Publish.
 
 > [!tip] Sviluppare temi
 > Non riesci a trovare il tema adatto a te? Scopri come [creare un tema per Publish](https://docs.obsidian.md/Themes/Obsidian+Publish+themes/Build+a+Publish+theme) da solo.
@@ -74,7 +74,7 @@ All'interno di Obsidian Publish, hai la possibilità di personalizzare l'ordine 
 
 #### Accedere alle opzioni di Personalizza navigazione
 
-1. Nella [[Barra multifunzione]], seleziona **Pubblica modifiche** ![[lucide-send.svg#icon]] oppure apri la [[Riquadro comandi]] e digita **Publish: Pubblica modifiche...**
+1. Apri il [[Riquadro comandi]] ed esegui **Pubblica: Pubblica modifiche**.
 2. Nella finestra di dialogo **Pubblica modifiche**, seleziona **Modifica le opzioni del sito** ![[lucide-cog.svg#icon]].
 3. In **Impostazioni componenti**, accanto a **Personalizza navigazione**, seleziona il pulsante **Gestisci**.
 
@@ -100,13 +100,13 @@ Se ci sono note o cartelle che hai pubblicato, ma che non vuoi rendere visibili 
 
 Publish invierà le modifiche alla navigazione al tuo sito.
 
-> [!tip] Puoi **Mostrare i nascosti** selezionando la casella di controllo a destra del titolo **Anteprima navigazione**
+> [!tip] Puoi mostrare i file nascosti selezionando la casella di controllo **Mostra nascosti** a destra del titolo **Anteprima navigazione**
 
 ## Domande frequenti
 
 **Posso spostare i file da una cartella all'altra all'interno della Navigazione?**
 
-No. La struttura di navigazione dei file per le note all'interno delle cartelle deve essere mantenuta. Puoi modificare l'ordine delle note all'interno delle cartelle (inclusa la radice della cassaforte) e l'ordine delle cartelle all'interno di altre cartelle.
+No. La struttura di navigazione dei file per le note all'interno delle cartelle deve essere mantenuta. Puoi modificare l'ordine delle note all'interno delle cartelle (inclusa la radice del vault) e l'ordine delle cartelle all'interno di altre cartelle.
 
 **Posso modificare l'ordine di più note e cartelle prima di selezionare Fatto?**
 

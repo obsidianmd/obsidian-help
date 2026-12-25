@@ -58,7 +58,7 @@ Khi bạn đánh dấu một mục, **Thêm dấu trang** sẽ trở thành **Ch
 >
 > **Tìm kiếm**:
 >
-> 1. Nhập một [[Tìm kiếm#Cụm từ tìm kiếm|cụm từ tìm kiếm]].
+> 1. Nhập một [[Tìm kiếm#Từ khóa tìm kiếm|cụm từ tìm kiếm]].
 > 2. Dưới trường tìm kiếm, chọn biểu tượng ba chấm bên cạnh số kết quả.
 > 3. Chọn **Đánh dấu**.
 

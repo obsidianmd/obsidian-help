@@ -8,7 +8,8 @@
  * Pure removals (callouts, headings, paragraphs) are applied structurally
  * without calling the LLM. Additions and mixed changes use the LLM.
  *
- * --from <ref>   compare against this git ref (default: HEAD = uncommitted changes)
+ * --from <ref>   compare against this git ref (default: HEAD = uncommitted changes);
+ *                tracks unfinished pages in scripts/pending/<locale>.json to resume on retry
  * --dry-run      preview which files would be changed without writing
  *
  * Complement to sync-locale (which handles file additions/deletions).
@@ -18,7 +19,8 @@
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
-import { execSync } from "child_process";
+import { execFileSync } from "child_process";
+import { loadLLMConfig, callLLM, isOutOfCredit } from "./llm.ts";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const SCRIPTS_DIR = import.meta.dirname;
@@ -38,6 +40,7 @@ if (!locale) {
 
 const enDir = path.join(ROOT, "en");
 const localeDir = path.join(ROOT, locale);
+const pendingPath = path.join(SCRIPTS_DIR, "pending", `${locale}.json`);
 
 if (!fs.existsSync(localeDir)) {
   console.error(`Locale directory not found: ${localeDir}`);
@@ -45,55 +48,6 @@ if (!fs.existsSync(localeDir)) {
 }
 
 // ─── LLM ─────────────────────────────────────────────────────────────────────
-
-interface LLMConfig {
-  apiEndpoint: string;
-  apiKey: string;
-  model: string;
-  delayMs?: number;
-}
-
-function tryLoadConfig(): LLMConfig | null {
-  const envPath = path.resolve(ROOT, ".env");
-  if (fs.existsSync(envPath)) {
-    for (const line of fs.readFileSync(envPath, "utf8").split("\n")) {
-      const m = line.match(/^([^#=]+)=(.*)$/);
-      if (m) process.env[m[1].trim()] = m[2].trim();
-    }
-  }
-  const configPath = path.join(SCRIPTS_DIR, "llm-config.json");
-  const file: Partial<LLMConfig> = fs.existsSync(configPath)
-    ? JSON.parse(fs.readFileSync(configPath, "utf8"))
-    : {};
-  const apiKey = process.env.ANTHROPIC_API_KEY ?? file.apiKey ?? "";
-  if (!apiKey) return null;
-  return {
-    apiEndpoint: process.env.LLM_API_ENDPOINT ?? file.apiEndpoint ?? "https://api.anthropic.com/v1/messages",
-    apiKey,
-    model: process.env.LLM_MODEL ?? file.model ?? "claude-opus-4-6",
-    delayMs: file.delayMs,
-  };
-}
-
-async function callLLM(config: LLMConfig, system: string, user: string): Promise<string> {
-  const res = await fetch(config.apiEndpoint, {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-      "x-api-key": config.apiKey,
-      "anthropic-version": "2023-06-01",
-    },
-    body: JSON.stringify({
-      model: config.model,
-      max_tokens: 16384,
-      system,
-      messages: [{ role: "user", content: user }],
-    }),
-  });
-  if (!res.ok) throw new Error(`LLM error ${res.status}: ${await res.text()}`);
-  const json = await res.json() as { content: Array<{ text: string }> };
-  return json.content[0].text;
-}
 
 const LANGUAGE_NAMES: Record<string, string> = {
   fr: "French", de: "German", es: "Spanish", it: "Italian", ja: "Japanese",
@@ -105,81 +59,123 @@ const LANGUAGE_NAMES: Record<string, string> = {
 
 const CLIPPER_LOCALE_MAP: Record<string, string> = { zh: "zh_CN", "pt-br": "pt_BR" };
 
+const glossaryCache = new Map<string, Array<{ display: string; match: string; value: string }>>();
+
 /**
- * Load a glossary string for the given locale from obsidian-translations
- * (terms.txt + translations/<lang>.txt) and obsidian-clipper (_locales).
- * Returns empty string if repos are absent — glossary is optional here.
+ * Load glossary terms for the given locale that appear in content.
+ * Returns empty string if repos are absent.
  */
-function loadGlossary(langCode: string): string {
-  const terms = new Map<string, string>(); // lowercase EN → locale
+function loadGlossary(langCode: string, content: string): string {
+  let entries = glossaryCache.get(langCode);
+  if (!entries) {
+    entries = [];
+    const seen = new Set<string>();
 
-  // --- obsidian-translations/terms.txt ---
-  const termsPath = path.resolve(ROOT, "../obsidian-translations/terms.txt");
-  if (fs.existsSync(termsPath)) {
-    const descriptions: Record<string, string> = {};
-    const primary: Record<string, string> = {};
-    let section = "";
-    for (const line of fs.readFileSync(termsPath, "utf8").split("\n")) {
-      const trimmed = line.trim();
-      if (trimmed.startsWith("[") && trimmed.endsWith("]")) { section = trimmed.slice(1, -1); continue; }
-      const eq = trimmed.indexOf("=");
-      if (eq === -1) continue;
-      const k = trimmed.slice(0, eq), v = trimmed.slice(eq + 1);
-      if (section === "description") descriptions[k] = v;
-      else if (section === langCode && v) primary[k] = v;
-    }
-    for (const [k, v] of Object.entries(primary)) {
-      const desc = descriptions[k] ? ` (${descriptions[k]})` : "";
-      terms.set(`${k}${desc}`, v);
-    }
-  }
-
-  // --- obsidian-translations/translations/<lang>.txt ---
-  const translationsFile = path.resolve(ROOT, `../obsidian-translations/translations/${langCode}.txt`);
-  if (fs.existsSync(translationsFile)) {
-    let original = "";
-    for (const line of fs.readFileSync(translationsFile, "utf8").split("\n")) {
-      const trimmed = line.trim();
-      if (trimmed.startsWith("[") && trimmed.endsWith("]")) { original = ""; continue; }
-      const eq = trimmed.indexOf("=");
-      if (eq === -1) continue;
-      const k = trimmed.slice(0, eq), v = trimmed.slice(eq + 1);
-      if (k === "original") { original = v; }
-      else if (k === "translation" && v && original && !terms.has(original.toLowerCase())) {
-        terms.set(original.toLowerCase(), v);
+    // --- obsidian-translations/terms.txt ---
+    const termsPath = path.resolve(ROOT, "../obsidian-translations/terms.txt");
+    if (fs.existsSync(termsPath)) {
+      const descriptions: Record<string, string> = {};
+      const primary: Record<string, string> = {};
+      let section = "";
+      for (const line of fs.readFileSync(termsPath, "utf8").split("\n")) {
+        const trimmed = line.trim();
+        if (trimmed.startsWith("[") && trimmed.endsWith("]")) { section = trimmed.slice(1, -1); continue; }
+        const eq = trimmed.indexOf("=");
+        if (eq === -1) continue;
+        const k = trimmed.slice(0, eq), v = trimmed.slice(eq + 1);
+        if (section === "description") descriptions[k] = v;
+        else if (section === langCode && v) primary[k] = v;
+      }
+      for (const [k, v] of Object.entries(primary)) {
+        const desc = descriptions[k] ? ` (${descriptions[k]})` : "";
+        const match = k.toLowerCase();
+        seen.add(match);
+        entries.push({ display: `${k}${desc}`, match, value: v });
       }
     }
-  }
 
-  // --- obsidian-clipper/src/_locales/<lang>/messages.json ---
-  const clipperCode = CLIPPER_LOCALE_MAP[langCode] ?? langCode;
-  const clipperEn = path.resolve(ROOT, "../obsidian-clipper/src/_locales/en/messages.json");
-  const clipperLang = path.resolve(ROOT, `../obsidian-clipper/src/_locales/${clipperCode}/messages.json`);
-  if (fs.existsSync(clipperEn) && fs.existsSync(clipperLang)) {
-    const en = JSON.parse(fs.readFileSync(clipperEn, "utf8")) as Record<string, { message: string }>;
-    const loc = JSON.parse(fs.readFileSync(clipperLang, "utf8")) as Record<string, { message: string }>;
-    for (const [key, { message: enMsg }] of Object.entries(en)) {
-      const locMsg = loc[key]?.message;
-      if (locMsg && locMsg !== enMsg && !terms.has(enMsg.toLowerCase())) {
-        terms.set(enMsg.toLowerCase(), locMsg);
+    // --- obsidian-translations/translations/<lang>.txt ---
+    const translationsFile = path.resolve(ROOT, `../obsidian-translations/translations/${langCode}.txt`);
+    if (fs.existsSync(translationsFile)) {
+      let original = "";
+      for (const line of fs.readFileSync(translationsFile, "utf8").split("\n")) {
+        const trimmed = line.trim();
+        if (trimmed.startsWith("[") && trimmed.endsWith("]")) { original = ""; continue; }
+        const eq = trimmed.indexOf("=");
+        if (eq === -1) continue;
+        const k = trimmed.slice(0, eq), v = trimmed.slice(eq + 1);
+        if (k === "original") { original = v; }
+        else if (k === "translation" && v && original) {
+          const match = original.toLowerCase();
+          if (!seen.has(match)) {
+            seen.add(match);
+            entries.push({ display: match, match, value: v });
+          }
+        }
       }
     }
+
+    // --- obsidian-clipper/src/_locales/<lang>/messages.json ---
+    const clipperCode = CLIPPER_LOCALE_MAP[langCode] ?? langCode;
+    const clipperEn = path.resolve(ROOT, "../obsidian-clipper/src/_locales/en/messages.json");
+    const clipperLang = path.resolve(ROOT, `../obsidian-clipper/src/_locales/${clipperCode}/messages.json`);
+    if (fs.existsSync(clipperEn) && fs.existsSync(clipperLang)) {
+      const en = JSON.parse(fs.readFileSync(clipperEn, "utf8")) as Record<string, { message: string }>;
+      const loc = JSON.parse(fs.readFileSync(clipperLang, "utf8")) as Record<string, { message: string }>;
+      for (const [key, { message: enMsg }] of Object.entries(en)) {
+        const locMsg = loc[key]?.message;
+        const match = enMsg.toLowerCase();
+        if (locMsg && locMsg !== enMsg && !seen.has(match)) {
+          seen.add(match);
+          entries.push({ display: match, match, value: locMsg });
+        }
+      }
+    }
+
+    glossaryCache.set(langCode, entries);
   }
 
-  return [...terms.entries()].map(([k, v]) => `${k} = ${v}`).join("\n");
+  const lower = content.toLowerCase();
+  return entries
+    .filter(e => e.match.length > 0 && lower.includes(e.match))
+    .map(e => `${e.display} = ${e.value}`)
+    .join("\n");
+}
+
+// ─── Pending state ────────────────────────────────────────────────────────────
+
+function loadPending(): Record<string, string> {
+  if (!fs.existsSync(pendingPath)) return {};
+  return JSON.parse(fs.readFileSync(pendingPath, "utf8")) as Record<string, string>;
+}
+
+function savePending(pending: Record<string, string>) {
+  if (dryRun || !fromRef) return;
+  const keys = Object.keys(pending).sort();
+  if (keys.length === 0) {
+    if (fs.existsSync(pendingPath)) fs.unlinkSync(pendingPath);
+    return;
+  }
+  const sorted: Record<string, string> = {};
+  for (const k of keys) sorted[k] = pending[k];
+  fs.mkdirSync(path.dirname(pendingPath), { recursive: true });
+  fs.writeFileSync(pendingPath, JSON.stringify(sorted, null, 2) + "\n", "utf8");
 }
 
 // ─── Git helpers ──────────────────────────────────────────────────────────────
 
-function getGitDiff(): string {
-  const cmd = fromRef ? `git diff "${fromRef}" -- en/` : "git diff HEAD -- en/";
-  return execSync(cmd, { cwd: ROOT, encoding: "utf8" });
+function resolveRef(ref: string): string {
+  return execFileSync("git", ["rev-parse", ref], { cwd: ROOT, encoding: "utf8" }).trim();
 }
 
-function getOldEnContent(enRelPath: string): string | null {
-  const ref = fromRef ?? "HEAD";
+function getGitDiff(ref: string, enRelPath?: string): string {
+  const target = enRelPath ? `en/${enRelPath}` : "en/";
+  return execFileSync("git", ["diff", ref, "--", target], { cwd: ROOT, encoding: "utf8" });
+}
+
+function getOldEnContent(ref: string, enRelPath: string): string | null {
   try {
-    return execSync(`git show "${ref}:en/${enRelPath}"`, { cwd: ROOT, encoding: "utf8" });
+    return execFileSync("git", ["show", `${ref}:en/${enRelPath}`], { cwd: ROOT, encoding: "utf8", stdio: "pipe" });
   } catch {
     return null; // file didn't exist at that ref (new file — handled by sync-locale)
   }
@@ -191,11 +187,13 @@ interface HunkLine { type: "context" | "removed" | "added"; content: string; }
 
 interface FileDiff {
   enRelPath: string;     // path relative to en/
+  oldRelPath: string;    // path at `from`
+  from: string;
   hunks: HunkLine[][];
   isPureRemoval: boolean;
 }
 
-function parseGitDiff(diff: string): FileDiff[] {
+function parseGitDiff(diff: string, from: string): FileDiff[] {
   const result: FileDiff[] = [];
   const lines = diff.split("\n");
   let i = 0;
@@ -240,10 +238,76 @@ function parseGitDiff(diff: string): FileDiff[] {
 
     if (hunks.length === 0) continue;
     const isPureRemoval = hunks.every(h => h.every(l => l.type !== "added"));
-    result.push({ enRelPath, hunks, isPureRemoval });
+    result.push({ enRelPath, oldRelPath: enRelPath, from, hunks, isPureRemoval });
   }
 
   return result;
+}
+
+// ─── Moved pages ──────────────────────────────────────────────────────────────
+
+const permalinksByRef = new Map<string, Map<string, string>>();
+
+/** permalink → path relative to en/ for every EN page at a git ref */
+function getPermalinksAtRef(ref: string): Map<string, string> {
+  let map = permalinksByRef.get(ref);
+  if (!map) {
+    map = new Map();
+    const out = execFileSync("git", ["grep", "-z", "^permalink:", ref, "--", "en/*.md"], { cwd: ROOT, encoding: "utf8" });
+    const seen = new Set<string>();
+    for (const line of out.split("\n")) {
+      const [file, match] = line.split("\0");
+      if (!match || seen.has(file)) continue;
+      seen.add(file);
+      const permalink = match.slice("permalink:".length).trim().replace(/^(["'])(.*)\1$/, "$2");
+      map.set(permalink, file.slice(`${ref}:en/`.length));
+    }
+    permalinksByRef.set(ref, map);
+  }
+  return map;
+}
+
+function getPermalink(enRelPath: string): string | undefined {
+  return matter(fs.readFileSync(path.join(enDir, enRelPath), "utf8")).data?.permalink;
+}
+
+/** The change to one page since a ref, or null if it's new or its text is the same */
+function getPageDiff(ref: string, enRelPath: string): FileDiff | null {
+  if (getOldEnContent(ref, enRelPath) !== null) {
+    return parseGitDiff(getGitDiff(ref, enRelPath), ref)[0] ?? null;
+  }
+  const oldRelPath = getPermalinksAtRef(ref).get(getPermalink(enRelPath) ?? "");
+  if (!oldRelPath) return null;
+  const before = matter(getOldEnContent(ref, oldRelPath) ?? "").content.trim();
+  const after = matter(fs.readFileSync(path.join(enDir, enRelPath), "utf8")).content.trim();
+  if (before === after) return null;
+  return { enRelPath, oldRelPath, from: ref, hunks: [], isPureRemoval: false };
+}
+
+/** Pages at a path that didn't exist at the ref: new path → old path */
+function getMovedPages(ref: string): Map<string, string> {
+  const added = execFileSync(
+    "git", ["diff", "--name-only", "--no-renames", "--diff-filter=A", "-z", ref, "--", "en/*.md"],
+    { cwd: ROOT, encoding: "utf8" },
+  ).split("\0").filter(Boolean);
+  const moved = new Map<string, string>();
+  for (const file of added) {
+    const enRelPath = file.slice("en/".length);
+    const oldRelPath = getPermalinksAtRef(ref).get(getPermalink(enRelPath) ?? "");
+    if (oldRelPath) moved.set(enRelPath, oldRelPath);
+  }
+  return moved;
+}
+
+/** Where a page that was at a path at one of the refs is now, or null if it was deleted */
+function getCurrentPath(refs: string[], enRelPath: string): string | null {
+  if (fs.existsSync(path.join(enDir, enRelPath))) return enRelPath;
+  for (const ref of refs) {
+    for (const [newPath, oldPath] of getMovedPages(ref)) {
+      if (oldPath === enRelPath) return newPath;
+    }
+  }
+  return null;
 }
 
 // ─── Structural removal ───────────────────────────────────────────────────────
@@ -514,28 +578,69 @@ function buildLocaleIndex(): Map<string, LocaleEntry> {
 // ─── Main ─────────────────────────────────────────────────────────────────────
 
 async function main() {
-  const diffOutput = getGitDiff();
-  if (!diffOutput.trim()) {
-    console.log("No EN changes detected.");
-    return;
+  const fromSha = fromRef ? resolveRef(fromRef) : null;
+  const baseRef = fromSha ?? "HEAD";
+  const pending = fromSha ? loadPending() : {};
+
+  const diffOutput = getGitDiff(baseRef);
+  const byPath = new Map<string, FileDiff>();
+  for (const d of parseGitDiff(diffOutput, baseRef)) {
+    byPath.set(d.enRelPath, d);
+  }
+  for (const [enRelPath, oldRelPath] of getMovedPages(baseRef)) {
+    byPath.delete(oldRelPath);
+    const d = getPageDiff(baseRef, enRelPath);
+    if (d) byPath.set(enRelPath, d);
   }
 
-  const fileDiffs = parseGitDiff(diffOutput);
+  if (fromSha) {
+    for (const [pendingRelPath, sha] of Object.entries(pending)) {
+      const enRelPath = getCurrentPath([baseRef, sha], pendingRelPath);
+      if (enRelPath !== pendingRelPath) delete pending[pendingRelPath];
+      if (!enRelPath) {
+        byPath.delete(pendingRelPath);
+        continue;
+      }
+      // Pending diff starts earlier than --from, so it covers both changes.
+      const d = getPageDiff(sha, enRelPath);
+      if (!d) {
+        delete pending[enRelPath];
+        byPath.delete(enRelPath);
+        continue;
+      }
+      byPath.set(enRelPath, d);
+    }
+  }
+
+  const fileDiffs = [...byPath.values()];
+  if (fromSha) {
+    // Save all pages upfront so a killed run loses nothing.
+    for (const d of fileDiffs) pending[d.enRelPath] = d.from;
+    savePending(pending);
+  }
+
   if (fileDiffs.length === 0) {
-    console.log("No relevant EN .md changes found.");
+    console.log(diffOutput.trim() ? "No relevant EN .md changes found." : "No EN changes detected.");
     return;
   }
 
   console.log(`Applying EN diff to ${locale}/ (dry-run: ${dryRun})\n`);
 
-  const llmConfig = tryLoadConfig();
+  const llmConfig = loadLLMConfig();
   const localeIndex = buildLocaleIndex();
   const enToLocale = buildEnToLocaleBasename();
   let applied = 0;
   let skipped = 0;
   let failed = 0;
 
-  for (const fileDiff of fileDiffs) {
+  const settle = (enRelPath: string) => {
+    if (!fromSha || dryRun) return;
+    delete pending[enRelPath];
+    savePending(pending);
+  };
+
+  for (let i = 0; i < fileDiffs.length; i++) {
+    const fileDiff = fileDiffs[i];
     const enAbsPath = path.join(enDir, fileDiff.enRelPath);
 
     let enParsed: matter.GrayMatterFile<string>;
@@ -544,6 +649,7 @@ async function main() {
     } catch {
       // Deleted files are handled by sync-locale
       console.log(`  SKIP  en/${fileDiff.enRelPath} (deleted — run sync-locale)`);
+      settle(fileDiff.enRelPath);
       skipped++;
       continue;
     }
@@ -551,6 +657,7 @@ async function main() {
     const permalink = enParsed.data?.permalink as string | undefined;
     if (!permalink) {
       console.log(`  SKIP  en/${fileDiff.enRelPath} (no permalink)`);
+      settle(fileDiff.enRelPath);
       skipped++;
       continue;
     }
@@ -558,6 +665,7 @@ async function main() {
     const localeEntry = localeIndex.get(permalink);
     if (!localeEntry) {
       console.log(`  SKIP  en/${fileDiff.enRelPath} (no locale file for permalink: ${permalink})`);
+      settle(fileDiff.enRelPath);
       skipped++;
       continue;
     }
@@ -568,6 +676,7 @@ async function main() {
     // Skip stubs — translate-locale handles them
     if (localeParsed.data?.localized === false) {
       console.log(`  SKIP  ${localeRelPath} (untranslated stub — run translate-locale)`);
+      settle(fileDiff.enRelPath);
       skipped++;
       continue;
     }
@@ -588,6 +697,7 @@ async function main() {
           }
           applied++;
         }
+        settle(fileDiff.enRelPath);
         continue;
       }
 
@@ -600,7 +710,7 @@ async function main() {
     // ── LLM path ─────────────────────────────────────────────────────────────
 
     if (!llmConfig) {
-      console.log(`    SKIP (no API key — set ANTHROPIC_API_KEY or scripts/llm-config.json)`);
+      console.log(`    SKIP (no LLM configured: set OPENAI_API_KEY, ANTHROPIC_API_KEY, LLM_PROVIDER=codex, or scripts/llm-config.json)`);
       skipped++;
       continue;
     }
@@ -611,16 +721,17 @@ async function main() {
     }
 
     try {
-      const oldRaw = getOldEnContent(fileDiff.enRelPath);
+      const oldRaw = getOldEnContent(fileDiff.from, fileDiff.oldRelPath);
       if (!oldRaw) {
         console.log(`    SKIP (file not in ref — new file, run sync-locale + translate-locale)`);
+        settle(fileDiff.enRelPath);
         skipped++;
         continue;
       }
 
       const oldEnContent = matter(oldRaw).content;
       const langName = LANGUAGE_NAMES[locale] ?? locale;
-      const glossary = loadGlossary(locale);
+      const glossary = loadGlossary(locale, oldEnContent + "\n" + enParsed.content);
 
       const systemPrompt = [
         `You are applying a content change from an updated English source to an existing ${langName} translation of Obsidian Help documentation.`,
@@ -646,13 +757,14 @@ async function main() {
         `Apply the equivalent changes to the ${langName} content.`,
       ].join("\n");
 
-      const rawContent = await callLLM(llmConfig, systemPrompt, userMessage);
+      const rawContent = await callLLM(llmConfig, systemPrompt, userMessage, 32768);
       const updatedContent = fixFilenameLinks(rawContent, enToLocale);
       fs.writeFileSync(
         localeAbsPath,
         matter.stringify(updatedContent.trim() + "\n", localeParsed.data, { lineWidth: -1 } as any),
         "utf8",
       );
+      settle(fileDiff.enRelPath);
       console.log(`    ✓ updated`);
       applied++;
 
@@ -663,6 +775,12 @@ async function main() {
       console.error(`    ERROR: ${err}`);
       skipped++;
       failed++;
+      if (isOutOfCredit(err)) {
+        const remaining = fromSha ? Object.keys(pending).length : fileDiffs.length - i;
+        console.error(`\nStopping: out of LLM credit or usage limit reached (${remaining} page(s) left)`);
+        process.exitCode = 1;
+        break;
+      }
     }
   }
 

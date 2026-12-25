@@ -13,7 +13,7 @@ För förbättrad åtkomstkontroll på din publiceringswebbplats kan du använda
 
 ### Lägg till ett webbplatslösenord
 
-1. I ribbon, till vänster om programfönstret, klicka på **Publicera ändringar** ![[lucide-send.svg#icon]].
+1. Öppna [[Kommandopalett|kommandopaletten]] och kör **Publicera: Publicera ändringar ...**.
 2. I dialogrutan **Publicera ändringar**, klicka på **Ändra webbplatsalternativ** ![[lucide-cog.svg#icon]].
 3. Under **Andra webbplatsinställningar**, bredvid **Lösenord**, klicka på **Hantera**.
 4. Klicka på **Nytt lösenord**.
@@ -23,7 +23,7 @@ För förbättrad åtkomstkontroll på din publiceringswebbplats kan du använda
 
 ### Ta bort ett webbplatslösenord
 
-1. I ribbon, till vänster om programfönstret, klicka på **Publicera ändringar** ![[lucide-send.svg#icon]].
+1. Öppna [[Kommandopalett|kommandopaletten]] och kör **Publicera: Publicera ändringar ...**.
 2. I dialogrutan **Publicera ändringar**, klicka på **Ändra webbplatsalternativ** ![[lucide-cog.svg#icon]].
 3. Under **Andra webbplatsinställningar**, bredvid **Lösenord**, klicka på **Hantera**.
 5. Klicka på korsikonen bredvid lösenordet du vill radera.
@@ -31,7 +31,7 @@ För förbättrad åtkomstkontroll på din publiceringswebbplats kan du använda
 ## Datainsamling
 ### Besökardata
 
-Som standard samlar Obsidian Publish **inte** in besökardata, lagrar cookies eller behandlar personuppgifter. Du kan dock implementera analys eller logga annan användardata genom att [[Anpassa din webbplats|anpassa din webbplats]].
+Som standard varken samlar Obsidian Publish in besökardata, lagrar kakor eller behandlar personuppgifter. Du kan dock implementera analys eller logga annan användardata genom att [[Anpassa din webbplats|anpassa din webbplats]].
 
 Som webbplatsägare ansvarar du för att följa GDPR och integritetsregler i din region. Detta inkluderar att skapa en egen aviseringsbanner, som kan implementeras med publish.js, och att lägga till en integritetspolicysida på din webbplats.
 
@@ -46,6 +46,6 @@ För att reglera åtkomst till Obsidian Publish i ditt nätverk behöver du hant
 - Frontend: `publish.obsidian.md`
 - Backend: `publish-main.obsidian.md`
 
-Dessutom använder backend-tjänsterna följande underdomäner: `publish-xx.obsidian.md`, där `xx` är ett nummer från `1 - 100`.
+Dessutom använder backend-tjänsterna följande underdomäner: `publish-xx.obsidian.md`, där `xx` är ett nummer i intervallet `1 - 100`.
 
-> [!tip] Om ditt brandväggssystem stöder det rekommenderar vi att du vitlistar `publish-*.obsidian.md` för att anpassa till vår kontinuerliga expansion av underdomäner.
+> [!tip] Om ditt brandväggssystem stöder det rekommenderar vi att du vitlistar `publish-*.obsidian.md` så att även de underdomäner vi lägger till framöver omfattas.

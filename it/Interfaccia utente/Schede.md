@@ -2,7 +2,7 @@
 permalink: tabs
 publish: true
 mobile: true
-description: Scopri come aprire, organizzare e gestire le schede in Obsidian, inclusi l'appuntamento, la sovrapposizione e le viste collegate.
+description: 'Scopri come aprire, organizzare e gestire le schede in Obsidian, inclusi l''appuntamento, la sovrapposizione e le viste collegate.'
 aliases:
   - Tabs
 ---
@@ -11,7 +11,7 @@ Le schede in Obsidian funzionano in modo molto simile alle schede di altre app, 
 Puoi aprire quante schede desideri in Obsidian. Puoi anche disporre le schede per creare layout personalizzati che persistono fino alla prossima volta che apri l'app.
 
 > [!note] Schede su mobile
-> Su mobile, puoi gestire le schede aperte dal contatore delle schede nella [[App mobile#Barra di navigazione|Barra di navigazione]].
+> Sui telefoni, apri il selettore delle schede con il pulsante delle schede nella [[Navigazione#Barra di navigazione|barra di navigazione]] oppure [[Navigazione#Cambiare scheda|scorri sulla barra di navigazione]] per passare da una scheda all'altra. Sui tablet, le schede si trovano nella parte superiore dello schermo, come su desktop.
 
 ## Aprire una nuova scheda
 

@@ -12,16 +12,16 @@ O Obsidian pode usar os formatos de cópia de segurança do Bear `.bear2bk` ou `
 ### iOS
 
 1. Abra o Bear.
-2. Vá a **Settings** → **Advanced** → **Share Application Data**.
+2. Vá a **Definições** → **Avançadas** → **Partilhar dados da aplicação**.
 3. Escolha uma localização para o seu ficheiro de cópia de segurança.
 4. Deverá agora ter um ficheiro `ApplicationData.zip` que contém todas as suas notas.
 
 ### macOS
 
 1. Abra o Bear.
-2. Vá a **File** → **Backup notes**.
+2. Vá a **Ficheiro** → **Fazer cópia de segurança das notas**.
 3. Escolha uma localização para o seu ficheiro de cópia de segurança.
-4. Clique em **Export notes**.
+4. Clique em **Exportar notas**.
 5. Deverá agora ter um ficheiro `.bear2bk` que contém todas as suas notas.
 
 ## Importar os seus dados do Bear para o Obsidian
@@ -31,8 +31,8 @@ Vai precisar do plugin oficial [[Importador]] do Obsidian, que pode [instalar aq
 1. Abra as **[[Definições]]**.
 2. Vá a **Plugins da comunidade** e [instale o Importador](obsidian://show-plugin?id=obsidian-importer).
 3. Ative o plugin Importador.
-4. Abra o plugin **Importador** usando a paleta de comandos ou o ícone na barra de ferramentas.
-5. Em **Formatação de ficheiro** escolha **Bear (.bear2bk, .zip)**.
+4. Abra o Importador nas Definições ou usando a [[Paleta de comando|paleta de comandos]].
+5. Em **Formato de ficheiro** escolha **Bear (.bear2bk, .zip)**.
 6. Selecione a localização do seu ficheiro de cópia de segurança do Bear.
 7. Selecione **Importar** para rever o modelo gerado e pré-visualizar exemplos das suas notas.
 8. Selecione **Importar** novamente e aguarde até a importação terminar.
@@ -41,4 +41,4 @@ Vai precisar do plugin oficial [[Importador]] do Obsidian, que pode [instalar aq
 
 Use [[Modelos do Importador|modelos do Importador]] para configurar completamente como os seus dados do Bear são importados.
 
-![[Modelos do Importador#Variables]]
+![[Modelos do Importador#Variáveis]]

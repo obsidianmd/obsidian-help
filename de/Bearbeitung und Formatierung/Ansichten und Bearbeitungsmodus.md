@@ -9,6 +9,8 @@ Obsidian ermöglicht es dir, mithilfe von _Ansichten_ und _Modi_ zu steuern, wie
 > [!note] Hinweis
 > Standardmäßig öffnet Obsidian neue Tabs im Bearbeitungsmodus. Du kannst dies unter **[[Einstellungen]] → Editor → Standard-Ansicht für neue Tabs** ändern.
 
+Menüs und Einstellungen verwenden kürzere Bezeichnungen: **Lesen** für die Leseansicht, **Bearbeiten** für die Live-Vorschau und **Quelle** für die Quellcode-Ansicht. Einige Menüs zeigen nur **Lesen** und **Quelle** an.
+
 ## Lesemodus
 
 Der *Lesemodus* zeigt deine Notiz ohne Markdown-Syntax an und bietet ein sauberes, lesbares Format für konzentriertes Lesen.
@@ -16,7 +18,8 @@ Der *Lesemodus* zeigt deine Notiz ohne Markdown-Syntax an und bietet ein saubere
 Um in den *Lesemodus* zu wechseln:
 
 - Klicke auf den Ansichtsumschalter ![[lucide-book-icon.svg#icon]] in der oberen rechten Ecke des Editors.
-- Oder klicke auf das interaktive Statussymbol ![[lucide-edit-3.svg#icon]] oder ![[lucide-code-xml.svg#icon]] in der Statusleiste und wähle **Lesemodus**.
+- Oder klicke auf das interaktive Statussymbol ![[lucide-edit-3.svg#icon]] oder ![[lucide-code-xml.svg#icon]] in der Statusleiste und wähle **Lesen**.
+- Oder wähle **Weitere Optionen** ![[lucide-more-horizontal.svg#icon]] und dann **Lesen**.
 - Oder drücke `Strg+E` (`Cmd+E` unter macOS).
 
 > [!note] Hinweis
@@ -40,12 +43,9 @@ Die *Live-Vorschau* zeigt formatierten Text inline an und verbirgt dabei den Gro
 Um zur *Live-Vorschau* zu wechseln:
 
 - Klicke auf den Ansichtsumschalter ![[lucide-edit-3.svg#icon]] in der oberen rechten Ecke des Editors.
-- Oder klicke auf das interaktive Statussymbol ![[lucide-book-icon.svg#icon]] oder ![[lucide-code-xml.svg#icon]] in der Statusleiste und wähle **Live-Vorschau**.
+- Oder klicke auf das interaktive Statussymbol ![[lucide-book-icon.svg#icon]] oder ![[lucide-code-xml.svg#icon]] in der Statusleiste und wähle **Bearbeiten**.
 - Oder drücke `Strg+E` (`Cmd+E` unter macOS).
-- Oder verwende den [[Befehlspalette|Befehl]] **Editor/Vorschau Modus wechseln**.
-
-> [!note] Hinweis
-> Standardmäßig ist der Editor auf *Live-Vorschau* eingestellt. Du kannst dies unter **[[Einstellungen]] → Editor → Standardmodus zum Bearbeiten** ändern.
+- Oder verwende den [[Befehlspalette|Befehl]] **Leseansicht umschalten**.
 
 > [!tip] In vielen Fällen kann die Live-Vorschau den Wechsel zum [[#Lesemodus]] überflüssig machen.
 
@@ -54,16 +54,13 @@ Um zur *Live-Vorschau* zu wechseln:
 Die *Quellcode-Ansicht* zeigt die gesamte Markdown-Syntax genau so an, wie sie geschrieben wurde. Verwende sie, wenn du reinen Text bevorzugst oder präzise Kontrolle über die Formatierung benötigst.
 
 Um zur *Quellcode-Ansicht* zu wechseln:
-- Klicke auf das interaktive Statussymbol ![[lucide-book-icon.svg#icon]] oder ![[lucide-edit-3.svg#icon]]  in der Statusleiste und wähle **Quellcode-Ansicht**.
+
+- Klicke auf das interaktive Statussymbol ![[lucide-book-icon.svg#icon]] oder ![[lucide-edit-3.svg#icon]] in der Statusleiste und wähle **Quelle**.
+- Oder wähle **Weitere Optionen** ![[lucide-more-horizontal.svg#icon]] und dann **Quelle**.
+- Oder verwende den [[Befehlspalette|Befehl]] **Quellcode-Ansicht umschalten**.
 
 > [!note] Hinweis
-> Standardmäßig ist der Editor auf *Live-Vorschau* eingestellt. Ändere dies unter **[[Einstellungen]] → Editor → Standardmodus zum Bearbeiten** auf *Quellcode-Ansicht*.
-> 
-> Um zur *Quellcode-Ansicht* zu wechseln, kannst du nun zusätzlich:
-> 
-> - Auf den Ansichtsumschalter ![[lucide-edit-3.svg#icon]] in der oberen rechten Ecke deiner Notiz klicken.
-> - Oder `Strg+E` (`Cmd+E` unter macOS) drücken.
-> - Oder den [[Befehlspalette|Befehl]] **Editor/Vorschau Modus wechseln** verwenden.
+> Um neue Tabs in der *Quellcode-Ansicht* zu öffnen, setze **[[Einstellungen]] → Editor → Standard-Ansicht für neue Tabs** auf **Quelle**.
 
 > [!tip] *Bearbeitungsmodus* umschalten
-> Um schnell zwischen *Live-Vorschau* und *Quellcode-Ansicht* zu wechseln, kannst du ein [[Tastenkürzel|Tastenkürzel]] für den [[Befehlspalette|Befehl]] **Umschalten zwischen Live-Vorschau/Quellcode-Ansicht** festlegen.
+> Um schnell zwischen *Live-Vorschau* und *Quellcode-Ansicht* zu wechseln, lege ein [[Tastenkürzel|Tastenkürzel]] für den [[Befehlspalette|Befehl]] **Quellcode-Ansicht umschalten** fest.

@@ -53,6 +53,8 @@ Pour créer un lien en mode édition, utilisez l'une des méthodes suivantes :
 - Sélectionnez du texte dans l'éditeur, puis tapez `[[`.
 - Ouvrez la [[Palette de commandes]] puis sélectionnez Ajouter un lien interne.
 
+Pour réutiliser un lien, faites un clic droit dessus et sélectionnez **Copier le lien**. Le lien copié utilise le format de lien de votre coffre.
+
 Bien que vous puissiez lier vers n'importe lequel des [[Formats de fichiers acceptés]], les liens vers des formats de fichiers autres que Markdown doivent inclure une extension de fichier, comme `[[Figure 1.png]]`.
 
 > [!tip] Préfixer un lien interne avec un point d'exclamation (!) vous permet d'intégrer le contenu lié. Pour plus de détails, voir [[Incorporer des fichiers]].
@@ -74,7 +76,7 @@ Par exemple, `[[#Prévisualiser un fichier lié]]` créera un lien vers [[#Prév
 
 Pour lier un entête dans une autre note, ajoutez un dièse (`#`) à la fin de la destination du lien, suivi du texte de l'entête.
 
-Par exemple, `[[À propos d'Obsidian#Les liens sont des citoyens de première classe]]` créera un lien vers [[À propos d'Obsidian#Les liens sont des citoyens de première classe]].
+Par exemple, `[[À propos d'Obsidian#Les liens sont des éléments de premier ordre]]` créera un lien vers [[À propos d'Obsidian#Les liens sont des éléments de premier ordre]].
 
 **Lier des sous-entêtes**
 

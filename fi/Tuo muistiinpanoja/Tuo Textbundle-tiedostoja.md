@@ -16,14 +16,24 @@ Tarvitset virallisen Obsidian [[Tuontityökalu]]-lisäosan, jonka voit [asentaa 
 1. Avaa **[[Asetukset]]**.
 2. Siirry kohtaan **Yhteisön lisäosat** ja [asenna Tuontityökalu](obsidian://show-plugin?id=obsidian-importer).
 3. Ota Tuontityökalu-lisäosa käyttöön.
-4. Avaa **Tuontityökalu**-lisäosa komentovalikon tai nauhavalikkon kuvakkeen kautta.
+4. Avaa Tuontityökalu asetuksista tai [[Komentovalikko|komentovalikon]] kautta.
 5. Valitse **Tiedostomuoto**-kohdassa **Textbundle (.textbundle, .textpack).**
 6. Valitse Textbundle- tai Textpack-tiedostojesi sijainti. Myös zip-tiedostot ovat tuettuja.
-7. Napsauta **Tuo** ja odota, kunnes tuonti on valmis.
-8. Valmis!
+7. Valitse **Tuo**, niin voit tarkistaa luodun mallineen ja esikatsella esimerkkejä muistiinpanoistasi.
+8. Valitse uudelleen **Tuo** ja odota, kunnes tuonti on valmis.
+
+## Mukauta tuotuja muistiinpanoja
+
+Ennen tuonnin alkua Tuontityökalu näyttää valituista Textbundle-tiedostoista luodun esikatselun. Voit muokata luotua mallinetta tai valita holvistasi Markdown-mallineen. Katso [[Tuontimallineet]].
 
 ## Vianmääritys
 
 ### Yhtään tiedostoa ei ole valittu tuontia varten
 
 Textbundle-tuonti voi tuoda vain yhden Textbundle-tiedoston kerrallaan, ja vain Mac-laitteilla. Sen sijaan voit pakata kaikki tuotavat Textbundle-tiedostot yhteen .zip-tiedostoon ja tuoda sen miltä tahansa laitteelta.
+
+## Mallineet
+
+[[Tuontimallineet|Tuontimallineiden]] avulla voit määrittää tarkasti, miten tietosi tuodaan.
+
+![[Tuontimallineet#Muuttujat]]

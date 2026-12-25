@@ -65,4 +65,4 @@ Schema.org değerleri ayrıca [[Değişkenler#Schema.org değişkenleri|şablonl
 
 ### Yorumlayıcı bağlamı
 
-[[Yorumlayıcı|Yorumlayıcı]] etkinleştirildiğinde, sayfa içeriğini doğal dil ile çıkarmak için [[Değişkenler#Prompt değişkenleri|prompt değişkenlerini]] kullanabilirsiniz. Her şablon için Yorumlayıcının erişebildiği [[Yorumlayıcı#Bağlam|bağlamı]] tanımlayabilirsiniz.
+[[Yorumlayıcı|Yorumlayıcı]] etkinleştirildiğinde, sayfa içeriğini doğal dil ile çıkarmak için [[Değişkenler#İstem değişkenleri|prompt değişkenlerini]] kullanabilirsiniz. Her şablon için Yorumlayıcının erişebildiği [[Yorumlayıcı#Bağlam|bağlamı]] tanımlayabilirsiniz.

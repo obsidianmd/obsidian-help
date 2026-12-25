@@ -19,6 +19,7 @@ Parametern `action` är den åtgärd du vill utföra. Tillgängliga åtgärder i
 - `unique` för att skapa en ny unik anteckning.
 - `search` för att öppna en sökning.
 - `choose-vault` för att öppna valvhanteraren.
+- `capture` för att öppna Snabbinfångning (endast mobil).
 
 > [!warning] Kodning
 > Säkerställ att dina värden är korrekt URI-kodade. Till exempel måste snedstreck `/` kodas som `%2F` och mellanslag måste kodas som `%20`.
@@ -158,6 +159,29 @@ Du kan kopiera Obsidian-URL:en på något av följande sätt.
 ### Exempel
 
 - `obsidian://choose-vault`
+
+## Snabbinfångning
+
+Åtgärden `capture` öppnar [[Snabbfångst|Snabbinfångning]] på mobil. Kräver iOS eller iPadOS 26 eller senare, eller Android 8.0 eller senare.
+
+### Exempel
+
+- `obsidian://capture`
+  Detta öppnar Snabbinfångning för textinfångning med din senast använda infångningsplats.
+- `obsidian://capture?type=text&location=Inbox`
+  Detta öppnar Snabbinfångning för textinfångning till infångningsplatsen med namnet `Inbox`.
+- `obsidian://capture?type=voice&location=Daily%20Notes`
+  Detta öppnar Snabbinfångning och startar röstinfångning till infångningsplatsen med namnet `Daily Notes`.
+- `obsidian://capture?type=showNewLocation`
+  Detta öppnar Snabbinfångning direkt till formuläret för ny infångningsplats.
+
+### Parametrar
+
+- `type` (valfritt) avgör infångningsläget.
+  - `type=text` (standard) öppnar textinfångning.
+  - `type=voice` öppnar röstinfångning och startar inspelning.
+  - `type=showNewLocation` öppnar formuläret för ny infångningsplats.
+- `location` (valfritt) namnet på en sparad infångningsplats. Ignoreras när `type=showNewLocation`.
 
 ## Integrera med Hook
 

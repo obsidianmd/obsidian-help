@@ -1073,3 +1073,59 @@ translation=Personalizar widgets
 [heading.widgets/Add a widget]
 original=Add a widget
 translation=Adicionar um widget
+
+[heading.keyboard/Editor toolbar]
+original=Editor toolbar
+translation=Barra de ferramentas do editor
+
+[heading.keyboard/Contextual options]
+original=Contextual options
+translation=Opções contextuais
+
+[heading.keyboard/Customize the editor toolbar]
+original=Customize the editor toolbar
+translation=Personalizar a barra de ferramentas do editor
+
+[heading.keyboard/Customize the command list]
+original=Customize the command list
+translation=Personalizar a lista de comandos
+
+[heading.keyboard/Switch keyboards]
+original=Switch keyboards
+translation=Alternar teclados
+
+[heading.keyboard/Formatting keyboard]
+original=Formatting keyboard
+translation=Teclado de formatação
+
+[heading.keyboard/Markdown Gamepad]
+original=Markdown Gamepad
+translation=Gamepad Markdown
+
+[heading.keyboard/Select text]
+original=Select text
+translation=Selecionar texto
+
+[heading.keyboard/Edit tables]
+original=Edit tables
+translation=Editar tabelas
+
+[heading.navigation/Header]
+original=Header
+translation=Cabeçalho
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=Barra de navegação
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=Barras laterais
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=Alternar separadores
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=Alternador de separadores

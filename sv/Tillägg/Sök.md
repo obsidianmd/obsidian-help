@@ -4,9 +4,11 @@ publish: true
 mobile: true
 description: Sök är ett kärnplugin som hjälper dig att hitta data i ditt Obsidian-valv genom att använda söktermer och operatorer för att begränsa resultaten.
 ---
-Sök är ett [[Kärntillägg|kärntillägg]] som hjälper dig hitta data i ditt Obsidian-valv genom att använda söktermer och operatorer för att begränsa resultaten.
+Sök är ett [[Kärntillägg|grundtillägg]] som hjälper dig hitta data i ditt Obsidian-valv genom att använda söktermer och operatorer för att begränsa resultaten.
 
 Som standard hittar du Sök i vänster sidofält ![[lucide-search.svg#icon]]. Du kan också öppna Sök genom att trycka på `Ctrl+Shift+F` (Windows/Linux) eller `Command+Shift+F` (macOS).
+
+Om du bara vill söka i den aktiva anteckningen, använd [[Sök och ersätt]].
 
 - **Sök markerad text**: Om du markerar text i redigeraren och öppnar Sök med tangentbordsgenvägen visar Sök sökresultaten för den markerade texten.
 - **Sök bland senaste söktermer**: Öppna Sök med en tom sökterm för att lista senaste söktermer. Klicka på någon av dem för att använda söktermen igen.
@@ -53,8 +55,8 @@ För att filtrera resultat med operatorerna mindre än (`<`) och större än (`>
 - `meeting [duration:<5]` returnerar filer där meeting finns och duration är mindre än 5.
 - `meeting [duration:>5]` returnerar filer där meeting finns och duration är större än 5.
 
-> [!tip]- Förklara sökterm
-> Om du behöver felsöka en komplex sökterm kan du klicka på **Förklara sökterm** i Sök för att få en förklaring av din sökterm.
+> [!tip]- Förklara söktermer
+> För att felsöka en komplex sökning, välj **Fler alternativ** ![[lucide-more-horizontal.svg#icon]] intill sökfältet och välj sedan **Förklara sökterm**. På mobilen finns menyn intill vyväxlaren i sidofältet.
 
 ## Sökoperatorer
 
@@ -96,13 +98,13 @@ Använd `null` som värde för att hitta egenskaper som inte har något värde:
 > [!info]+ Tomma värden
 > Operatorn `null` fungerar när en egenskap är tom (t.ex. `aliases: `), men inte när egenskapen innehåller tomma citattecken (`""`) eller tomma hakparenteser (`[]`).
 
-Både egenskap och värde tillåter underfrågor, som parenteser för gruppering, operatorn `OR`, dubbla citattecken för exakt matchning och regex.
+Både egenskap och värde tillåter underfrågor, som parenteser för gruppering, operatorn `OR`, dubbla citattecken för exakt matchning och reguljära uttryck.
 
 - `[status:Draft OR Published]` returnerar filer där egenskapsvärdet `status` är `Draft` eller `Published`
 
 ## Ändra skiftlägeskänslighet
 
-Som standard är söktermer inte skiftlägeskänsliga. Om du vill söka efter exakt skiftläge i din sökterm, välj **Matcha skiftläge** ![[obsidian-icon-upper-lowercase.svg#icon]] inuti sökfältet.
+Som standard är söktermer inte skiftlägeskänsliga. Om du vill söka efter exakt skiftläge i din sökterm, välj **Matcha skiftläge** ![[obsidian-icon-upper-lowercase.svg#icon]] inuti sökfältet. Du hittar också alternativet under **Fler alternativ** ![[lucide-more-horizontal.svg#icon]].
 
 Denna inställning kan växlas. Om ikonen **Matcha skiftläge** är markerad betyder det att du för närvarande gör en skiftlägeskänslig sökning.
 
@@ -110,10 +112,11 @@ Denna inställning kan växlas. Om ikonen **Matcha skiftläge** är markerad bet
 
 1. Ange en [[#Söktermer|sökterm]].
 2. Under sökfältet, välj rullgardinsmenyn till höger.
-3. Välj den sorteringsordning du vill ha. Standard är "Sortera efter filnamn (A till Ö)".
+3. Välj den sorteringsordning du vill ha. Standard är "Relevans".
 
 Följande alternativ är tillgängliga:
 
+- Relevans
 - Sortera efter filnamn (A till Ö)
 - Sortera efter filnamn (Ö till A)
 - Sortera efter redigeringstid (ny till gammal)
@@ -137,20 +140,22 @@ Du kan till och med kombinera reguljära uttryck med sökoperatorer:
 
 - `path:/\d{4}-\d{2}-\d{2}/` returnerar filer med ett datum i filsökvägen.
 
-För mer information om hur du skriver reguljära uttryck, se FreeCodeCamps [Practical Regex guide](https://www.freecodecamp.org/news/practical-regex-guide-with-real-life-examples/) eller Mozillas [Regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions).
+För mer information om hur du skriver reguljära uttryck, se FreeCodeCamps [Praktisk guide till reguljära uttryck](https://www.freecodecamp.org/news/practical-regex-guide-with-real-life-examples/) eller Mozillas [Reguljära uttryck](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions).
 
 > [!info]+ JavaScript-baserade reguljära uttryck
 > Reguljära uttryck finns i olika varianter som kan se olika ut. Obsidian använder JavaScript-baserade reguljära uttryck.
 
 ## Konfigurera sökinställningar
 
-För att konfigurera Sök, välj **Sökinställningar** ![[lucide-sliders-horizontal.svg#icon]] på höger sida av sökfältet för att se växlarna.
+För att konfigurera Sök, välj **Fler alternativ** ![[lucide-more-horizontal.svg#icon]] intill sökfältet. På mobilen finns menyn intill vyväxlaren i sidofältet.
 
-| Inställning              | Beskrivning                                                                 |
-|--------------------------|-----------------------------------------------------------------------------|
-| **Förklara sökterm**     | Bryter ner söktermerna och förklarar dem i oformaterad text.                 |
-| **Kollapsa resultat**    | Växlar om söksammanhanget ska visas.                                        |
-| **Visa mer sammanhang**  | Expanderar sökresultatet för att visa mer text runt matchningen.            |
+| Inställning             | Beskrivning                                                                    |
+|-------------------------|--------------------------------------------------------------------------------|
+| **Matcha skiftläge**    | Hittar bara text med samma skiftläge.                                          |
+| **Vik in resultat**     | Döljer den matchande texten under varje filnamn.                                |
+| **Visa mer sammanhang** | Visar mer text runt varje matchning.                                           |
+| **Förklara sökterm**    | Förklarar din sökterm i oformaterad text.                                       |
+| **Sortera**             | Ändrar [[#Ändra sorteringsordning för resultat\|sorteringsordningen för resultaten]]. |
 
 ## Bädda in sökresultat i en anteckning
 

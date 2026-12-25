@@ -11,14 +11,13 @@ Gdy wybierasz notatkę, z którą chcesz scalić, możesz wybrać jedną z nast�
 
 - `Enter`: Dodaje notatkę źródłową na _końcu_ notatki docelowej.
 - `Shift+Enter`: Dodaje notatkę źródłową na _początku_ notatki docelowej.
-- `Ctrl+Enter` (lub `Cmd+Enter` na macOS): Tworzy nową notatkę z zawartością notatki źródłowej.
 
 Aby scalić aktywną notatkę z inną notatką w sejfie:
 
 **Przeglądarka plików**
 
 1. W przeglądarce plików kliknij prawym przyciskiem myszy notatkę, którą chcesz scalić.
-2. Kliknij **Scal cały plik z...**.
+2. Kliknij **Scal plik z...**.
 3. Wybierz notatkę, z którą chcesz scalić.
 4. Kliknij **Scal**, aby potwierdzić.
 
@@ -29,8 +28,16 @@ Aby scalić aktywną notatkę z inną notatką w sejfie:
 3. Wybierz notatkę, z którą chcesz scalić.
 4. Kliknij **Scal**, aby potwierdzić.
 
+Przed scaleniem Edytor notatek prosi o potwierdzenie i informuje, co stanie się z notatką źródłową. Aby zachować obie notatki i umieścić ich połączoną zawartość w osobnej notatce, wybierz **Do nowej notatki** zamiast **Scal**.
+
 > [!tip] Wskazówka
-> Domyślnie Kompozytor notatek prosi o potwierdzenie przed scaleniem notatek. Jeśli wyłączysz potwierdzenie i scalasz notatkę przez pomyłkę, nadal możesz ją odzyskać za pomocą wtyczki [[Odzyskiwanie plików]].
+> Jeśli scalisz notatkę przez pomyłkę, możesz ją odzyskać za pomocą wtyczki [[Odzyskiwanie plików]].
+
+### Scalanie kilku notatek
+
+1. W eksploratorze plików zaznacz co najmniej dwie notatki. Przytrzymaj `Alt` (lub `Option` na macOS), aby zaznaczać je pojedynczo, albo `Shift`, aby zaznaczyć zakres.
+2. Kliknij zaznaczenie prawym przyciskiem myszy, a następnie wybierz **Scal N notatek**, gdzie N to liczba zaznaczonych notatek.
+3. Wybierz **Scal**, aby połączyć notatki w pierwszej zaznaczonej notatce, lub **Do nowej notatki**, aby połączyć je w nowej notatce i zachować oryginały.
 
 ## Wyodrębnianie notatki
 

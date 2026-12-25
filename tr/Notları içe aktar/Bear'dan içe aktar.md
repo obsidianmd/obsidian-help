@@ -12,33 +12,33 @@ Obsidian, Bear'ın yedekleme biçimleri olan `.bear2bk` veya `ApplicationData.zi
 ### iOS
 
 1. Bear'ı açın.
-2. **Settings** → **Advanced** → **Share Application Data** yolunu izleyin.
+2. **Ayarlar** → **Gelişmiş** → **Uygulama Verilerini Paylaş** yolunu izleyin.
 3. Yedek dosyanız için bir konum seçin.
 4. Artık tüm notlarınızı içeren bir `ApplicationData.zip` dosyanız olmalıdır.
 
 ### macOS
 
 1. Bear'ı açın.
-2. **File** → **Backup notes** yolunu izleyin.
+2. **Dosya** → **Notları yedekle** yolunu izleyin.
 3. Yedek dosyanız için bir konum seçin.
-4. **Export notes**'a tıklayın.
+4. **Notları dışa aktar**'a tıklayın.
 5. Artık tüm notlarınızı içeren bir `.bear2bk` dosyanız olmalıdır.
 
 ## Bear verilerinizi Obsidian'a içe aktarın
 
-Resmi Obsidian [[İçe aktarıcı]] eklentisine ihtiyacınız olacak, [buradan indirebilirsiniz](obsidian://show-plugin?id=obsidian-importer).
+Resmi Obsidian [[İçe aktarıcı]] eklentisine ihtiyacınız olacak, [buradan yükleyebilirsiniz](obsidian://show-plugin?id=obsidian-importer).
 
 1. **[[Ayarlar]]**'ı açın.
-2. **Topluluk Eklentileri**'ne gidin ve [İçe aktarıcı'yı indirin](obsidian://show-plugin?id=obsidian-importer).
+2. **Topluluk Eklentileri**'ne gidin ve [İçe aktarıcı'yı yükleyin](obsidian://show-plugin?id=obsidian-importer).
 3. İçe aktarıcı eklentisini etkinleştirin.
-4. Komut paleti veya araç çubuğu simgesini kullanarak **İçe aktarıcı** eklentisini açın.
-5. **Biçimlendirme** altında **Bear (.bear2bk, .zip)** seçeneğini belirleyin.
+4. Ayarlar'dan veya [[Komut Paleti]]'ni kullanarak İçe aktarıcı'yı açın.
+5. **Dosya biçimi** altında **Bear (.bear2bk, .zip)** seçeneğini belirleyin.
 6. Bear yedek dosyanızın konumunu seçin.
-7. Oluşturulan şablonu incelemek ve notlarınızdan önizleme örneklerini görmek için **İçe aktar**'ı seçin.
+7. Oluşturulan şablonu incelemek ve notlarınızdan örnekleri önizlemek için **İçe aktar**'ı seçin.
 8. Tekrar **İçe aktar**'ı seçin ve içe aktarma işleminin tamamlanmasını bekleyin.
 
 ## Şablonlar
 
 Bear verilerinizin nasıl içe aktarılacağını tam olarak yapılandırmak için [[İçe aktarıcı şablonları|İçe aktarıcı şablonlarını]] kullanın.
 
-![[İçe aktarıcı şablonları#Variables]]
+![[İçe aktarıcı şablonları#Değişkenler]]

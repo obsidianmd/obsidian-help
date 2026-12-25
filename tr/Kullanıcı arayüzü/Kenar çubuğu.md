@@ -6,7 +6,7 @@ description: Obsidian'ın sol ve sağ kenar çubukları ile sekmeleri ve sekme g
 ---
 Obsidian'ın iki kenar çubuğu vardır: sol kenar çubuğu ve sağ kenar çubuğu. Kenar çubukları, [[Geri Bağlantılar]], [[Giden bağlantılar]] ve [[Dosya Gezgini]] gibi eklentiler tarafından oluşturulan sekmeleri barındırır. Masaüstünde, notları kenar çubuğuna sürükleyerek ana düzenleyicinizin yanında görünür tutabilirsiniz.
 
-Masaüstünde ve daha büyük tabletlerde, sol kenar çubuğu [[Araç çubuğu]]nu içerir. Mobilde ve daha küçük tabletlerde, kenar çubukları [[#Gizli kenar çubuklarını açma|varsayılan olarak daraltılmıştır]].
+Masaüstünde ve daha büyük tabletlerde, sol kenar çubuğu [[Araç çubuğu|Şerit]]i de gösterebilir. Mobilde ve daha küçük tabletlerde, kenar çubukları [[#Gizli kenar çubuklarını açma|varsayılan olarak daraltılmıştır]].
 
 ## Gizli kenar çubuklarını açma
 
@@ -18,15 +18,15 @@ Masaüstünde ve daha büyük tabletlerde, daraltılmış bir kenar çubuğunu a
 
 Mobilde ve daha küçük tabletlerde, gizli kenar çubuklarını aşağıdaki yollarla açabilirsiniz:
 
-- Sola veya sağa kaydırma
-- Sol genişletme ![[obsidian-icon-side-bar-left.svg#icon]] simgesini seçme (yalnızca sol kenar çubuğu)
-- *Sol kenar çubuğunu değiştir* veya *Sağ kenar çubuğunu değiştir* [[Komut Paleti]] seçeneklerini kullanma.
+- Sol kenar çubuğu için sağa, sağ kenar çubuğu için sola kaydırma
+- Ekranın üst kısmındaki sol genişletme ![[obsidian-icon-side-bar-left.svg#icon]] veya sağ genişletme ![[obsidian-icon-side-bar-right.svg#icon]] simgesini seçme
+- *Sol kenar çubuğunu aç/kapat* veya *Sağ kenar çubuğunu aç/kapat* [[Komut Paleti]] seçeneklerini kullanma.
 
 ## Sekmeler
 
 Varsayılan olarak, eklentiler yeni [[#Sekme grupları]] yerine yeni sekmeler oluşturur.
 
-Simgeye tıklayarak sekmeler arasında geçiş yapabilirsiniz. Sekmeleri tanımanıza yardımcı olmak için bir araç ipucu görünür.
+Simgeyi seçerek sekmeler arasında geçiş yapabilirsiniz. Sekmeleri tanımanıza yardımcı olmak için bir araç ipucu görünür.
 
 Her panelde, herhangi bir anda yalnızca bir sekme görebilirsiniz. Bazı eylemler bir sekmeyi otomatik olarak görünür hale getirir. Örneğin, bir etiket seçtiğinizde sekme açılır.
 
@@ -34,7 +34,7 @@ Her panelde, herhangi bir anda yalnızca bir sekme görebilirsiniz. Bazı eyleml
 
 Kenar çubuklarınıza sekme eklemenin birkaç yolu vardır:
 
-- **Bir eklentiyi etkinleştirin**: Birçok eklenti etkinleştirildiğinde otomatik olarak kenar çubuğu sekmeleri oluşturur. **Ayarlar → Topluluk Eklentileri** (veya **Yerleşik Eklentiler**) bölümüne gidin ve istediğiniz sekme için eklentiyi etkinleştirin.
+- **Bir eklentiyi etkinleştirin**: Birçok eklenti etkinleştirildiğinde otomatik olarak kenar çubuğu sekmeleri oluşturur. **Ayarlar → Topluluk Eklentileri** (veya **Çekirdek Eklentiler**) bölümüne gidin ve istediğiniz sekme için eklentiyi etkinleştirin.
 - **Bir komut çalıştırın**: Belirli sekmeleri açan komutları aramak için [[Komut Paleti]]ni kullanın. Örneğin, bu sekmeleri açmak için "Geri Bağlantılar" veya "Giden bağlantılar" araması yapın.
 - **Bir notu sürükleyin** (yalnızca masaüstü): Masaüstünde, [[Dosya Gezgini]]nden veya bir düzenleyici sekmesinden bir notu kenar çubuğuna sürükleyerek orada açabilirsiniz.
 
@@ -61,7 +61,7 @@ Kenar çubuğundaki sabitlenmiş bir sekmenin davranışı, içerik türüne ba�
 - **Notlar ve Tabanlar**: Sabitlenmiş bir not veya taban sekmesi yerinde kalır. Yeni notlar, sabitlenmiş sekmenin yerini almak yerine ana düzenleyicide ayrı sekmeler olarak açılır.
 - **Paneller** ([[Geri Bağlantılar]] veya [[Giden bağlantılar]] gibi): Sabitlenmiş bir panel, en son seçilen nota odaklı kalır. Farklı bir not seçmek sabitlenmiş paneli güncellemez.
 
-Ana düzenleyicide sekme sabitleme hakkında bilgi için [[Sekmeler#Sekme sabitleme|Sekme sabitleme]] bölümüne bakın.
+Ana düzenleyicide sekme sabitleme hakkında bilgi için [[Sekmeler#Bir sekmeyi sabitleme|Bir sekmeyi sabitleme]] bölümüne bakın.
 
 ## Sekme grupları
 

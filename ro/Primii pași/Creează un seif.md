@@ -14,7 +14,8 @@ Pentru a crea un seif nou și gol:
 1. În dreptul opțiunii **Creați un seif nou**, apăsați **Creare**.
 2. La **Numele seifului**, introduceți numele seifului dumneavoastră.
 3. Apăsați **Răsfoire** pentru a selecta unde va fi creat noul dumneavoastră seif.
-4. Apăsați **Creare**.
+4. Pentru a reutiliza setările, modulele, temele, fragmentele CSS și combinațiile de taste dintr-un alt seif, selectați **Setări dintr-un seif**, apoi alegeți seiful. Această opțiune apare dacă aveți deja un seif pe acest computer.
+5. Apăsați **Creează seiful**.
 
 ## Deschideți un director existent
 

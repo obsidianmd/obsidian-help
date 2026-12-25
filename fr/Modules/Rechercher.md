@@ -6,11 +6,13 @@ mobile: true
 aliases:
   - Modules/Search
   - Plugins/Search
-localized: 2026-03-18
+localized: 2026-03-18T00:00:00.000Z
 ---
 Rechercher est un [[Modules principaux|module principal]] qui vous aide à trouver des données dans votre coffre Obsidian en utilisant des termes de recherche et des opérateurs pour affiner les résultats.
 
 Par défaut, vous pouvez trouver Rechercher dans la barre latérale gauche ![[lucide-search.svg#icon]]. Vous pouvez également ouvrir Rechercher en appuyant sur `Ctrl+Shift+F` (Windows/Linux) ou `Command+Shift+F` (macOS).
+
+Pour rechercher uniquement dans la note active, utilisez [[Trouver et remplacer]].
 
 - **Rechercher le texte sélectionné** : Si vous sélectionnez du texte dans l'éditeur et ouvrez Rechercher avec le raccourci clavier, Rechercher vous affiche les résultats pour le texte sélectionné.
 - **Rechercher des termes récents** : Ouvrez Rechercher avec un terme de recherche vide pour lister les termes de recherche récents. Cliquez sur l'un d'entre eux pour réutiliser le terme de recherche.
@@ -20,10 +22,10 @@ Par défaut, vous pouvez trouver Rechercher dans la barre latérale gauche ![[lu
 
 ## Termes de recherche
 
-Un terme de recherche est le mot ou la phrase que vous saisissez dans le champ de recherche. Apprendre à écrire des termes de recherche efficacement peut vous aider à trouver rapidement ce que vous cherchez, même dans de grands coffres. Obsidian recherche uniquement dans le contenu des notes et des canvas.
+Un terme de recherche est le mot ou la phrase que vous saisissez dans le champ de recherche. Apprendre à écrire des termes de recherche efficacement peut vous aider à trouver rapidement ce que vous cherchez, même dans de grands coffres. Obsidian recherche uniquement dans le contenu des notes et des fichiers Canvas.
 
 > [!tip]- Rechercher des chemins et noms de fichiers
-> Par défaut, vous ne pouvez rechercher que les chemins et noms de fichiers des notes et des canvas. Pour rechercher un chemin ou un nom de fichier de n'importe quel fichier dans le coffre, utilisez l'opérateur `path` ou `file`.
+> Par défaut, vous ne pouvez rechercher que les chemins et noms de fichiers des notes et des fichiers Canvas. Pour rechercher un chemin ou un nom de fichier de n'importe quel fichier dans le coffre, utilisez l'opérateur `path` ou `file`.
 
 Chaque mot du terme de recherche est mis en correspondance indépendamment dans chaque fichier. Pour rechercher une expression exacte, entourez-la de guillemets, par exemple `"star wars"`. Pour rechercher du texte entre guillemets au sein d'une expression exacte, vous pouvez _échapper_ les guillemets en ajoutant une barre oblique inverse (`\`) devant le guillemet, par exemple `"they said \"hello\" to each other"`.
 
@@ -57,8 +59,8 @@ Pour filtrer les résultats en utilisant les opérateurs inférieur à (`<`) et 
 - `meeting [duration:<5]` retourne les fichiers où meeting est présent et duration est inférieur à 5.
 - `meeting [duration:>5]` retourne les fichiers où meeting est présent et duration est supérieur à 5.
 
-> [!tip]- Expliquer le terme de recherche
-> Si vous devez résoudre un problème avec un terme de recherche complexe, vous pouvez cliquer sur **Expliquer le terme de recherche** dans Rechercher pour obtenir une explication de votre terme de recherche.
+> [!tip]- Expliquer les termes de recherche
+> Pour résoudre un problème avec une recherche complexe, sélectionnez **Plus d'options** ![[lucide-more-horizontal.svg#icon]] à côté du champ de recherche, puis sélectionnez **Expliquer les termes de recherche**. Sur mobile, le menu se trouve à côté du sélecteur de vue de la barre latérale.
 
 ## Opérateurs de recherche
 
@@ -106,7 +108,7 @@ La propriété et la valeur acceptent toutes deux des sous-requêtes, comme les 
 
 ## Modifier la sensibilité à la casse
 
-Par défaut, les termes de recherche ne sont pas sensibles à la casse. Si vous souhaitez rechercher la casse exacte de votre terme de recherche, sélectionnez **Respecter la casse** ![[obsidian-icon-upper-lowercase.svg#icon]] dans la barre de recherche.
+Par défaut, les termes de recherche ne sont pas sensibles à la casse. Si vous souhaitez rechercher la casse exacte de votre terme de recherche, sélectionnez **Respecter la casse** ![[obsidian-icon-upper-lowercase.svg#icon]] dans le champ de recherche. Vous pouvez également trouver cette option dans **Plus d'options** ![[lucide-more-horizontal.svg#icon]].
 
 Ce paramètre peut être basculé. Si l'icône **Respecter la casse** est mise en surbrillance, cela signifie que vous effectuez actuellement une recherche sensible à la casse.
 
@@ -114,22 +116,23 @@ Ce paramètre peut être basculé. Si l'icône **Respecter la casse** est mise e
 
 1. Saisissez un [[#Termes de recherche|terme de recherche]].
 2. Sous le champ de recherche, sélectionnez le menu déroulant à droite.
-3. Sélectionnez l'ordre de tri souhaité. Par défaut : « Nom de fichier (A à Z) ».
+3. Sélectionnez l'ordre de tri souhaité. Par défaut : « Pertinence ».
 
 Les options suivantes sont disponibles :
 
+- Pertinence
 - Nom de fichier (A à Z)
 - Nom de fichier (Z à A)
-- Date de modification (récent à ancien)
-- Date de modification (ancien à récent)
-- Date de création (récent à ancien)
-- Date de création (ancien à récent)
+- Date de modification (plus récent au plus ancien)
+- Date de modification (plus ancien au plus récent)
+- Date de création (plus récent au plus ancien)
+- Date de création (plus ancien au plus récent)
 
 ## Copier les résultats de recherche
 
 1. Saisissez un [[#Termes de recherche|terme de recherche]].
 2. Sous le champ de recherche, sélectionnez l'icône des trois points à côté du nombre de résultats.
-3. Sélectionnez **Copier les résultats de recherche**.
+3. Sélectionnez **Copier le résultat de la recherche**.
 
 ## Utiliser des expressions régulières
 
@@ -148,13 +151,15 @@ Pour plus d'informations sur l'écriture d'expressions régulières, consultez l
 
 ## Configurer les paramètres de recherche
 
-Pour configurer Rechercher, sélectionnez **Paramètres de recherche** ![[lucide-sliders-horizontal.svg#icon]] sur le côté droit de la barre de recherche pour voir les options.
+Pour configurer Rechercher, sélectionnez **Plus d'options** ![[lucide-more-horizontal.svg#icon]] à côté du champ de recherche. Sur mobile, le menu se trouve à côté du sélecteur de vue de la barre latérale.
 
-| Paramètre                 | Description                                                                 |
-|-------------------------|-----------------------------------------------------------------------------|
-| **Expliquer le terme de recherche** | Décompose les termes de recherche et les explique en texte brut.                 |
-| **Réduire les résultats**    | Active ou désactive l'affichage du contexte de recherche.                                 |
-| **Afficher plus de contexte**   | Développe le résultat de recherche pour afficher plus de texte autour de la correspondance.               |
+| Paramètre                         | Description                                                                             |
+|-----------------------------------|-----------------------------------------------------------------------------------------|
+| **Respecter la casse**            | Trouve uniquement le texte dont la casse correspond à celle du terme de recherche.       |
+| **Réduire les résultats**         | Masque le texte correspondant sous chaque nom de fichier.                               |
+| **Afficher plus de contexte**    | Affiche davantage de texte autour de chaque correspondance.                             |
+| **Expliquer les termes de recherche** | Explique votre terme de recherche en texte brut.                                    |
+| **Trier**                        | Modifie l'[[#Modifier l'ordre de tri des résultats\|ordre des résultats]].                |
 
 ## Intégrer les résultats de recherche dans une note
 

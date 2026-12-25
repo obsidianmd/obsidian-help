@@ -47,14 +47,14 @@ Ansichten können mit verschiedenen Layouts angezeigt werden, darunter ![[lucide
 | [[Tabelle]]      | Dateien als Zeilen in einer Tabelle anzeigen. Spalten werden aus [[Eigenschaften]] in deinen Notizen befüllt.                         | 1.9         |
 | [[Galerie]]       | Dateien als Raster anzeigen. Ermöglicht galerieartige Ansichten mit Bildern.                                                          | 1.9         |
 | [[Liste]]          | Dateien als [[Grundlegende Formatierungssyntax#Listen\|Liste]] mit Aufzählungszeichen oder nummerierten Markern anzeigen.             | 1.10        |
-| [[Kanban-Ansicht\|Kanban]] | Dateien als Karten anzeigen, die in Spalten basierend auf einer gruppierten Eigenschaft organisiert sind.                     | 1.14        |
+| [[Kanban-Sicht\|Kanban]] | Dateien als Karten anzeigen, die in Spalten basierend auf einer gruppierten Eigenschaft organisiert sind.                     | 1.14        |
 | [[Karte]]          | Dateien als Pins auf einer interaktiven Karte anzeigen. Erfordert die Karten-Erweiterung.                                             | 1.10        |
 
 ## Filter
 
 Öffne das Menü ![[lucide-list-filter.svg#icon]] **Filter** am oberen Rand einer Basis, um Filter hinzuzufügen.
 
-Eine Basis ohne Filter zeigt alle Dateien in deinem Vault an. Filter grenzen die Ergebnisse ein, sodass nur Dateien angezeigt werden, die bestimmte Kriterien erfüllen. Du kannst beispielsweise Filter verwenden, um nur Dateien mit einem bestimmten [[Tag-Übersicht|Tag]] oder innerhalb eines bestimmten Ordners anzuzeigen. Viele Filtertypen stehen zur Verfügung.
+Eine Basis ohne Filter zeigt alle Dateien in deinem Vault an. Filter grenzen die Ergebnisse ein, sodass nur Dateien angezeigt werden, die bestimmte Kriterien erfüllen. Du kannst beispielsweise Filter verwenden, um nur Dateien mit einem bestimmten [[Tags|Tag]] oder innerhalb eines bestimmten Ordners anzuzeigen. Viele Filtertypen stehen zur Verfügung.
 
 Filter können auf alle Ansichten in einer Basis angewendet werden, oder nur auf eine einzelne Ansicht, indem du aus den beiden Abschnitten im Menü ![[lucide-list-filter.svg#icon]] **Filter** auswählst.
 
@@ -65,7 +65,7 @@ Filter können auf alle Ansichten in einer Basis angewendet werden, oder nur auf
 
 Filter haben drei Komponenten:
 
-1. **Eigenschaft** — ermöglicht die Auswahl einer [[Eigenschaften|Eigenschaft]] in deinem Vault, einschließlich [[Bases-Syntax#Dateieigenschaften|Dateieigenschaften]].
+1. **Eigenschaft** — ermöglicht die Auswahl einer [[Eigenschaften|Eigenschaft]] in deinem Vault, einschließlich [[Bases-Syntax#Datei-Eigenschaften|Dateieigenschaften]].
 2. **Operator** — ermöglicht die Auswahl, wie die Bedingungen verglichen werden. Die Liste der verfügbaren Operatoren hängt vom Eigenschaftentyp ab (Text, Datum, Zahl usw.)
 3. **Wert** — ermöglicht die Auswahl des Werts, mit dem verglichen wird. Werte können Mathe und [[Funktionen]] enthalten.
 

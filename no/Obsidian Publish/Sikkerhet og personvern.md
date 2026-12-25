@@ -13,7 +13,7 @@ For forbedret tilgangskontroll på publish-nettstedet ditt kan du legge til et n
 
 ### Legg til et nettstedspassord
 
-1. I verktøylinjen, til venstre i applikasjonsvinduet, klikk **Publiser endringer** ![[lucide-send.svg#icon]].
+1. Åpne [[Kommandovelger]] og kjør **Publiser: Publiser endringer...**.
 2. I dialogboksen **Publiser endringer**, klikk **Endre nettstedsalternativer** ![[lucide-cog.svg#icon]].
 3. Under **Andre nettstedsinnstillinger**, ved siden av **Passord**, klikk **Administrer**.
 4. Klikk **Nytt passord**.
@@ -23,7 +23,7 @@ For forbedret tilgangskontroll på publish-nettstedet ditt kan du legge til et n
 
 ### Fjern et nettstedspassord
 
-1. I verktøylinjen, til venstre i applikasjonsvinduet, klikk **Publiser endringer** ![[lucide-send.svg#icon]].
+1. Åpne [[Kommandovelger]] og kjør **Publiser: Publiser endringer...**.
 2. I dialogboksen **Publiser endringer**, klikk **Endre nettstedsalternativer** ![[lucide-cog.svg#icon]].
 3. Under **Andre nettstedsinnstillinger**, ved siden av **Passord**, klikk **Administrer**.
 5. Klikk kryss-ikonet ved siden av passordet du vil slette.

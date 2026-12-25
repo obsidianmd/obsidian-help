@@ -8,7 +8,7 @@ Obsidian Sync bietet mehrere Elemente zur Anzeige des Sync-Status, hauptsächlic
 
 ## Sync-Statussymbol
 
-Das Sync-Statussymbol befindet sich in der [[Statusleiste]] in der Desktop-Version und in der [[Seitenleiste#Verborgene Seitenleisten öffnen|rechten Seitenleiste]] auf Mobilgeräten und Tablets. Das Symbol zeigt verschiedene Sync-Zustände an:
+Das Sync-Statussymbol befindet sich in der [[Statusleiste]] in der Desktop-Version und in der [[Seitenleiste#Nicht sichtbare Seitenleisten öffnen|rechten Seitenleiste]] auf Mobilgeräten und Tablets. Das Symbol zeigt verschiedene Sync-Zustände an:
 
 - ![[obsidian-icon-sync-synced.svg#icon]] **Synchronisiert**: Obsidian Sync hat deine Dateien vollständig synchronisiert. Dieses Symbol ist typischerweise grün.
 - ![[obsidian-icon-sync-syncing.svg#icon]] **Synchronisiert**: Obsidian aktualisiert gerade den Remote-Tresor. Dieses Symbol ist normalerweise lila.
@@ -112,7 +112,7 @@ Dieser Fehler kann in folgenden Fällen auftreten:
 2. Das Sync-Abonnement war länger als 30 Tage inaktiv, wodurch der Remote-Tresor entfernt wurde.
 3. Das Abonnement wurde gekündigt oder erstattet, was zur Löschung des Remote-Tresors führte.
 
-In diesen Fällen musst du die [[Obsidian Sync einrichten#Verbindung zu einem Remote-Tresor trennen|Verbindung zum Remote-Tresor trennen]] und [[Obsidian Sync einrichten#Einen neuen Remote-Tresor erstellen|einen neuen Remote-Tresor erstellen]], wobei du sicherstellst, dass deine lokalen Daten erhalten bleiben.
+In diesen Fällen musst du die [[Obsidian Sync einrichten#Von einem Remote-Tresor trennen|Verbindung zum Remote-Tresor trennen]] und [[Obsidian Sync einrichten#Einen neuen Remote-Tresor erstellen|einen neuen Remote-Tresor erstellen]], wobei du sicherstellst, dass deine lokalen Daten erhalten bleiben.
 
 **Failed to authenticate: Your subscription to Obsidian Sync has expired**  
 Dein Konto befindet sich nun in einem vollständig abgelaufenen Status, da wir die hinterlegte Zahlung nicht verarbeiten konnten.

@@ -204,17 +204,9 @@ date: 2020-08-21
 ---
 ```
 
-El selector de data segueix el format de data i hora per defecte del vostre sistema operatiu. Podeu canviar-lo a les preferències del sistema:
+A l'escriptori, escriviu una data o trieu-ne una del calendari. Al mòbil, Obsidian obre el selector de data del vostre dispositiu.
 
-> [!info]- Windows
-> **[[Configuració]] → Hora i idioma → Idioma i regió → Format regional → Canvia els formats**
-> 
-> ![[Windows-OS-DateTime.png#interface]]
-
-> [!info]- Mac OS
-> **Preferències del sistema → Idioma i regió → Format de data**
-> 
-> ![[Mac-OS-DateTime.png|450]]
+Les dates es mostren en el format del vostre sistema per defecte. Per canviar-lo, obriu **[[Configuració]] → General** i trieu un **Format de data**. Això només canvia com es mostren les dates, no com s'emmagatzemen. Consulteu [[Configuració#Formats]].
 
 Amb el connector [[Notes diàries]] activat, la propietat de data funcionarà addicionalment com un enllaç intern a la nota diària corresponent per a aquella data.
 
@@ -230,7 +222,7 @@ time: 2020-08-21T10:30:00
 ---
 ```
 
-Com les [[#Data|propietats de data]], el selector de data i hora segueix el format per defecte del vostre sistema operatiu. Podeu canviar-lo a les preferències del sistema.
+Com les [[#Data|propietats de data]], les dates i hores segueixen el format del vostre sistema per defecte. Canvieu-lo amb **Format de data** i **Format horari de 24 hores** a **[[Configuració]] → General**.
 
 ### Etiquetes
 
@@ -282,9 +274,9 @@ Les propietats per defecte següents es poden utilitzar amb [[Introducció a Obs
 | ------------- | ---------------------------------------------------------------------------------------------------------- |
 | `publish`     | Consulteu [[Publica el teu contingut#Seleccionar automàticament dades per publicar\|Seleccionar automàticament dades per publicar]]. |
 | `permalink`   | Consulteu [[Enllaços permanents\|Enllaços permanents]].                                                    |
-| `description` | Consulteu [[Previsualitzacions d'enllaços a xarxes socials#Description\|Descripció]].                      |
-| `image`       | Consulteu [[Previsualitzacions d'enllaços a xarxes socials#Image\|Imatge]].                                |
-| `cover`       | Consulteu [[Previsualitzacions d'enllaços a xarxes socials#Image\|Imatge]].                                |
+| `description` | Consulteu [[Previsualitzacions d'enllaços a xarxes socials#Descripció\|Descripció]].                      |
+| `image`       | Consulteu [[Previsualitzacions d'enllaços a xarxes socials#Imatge\|Imatge]].                                |
+| `cover`       | Consulteu [[Previsualitzacions d'enllaços a xarxes socials#Imatge\|Imatge]].                                |
 
 ### Propietats obsoletes
 

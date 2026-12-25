@@ -13,8 +13,8 @@ Chỉ những ghi chú bạn chọn xuất bản mới được gửi đến má
 
 ### Thêm mật khẩu trang web
 
-1. Trên thanh công cụ, ở bên trái cửa sổ ứng dụng, nhấp **Xuất bản thay đổi** ![[lucide-send.svg#icon]].
-2. Trong hộp thoại **Xuất bản thay đổi**, nhấp **Thay đổi cài đặt trang web** ![[lucide-cog.svg#icon]].
+1. Mở [[Khay lệnh|Bảng lệnh]] và chạy lệnh **Xuất bản: Xuất bản các thay đổi...**.
+2. Trong hộp thoại **Xuất bản các thay đổi**, nhấp **Thay đổi cài đặt trang web** ![[lucide-cog.svg#icon]].
 3. Trong mục **Các cài đặt khác của trang web**, bên cạnh **Mật khẩu trang web**, nhấp **Quản lý**.
 4. Nhấp **Mật khẩu mới**.
 5. Trong **Mật khẩu**, nhập mật khẩu cho trang web của bạn.
@@ -23,8 +23,8 @@ Chỉ những ghi chú bạn chọn xuất bản mới được gửi đến má
 
 ### Xóa mật khẩu trang web
 
-1. Trên thanh công cụ, ở bên trái cửa sổ ứng dụng, nhấp **Xuất bản thay đổi** ![[lucide-send.svg#icon]].
-2. Trong hộp thoại **Xuất bản thay đổi**, nhấp **Thay đổi cài đặt trang web** ![[lucide-cog.svg#icon]].
+1. Mở [[Khay lệnh|Bảng lệnh]] và chạy lệnh **Xuất bản: Xuất bản các thay đổi...**.
+2. Trong hộp thoại **Xuất bản các thay đổi**, nhấp **Thay đổi cài đặt trang web** ![[lucide-cog.svg#icon]].
 3. Trong mục **Các cài đặt khác của trang web**, bên cạnh **Mật khẩu trang web**, nhấp **Quản lý**.
 5. Nhấp biểu tượng dấu X bên cạnh mật khẩu bạn muốn xóa.
 
@@ -33,19 +33,19 @@ Chỉ những ghi chú bạn chọn xuất bản mới được gửi đến má
 
 Theo mặc định, Obsidian Publish **không** thu thập dữ liệu khách truy cập, lưu trữ cookie, hoặc xử lý thông tin cá nhân. Tuy nhiên, bạn có thể triển khai phân tích hoặc ghi nhật ký dữ liệu người dùng khác bằng cách [[Tùy chỉnh trang web của bạn|tùy chỉnh trang web của bạn]].
 
-Với tư cách là chủ sở hữu trang web, bạn có trách nhiệm tuân thủ GDPR và các quy định về quyền riêng tư trong khu vực của bạn. Điều này bao gồm việc tạo banner thông báo riêng, có thể được triển khai bằng publish.js, và thêm trang chính sách quyền riêng tư vào trang web của bạn.
+Với tư cách là chủ sở hữu trang web, bạn có trách nhiệm tuân thủ GDPR và các quy định về quyền riêng tư trong khu vực của bạn. Điều này bao gồm việc tạo biểu ngữ thông báo riêng, có thể được triển khai bằng publish.js, và thêm trang chính sách quyền riêng tư vào trang web của bạn.
 
 ## Truy cập
 
-Obsidian ký hợp đồng với [Cloudflare](https://www.cloudflare.com) để cung cấp dịch vụ lưu trữ cho các trang Publish. Các máy chủ được đặt tại San Francisco, CA.
+Obsidian ký hợp đồng với [Cloudflare](https://www.cloudflare.com) để cung cấp dịch vụ lưu trữ cho các trang Obsidian Publish. Các máy chủ được đặt tại San Francisco, CA.
 
 ### Quản lý truy cập Obsidian Publish trên mạng của bạn
 
 Để điều chỉnh quyền truy cập Obsidian Publish trên mạng của bạn, bạn cần quản lý các tên miền sau:
 
-- Frontend: `publish.obsidian.md`
-- Backend: `publish-main.obsidian.md`
+- Giao diện người dùng: `publish.obsidian.md`
+- Phía máy chủ: `publish-main.obsidian.md`
 
-Ngoài ra, các dịch vụ backend sử dụng các tên miền phụ sau: `publish-xx.obsidian.md`, trong đó `xx` là một số nằm trong khoảng từ `1 - 100`.
+Ngoài ra, các dịch vụ phía máy chủ sử dụng các tên miền phụ sau: `publish-xx.obsidian.md`, trong đó `xx` là một số nằm trong khoảng từ `1 - 100`.
 
 > [!tip] Nếu hệ thống tường lửa của bạn hỗ trợ, chúng tôi khuyến nghị thêm `publish-*.obsidian.md` vào danh sách cho phép để phù hợp với việc mở rộng liên tục các tên miền phụ của chúng tôi.

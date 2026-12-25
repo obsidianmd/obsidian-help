@@ -35,6 +35,8 @@ Hozzon létre beágyazott címkéket perjel (`/`) használatával a címke nevé
 - A [[Címke panel|Címke panelben]] a beágyazott címkék a szülő címkéjük alatt jelennek meg.
 - A [[Bevezetés a Bázisokba|Bázisokban]] a beágyazott címkéket a [[Függvények#hasTag|`hasTag`]] függvény felismeri, így a `file.hasTag("a")` egyaránt megfelel az `#a` és az `#a/b` címkéknek.
 
+Egy címke átnevezéséhez vagy másik címke alá helyezéséhez lásd: [[Címke panel#Címke átnevezése|Címke átnevezése]] és [[Címke panel#Címke beágyazása|Címke beágyazása]].
+
 ## Címkeformátum
 
 A címkékben az alábbi karaktereket használhatja:

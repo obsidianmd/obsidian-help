@@ -274,6 +274,10 @@ translation=Obsidian'ı indirin ve kurun
 original=iOS and iPadOS
 translation=iOS ve iPadOS
 
+[file.keyboard]
+original=Keyboard
+translation=Klavye
+
 [file.language]
 original=Language settings
 translation=Dil ayarları
@@ -305,6 +309,10 @@ translation=Daha fazla seçenek menüsü
 [file.multiple-cursors]
 original=Multiple cursors
 translation=Çoklu imleçler
+
+[file.navigation]
+original=Navigation
+translation=Navigasyon
 
 [file.obsidian]
 original=About Obsidian

@@ -16,20 +16,20 @@ Tarvitset virallisen Obsidianin [[Tuontityökalu]]-lisäosan, jonka voit [asenta
 1. Avaa **[[Asetukset]]**.
 2. Siirry kohtaan **Yhteisön lisäosat** ja [asenna Tuontityökalu](obsidian://show-plugin?id=obsidian-importer).
 3. Ota Tuontityökalu-lisäosa käyttöön.
-4. Avaa **Tuontityökalu**-lisäosa komentovalikon tai nauhavalikkon kuvakkeen kautta.
-5. Valitse kohdassa **Muotoilu** vaihtoehto **CSV (.csv).**
+4. Avaa Tuontityökalu asetuksista tai [[Komentovalikko|komentovalikosta]].
+5. Valitse kohdassa **Tiedoston muotoilu** vaihtoehto **CSV (.csv).**
 6. Valitse CSV-tiedostosi sijainti.
 7. Valitse **Tuo** määrittääksesi, miten CSV-tiedostosi data muunnetaan muistiinpanoiksi [[Määreet|määreineen]].
-8. Valitse **Jatka** tarkastellaksesi luotua pohjaa ja esikatselua rivien esimerkeistä.
+8. Valitse **Jatka** tarkastellaksesi luotua mallinetta ja esikatsellaksesi esimerkkejä riveistä.
 9. Valitse **Tuo** ja odota, kunnes tuonti on valmis.
 
 ## CSV-kenttien tuonnin määrittäminen
 
-Kenttien määritysvaiheessa voit valita, miten data tuodaan. Tuontityökalu luo pohjan CSV-otsikoista, käyttää ensimmäistä saraketta muistiinpanon alkuperäiseksi nimeksi ja luo määreen jokaiselle sarakkeelle.
+Kenttien määritysvaiheessa voit valita, miten data tuodaan. Tuontityökalu luo mallineen CSV-otsikoista, käyttää ensimmäistä saraketta muistiinpanon alkuperäiseksi nimeksi ja luo määreen jokaiselle sarakkeelle.
 
-## Pohjat
+## Mallineet
 
-Käytä [[Tuontimallineet|Tuontityökalun pohjia]] määrittääksesi tarkasti, miten datasi tuodaan.
+Käytä [[Tuontimallineet|tuontimallineita]] määrittääksesi tarkasti, miten datasi tuodaan.
 
 Jokainen CSV-sarake on käytettävissä sen otsikon kautta. Jos sarakkeella ei ole otsikkoa, Tuontityökalu käyttää automaattisesti luotua sarakkeen nimeä.
 

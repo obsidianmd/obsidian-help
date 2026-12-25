@@ -18,7 +18,7 @@ Bạn có thể tùy chỉnh trang web bằng cách [[Xuất bản nội dung c�
 - [Biến CSS cho Publish](https://docs.obsidian.md/Reference/CSS+variables/Publish/Publish) có thể được tìm thấy trên trang tài liệu của chúng tôi.
 - Vì Obsidian không hỗ trợ các tệp CSS hoặc JavaScript, bạn cần sử dụng ứng dụng khác để tạo và chỉnh sửa chúng.
 - Cả `publish.css` và `publish.js` phải được đặt trong thư mục gốc (`/`) của kho của bạn.
-- Theo mặc định, `publish.css` và `publish.js` không xuất hiện trong trình khám phá tệp, nhưng bạn vẫn có thể xuất bản chúng từ hộp thoại **Xuất bản các thay đổi**.
+- Theo mặc định, `publish.css` và `publish.js` không xuất hiện trong trình duyệt tệp, nhưng bạn vẫn có thể xuất bản chúng từ hộp thoại **Xuất bản các thay đổi**.
 - Để sử dụng JavaScript tùy chỉnh với `publish.js`, bạn cần [[Tên miền tùy chỉnh]].
 
 Đối với favicon, Obsidian Publish hỗ trợ các quy ước đặt tên sau, trong đó `32` đại diện cho kích thước biểu tượng tính bằng pixel:
@@ -43,7 +43,7 @@ Bạn có thể linh hoạt đặt favicon ở bất kỳ đâu trong kho, miễ
 
 Để sử dụng một trong các chủ đề cộng đồng cho trang web của bạn:
 
-1. Mở kho của bạn trong trình khám phá tệp mặc định của hệ điều hành.
+1. Mở kho của bạn trong trình duyệt tệp mặc định của hệ điều hành.
 2. Đi đến thư mục cài đặt của kho (mặc định: `.obsidian`).
 3. Mở thư mục `themes`.
 4. Sao chép tệp CSS của chủ đề bạn muốn sử dụng cho trang web.
@@ -60,21 +60,21 @@ Bạn có thể linh hoạt đặt favicon ở bất kỳ đâu trong kho, miễ
 > [!tip] Phát triển chủ đề
 > Không tìm được chủ đề phù hợp? Tìm hiểu cách [Xây dựng chủ đề Publish](https://docs.obsidian.md/Themes/Obsidian+Publish+themes/Build+a+Publish+theme) cho riêng bạn.
 
-## Bật các tính năng giao diện
+## Kích hoạt các tính năng giao diện
 
-Bạn có thể bật/tắt một số tính năng giao diện cho trang web của mình, chẳng hạn như chế độ xem đồ thị hoặc mục lục.
+Bạn có thể bật/tắt một số tính năng giao diện cho trang web của mình, chẳng hạn như chế độ xem biểu đồ hoặc mục lục.
 
 Duyệt các tính năng giao diện có sẵn trong các phần **Trải nghiệm đọc** và **Các thành phần** trong [[Quản lý trang web#Xem cài đặt trang web|cài đặt trang web]]
 
 ### Tùy chỉnh điều hướng
 
-Trong Obsidian Publish, bạn có khả năng tùy chỉnh thứ tự điều hướng và hiển thị các tệp và thư mục trong [[Trình quản lý tệp]] của Publish. Các mục điều hướng được liệt kê theo thứ tự xuất bản theo mặc định. Các ghi chú chưa xuất bản sẽ không xuất hiện trong bảng này.
+Trong Obsidian Publish, bạn có khả năng tùy chỉnh thứ tự điều hướng và cách hiển thị các tệp và thư mục trong [[Trình quản lý tệp]] của Publish. Các mục điều hướng được liệt kê theo thứ tự xuất bản theo mặc định. Các ghi chú chưa xuất bản sẽ không xuất hiện trong ngăn này.
 
 #### Truy cập tùy chọn Tùy chỉnh điều hướng
 
-1. Trong [[Thanh công cụ]], chọn **Xuất bản các thay đổi** ![[lucide-send.svg#icon]] hoặc mở [[Khay lệnh]] và gõ **Publish: Publish changes...**
+1. Mở [[Khay lệnh]] và chạy lệnh **Xuất bản: Xuất bản các thay đổi...**.
 2. Trong hộp thoại **Xuất bản các thay đổi**, chọn **Thay đổi cài đặt trang web** ![[lucide-cog.svg#icon]].
-3. Trong **Cài đặt thành phần**, bên cạnh **Tùy chỉnh điều hướng**, chọn nút **quản lý**.
+3. Trong **Cài đặt thành phần**, bên cạnh **Tùy chỉnh điều hướng**, chọn nút **Quản lý**.
 
 Một cửa sổ bật lên mới có tiêu đề **Điều hướng** sẽ xuất hiện trên cửa sổ **Thay đổi cài đặt trang web** của bạn.
 
@@ -98,7 +98,7 @@ Nếu có các ghi chú hoặc thư mục bạn đã xuất bản nhưng không 
 
 Publish sẽ gửi các thay đổi điều hướng của bạn đến trang web.
 
-> [!tip] Bạn có thể **Hiển thị các mục đã ẩn** bằng cách chọn hộp kiểm bên phải tiêu đề **Xem trước điều hướng**
+> [!tip] Bạn có thể bật **Hiển thị các mục đã ẩn** để xem các tệp đã ẩn bằng cách chọn hộp kiểm bên phải tiêu đề **Xem trước điều hướng**
 
 ## Câu hỏi thường gặp
 
@@ -112,5 +112,5 @@ Có.
 
 **Làm cách nào để hoàn nguyên các thay đổi này?**
 
-- **Thứ tự hiển thị**: Chọn biểu tượng **Khôi phục mặc định** (mũi tên xoay ngược chiều kim đồng hồ) bên cạnh **Thứ tự hiển thị các mục điều hướng**. Thao tác này sẽ khôi phục các mục điều hướng của bạn về thứ tự bảng chữ cái.
+- **Thứ tự hiển thị**: Chọn biểu tượng **Khôi phục mặc định** (mũi tên xoay ngược chiều kim đồng hồ) bên cạnh **Thứ tự hiển thị các mục điều hướng**. Thao tác này sẽ sắp xếp lại các mục điều hướng của bạn theo bảng chữ cái.
 - **Trạng thái ẩn**: Chọn biểu tượng **Khôi phục mặc định** (mũi tên xoay ngược chiều kim đồng hồ) bên cạnh **Ẩn trang hoặc thư mục trong điều hướng**. Thao tác này sẽ khôi phục các mục điều hướng đã ẩn của bạn về trạng thái hiển thị.

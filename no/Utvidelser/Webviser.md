@@ -25,4 +25,4 @@ Hvis du bruker tredjeparts Obsidian-utvidelser, anbefaler vi at du bruker din pr
 
 Webviser er basert på den samme [Chromium](https://developer.chrome.com/docs/apps/reference/webviewTag)-funksjonen som lar deg bygge inn nettsider i [[Canvas]]. Webviser har blitt [uavhengig revidert](https://obsidian.md/blog/cure53-second-client-audit/) for å verifisere at den er trygt implementert.
 
-Obsidian-utvidelser [[Utvidelsessikkerhet#Utvidelsesegenskaper|er ikke sandkassebaserte]] og har dyp kontroll over appen. Denne utformingen muliggjør kraftig funksjonalitet, men kommer også med sikkerhetsmessige avveininger. Mens Obsidian kjører, har tredjepartsutvidelser full tilgang til informasjonskapsler i Webviser.
+Obsidian-utvidelser [[Utvidelsessikkerhet#Utvidelsenes muligheter|er ikke sandkassebaserte]] og har dyp kontroll over appen. Denne utformingen muliggjør kraftig funksjonalitet, men kommer også med sikkerhetsmessige avveininger. Mens Obsidian kjører, har tredjepartsutvidelser full tilgang til informasjonskapsler i Webviser.

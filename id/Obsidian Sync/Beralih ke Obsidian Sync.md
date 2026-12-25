@@ -51,7 +51,7 @@ Sistem file Android sangat bervariasi antar perangkat, tetapi secara umum, ikuti
 
 Untuk memindahkan brankas iCloud yang ada ke perangkat Anda, ikuti langkah-langkah berikut:
 
-> [!note] Jika Anda sudah memiliki data di perangkat lain dan telah menyiapkan Obsidian Sync, disarankan untuk [[Menyiapkan Obsidian Sync#Sinkronkan brankas jarak jauh di perangkat lain|menyiapkan brankas lokal baru dari Sync]] sebagai gantinya.
+> [!note] Jika Anda sudah memiliki data di perangkat lain dan telah menyiapkan Obsidian Sync, disarankan untuk [[Menyiapkan Obsidian Sync#Sinkronisasi brankas jarak jauh di perangkat lain|menyiapkan brankas lokal baru dari Sync]] sebagai gantinya.
 
 - [[Cadangkan file Obsidian Anda|Cadangkan]] brankas Anda.
 - Buat brankas baru di perangkat Anda, pastikan **Save in iCloud Drive** dinonaktifkan.

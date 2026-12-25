@@ -19,6 +19,7 @@ Il parametro `action` è l'azione che si desidera eseguire. Le azioni disponibil
 - `unique` per creare una nuova nota univoca.
 - `search` per aprire una ricerca.
 - `choose-vault` per aprire il gestore delle casseforti.
+- `capture` per aprire Acquisizione rapida (solo mobile).
 
 > [!warning] Codifica
 > Assicurarsi che i valori siano correttamente codificati come URI. Ad esempio, i caratteri barra `/` devono essere codificati come `%2F` e i caratteri spazio devono essere codificati come `%20`.
@@ -158,6 +159,29 @@ L'azione `choose-vault` apre il [[Gestisci casseforti|gestore delle casseforti]]
 ### Esempi
 
 - `obsidian://choose-vault`
+
+## Acquisizione rapida
+
+L'azione `capture` apre [[Acquisizione rapida]] su mobile. Richiede iOS o iPadOS 26 o successivo, oppure Android 8.0 o successivo.
+
+### Esempi
+
+- `obsidian://capture`
+  Questo apre Acquisizione rapida per l'acquisizione di testo utilizzando l'ultima posizione di acquisizione usata.
+- `obsidian://capture?type=text&location=Inbox`
+  Questo apre Acquisizione rapida per l'acquisizione di testo nella posizione di acquisizione denominata `Inbox`.
+- `obsidian://capture?type=voice&location=Daily%20Notes`
+  Questo apre Acquisizione rapida e avvia l'acquisizione vocale nella posizione di acquisizione denominata `Daily Notes`.
+- `obsidian://capture?type=showNewLocation`
+  Questo apre Acquisizione rapida direttamente nel modulo per creare una nuova posizione di acquisizione.
+
+### Parametri
+
+- `type` (opzionale) determina la modalità di acquisizione.
+  - `type=text` (predefinito) apre l'acquisizione di testo.
+  - `type=voice` apre l'acquisizione vocale e avvia la registrazione.
+  - `type=showNewLocation` apre il modulo per creare una nuova posizione di acquisizione.
+- `location` (opzionale) il nome di una posizione di acquisizione salvata. Ignorato quando `type=showNewLocation`.
 
 ## Integrazione con Hook
 

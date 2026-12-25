@@ -9,7 +9,7 @@ En webbplats är en samling anteckningar som hostas av Obsidian Publish och är 
 
 > [!note] Antalet webbplatser du kan ha samtidigt bestäms av din Obsidian Publish-prenumeration. Innan du skapar en ny webbplats, se till att din prenumeration tillåter det.
 
-1. I ribbon, till vänster om appfönstret, klicka på **Publicera ändringar** ![[lucide-send.svg#icon]].
+1. Öppna [[Kommandopalett|kommandopaletten]] och kör **Publicera: Publicera ändringar ...**.
 2. Om du redan har en befintlig webbplats, klicka på **Byt webbplats** ![[lucide-repeat.svg#icon]].
 3. I **Webbplats-ID**, ange sökvägen du vill ha för din webbplats. Till exempel, en webbplats med ID:t `my-amazing-site` är tillgänglig från publish.obsidian.md/my-amazing-site.
 4. Klicka på **Skapa**.
@@ -18,20 +18,20 @@ En webbplats är en samling anteckningar som hostas av Obsidian Publish och är 
 
 > [!note] Anteckningar finns kvar i ditt valv även efter att du raderar en webbplats.
 
-1. I ribbon, till vänster om appfönstret, klicka på **Publicera ändringar** ![[lucide-send.svg#icon]].
+1. Öppna [[Kommandopalett|kommandopaletten]] och kör **Publicera: Publicera ändringar ...**.
 2. Klicka på **Byt webbplats** ![[lucide-repeat.svg#icon]].
 3. Klicka på **Radera webbplats** ![[lucide-x.svg#icon]] till höger om webbplatsen du vill radera.
 4. Klicka på **Radera** för att bekräfta.
 
 ## Växla mellan webbplatser
 
-1. I ribbon, till vänster om appfönstret, klicka på **Publicera ändringar** ![[lucide-send.svg#icon]].
+1. Öppna [[Kommandopalett|kommandopaletten]] och kör **Publicera: Publicera ändringar ...**.
 2. Klicka på **Byt webbplats** ![[lucide-repeat.svg#icon]].
 3. Klicka på **Välj** till höger om webbplatsen du vill växla till.
 
 ## Ändra webbplats-ID
 
-1. I ribbon, till vänster om appfönstret, klicka på **Publicera ändringar** ![[lucide-send.svg#icon]].
+1. Öppna [[Kommandopalett|kommandopaletten]] och kör **Publicera: Publicera ändringar ...**.
 2. Klicka på **Byt webbplats** ![[lucide-repeat.svg#icon]].
 3. Klicka på **Redigera webbplats-ID** ![[lucide-edit-3.svg#icon]] till höger om webbplatsen du vill redigera.
 4. I **Webbplats-ID**, ange det nya ID:t för din webbplats.
@@ -39,7 +39,7 @@ En webbplats är en samling anteckningar som hostas av Obsidian Publish och är 
 
 ## Visa webbplatsalternativ
 
-1. I ribbon, till vänster om appfönstret, klicka på **Publicera ändringar** ![[lucide-send.svg#icon]].
+1. Öppna [[Kommandopalett|kommandopaletten]] och kör **Publicera: Publicera ändringar ...**.
 2. I dialogrutan **Publicera ändringar**, klicka på **Ändra webbplatsalternativ** ![[lucide-cog.svg#icon]].
 
 ## Webbplatsalternativ
@@ -49,9 +49,9 @@ En webbplats är en samling anteckningar som hostas av Obsidian Publish och är 
 | Alternativ                             | Typ    | Beskrivning                                                                                                                        |
 | -------------------------------------- | ------ | ---------------------------------------------------------------------------------------------------------------------------------- |
 | Webbplatsnamn                          | Indata | Det publika namnet och titeln på din Obsidian Publish-webbplats.                                                                   |
-| Startsida fil                          | Indata | Platsen för Markdown-filen du vill använda som din landningssida.                                                                  |
+| Fil för startsidan                     | Indata | Platsen för Markdown-filen du vill använda som din landningssida.                                                                  |
 | Logotyp                                | Indata | Bilden du vill använda som din webbplatsbanner. Bilden måste [[Publicera ditt innehåll#Publicera anteckningar\|vara publicerad]]. |
-| Webbplats samarbete                    | Knapp  | Ange andra användare du vill ge åtkomst att redigera dina publicerade anteckningar. Användare måste ha ett Obsidian-konto.         |
+| Webbplatssamarbete                     | Knapp  | Ange andra användare du vill ge åtkomst att redigera dina publicerade anteckningar. Användare måste ha ett Obsidian-konto.         |
 | Anpassad domän                         | Knapp  | [[Anpassade domäner]]                                                                                                              |
 | Tillåt inte sökmotorindexering         | Växel  | Förhindra respektfulla sökmotorer från att crawla din webbplats genom att lägga till en `robots.txt`-fil.                          |
 
@@ -67,10 +67,10 @@ En webbplats är en samling anteckningar som hostas av Obsidian Publish och är 
 | Alternativ                      | Typ    | Beskrivning                                                                                                |
 |--------------------------------|--------|------------------------------------------------------------------------------------------------------------|
 | Visa förhandsvisning vid hovring | Växel  | Aktivera eller inaktivera sidförhandsvisning vid hovring över en aktiv, intern länk.                       |
-| Dölj sidtitel                  | Växel  | Aktivera eller inaktivera visning av den inbäddade rubriken för en publicerad anteckning.                  |
+| Dölj sidtitel                  | Växel  | Aktivera eller inaktivera visning av den inbäddade titeln för en publicerad anteckning.                   |
 | Läsbar radlängd               | Växel  | Aktivera eller inaktivera läsbar radlängd på din webbplats.                                                |
-| Stränga radbyten              | Växel  | Aktivera eller inaktivera visning av enkla radbyten på din webbplats.                                      |
-| Använd glidande fönster       | Växel  | Aktivera eller inaktivera [[Flikar#Stapla flikgrupper\|Staplade flikar]] på din webbplats.  |
+| Strikta radbyten              | Växel  | Aktivera eller inaktivera visning av enkla radbyten på din webbplats.                                      |
+| Stapla sidor                  | Växel  | Aktivera eller inaktivera [[Flikar#Stapla flikgrupper\|Staplade flikar]] på din webbplats.  |
 
 ### Komponenter
 
@@ -87,5 +87,5 @@ En webbplats är en samling anteckningar som hostas av Obsidian Publish och är 
 
 | Alternativ                          | Typ    | Beskrivning                                                                                                                          |
 | ----------------------------------- | ------ | ------------------------------------------------------------------------------------------------------------------------------------ |
-| Lösenord                            | Knapp  | [[Obsidian Publish/Säkerhet och integritet#Lägg till ett webbplatslösenord\|Ange ett lösenord]] för att begränsa åtkomsten till hela din webbplats. |
-| Google Analytics spårningskod       | Indata | **Endast anpassad domän-URL**. Placera din Google Analytics-spårningskod för webbplatsen här.                                        |
+| Lösenord                            | Knapp  | [[Säkerhet och integritet#Add a site password\|Ange ett lösenord]] för att begränsa åtkomsten till hela din webbplats. |
+| Google Analytics-spårningskod       | Indata | **Endast anpassad domän-URL**. Placera din Google Analytics-spårningskod för webbplatsen här.                                        |

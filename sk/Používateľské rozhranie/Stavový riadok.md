@@ -9,4 +9,4 @@ Položky stavového riadka pridávajú [[Vstavané pluginy|vstavané pluginy]] a
 
 Napríklad plugin [[Počet slov|počet slov]] pridáva počet slov a znakov, na ktorý sa nedá kliknúť, a [[Úvod do Obsidian Sync|plugin Sync]] pridáva ikonu, ktorá zobrazuje stav synchronizácie a po kliknutí zobrazí záznam synchronizácií.
 
-Desktopová verzia stavového riadka zobrazená vyššie obsahuje informácie o prítomných [[Spätné odkazy|spätných odkazoch]], aktuálnom [[Zobrazenia a režim úprav#Editor|zobrazení editora]] a aktuálnom počte slov a znakov z pluginu počet slov.
+Desktopová verzia stavového riadka zobrazená vyššie obsahuje informácie o prítomných [[Spätné odkazy|spätných odkazoch]], aktuálnom [[Zobrazenia a režim úprav#Režim úprav|zobrazení editora]] a aktuálnom počte slov a znakov z pluginu počet slov.

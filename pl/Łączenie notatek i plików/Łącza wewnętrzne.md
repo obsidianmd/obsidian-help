@@ -10,7 +10,7 @@ Dowiedz się, jak tworzyć odnośniki do notatek, załączników i innych plikó
 
 Obsidian może automatycznie aktualizować łącza wewnętrzne w Twoim sejfie, gdy zmienisz nazwę pliku. Jeśli wolisz, aby pojawiało się pytanie o potwierdzenie, możesz to wyłączyć w:
 
-**[[Ustawienia]]** → **[[Ustawienia#Pliki i łącza|Pliki i łącza]]** → **[[Ustawienia#Zawsze aktualizuj łącza wewnętrzne|Zawsze aktualizuj łącza wewnętrzne]]**.
+**[[Ustawienia]]** → **[[Ustawienia#Pliki i łącza|Pliki i łącza]]** → **[[Ustawienia#Automatycznie aktualizuj łącza wewnętrzne|Zawsze aktualizuj łącza wewnętrzne]]**.
 
 ## Obsługiwane formaty łączy wewnętrznych
 
@@ -23,7 +23,7 @@ Powyższe przykłady są równoważne — wyglądają tak samo w edytorze i prow
 
 Aby utworzyć łącze do notatki w folderze, dodaj ścieżkę folderu przed nazwą notatki. Ścieżki folderów zaczynają się od katalogu głównego skarbca i używają ukośników (`/`), nawet w systemie Windows: `[[Projects/Three laws of motion]]` lub `[Three laws of motion](Projects/Three%20laws%20of%20motion.md)`.
 
-Jeśli łącze wskazuje na notatkę, która jeszcze nie istnieje, Obsidian utworzy notatkę w podanej ścieżce folderu zamiast używać [[Ustawienia#Domyślna lokalizacja nowej notatki|domyślnej lokalizacji nowej notatki]].
+Jeśli łącze wskazuje na notatkę, która jeszcze nie istnieje, Obsidian utworzy notatkę w podanej ścieżce folderu zamiast używać [[Ustawienia#Domyślna lokalizacja nowych notatek|domyślnej lokalizacji nowej notatki]].
 
 > [!note] Uwaga
 > Korzystając z formatu Markdown, upewnij się, że [kodujesz URL](https://en.wikipedia.org/wiki/Percent-encoding) w miejscu docelowym łącza. Na przykład spacje stają się `%20`.
@@ -50,12 +50,14 @@ Aby utworzyć łącze w trybie edycji, użyj jednego z poniższych sposobów:
 - Zaznacz tekst w edytorze, a następnie wpisz `[[`.
 - Otwórz [[Lista poleceń|paletę poleceń]], a następnie wybierz Łącze wewnętrzne.
 
+Aby ponownie użyć łącza, kliknij je prawym przyciskiem myszy i wybierz **Kopiuj łącze**. Skopiowane łącze używa formatu łączy ustawionego w sejfie.
+
 Chociaż możesz tworzyć łącza do dowolnych [[Obsługiwane formaty plików|obsługiwanych formatów plików]], łącza do formatów innych niż Markdown muszą zawierać rozszerzenie pliku, na przykład `[[Figure 1.png]]`.
 
 > [!tip] Dodanie wykrzyknika (!) przed łączem wewnętrznym pozwala osadzić powiązaną zawartość. Więcej szczegółów znajdziesz w [[Osadzanie plików]].
 
 > [!info] Pominięte pliki
-> Pliki pasujące do wzorców [[Ustawienia#Pominięte pliki|Pominięte pliki]] mają niższy priorytet w sugestiach łączy podczas tworzenia łączy wewnętrznych.
+> Pliki pasujące do wzorców [[Ustawienia#Wykluczone pliki|Pominięte pliki]] mają niższy priorytet w sugestiach łączy podczas tworzenia łączy wewnętrznych.
 
 ## Łącze do nagłówka w notatce
 

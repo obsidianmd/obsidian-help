@@ -14,7 +14,7 @@ Existuje niekoľko spôsobov, ako pridať vlastnosť do poznámky:
 
 - Použite [[Paleta príkazov|príkaz]] **Pridať vlastnosť súboru**.
 - Použite [[Klávesové skratky|klávesovú skratku]] **`Cmd/Ctrl+;`**.
-- Vyberte **Pridať vlastnosť súboru** z [[Ponuka ďalších možností]] (vyvolanej ikonou troch bodiek alebo kliknutím pravým tlačidlom na kartu).
+- Vyberte **Pridať vlastnosť súboru** z [[Menu viac možností|Ponuka ďalších možností]] (vyvolanej ikonou troch bodiek alebo kliknutím pravým tlačidlom na kartu).
 - Napíšte `---` na úplný začiatok súboru.
 
 Po pridaní vlastnosti sa na vrchu súboru zobrazí riadok s dvoma vstupmi: _názov_ vlastnosti a _hodnota_ vlastnosti.
@@ -25,7 +25,7 @@ Po zvolení názvu vlastnosti jej môžete priradiť hodnotu.
 
 ### Typy vlastností
 
-Okrem názvu a hodnoty majú vlastnosti aj _typ_. Typ vlastnosti určuje, aký druh hodnôt môže uchovávať a ako s nimi Obsidian pracuje. Ak chcete zmeniť typ vlastnosti, kliknite na ikonu typu vedľa názvu vlastnosti a vyberte inú možnosť. Typy vlastností môžete spravovať aj pomocou základného pluginu [[Vlastnosti|Vlastnosti]].
+Okrem názvu a hodnoty majú vlastnosti aj _typ_. Typ vlastnosti určuje, aký druh hodnôt môže uchovávať a ako s nimi Obsidian pracuje. Ak chcete zmeniť typ vlastnosti, kliknite na ikonu typu vedľa názvu vlastnosti a vyberte inú možnosť. Typy vlastností môžete spravovať aj pomocou základného pluginu [[Pluginy/Vlastnosti|Vlastnosti]].
 
 Obsidian podporuje nasledujúce typy vlastností:
 
@@ -43,24 +43,24 @@ Po priradení typu vlastnosti k názvu vlastnosti budú všetky vlastnosti s tý
 
 ### Vyhľadávanie vlastností
 
-Vlastnosti majú vlastnú [[Hľadať|syntax vyhľadávania]], ktorú môžete používať spolu s ďalšími vyhľadávacími výrazmi a operátormi. [[Hľadať#Vyhľadávanie vlastností|Pozrite si syntax vyhľadávania pre vlastnosti]].
+Vlastnosti majú vlastnú [[Hľadať|syntax vyhľadávania]], ktorú môžete používať spolu s ďalšími vyhľadávacími výrazmi a operátormi. [[Hľadať#Hľadanie vlastností|Pozrite si syntax vyhľadávania pre vlastnosti]].
 
 ### Šablóny
 
-Do [[Šablóny|šablón]] môžete pridať vlastnosti.
+Do [[Pluginy/Šablóny|šablón]] môžete pridať vlastnosti.
 
 Keď vložíte šablónu do aktívnej poznámky, všetky vlastnosti zo šablóny sa pridajú do poznámky. Obsidian tiež zlúči všetky vlastnosti, ktoré existujú vo vašej poznámke, s vlastnosťami v šablóne. ^templates-properties
 
 ### Premenovanie vlastností
 
-Vlastnosť môžete premenovať kliknutím pravým tlačidlom na ňu v [[Vlastnosti|zobrazení Všetky vlastnosti]].
+Vlastnosť môžete premenovať kliknutím pravým tlačidlom na ňu v [[Pluginy/Vlastnosti|zobrazení Všetky vlastnosti]].
 
 ### Režimy zobrazenia
 
 Môžete zmeniť spôsob zobrazenia vlastností v poznámke v **[[Nastavenia]] → Editor → Vlastnosti v dokumente**. Možnosti sú:
 
 - **Viditeľné** (predvolené) – zobrazuje vlastnosti na vrchu poznámky, ak nejaké existujú.
-- **Skryté** – skryje vlastnosti, stále ich možno zobraziť v bočnom paneli pomocou [[Vlastnosti|zobrazenia Vlastnosti]].
+- **Skryté** – skryje vlastnosti, stále ich možno zobraziť v bočnom paneli pomocou [[Pluginy/Vlastnosti|zobrazenia Vlastnosti]].
 - **Zdroj** – zobrazuje vlastnosti v obyčajnom textovom formáte YAML.
 
 ### CSS snippety
@@ -72,7 +72,7 @@ Pomocou [[CSS snippety|CSS snippetov]] môžete zmeniť vzhľad konkrétnych poz
 Niektoré funkcie momentálne nie sú v Obsidian podporované:
 
 - **Vnorené vlastnosti**: Na zobrazenie vnorených vlastností odporúčame použiť [[Zobrazenia a režim úprav#Režim zdroja|režim zdroja]].
-- **Hromadné úpravy vlastností**: Pre rozsiahle hromadné úpravy mimo [[Vlastnosti|zobrazenia Vlastnosti]] odporúčame použiť nástroje na hromadné úpravy ako VSCode, skripty a komunitné pluginy.
+- **Hromadné úpravy vlastností**: Pre rozsiahle hromadné úpravy mimo [[Pluginy/Vlastnosti|zobrazenia Vlastnosti]] odporúčame použiť nástroje na hromadné úpravy ako VSCode, skripty a komunitné pluginy.
 - **Markdown vo vlastnostiach**: Toto je zámerné obmedzenie, keďže vlastnosti sú určené pre malé, atomické kúsky informácií, ktoré sú čitateľné pre ľudí aj stroje.
 
 ## Klávesové skratky
@@ -204,17 +204,9 @@ date: 2020-08-21
 ---
 ```
 
-Výber dátumu sa riadi predvoleným formátom dátumu a času vášho operačného systému. Môžete ho zmeniť v systémových nastaveniach:
+Na desktope zadajte dátum alebo ho vyberte z kalendára. Na mobile Obsidian otvorí výber dátumu vášho zariadenia.
 
-> [!info]- Windows
-> **[[Nastavenia]] → Čas a jazyk → Jazyk a región → Regionálny formát → Zmeniť formáty**
-> 
-> ![[Windows-OS-DateTime.png#interface]]
-
-> [!info]- Mac OS
-> **Systémové nastavenia → Jazyk a región → Formát dátumu**
-> 
-> ![[Mac-OS-DateTime.png|450]]
+Dátumy sa predvolene zobrazujú vo formáte vášho systému. Ak ho chcete zmeniť, otvorte **[[Nastavenia]] → Všeobecné** a zvoľte **Formát dátumu**. Toto mení iba spôsob zobrazenia dátumov, nie spôsob ich uloženia. Pozrite si [[Nastavenia#Formáty]].
 
 S povoleným pluginom [[Každodenné poznámky]] bude vlastnosť dátumu navyše fungovať ako interný odkaz na zodpovedajúcu dennú poznámku pre daný dátum.
 
@@ -230,7 +222,7 @@ time: 2020-08-21T10:30:00
 ---
 ```
 
-Rovnako ako [[#Dátum|vlastnosti typu dátum]], výber dátumu a času sa riadi predvoleným formátom vášho operačného systému. Môžete ho zmeniť v systémových nastaveniach.
+Rovnako ako [[#Dátum|vlastnosti typu dátum]], dátumy a časy sa predvolene riadia formátom vášho systému. Zmeňte ich pomocou **Formát dátumu** a **24-hodinový formát času** v **[[Nastavenia]] → Všeobecné**.
 
 ### Značky
 
@@ -280,11 +272,11 @@ Nasledujúce predvolené vlastnosti možno používať s [[Úvod do Obsidian Pub
 
 | Vlastnosť    | Popis                                                                                                      |
 | ------------- | ---------------------------------------------------------------------------------------------------------- |
-| `publish`     | Pozri [[Publikovanie obsahu#Automaticky vybrať dáta na publikovanie\|Automaticky vybrať dáta na publikovanie]]. |
+| `publish`     | Pozri [[Publikovanie obsahu#Automatický výber dát na publikovanie\|Automaticky vybrať dáta na publikovanie]]. |
 | `permalink`   | Pozri [[Trvalé odkazy\|Trvalé odkazy]].                                                                   |
-| `description` | Pozri [[Náhľady odkazov na sociálnych sieťach#Description\|Popis]].                                       |
-| `image`       | Pozri [[Náhľady odkazov na sociálnych sieťach#Image\|Obrázok]].                                           |
-| `cover`       | Pozri [[Náhľady odkazov na sociálnych sieťach#Image\|Obrázok]].                                           |
+| `description` | Pozri [[Náhľady odkazov na sociálnych sieťach#Popis\|Popis]].                                       |
+| `image`       | Pozri [[Náhľady odkazov na sociálnych sieťach#Obrázok\|Obrázok]].                                           |
+| `cover`       | Pozri [[Náhľady odkazov na sociálnych sieťach#Obrázok\|Obrázok]].                                           |
 
 ### Zastarané vlastnosti
 

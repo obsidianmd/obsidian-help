@@ -4,7 +4,7 @@ publish: true
 mobile: true
 description: Ta strona opisuje funkcje używane w bazach danych Obsidian do manipulowania danymi z właściwości w filtrach i formułach.
 ---
-Funkcje są używane w [[Wprowadzenie do baz danych|bazach danych]] do manipulowania danymi z [[Atrybuty|właściwości]] w [[Podglądy#Filtry|filtrach]] i [[Wzory|wzorach]]. Zapoznaj się z referencją [[Składnia baz danych|składni baz danych]], aby dowiedzieć się więcej o tym, jak możesz używać funkcji.
+Funkcje są używane w [[Wprowadzenie do baz danych|bazach danych]] do manipulowania danymi z [[Atrybuty|atrybutów]] w [[Podglądy#Filtry|filtrach]] i [[Wzory|wzorach]]. Zapoznaj się z referencją [[Składnia baz danych|składni baz danych]], aby dowiedzieć się więcej o tym, jak możesz używać funkcji.
 
 Funkcje baz danych zachowują się zgodnie z JavaScript. Pełną dokumentację referencyjną znajdziesz na stronie [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference).
 
@@ -16,6 +16,7 @@ Poza funkcjami [[Funkcje#Globalne|Globalnymi]], większość funkcji zależy od 
 - [[Funkcje#Typ liczba|Liczba]]
 - [[Funkcje#Typ lista|Lista]]
 - [[Funkcje#Typ link|Link]]
+- [[Funkcje#Typ URL|URL]]
 - [[Funkcje#Typ plik|Plik]]
 - [[Funkcje#Typ obiekt|Obiekt]]
 - [[Funkcje#Typ wyrażenie regularne|Wyrażenie regularne]]
@@ -28,7 +29,7 @@ Funkcje globalne są używane bez typu.
 
 `escapeHTML(html: string): string`
 
-- Escapuje znaki specjalne w ciągu znaków, aby był bezpieczny do umieszczenia w HTML.
+- Zamienia znaki specjalne w ciągu znaków na encje HTML, aby można było bezpiecznie umieścić ten ciąg w HTML.
 
 ### `date()`
 
@@ -72,22 +73,23 @@ Funkcje globalne są używane bez typu.
 
 `image(path: string | file | url): image`
 
-- Zwraca obiekt obrazu, który renderuje obraz w podglądzie.
+- Zwraca obiekt obrazu, który renderuje obraz w widoku.
 - Przykład: `image(image-property)` lub `image("https://obsidian.md/images/obsidian-logo-gradient.svg")`.
 
 ### `icon()`
 
 `icon(name: string): icon`
 
-- Zwraca wartość, która renderuje się jako ikona w podglądzie. Nazwa ikony musi odpowiadać obsługiwanej ikonie Lucide.
+- Zwraca wartość, która renderuje się jako ikona w widoku. Nazwa ikony musi odpowiadać obsługiwanej ikonie Lucide.
 - Przykład: `icon("arrow-right")`.
 
 ### `link()`
 
-`link(path: string | file, display?: value): Link`
+`link(path: string | file, display?: value): Link | URL`
 
-- Parsuje ciąg znaków `path` i zwraca obiekt Link, który renderuje się jako link do podanej ścieżki.
-- Opcjonalnie podaj parametr `display`, aby ustawić tekst wyświetlany przez link.
+- Parsuje ciąg znaków `path` i zwraca obiekt Link, który renderuje się jako łącze do podanej ścieżki.
+- Jeśli `path` jest adresem URL, zwraca obiekt URL.
+- Opcjonalnie podaj parametr `display`, aby ustawić wyświetlany tekst łącza.
 
 ### `list()`
 
@@ -95,7 +97,7 @@ Funkcje globalne są używane bez typu.
 
 - Jeśli podany element jest listą, zwraca go bez zmian.
 - W przeciwnym razie opakowuje podany `element` w listę, tworząc listę z jednym elementem.
-- Użyj tej funkcji, gdy właściwość zawiera mieszankę ciągów znaków lub list w całym sejfie.
+- Użyj tej funkcji, gdy w różnych plikach sejfu atrybut zawiera ciąg znaków lub listę.
 - Przykład: `list("value")` zwraca `["value"]`.
 
 ### `max()`
@@ -137,7 +139,7 @@ Funkcje globalne są używane bez typu.
 `random(): number`
 
 - Zwraca losową liczbę między 0 a 1.
-- Generowanie liczb odświeża się za każdym razem, gdy podgląd jest ładowany. Nawigacja między podglądami zmienia losową liczbę.
+- Losowa liczba jest generowana ponownie przy każdym wczytaniu widoku. Nawigacja między widokami zmienia losową liczbę.
 
 ## Typ dowolny
 
@@ -522,6 +524,10 @@ Funkcje, których możesz używać na linku. Linki mogą być tworzone z pliku (
 
 - Zwraca `true`, jeśli plik reprezentowany przez `link` ma link do `file`.
 
+## Typ URL
+
+Funkcje, których możesz używać z adresem URL, takim jak `link("https://obsidian.md")`. Adresy URL mogą korzystać ze wszystkich funkcji [[Funkcje#Typ ciąg znaków|typu ciąg znaków]], ale nie z funkcji [[Funkcje#Typ link|typu link]].
+
 ## Typ plik
 
 Funkcje, których możesz używać z plikiem w sejfie.
@@ -538,8 +544,8 @@ Następujące pola są dostępne dla plików:
 | `file.folder`     | `string` | Pełna ścieżka do folderu nadrzędnego.                               |
 | `file.ext`        | `string` | Rozszerzenie tego pliku.                                            |
 | `file.size`       | `number` | Rozmiar tego pliku w bajtach.                                       |
-| `file.properties` | `object` | Właściwości notatki tego pliku.                                     |
-| `file.tags`       | `list`   | Tagi tego pliku. Zawiera tagi wbudowane.                            |
+| `file.properties` | `object` | Atrybuty notatki tego pliku.                                        |
+| `file.tags`       | `list`   | Tagi tego pliku. Obejmuje tagi w treści notatki.                    |
 | `file.links`      | `list`   | Łącza wewnętrzne w tym pliku.                                       |
 | `file.ctime`      | `date`   | Znacznik czasu utworzenia tego pliku.                                |
 | `file.mtime`      | `date`   | Znacznik czasu ostatniej modyfikacji tego pliku.                    |
@@ -564,7 +570,7 @@ Następujące pola są dostępne dla plików:
 
 `file.hasProperty(name: string): boolean`
 
-- Zwraca `true`, jeśli plik posiada daną właściwość.
+- Zwraca `true`, jeśli plik posiada dany atrybut.
 
 ### `hasTag()`
 
@@ -591,7 +597,7 @@ Funkcje, których możesz używać z wartościami obiektowymi, takimi jak `file.
 `object.isEmpty(): boolean`
 
 - Zwraca true, jeśli obiekt nie ma własnych właściwości.
-- Przykład: `file.properties.isEmpty()` zwraca `true`, jeśli plik nie ma właściwości.
+- Przykład: `file.properties.isEmpty()` zwraca `true`, jeśli plik nie ma atrybutów.
 
 ### `keys()`
 

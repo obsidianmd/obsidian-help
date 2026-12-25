@@ -1481,3 +1481,55 @@ translation=Tilpasning af widgets
 [heading.widgets/Add a widget]
 original=Add a widget
 translation=Tilføj en widget
+
+[heading.keyboard/Editor toolbar]
+original=Editor toolbar
+translation=Editorens værktøjslinje
+
+[heading.keyboard/Contextual options]
+original=Contextual options
+translation=Kontekstafhængige valgmuligheder
+
+[heading.keyboard/Customize the editor toolbar]
+original=Customize the editor toolbar
+translation=Tilpas editorens værktøjslinje
+
+[heading.keyboard/Customize the command list]
+original=Customize the command list
+translation=Tilpas kommandolisten
+
+[heading.keyboard/Switch keyboards]
+original=Switch keyboards
+translation=Skift tastatur
+
+[heading.keyboard/Formatting keyboard]
+original=Formatting keyboard
+translation=Formateringstastaturet
+
+[heading.keyboard/Select text]
+original=Select text
+translation=Markér tekst
+
+[heading.keyboard/Edit tables]
+original=Edit tables
+translation=Rediger tabeller
+
+[heading.navigation/Header]
+original=Header
+translation=Overskrift
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=Navigationslinje
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=Sidepaneler
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=Skift faner
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=Faneskifter
