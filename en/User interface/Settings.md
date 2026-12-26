@@ -355,7 +355,7 @@ Display vertical toolbar on the side of the window. New vaults hide the ribbon. 
 
 ### Ribbon menu configuration
 
-Configure what commands appear in the ribbon menu. This setting appears on tablets, and on desktop when **Show ribbon** is on. See [[Ribbon#Customize the ribbon|Customize the ribbon]].
+Choose which commands appear in the ribbon, and in what order. This setting appears on tablets, and on desktop when **Show ribbon** is on. See [[Ribbon#Customize the ribbon|Customize the ribbon]].
 
 ### Mobile
 
