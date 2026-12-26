@@ -1,7 +1,7 @@
 ---
 permalink: publish/setup
 mobile: true
-description: En esta guía, habilitarás Obsidian Publish para tu bóveda, crearás un sitio y publicarás tus notas en él.
+description: 'En esta guía, habilitarás Obsidian Publish para tu bóveda, crearás un sitio y publicarás tus notas en él.'
 ---
 En esta guía, habilitarás [[Introducción a Obsidian Publish|Obsidian Publish]] para tu bóveda, crearás un sitio y publicarás tus notas en él.
 
@@ -27,7 +27,7 @@ En esta guía, habilitarás [[Introducción a Obsidian Publish|Obsidian Publish]
 
 ### Abrir Publicar
 
-Puedes abrir Publicar desde la paleta de comandos o con un atajo de teclado. En dispositivos móviles, también puedes usar el menú de cinta.
+Puedes abrir Publicar desde la paleta de comandos o con un atajo de teclado.
 
 #### Abrir mediante la paleta de comandos
 
@@ -43,10 +43,9 @@ La ventana **Publicar cambios** aparecerá en una nueva ventana emergente.
 
 **Móvil** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Abre el [[Menú de cinta]] ![[lucide-menu.svg#icon]].
-2. Abre la **Paleta de comandos** ![[lucide-terminal.svg#icon]].
-3. Escribe "Publicar".
-4. Selecciona la opción **Publicar: Publicar cambios...**.
+1. Desliza hacia abajo desde la parte superior de una nota para abrir la **Paleta de comandos**.
+2. Escribe "Publicar".
+3. Selecciona la opción **Publicar: Publicar cambios...**.
 
 El menú **Publicar cambios** aparecerá como un panel deslizante.
 
@@ -58,13 +57,6 @@ El menú **Publicar cambios** aparecerá como un panel deslizante.
 4. Junto a **Publicar: Publicar cambios...**, asigna tu atajo de teclado preferido.
 5. Cierra **[[Configuración]]**.
 6. Usa tu atajo de teclado para abrir **Publicar cambios**.
-
-#### Abrir mediante el menú de cinta en dispositivos móviles
-
-1. Abre el [[Menú de cinta]] ![[lucide-menu.svg#icon]].
-2. Selecciona el ícono **Publicar cambios** ![[lucide-send.svg#icon]].
-
-El menú **Publicar cambios** aparecerá como un panel deslizante.
 
 ## Crear un nuevo sitio
 

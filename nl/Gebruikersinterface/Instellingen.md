@@ -352,10 +352,7 @@ Toon een verticale werkbalk aan de zijkant van het venster. In nieuwe kluizen is
 
 ### Configuratie van lintmenu
 
-Configureer welke opdrachten verschijnen in het lintmenu. Op desktop verschijnt deze instelling wanneer **Lint tonen** is ingeschakeld. Op mobiel verschijnt deze instelling op tablets en op telefoons waarop **Systeeminterface** is uitgeschakeld.
-
-> [!info]+ Lintconfiguratie op mobiel
-> Op mobiel werkt lintaanpassing anders. Zie [[Werkbalk#Mobiel|Lintaanpassing op mobiel]] voor details.
+Configureer welke opdrachten verschijnen in het lintmenu. Deze instelling verschijnt op tablets en op desktop wanneer **Lint tonen** is ingeschakeld. Zie [[Werkbalk#Het lint aanpassen|Het lint aanpassen]].
 
 ### Mobiel
 

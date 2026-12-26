@@ -29,7 +29,7 @@ Dalam panduan ini, Anda akan mengaktifkan [[Pengantar Obsidian Publish|Obsidian 
 
 ### Buka Publish
 
-Anda dapat membuka Publish dari palet perintah atau dengan pintasan. Di perangkat seluler, Anda juga dapat menggunakan menu ribbon.
+Anda dapat membuka Publish dari palet perintah atau dengan pintasan.
 
 #### Buka melalui Palet perintah
 
@@ -45,10 +45,9 @@ Jendela **Publikasikan perubahan** akan muncul dalam pop-up baru.
 
 **Seluler** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Buka [[Bilah alat]] ![[lucide-menu.svg#icon]].
-2. Buka **Palet perintah** ![[lucide-terminal.svg#icon]].
-3. Ketik "Publikasikan".
-4. Pilih opsi **Publikasikan: Publikasikan perubahan**.
+1. Usap ke bawah dari bagian atas catatan untuk membuka **Palet perintah**.
+2. Ketik "Publikasikan".
+3. Pilih opsi **Publikasikan: Publikasikan perubahan**.
 
 Menu **Publikasikan perubahan** akan muncul dari bawah.
 
@@ -60,13 +59,6 @@ Menu **Publikasikan perubahan** akan muncul dari bawah.
 4. Di samping **Publikasikan: Publikasikan perubahan**, tetapkan pintasan pilihan Anda.
 5. Tutup **[[Pengaturan]]**.
 6. Gunakan pintasan Anda untuk membuka **Publikasikan perubahan**.
-
-#### Buka melalui menu ribbon di perangkat seluler
-
-1. Buka [[Bilah alat]] ![[lucide-menu.svg#icon]].
-2. Pilih ikon **Publikasikan perubahan** ![[lucide-send.svg#icon]].
-
-Menu **Publikasikan perubahan** akan muncul dari bawah.
 
 ## Buat situs baru
 

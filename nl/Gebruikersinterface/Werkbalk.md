@@ -8,11 +8,11 @@ Het lint fungeert als een ruimte voor veelgebruikte opdrachten binnen Obsidian.
 
 Op de desktop bevindt het zich in de [[Zijbalk#Verborgen zijbalken openen|linkerzijbalk]] en blijft zichtbaar, zelfs wanneer de linkerzijbalk gesloten is. Nieuwe kluizen verbergen het lint op de desktop. Om het in te schakelen, zie [[#Het lint weergeven]].
 
-Op tablets bevindt het zich aan de linkerkant, net als op de desktop, wanneer **Lint tonen** is ingeschakeld. Telefoons hebben standaard geen lint. Voer de acties uit via het [[Opdrachtenpaneel]], of voeg ze toe aan de [[Navigatie#Navigatiebalk|navigatiebalk]].
+Op tablets bevindt het zich aan de linkerkant, net als op de desktop, wanneer **Lint tonen** is ingeschakeld. Op telefoons gebruik je in plaats daarvan de [[Navigatie#Navigatiebalk|navigatiebalk]], waar je knoppen kunt toevoegen voor de opdrachten die je het vaakst gebruikt.
 
 ## Acties
 
-Elke actie wordt weergegeven door een icoon in het lint. Door over deze iconen te zweven wordt een tooltip weergegeven, terwijl het selecteren ervan de bijbehorende actie activeert. Op mobiel kun je op deze iconen tikken om ze te activeren.
+Elke actie wordt weergegeven door een icoon in het lint. Door over deze iconen te zweven wordt een tooltip weergegeven, terwijl het selecteren ervan de bijbehorende actie activeert. Op tablets kun je op deze iconen tikken om ze te activeren.
 
 Wanneer het lint verborgen is, kun je de meeste acties uitvoeren via het [[Opdrachtenpaneel]]. De kluiswisselaar, help en [[Instellingen]] bevinden zich in het [[Kluizen beheren|Kluisprofiel]] onderaan de linkerzijbalk.
 
@@ -46,30 +46,8 @@ Om het lint aan de linkerkant van het venster weer te geven, gebruik je een van 
 > [!tip] Aangepaste CSS
 > Als je een communitythema of aangepaste CSS gebruikt, zorg er dan voor dat deze het lint niet verbergt via aangepaste stijlregels.
 
-### Mobiel
+### Tablets
 
-> [!note] Systeeminterface
-> Op telefoons verschijnen deze instellingen alleen wanneer de [[Mobiele app#Systeeminterface|systeeminterface]] uitgeschakeld is. Om het lintmenu te openen, selecteer je **Menu openen** ![[lucide-menu.svg#icon]] aan het einde van de navigatiebalk.
-
-In de mobiele versie van Obsidian kun je acties voor snelle toegang uitvoeren, items herschikken en het lintmenu aanpassen. Volg deze stappen om deze aanpassingen te openen:
-
-1. Open de **[[Instellingen]]** van Obsidian ![[lucide-cog.svg#icon]].
-2. Selecteer **Interface**.
-3. Selecteer **Configuratie van lintmenu**.
-
-#### Snelle toegang
-
-Standaard is de optie voor snelle toegang ingesteld op "Open lintmenu" bij een *korte druk*. Als je een andere optie kiest als snelle toegang:
-
-- De geselecteerde optie wordt geactiveerd met een *korte druk*.
-- De toegang tot het lintmenu verandert naar een *lange druk*.
-
-> [!info] De opties voor snelle toegang zijn afhankelijk van de Obsidian-instellingen en kernplug-ins die je hebt ingeschakeld.
-
-#### Herschikken en zichtbaarheid
-
-Om de volgorde van items in het lintmenu te wijzigen, houd je de knop **slepen en neerzetten** ![[lucide-menu.svg#icon]] ingedrukt en verplaats je het geselecteerde item omhoog of omlaag.
-
-Je kunt items in het lintmenu tonen of verbergen met de rode knop **Verwijderen** ![[lucide-minus-circle.svg#icon]] of de groene knop **Toevoegen** ![[lucide-plus-circle.svg#icon]] om hun zichtbaarheid in te stellen.
-
- ![[ribbon-rearrange-visibility.jpeg#interface]]
+1. Open **[[Instellingen]] → Interface → Configuratie van lintmenu**.
+2. Sleep ![[lucide-menu.svg#icon]] om een actie te verplaatsen, of selecteer ![[lucide-x.svg#icon]] om de actie te verbergen.
+3. Selecteer een verborgen actie onder **Andere lintitems** om deze weer te geven.

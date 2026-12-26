@@ -27,7 +27,7 @@ Trong hướng dẫn này, bạn sẽ kích hoạt [[Giới thiệu về Obsidia
 
 ### Mở Xuất bản
 
-Bạn có thể mở Xuất bản từ bảng lệnh hoặc bằng phím tắt. Trên thiết bị di động, bạn cũng có thể dùng menu Ribbon.
+Bạn có thể mở Xuất bản từ bảng lệnh hoặc bằng phím tắt.
 
 #### Mở qua Bảng lệnh
 
@@ -43,10 +43,9 @@ Cửa sổ **Xuất bản các thay đổi** sẽ xuất hiện trong một cử
 
 **Di động** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Mở [[Thanh công cụ]] ![[lucide-menu.svg#icon]].
-2. Mở **Bảng lệnh** ![[lucide-terminal.svg#icon]].
-3. Gõ "Xuất bản".
-4. Chọn tùy chọn **Xuất bản: Xuất bản các thay đổi...**.
+1. Vuốt xuống từ đầu ghi chú để mở **Bảng lệnh**.
+2. Gõ "Xuất bản".
+3. Chọn tùy chọn **Xuất bản: Xuất bản các thay đổi...**.
 
 Menu **Xuất bản các thay đổi** sẽ xuất hiện dưới dạng trượt lên.
 
@@ -58,13 +57,6 @@ Menu **Xuất bản các thay đổi** sẽ xuất hiện dưới dạng trượ
 4. Bên cạnh **Xuất bản: Xuất bản các thay đổi...**, gán phím tắt bạn muốn.
 5. Đóng **[[Cài đặt]]**.
 6. Sử dụng phím tắt của bạn để mở **Xuất bản các thay đổi**.
-
-#### Mở qua menu Ribbon trên thiết bị di động
-
-1. Mở [[Thanh công cụ]] ![[lucide-menu.svg#icon]].
-2. Chọn biểu tượng **Xuất bản các thay đổi** ![[lucide-send.svg#icon]].
-
-Menu **Xuất bản các thay đổi** sẽ xuất hiện dưới dạng trượt lên.
 
 ## Tạo trang web mới
 

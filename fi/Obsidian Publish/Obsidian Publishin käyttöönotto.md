@@ -27,7 +27,7 @@ Tässä oppaassa otat käyttöön [[Johdanto Obsidian Publishiin|Obsidian Publis
 
 ### Avaa Julkaise
 
-Voit avata Julkaise-toiminnon komentovalikosta tai pikanäppäimellä. Mobiilissa voit käyttää myös nauhavalikkoa.
+Voit avata Julkaise-toiminnon komentovalikosta tai pikanäppäimellä.
 
 #### Avaa komentovalikon kautta
 
@@ -43,10 +43,9 @@ Voit avata Julkaise-toiminnon komentovalikosta tai pikanäppäimellä. Mobiiliss
 
 **Mobiili** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Avaa [[Nauha]] ![[lucide-menu.svg#icon]].
-2. Avaa **Komentovalikko** ![[lucide-terminal.svg#icon]].
-3. Kirjoita "Julkaise".
-4. Valitse **Julkaise: Julkaise muutokset...** -vaihtoehto.
+1. Pyyhkäise muistiinpanon yläreunasta alaspäin avataksesi **komentovalikon**.
+2. Kirjoita "Julkaise".
+3. Valitse **Julkaise: Julkaise muutokset...** -vaihtoehto.
 
 **Julkaise muutokset** -valikko avautuu liu'uttamalla alhaalta ylös.
 
@@ -58,13 +57,6 @@ Voit avata Julkaise-toiminnon komentovalikosta tai pikanäppäimellä. Mobiiliss
 4. Määritä haluamasi pikanäppäin kohdan **Julkaise: Julkaise muutokset...** vierestä.
 5. Sulje **[[Asetukset]]**.
 6. Käytä pikanäppäintäsi avataksesi **Julkaise muutokset**.
-
-#### Avaa nauhavalikosta mobiilissa
-
-1. Avaa [[Nauha]] ![[lucide-menu.svg#icon]].
-2. Valitse **Julkaise muutokset** ![[lucide-send.svg#icon]] -kuvake.
-
-**Julkaise muutokset** -valikko avautuu liu'uttamalla alhaalta ylös.
 
 ## Luo uusi sivusto
 

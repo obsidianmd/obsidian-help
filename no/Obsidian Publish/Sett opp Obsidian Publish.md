@@ -27,7 +27,7 @@ I denne guiden vil du aktivere [[Introduksjon til Obsidian Publish|Obsidian Publ
 
 ### Åpne Publiser
 
-Du kan åpne Publiser fra kommandovelgeren eller med en hurtigtast. På mobil kan du også bruke båndmenyen.
+Du kan åpne Publiser fra kommandovelgeren eller med en hurtigtast.
 
 #### Åpne via kommandovelgeren
 
@@ -43,10 +43,9 @@ Du kan åpne Publiser fra kommandovelgeren eller med en hurtigtast. På mobil ka
 
 **Mobil** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Åpne [[Verktøylinje]] ![[lucide-menu.svg#icon]].
-2. Åpne **Kommandovelger** ![[lucide-terminal.svg#icon]].
-3. Skriv «Publiser».
-4. Velg alternativet **Publiser: Publiser endringer...**.
+1. Sveip ned fra toppen av et notat for å åpne **Kommandovelger**.
+2. Skriv «Publiser».
+3. Velg alternativet **Publiser: Publiser endringer...**.
 
 Menyen **Publiser endringer** glir opp fra bunnen av skjermen.
 
@@ -58,13 +57,6 @@ Menyen **Publiser endringer** glir opp fra bunnen av skjermen.
 4. Ved siden av **Publiser: Publiser endringer...**, tilordne din foretrukne hurtigtast.
 5. Lukk **[[Innstillinger]]**.
 6. Bruk hurtigtasten din for å åpne **Publiser endringer**.
-
-#### Åpne via båndmenyen på mobil
-
-1. Åpne [[Verktøylinje]] ![[lucide-menu.svg#icon]].
-2. Velg ikonet **Publiser endringer** ![[lucide-send.svg#icon]].
-
-Menyen **Publiser endringer** glir opp fra bunnen av skjermen.
 
 ## Opprett et nytt nettsted
 

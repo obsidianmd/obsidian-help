@@ -4,7 +4,7 @@ cssclasses:
   - soft-embed
 publish: true
 mobile: true
-description: O Obsidian Sync mantém um registro de todas as alterações feitas em suas notas e verifica regularmente se há atualizações, criando novas versões de suas notas.
+description: 'O Obsidian Sync mantém um registro de todas as alterações feitas em suas notas e verifica regularmente se há atualizações, criando novas versões de suas notas.'
 ---
 O [[Introdução ao Obsidian Sync|Obsidian Sync]] verifica regularmente se há atualizações em seus [[Configurações do Sync e sincronização seletiva|arquivos sincronizados]], mantendo um registro de quaisquer alterações. Estas são armazenadas como novas entradas no [[#Histórico de versões]]. Essas informações podem ser acessadas de algumas formas:
 
@@ -43,10 +43,9 @@ O Histórico do Sync aparecerá na [[Barra lateral|barra lateral direita]].
 
 **Celular** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Abra o [[Faixa de opções|Menu lateral]] ![[lucide-menu.svg#icon]].
-2. Abra a **Paleta de comandos**. ![[lucide-terminal.svg#icon]]
-3. Digite "Sync".
-4. Selecione a opção "Sync: Mostrar o histórico do Sync".
+1. Deslize para baixo a partir do topo de uma nota para abrir a **Paleta de comandos**.
+2. Digite "Sync".
+3. Selecione a opção "Sync: Mostrar o histórico do Sync".
 
 O Histórico do Sync aparecerá como uma opção suspensa na [[Barra lateral|barra lateral direita]].
 

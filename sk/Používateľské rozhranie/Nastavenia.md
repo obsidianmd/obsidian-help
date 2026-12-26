@@ -352,10 +352,7 @@ Zobrazovať vertikálny panel nástrojov na kraji okna. V nových trezoroch je p
 
 ### Konfigurácia pásu s nástrojmi
 
-Nastavenie príkazov zobrazených v páse s nástrojmi. Na počítači sa toto nastavenie zobrazí, keď je zapnutá možnosť **Zobraziť pás s nástrojmi**. Na mobilných zariadeniach sa zobrazí na tabletoch a na telefónoch s vypnutou možnosťou **Natívne rozhranie**.
-
-> [!info]+ Konfigurácia pásu s nástrojmi na mobile
-> Na mobile funguje prispôsobenie pásu s nástrojmi inak. Pozrite si [[Panel nástrojov#Mobil|Prispôsobenie pásu s nástrojmi na mobile]] pre podrobnosti.
+Nastavenie príkazov zobrazených v páse s nástrojmi. Toto nastavenie sa zobrazí na tabletoch a na počítačoch, keď je zapnutá možnosť **Zobraziť pás s nástrojmi**. Pozrite si [[Panel nástrojov#Prispôsobenie pásu s nástrojmi|Prispôsobenie pásu s nástrojmi]].
 
 ### Mobil
 

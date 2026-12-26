@@ -4,7 +4,7 @@ cssclasses:
   - soft-embed
 publish: true
 mobile: true
-description: Obsidian Sync tiene traccia di tutte le modifiche apportate alle note e controlla regolarmente la presenza di aggiornamenti, creando nuove versioni delle note.
+description: 'Obsidian Sync tiene traccia di tutte le modifiche apportate alle note e controlla regolarmente la presenza di aggiornamenti, creando nuove versioni delle note.'
 aliases:
   - Version history
 ---
@@ -45,10 +45,9 @@ La cronologia Sync apparirà nella [[Barra laterale|barra laterale destra]].
 
 **Mobile** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Aprire la [[Barra multifunzione]] ![[lucide-menu.svg#icon]].
-2. Aprire la **Tavolozza dei comandi**. ![[lucide-terminal.svg#icon]]
-3. Digitare "Sync".
-4. Selezionare l'opzione "Sync: Visualizza cronologia Sync".
+1. Scorrere verso il basso dalla parte superiore di una nota per aprire il **Riquadro comandi**.
+2. Digitare "Sync".
+3. Selezionare l'opzione "Sync: Visualizza cronologia Sync".
 
 La cronologia Sync apparirà come opzione a discesa nella [[Barra laterale|barra laterale destra]].
 

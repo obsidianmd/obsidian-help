@@ -27,7 +27,7 @@ Neste guia, vai ativar o [[Introdução ao Obsidian Publish|Obsidian Publish]] p
 
 ### Abrir o Publish
 
-Pode abrir o Publish através da paleta de comandos ou com um atalho de teclado. Em dispositivos móveis, também pode usar o menu do friso.
+Pode abrir o Publish através da paleta de comandos ou com um atalho de teclado.
 
 #### Abrir através da Paleta de comandos
 
@@ -43,10 +43,9 @@ A janela **Publicar alterações** aparecerá numa nova janela flutuante.
 
 **Móvel** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Abra a [[Barra de ferramentas]] ![[lucide-menu.svg#icon]].
-2. Abra a **Paleta de comandos** ![[lucide-terminal.svg#icon]].
-3. Escreva "Publicar".
-4. Selecione a opção **Publicar: Publicar alterações**.
+1. Deslize para baixo a partir do topo de uma nota para abrir a **Paleta de comandos**.
+2. Escreva "Publicar".
+3. Selecione a opção **Publicar: Publicar alterações**.
 
 O menu **Publicar alterações** aparecerá como um painel deslizante.
 
@@ -58,13 +57,6 @@ O menu **Publicar alterações** aparecerá como um painel deslizante.
 4. Junto a **Publicar: Publicar alterações**, atribua o seu atalho de teclado preferido.
 5. Feche as **[[Definições]]**.
 6. Use o seu atalho de teclado para abrir **Publicar alterações**.
-
-#### Abrir através do menu do friso em dispositivos móveis
-
-1. Abra a [[Barra de ferramentas]] ![[lucide-menu.svg#icon]].
-2. Selecione o ícone **Publicar alterações** ![[lucide-send.svg#icon]].
-
-O menu **Publicar alterações** aparecerá como um painel deslizante.
 
 ## Criar um novo site
 

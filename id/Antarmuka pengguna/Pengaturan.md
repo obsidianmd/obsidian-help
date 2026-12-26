@@ -354,10 +354,7 @@ Tampilkan bilah alat vertikal di sisi jendela. Ribbon disembunyikan di vault bar
 
 ### Konfigurasi menu ribbon
 
-Atur perintah apa yang tampil pada menu ribbon. Di desktop, pengaturan ini muncul saat **Tampilkan ribbon** diaktifkan. Di perangkat seluler, pengaturan ini muncul di tablet dan di ponsel dengan **Antarmuka native** dinonaktifkan.
-
-> [!info]+ Konfigurasi ribbon seluler
-> Di seluler, kustomisasi ribbon bekerja secara berbeda. Lihat [[Bilah alat#Seluler|Kustomisasi ribbon di seluler]] untuk detail.
+Atur perintah yang tampil pada menu ribbon. Pengaturan ini muncul di tablet dan di desktop saat **Tampilkan ribbon** diaktifkan. Lihat [[Bilah alat#Kustomisasi ribbon|Kustomisasi ribbon]].
 
 ### Seluler
 

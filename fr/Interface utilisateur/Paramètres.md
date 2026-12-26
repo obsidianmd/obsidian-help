@@ -355,10 +355,7 @@ Affiche la barre d'outils verticale sur le côté de la fenêtre. Le ruban est m
 
 ### Configuration du menu du ruban
 
-Configure les commandes apparaissant dans le menu du ruban. Sur ordinateur, ce paramètre apparaît lorsque **Afficher le ruban** est activé. Sur mobile, il apparaît sur les tablettes et sur les téléphones où l'**Interface native** est désactivée.
-
-> [!info]+ Configuration du ruban sur mobile
-> Sur mobile, la personnalisation du ruban fonctionne différemment. Voir [[Ruban#Mobile|Personnalisation du ruban sur mobile]] pour plus de détails.
+Configure les commandes apparaissant dans le menu du ruban. Ce paramètre apparaît sur les tablettes et, sur ordinateur, lorsque **Afficher le ruban** est activé. Voir [[Ruban#Personnaliser le ruban|Personnaliser le ruban]].
 
 ### Mobile
 

@@ -8,11 +8,11 @@ A szalag az Obsidianon belüli gyakori parancsok tereként működik.
 
 Asztali gépen a [[Oldalsáv#Rejtett oldalsávok megnyitása|bal oldali oldalsávban]] található, és akkor is látható marad, amikor a bal oldali oldalsáv be van zárva. Az új széfek alapértelmezés szerint elrejtik a szalagot az asztalon. A bekapcsoláshoz lásd a [[#A szalag megjelenítése]] részt.
 
-Táblagépeken a bal oldalon található, akárcsak az asztalon, ha a **Szalag megjelenítése** be van kapcsolva. A telefonokon alapértelmezés szerint nincs szalag. A műveleteket a [[Parancspaletta|parancspalettából]] futtathatod, vagy hozzáadhatod őket a [[Navigáció#Navigációs sáv|navigációs sávhoz]].
+Táblagépeken a bal oldalon található, akárcsak az asztalon, ha a **Szalag megjelenítése** be van kapcsolva. Telefonokon a szalag helyett a [[Navigáció#Navigációs sáv|navigációs sáv]] áll rendelkezésre, amelyhez gombokat adhatsz a leggyakrabban használt parancsaidhoz.
 
 ## Műveletek
 
-Minden művelet egy ikonnal van ábrázolva a szalagon. Az ikonokra rámutatva megjelenik egy elemleírás, kiválasztásuk pedig aktiválja a hozzájuk tartozó műveletet. Mobilon koppintással aktiválhatod őket.
+Minden művelet egy ikonnal van ábrázolva a szalagon. Az ikonokra rámutatva megjelenik egy elemleírás, kiválasztásuk pedig aktiválja a hozzájuk tartozó műveletet. Táblagépeken koppintással aktiválhatod őket.
 
 Ha a szalag rejtve van, a legtöbb műveletét a [[Parancspaletta|parancspalettából]] futtathatod. A széfváltó, a súgó és a [[Beállítások]] a bal oldali oldalsáv alján lévő [[Széfek kezelése|Széfprofilban]] találhatók.
 
@@ -46,30 +46,8 @@ A szalag megjelenítéséhez az ablak bal oldalán használd az alábbi módok e
 > [!tip] Egyéni CSS
 > Ha közösségi témát vagy egyéni CSS-t használsz, győződj meg arról, hogy az nem rejti el a szalagot egyéni stílusszabályokkal.
 
-### Mobil
+### Táblagépek
 
-> [!note] Natív felület
-> Telefonokon ezek a beállítások csak akkor jelennek meg, ha a [[Mobilalkalmazás#Natív felület|natív felület]] ki van kapcsolva. A szalagmenü megnyitásához válaszd a **Menü megnyitása** ![[lucide-menu.svg#icon]] lehetőséget a navigációs sáv végén.
-
-Az Obsidian mobil verziójában gyors hozzáférésű műveleteket végezhetsz, átrendezheted az elemeket és testreszabhatod a szalagmenüt. Ezekhez a testreszabásokhoz kövesd az alábbi lépéseket:
-
-1. Nyisd meg az Obsidian **[[Beállítások]]** ![[lucide-cog.svg#icon]] menüjét.
-2. Válaszd a **Felület** szekciót.
-3. Válaszd a **Szalagmenü konfigurációja** lehetőséget.
-
-#### Gyors hozzáférés
-
-Alapértelmezés szerint a gyors hozzáférés opció *rövid nyomásra* a „Szalagmenü megnyitása” műveletre van beállítva. Ha másik opciót választasz gyors hozzáférésként:
-
-- A kiválasztott opció *rövid nyomásra* aktiválódik.
-- A szalagmenü hozzáférése *hosszú nyomásra* változik.
-
-> [!info] A gyors hozzáférés opciói az Obsidian beállításaitól és az engedélyezett alap bővítményektől függenek.
-
-#### Átrendezés és láthatóság
-
-A szalagmenü elemei sorrendjének módosításához nyomd meg és tartsd lenyomva a **fogd és vidd** ![[lucide-menu.svg#icon]] gombot, majd mozgasd a kijelölt elemet felfelé vagy lefelé.
-
-A szalagmenü elemeit a piros **eltávolítás** ![[lucide-minus-circle.svg#icon]] vagy zöld **hozzáadás** ![[lucide-plus-circle.svg#icon]] gombokkal jelenítheted meg vagy rejtheted el.
-
- ![[ribbon-rearrange-visibility.jpeg#interface]]
+1. Nyisd meg a **[[Beállítások]] → Felület → Szalagmenü konfigurációja** menüt.
+2. A művelet áthelyezéséhez húzd a ![[lucide-menu.svg#icon]] ikont, az elrejtéséhez pedig koppints a ![[lucide-x.svg#icon]] ikonra.
+3. Egy rejtett művelet megjelenítéséhez válaszd ki az **Egyéb szalagelemek** alatt.

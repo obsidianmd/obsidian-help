@@ -352,10 +352,7 @@ Zobrazit svislý panel nástrojů na boku okna. V nových trezorech je panel ná
 
 ### Panel nástrojů
 
-Seznam příkazů, které se zobrazují v panelu nástrojů na navigačním panelu. Na počítači se toto nastavení zobrazí, když je zapnutá možnost **Zobrazit panel nástrojů**. Na mobilních zařízeních se zobrazí na tabletech a na telefonech s vypnutou možností **Nativní rozhraní**.
-
-> [!info]+ Nastavení panelu nástrojů na mobilním zařízení
-> Na mobilních zařízeních funguje přizpůsobení panelu nástrojů odlišně. Podrobnosti najdete v [[Postranní panel nástrojů#Mobilní zařízení|Přizpůsobení panelu nástrojů na mobilním zařízení]].
+Nastavte, které příkazy se zobrazují v nabídce panelu nástrojů. Toto nastavení se zobrazí na tabletech a na počítači, pokud je zapnutá možnost **Zobrazit panel nástrojů**. Viz [[Postranní panel nástrojů#Přizpůsobení panelu nástrojů|Přizpůsobení panelu nástrojů]].
 
 ### Mobilní zařízení
 

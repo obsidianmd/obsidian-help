@@ -8,11 +8,11 @@ El menú de cinta funciona como un espacio para comandos comunes dentro de Obsid
 
 En escritorio, se encuentra en la [[Barra lateral#Abrir barras laterales ocultas|barra lateral izquierda]] y permanece visible incluso cuando la barra lateral izquierda está cerrada. Las bóvedas nuevas ocultan el menú de cinta en escritorio. Para activarlo, consulta [[#Mostrar el menú de cinta]].
 
-En tabletas, se encuentra a la izquierda, como en escritorio, cuando **Mostrar menú de cinta** está activado. Los teléfonos no tienen menú de cinta por defecto. Ejecuta sus acciones desde la [[Paleta de comandos]], o añádelas a la [[Navegación#Barra de navegación|barra de navegación]].
+En tabletas, se encuentra a la izquierda, como en escritorio, cuando **Mostrar menú de cinta** está activado. En su lugar, los teléfonos usan la [[Navegación#Barra de navegación|barra de navegación]], donde puedes añadir botones para los comandos que más usas.
 
 ## Acciones
 
-Cada acción está representada por un icono en el menú de cinta. Al pasar el cursor sobre estos iconos se mostrará una descripción emergente, mientras que al seleccionarlos se activará la acción asociada. En móvil, puedes tocar estos iconos para activarlos.
+Cada acción está representada por un icono en el menú de cinta. Al pasar el cursor sobre estos iconos se mostrará una descripción emergente, mientras que al seleccionarlos se activará la acción asociada. En tabletas, puedes tocar estos iconos para activarlos.
 
 Cuando el menú de cinta está oculto, puedes ejecutar la mayoría de sus acciones desde la [[Paleta de comandos]]. El selector de bóvedas, la ayuda y los [[Configuración|ajustes]] se encuentran en el [[Gestionar bóvedas|Perfil de bóveda]] en la parte inferior de la barra lateral izquierda.
 
@@ -46,30 +46,8 @@ Para mostrar el menú de cinta en el lado izquierdo de la ventana, usa cualquier
 > [!tip] CSS personalizado
 > Si estás usando un tema de la comunidad o CSS personalizado, asegúrate de que no oculte el menú de cinta mediante reglas de estilo personalizadas.
 
-### Móvil
+### Tabletas
 
-> [!note] Interfaz nativa
-> En teléfonos, estos ajustes solo aparecen cuando la [[Aplicación móvil#Interfaz nativa|interfaz nativa]] está desactivada. Para abrir el menú de cinta, selecciona **Abrir menú** ![[lucide-menu.svg#icon]] al final de la barra de navegación.
-
-En la versión móvil de Obsidian, puedes realizar acciones de acceso rápido, reordenar elementos y personalizar el menú de cinta. Para acceder a estas personalizaciones, sigue estos pasos:
-
-1. Abre los **[[Configuración|Ajustes]]** de Obsidian ![[lucide-cog.svg#icon]].
-2. Selecciona **Interfaz**.
-3. Selecciona **Configuración del menú de cinta**.
-
-#### Acceso rápido
-
-Por defecto, la opción de acceso rápido está configurada como "Abrir el menú de cinta" con una *pulsación corta*. Si eliges otra opción como acceso rápido:
-
-- La opción seleccionada se activará con una *pulsación corta*.
-- El acceso al menú de cinta cambiará a una *pulsación larga*.
-
-> [!info] Las opciones de acceso rápido dependen de los ajustes de Obsidian y los complementos principales que tengas habilitados.
-
-#### Reordenar y visibilidad
-
-Para cambiar el orden de los elementos en el menú de cinta, mantén presionado el botón de **arrastrar y soltar** ![[lucide-menu.svg#icon]] y mueve el elemento seleccionado hacia arriba o hacia abajo.
-
-Puedes mostrar u ocultar elementos en el menú de cinta usando los botones rojo de **eliminar** ![[lucide-minus-circle.svg#icon]] o verde de **añadir** ![[lucide-plus-circle.svg#icon]] para alternar su visibilidad.
-
- ![[ribbon-rearrange-visibility.jpeg#interface]]
+1. Abre **[[Configuración|Ajustes]] → Interfaz → Configuración del menú de cinta**.
+2. Arrastra ![[lucide-menu.svg#icon]] para mover una acción o selecciona ![[lucide-x.svg#icon]] para ocultarla.
+3. Para mostrar una acción oculta, selecciónala en **Otros elementos de la cinta**.

@@ -352,10 +352,7 @@ Dikey araç çubuğunu pencerenin yan tarafında göster. Yeni kasalarda şerit 
 
 ### Şerit menüsü yapılandırması
 
-Şerit menüsünde hangi komutların görüneceğini yapılandırın. Masaüstünde bu ayar **Şeridi göster** açıkken görünür. Mobilde tabletlerde ve **Yerel arayüz** kapalı olan telefonlarda görünür.
-
-> [!info]+ Mobil şerit yapılandırması
-> Mobil cihazlarda şerit özelleştirmesi farklı çalışır. Ayrıntılar için [[Araç çubuğu#Mobil|Mobil cihazlarda şerit özelleştirmesi]] bölümüne bakın.
+Şerit menüsünde görünecek komutları yapılandırın. Bu ayar tabletlerde ve masaüstünde **Şeridi göster** açıkken görünür. Bkz. [[Araç çubuğu#Şeridi özelleştirme|Şeridi özelleştirme]].
 
 ### Mobil
 

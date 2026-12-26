@@ -8,11 +8,11 @@ La cinta funciona com un espai per a ordres comunes dins d'Obsidian.
 
 A l'escriptori, es troba a la [[Barra lateral#Obrir barres laterals ocultes|barra lateral esquerra]] i roman visible fins i tot quan la barra lateral esquerra està tancada. Les arques noves amaguen la cinta a l'escriptori. Per activar-la, consulta [[#Mostrar la cinta]].
 
-A les tauletes, es troba a l'esquerra, com a l'escriptori, quan **Mostra la cinta** està activat. Els telèfons no tenen cinta per defecte. Executa les seves accions des de la [[Paleta d'ordres]], o afegeix-les a la [[Navegació#Barra de navegació|barra de navegació]].
+A les tauletes, es troba a l'esquerra, com a l'escriptori, quan **Mostra la cinta** està activat. En canvi, els telèfons fan servir la [[Navegació#Barra de navegació|barra de navegació]], on pots afegir botons per a les ordres que més utilitzes.
 
 ## Accions
 
-Cada acció està representada per una icona a la cinta. En passar el cursor per sobre d'aquestes icones es mostrarà una indicació emergent, mentre que seleccionar-les activarà l'acció associada. Al mòbil, pots tocar aquestes icones per activar-les.
+Cada acció està representada per una icona a la cinta. En passar el cursor per sobre d'aquestes icones es mostrarà una indicació emergent, mentre que seleccionar-les activarà l'acció associada. A les tauletes, pots tocar aquestes icones per activar-les.
 
 Quan la cinta està amagada, pots executar la majoria de les seves accions des de la [[Paleta d'ordres]]. El selector d'arques, l'ajuda i la [[Configuració]] es troben al [[Gestiona les cambres fortes|Perfil de l'arca]] a la part inferior de la barra lateral esquerra.
 
@@ -46,30 +46,8 @@ Per mostrar la cinta al costat esquerre de la finestra, utilitza qualsevol d'aqu
 > [!tip] CSS personalitzat
 > Si estàs utilitzant un tema de la comunitat o CSS personalitzat, assegura't que no amaga la cinta mitjançant regles d'estil personalitzades.
 
-### Mòbil
+### Tauletes
 
-> [!note] Interfície nativa
-> Als telèfons, aquesta configuració només apareix quan la [[Aplicació mòbil#Interfície nativa|interfície nativa]] està desactivada. Per obrir el menú de la cinta, selecciona **Obre el menú** ![[lucide-menu.svg#icon]] al final de la barra de navegació.
-
-A la versió mòbil d'Obsidian, pots realitzar accions d'accés ràpid, reordenar elements i personalitzar el menú de la cinta. Per accedir a aquestes personalitzacions, segueix aquests passos:
-
-1. Obre la **[[Configuració]]** d'Obsidian ![[lucide-cog.svg#icon]].
-2. Selecciona **Interfície**.
-3. Selecciona **Configuració del menú de la cinta**.
-
-#### Accés ràpid
-
-Per defecte, l'opció d'accés ràpid està configurada com a "Obre el menú de la cinta" amb una *pulsació curta*. Si esculls una altra opció com a accés ràpid:
-
-- L'opció seleccionada s'activarà amb una *pulsació curta*.
-- L'accés al menú de la cinta canviarà a una *pulsació llarga*.
-
-> [!info] Les opcions d'accés ràpid depenen de la configuració d'Obsidian i els connectors bàsics que tinguis activats.
-
-#### Reordenar i visibilitat
-
-Per canviar l'ordre dels elements al menú de la cinta, mantén premut el botó d'**arrossegar i deixar anar** ![[lucide-menu.svg#icon]] i mou l'element seleccionat amunt o avall.
-
-Pots mostrar o amagar elements al menú de la cinta utilitzant el botó vermell **Elimina** ![[lucide-minus-circle.svg#icon]] o el botó verd **Afegir** ![[lucide-plus-circle.svg#icon]] per alternar la seva visibilitat.
-
- ![[ribbon-rearrange-visibility.jpeg#interface]]
+1. Obre **[[Configuració]] → Interfície → Configuració del menú de la cinta**.
+2. Arrossega ![[lucide-menu.svg#icon]] per moure una acció o selecciona ![[lucide-x.svg#icon]] per amagar-la.
+3. Per mostrar una acció amagada, selecciona-la a **Altres elements de la cinta**.

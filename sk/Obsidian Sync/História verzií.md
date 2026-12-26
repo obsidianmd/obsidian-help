@@ -43,10 +43,9 @@ História synchronizácie sa potom zobrazí v [[Bočný panel|pravom bočnom pan
 
 **Mobil** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Otvorte [[Panel nástrojov]] ![[lucide-menu.svg#icon]].
-2. Otvorte **Paletu príkazov**. ![[lucide-terminal.svg#icon]]
-3. Zadajte „Sync".
-4. Vyberte možnosť „Sync: Zobraziť históriu synchronizácie".
+1. Potiahnutím nadol z hornej časti poznámky otvorte **Paletu príkazov**.
+2. Zadajte „Sync".
+3. Vyberte možnosť „Sync: Zobraziť históriu synchronizácie".
 
 História synchronizácie sa potom zobrazí ako rozbaľovacia možnosť v [[Bočný panel|pravom bočnom paneli]].
 

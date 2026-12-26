@@ -352,10 +352,7 @@ Mostra la barra d'eines vertical en un lateral de la finestra. Les arques noves 
 
 ### Configuració del menú de la cinta
 
-Configura quines ordres apareixen al menú de la cinta. A l'escriptori, aquesta opció apareix quan **Mostra la cinta** està activat. Als dispositius mòbils, apareix a les tauletes i als telèfons amb l'opció **Interfície nativa** desactivada.
-
-> [!info]+ Configuració de la cinta al mòbil
-> Al mòbil, la personalització de la cinta funciona de manera diferent. Consulta [[Cinta#Mòbil|Personalització de la cinta al mòbil]] per a més detalls.
+Configura les ordres que apareixen al menú de la cinta. Aquesta opció apareix a les tauletes i, a l'escriptori, quan **Mostra la cinta** està activat. Consulta [[Cinta#Personalitzar la cinta|Personalitzar la cinta]].
 
 ### Mòbil
 

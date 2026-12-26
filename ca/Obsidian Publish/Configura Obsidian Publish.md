@@ -27,7 +27,7 @@ En aquesta guia, activaràs [[Introducció a Obsidian Publish|Obsidian Publish]]
 
 ### Obre Publish
 
-Pots obrir Publish des de la paleta d'ordres o amb una drecera de teclat. Al mòbil, també pots fer servir el menú de la cinta.
+Pots obrir Publish des de la paleta d'ordres o amb una drecera de teclat.
 
 #### Obre des de la paleta d'ordres
 
@@ -43,10 +43,9 @@ La finestra **Publica els canvis** apareixerà en una finestra emergent nova.
 
 **Mòbil** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Obre la [[Cinta]] ![[lucide-menu.svg#icon]].
-2. Obre la **Paleta d'ordres** ![[lucide-terminal.svg#icon]].
-3. Escriu "Publica".
-4. Selecciona l'opció **Publica: Publica els canvis...**.
+1. Llisca cap avall des de la part superior d'una nota per obrir la **Paleta d'ordres**.
+2. Escriu "Publica".
+3. Selecciona l'opció **Publica: Publica els canvis...**.
 
 El menú **Publica els canvis** apareixerà com un panell lliscant des de baix.
 
@@ -58,13 +57,6 @@ El menú **Publica els canvis** apareixerà com un panell lliscant des de baix.
 4. Al costat de **Publica: Publica els canvis...**, assigna la drecera de teclat que prefereixis.
 5. Tanca la **[[Configuració]]**.
 6. Utilitza la teva drecera de teclat per obrir **Publica els canvis**.
-
-#### Obre des del menú de la cinta al mòbil
-
-1. Obre la [[Cinta]] ![[lucide-menu.svg#icon]].
-2. Selecciona la icona **Publica els canvis** ![[lucide-send.svg#icon]].
-
-El menú **Publica els canvis** apareixerà com un panell lliscant des de baix.
 
 ## Crea un lloc nou
 

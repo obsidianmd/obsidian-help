@@ -27,7 +27,7 @@ V tomto průvodci si zapnete [[Úvod do Obsidian Publish|Obsidian Publish]] pro 
 
 ### Otevření pluginu Publikovat
 
-Plugin Publikovat můžete otevřít přes paletu příkazů nebo klávesovou zkratkou. Na mobilním zařízení můžete použít také nabídku panelu nástrojů.
+Plugin Publikovat můžete otevřít přes paletu příkazů nebo klávesovou zkratkou.
 
 #### Otevření přes paletu příkazů
 
@@ -43,10 +43,9 @@ Okno **Publikovat změny** se zobrazí v novém vyskakovacím okně.
 
 **Mobilní zařízení** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Otevřete [[Postranní panel nástrojů]] ![[lucide-menu.svg#icon]].
-2. Otevřete **Paletu příkazů** ![[lucide-terminal.svg#icon]].
-3. Napište „Publikovat“.
-4. Vyberte možnost **Publikovat: Publikovat změny...**.
+1. Přejeďte prstem dolů z horní části poznámky a otevřete **Paletu příkazů**.
+2. Napište „Publikovat“.
+3. Vyberte možnost **Publikovat: Publikovat změny...**.
 
 Nabídka **Publikovat změny** se vysune zdola.
 
@@ -58,13 +57,6 @@ Nabídka **Publikovat změny** se vysune zdola.
 4. Vedle **Publikovat: Publikovat změny...** přiřaďte preferovanou klávesovou zkratku.
 5. Zavřete **[[Nastavení]]**.
 6. Použijte svou klávesovou zkratku k otevření nabídky **Publikovat změny**.
-
-#### Otevření přes nabídku panelu nástrojů na mobilním zařízení
-
-1. Otevřete [[Postranní panel nástrojů]] ![[lucide-menu.svg#icon]].
-2. Vyberte ikonu **Publikovat změny** ![[lucide-send.svg#icon]].
-
-Nabídka **Publikovat změny** se vysune zdola.
 
 ## Vytvoření nové stránky
 

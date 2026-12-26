@@ -43,10 +43,9 @@ Historia synchronizacji pojawi się na [[Panel boczny|prawym panelu bocznym]].
 
 **Urządzenie mobilne** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Otwórz [[Wstążka]] ![[lucide-menu.svg#icon]].
-2. Otwórz **Paletę poleceń**. ![[lucide-terminal.svg#icon]]
-3. Wpisz „Sync".
-4. Wybierz opcję „Sync: Show Sync history".
+1. Przesuń palcem w dół od górnej krawędzi notatki, aby otworzyć **paletę poleceń**.
+2. Wpisz „Sync".
+3. Wybierz opcję „Sync: Show Sync history".
 
 Historia synchronizacji pojawi się jako opcja rozwijana na [[Panel boczny|prawym panelu bocznym]].
 

@@ -352,10 +352,7 @@ Vis lodret værktøjslinje på siden af vinduet. Båndmenuen er skjult i nye bok
 
 ### Konfiguration af båndmenu
 
-Konfigurer, hvilke kommandoer der vises i båndmenuen. På desktop vises denne indstilling, når **Vis båndmenu** er slået til. På mobil vises den på tablets og på telefoner, hvor **Systemets brugerflade** er slået fra.
-
-> [!info]+ Mobilkonfiguration af båndmenu
-> På mobil fungerer tilpasning af båndmenuen anderledes. Se [[Båndmenu#På mobil|Tilpasning af båndmenu på mobil]] for detaljer.
+Konfigurer, hvilke kommandoer der vises i båndmenuen. Denne indstilling vises på tablets og på desktop, når **Vis båndmenu** er slået til. Se [[Båndmenu#Tilpas båndmenuen|Tilpas båndmenuen]].
 
 ### Mobil
 

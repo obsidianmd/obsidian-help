@@ -1,7 +1,7 @@
 ---
 permalink: publish/setup
 mobile: true
-description: Neste guia, você ativará o Obsidian Publish para seu cofre, criará um site e publicará suas notas nele.
+description: 'Neste guia, você ativará o Obsidian Publish para seu cofre, criará um site e publicará suas notas nele.'
 ---
 Neste guia, você ativará o [[Introdução ao Obsidian Publish|Obsidian Publish]] para seu cofre, criará um site e publicará suas notas nele.
 
@@ -27,7 +27,7 @@ Neste guia, você ativará o [[Introdução ao Obsidian Publish|Obsidian Publish
 
 ### Abrir o Publish
 
-Você pode abrir o Publish pela paleta de comandos ou com uma tecla de atalho. No celular, você também pode usar a faixa de opções.
+Você pode abrir o Publish pela paleta de comandos ou com uma tecla de atalho.
 
 #### Abrir via Paleta de comandos
 
@@ -43,10 +43,9 @@ A janela **Publicar mudanças** aparecerá em um novo pop-up.
 
 **Celular** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Abra a [[Faixa de opções]] ![[lucide-menu.svg#icon]].
-2. Abra a **Paleta de comandos** ![[lucide-terminal.svg#icon]].
-3. Digite "Publicar".
-4. Selecione a opção **Publicar: Publicar mudanças**.
+1. Deslize para baixo a partir do topo de uma nota para abrir a **Paleta de comandos**.
+2. Digite "Publicar".
+3. Selecione a opção **Publicar: Publicar mudanças**.
 
 O menu **Publicar mudanças** aparecerá como um painel que desliza de baixo para cima.
 
@@ -58,13 +57,6 @@ O menu **Publicar mudanças** aparecerá como um painel que desliza de baixo par
 4. Ao lado de **Publicar: Publicar mudanças**, atribua sua tecla de atalho preferida.
 5. Feche **[[Configurações]]**.
 6. Use sua tecla de atalho para abrir **Publicar mudanças**.
-
-#### Abrir pela faixa de opções no celular
-
-1. Abra a [[Faixa de opções]] ![[lucide-menu.svg#icon]].
-2. Selecione o ícone **Publicar mudanças** ![[lucide-send.svg#icon]].
-
-O menu **Publicar mudanças** aparecerá como um painel que desliza de baixo para cima.
 
 ## Criar um novo site
 

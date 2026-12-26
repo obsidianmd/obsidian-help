@@ -352,10 +352,7 @@ Hiển thị thanh công cụ dọc ở bên cạnh cửa sổ. Các kho mới �
 
 ### Cấu hình menu Ribbon
 
-Cấu hình các lệnh hiển thị trong menu Ribbon. Trên máy tính, cài đặt này xuất hiện khi **Hiển thị Ribbon** được bật. Trên di động, nó xuất hiện trên máy tính bảng và trên điện thoại khi **Giao diện hệ thống** tắt.
-
-> [!info]+ Cấu hình Ribbon trên di động
-> Trên di động, tùy chỉnh Ribbon hoạt động khác. Xem [[Thanh công cụ#Di động|Tùy chỉnh Ribbon trên di động]] để biết chi tiết.
+Cấu hình các lệnh hiển thị trong menu Ribbon. Cài đặt này xuất hiện trên máy tính bảng và trên máy tính khi **Hiển thị Ribbon** được bật. Xem [[Thanh công cụ#Tùy chỉnh Ribbon|Tùy chỉnh Ribbon]].
 
 ### Di động
 

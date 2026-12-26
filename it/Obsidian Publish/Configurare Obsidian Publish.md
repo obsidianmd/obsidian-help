@@ -1,7 +1,7 @@
 ---
 permalink: publish/setup
 mobile: true
-description: In questa guida, abiliterai Obsidian Publish per la tua cassaforte, creerai un sito e pubblicherai le tue note su di esso.
+description: 'In questa guida, abiliterai Obsidian Publish per la tua cassaforte, creerai un sito e pubblicherai le tue note su di esso.'
 aliases:
   - Set up Obsidian Publish
 ---
@@ -29,7 +29,7 @@ In questa guida, abiliterai [[Introduzione a Obsidian Publish|Obsidian Publish]]
 
 ### Apri Pubblica
 
-Puoi aprire Pubblica dal riquadro comandi o con una scorciatoia da tastiera. Su mobile puoi anche usare il menu della barra multifunzione.
+Puoi aprire Pubblica dal riquadro comandi o con una scorciatoia da tastiera.
 
 #### Apri tramite il riquadro comandi
 
@@ -45,10 +45,9 @@ La finestra **Pubblica modifiche** apparirà in un nuovo pop-up.
 
 **Mobile** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Apri la [[Barra multifunzione]] ![[lucide-menu.svg#icon]].
-2. Apri il **Riquadro comandi** ![[lucide-terminal.svg#icon]].
-3. Digita "Pubblica".
-4. Seleziona l'opzione **Pubblica: Pubblica modifiche**.
+1. Scorri verso il basso dalla parte superiore di una nota per aprire il **Riquadro comandi**.
+2. Digita "Pubblica".
+3. Seleziona l'opzione **Pubblica: Pubblica modifiche**.
 
 Il menu **Pubblica modifiche** apparirà come un pannello scorrevole dal basso.
 
@@ -60,13 +59,6 @@ Il menu **Pubblica modifiche** apparirà come un pannello scorrevole dal basso.
 4. Accanto a **Pubblica: Pubblica modifiche**, assegna la scorciatoia da tastiera preferita.
 5. Chiudi **[[Impostazioni]]**.
 6. Usa la tua scorciatoia da tastiera per aprire **Pubblica modifiche**.
-
-#### Apri tramite il menu della barra multifunzione su mobile
-
-1. Apri la [[Barra multifunzione]] ![[lucide-menu.svg#icon]].
-2. Seleziona l'icona **Pubblica modifiche** ![[lucide-send.svg#icon]].
-
-Il menu **Pubblica modifiche** apparirà come un pannello scorrevole dal basso.
 
 ## Crea un nuovo sito
 

@@ -352,10 +352,7 @@ Mostrar a barra de ferramentas vertical na lateral da janela. Os novos cofres oc
 
 ### Configuração do menu do friso
 
-Configure que comandos aparecem no menu do friso. No computador, esta definição aparece quando **Mostrar friso** está ativado. No móvel, aparece em tablets e em telemóveis com **Interface nativa** desativada.
-
-> [!info]+ Configuração do friso no móvel
-> No móvel, a personalização do friso funciona de forma diferente. Veja [[Barra de ferramentas#Móvel|Personalização do friso no móvel]] para detalhes.
+Configure os comandos que aparecem no menu do friso. Esta definição aparece em tablets e, no computador, quando **Mostrar friso** está ativado. Veja [[Barra de ferramentas#Personalizar o friso|Personalizar o friso]].
 
 ### Móvel
 

@@ -27,7 +27,7 @@ I den här guiden aktiverar du [[Introduktion till Obsidian Publish|Obsidian Pub
 
 ### Öppna Publicera
 
-Du kan öppna Publicera från kommandopaletten eller med ett kortkommando. På mobil kan du också använda ribbon-menyn.
+Du kan öppna Publicera från kommandopaletten eller med ett kortkommando.
 
 #### Öppna via kommandopaletten
 
@@ -43,10 +43,9 @@ Fönstret **Publicera ändringar** visas i ett nytt popup-fönster.
 
 **Mobil** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Öppna [[Ribbon]] ![[lucide-menu.svg#icon]].
-2. Öppna **Kommandopalett** ![[lucide-terminal.svg#icon]].
-3. Skriv "Publicera".
-4. Välj alternativet **Publicera: Publicera ändringar ...**.
+1. Dra nedåt från överkanten av en anteckning för att öppna **kommandopaletten**.
+2. Skriv "Publicera".
+3. Välj alternativet **Publicera: Publicera ändringar ...**.
 
 Menyn **Publicera ändringar** glider upp från skärmens nederkant.
 
@@ -58,13 +57,6 @@ Menyn **Publicera ändringar** glider upp från skärmens nederkant.
 4. Bredvid **Publicera: Publicera ändringar ...**, tilldela det kortkommando du vill använda.
 5. Stäng **[[Inställningar]]**.
 6. Använd ditt kortkommando för att öppna **Publicera ändringar**.
-
-#### Öppna via ribbon-menyn på mobil
-
-1. Öppna [[Ribbon]] ![[lucide-menu.svg#icon]].
-2. Välj ikonen **Publicera ändringar** ![[lucide-send.svg#icon]].
-
-Menyn **Publicera ändringar** glider upp från skärmens nederkant.
 
 ## Skapa en ny webbplats
 

@@ -29,7 +29,7 @@ aliases:
 
 ### Deschide Publish
 
-Poți deschide Publică din paleta de comenzi sau cu o combinație de taste. Pe mobil, poți folosi și meniul panglică.
+Poți deschide Publică din paleta de comenzi sau cu o combinație de taste.
 
 #### Deschide prin Paleta de comenzi
 
@@ -45,10 +45,9 @@ Fereastra **Publică schimbările** va apărea într-un nou pop-up.
 
 **Mobil** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Deschide [[Panglică|panglica]] ![[lucide-menu.svg#icon]].
-2. Deschide **Paleta de comenzi** ![[lucide-terminal.svg#icon]].
-3. Scrie „Publică”.
-4. Selectează opțiunea **Publică: Publică schimbările**.
+1. Glisează în jos din partea de sus a unei note pentru a deschide **Paleta de comenzi**.
+2. Scrie „Publică”.
+3. Selectează opțiunea **Publică: Publică schimbările**.
 
 Meniul **Publică schimbările** va apărea ca un panou glisant.
 
@@ -60,13 +59,6 @@ Meniul **Publică schimbările** va apărea ca un panou glisant.
 4. Lângă **Publică: Publică schimbările**, atribuie combinația de taste preferată.
 5. Închide **[[Setări]]**.
 6. Folosește combinația de taste pentru a deschide **Publică schimbările**.
-
-#### Deschide din meniul panglică pe mobil
-
-1. Deschide [[Panglică|panglica]] ![[lucide-menu.svg#icon]].
-2. Selectează pictograma **Publică schimbările** ![[lucide-send.svg#icon]].
-
-Meniul **Publică schimbările** va apărea ca un panou glisant.
 
 ## Creează un site nou
 

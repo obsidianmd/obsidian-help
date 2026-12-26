@@ -6,7 +6,6 @@ cssclasses:
 description: Obsidian Sync conserve un historique de toutes les modifications apportées à vos notes et vérifie régulièrement les mises à jour pour créer de nouvelles versions de vos notes.
 publish: true
 mobile: true
-
 ---
 [[Introduction à Obsidian Sync|Obsidian Sync]] vérifie régulièrement les mises à jour de vos [[Paramètres de Sync et synchronisation sélective|fichiers synchronisés]], en conservant un enregistrement de toutes les modifications. Celles-ci sont stockées comme de nouvelles entrées dans l'[[#Historique des versions]]. Ces informations sont accessibles de plusieurs façons :
 
@@ -45,10 +44,9 @@ L'historique de synchronisation apparaîtra alors dans la [[Barre latérale|barr
 
 **Mobile** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Ouvrez le [[Ruban]] ![[lucide-menu.svg#icon]].
-2. Ouvrez la **palette de commandes**. ![[lucide-terminal.svg#icon]]
-3. Tapez « Sync ».
-4. Sélectionnez l'option « Sync : Afficher l'historique de synchronisation ».
+1. Balayez vers le bas depuis le haut d'une note pour ouvrir la **palette de commandes**.
+2. Tapez « Sync ».
+3. Sélectionnez l'option « Sync : Afficher l'historique de synchronisation ».
 
 L'historique de synchronisation apparaîtra alors comme une option déroulante dans la [[Barre latérale|barre latérale droite]].
 

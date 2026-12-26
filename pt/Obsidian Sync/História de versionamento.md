@@ -43,10 +43,9 @@ O histórico do Sync aparecerá então na [[Barra lateral|barra lateral direita]
 
 **Móvel** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Abra a [[Barra de ferramentas]] ![[lucide-menu.svg#icon]].
-2. Abra a **Paleta de comandos**. ![[lucide-terminal.svg#icon]]
-3. Escreva "Sync".
-4. Selecione a opção "Sync: Mostrar histórico do Sync".
+1. Deslize para baixo a partir do topo de uma nota para abrir a **Paleta de comandos**.
+2. Escreva "Sync".
+3. Selecione a opção "Sync: Mostrar histórico do Sync".
 
 O histórico do Sync aparecerá então como uma opção suspensa na [[Barra lateral|barra lateral direita]].
 

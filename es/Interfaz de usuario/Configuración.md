@@ -354,10 +354,7 @@ Muestra una barra de herramientas vertical en el costado de la ventana. Las bóv
 
 ### Configuración del menú de cinta
 
-Escoge los comandos que aparecen en el menú de cinta. En escritorio, este ajuste aparece cuando **Mostrar menú de cinta** está activado. En móvil, aparece en tabletas y en teléfonos con la **Interfaz nativa** desactivada.
-
-> [!info]+ Configuración de la cinta en móvil
-> En móvil, la personalización de la cinta funciona de manera diferente. Consulta [[Menú de cinta#Móvil|Personalización de la cinta en móvil]] para más detalles.
+Escoge los comandos que aparecen en el menú de cinta. Este ajuste aparece en tabletas y en escritorio cuando **Mostrar menú de cinta** está activado. Consulta [[Menú de cinta#Personalizar el menú de cinta|Personalizar el menú de cinta]].
 
 ### Móvil
 

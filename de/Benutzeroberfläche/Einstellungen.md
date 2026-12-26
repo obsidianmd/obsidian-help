@@ -352,10 +352,7 @@ Vertikale Werkzeugleiste am Rand des Fensters anzeigen. In neuen Vaults ist die 
 
 ### Werkzeugleiste
 
-Konfiguriere, welche Befehle in der Werkzeugleiste erscheinen sollen. Auf dem Desktop wird diese Einstellung angezeigt, wenn **Werkzeugleiste anzeigen** aktiviert ist. Auf Mobilgeräten wird sie auf Tablets sowie auf Smartphones mit deaktivierter **Nativer Benutzeroberfläche** angezeigt.
-
-> [!info]+ Mobile Werkzeugleisten-Konfiguration
-> Auf Mobilgeräten funktioniert die Anpassung der Werkzeugleiste anders. Siehe [[Menüband#Mobil|Werkzeugleisten-Anpassung auf Mobilgeräten]] für Details.
+Konfiguriere, welche Befehle in der Werkzeugleiste erscheinen sollen. Diese Einstellung wird auf Tablets und auf dem Desktop angezeigt, wenn dort **Werkzeugleiste anzeigen** aktiviert ist. Siehe [[Menüband#Werkzeugleiste anpassen|Werkzeugleiste anpassen]].
 
 ### Mobil
 

@@ -27,7 +27,7 @@ W tym przewodniku włączysz [[Wprowadzenie do Obsidian Publish|Obsidian Publish
 
 ### Otwórz funkcję publikowania
 
-Możesz otworzyć funkcję publikowania z palety poleceń lub za pomocą skrótu klawiszowego. Na urządzeniach mobilnych możesz też skorzystać z menu wstążki.
+Możesz otworzyć funkcję publikowania z palety poleceń lub za pomocą skrótu klawiszowego.
 
 #### Otwieranie przez paletę poleceń
 
@@ -43,10 +43,9 @@ Okno **Opublikuj zmiany** pojawi się w nowym wyskakującym oknie.
 
 **Urządzenie mobilne** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Otwórz [[Wstążka|Wstążkę]] ![[lucide-menu.svg#icon]].
-2. Otwórz **Paletę poleceń** ![[lucide-terminal.svg#icon]].
-3. Wpisz „Opublikuj”.
-4. Wybierz opcję **Opublikuj: Opublikuj zmiany...**.
+1. Przesuń palcem w dół od górnej krawędzi notatki, aby otworzyć **Paletę poleceń**.
+2. Wpisz „Opublikuj”.
+3. Wybierz opcję **Opublikuj: Opublikuj zmiany...**.
 
 Menu **Opublikuj zmiany** wysunie się od dołu.
 
@@ -58,13 +57,6 @@ Menu **Opublikuj zmiany** wysunie się od dołu.
 4. Obok **Opublikuj: Opublikuj zmiany...** przypisz preferowany skrót klawiszowy.
 5. Zamknij **[[Ustawienia]]**.
 6. Użyj swojego skrótu klawiszowego, aby otworzyć **Opublikuj zmiany**.
-
-#### Otwieranie przez menu wstążki na urządzeniu mobilnym
-
-1. Otwórz [[Wstążka|Wstążkę]] ![[lucide-menu.svg#icon]].
-2. Wybierz ikonę **Opublikuj zmiany** ![[lucide-send.svg#icon]].
-
-Menu **Opublikuj zmiany** wysunie się od dołu.
 
 ## Utwórz nową stronę
 

@@ -43,10 +43,9 @@ De synchronisatiegeschiedenis verschijnt dan in de [[Zijbalk|rechter zijbalk]].
 
 **Mobiel** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Open de [[Werkbalk]] ![[lucide-menu.svg#icon]].
-2. Open het **opdrachtenpalet**. ![[lucide-terminal.svg#icon]]
-3. Typ "Sync".
-4. Selecteer de optie "Sync: Toon synchronisatiegeschiedenis".
+1. Veeg vanaf de bovenkant van een notitie omlaag om het **opdrachtenpaneel** te openen.
+2. Typ "Sync".
+3. Selecteer de optie "Sync: Toon synchronisatiegeschiedenis".
 
 De synchronisatiegeschiedenis verschijnt dan als een dropdown-optie in de [[Zijbalk|rechter zijbalk]].
 

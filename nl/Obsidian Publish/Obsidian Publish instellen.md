@@ -27,7 +27,7 @@ In deze handleiding schakel je [[Inleiding tot Obsidian Publish|Obsidian Publish
 
 ### Publiceren openen
 
-Je kunt Publiceren openen via het opdrachtenpaneel of met een sneltoets. Op mobiel kun je ook het lintmenu gebruiken.
+Je kunt Publiceren openen via het opdrachtenpaneel of met een sneltoets.
 
 #### Openen via het opdrachtenpaneel
 
@@ -43,10 +43,9 @@ Het venster **Publiceer veranderingen** verschijnt in een nieuw pop-upvenster.
 
 **Mobiel** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Open de [[Werkbalk]] ![[lucide-menu.svg#icon]].
-2. Open het **Opdrachtenpaneel** ![[lucide-terminal.svg#icon]].
-3. Typ "Publiceren".
-4. Selecteer de optie **Publiceren: Publiceer veranderingen**.
+1. Veeg vanaf de bovenkant van een notitie omlaag om het **Opdrachtenpaneel** te openen.
+2. Typ "Publiceren".
+3. Selecteer de optie **Publiceren: Publiceer veranderingen**.
 
 Het menu **Publiceer veranderingen** verschijnt als een omhoog schuivend paneel.
 
@@ -58,13 +57,6 @@ Het menu **Publiceer veranderingen** verschijnt als een omhoog schuivend paneel.
 4. Wijs naast **Publiceren: Publiceer veranderingen** je gewenste sneltoets toe.
 5. Sluit **[[Instellingen]]**.
 6. Gebruik je sneltoets om **Publiceer veranderingen** te openen.
-
-#### Openen via het lintmenu op mobiel
-
-1. Open de [[Werkbalk]] ![[lucide-menu.svg#icon]].
-2. Selecteer het icoon **Publiceer veranderingen** ![[lucide-send.svg#icon]].
-
-Het menu **Publiceer veranderingen** verschijnt als een omhoog schuivend paneel.
 
 ## Een nieuwe site aanmaken
 

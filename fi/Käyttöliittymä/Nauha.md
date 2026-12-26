@@ -8,11 +8,11 @@ Nauha toimii tilana yleisille komennoille Obsidianissa.
 
 Työpöytäversiossa se sijaitsee [[Sivupalkki#Avaa piilotetut sivupalkit|vasemmassa sivupalkissa]] ja pysyy näkyvissä, vaikka vasen sivupalkki olisi suljettu. Uudet holvit piilottavat nauhan työpöydällä. Voit ottaa sen käyttöön, katso [[#Näytä nauha]].
 
-Tableteilla se on vasemmalla, kuten työpöydällä, kun **Näytä nauhavalikko** on käytössä. Puhelimissa nauhaa ei ole oletuksena. Voit suorittaa sen toiminnot [[Komentovalikko|komentovalikosta]] tai lisätä ne [[Navigointi#Navigointipalkki|navigointipalkkiin]].
+Tableteilla se on vasemmalla, kuten työpöydällä, kun **Näytä nauhavalikko** on käytössä. Puhelimissa sen sijaan käytetään [[Navigointi#Navigointipalkki|navigointipalkkia]], johon voit lisätä painikkeita useimmin käyttämillesi komennoille.
 
 ## Toiminnot
 
-Jokainen toiminto on esitetty kuvakkeena nauhavalikossa. Kohdistaminen näihin kuvakkeisiin näyttää työkaluvihjeen, ja niiden valitseminen aktivoi liitetyn toiminnon. Mobiiliversiossa voit napauttaa näitä kuvakkeita aktivoidaksesi ne.
+Jokainen toiminto on esitetty kuvakkeena nauhavalikossa. Kohdistaminen näihin kuvakkeisiin näyttää työkaluvihjeen, ja niiden valitseminen aktivoi liitetyn toiminnon. Tableteilla voit aktivoida toiminnot napauttamalla näitä kuvakkeita.
 
 Kun nauha on piilotettu, voit suorittaa suurimman osan sen toiminnoista [[Komentovalikko|komentovalikosta]]. Holvinvaihdin, ohje ja [[Asetukset]] löytyvät [[Hallinnoi holveja|holviprofiilista]] vasemman sivupalkin alaosasta.
 
@@ -46,30 +46,8 @@ Voit näyttää nauhan ikkunan vasemmassa reunassa seuraavilla tavoilla:
 > [!tip] Mukautettu CSS
 > Jos käytät yhteisön teemaa tai mukautettua CSS:ää, varmista, ettei se piilota nauhavalikkoa mukautettujen tyylisääntöjen kautta.
 
-### Mobiili
+### Tabletit
 
-> [!note] Natiivi käyttöliittymä
-> Puhelimissa nämä asetukset näkyvät vain, kun [[Mobiilisovellus#Natiivi käyttöliittymä|natiivi käyttöliittymä]] on pois käytöstä. Avaa nauhavalikko valitsemalla **Avaa valikko** ![[lucide-menu.svg#icon]] navigointipalkin lopussa.
-
-Obsidianin mobiiliversiossa voit suorittaa pikatoimintoja, järjestää kohteita uudelleen ja mukauttaa nauhavalikkoa. Pääset näihin mukautuksiin seuraavasti:
-
-1. Avaa Obsidianin **[[Asetukset]]** ![[lucide-cog.svg#icon]].
-2. Valitse **Käyttöliittymä**.
-3. Valitse **Nauhavalikon asetukset**.
-
-#### Pikatoiminto
-
-Oletusarvoisesti pikatoiminto on asetettu arvoon "Avaa nauhavalikko" *lyhyellä painalluksella*. Jos valitset toisen vaihtoehdon pikatoiminnoksi:
-
-- Valittu toiminto käynnistyy *lyhyellä painalluksella*.
-- Nauhavalikko avautuu *pitkällä painalluksella*.
-
-> [!info] Pikatoimintojen vaihtoehdot riippuvat Obsidianin asetuksista ja käyttöön otetuista sisäänrakennetuista lisäosista.
-
-#### Järjestäminen ja näkyvyys
-
-Voit muuttaa kohteiden järjestystä nauhavalikossa pitämällä **raahaa ja pudota** -painiketta ![[lucide-menu.svg#icon]] painettuna ja siirtämällä valittua kohdetta ylös tai alas.
-
-Voit näyttää tai piilottaa kohteita nauhavalikossa käyttämällä punaista **poista** ![[lucide-minus-circle.svg#icon]] tai vihreää **lisää** ![[lucide-plus-circle.svg#icon]] -painiketta niiden näkyvyyden vaihtamiseen.
- 
- ![[ribbon-rearrange-visibility.jpeg#interface]]
+1. Avaa **[[Asetukset]] → Käyttöliittymä → Nauhavalikon asetukset**.
+2. Siirrä toimintoa raahaamalla kuvaketta ![[lucide-menu.svg#icon]] tai piilota se valitsemalla ![[lucide-x.svg#icon]].
+3. Näytä piilotettu toiminto valitsemalla se kohdasta **Muut nauhan vaihtoehdot**.

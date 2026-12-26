@@ -8,11 +8,11 @@ Pás s nástrojmi slúži ako priestor pre bežné príkazy v Obsidian.
 
 Na počítači sa nachádza v [[Bočný panel#Otvorenie skrytých bočných panelov|ľavom bočnom paneli]] a zostáva viditeľný, aj keď je ľavý bočný panel zatvorený. Nové trezory majú na počítači pás s nástrojmi skrytý. Ak ho chcete zapnúť, pozrite [[#Zobrazenie pásu s nástrojmi]].
 
-Na tabletoch sa nachádza vľavo, rovnako ako na počítači, keď je zapnuté **Zobraziť pás s nástrojmi**. Telefóny predvolene nemajú pás s nástrojmi. Spúšťajte jeho akcie z [[Paleta príkazov|palety príkazov]] alebo ich pridajte do [[Navigácia#Navigačný panel|navigačného panelu]].
+Na tabletoch sa nachádza vľavo, rovnako ako na počítači, keď je zapnuté **Zobraziť pás s nástrojmi**. Na telefónoch sa namiesto neho používa [[Navigácia#Navigačný panel|navigačný panel]], do ktorého môžete pridať tlačidlá pre najčastejšie používané príkazy.
 
 ## Akcie
 
-Každá akcia je na páse s nástrojmi reprezentovaná ikonou. Keď na ikonu prejdete kurzorom, zobrazí sa popisok. Výberom ikony sa aktivuje priradená akcia. Na mobile môžete tieto ikony aktivovať ťuknutím.
+Každá akcia je na páse s nástrojmi reprezentovaná ikonou. Keď na ikonu prejdete kurzorom, zobrazí sa popisok. Výberom ikony sa aktivuje priradená akcia. Na tabletoch môžete tieto ikony aktivovať ťuknutím.
 
 Keď je pás s nástrojmi skrytý, väčšinu jeho akcií môžete spustiť z [[Paleta príkazov|palety príkazov]]. Prepínač trezorov, nápoveda a [[Nastavenia]] sa nachádzajú v [[Spravovať trezory|profile trezoru]] v dolnej časti ľavého bočného panela.
 
@@ -46,30 +46,8 @@ Ak chcete zobraziť pás s nástrojmi na ľavej strane okna, použite niektorý 
 > [!tip] Vlastné CSS
 > Ak používate komunitnú tému alebo vlastné CSS, uistite sa, že neskrýva pás s nástrojmi prostredníctvom vlastných pravidiel štýlu.
 
-### Mobil
+### Tablety
 
-> [!note] Natívne rozhranie
-> Na telefónoch sa tieto nastavenia zobrazujú iba vtedy, keď je [[Mobilná aplikácia#Natívne rozhranie|natívne rozhranie]] vypnuté. Ak chcete otvoriť ponuku pásu s nástrojmi, vyberte **Otvoriť ponuku** ![[lucide-menu.svg#icon]] na konci navigačného panelu.
-
-V mobilnej verzii Obsidian môžete vykonávať akcie rýchleho prístupu, meniť poradie položiek a prispôsobiť ponuku pásu s nástrojmi. Pre prístup k týmto prispôsobeniam postupujte nasledovne:
-
-1. Otvorte **[[Nastavenia]]** Obsidian ![[lucide-cog.svg#icon]].
-2. Vyberte **Rozhranie**.
-3. Vyberte **Konfigurácia pásu s nástrojmi**.
-
-#### Rýchly prístup
-
-Predvolene je možnosť rýchleho prístupu nastavená na „Otvoriť pás s nástrojmi“ pri *krátkom stlačení*. Ak si vyberiete inú možnosť ako rýchly prístup:
-
-- Vybraná možnosť sa aktivuje *krátkym stlačením*.
-- Prístup k ponuke pásu s nástrojmi sa zmení na *dlhé stlačenie*.
-
-> [!info] Možnosti rýchleho prístupu závisia od nastavení Obsidian a vstavaných pluginov, ktoré máte zapnuté.
-
-#### Zmena poradia a viditeľnosť
-
-Pre zmenu poradia položiek v ponuke pásu s nástrojmi stlačte a podržte tlačidlo **presunúť a pustiť** ![[lucide-menu.svg#icon]] a presuňte vybranú položku hore alebo dole.
-
-Položky v ponuke pásu s nástrojmi môžete zobraziť alebo skryť pomocou červeného tlačidla **odstrániť** ![[lucide-minus-circle.svg#icon]] alebo zeleného tlačidla **pridať** ![[lucide-plus-circle.svg#icon]] na prepínanie ich viditeľnosti.
-
- ![[ribbon-rearrange-visibility.jpeg#interface]]
+1. Otvorte **[[Nastavenia]] → Rozhranie → Konfigurácia pásu s nástrojmi**.
+2. Akciu presuniete potiahnutím za ![[lucide-menu.svg#icon]] alebo ju skryjete výberom ![[lucide-x.svg#icon]].
+3. Ak chcete zobraziť skrytú akciu, vyberte ju v časti **Ďalšie položky pásu s nástrojmi**.

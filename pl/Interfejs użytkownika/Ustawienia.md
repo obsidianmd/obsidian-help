@@ -352,10 +352,7 @@ Wyświetla pionowy pasek narzędzi z boku okna. Nowe sejfy ukrywają wstążkę.
 
 ### Wstążka
 
-Wybierz polecenia widoczne na wstążce. Na komputerze to ustawienie pojawia się, gdy opcja **Pokaż wstążkę** jest włączona. Na urządzeniach mobilnych pojawia się na tabletach oraz na telefonach z wyłączonym **Interfejsem natywnym**.
-
-> [!info]+ Konfiguracja wstążki na urządzeniach mobilnych
-> Na urządzeniach mobilnych dostosowywanie wstążki działa inaczej. Zobacz [[Wstążka#Mobilny|Dostosowywanie wstążki na urządzeniach mobilnych]], aby uzyskać szczegóły.
+Wybierz polecenia wyświetlane w menu wstążki. To ustawienie jest dostępne na tabletach oraz na komputerach, gdy opcja **Pokaż wstążkę** jest włączona. Zobacz [[Wstążka#Dostosowywanie wstążki|Dostosowywanie wstążki]].
 
 ### Urządzenia mobilne
 

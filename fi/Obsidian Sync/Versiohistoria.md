@@ -43,10 +43,9 @@ Sync-historia ilmestyy tämän jälkeen [[Sivupalkki|oikeaan sivupalkkiin]].
 
 **Mobiili** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Avaa [[Nauha]] ![[lucide-menu.svg#icon]].
-2. Avaa **komentovalikko**. ![[lucide-terminal.svg#icon]]
-3. Kirjoita "Sync".
-4. Valitse "Sync: Näytä Sync-historia" -vaihtoehto.
+1. Pyyhkäise muistiinpanon yläreunasta alaspäin avataksesi **komentovalikon**.
+2. Kirjoita "Sync".
+3. Valitse "Sync: Näytä Sync-historia" -vaihtoehto.
 
 Sync-historia ilmestyy tämän jälkeen pudotusvalikon vaihtoehtona [[Sivupalkki|oikeaan sivupalkkiin]].
 

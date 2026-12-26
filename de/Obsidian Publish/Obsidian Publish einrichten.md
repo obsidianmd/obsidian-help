@@ -1,7 +1,7 @@
 ---
 permalink: publish/setup
 mobile: true
-description: In dieser Anleitung aktivierst du Obsidian Publish für deinen Vault, erstellst eine Website und veröffentlichst deine Notizen darauf.
+description: 'In dieser Anleitung aktivierst du Obsidian Publish für deinen Vault, erstellst eine Website und veröffentlichst deine Notizen darauf.'
 ---
 In dieser Anleitung aktivierst du [[Einführung in Obsidian Publish|Obsidian Publish]] für deinen Vault, erstellst eine Website und veröffentlichst deine Notizen darauf.
 
@@ -27,7 +27,7 @@ In dieser Anleitung aktivierst du [[Einführung in Obsidian Publish|Obsidian Pub
 
 ### Veröffentlichen öffnen
 
-Du kannst Veröffentlichen über die Befehlspalette oder mit einem Tastenkürzel öffnen. Auf Mobilgeräten kannst du auch die Werkzeugleisten-Konfiguration verwenden.
+Du kannst Veröffentlichen über die Befehlspalette oder mit einem Tastenkürzel öffnen.
 
 #### Über die Befehlspalette öffnen
 
@@ -43,10 +43,9 @@ Das Fenster **Änderungen veröffentlichen** erscheint in einem neuen Pop-up.
 
 **Mobil** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Öffne die [[Menüband|Werkzeugleiste]] ![[lucide-menu.svg#icon]].
-2. Öffne die **Befehlspalette** ![[lucide-terminal.svg#icon]].
-3. Gib „Veröffentlichen“ ein.
-4. Wähle die Option **Veröffentlichen: Änderungen veröffentlichen**.
+1. Wische vom oberen Rand einer Notiz nach unten, um die **Befehlspalette** zu öffnen.
+2. Gib „Veröffentlichen“ ein.
+3. Wähle die Option **Veröffentlichen: Änderungen veröffentlichen**.
 
 Das Menü **Änderungen veröffentlichen** erscheint als Einblendung von unten.
 
@@ -58,13 +57,6 @@ Das Menü **Änderungen veröffentlichen** erscheint als Einblendung von unten.
 4. Weise neben **Veröffentlichen: Änderungen veröffentlichen** dein bevorzugtes Tastenkürzel zu.
 5. Schließe die **[[Einstellungen]]**.
 6. Verwende dein Tastenkürzel, um **Änderungen veröffentlichen** zu öffnen.
-
-#### Auf Mobilgeräten über die Werkzeugleisten-Konfiguration öffnen
-
-1. Öffne die [[Menüband|Werkzeugleiste]] ![[lucide-menu.svg#icon]].
-2. Wähle das Symbol **Änderungen veröffentlichen** ![[lucide-send.svg#icon]].
-
-Das Menü **Änderungen veröffentlichen** erscheint als Einblendung von unten.
 
 ## Eine neue Website erstellen
 

@@ -27,7 +27,7 @@ Bu rehberde, kasanız için [[Obsidian Publish'e giriş|Obsidian Publish]]'i etk
 
 ### Publish'i açın
 
-Publish'i komut paletinden veya bir kısayol tuşuyla açabilirsiniz. Mobilde şerit menüsünü de kullanabilirsiniz.
+Publish'i komut paletinden veya bir kısayol tuşuyla açabilirsiniz.
 
 #### Komut Paleti ile açma
 
@@ -43,10 +43,9 @@ Publish'i komut paletinden veya bir kısayol tuşuyla açabilirsiniz. Mobilde ş
 
 **Mobil** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. [[Araç çubuğu]]'nu açın ![[lucide-menu.svg#icon]].
-2. **Komut Paleti**'ni açın ![[lucide-terminal.svg#icon]].
-3. "Yayınla" yazın.
-4. **Yayınla: Değişiklikleri yayınla** seçeneğini seçin.
+1. **Komut Paleti**'ni açmak için bir notun üst kısmından aşağı doğru kaydırın.
+2. "Yayınla" yazın.
+3. **Yayınla: Değişiklikleri yayınla** seçeneğini seçin.
 
 **Değişiklikleri yayınla** menüsü ekranın altından yukarı kayarak açılacaktır.
 
@@ -58,13 +57,6 @@ Publish'i komut paletinden veya bir kısayol tuşuyla açabilirsiniz. Mobilde ş
 4. **Yayınla: Değişiklikleri yayınla** yanına tercih ettiğiniz klavye kısayolunu atayın.
 5. **[[Ayarlar]]**'ı kapatın.
 6. **Değişiklikleri yayınla**'yı açmak için klavye kısayolunuzu kullanın.
-
-#### Mobilde şerit menüsü ile açma
-
-1. [[Araç çubuğu]]'nu açın ![[lucide-menu.svg#icon]].
-2. **Değişiklikleri yayınla** ![[lucide-send.svg#icon]] simgesini seçin.
-
-**Değişiklikleri yayınla** menüsü ekranın altından yukarı kayarak açılacaktır.
 
 ## Yeni bir site oluşturun
 

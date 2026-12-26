@@ -352,10 +352,7 @@ Exibir barra de ferramentas vertical na lateral da janela. Novos cofres ocultam 
 
 ### Configuração da faixa de opções
 
-Configura quais comandos devem aparecer na faixa de opções. No desktop, esta configuração aparece quando **Mostrar a faixa de opções** está ativada. No celular, aparece em tablets e em telefones com **Interface nativa** desativada.
-
-> [!info]+ Configuração da faixa de opções no celular
-> No celular, a personalização da faixa de opções funciona de forma diferente. Veja [[Faixa de opções#Celular|Personalização da faixa de opções no celular]] para detalhes.
+Configure os comandos que aparecem no menu da faixa de opções. Esta configuração aparece em tablets e no desktop quando **Mostrar a faixa de opções** está ativada. Veja [[Faixa de opções#Personalizar a faixa de opções|Personalizar a faixa de opções]].
 
 ### Celular
 

@@ -27,7 +27,7 @@ Ebben az útmutatóban engedélyezni fogod az [[Bevezetés az Obsidian Publish-b
 
 ### A Publikálás megnyitása
 
-A Publikálást a parancspalettáról vagy gyorsbillentyűvel nyithatod meg. Mobilon a szalagmenüt is használhatod.
+A Publikálást a parancspalettáról vagy gyorsbillentyűvel nyithatod meg.
 
 #### Megnyitás parancspalettán keresztül
 
@@ -43,10 +43,9 @@ A **Változtatások publikálása** ablak egy új felugró ablakban jelenik meg.
 
 **Mobil** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Nyisd meg a [[Szalag]]ot ![[lucide-menu.svg#icon]].
-2. Nyisd meg a **Parancspalettát** ![[lucide-terminal.svg#icon]].
-3. Írd be: „Publikálás”.
-4. Válaszd a **Publikálás: Változtatások publikálása...** lehetőséget.
+1. Húzd lefelé az ujjad egy jegyzet tetejétől a **Parancspaletta** megnyitásához.
+2. Írd be: „Publikálás”.
+3. Válaszd a **Publikálás: Változtatások publikálása...** lehetőséget.
 
 A **Változtatások publikálása** menü felcsúszó panelként jelenik meg.
 
@@ -58,13 +57,6 @@ A **Változtatások publikálása** menü felcsúszó panelként jelenik meg.
 4. A **Publikálás: Változtatások publikálása...** mellett rendeld hozzá a kívánt gyorsbillentyűt.
 5. Zárd be a **[[Beállítások]]** menüt.
 6. Használd a gyorsbillentyűt a **Változtatások publikálása** megnyitásához.
-
-#### Megnyitás a szalagmenüből mobilon
-
-1. Nyisd meg a [[Szalag]]ot ![[lucide-menu.svg#icon]].
-2. Válaszd a **Változtatások publikálása** ![[lucide-send.svg#icon]] ikont.
-
-A **Változtatások publikálása** menü felcsúszó panelként jelenik meg.
 
 ## Új webhely létrehozása
 

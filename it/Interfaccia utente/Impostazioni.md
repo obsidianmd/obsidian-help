@@ -354,10 +354,7 @@ Visualizza la barra degli strumenti verticale sul lato della finestra. Nei nuovi
 
 ### Configurazione menu della barra multifunzione
 
-Configura i comandi visualizzati nel menu della barra multifunzione. Su desktop, questa impostazione compare quando **Mostra barra multifunzione** è attiva. Su mobile, compare sui tablet e sui telefoni con **Interfaccia nativa** disattivata.
-
-> [!info]+ Configurazione barra multifunzione su mobile
-> Su mobile, la personalizzazione della barra multifunzione funziona in modo diverso. Consulta [[Barra multifunzione#Mobile|Personalizzazione della barra multifunzione su mobile]] per i dettagli.
+Configura i comandi visualizzati nel menu della barra multifunzione. Questa impostazione compare sui tablet e su desktop quando **Mostra barra multifunzione** è attiva. Consulta [[Barra multifunzione#Personalizzare la barra multifunzione|Personalizzare la barra multifunzione]].
 
 ### Mobile
 

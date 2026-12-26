@@ -354,10 +354,7 @@ Afișează bara de instrumente verticală pe partea laterală a ferestrei. În s
 
 ### Configurați meniul panglică
 
-Configurați ce comenzi apar în meniul panglică. Pe desktop, această setare apare când opțiunea **Afișează panglica** este activată. Pe mobil, apare pe tablete și pe telefoanele pe care opțiunea **Interfață nativă** este dezactivată.
-
-> [!info]+ Configurarea panglicii pe mobil
-> Pe mobil, personalizarea panglicii funcționează diferit. Consultați [[Panglică#Mobil|Personalizarea panglicii pe mobil]] pentru detalii.
+Configurați comenzile care apar în meniul panglică. Această setare apare pe tablete și pe desktop când opțiunea **Afișează panglica** este activată. Consultați [[Panglică#Personalizează panglica|Personalizarea panglicii]].
 
 ### Mobil
 

@@ -43,10 +43,9 @@ Historie Sync se poté zobrazí v [[Postranní panel|pravém postranním panelu]
 
 **Mobilní zařízení** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Otevřete [[Postranní panel nástrojů]] ![[lucide-menu.svg#icon]].
-2. Otevřete **Paletu příkazů**. ![[lucide-terminal.svg#icon]]
-3. Zadejte „Sync".
-4. Vyberte možnost „Sync: Zobrazit historii Sync".
+1. Přejeďte prstem od horní části poznámky dolů a otevřete tak **Paletu příkazů**.
+2. Zadejte „Sync".
+3. Vyberte možnost „Sync: Zobrazit historii Sync".
 
 Historie Sync se poté zobrazí jako rozbalovací možnost v [[Postranní panel|pravém postranním panelu]].
 

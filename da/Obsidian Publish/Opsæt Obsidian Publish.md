@@ -29,7 +29,7 @@ I denne guide aktiverer du [[Introduktion til Obsidian Publish|Obsidian Publish]
 
 ### Åbn Udgiv
 
-Du kan åbne Udgiv fra kommandopaletten eller med en genvejstast. På mobil kan du også bruge båndmenuen.
+Du kan åbne Udgiv fra kommandopaletten eller med en genvejstast.
 
 #### Åbn via kommandopaletten
 
@@ -45,10 +45,9 @@ Du kan åbne Udgiv fra kommandopaletten eller med en genvejstast. På mobil kan 
 
 **Mobil** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Åbn [[Båndmenu]] ![[lucide-menu.svg#icon]].
-2. Åbn **Kommandopalet** ![[lucide-terminal.svg#icon]].
-3. Skriv "Udgiv".
-4. Markér **Udgiv: Udgiv ændringer...**.
+1. Træk ned fra toppen af en note for at åbne **Kommandopalet**.
+2. Skriv "Udgiv".
+3. Markér **Udgiv: Udgiv ændringer...**.
 
 Menuen **Udgiv ændringer** glider op fra bunden.
 
@@ -60,13 +59,6 @@ Menuen **Udgiv ændringer** glider op fra bunden.
 4. Tildel den ønskede genvejstast ud for **Udgiv: Udgiv ændringer...**.
 5. Luk **[[Indstillinger]]**.
 6. Brug din genvejstast til at åbne **Udgiv ændringer**.
-
-#### Åbn via båndmenuen på mobil
-
-1. Åbn [[Båndmenu]] ![[lucide-menu.svg#icon]].
-2. Markér ikonet **Udgiv ændringer** ![[lucide-send.svg#icon]].
-
-Menuen **Udgiv ændringer** glider op fra bunden.
 
 ## Opret et nyt websted
 

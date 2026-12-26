@@ -10,11 +10,11 @@ Ribbon berfungsi sebagai tempat untuk perintah-perintah umum di dalam Obsidian.
 
 Di desktop, ribbon terletak di [[Bilah samping#Buka bilah samping tersembunyi|Bilah Sisi kiri]] dan tetap terlihat meskipun Bilah Sisi kiri ditutup. Vault baru menyembunyikan ribbon di desktop. Untuk mengaktifkannya, lihat [[#Menampilkan ribbon]].
 
-Di tablet, ribbon berada di kiri, seperti di desktop, saat **Tampilkan ribbon** diaktifkan. Ponsel tidak memiliki ribbon secara bawaan. Jalankan aksinya dari [[Palet perintah]], atau tambahkan ke [[Navigasi#Bilah navigasi|bilah navigasi]].
+Di tablet, ribbon berada di kiri, seperti di desktop, saat **Tampilkan ribbon** diaktifkan. Sebagai gantinya, ponsel menggunakan [[Navigasi#Bilah navigasi|bilah navigasi]], tempat Anda dapat menambahkan tombol untuk perintah yang paling sering Anda gunakan.
 
 ## Aksi
 
-Setiap aksi diwakili oleh ikon di ribbon. Mengarahkan kursor ke ikon-ikon ini akan menampilkan petunjuk, sementara memilihnya akan mengaktifkan aksi terkait. Di perangkat seluler, Anda dapat mengetuk ikon-ikon ini untuk mengaktifkannya.
+Setiap aksi diwakili oleh ikon di ribbon. Mengarahkan kursor ke ikon-ikon ini akan menampilkan petunjuk, sementara memilihnya akan mengaktifkan aksi terkait. Di tablet, Anda dapat mengetuk ikon-ikon ini untuk mengaktifkannya.
 
 Saat ribbon disembunyikan, Anda dapat menjalankan sebagian besar aksinya dari [[Palet perintah]]. Pengalih vault, bantuan, dan [[Pengaturan]] ada di [[Kelola brankas|Profil Vault]] di bagian bawah bilah sisi kiri.
 
@@ -48,30 +48,8 @@ Untuk menampilkan ribbon di sisi kiri jendela, gunakan salah satu cara berikut:
 > [!tip] CSS Kustom
 > Jika Anda menggunakan tema komunitas atau CSS kustom, pastikan tema atau CSS tersebut tidak menyembunyikan ribbon melalui aturan gaya kustom.
 
-### Seluler
+### Tablet
 
-> [!note] Antarmuka native
-> Di ponsel, pengaturan ini hanya muncul saat [[Aplikasi seluler#Antarmuka native|antarmuka native]] dinonaktifkan. Untuk membuka menu ribbon, pilih **Buka menu** ![[lucide-menu.svg#icon]] di ujung bilah navigasi.
-
-Di versi seluler Obsidian, Anda dapat melakukan aksi akses cepat, mengatur ulang item, dan mengkustomisasi menu ribbon. Untuk mengakses kustomisasi ini, ikuti langkah-langkah berikut:
-
-1. Buka **[[Pengaturan]]** Obsidian ![[lucide-cog.svg#icon]].
-2. Pilih **Antarmuka**.
-3. Pilih **Konfigurasi menu ribbon**.
-
-#### Akses cepat
-
-Secara bawaan, opsi akses cepat diatur ke "Buka menu ribbon" dengan *tekan singkat*. Jika Anda memilih opsi lain sebagai akses cepat:
-
-- Opsi yang dipilih akan dipicu dengan *tekan singkat*.
-- Akses menu ribbon akan berubah menjadi *tekan lama*.
-
-> [!info] Opsi akses cepat bergantung pada pengaturan Obsidian dan plugin inti yang Anda aktifkan.
-
-#### Mengatur ulang dan visibilitas
-
-Untuk mengubah urutan item di menu ribbon, tekan dan tahan tombol **seret dan lepas** ![[lucide-menu.svg#icon]] lalu pindahkan item yang dipilih ke atas atau ke bawah.
-
-Anda dapat menampilkan atau menyembunyikan item di menu ribbon menggunakan tombol merah **hapus** ![[lucide-minus-circle.svg#icon]] atau tombol hijau **tambah** ![[lucide-plus-circle.svg#icon]] untuk mengubah visibilitasnya.
-
- ![[ribbon-rearrange-visibility.jpeg#interface]]
+1. Buka **[[Pengaturan]] → Antarmuka → Konfigurasi menu ribbon**.
+2. Seret ![[lucide-menu.svg#icon]] untuk memindahkan aksi, atau pilih ![[lucide-x.svg#icon]] untuk menyembunyikannya.
+3. Untuk menampilkan aksi yang tersembunyi, pilih aksi tersebut di bagian **Item ribbon lain**.

@@ -43,10 +43,9 @@ L'historial de Sync apareixerà a la [[Barra lateral|barra lateral dreta]].
 
 **Mòbil** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Obriu la [[Cinta]] ![[lucide-menu.svg#icon]].
-2. Obriu la **Paleta d'ordres**. ![[lucide-terminal.svg#icon]]
-3. Escriviu "Sync".
-4. Seleccioneu l'opció "Sync: Mostra l'historial de Sync".
+1. Feu lliscar el dit cap avall des de la part superior d'una nota per obrir la **Paleta d'ordres**.
+2. Escriviu "Sync".
+3. Seleccioneu l'opció "Sync: Mostra l'historial de Sync".
 
 L'historial de Sync apareixerà com una opció desplegable a la [[Barra lateral|barra lateral dreta]].
 

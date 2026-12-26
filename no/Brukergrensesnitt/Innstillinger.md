@@ -352,10 +352,7 @@ Vis vertikal verktøylinje på siden av vinduet. Båndet er skjult i nye hvelv. 
 
 ### Konfigurasjon av båndmeny
 
-Konfigurer hvilke kommandoer som vises i båndmenyen. På skrivebord vises denne innstillingen når **Vis båndet** er aktivert. På mobil vises den på nettbrett og på telefoner der **Systemets brukergrensesnitt** er deaktivert.
-
-> [!info]+ Konfigurasjon av båndet på mobil
-> På mobil fungerer tilpasning av båndet annerledes. Se [[Verktøylinje#Mobil|Tilpasning av båndet på mobil]] for detaljer.
+Konfigurer hvilke kommandoer som vises i båndmenyen. Denne innstillingen vises på nettbrett og på skrivebord når **Vis båndet** er aktivert. Se [[Verktøylinje#Tilpass båndet|Tilpass båndet]].
 
 ### Mobil
 

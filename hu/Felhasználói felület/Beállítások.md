@@ -352,10 +352,7 @@ Megjelenít egy függőleges eszköztárat az ablak oldalsó részén. Az új sz
 
 ### Szalagmenü konfigurációja
 
-Állítsa be, hogy mely parancsok jelenjenek meg a szalagmenüben. Asztali verzióban ez a beállítás akkor jelenik meg, ha a **Szalag megjelenítése** be van kapcsolva. Mobilon táblagépeken, valamint azokon a telefonokon jelenik meg, amelyeken a **Natív felület** ki van kapcsolva.
-
-> [!info]+ Mobil szalagkonfiguráció
-> Mobilon a szalag testreszabása másképp működik. A részleteket a [[Szalag#Mobil|Szalag testreszabása mobilon]] szakaszban találja.
+Állítsa be, hogy mely parancsok jelenjenek meg a szalagmenüben. Ez a beállítás táblagépeken, valamint az asztali verzióban jelenik meg, ha a **Szalag megjelenítése** be van kapcsolva. Lásd [[Szalag#A szalag testreszabása|A szalag testreszabása]] című szakaszt.
 
 ### Mobil
 

@@ -43,10 +43,9 @@ Senkronizasyon geçmişi daha sonra [[Kenar çubuğu|sağ kenar çubuğunda]] g�
 
 **Mobil** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. [[Araç çubuğu]]'nu açın ![[lucide-menu.svg#icon]].
-2. **Komut paleti**'ni açın. ![[lucide-terminal.svg#icon]]
-3. "Sync" yazın.
-4. "Sync: Show Sync history" seçeneğini seçin.
+1. **Komut paleti**'ni açmak için notun üst kısmından aşağı doğru kaydırın.
+2. "Sync" yazın.
+3. "Sync: Show Sync history" seçeneğini seçin.
 
 Senkronizasyon geçmişi daha sonra [[Kenar çubuğu|sağ kenar çubuğunda]] bir açılır seçenek olarak görünecektir.
 

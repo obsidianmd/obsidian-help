@@ -352,10 +352,7 @@ Visa vertikalt verktygsfält på sidan av fönstret. I nya valv är ribbon dolt.
 
 ### Konfiguration av ribbon-menyn
 
-Konfigurera vilka kommandon som visas i ribbon-menyn. På datorer visas inställningen när **Visa ribbon** är aktiverat. På mobila enheter visas den på surfplattor och på telefoner där **Systemets gränssnitt** är avstängt.
-
-> [!info]+ Ribbon-konfiguration på mobil
-> På mobil fungerar ribbon-anpassning annorlunda. Se [[Ribbon#Mobil|Ribbon-anpassning på mobil]] för detaljer.
+Konfigurera vilka kommandon som visas i ribbon-menyn. Inställningen visas på surfplattor och på datorer när **Visa ribbon** är aktiverat. Se [[Ribbon#Anpassa ribbon|Anpassa ribbon]].
 
 ### Mobil
 

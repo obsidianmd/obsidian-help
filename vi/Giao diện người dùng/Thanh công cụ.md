@@ -8,11 +8,11 @@ Ribbon đóng vai trò là nơi chứa các lệnh thường dùng trong Obsidia
 
 Trên máy tính, nó nằm ở [[Thanh bên#Mở thanh bên ẩn|Thanh bên trái]] và vẫn hiển thị ngay cả khi thanh bên trái đóng. Các kho mới sẽ ẩn Ribbon trên máy tính. Để bật, xem [[#Hiển thị Ribbon]].
 
-Trên máy tính bảng, nó nằm ở bên trái, giống như trên máy tính, khi **Hiển thị Ribbon** được bật. Điện thoại không có Ribbon theo mặc định. Chạy các hành động của nó từ [[Khay lệnh]], hoặc thêm chúng vào [[Điều hướng#Thanh điều hướng|thanh điều hướng]].
+Trên máy tính bảng, nó nằm ở bên trái, giống như trên máy tính, khi **Hiển thị Ribbon** được bật. Điện thoại sử dụng [[Điều hướng#Thanh điều hướng|thanh điều hướng]] thay cho Ribbon. Bạn có thể thêm các nút cho những lệnh mình dùng thường xuyên nhất vào thanh này.
 
 ## Các hành động
 
-Mỗi hành động được biểu diễn bằng một biểu tượng trên Ribbon. Di chuột qua các biểu tượng này sẽ hiển thị chú thích, trong khi chọn chúng sẽ kích hoạt hành động liên quan. Trên di động, bạn có thể nhấn vào các biểu tượng này để kích hoạt chúng.
+Mỗi hành động được biểu diễn bằng một biểu tượng trên Ribbon. Di chuột qua các biểu tượng này sẽ hiển thị chú thích, trong khi chọn chúng sẽ kích hoạt hành động liên quan. Trên máy tính bảng, bạn có thể nhấn vào các biểu tượng này để kích hoạt chúng.
 
 Khi Ribbon bị ẩn, bạn có thể chạy hầu hết các hành động của nó từ [[Khay lệnh]]. Bộ chuyển kho, trợ giúp và [[Cài đặt]] nằm trong [[Quản lý kho|Hồ sơ kho]] ở cuối thanh bên trái.
 
@@ -46,30 +46,8 @@ Bạn có thể ẩn Ribbon bằng bất kỳ cách nào sau đây:
 > [!tip] CSS tùy chỉnh
 > Nếu bạn đang sử dụng chủ đề cộng đồng hoặc CSS tùy chỉnh, hãy đảm bảo nó không ẩn Ribbon thông qua các quy tắc kiểu tùy chỉnh.
 
-### Di động
+### Máy tính bảng
 
-> [!note] Giao diện hệ thống
-> Trên điện thoại, các cài đặt này chỉ xuất hiện khi [[Ứng dụng di động#Giao diện hệ thống|giao diện hệ thống]] bị tắt. Để mở menu Ribbon, chọn **Mở menu** ![[lucide-menu.svg#icon]] ở cuối thanh điều hướng.
-
-Trong phiên bản di động của Obsidian, bạn có thể thực hiện các hành động truy cập nhanh, sắp xếp lại các mục và tùy chỉnh menu Ribbon. Để truy cập các tùy chỉnh này, thực hiện các bước sau:
-
-1. Mở **[[Cài đặt]]** của Obsidian ![[lucide-cog.svg#icon]].
-2. Chọn **Giao diện người dùng**.
-3. Chọn **Cấu hình menu Ribbon**.
-
-#### Truy cập nhanh
-
-Theo mặc định, tùy chọn truy cập nhanh được đặt thành "Mở menu Ribbon" khi *nhấn ngắn*. Nếu bạn chọn tùy chọn khác làm truy cập nhanh:
-
-- Tùy chọn đã chọn sẽ được kích hoạt khi *nhấn ngắn*.
-- Truy cập menu Ribbon sẽ chuyển sang *nhấn giữ*.
-
-> [!info] Các tùy chọn truy cập nhanh phụ thuộc vào cài đặt Obsidian và các plugin cốt lõi bạn đã bật.
-
-#### Sắp xếp lại và hiển thị
-
-Để thay đổi thứ tự các mục trong menu Ribbon, nhấn và giữ nút **kéo và thả** ![[lucide-menu.svg#icon]] và di chuyển mục đã chọn lên hoặc xuống.
-
-Bạn có thể hiển thị hoặc ẩn các mục trong menu Ribbon bằng nút **xóa** màu đỏ ![[lucide-minus-circle.svg#icon]] hoặc nút **thêm** màu xanh lá ![[lucide-plus-circle.svg#icon]] để chuyển đổi hiển thị của chúng.
- 
- ![[ribbon-rearrange-visibility.jpeg#interface]]
+1. Mở **[[Cài đặt]] → Giao diện → Cấu hình menu Ribbon**.
+2. Kéo ![[lucide-menu.svg#icon]] để di chuyển một hành động, hoặc chọn ![[lucide-x.svg#icon]] để ẩn hành động đó.
+3. Để hiển thị lại một hành động đã ẩn, chọn hành động đó trong **Các mục Ribbon khác**.

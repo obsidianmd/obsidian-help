@@ -45,10 +45,9 @@ Riwayat Sync kemudian akan muncul di [[Bilah samping|bilah samping kanan]].
 
 **Seluler** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Buka [[Bilah alat]] ![[lucide-menu.svg#icon]].
-2. Buka **Palet perintah**. ![[lucide-terminal.svg#icon]]
-3. Ketik "Sync".
-4. Pilih opsi "Sync: Show Sync history".
+1. Usap ke bawah dari bagian atas catatan untuk membuka **Palet perintah**.
+2. Ketik "Sync".
+3. Pilih opsi "Sync: Show Sync history".
 
 Riwayat Sync kemudian akan muncul sebagai opsi dropdown di [[Bilah samping|bilah samping kanan]].
 

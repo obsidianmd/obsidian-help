@@ -8,11 +8,11 @@ description: Obsidian'da sık kullanılan komutlar için bir alan olan şeridi n
 
 Masaüstünde, [[Kenar çubuğu#Gizli kenar çubuklarını açma|Sol Kenar Çubuğu]]'nda yer alır ve Sol Kenar Çubuğu kapatıldığında bile görünür kalır. Yeni kasalar masaüstünde şeridi gizler. Açmak için [[#Şeridi gösterme]] bölümüne bakın.
 
-Tabletlerde, **Şeridi göster** açıkken masaüstündeki gibi solda yer alır. Telefonlarda varsayılan olarak şerit yoktur. Eylemlerini [[Komut Paleti]]nden çalıştırın veya [[Navigasyon#Navigasyon çubuğu|navigasyon çubuğu]]na ekleyin.
+Tabletlerde, **Şeridi göster** açıkken masaüstündeki gibi solda yer alır. Telefonlarda bunun yerine [[Navigasyon#Navigasyon çubuğu|navigasyon çubuğu]] kullanılır. En sık kullandığınız komutlar için bu çubuğa düğmeler ekleyebilirsiniz.
 
 ## Eylemler
 
-Her eylem, şeritte bir simge ile temsil edilir. Bu simgelerin üzerine gelindiğinde bir araç ipucu görüntülenir, seçildiğinde ise ilgili eylem etkinleştirilir. Mobilde, bu simgelere dokunarak etkinleştirebilirsiniz.
+Her eylem, şeritte bir simge ile temsil edilir. Bu simgelerin üzerine gelindiğinde bir araç ipucu görüntülenir, seçildiğinde ise ilgili eylem etkinleştirilir. Tabletlerde, bu simgelere dokunarak etkinleştirebilirsiniz.
 
 Şerit gizlendiğinde, eylemlerinin çoğunu [[Komut Paleti]]nden çalıştırabilirsiniz. Kasa geçişi, yardım ve [[Ayarlar]], sol kenar çubuğunun altındaki [[Kasaları yönet|Kasa profili]]nde bulunur.
 
@@ -46,30 +46,8 @@ Masaüstü sürümünde şeridi şu şekilde özelleştirebilirsiniz:
 > [!tip] Özel CSS
 > Bir topluluk teması veya özel CSS kullanıyorsanız, bunların özel stil kuralları aracılığıyla şeridi gizlemediğinden emin olun.
 
-### Mobil
+### Tabletler
 
-> [!note] Yerel arayüz
-> Telefonlarda bu ayarlar yalnızca [[Mobil uygulama#Yerel arayüz|yerel arayüz]] kapalıyken görünür. Şerit menüsünü açmak için navigasyon çubuğunun sonundaki **Menüyü aç** ![[lucide-menu.svg#icon]] öğesini seçin.
-
-Obsidian'ın mobil sürümünde hızlı erişim eylemleri gerçekleştirebilir, öğeleri yeniden sıralayabilir ve şerit menüsünü özelleştirebilirsiniz. Bu özelleştirmelere erişmek için şu adımları izleyin:
-
-1. Obsidian'ın **[[Ayarlar]]** ![[lucide-cog.svg#icon]] bölümünü açın.
-2. **Arayüz**'ü seçin.
-3. **Şerit menüsü yapılandırması**'nı seçin.
-
-#### Hızlı erişim
-
-Varsayılan olarak, hızlı erişim seçeneği *kısa basma* ile "Şerit menüsünü aç" olarak ayarlıdır. Hızlı erişiminiz olarak başka bir seçenek belirlerseniz:
-
-- Seçilen seçenek *kısa basma* ile tetiklenir.
-- Şerit menüsüne erişmek için *uzun basmanız* gerekir.
-
-> [!info] Hızlı erişim seçenekleri, etkinleştirdiğiniz Obsidian ayarlarına ve Çekirdek Eklentilere bağlıdır.
-
-#### Yeniden sıralama ve görünürlük
-
-Şerit menüsündeki öğelerin sırasını değiştirmek için **sürükle ve bırak** ![[lucide-menu.svg#icon]] düğmesine basılı tutun ve seçili öğeyi yukarı veya aşağı taşıyın.
-
-Kırmızı **kaldır** ![[lucide-minus-circle.svg#icon]] veya yeşil **ekle** ![[lucide-plus-circle.svg#icon]] düğmelerini kullanarak şerit menüsündeki öğeleri gösterebilir veya gizleyebilirsiniz.
-
- ![[ribbon-rearrange-visibility.jpeg#interface]]
+1. **[[Ayarlar]] → Arayüz → Şerit menüsü yapılandırması** yolunu açın.
+2. Bir eylemi taşımak için ![[lucide-menu.svg#icon]] simgesini sürükleyin veya gizlemek için ![[lucide-x.svg#icon]] simgesini seçin.
+3. Gizli bir eylemi göstermek için **Diğer şerit öğeleri** altında o eylemi seçin.

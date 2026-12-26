@@ -27,7 +27,7 @@ V tejto príručke zapnete [[Úvod do Obsidian Publish|Obsidian Publish]] pre v�
 
 ### Otvorenie okna Publikovať zmeny
 
-Okno Publikovať zmeny môžete otvoriť cez paletu príkazov alebo klávesovou skratkou. Na mobile môžete použiť aj pás s nástrojmi.
+Okno Publikovať zmeny môžete otvoriť cez paletu príkazov alebo klávesovou skratkou.
 
 #### Otvorenie cez paletu príkazov
 
@@ -43,10 +43,9 @@ Okno **Publikovať zmeny** sa zobrazí v novom vyskakovacom okne.
 
 **Mobil** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Otvorte [[Panel nástrojov]] ![[lucide-menu.svg#icon]].
-2. Otvorte **Paletu príkazov** ![[lucide-terminal.svg#icon]].
-3. Napíšte „Publikovať“.
-4. Vyberte možnosť **Publikovať: Publikovať zmeny**.
+1. Potiahnite prstom nadol z hornej časti poznámky, aby ste otvorili **paletu príkazov**.
+2. Napíšte „Publikovať“.
+3. Vyberte možnosť **Publikovať: Publikovať zmeny**.
 
 Ponuka **Publikovať zmeny** sa vysunie zdola.
 
@@ -58,13 +57,6 @@ Ponuka **Publikovať zmeny** sa vysunie zdola.
 4. Vedľa **Publikovať: Publikovať zmeny** priraďte preferovanú klávesovú skratku.
 5. Zatvorte **[[Nastavenia]]**.
 6. Použite svoju klávesovú skratku na otvorenie **Publikovať zmeny**.
-
-#### Otvorenie cez pás s nástrojmi na mobile
-
-1. Otvorte [[Panel nástrojov]] ![[lucide-menu.svg#icon]].
-2. Vyberte ikonu **Publikovať zmeny** ![[lucide-send.svg#icon]].
-
-Ponuka **Publikovať zmeny** sa vysunie zdola.
 
 ## Vytvorenie novej stránky
 

@@ -1,9 +1,8 @@
 ---
 permalink: publish/setup
-description: Dans ce guide, vous activerez Obsidian Publish pour votre coffre, créerez un site et y publierez vos notes.
+description: 'Dans ce guide, vous activerez Obsidian Publish pour votre coffre, créerez un site et y publierez vos notes.'
 mobile: true
 localized: '2026-03-18'
-
 ---
 Dans ce guide, vous allez activer [[Introduction à Obsidian Publish|Obsidian Publish]] pour votre coffre, créer un site et y publier vos notes.
 
@@ -29,7 +28,7 @@ Dans ce guide, vous allez activer [[Introduction à Obsidian Publish|Obsidian Pu
 
 ### Ouvrir Publier
 
-Vous pouvez ouvrir Publier depuis la palette de commandes ou avec un raccourci clavier. Sur mobile, vous pouvez aussi utiliser le menu du ruban.
+Vous pouvez ouvrir Publier depuis la palette de commandes ou avec un raccourci clavier.
 
 #### Ouvrir via la palette de commandes
 
@@ -45,10 +44,9 @@ La fenêtre **Publier les modifications** apparaîtra dans une nouvelle fenêtre
 
 **Mobile** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Ouvrez le [[Ruban]] ![[lucide-menu.svg#icon]].
-2. Ouvrez la **Palette de commandes** ![[lucide-terminal.svg#icon]].
-3. Tapez « Publier ».
-4. Sélectionnez l'option **Publier : Publier les modifications**.
+1. Balayez vers le bas depuis le haut d'une note pour ouvrir la **Palette de commandes**.
+2. Tapez « Publier ».
+3. Sélectionnez l'option **Publier : Publier les modifications**.
 
 Le menu **Publier les modifications** apparaîtra sous forme de panneau glissant depuis le bas de l'écran.
 
@@ -60,13 +58,6 @@ Le menu **Publier les modifications** apparaîtra sous forme de panneau glissant
 4. À côté de **Publier : Publier les modifications**, assignez le raccourci clavier de votre choix.
 5. Fermez les **[[Paramètres]]**.
 6. Utilisez votre raccourci clavier pour ouvrir **Publier les modifications**.
-
-#### Ouvrir via le menu du ruban sur mobile
-
-1. Ouvrez le [[Ruban]] ![[lucide-menu.svg#icon]].
-2. Sélectionnez l'icône **Publier les modifications** ![[lucide-send.svg#icon]].
-
-Le menu **Publier les modifications** apparaîtra sous forme de panneau glissant depuis le bas de l'écran.
 
 ## Créer un nouveau site
 

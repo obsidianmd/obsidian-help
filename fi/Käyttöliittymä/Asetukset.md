@@ -352,10 +352,7 @@ Näytä pystysuuntainen työkalupalkki ikkunan laidassa. Uusissa holveissa nauha
 
 ### Nauhavalikon asetukset
 
-Määritä nauhavalikossa näytettävät komennot. Työpöytäversiossa asetus näkyy, kun **Näytä nauhavalikko** on käytössä. Mobiiliversiossa se näkyy tableteilla sekä puhelimilla, joissa **Natiivi käyttöliittymä** on pois käytöstä.
-
-> [!info]+ Nauhavalikon mukauttaminen mobiilissa
-> Mobiilissa nauhavalikkoa mukautetaan eri tavalla. Katso [[Nauha#Mobiili|nauhavalikon mukauttaminen mobiilissa]].
+Määritä nauhavalikossa näytettävät komennot. Asetus näkyy tableteilla ja työpöytäversiossa, kun **Näytä nauhavalikko** on käytössä. Katso [[Nauha#Nauhavalikon mukauttaminen|Nauhavalikon mukauttaminen]].
 
 ### Mobiili
 
