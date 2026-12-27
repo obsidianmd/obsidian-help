@@ -10,15 +10,15 @@ Aprende cómo obtener una mejor visión general de notas grandes usando el _pleg
 
 Puedes plegar encabezados y listas sangradas al pasar el cursor del ratón sobre la sección que deseas plegar, y luego seleccionar la flecha a la izquierda. Las secciones plegadas muestran una flecha independientemente de si pasas el cursor sobre ellas o no.
 
-El plegado está activado de forma predeterminada. Para desactivar el plegado, abre **[[Configuración]]** → **Editor**, y luego desactiva **Colapsar texto sangrado** o **Colapsar encabezado**, según tus necesidades.
+El plegado está activado de forma predeterminada. Para desactivar el plegado, abre **[[Configuración]]** → **Editor**, y luego desactiva **Plegar texto sangrado** o **Plegar encabezado**, según tus necesidades.
 
 Para alternar todas las secciones al mismo tiempo, usa los siguientes comandos:
 
-- Para contraer todas las secciones, abre la [[Paleta de comandos]], y luego selecciona **Colapsar todos los títulos y listas**.
-- Para expandir todas las secciones, abre la [[Paleta de comandos]], y luego selecciona **Expandir todos los títulos y listas**.
+- Para contraer todas las secciones, abre la [[Paleta de comandos]], y luego selecciona **Plegar todos los encabezados y listas**.
+- Para expandir todas las secciones, abre la [[Paleta de comandos]], y luego selecciona **expandir todos los encabezados y listas**.
 
 > [!tip] Consejo
 > Si prefieres plegar usando tu teclado, puedes asignar [[Teclas de acceso rápido|atajos de teclado]] a los comandos **Colapsar Menos** y **Colapsar Más**.
 >
-> - **Colapsar Menos** expande la sección en el cursor de texto.
-> - **Colapsar Más** pliega la sección o lista que contiene el cursor de texto.
+> - **plegar menos** expande la sección en el cursor de texto.
+> - **Plegar Mas** pliega la sección o lista que contiene el cursor de texto.
