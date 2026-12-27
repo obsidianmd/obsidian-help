@@ -432,7 +432,7 @@ translation=ស្លាយ
 
 [file.plugins/tags]
 original=Tags view
-translation=Tags
+translation=Tags view
 
 [file.plugins/templates]
 original=Templates
