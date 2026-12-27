@@ -25,7 +25,7 @@ Para capturar texto:
 
 ### Widgets
 
-Para configurar um widget de captura rápida para um local de captura específico, use os passos em [[Widgets#iOS#Personalizando widgets|Personalizando widgets]]. Widgets da tela inicial podem exibir múltiplos locais de captura.
+Para configurar um widget de captura rápida para um local de captura específico, use os passos em [[Widgets#iOS#Personalizar widgets|Personalizando widgets]]. Widgets da tela inicial podem exibir múltiplos locais de captura.
 
 ![[ios-quick-capture-widget.png#phone|300]]
 
@@ -128,7 +128,7 @@ Para minimizar a captura rápida sem perder seu rascunho, toque na seta para bai
 
 ### Widgets e blocos de Configurações Rápidas
 
-O widget de tela inicial **Captura rápida** pode exibir múltiplos locais de captura, bem como botões independentes de **Captura de Texto** e **Captura de Voz**. Ao configurar o widget (veja [[Widgets#Android#Personalizando widgets|Personalizando widgets]]), você pode adicionar, reordenar ou remover itens e alternar **Mostrar bloco Obsidian**.
+O widget de tela inicial **Captura rápida** pode exibir múltiplos locais de captura, bem como botões independentes de **Captura de Texto** e **Captura de Voz**. Ao configurar o widget (veja [[Widgets#Android#Personalizar widgets|Personalizando widgets]]), você pode adicionar, reordenar ou remover itens e alternar **Mostrar bloco Obsidian**.
 
 ![[android-quick-capture-widget.png#phone|300]]
 

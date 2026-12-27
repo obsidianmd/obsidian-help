@@ -97,7 +97,7 @@ Em caso de dúvida, use letras, números, espaços regulares dentro do nome, hif
 Estas são mensagens relacionadas a uma mudança na sua assinatura ou conta.
 
 **Vault limit exceeded**
-Sua conta excedeu o [[Perguntas frequentes#How large can each remote vault be|tamanho máximo de armazenamento]]. Anexos e histórico de versões contribuem para esse tamanho. Mesmo que seu cofre pareça menor que o limite, versões mais antigas e arquivos podem ultrapassá-lo.
+Sua conta excedeu o [[Perguntas frequentes#Qual o tamanho máximo de cada cofre remoto?|tamanho máximo de armazenamento]]. Anexos e histórico de versões contribuem para esse tamanho. Mesmo que seu cofre pareça menor que o limite, versões mais antigas e arquivos podem ultrapassá-lo.
 
 Para reduzir o tamanho do cofre:
 1. Abra **[[Configurações]] → Sync**.

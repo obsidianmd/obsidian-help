@@ -93,7 +93,7 @@ A sintaxe é `{{selector:seletorCss?atributo}}`, onde `?atributo` é opcional. S
 - Seletores CSS aninhados e combinadores são suportados se você precisar de mais especificidade.
 - Se múltiplos elementos corresponderem ao seletor, um array é retornado, que você pode processar com [[Filtros#Arrays e objetos|filtros de arrays e objetos]] como `join` ou `map`.
 
-As variáveis de seletor também podem ser usadas diretamente na [[Lógica#Lógica de modelo|lógica de modelo]]:
+As variáveis de seletor também podem ser usadas diretamente na [[Lógica|lógica de modelo]]:
 
 - Em loops: `{% for comment in selector:.comment %}...{% endfor %}`
 - Em condicionais: `{% if selector:.premium-badge %}...{% endif %}`

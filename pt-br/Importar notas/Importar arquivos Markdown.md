@@ -28,4 +28,4 @@ Consulte [[Modelos do importador]] para personalizar o nome da nota importada, p
 
 Use [[Modelos do importador|Modelos do Importer]] para configurar completamente como seus dados são importados.
 
-![[Modelos do importador#Variables]]
+![[Modelos do importador#Variáveis]]

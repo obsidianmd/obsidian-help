@@ -41,4 +41,4 @@ Você precisará do plugin oficial [[Importador]] do Obsidian, que você pode [i
 
 Use [[Modelos do importador|templates do Importador]] para configurar completamente como seus dados do Bear são importados.
 
-![[Modelos do importador#Variables]]
+![[Modelos do importador#Variáveis]]
