@@ -534,6 +534,7 @@ In some cases, you may need to display special characters in Markdown, such as 
 > - Backtick: `` \` ``
 > - Pipe (used in tables): `\|`
 > - Tilde: `\~`
+> - Angle bracket: `\<`
 
 ```md
 \*This text will not be italicized\*.
