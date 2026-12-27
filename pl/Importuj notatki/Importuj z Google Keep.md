@@ -21,11 +21,11 @@ Będziesz potrzebować oficjalnej wtyczki Obsidian [[Importer]], którą możesz
 1. Otwórz **[[Ustawienia]]**.
 2. Przejdź do **Wtyczki społeczności** i [zainstaluj Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Włącz wtyczkę Importer.
-4. Otwórz Importer w Ustawieniach lub za pomocą [[Lista poleceń|palety poleceń]].
-5. W polu **Format pliku** wybierz **Google Keep (.zip).**
+4. Otwórz Importer w ustawieniach lub za pomocą [[Paleta poleceń|palety poleceń]].
+5. W polu **Format pliku** wybierz **Google Keep (.zip)**.
 6. Wybierz lokalizację pliku `.zip`.
-7. Kliknij **Importuj**, aby sprawdzić wygenerowany szablon i wyświetlić podgląd przykładów z Twoich notatek.
-8. Kliknij ponownie **Importuj** i poczekaj, aż import się zakończy.
+7. Wybierz **Importuj**, aby przejrzeć wygenerowany szablon i podgląd przykładów z twoich notatek.
+8. Wybierz **Importuj** ponownie i poczekaj, aż import się zakończy.
 
 ## Ograniczenia
 
@@ -39,16 +39,16 @@ Użyj [[Szablony importera|szablonów importera]], aby w pełni skonfigurować s
 
 ![[Szablony importera#Zmienne]]
 
-Google Keep udostępnia dodatkowe zmienne dla oryginalnego tekstu, list, etykiet, załączników, kolorów, danych o udostępnianiu, zadań, adnotacji i stanu notatki.
+Google Keep udostępnia też zmienne z oryginalnym tekstem, listami, etykietami, załącznikami, kolorami, danymi udostępniania, zadaniami, adnotacjami i stanem notatki.
 
-| Zmienna | Opis |
-| --- | --- |
-| `{{isArchived}}` | Czy notatka jest zarchiwizowana. |
-| `{{isPinned}}` | Czy notatka jest przypięta. |
-| `{{isTrashed}}` | Czy notatka znajduje się w koszu. |
-| `{{color}}` | Nazwa koloru w Google Keep. |
-| `{{labels}}` | Tablica rekordów etykiet. |
-| `{{sharees}}` | Tablica osób, którym udostępniono notatkę. |
-| `{{annotations}}` | Tablica rekordów adnotacji łączy. |
+| Zmienna           | Opis                                              |
+| ----------------- | ------------------------------------------------- |
+| `{{isArchived}}`  | Czy notatka jest zarchiwizowana.                  |
+| `{{isPinned}}`    | Czy notatka jest przypięta.                       |
+| `{{isTrashed}}`   | Czy notatka jest w koszu.                         |
+| `{{color}}`       | Nazwa koloru w Google Keep.                       |
+| `{{labels}}`      | Tablica rekordów etykiet.                         |
+| `{{sharees}}`     | Tablica osób, którym udostępniono notatkę.        |
+| `{{annotations}}` | Tablica rekordów adnotacji łączy.                 |
 
 Oryginalny tytuł z Google Keep jest dostępny jako `{{source.title}}`. Wspólna zmienna `{{title}}` zawiera tytuł zaimportowanej notatki.

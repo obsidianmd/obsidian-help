@@ -6,7 +6,7 @@ description: 'Dowiedz się, jak osadzać pliki z sejfu w notatkach, aby ponownie
 ---
 Osadzone pliki wyświetlają swoją treść bezpośrednio w notatce i pozostają aktualne, gdy zmienia się plik źródłowy.
 
-Aby osadzić plik ze sejfu, dodaj wykrzyknik (`!`) przed [[Łącza wewnętrzne|łączem wewnętrznym]]. Możesz osadzać pliki w dowolnym z [[Obsługiwane formaty plików|obsługiwanych formatów plików]].
+Aby osadzić plik z sejfu, dodaj wykrzyknik (`!`) przed [[Łącza wewnętrzne|łączem wewnętrznym]]. Możesz osadzać pliki w dowolnym z [[Obsługiwane formaty plików|obsługiwanych formatów plików]].
 
 > [!tip] Osadzanie przez przeciągnij i upuść
 > Na komputerze możesz również przeciągnąć i upuścić obsługiwane pliki bezpośrednio do notatki, aby osadzić je automatycznie.
@@ -59,7 +59,7 @@ Możesz również osadzić obraz hostowany zewnętrznie, używając łącza w fo
 
 ### Odwracanie kolorów obrazu w trybie ciemnym
 
-Dodaj `#invert` do celu łącza, aby odwrócić kolory obrazu w trybie ciemnym. Dzięki temu czarny tusz na przezroczystym tle pozostaje czytelny, na przykład w rysunkach lub diagramach.
+Dodaj `#invert` do celu łącza, aby odwrócić kolory obrazu w trybie ciemnym. Dzięki temu czarny atrament na przezroczystym tle pozostaje czytelny, na przykład w rysunkach lub diagramach.
 
 ```md
 ![[Drawing.png#invert]]

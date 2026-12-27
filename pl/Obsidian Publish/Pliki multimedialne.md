@@ -3,11 +3,11 @@ permalink: publish/media
 cssclasses:
   - soft-embed
 ---
-[[Wprowadzenie do Obsidian Publish|Obsidian Publish]] pozwala hostować notatki i różne typy mediów, w tym obrazy i klipy wideo, z limitem 4 GB na stronę. Więcej szczegółów znajdziesz w naszych [[Obsługiwane formaty plików|obsługiwanych formatach plików]].
+[[Wprowadzenie do Obsidian Publish|Obsidian Publish]] pozwala hostować notatki i różne typy mediów, w tym obrazy i klipy wideo, z limitem 4 GB na witrynę. Więcej szczegółów znajdziesz na stronie [[Obsługiwane formaty plików]].
 
 ![[Ograniczenia Publish#^publish-media-limit]]
 
-Ta strona zawiera wskazówki, które pomogą Ci zoptymalizować pliki multimedialne hostowane w Publish.
+Ta strona zawiera wskazówki, które pomogą ci zoptymalizować pliki multimedialne hostowane w Publish.
 
 ## Obrazy
 

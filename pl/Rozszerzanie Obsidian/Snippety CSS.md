@@ -6,7 +6,7 @@ description: 'Dowiedz się, jak zmieniać elementy wyglądu aplikacji Obsidian b
 ---
 Dowiedz się, jak modyfikować aspekty wyglądu aplikacji Obsidian bez konieczności [budowania motywu](https://docs.obsidian.md/Themes/App+themes/Build+a+theme).
 
-> [!tip] Jeśli szukasz wskazówek dotyczących obsługi CSS dla [[Wprowadzenie do Obsidian Publish|Obsidian Publish]], koniecznie zapoznaj się z [[Dostosuj swoją stronę]].
+> [!tip] Jeśli szukasz wskazówek dotyczących obsługi CSS dla [[Wprowadzenie do Obsidian Publish|Obsidian Publish]], koniecznie zapoznaj się z [[Dostosuj swoją witrynę]].
 
 CSS to język kontrolujący wygląd HTML. Dodając snippety CSS, możesz zmieniać części interfejsu użytkownika Obsidian, takie jak rozmiar i kolor nagłówków. Obsidian posiada [zmienne CSS](https://docs.obsidian.md/Reference/CSS+variables/CSS+variables), które ułatwiają dostosowywanie interfejsu.
 
@@ -18,7 +18,7 @@ Aby dodać snippet CSS na **komputerze** ![[lucide-monitor-check.svg#icon]], wyk
 
 1. Otwórz **[[Ustawienia]]** ![[lucide-settings.svg#icon]].
 2. W sekcji **Wygląd → Snippety CSS** wybierz **Otwórz folder snippetów** ![[lucide-folder-open.svg#icon]].
-3. W folderze snippetów utwórz plik CSS zawierający Twój snippet.
+3. W folderze snippetów utwórz plik CSS zawierający twój snippet.
 4. W Obsidian, w sekcji **Wygląd → Snippety CSS**, wybierz **Odśwież snippety** ![[lucide-refresh-cw.svg#icon]], aby zobaczyć snippet na liście.
 5. Włącz snippet, klikając przełącznik.
 
@@ -39,7 +39,7 @@ Alternatywnie możesz:
 
 Po włączeniu Obsidian automatycznie wykryje zmiany w snippetach CSS i zastosuje je po zapisaniu pliku.
 
-> [!tip] Nie musisz ponownie uruchamiać Obsidian, aby zmiany zaczęły obowiązywać. Może być jednak konieczne użycie polecenia z [[Lista poleceń|palety poleceń]], aby przeładować Obsidian bez zapisywania i zobaczyć zmiany w bieżącym motywie lub notatce.
+> [!tip] Nie musisz ponownie uruchamiać Obsidian, aby zmiany zaczęły obowiązywać. Może być jednak konieczne użycie polecenia z [[Paleta poleceń|palety poleceń]], aby odświeżyć Obsidian bez zapisywania i zobaczyć zmiany w bieżącym motywie lub notatce.
 
 ## Pisanie CSS dla Obsidian
 

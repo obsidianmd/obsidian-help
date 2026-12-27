@@ -19,17 +19,17 @@ Na komputerze możesz również kliknąć prawym przyciskiem myszy kartę notatk
 
 ### Podgląd i układ
 
-- **Odczyt** i **Źródło** zmieniają wygląd notatki i sposób jej edycji. Zobacz [[Podglądy i tryb edycji]].
+- **Odczyt** i **Źródło** zmieniają wygląd notatki i sposób jej edycji. Zobacz [[Tryby edycji i odczytu]].
 - **Otwórz w nowym oknie** otwiera notatkę w osobnym oknie. Zobacz [[Okna wyskakujące]].
 
 ### Zarządzanie notatką
 
 - **Zmień nazwę** zmienia nazwę notatki. Zobacz [[Zarządzanie notatkami#Zmiana nazwy notatki|Zmiana nazwy notatki]].
-- **Przenieś plik do...** przenosi notatkę do innego folderu. Zobacz [[Przeglądarka plików]].
-- **Dodaj do ulubionych...** dodaje notatkę do ulubionych. Wymaga wtyczki Ulubione. Zobacz [[Ulubione#Dodawanie zakładki|Dodawanie zakładki]].
-- **Scal plik z...** łączy notatkę z inną. Wymaga wtyczki Kompozytor notatek. Zobacz [[Kompozytor notatek#Scalanie notatek|Scalanie notatek]].
-- **Opublikuj aktywny plik** publikuje notatkę na Twojej stronie. Wymaga Obsidian Publish.
-- **Skopiuj adres URL Publish** kopiuje adres opublikowanej notatki. Wymaga Obsidian Publish.
+- **Przenieś plik do...** przenosi notatkę do innego folderu. Zobacz [[Eksplorator plików]].
+- **Dodaj do ulubionych...** dodaje notatkę do ulubionych. Wymaga wtyczki Ulubione. Zobacz [[Ulubione#Dodawanie do ulubionych|Dodawanie do ulubionych]].
+- **Scal plik z...** łączy notatkę z inną. Wymaga wtyczki Edytor notatek. Zobacz [[Edytor notatek#Scalanie notatek|Scalanie notatek]].
+- **Opublikuj aktywny plik** publikuje notatkę w twojej witrynie. Wymaga Obsidian Publish.
+- **Kopiuj adres URL Publish** kopiuje adres opublikowanej notatki. Wymaga Obsidian Publish.
 - **Dodaj atrybut** dodaje atrybut do notatki. Zobacz [[Atrybuty]].
 - **Eksportuj do PDF...** zapisuje notatkę jako PDF. Zobacz [[Pliki PDF#Eksport notatki do PDF|Eksportuj notatkę do PDF]].
 - **Usuń plik** usuwa notatkę. Zobacz [[Zarządzanie notatkami#Usuwanie notatki|Usuwanie notatki]].
@@ -38,26 +38,26 @@ Na komputerze możesz również kliknąć prawym przyciskiem myszy kartę notatk
 
 - **Znajdź w notatce** wyszukuje tekst w notatce i pozwala go zastąpić. Zobacz [[Znajdź i zamień]].
 
-### Ścieżki, historia i połączone podglądy
+### Ścieżki, historia i połączone widoki
 
-- **Skopiuj ścieżkę** kopiuje lokalizację notatki jako adres URL Obsidian, z folderu sejfu lub z katalogu głównego systemu.
+- **Kopiuj ścieżkę** kopiuje lokalizację notatki jako adres URL Obsidian, z folderu sejfu lub z katalogu głównego systemu.
 - **Otwórz historię wersji** wyświetla wcześniejsze wersje notatki. Wymaga aktywnej subskrypcji Obsidian Sync. Zobacz [[Historia wersji]].
-- **Otwórz widok połączony** otwiera podgląd, który podąża za notatką, taki jak graf lokalny. Zobacz [[Karty#Widoki połączone|Połączone podglądy]].
+- **Otwórz połączony widok** otwiera widok, który podąża za notatką, na przykład graf lokalny. Zobacz [[Karty#Widoki połączone|Widoki połączone]].
 
 ### Twój komputer
 
-- **Otwórz za pomocą aplikacji domyślnej** otwiera plik w aplikacji, której komputer używa dla tego typu plików.
-- **Pokaż w systemie plików** wyświetla plik w menedżerze plików. Na macOS element brzmi **Otwórz w Finderze**. Na Windows i Linux brzmi **Pokaż w folderze**.
-- **Pokaż plik w przeglądarce plików** podświetla notatkę w eksploratorze plików.
+- **Otwórz w aplikacji domyślnej** otwiera plik w aplikacji, której komputer używa dla tego typu plików.
+- **Pokaż w systemie plików** wyświetla plik w menedżerze plików. Na macOS element brzmi **Pokaż w Finderze**. Na Windows i Linux brzmi **Pokaż w menedżerze plików**.
+- **Pokaż plik w eksploratorze plików** podświetla notatkę w eksploratorze plików.
 
 ### Menu karty
 
 Kliknij prawym przyciskiem myszy kartę, aby zobaczyć wszystko powyższe, plus te elementy.
 
 - **Zamknij** zamyka kartę.
-- **Podziel w prawo** i **Podziel w dół** otwierają notatkę w nowym panelu. Zobacz [[Karty#Dzielenie grupy kart|Podział grupy kart]].
+- **Podziel w prawo** i **Podziel w dół** otwierają notatkę w nowym panelu. Zobacz [[Karty#Dzielenie grupy kart|Dzielenie grupy kart]].
 - **Przypnij** przypina kartę. Zobacz [[Karty#Przypinanie karty|Przypinanie karty]].
-- **Połącz kartę...** łączy kartę z podglądem, takim jak graf lokalny lub konspekt, aby ten podgląd podążał za tą kartą.
+- **Połącz z kartą...** łączy kartę z podglądem, takim jak graf lokalny lub konspekt, aby ten podgląd podążał za tą kartą.
 - **Przenieś do nowego okna** przenosi kartę do osobnego okna.
 
 ### Menu marginesu
@@ -79,10 +79,10 @@ Te elementy działają tak samo jak na komputerze.
 - **Scal plik z...**
 - **Dodaj atrybut**
 - **Znajdź w notatce**
-- **Skopiuj ścieżkę**, z opcjami **jako adres URL Obsidian** i **z folderu sejfu**
+- **Kopiuj ścieżkę**, z opcjami **jako URL Obsidian** i **od folderu sejfu**
 - **Otwórz historię wersji**
-- **Otwórz widok połączony**
-- **Skopiuj adres URL Publish**
+- **Otwórz połączony widok**
+- **Kopiuj adres URL Publish**
 - **Usuń plik**
 
 Menu mobilne zawiera również te elementy.

@@ -1,34 +1,34 @@
 ---
 permalink: share-sheet
-description: Przechwytuj treści ze stron internetowych i innych aplikacji do swojego sejfu Obsidian za pomocą arkusza udostępniania.
+description: Zapisuj w sejfie Obsidian treści ze stron internetowych i innych aplikacji za pomocą arkusza udostępniania.
 ---
-Arkusz udostępniania w Obsidian pozwala przechwytywać treści ze stron internetowych. Działa również z aplikacjami takimi jak YouTube i inne sieci społecznościowe.
+Arkusz udostępniania w Obsidian pozwala zapisywać w sejfie treści ze stron internetowych. Działa również z aplikacjami takimi jak YouTube i inne sieci społecznościowe.
 
 ## iOS
 
 > [!note]
-> - Natywny Arkusz udostępniania jest dostępny na iOS i iPadOS 18 oraz nowszych.
-> - Funkcje Arkusza udostępniania opisane w tej sekcji wymagają Obsidian 1.13.0 lub nowszego.
+> - Natywny arkusz udostępniania jest dostępny na iOS i iPadOS 18 oraz nowszych.
+> - Funkcje arkusza udostępniania opisane w tej sekcji wymagają Obsidian 1.13.0 lub nowszego.
 
-Użyj Arkusza udostępniania, aby szybko wysłać treść z innej aplikacji do Obsidian:
+Użyj arkusza udostępniania, aby szybko wysłać treść z innej aplikacji do Obsidian:
 
-1. W innej aplikacji naciśnij przycisk **Udostępnij**.
+1. W innej aplikacji dotknij przycisku **Udostępnij**.
 2. Wybierz **Obsidian**.
-3. Wybierz Lokalizację.
+3. Wybierz lokalizację.
 4. Przejrzyj lub edytuj przechwycone treści.
-5. Naciśnij **Zapisz**.
+5. Dotknij **Zapisz**.
 
 ![[ios-share-sheet-extension.png#phone|300]]
 
 ### Lokalizacje
 
-Lokalizacje pozwalają zdecydować, gdzie udostępniona treść powinna trafić przed zapisaniem.
+Lokalizacje pozwalają przed zapisaniem wybrać, gdzie ma trafić udostępniona treść.
 
-Lokalizacje mogą przechwytywać do:
+Lokalizacje mogą zapisywać treść w tych miejscach:
 
 - **Nowa notatka** — Utwórz nową notatkę w sejfie lub folderze.
-- **Dziennik** — Dołącz lub wstaw treść na początku dzisiejszego dziennika.
-- **Notatka z ulubionych** — Dołącz lub wstaw treść na początku notatki z ulubionych.
+- **Dziennik** — Dodaj treść na końcu lub na początku dzisiejszego dziennika.
+- **Notatka z ulubionych** — Dodaj treść na końcu lub na początku notatki z ulubionych.
 - **Notatka** — Wybierz istniejącą notatkę w sejfie.
 - **Nowe ulubione** — Zapisz udostępniony URL w ulubionych Obsidian.
 
@@ -36,13 +36,13 @@ Lokalizacje mogą przechwytywać do:
 
 ### Dostosowywanie lokalizacji
 
-Możesz tworzyć Lokalizacje dla typowych przepływów pracy, takich jak zapisywanie artykułów do skrzynki odbiorczej, dołączanie cytatów do dziennika lub dodawanie łączy do ulubionych.
+Możesz tworzyć lokalizacje do typowych zadań, takich jak zapisywanie artykułów do przejrzenia, dołączanie cytatów do dziennika lub dodawanie łączy do ulubionych.
 
-Aby dostosować Lokalizacje:
+Aby dostosować lokalizacje:
 
-1. Otwórz Obsidian z Arkusza udostępniania iOS.
-2. Naciśnij bieżącą Lokalizację na pasku narzędzi.
-3. Naciśnij przycisk **+**, aby utworzyć nową Lokalizację, lub wybierz istniejącą Lokalizację do edycji.
+1. Otwórz Obsidian z arkusza udostępniania iOS.
+2. Dotknij bieżącej lokalizacji na pasku narzędzi.
+3. Dotknij przycisku **+**, aby utworzyć nową lokalizację, lub wybierz istniejącą lokalizację do edycji.
 4. Wybierz sejf, zachowanie i opcjonalne ustawienia.
 
 W zależności od typu `Zachowanie` możesz skonfigurować opcje takie jak:
@@ -50,30 +50,30 @@ W zależności od typu `Zachowanie` możesz skonfigurować opcje takie jak:
 - Folder
 - Szablon
 - Grupa ulubionych
-- Pozycja dołączania lub wstawiania na początku
-- Czy udostępnione łącza przechwytują **Pełny tekst** czy tylko **URL**
+- Miejsce dodania treści: na początku lub na końcu
+- Czy z udostępnionego łącza zapisywać **Pełny tekst**, czy tylko **URL**
 
 ![[ios-share-sheet-add-location.png#phone|300]]
 
 ### Używanie szablonu podczas udostępniania
 
-Możesz użyć szablonu podczas udostępniania treści z Arkusza udostępniania. Szablony pozwalają formatować przechwycone treści internetowe z takimi szczegółami jak tytuł strony, autor, źródłowa strona internetowa i data publikacji.
+Możesz użyć szablonu podczas udostępniania treści z arkusza udostępniania. Szablony pozwalają formatować przechwycone treści internetowe z takimi szczegółami jak tytuł strony, autor, źródłowa strona internetowa i data publikacji.
 
-Aby skonfigurować Lokalizację z szablonem:
+Aby skonfigurować lokalizację z szablonem:
 
-1. Otwórz Obsidian z Arkusza udostępniania iOS.
-2. Naciśnij bieżącą Lokalizację na pasku narzędzi.
-3. Naciśnij przycisk **+**, aby utworzyć nową Lokalizację.
-4. Wprowadź nazwę Lokalizacji.
+1. Otwórz Obsidian z arkusza udostępniania iOS.
+2. Dotknij bieżącej lokalizacji na pasku narzędzi.
+3. Dotknij przycisku **+**, aby utworzyć nową lokalizację.
+4. Wprowadź nazwę lokalizacji.
 5. Wybierz sejf.
 6. Ustaw **Zachowanie** na **Nowa notatka**.
-7. W sekcji **Opcjonalne** naciśnij **Szablon**.
+7. W sekcji **Opcjonalne** dotknij **Szablon**.
 8. Wybierz notatkę z sejfu, która posłuży jako szablon.
-9. Naciśnij **Zapisz**, aby zapisać Lokalizację.
+9. Dotknij **Zapisz**, aby zapisać lokalizację.
 
 ![[ios-share-sheet-set-template.png#phone|300]]
 
-Gdy udostępnisz łącze za pomocą tej Lokalizacji, Obsidian najpierw zastosuje szablon, a następnie doda udostępnioną treść.
+Gdy udostępnisz łącze za pomocą tej lokalizacji, Obsidian najpierw zastosuje szablon, a następnie doda udostępnioną treść.
 
 Obsługiwane zmienne szablonu:
 
@@ -81,21 +81,21 @@ Obsługiwane zmienne szablonu:
 | --- | --- |
 | `{{author}}` | Autor artykułu |
 | `{{description}}` | Opis lub podsumowanie artykułu |
-| `{{domain}}` | Nazwa domeny strony internetowej |
-| `{{favicon}}` | URL favicony strony internetowej |
+| `{{domain}}` | Nazwa domeny witryny |
+| `{{favicon}}` | URL favicony witryny |
 | `{{image}}` | URL głównego obrazu artykułu |
 | `{{published}}` | Data publikacji artykułu w domyślnym formacie daty |
-| `{{published: YYYY-MM-DD}}` | Data publikacji w własnym formacie daty |
-| `{{site}}` | Nazwa strony internetowej |
+| `{{published: YYYY-MM-DD}}` | Data publikacji we własnym formacie daty |
+| `{{site}}` | Nazwa witryny |
 | `{{title}}` | Tytuł artykułu |
 | `{{url}}` | URL artykułu |
 | `{{wordCount}}` | Całkowita liczba słów w wyodrębnionej treści |
 
-Możesz również użyć standardowych zmiennych szablonu dla daty i czasu:
+Możesz również użyć standardowych zmiennych szablonu dla daty i godziny:
 
 | Zmienna | Opis |
 | --- | --- |
 | `{{date}}` | Bieżąca data |
-| `{{date: YYYY-MM-DD}}` | Bieżąca data w własnym formacie |
-| `{{time}}` | Bieżący czas |
-| `{{time: HH:mm}}` | Bieżący czas w własnym formacie |
+| `{{date: YYYY-MM-DD}}` | Bieżąca data we własnym formacie |
+| `{{time}}` | Bieżąca godzina |
+| `{{time: HH:mm}}` | Bieżąca godzina we własnym formacie |

@@ -1,6 +1,6 @@
 ---
 permalink: plugins/word-count
-description: Poznaj podstawową wtyczkę Licznik słów.
+description: Poznaj wbudowaną wtyczkę Liczba słów.
 ---
 Liczba słów to [[Wbudowane wtyczki|wbudowana wtyczka]], która wyświetla liczbę słów i znaków w aktywnej notatce.
 

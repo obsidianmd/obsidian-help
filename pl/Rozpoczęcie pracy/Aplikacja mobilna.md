@@ -4,11 +4,11 @@ cssclasses:
   - list-cards
 publish: true
 mobile: true
-description: 'Poznaj funkcje Obsidian przeznaczone dla urządzeń mobilnych, w tym pasek narzędzi mobilnych, szybkie akcje i pasek nawigacji.'
+description: 'Poznaj funkcje Obsidian przeznaczone dla urządzeń mobilnych, w tym interfejs natywny, pasek nawigacji, pasek narzędzi edytora i szybką czynność.'
 ---
 Aplikacje mobilne Obsidian są dostępne na [[iOS i iPadOS]] oraz [[Android|Androida]]. Możesz je pobrać z [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) oraz [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
-Obsidian działa na urządzeniach mobilnych podobnie jak na komputerze, ale posiada kilka unikalnych funkcji, takich jak widżety, pasek nawigacji, pasek narzędzi edytora i polecenie po pociągnięciu w dół.
+Obsidian działa na urządzeniach mobilnych podobnie jak na komputerze, ale ma kilka dodatkowych funkcji, takich jak widżety, pasek nawigacji, pasek narzędzi edytora i szybka czynność uruchamiana przeciągnięciem w dół.
 
 ## Widżety, skróty i Siri
 
@@ -32,22 +32,22 @@ Aby używać własnego interfejsu Obsidian w dowolnym systemie, otwórz **[[Usta
 
 ## Nawigacja
 
-Na telefonach otwieraj panele boczne z góry ekranu i korzystaj z paska nawigacji na dole, aby przełączać karty, znajdować notatki i tworzyć nowe. Zobacz [[Nawigacja]].
+Na telefonach otwieraj panele boczne przyciskami u góry ekranu i korzystaj z paska nawigacji na dole, aby przełączać karty, znajdować notatki i tworzyć nowe. Zobacz [[Nawigacja]].
 
 ## iPhone Duo
 
-Obsidian działa z iPhone Duo w złożonym i rozłożonym trybie. Przyciski nawigacji znajdują się na pionowym pasku w ustalonej kolejności. Po rozłożeniu panel boczny lub podzielone panele mogą znajdować się obok notatki.
+Obsidian działa na iPhonie Duo zarówno po złożeniu, jak i po rozłożeniu. Przyciski nawigacji znajdują się na pionowym pasku w ustalonej kolejności. Po rozłożeniu panel boczny lub podzielone panele mogą znajdować się obok notatki.
 
 ## Pasek narzędzi edytora
 
 Pasek narzędzi edytora to rząd przycisków nad klawiaturą. Otwiera również klawiaturę formatowania i Markdown Gamepad. Zobacz [[Klawiatura]].
 
-## Polecenie po pociągnięciu w dół
+## Szybka czynność
 
-Pociągnij w dół od góry notatki, aby uruchomić polecenie. Domyślnie otwiera to [[Lista poleceń|paletę poleceń]].
+Przesuń palcem w dół od górnej krawędzi notatki, aby uruchomić wybrane polecenie. Domyślnie otwiera się [[Paleta poleceń|paleta poleceń]].
 
 Aby wybrać inne polecenie:
 
 1. Otwórz **[[Ustawienia]] → Interfejs**.
-2. Obok **Polecenie po pociągnięciu w dół** wybierz **Ustaw**.
-3. Wyszukaj polecenie, które chcesz, a następnie je wybierz.
+2. Obok **Szybka czynność** wybierz **Konfiguruj**.
+3. Wyszukaj polecenie i je wybierz.

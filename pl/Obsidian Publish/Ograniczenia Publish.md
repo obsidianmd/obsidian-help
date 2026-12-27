@@ -23,13 +23,13 @@ Obsidian Publish nie jest zoptymalizowany do strumieniowania wideo ani dużych p
 
 Aby poprawić doświadczenie odwiedzających, zalecamy korzystanie z usług hostingu wideo, takich jak YouTube lub Vimeo.
 
-Na swoją stronę Publish możesz przesyłać pliki o rozmiarze **do 50 MB**. ^publish-media-limit
+Do swojej witryny Publish możesz przesyłać pliki o rozmiarze **do 50 MB**. ^publish-media-limit
 
 ## Pliki PDF
 
-Na urządzeniach mobilnych, tabletach i komputerach z małymi ekranami mogą wystąpić problemy, w których osadzony plik PDF nie zostanie załadowany lub zostanie wyświetlona tylko pierwsza strona. Jest to spowodowane ograniczeniami renderera PDF na urządzeniach mobilnych.
+Na urządzeniach mobilnych, tabletach i komputerach z małymi ekranami mogą wystąpić problemy, w których osadzony plik PDF nie zostanie wczytany lub zostanie wyświetlona tylko pierwsza strona. Jest to spowodowane ograniczeniami renderera PDF na urządzeniach mobilnych.
 
-W przypadku treści skierowanych do użytkowników mobilnych sugerujemy udostępnianie linków do plików PDF hostowanych zewnętrznie lub dołączanie łączy wewnętrznych umożliwiających użytkownikom pobranie pliku PDF bezpośrednio na urządzenie.
+W przypadku treści skierowanych do użytkowników mobilnych sugerujemy udostępnianie łączy do plików PDF hostowanych zewnętrznie lub dołączanie łączy wewnętrznych umożliwiających użytkownikom pobranie pliku PDF bezpośrednio na urządzenie.
 
 ## Wyszukiwanie
 
@@ -41,6 +41,6 @@ Publish oferuje podstawowe wsparcie dla wyszukiwania zwykłego tekstu w opubliko
 
 Po przeszukaniu powyższych elementów wyszukiwanie obejmuje również zwykły tekst opublikowanych notatek.
 
-Aby poprawić możliwości wyszukiwania na opublikowanej stronie, zaleca się stosowanie opisowych nazw plików, dodawanie wielu aliasów oraz wybieranie nazw nagłówków, które dokładnie odzwierciedlają zawartość.
+Aby poprawić możliwości wyszukiwania w opublikowanej witrynie, zaleca się stosowanie opisowych nazw plików, dodawanie wielu aliasów oraz wybieranie nazw nagłówków, które dokładnie odzwierciedlają zawartość.
 
 Ponadto Publish nie obsługuje obecnie funkcji [[Wyszukiwarka#Osadzanie wyników wyszukiwania w notatce|osadzonych wyników wyszukiwania]] dostępnej w aplikacji.

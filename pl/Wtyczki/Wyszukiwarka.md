@@ -2,23 +2,23 @@
 permalink: plugins/search
 publish: true
 mobile: true
-description: 'Wyszukiwanie to podstawowa wtyczka, która pomaga znajdować dane w Twoim sejfie Obsidian za pomocą wyszukiwanych fraz i operatorów w celu zawężenia wyników.'
+description: 'Wyszukiwarka to wbudowana wtyczka, która pomaga znajdować dane w twoim sejfie Obsidian za pomocą wyszukiwanych fraz i operatorów w celu zawężenia wyników.'
 ---
-Szukaj to [[Wbudowane wtyczki|wbudowana wtyczka]], która pomaga odnajdywać dane w sejfie Obsidian za pomocą wyszukiwanych fraz i operatorów zawężających wyniki.
+Wyszukiwarka to [[Wbudowane wtyczki|wbudowana wtyczka]], która pomaga odnajdywać dane w sejfie Obsidian za pomocą wyszukiwanych fraz i operatorów zawężających wyniki.
 
-Domyślnie widok **Szukaj** znajduje się w lewym panelu bocznym ![[lucide-search.svg#icon]]. Możesz również otworzyć widok **Szukaj**, naciskając `Ctrl+Shift+F` (Windows/Linux) lub `Command+Shift+F` (macOS).
+Domyślnie Wyszukiwarka znajduje się w lewym panelu bocznym ![[lucide-search.svg#icon]]. Możesz również otworzyć Wyszukiwarkę, naciskając `Ctrl+Shift+F` (Windows/Linux) lub `Command+Shift+F` (macOS).
 
-Aby wyszukiwać tylko w aktywnej notatce, użyj polecenia [[Znajdź i zamień|Znajdź i zastąp]].
+Aby wyszukiwać tylko w aktywnej notatce, użyj funkcji [[Znajdź i zamień]].
 
-- **Wyszukiwanie zaznaczonego tekstu**: Jeśli zaznaczysz tekst w edytorze i otworzysz widok **Szukaj** za pomocą skrótu klawiszowego, zostaną wyświetlone wyniki wyszukiwania dla zaznaczonego tekstu.
-- **Wyszukiwanie ostatnich fraz**: Otwórz widok **Szukaj** z pustą frazą wyszukiwania, aby wyświetlić listę ostatnio używanych fraz. Kliknij dowolną z nich, aby użyć jej ponownie.
+- **Wyszukiwanie zaznaczonego tekstu**: Jeśli zaznaczysz tekst w edytorze i otworzysz Wyszukiwarkę za pomocą skrótu klawiszowego, zostaną wyświetlone wyniki wyszukiwania dla zaznaczonego tekstu.
+- **Wyszukiwanie ostatnich fraz**: Otwórz Wyszukiwarkę z pustą frazą wyszukiwania, aby wyświetlić listę ostatnio używanych fraz. Kliknij dowolną z nich, aby użyć jej ponownie.
 
 > [!info] Wykluczone pliki
-> Pliki pasujące do wzorców w ustawieniu [[Ustawienia#Wykluczone pliki|Wykluczone pliki]] nie będą wyświetlane w wynikach wyszukiwania.
+> Pliki pasujące do wzorców w [[Ustawienia#Wykluczone pliki|Wykluczonych plikach]] nie będą wyświetlane w wynikach wyszukiwania.
 
 ## Frazy wyszukiwania
 
-Fraza wyszukiwania to słowo lub wyrażenie, które wpisujesz w pole wyszukiwania. Umiejętność efektywnego tworzenia fraz wyszukiwania pomoże Ci szybko znaleźć to, czego szukasz, nawet w dużych sejfach. Obsidian przeszukuje wyłącznie zawartość notatek i tablic Canvas.
+Fraza wyszukiwania to słowo lub wyrażenie, które wpisujesz w pole wyszukiwania. Umiejętność efektywnego tworzenia fraz wyszukiwania pomoże ci szybko znaleźć to, czego szukasz, nawet w dużych sejfach. Obsidian przeszukuje wyłącznie zawartość notatek i tablic Canvas.
 
 > [!tip]- Wyszukiwanie ścieżek i nazw plików
 > Domyślnie możesz wyszukiwać tylko ścieżki i nazwy plików notatek oraz tablic Canvas. Aby wyszukać ścieżkę lub nazwę dowolnego pliku w sejfie, użyj operatora `path` lub `file`.
@@ -36,7 +36,7 @@ Możesz nawet łączyć oba podejścia w tej samej frazie wyszukiwania.
 
 Możesz używać nawiasów, aby kontrolować priorytet każdego wyrażenia.
 
-- `meeting (work OR meetup) personal` zwraca pliki zawierające `meeting` i `personal` oraz co najmniej jedno ze słów `work` i `meetup`.
+- `meeting (work OR meetup) personal` zwraca pliki zawierające `meeting`, `personal` oraz `work` lub `meetup`.
 
 Aby wykluczyć lub zanegować słowo z wyników wyszukiwania, dodaj przed nim łącznik (`-`):
 
@@ -72,7 +72,7 @@ Niektóre operatory pozwalają nawet dodać zagnieżdżoną frazę wyszukiwania 
 | `match-case:`         | Dopasowanie z rozróżnianiem wielkości liter.<p/>Przykład: `match-case:HappyCat`.                                                                                                                                                                                                                                       |
 | `ignore-case:`        | Dopasowanie bez rozróżniania wielkości liter.<p/>Przykład: `ignore-case:ikea`.                                                                                                                                                                                                                                         |
 | `tag:`                | Wyszukuje tag w pliku.<p/>Przykład: `tag:#work`.<p/>Pamiętaj, że wyszukiwanie `tag:#work` nie zwróci wyników dla `#myjob/work`.<br /><br />**Uwaga**: Ponieważ `tag:` ignoruje dopasowania w blokach kodu i w zawartości innej niż Markdown, jest często szybsze i dokładniejsze niż zwykłe wyszukiwanie pełnotekstowe `#work`. |
-| `line:`               | Wyszukuje pliki zawierające co najmniej jedną linię pasującą do `x`.<p/>Przykład: `line:(mix flour)`.<p/><br>**Uwaga:** Użycie `-line` neguje wyszukiwanie, co oznacza, że znajdzie pliki, w których żadna linia nie pasuje do `x`.                                                                                     |
+| `line:`               | Wyszukuje pliki zawierające co najmniej jeden wiersz pasującą do `x`.<p/>Przykład: `line:(mix flour)`.<p/><br>**Uwaga:** Użycie `-line` neguje wyszukiwanie, co oznacza, że znajdzie pliki, w których żaden wiersz nie pasuje do `x`.                                                                                     |
 | `block:`              | Wyszukuje dopasowania w tym samym bloku.<p/>Przykład: `block:(dog cat)`.<p/>**Uwaga**: Ponieważ operator `block:` wymaga przeanalizowania zawartości Markdown w każdym pliku, wyszukiwanie może potrwać dłużej. |
 | `section:`            | Wyszukuje dopasowania w tej samej sekcji (tekst między dwoma nagłówkami).<p/>Przykład: `section:(dog cat)`.                                                                                                                                                                                                             |
 | `task:`               | Wyszukuje dopasowania w [[Podstawowa składnia formatowania#Listy zadań\|zadaniu]] na zasadzie blok po bloku.<p/>Przykład: `task:call`.                                                                                                                                                                                  |
@@ -147,7 +147,7 @@ Aby uzyskać więcej informacji o pisaniu wyrażeń regularnych, zapoznaj się z
 
 ## Konfiguracja ustawień wyszukiwania
 
-Aby skonfigurować wyszukiwanie w widoku **Szukaj**, wybierz **Więcej opcji** ![[lucide-more-horizontal.svg#icon]] obok pola wyszukiwania. W aplikacji mobilnej menu znajduje się obok przełącznika widoków w panelu bocznym.
+Aby skonfigurować Wyszukiwarkę, wybierz **Więcej opcji** ![[lucide-more-horizontal.svg#icon]] obok pola wyszukiwania. W aplikacji mobilnej menu znajduje się obok przełącznika widoków w panelu bocznym.
 
 | Ustawienie                      | Opis                                                                                |
 |---------------------------------|-------------------------------------------------------------------------------------|

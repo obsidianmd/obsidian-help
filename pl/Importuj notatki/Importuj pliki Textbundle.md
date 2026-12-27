@@ -16,7 +16,7 @@ Będziesz potrzebować oficjalnej wtyczki Obsidian [[Importer]], którą możesz
 1. Otwórz **[[Ustawienia]]**.
 2. Przejdź do **Wtyczki społeczności** i [zainstaluj Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Włącz wtyczkę Importer.
-4. Otwórz Importer w Ustawieniach lub za pomocą [[Lista poleceń|palety poleceń]].
+4. Otwórz Importer w Ustawieniach lub za pomocą [[Paleta poleceń|palety poleceń]].
 5. W polu **Format pliku** wybierz **Textbundle (.textbundle, .textpack).**
 6. Wskaż lokalizację plików Textbundle lub Textpack. Pliki zip są również obsługiwane.
 7. Wybierz **Importuj**, aby przejrzeć wygenerowany szablon i podgląd przykładów z twoich notatek.
@@ -24,7 +24,7 @@ Będziesz potrzebować oficjalnej wtyczki Obsidian [[Importer]], którą możesz
 
 ## Dostosuj importowane notatki
 
-Przed rozpoczęciem importu Importer wyświetla podgląd wygenerowany z wybranych plików Textbundle. Możesz edytować wygenerowany szablon lub wybrać szablon Markdown ze swojego skarbca. Zobacz [[Szablony importera]].
+Przed rozpoczęciem importu Importer wyświetla podgląd wygenerowany z wybranych plików Textbundle. Możesz edytować wygenerowany szablon lub wybrać szablon Markdown ze swojego sejfu. Zobacz [[Szablony importera]].
 
 ## Rozwiązywanie problemów
 
@@ -34,6 +34,6 @@ Import Textbundle może importować tylko jeden plik Textbundle naraz i tylko na
 
 ## Szablony
 
-Użyj [[Szablony importera|szablonów Importera]], aby w pełni skonfigurować sposób importowania danych.
+Użyj [[Szablony importera|szablonów importera]], aby w pełni skonfigurować sposób importowania danych.
 
-![[Szablony importera#Variables]]
+![[Szablony importera#Zmienne]]

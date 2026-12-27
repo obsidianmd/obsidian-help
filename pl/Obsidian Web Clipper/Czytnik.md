@@ -11,7 +11,7 @@ Czytnik można aktywować na kilka sposobów:
 - **Skrót klawiszowy** konfigurowalny w ustawieniach rozszerzenia.
 - **Menu kontekstowe** po kliknięciu prawym przyciskiem myszy na odwiedzanej stronie.
 
-Możesz również ustawić przycisk rozszerzenia ![[obsidian.svg#icon]] tak, aby otwierał Czytnik jednym kliknięciem. W ustawieniach Web Clippera przejdź do **Ogólne** → **Zachowanie** → **Zachowanie przy otwarciu** i wybierz **Czytnik**.
+Możesz również ustawić przycisk rozszerzenia ![[obsidian.svg#icon]] tak, aby otwierał Czytnik jednym kliknięciem. W ustawieniach Web Clippera przejdź do **Ogólne** → **Zachowanie** → **Zachowanie przy otwieraniu** i wybierz **Czytnik**.
 
 Wszystkie powyższe opcje pozwalają również wyjść z Czytnika i przywrócić oryginalną stronę.
 
@@ -33,8 +33,8 @@ Dostosuj Czytnik w ustawieniach rozszerzenia. Niektóre opcje są również dost
 | ----------------------- | --------------------------------------------- |
 | Czcionka                | Dodaj czcionki zainstalowane w systemie.       |
 | Rozmiar czcionki        | Dostosuj rozmiar tekstu.                       |
-| Wysokość&nbsp;linii     | Odstęp między liniami.                         |
-| Szerokość&nbsp;linii    | Maksymalna szerokość obszaru treści.           |
+| Wysokość&nbsp;wiersza     | Odstęp między wierszami.                         |
+| Szerokość&nbsp;wiersza    | Maksymalna szerokość obszaru treści.           |
 | Wygląd                  | Wybierz jasny lub ciemny wygląd.               |
 | Motyw                   | Wybierz kolory.                                |
 | Własny CSS              | Dodatkowy CSS stosowany do strony.             |

@@ -1,12 +1,12 @@
 ---
 permalink: formulas
-description: 'Formuły pozwalają tworzyć obliczane właściwości na podstawie danych z innych właściwości. Możesz wykonywać obliczenia, manipulować tekstem, pracować z datami i nie tylko.'
+description: 'Formuły pozwalają tworzyć obliczane atrybuty na podstawie danych z innych atrybutów. Możesz wykonywać obliczenia, manipulować tekstem, pracować z datami i nie tylko.'
 ---
-Wzory umożliwiają tworzenie obliczanych atrybutów w [[Wprowadzenie do baz danych|bazach danych]] z wykorzystaniem danych z innych [[Atrybuty|atrybutów]]. Możesz wykonywać obliczenia, manipulować tekstem, pracować z datami i nie tylko.
+Formuły umożliwiają tworzenie obliczanych atrybutów w [[Wprowadzenie do baz danych|bazach danych]] z wykorzystaniem danych z innych [[Atrybuty|atrybutów]]. Możesz wykonywać obliczenia, manipulować tekstem, pracować z datami i nie tylko.
 
-## Co potrafią wzory
+## Co potrafią formuły
 
-Wzory mogą pomóc w:
+Formuły mogą pomóc w:
 
 - **Obliczaniu wartości** — dodawaniu cen, wyliczaniu sum lub wykonywaniu operacji matematycznych.
 - **Manipulowaniu tekstem** — łączeniu ciągów, zmianie wielkości liter lub wyodrębnianiu podciągów.
@@ -15,37 +15,37 @@ Wzory mogą pomóc w:
 - **Przetwarzaniu list** — filtrowaniu, sortowaniu, mapowaniu lub agregowaniu danych list.
 - **Korzystaniu z powiązanych notatek** — wyszukiwaniu lub zestawianiu atrybutów z notatek, do których dana notatka prowadzi łączami. Zobacz [[#Używanie atrybutów z powiązanych notatek]].
 
-## Tworzenie atrybutu wzoru
+## Tworzenie atrybutu formuły
 
-Aby stworzyć atrybut wzoru:
+Aby utworzyć atrybut formuły:
 
 1. W bazie danych kliknij **Atrybuty** na pasku narzędzi.
-2. Kliknij **Dodaj wzór** na dole menu.
-3. Wpisz nazwę atrybutu wzoru.
-4. Wpisz wzór w polu **Wzór**.
+2. Kliknij **Dodaj formułę** na dole menu.
+3. Wpisz nazwę atrybutu formuły.
+4. Wpisz formułę w polu **Formuła**.
 5. Zamknij okno dialogowe.
 
-Edytor wzorów automatycznie uzupełnia nazwy [[Funkcje|funkcji]] i atrybutów podczas pisania, walidując składnię wzoru. Zielony znacznik pojawia się, gdy wzór jest poprawny.
+Edytor formuł automatycznie uzupełnia nazwy [[Funkcje|funkcji]] i atrybutów podczas pisania, walidując składnię formuły. Zielony znacznik pojawia się, gdy formuła jest poprawna.
 
-Po utworzeniu możesz używać atrybutu wzoru jak każdego innego atrybutu w bazie danych. Dodawaj go do [[Podglądy|podglądów]], używaj w filtrach, sortuj według niego i nie tylko.
+Po utworzeniu możesz używać atrybutu formuły jak każdego innego atrybutu w bazie danych. Dodawaj go do [[Widoki|widoków]], używaj w filtrach, sortuj według niego i nie tylko.
 
-## Pisanie wzoru
+## Pisanie formuły
 
-W edytorze wzorów wpisz wyrażenie używając atrybutów, operatorów i funkcji.
+W edytorze formuł wpisz wyrażenie używając atrybutów, operatorów i funkcji.
 
 ### Odwoływanie się do atrybutów
 
-W wzorach możesz odwoływać się do różnych typów atrybutów:
+W formułach możesz odwoływać się do różnych typów atrybutów:
 
 - **Atrybuty notatki** — Atrybuty z [[Atrybuty|metadanych początkowych]] notatki.
 - **Atrybuty pliku** — Wbudowane atrybuty jak `file.name`, `file.size` lub `file.mtime`.
-- **Atrybuty wzorów** — Inne wzory używając `formula.nazwa_wzoru`.
+- **Atrybuty formuł** — Inne formuły używając `formula.nazwa_formuły`.
 
 **Przykłady:**
 
 - `price * quantity` — mnożenie dwóch atrybutów notatki
 - `file.name + " - " + description` — połączenie nazwy pliku z atrybutem notatki
-- `formula.price_per_unit * 1.1` — użycie innego atrybutu wzoru
+- `formula.price_per_unit * 1.1` — użycie innego atrybutu formuły
 
 ### Używanie operatorów
 
@@ -94,7 +94,7 @@ Funkcje wykonują operacje na wartościach. Dostępne funkcje zależą od typu w
 
 ## Używanie atrybutów z powiązanych notatek
 
-Wzory mogą odczytywać atrybuty z notatek, do których dana notatka prowadzi łączami. Możesz wyszukać pojedynczą wartość z powiązanej notatki lub zestawić wartości z kilku powiązanych notatek w sumę, liczbę lub listę.
+Formuły mogą odczytywać atrybuty z notatek, do których dana notatka prowadzi łączami. Możesz wyszukać pojedynczą wartość z powiązanej notatki lub zestawić wartości z kilku powiązanych notatek w sumę, liczbę lub listę.
 
 Aby odczytać atrybuty powiązanej notatki, przekształć łącze w plik za pomocą `asFile()`, a następnie użyj `properties`. Łącza przechowywane w atrybutach, takie jak `project: "[[Redesign strony]]"`, działają w ten sposób bezpośrednio.
 
@@ -145,7 +145,7 @@ file.backlinks.map(value.asFile().properties.hours).reduce(acc + value, 0)
 
 `file.backlinks` działa wolno w dużych sejfach. Gdy to możliwe, przechowuj łącza w samej notatce i zestawiaj je za pomocą `map()` i `reduce()`, jak pokazano powyżej.
 
-## Przykłady wzorów
+## Przykłady formuł
 
 ### Obliczanie terminu
 
@@ -173,7 +173,7 @@ if(price, "$" + price.toFixed(2), "")
 
 ### Zliczanie elementów listy
 
-Policz liczbę elementów we właściwości listy:
+Policz liczbę elementów w atrybucie typu lista:
 
 ```js
 tasks.length
@@ -189,7 +189,7 @@ Połącz wiele czynników w wynik priorytetu:
 
 ### Łączenie pól tekstowych
 
-Stwórz pełne imię z imienia i nazwiska:
+Utwórz pełne imię z imienia i nazwiska:
 
 ```js
 first_name + " " + last_name
@@ -205,7 +205,7 @@ monthlyUses * formula.Owned.round()
 
 ## Typy danych
 
-Wzory pracują z różnymi typami danych:
+Formuły pracują z różnymi typami danych:
 
 - **Ciągi tekstowe** — Tekst ujęty w cudzysłowy: `"hello"` lub `'world'`
 - **Liczby** — Wartości liczbowe: `42`, `3.14`, `(2 + 2)`
@@ -214,21 +214,21 @@ Wzory pracują z różnymi typami danych:
 - **Listy** — Kolekcje wartości: `[1, 2, 3]`
 - **Obiekty** — Pary klucz-wartość: `{"name": "value"}`
 
-Typ wyjściowy wzoru jest określany przez dane i użyte funkcje.
+Typ wyjściowy formuły jest określany przez dane i użyte funkcje.
 
-## Odwoływanie się do innych wzorów
+## Odwoływanie się do innych formuł
 
-Wzory mogą odwoływać się do innych wzorów, tworząc obliczenia pochodne. Na przykład, jeśli masz wzór o nazwie `price_per_unit`:
+Formuły mogą odwoływać się do innych formuł, tworząc obliczenia pochodne. Na przykład, jeśli masz formułę o nazwie `price_per_unit`:
 
 ```js
 price / quantity
 ```
 
-Możesz się do niego odwołać w innym wzorze:
+Możesz się do niej odwołać w innej formule:
 
 ```js
 formula.price_per_unit * 1.1
 ```
 
 > [!warning] Unikaj odwołań cyklicznych
-> Wzór nie może odwoływać się do samego siebie bezpośrednio ani pośrednio przez inne wzory.
+> Formuła nie może odwoływać się do samej siebie bezpośrednio ani pośrednio przez inne formuły.

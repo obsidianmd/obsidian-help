@@ -14,16 +14,16 @@ Będziesz potrzebować oficjalnej wtyczki Obsidian [[Importer]], którą możesz
 1. Otwórz **[[Ustawienia]]**.
 2. Przejdź do **Wtyczki społeczności** i [zainstaluj Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Włącz wtyczkę Importer.
-4. Otwórz Importer w ustawieniach lub za pomocą [[Lista poleceń|palety poleceń]].
+4. Otwórz Importer w ustawieniach lub za pomocą [[Paleta poleceń|palety poleceń]].
 5. W polu **Format pliku** wybierz **Apple Notes**.
-6. Kliknij **Importuj**.
-7. Kliknij **Otwórz** w wyskakującym okienku zatytułowanym `Select the "group.com.apple.notes" folder to allow Obsidian to read Apple Notes data`.
-8. Przejrzyj wygenerowany szablon i wyświetl podgląd przykładów z Twoich notatek.
-9. Kliknij **Importuj** i poczekaj, aż import się zakończy.
+6. Wybierz **Importuj**.
+7. Wybierz **Otwórz** w oknie wyskakującym zatytułowanym `Select the "group.com.apple.notes" folder to allow Obsidian to read Apple Notes data`.
+8. Przejrzyj wygenerowany szablon i podgląd przykładów z twoich notatek.
+9. Wybierz **Importuj** i poczekaj, aż import się zakończy.
 
 ## Dostosowywanie importowanych notatek
 
-Przed rozpoczęciem importu Importer pokazuje podgląd wygenerowany na podstawie notatek zaznaczonych w Apple Notes. Możesz edytować wygenerowany szablon, atrybuty i nazwę notatki lub wybrać szablon Markdown ze swojego sejfu. Zobacz [[Szablony importera]].
+Przed rozpoczęciem importu Importer pokazuje podgląd wygenerowany z wybranych notatek Apple Notes. Możesz edytować wygenerowany szablon, atrybuty i nazwę notatki albo wybrać szablon Markdown ze swojego sejfu. Zobacz [[Szablony importera]].
 
 ## Obsługiwana zawartość
 
@@ -46,8 +46,8 @@ Użyj [[Szablony importera|szablonów importera]], aby w pełni skonfigurować s
 
 ![[Szablony importera#Zmienne]]
 
-Apple Notes udostępnia dodatkowo następującą zmienną.
+Apple Notes udostępnia też następującą zmienną.
 
-| Zmienna        | Opis                           |
-| -------------- | ------------------------------ |
-| `{{isPinned}}` | Czy notatka jest przypięta.     |
+| Zmienna        | Opis                         |
+| -------------- | ---------------------------- |
+| `{{isPinned}}` | Czy notatka jest przypięta.  |

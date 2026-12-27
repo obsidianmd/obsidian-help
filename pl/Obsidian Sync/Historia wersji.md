@@ -27,25 +27,25 @@ Na panelu bocznym możesz wybrać element, aby otworzyć jego plik w aktywnym ok
 
 ### Pokaż historię synchronizacji
 
-Gdy włączysz wbudowaną wtyczkę [[Wprowadzenie do Obsidian Sync|Sync]], historia synchronizacji jest automatycznie włączona, ale domyślnie nie pojawia się na panelu bocznym. Musisz ją ręcznie dodać za pomocą polecenia lub skrótu klawiszowego.
+Gdy włączysz wbudowaną wtyczkę [[Wprowadzenie do Obsidian Sync|Synchronizacja]], historia synchronizacji jest automatycznie włączona, ale domyślnie nie pojawia się na panelu bocznym. Musisz ją ręcznie dodać za pomocą polecenia lub skrótu klawiszowego.
 
 #### Włączanie przez paletę poleceń
 
-> [!info] Ta opcja wymaga włączenia wbudowanej wtyczki [[Lista poleceń]].
+> [!info] Ta opcja wymaga włączenia wbudowanej wtyczki [[Paleta poleceń]].
 
 **Komputer/Tablet** ![[lucide-monitor-check.svg#icon]]
 
 1. Otwórz **Paletę poleceń**. ![[lucide-terminal.svg#icon]]
-2. Wpisz „Sync".
-3. Wybierz opcję „Sync: Show Sync history".
+2. Wpisz „Synchronizacja”.
+3. Wybierz opcję „Synchronizacja: Pokaż historię synchronizacji”.
 
 Historia synchronizacji pojawi się na [[Panel boczny|prawym panelu bocznym]].
 
 **Urządzenie mobilne** ![[obsidian-icon-smartphone.svg#icon]]
 
 1. Przesuń palcem w dół od górnej krawędzi notatki, aby otworzyć **paletę poleceń**.
-2. Wpisz „Sync".
-3. Wybierz opcję „Sync: Show Sync history".
+2. Wpisz „Synchronizacja”.
+3. Wybierz opcję „Synchronizacja: Pokaż historię synchronizacji”.
 
 Historia synchronizacji pojawi się jako opcja rozwijana na [[Panel boczny|prawym panelu bocznym]].
 
@@ -53,14 +53,14 @@ Historia synchronizacji pojawi się jako opcja rozwijana na [[Panel boczny|prawy
 
 1. Otwórz **[[Ustawienia]]**.
 2. W kategorii **Opcje** wybierz **Skróty klawiszowe**.
-3. W pasku wyszukiwania skrótów klawiszowych wpisz „Sync".
-4. Obok „Sync: Show Sync history" przypisz preferowany skrót klawiszowy.
+3. Na pasku wyszukiwania skrótów klawiszowych wpisz „Synchronizacja”.
+4. Obok „Synchronizacja: Pokaż historię synchronizacji” przypisz preferowany skrót klawiszowy.
 
 ## Historia wersji
 
 Oprócz [[#Historia synchronizacji|historii synchronizacji]] Obsidian prowadzi również historię wersji umożliwiającą przywracanie notatek i załączników. Jeśli przypadkowo usuniesz notatkę lub chcesz wrócić do poprzedniej wersji, możesz ją przywrócić z historii wersji.
 
-Okres przechowywania historii wersji zależy od Twojego [[Plany i limity przechowywania|planu Obsidian Sync]]. W planie Standard notatki są przechowywane przez 1 miesiąc, natomiast w planie Plus przez 12 miesięcy. Po upływie tego okresu starsze wersje notatek są usuwane.
+Okres przechowywania historii wersji zależy od twojego [[Plany i limity przechowywania|planu Obsidian Sync]]. W planie Standard notatki są przechowywane przez 1 miesiąc, natomiast w planie Plus przez 12 miesięcy. Po upływie tego okresu starsze wersje notatek są usuwane.
 
 W przypadku [[Załączniki|załączników]] starsze wersje są przechowywane przez <u>dwa tygodnie</u>.
 
@@ -73,12 +73,12 @@ Proces przywracania notatek i załączników jest taki sam.
 #### Wyświetlanie historii wersji pliku
 
 **Komputer/Tablet** ![[lucide-monitor-check.svg#icon]]
-1. W **Przeglądarce plików** wybierz notatkę, którą chcesz przywrócić.
+1. W **Eksploratorze plików** wybierz notatkę, którą chcesz przywrócić.
 2. Wybierz **Otwórz historię wersji**.
 3. Wybierz wersję notatki, którą chcesz wyświetlić, po lewej stronie. Zawartość zostanie wyświetlona po prawej.
 
 **Urządzenie mobilne** ![[obsidian-icon-smartphone.svg#icon]]
-1. W **Przeglądarce plików** wybierz notatkę, którą chcesz przywrócić.
+1. W **Eksploratorze plików** wybierz notatkę, którą chcesz przywrócić.
 2. Przytrzymaj, aby wywołać menu kontekstowe.
 3. Wybierz **Otwórz historię wersji**.
 4. W wyskakującym menu wybierz wersję notatki, którą chcesz wyświetlić.
@@ -87,7 +87,7 @@ Proces przywracania notatek i załączników jest taki sam.
 #### Wyświetlanie historii wersji usuniętego lub przemianowanego pliku
 
 1. Otwórz **[[Ustawienia]]**.
-2. Na panelu bocznym, w sekcji **Wbudowane wtyczki**, wybierz **Sync**.
+2. Na panelu bocznym, w sekcji **Wbudowane wtyczki**, wybierz **Synchronizacja**.
 3. Obok **Usunięte pliki** wybierz **Podgląd**.
 4. Wybierz notatkę, której historię wersji chcesz wyświetlić.
 5. W wyskakującym oknie historii wersji wybierz wersję notatki, którą chcesz wyświetlić, po lewej stronie.
@@ -95,14 +95,14 @@ Proces przywracania notatek i załączników jest taki sam.
 #### Przywracanie poprzedniej wersji pliku
 
 **Komputer/Tablet** ![[lucide-monitor-check.svg#icon]]
-1. W **Przeglądarce plików** wybierz notatkę, którą chcesz przywrócić.
+1. W **Eksploratorze plików** wybierz notatkę, którą chcesz przywrócić.
 2. Wybierz **Otwórz historię wersji**.
 3. Wybierz wersję notatki, którą chcesz przywrócić, po lewej stronie. Zawartość zostanie wyświetlona po prawej.
 4. Wybierz przycisk **Przywróć**.
 5. Zawartość notatki zostanie zastąpiona przywróconą wersją.
 
 **Urządzenie mobilne** ![[obsidian-icon-smartphone.svg#icon]]
-1. W **Przeglądarce plików** wybierz notatkę, którą chcesz przywrócić.
+1. W **Eksploratorze plików** wybierz notatkę, którą chcesz przywrócić.
 2. Przytrzymaj, aby wywołać menu kontekstowe.
 3. Wybierz **Otwórz historię wersji**.
 4. W wyskakującym menu wybierz wersję notatki, którą chcesz przywrócić.
@@ -113,7 +113,7 @@ Proces przywracania notatek i załączników jest taki sam.
 #### Przywracanie usuniętego pliku
 
 1. Otwórz **[[Ustawienia]]**.
-2. Na panelu bocznym, w sekcji **Wbudowane wtyczki**, wybierz **Sync**.
+2. Na panelu bocznym, w sekcji **Wbudowane wtyczki**, wybierz **Synchronizacja**.
 3. Obok **Usunięte pliki** wybierz **Podgląd**.
 4. Wybierz notatkę, którą chcesz przywrócić.
 5. Na liście wersji po lewej wybierz wersję, którą chcesz przywrócić.
@@ -129,7 +129,7 @@ Obsidian Sync śledzi również zmiany wprowadzone w ustawieniach konfiguracji s
 #### Wyświetlanie historii wersji ustawienia
 
 1. Otwórz **[[Ustawienia]]**.
-2. Na panelu bocznym, w sekcji **Wbudowane wtyczki**, wybierz **Sync**.
+2. Na panelu bocznym, w sekcji **Wbudowane wtyczki**, wybierz **Synchronizacja**.
 3. Przejdź do sekcji **Synchronizacja ustawień sejfu**.
 4. Wybierz przycisk **Podgląd** obok **Historia wersji [[Ustawienia|ustawień]]**.
 5. W wyskakującym oknie **Plik [[Ustawienia|ustawień]]** wybierz plik ustawień, który chcesz wyświetlić.
@@ -137,7 +137,7 @@ Obsidian Sync śledzi również zmiany wprowadzone w ustawieniach konfiguracji s
 #### Przywracanie poprzedniej wersji ustawienia
 
 1. Otwórz **[[Ustawienia]]**.
-2. Na panelu bocznym, w sekcji **Wbudowane wtyczki**, wybierz **Sync**.
+2. Na panelu bocznym, w sekcji **Wbudowane wtyczki**, wybierz **Synchronizacja**.
 3. Przejdź do sekcji **Synchronizacja ustawień sejfu**.
 4. Wybierz przycisk **Podgląd** obok **Historia wersji [[Ustawienia|ustawień]]**.
 5. W wyskakującym oknie **Plik [[Ustawienia|ustawień]]** wybierz plik ustawień, który chcesz wyświetlić.

@@ -12,7 +12,7 @@ Obsidian korzysta z formatu eksportu Evernote — plików `.enex`.
 Instrukcje dotyczące eksportowania danych znajdziesz [na stronie Evernote](https://help.evernote.com/hc/en-us/articles/209005557-Export-notes-and-notebooks-as-ENEX-or-HTML). Ta metoda pozwala eksportować całe notatniki w kliencie desktopowym.
 
 1. Przejdź do ekranu Notatników.
-2. Kliknij **Więcej działań** ( `•••` ) i wybierz **Eksportuj notatnik...**
+2. Kliknij **Więcej opcji** ( `•••` ) i wybierz **Eksportuj notatnik...**
 3. Wybierz **ENEX** jako format pliku.
 3. Wybierz lokalizację dla wyeksportowanego pliku `.enex`.
 
@@ -23,11 +23,11 @@ Potrzebujesz oficjalnej wtyczki Obsidian [[Importer]], którą możesz [zainstal
 1. Otwórz **[[Ustawienia]]**.
 2. Przejdź do **Wtyczki społeczności** i [zainstaluj Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Włącz wtyczkę Importer.
-4. Otwórz Importer w ustawieniach lub za pomocą [[Lista poleceń|palety poleceń]].
+4. Otwórz Importer w ustawieniach lub za pomocą [[Paleta poleceń|palety poleceń]].
 5. W polu **Format pliku** wybierz **Evernote (.enex)**.
 6. Wskaż lokalizację pliku kopii zapasowej Evernote.
-7. Kliknij **Importuj**, aby sprawdzić wygenerowany szablon i wyświetlić podgląd przykładów z Twoich notatek.
-8. Kliknij ponownie **Importuj** i poczekaj na zakończenie importu.
+7. Wybierz **Importuj**, aby przejrzeć wygenerowany szablon i podgląd przykładów z twoich notatek.
+8. Wybierz **Importuj** ponownie i poczekaj, aż import się zakończy.
 
 ## Opcje importu
 

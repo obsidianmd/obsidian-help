@@ -13,7 +13,7 @@ Ten słowniczek zawiera powszechnie stosowaną terminologię Obsidian.
 
 ## Polecenie
 
-**Polecenie** to akcja, którą można wykonać, wybierając ją z [[Lista poleceń|palety poleceń]] lub przypisując do [[#Skrót klawiszowy|skrótu klawiszowego]].
+**Polecenie** to akcja, którą można wykonać, wybierając ją z [[Paleta poleceń|palety poleceń]] lub przypisując do [[#Skrót klawiszowy|skrótu klawiszowego]].
 
 ## Osadzanie
 
@@ -31,9 +31,9 @@ Metadane początkowe to sposób definiowania [[#Atrybut|atrybutów]] poprzez dod
 
 **Skrót klawiszowy** to skrót klawiaturowy dla [[#Polecenie|polecenia]]. Zobacz także [[Skróty klawiszowe]] i [[Skróty klawiszowe|Jak/Używać skrótów klawiszowych]].
 
-## Link
+## Łącze
 
-**Link** odwołuje się do innej notatki lub pliku. [[Łącza wewnętrzne|Link wewnętrzny]] wskazuje na plik znajdujący się w bieżącym sejfie. [[Podstawowa składnia formatowania#Łącza zewnętrzne|Link zewnętrzny]] wskazuje na lokalizację poza sejfem, zwykle stronę internetową.
+**Łącze** odwołuje się do innej notatki lub pliku. [[Łącza wewnętrzne|Łącze wewnętrzne]] wskazuje na plik znajdujący się w bieżącym sejfie. [[Podstawowa składnia formatowania#Łącza zewnętrzne|Łącze zewnętrzne]] wskazuje na lokalizację poza sejfem, zwykle stronę internetową.
 
 ## Obszar główny
 
@@ -54,7 +54,7 @@ Markdown to język znaczników do formatowania tekstu i główny format plików 
 - [[Wbudowane wtyczki]] są tworzone przez zespół Obsidian i domyślnie dołączone.
 - [[Wtyczki społeczności]] są tworzone przez zewnętrznych deweloperów wtyczek i wymagają [[Wtyczki społeczności#Instalowanie wtyczki społeczności|zainstalowania]] przed użyciem.
 
-Możesz [stworzyć własną wtyczkę](https://docs.obsidian.md/Plugins/Getting+started/Build+a+plugin).
+Możesz [utworzyć własną wtyczkę](https://docs.obsidian.md/Plugins/Getting+started/Build+a+plugin).
 
 ## Okno wyskakujące
 
@@ -66,17 +66,17 @@ Zobacz także [[Okna wyskakujące]].
 
 [[Atrybuty]] definiują dodatkowe informacje o notatce, takie jak termin realizacji lub autor.
 
-## Wstążka
+## Pasek boczny
 
-**Wstążka** służy jako kontener na często używane ikony akcji.
+**Pasek boczny** służy jako kontener na często używane ikony akcji.
 
-W wersji desktopowej jest to pionowa kolumna przycisków z ikonami na krawędzi aplikacji. Można ją włączyć lub wyłączyć w Ustawienia → Interfejs lub za pomocą [[Lista poleceń|palety poleceń]].
+W wersji desktopowej jest to pionowa kolumna przycisków z ikonami na krawędzi aplikacji. Można ją włączyć lub wyłączyć w Ustawienia → Interfejs lub za pomocą [[Paleta poleceń|palety poleceń]].
 
 W wersji mobilnej jest reprezentowana przez przycisk menu ![[lucide-menu.svg#icon]] na [[#Pasek stanu|pasku stanu]].
 
 ## Panel boczny
 
-Obszar zawierający pomocnicze [[#Podgląd|podglądy]] zorganizowane jako [[#Karta|karty]]. Panel boczny można podzielić na wiele [[#Grupa kart|grup kart]].
+Obszar zawierający pomocnicze [[#Widok|widoki]] zorganizowane jako [[#Karta|karty]]. Panel boczny można podzielić na wiele [[#Grupa kart|grup kart]].
 
 Obsidian w wersji desktopowej posiada dwa panele boczne, po jednym z każdej strony [[#Obszar główny|obszaru głównego]]. Oba panele boczne są dostępne za pomocą ikon w lewym górnym i prawym górnym rogu aplikacji Obsidian, a także przez przesunięcie palcem w lewo lub w prawo. Ikona w prawym górnym rogu musi być przytrzymana, aby otworzyć okno.
 
@@ -91,7 +91,7 @@ Obsidian w wersji desktopowej posiada dwa panele boczne, po jednym z każdej str
 
 ## Karta
 
-**Karta** zawiera [[#Podgląd|podgląd]]. Karty można przenosić w obrębie [[#Obszar główny|obszaru głównego]] i [[#Panel boczny|paneli bocznych]]. Zobacz także [[Karty]].
+**Karta** zawiera [[#Widok|widok]]. Karty można przenosić w obrębie [[#Obszar główny|obszaru głównego]] i [[#Panel boczny|paneli bocznych]]. Zobacz także [[Karty]].
 
 ## Grupa kart
 
@@ -117,6 +117,6 @@ Obsidian w wersji desktopowej posiada dwa panele boczne, po jednym z każdej str
 
 [[Sejfy lokalne i zdalne|Zdalny sejf]] to kopia twojego lokalnego sejfu, utrzymywana za pomocą [[Wprowadzenie do Obsidian Sync|Obsidian Sync]]. Dane zdalnego sejfu są aktualizowane na podstawie zmian w danych lokalnych.
 
-## Podgląd
+## Widok
 
-**Podgląd** wyświetla informacje, na przykład [[Wyszukiwarka|podgląd wyszukiwania]].
+**Widok** wyświetla informacje, na przykład [[Wyszukiwarka|widok wyszukiwania]].

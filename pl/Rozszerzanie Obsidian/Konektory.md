@@ -4,28 +4,28 @@ aliases:
   - skills
 cover: Attachments/Connectors cover.jpg
 cssclasses: null
-description: 'Połącz Obsidian z agentami AI, aby mogli pracować z Twoim sejfem i formatami plików Obsidian.'
+description: 'Połącz Obsidian z agentami AI, aby mogli pracować z twoim sejfem i formatami plików Obsidian.'
 ---
-Konektory umożliwiają łatwe udostępnienie agentom dostępu do Obsidian, zachowując pełną własność nad swoimi danymi. Konektory Obsidian są dostępne dla aplikacji takich jak Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes, Kiro, Muse, OpenClaw, OpenCode i [wielu innych](https://agentskills.io/clients).
+Konektory pozwalają łatwo dać agentom dostęp do Obsidian, a ty zachowujesz pełną własność swoich danych. Konektory Obsidian są dostępne dla aplikacji takich jak Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes, Kiro, Muse, OpenClaw, OpenCode i [wielu innych](https://agentskills.io/clients).
 
-Oznacza to, że Twoi agenci mogą nauczyć się:
+Oznacza to, że twoi agenci mogą nauczyć się:
 
-- Pisać notatki w [[Obsidian Flavored Markdown]], z [[Łącza wewnętrzne|wikilinkami]], osadzeniami, blokami informacyjnymi i [[Atrybuty|atrybutami]].
-- Tworzyć i edytować pliki [[Wprowadzenie do baz danych|Bazy danych]] i [[Tablica|Canvas]].
-- Wyszukiwać, odczytywać i zarządzać notatkami w uruchomionej aplikacji za pomocą [[Obsidian CLI]].
+- Pisać notatki w [[Obsidian Flavored Markdown]], z [[Łącza wewnętrzne|odnośnikami wiki]], osadzeniami, blokami informacyjnymi i [[Atrybuty|atrybutami]].
+- Tworzyć i edytować [[Wprowadzenie do baz danych|bazy danych]] i [[Tablica|tablice]].
+- Wyszukiwać i odczytywać notatki oraz zarządzać nimi w uruchomionej aplikacji za pomocą [[Obsidian CLI]].
 - Synchronizować i publikować sejfy bez aplikacji desktopowej za pomocą [[Obsidian Headless]].
 
 Konektory Obsidian i umiejętności o otwartym kodzie są dostępne na [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills).
 
 ## Instalacja
 
-Konektory Obsidian można znaleźć, wyszukując w marketplace lub katalogu wtyczek w aplikacji swojego agenta. Możesz też wysłać agentowi link do tej strony.
+Konektory Obsidian znajdziesz w sklepie lub katalogu wtyczek w aplikacji swojego agenta. Możesz też wysłać agentowi łącze do tej strony.
 
 ### Claude
 
 Dodaj [Obsidian](https://claude.ai/customize/plugins/id/a38fa062-ebd3-48e0-9a0a-1875a6e94ad5%40anthropic-plugin-directory) z oficjalnego katalogu wtyczek Claude.
 
-Dla CLI Claude Code użyj:
+W Claude Code CLI użyj:
 
 ```shell
 claude plugin marketplace add obsidianmd/obsidian-skills
@@ -84,7 +84,7 @@ openclaw plugins install @obsidian/obsidian
 
 ### GitHub Copilot, OpenCode i inni agenci
 
-Zainstaluj za pomocą [npx skills](https://github.com/vercel-labs/skills), który zapyta, do których agentów zainstalować:
+Zainstaluj za pomocą [npx skills](https://github.com/vercel-labs/skills). Narzędzie zapyta, w których agentach zainstalować umiejętności:
 
 ```shell
 npx skills add https://github.com/obsidianmd/obsidian-skills
@@ -97,8 +97,8 @@ Aby zainstalować ręcznie, skopiuj foldery z `plugins/obsidian/skills/` do fold
 | Umiejętność         | Co robi                                                                                                                       |
 | ------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
 | `obsidian-markdown` | Tworzenie i edycja notatek w [[Obsidian Flavored Markdown]].                                                                  |
-| `obsidian-bases`    | Tworzenie i edycja [[Składnia baz danych\|Baz danych]] z widokami, filtrami, wzorami i podsumowaniami.                         |
-| `json-canvas`       | Tworzenie i edycja plików [[Tablica\|Canvas]] w formacie [JSON Canvas](https://jsoncanvas.org/).                               |
+| `obsidian-bases`    | Tworzenie i edycja [[Składnia baz danych\|baz danych]] z widokami, filtrami, formułami i podsumowaniami.                         |
+| `json-canvas`       | Tworzenie i edycja [[Tablica\|tablic]] w formacie [JSON Canvas](https://jsoncanvas.org/).                                      |
 | `obsidian-cli`      | Interakcja z sejfem przez [[Obsidian CLI]], w tym tworzenie wtyczek i motywów.                                                |
 | `obsidian-headless` | Synchronizacja i publikowanie sejfów z wiersza poleceń za pomocą [[Obsidian Headless]].                                       |
 | `defuddle`          | Wyodrębnianie czystego Markdown ze stron internetowych za pomocą [Defuddle](https://github.com/kepano/defuddle).              |
@@ -106,12 +106,12 @@ Aby zainstalować ręcznie, skopiuj foldery z `plugins/obsidian/skills/` do fold
 
 ## Wymagania
 
-Umiejętność `obsidian-cli` wymaga uruchomionej aplikacji desktopowej Obsidian z [[Obsidian CLI#Instalacja Obsidian CLI|włączonym Obsidian CLI]] oraz agenta, który może uruchamiać polecenia na Twoim komputerze.
+Umiejętność `obsidian-cli` wymaga uruchomionej aplikacji desktopowej Obsidian z [[Obsidian CLI#Instalacja Obsidian CLI|włączonym Obsidian CLI]] oraz agenta, który może uruchamiać polecenia na twoim komputerze.
 
-Umiejętności Markdown, Bazy danych i Canvas opisują jedynie formaty plików, więc działają w każdym agencie, który może odczytywać i zapisywać pliki w Twoim sejfie.
+Umiejętności dotyczące Markdown, baz danych i tablic opisują jedynie formaty plików, więc działają w każdym agencie, który może odczytywać i zapisywać pliki w twoim sejfie.
 
 Defuddle, Knap i Obsidian Headless to osobne narzędzia, które nie są dołączone do umiejętności. Gdy któregoś brakuje, umiejętność pyta przed zainstalowaniem go z npm.
 
 ## Prywatność
 
-Konektory Obsidian same z siebie niczego nie wysyłają. Gdy agent z nich korzysta, odczytane notatki stają się częścią konwersacji i są przetwarzane przez używany model AI. Zapoznaj się z polityką prywatności swojego agenta, zanim skierujesz go na sejf z wrażliwymi notatkami.
+Konektory Obsidian same z siebie niczego nie wysyłają. Gdy agent z nich korzysta, odczytane notatki stają się częścią konwersacji i są przetwarzane przez używany model AI. Zapoznaj się z polityką prywatności swojego agenta, zanim dasz mu dostęp do sejfu z wrażliwymi notatkami.

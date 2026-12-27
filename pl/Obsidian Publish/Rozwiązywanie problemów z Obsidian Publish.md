@@ -16,18 +16,18 @@ Upewnij się, że najpierw zapoznałeś się z [[Pliki multimedialne]] i [[Ogran
 
 Czy używasz [[Wtyczki społeczności|wtyczki społeczności]], która edytuje czas modyfikacji pliku podczas aktualizacji? Jeśli tak, ta wtyczka może powodować konflikt z Publish. Prosimy o zgłoszenie błędu do dewelopera wtyczki w celu rozwiązania problemu.
 
-**Otrzymuję dziwny błąd sieciowy i mam bardzo dużą stronę Publish.**
+**Otrzymuję dziwny błąd sieciowy i mam bardzo dużą witrynę Publish.**
 
-Prawdopodobnie musimy zbadać Twoją bazę danych. Prosimy [[Pomoc i wsparcie#Kontakt ze wsparciem Obsidian|skontaktuj się z pomocą Obsidian]] w celu uzyskania pomocy.
+Prawdopodobnie musimy zbadać twoją bazę danych. [[Pomoc i wsparcie#Kontakt z pomocą techniczną Obsidian|Skontaktuj się z pomocą techniczną Obsidian]].
 
 ## CSS i motywy
 
 **Mój CSS w moim [[Folder konfiguracji|folderze konfiguracji]] nie działa w Publish. Dlaczego?**
 
-Publish nie odczytuje danych z folderu konfiguracji. Zamiast tego musisz utworzyć plik `publish.css` w katalogu głównym swojego sejfu publikacyjnego. Więcej na ten temat dowiesz się w [[Dostosuj swoją stronę]].
+Publish nie odczytuje danych z folderu konfiguracji. Zamiast tego musisz utworzyć plik `publish.css` w katalogu głównym swojego sejfu publikacyjnego. Więcej na ten temat dowiesz się w [[Dostosuj swoją witrynę]].
 
 **Mój CSS wygląda inaczej w Publish niż w aplikacji. Dlaczego?**
 
 CSS Obsidian Publish nie jest dokładnie taki sam jak w aplikacji. Zalecamy [tworzenie CSS i motywów](https://docs.obsidian.md/Themes/Obsidian+Publish+themes/About+Obsidian+Publish+themes) specjalnie dla Publish od podstaw.
 
-_Ogólnie_ rzecz biorąc, to co działa w [[Podglądy i tryb edycji#Widok czytania|widoku czytania]] ma duże prawdopodobieństwo działania w Publish.
+_Ogólnie_ rzecz biorąc, to, co działa w [[Tryby edycji i odczytu#Tryb odczytu|trybie odczytu]], najprawdopodobniej będzie działać też w Publish.

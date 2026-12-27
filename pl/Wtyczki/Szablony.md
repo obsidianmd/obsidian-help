@@ -4,7 +4,7 @@ cssclasses:
   - soft-embed
 publish: true
 mobile: true
-description: 'Szablony to podstawowa wtyczka, która pozwala wstawiać wcześniej zdefiniowane fragmenty tekstu do aktywnej notatki.'
+description: 'Szablony to wbudowana wtyczka, która pozwala wstawiać wcześniej zdefiniowane fragmenty tekstu do aktywnej notatki.'
 ---
 Szablony to [[Wbudowane wtyczki|wbudowana wtyczka]], która pozwala wstawiać wcześniej zdefiniowane fragmenty tekstu do aktywnej notatki.
 
@@ -71,18 +71,18 @@ tags:
 ```
 
 > [!warning]+ Edytuj szablony w trybie źródłowym
-> W trybie [[Podglądy i tryb edycji#Podgląd na żywo|podglądu na żywo]] panel **Atrybuty w notatce** może nadpisać zmienne szablonów, które nie mają cudzysłowów.
+> W trybie [[Tryby edycji i odczytu#Podgląd na żywo|podglądu na żywo]] panel **Atrybuty w notatce** może nadpisać zmienne szablonów, które nie mają cudzysłowów.
 >
-> Aby tego uniknąć, edytuj szablony w [[Podglądy i tryb edycji#Tryb źródłowy|trybie źródłowym]] lub ustaw **[[Ustawienia]] → Edytor → [[Ustawienia#Atrybuty w notatce|Atrybuty w notatce]]** na **Źródło**.
+> Aby tego uniknąć, edytuj szablony w [[Tryby edycji i odczytu#Tryb źródłowy|trybie źródłowym]] lub ustaw **[[Ustawienia]] → Edytor → [[Ustawienia#Atrybuty w notatce|Atrybuty w notatce]]** na **Źródło**.
 
 ## Wstawianie szablonu do aktywnej notatki
 
-> [!todo] [[#Ustawianie folderu szablonów]] przed wstawieniem szablonu. Polecenie **Wstaw szablon** pojawia się tylko wtedy, gdy folder jest ustawiony i edytujesz notatkę.
+> [!todo] [[#Ustawianie folderu szablonów|Ustaw folder szablonów]] przed wstawieniem szablonu. Polecenie **Wstaw szablon** pojawia się tylko wtedy, gdy folder jest ustawiony i edytujesz notatkę.
 
-1. Otwórz [[Lista poleceń|paletę poleceń]] i uruchom polecenie **Szablony: Wstaw szablon**.
+1. Otwórz [[Paleta poleceń|paletę poleceń]] i uruchom **Szablony: Wstaw szablon**.
 2. Wybierz szablon do wstawienia w pozycji kursora w aktywnej notatce.
 
-Aby wstawiać szablony za pomocą skrótu klawiszowego, [[Skróty klawiszowe#Ustawianie skrótu klawiszowego|ustaw skrót klawiszowy]] dla polecenia `Szablony: Wstaw szablon`.
+Aby wstawiać szablony skrótem klawiszowym, [[Skróty klawiszowe#Ustawianie skrótu klawiszowego|ustaw skrót]] dla polecenia `Szablony: Wstaw szablon`.
 
 Zawartość szablonu jest wstawiana w bieżącej pozycji kursora. Jeśli kursor nie znajduje się w treści notatki, zawartość jest wstawiana w ostatniej pozycji kursora.
 

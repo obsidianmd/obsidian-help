@@ -19,17 +19,17 @@ Możesz również automatycznie dodawać zaznaczenia do wyróżnień, aktywując
 - **Skrót klawiszowy** konfigurowalny w ustawieniach rozszerzenia.
 - **Menu kontekstowe**, klikając prawym przyciskiem myszy na odwiedzanej stronie internetowej.
 
-Po włączeniu zakreślacza każdy zaznaczony tekst, obrazy i elementy zostaną dodane do Twoich wyróżnień. Wszystkie powyższe metody pozwalają również na wyłączenie zakreślacza.
+Po włączeniu zakreślacza każdy zaznaczony tekst, obrazy i elementy zostaną dodane do twoich wyróżnień. Wszystkie powyższe metody pozwalają również na wyłączenie zakreślacza.
 
 ## Dodawanie wyróżnień do notatek
 
 Istnieją trzy opcje wstawiania wyróżnień do wyciętych notatek:
 
-- **Wyróżnij zawartość strony** — dodaje wyróżnienia bezpośrednio w tekście za pomocą [[Obsidian Flavored Markdown|składni]] `==highlight==`.
-- **Zastąp zawartość strony** — zwraca listę wyróżnień, bez żadnej zawartości strony.
+- **Wyróżnij treść strony** — dodaje wyróżnienia bezpośrednio w tekście za pomocą [[Obsidian Flavored Markdown|składni]] `==highlight==`.
+- **Zastąp treść strony** — zwraca listę wyróżnień, bez żadnej treści strony.
 - **Nic nie rób** — zwraca oryginalną zawartość bez wyróżnień.
  
-Te opcje zmieniają [[Zmienne|zmienną]] `{{content}}` w Twoim szablonie. Możesz również dodawać wyróżnienia bezpośrednio do swojego szablonu za pomocą zmiennej `{{highlights}}`, na przykład:
+Te opcje zmieniają [[Zmienne|zmienną]] `{{content}}` w twoim szablonie. Możesz również dodawać wyróżnienia bezpośrednio do swojego szablonu za pomocą zmiennej `{{highlights}}`, na przykład:
 
 ```
 {{highlights|map: item => item.text|join:"\n\n"}}

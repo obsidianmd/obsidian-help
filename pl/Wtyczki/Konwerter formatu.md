@@ -2,18 +2,18 @@
 permalink: plugins/format-converter
 publish: true
 mobile: true
-description: Konwerter formatów to podstawowa wtyczka umożliwiająca konwersję składni Markdown z innych aplikacji do formatu Obsidian.
+description: Konwerter formatu to wbudowana wtyczka, która przenosi przestarzałe formaty atrybutów w notatkach do aktualnego formatu.
 ---
-Konwerter formatowania przenosi [[Atrybuty#Przestarzałe atrybuty|przestarzałe formaty atrybutów]] do aktualnego formatu używanego przez Obsidian.
+Konwerter formatu przenosi [[Atrybuty#Przestarzałe atrybuty|przestarzałe formaty atrybutów]] do aktualnego formatu używanego przez Obsidian.
 
 > [!warning] Utwórz kopię zapasową sejfu
 > Konwersja dotyczy całego sejfu. [[Tworzenie kopii zapasowej plików Obsidian|Utwórz kopię zapasową plików Obsidian]] przed rozpoczęciem.
 
 Aby przekonwertować atrybuty w notatkach:
 
-1. Otwórz [[Lista poleceń|paletę poleceń]].
-2. Wybierz **Konwerter formatowania: Przenoszenie metadanych**.
-3. Wybierz **Rozpocznij konwertowanie**.
+1. Otwórz [[Paleta poleceń|paletę poleceń]].
+2. Wybierz **Konwerter formatu: Migracja frontmattera**.
+3. Wybierz **Rozpocznij konwersję**.
 
 ## Obsługiwane formaty atrybutów
 

@@ -2,9 +2,9 @@
 permalink: bases/functions
 publish: true
 mobile: true
-description: Ta strona opisuje funkcje używane w bazach danych Obsidian do manipulowania danymi z właściwości w filtrach i formułach.
+description: Ta strona opisuje funkcje używane w bazach danych Obsidian do manipulowania danymi z atrybutów w filtrach i formułach.
 ---
-Funkcje są używane w [[Wprowadzenie do baz danych|bazach danych]] do manipulowania danymi z [[Atrybuty|atrybutów]] w [[Podglądy#Filtry|filtrach]] i [[Wzory|wzorach]]. Zapoznaj się z referencją [[Składnia baz danych|składni baz danych]], aby dowiedzieć się więcej o tym, jak możesz używać funkcji.
+Funkcje są używane w [[Wprowadzenie do baz danych|bazach danych]] do manipulowania danymi z [[Atrybuty|atrybutów]] w [[Widoki#Filtry|filtrach]] i [[Formuły|formułach]]. Zajrzyj do [[Składnia baz danych|opisu składni baz danych]], aby dowiedzieć się więcej o tym, jak możesz używać funkcji.
 
 Funkcje baz danych zachowują się zgodnie z JavaScript. Pełną dokumentację referencyjną znajdziesz na stronie [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference).
 
@@ -15,7 +15,7 @@ Poza funkcjami [[Funkcje#Globalne|Globalnymi]], większość funkcji zależy od 
 - [[Funkcje#Typ ciąg znaków|Ciąg znaków]]
 - [[Funkcje#Typ liczba|Liczba]]
 - [[Funkcje#Typ lista|Lista]]
-- [[Funkcje#Typ link|Link]]
+- [[Funkcje#Typ łącze|Łącze]]
 - [[Funkcje#Typ URL|URL]]
 - [[Funkcje#Typ plik|Plik]]
 - [[Funkcje#Typ obiekt|Obiekt]]
@@ -88,8 +88,8 @@ Funkcje globalne są używane bez typu.
 `link(path: string | file, display?: value): Link | URL`
 
 - Parsuje ciąg znaków `path` i zwraca obiekt Link, który renderuje się jako łącze do podanej ścieżki.
-- Jeśli `path` jest adresem URL, zwraca obiekt URL.
-- Opcjonalnie podaj parametr `display`, aby ustawić wyświetlany tekst łącza.
+- Jeśli `path` jest adresem URL, zwraca zamiast tego obiekt URL.
+- Opcjonalnie podaj parametr `display`, aby ustawić tekst wyświetlany przez łącze.
 
 ### `list()`
 
@@ -507,26 +507,26 @@ Funkcje, których możesz używać z uporządkowaną listą elementów, taką ja
 - Usuwa zduplikowane elementy.
 - Przykład: `[1,2,2,3].unique()` zwraca `[1,2,3]`.
 
-## Typ link
+## Typ łącze
 
-Funkcje, których możesz używać na linku. Linki mogą być tworzone z pliku (`file.asLink()`) lub ścieżki (`link("path")`).
+Funkcje, których możesz używać na łączu. Łącza mogą być tworzone z pliku (`file.asLink()`) lub ścieżki (`link("path")`).
 
 ### `asFile()`
 
 `link.asFile(): file`
 
-- Zwraca obiekt pliku, jeśli link odnosi się do prawidłowego pliku lokalnego.
+- Zwraca obiekt pliku, jeśli łącze odnosi się do prawidłowego pliku lokalnego.
 - Przykład: `link("[[filename]]").asFile()`.
 
 ### `linksTo()`
 
 `link.linksTo(file): boolean`
 
-- Zwraca `true`, jeśli plik reprezentowany przez `link` ma link do `file`.
+- Zwraca `true`, jeśli plik reprezentowany przez `link` ma łącze do `file`.
 
 ## Typ URL
 
-Funkcje, których możesz używać z adresem URL, takim jak `link("https://obsidian.md")`. Adresy URL mogą korzystać ze wszystkich funkcji [[Funkcje#Typ ciąg znaków|typu ciąg znaków]], ale nie z funkcji [[Funkcje#Typ link|typu link]].
+Funkcje, których możesz używać z adresem URL, np. `link("https://obsidian.md")`. Adresy URL mogą korzystać ze wszystkich funkcji [[Funkcje#Typ ciąg znaków|typu ciąg znaków]], ale nie z funkcji [[Funkcje#Typ łącze|typu łącze]].
 
 ## Typ plik
 
@@ -554,8 +554,8 @@ Następujące pola są dostępne dla plików:
 
 `file.asLink(display?: string): Link`
 
-- `display` to opcjonalny tekst wyświetlany dla linku.
-- Zwraca obiekt Link, który renderuje się jako działający link.
+- `display` to opcjonalny tekst wyświetlany dla łącza.
+- Zwraca obiekt Link, który renderuje się jako działające łącze.
 - Przykład: `file.asLink()`
 
 ### `hasLink()`
@@ -563,14 +563,14 @@ Następujące pola są dostępne dla plików:
 `file.hasLink(otherFile: file | string): boolean`
 
 - `otherFile` to inny obiekt pliku lub ścieżka tekstowa do sprawdzenia.
-- Zwraca true, jeśli `file` linkuje do `otherFile`.
-- Przykład: `file.hasLink(otherFile)` zwraca `true`, jeśli istnieje link z `file` do `otherFile`.
+- Zwraca true, jeśli `file` zawiera łącze do `otherFile`.
+- Przykład: `file.hasLink(otherFile)` zwraca `true`, jeśli istnieje łącze z `file` do `otherFile`.
 
 ### `hasProperty()`
 
 `file.hasProperty(name: string): boolean`
 
-- Zwraca `true`, jeśli plik posiada dany atrybut.
+- Zwraca `true`, jeśli plik ma dany atrybut.
 
 ### `hasTag()`
 

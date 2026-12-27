@@ -22,10 +22,10 @@ Musisz posiadać aktywną [[Wprowadzenie do Obsidian Publish|subskrypcję Obsidi
 # Zaloguj się
 ob login
 
-# Wyświetl swoje strony Publish
+# Wyświetl swoje witryny Publish
 ob publish-list-sites
 
-# Połącz lokalny sejf ze stroną Publish
+# Połącz lokalny sejf z witryną Publish
 cd ~/vaults/my-vault
 ob publish-setup --site "my-site"
 
@@ -40,11 +40,11 @@ ob publish
 
 ### `ob publish-list-sites`
 
-Wyświetla wszystkie strony Publish dostępne dla Twojego konta.
+Wyświetla wszystkie witryny Publish dostępne dla twojego konta.
 
 ### `ob publish-create-site`
 
-Tworzy nową stronę Publish.
+Tworzy nową witrynę Publish.
 
 ```
 ob publish-create-site --slug <slug>
@@ -52,11 +52,11 @@ ob publish-create-site --slug <slug>
 
 | Opcja | Opis |
 | --- | --- |
-| `--slug` | Identyfikator URL dla Twojej strony (np. `my-notes` tworzy `publish.obsidian.md/my-notes`) |
+| `--slug` | Identyfikator URL dla twojej witryny (np. `my-notes` tworzy `publish.obsidian.md/my-notes`) |
 
 ### `ob publish-setup`
 
-Łączy lokalny sejf ze stroną Publish.
+Łączy lokalny sejf z witryną Publish.
 
 ```
 ob publish-setup [--site <id-or-slug>] [--path <local-path>]
@@ -64,12 +64,12 @@ ob publish-setup [--site <id-or-slug>] [--path <local-path>]
 
 | Opcja | Opis |
 | --- | --- |
-| `--site` | ID strony lub slug |
+| `--site` | ID witryny lub slug |
 | `--path` | Ścieżka lokalnego sejfu (domyślnie: bieżący katalog) |
 
 ### `ob publish`
 
-Publikuje zmiany ze sejfu na Twojej stronie. Domyślnie uwzględniane są tylko pliki z `publish: true` w metadanych początkowych.
+Publikuje zmiany z sejfu w twojej witrynie. Domyślnie uwzględniane są tylko pliki z `publish: true` w metadanych początkowych.
 
 ```
 ob publish [--path <local-path>] [--all] [--dry-run] [--yes]
@@ -98,7 +98,7 @@ ob publish-config [--path <local-path>] [options]
 
 ### `ob publish-site-options`
 
-Wyświetla lub aktualizuje ogólne ustawienia wyświetlania i nawigacji strony. Uruchom bez opcji, aby wyświetlić bieżące ustawienia.
+Wyświetla lub aktualizuje ogólne ustawienia wyświetlania i nawigacji witryny. Uruchom bez opcji, aby wyświetlić bieżące ustawienia.
 
 ```
 ob publish-site-options [--path <local-path>] [options]
@@ -107,10 +107,10 @@ ob publish-site-options [--path <local-path>] [options]
 | Opcja | Opis |
 | --- | --- |
 | `--path` | Ścieżka lokalnego sejfu (domyślnie: bieżący katalog) |
-| `--site-name` | Nazwa strony |
+| `--site-name` | Nazwa witryny |
 | `--index-file` | Ścieżka pliku strony głównej |
 | `--logo` | Ścieżka pliku logo (pusty ciąg, aby wyczyścić) |
-| `--show-navigation` | Pokaż menu nawigacji |
+| `--show-navigation` | Pokaż menu |
 | `--show-graph` | Pokaż graf |
 | `--show-outline` | Pokaż spis treści |
 | `--show-search` | Pokaż wyszukiwarkę |
@@ -118,16 +118,16 @@ ob publish-site-options [--path <local-path>] [options]
 | `--show-hover-preview` | Pokaż podgląd po najechaniu kursorem |
 | `--show-theme-toggle` | Pokaż przełącznik motywu |
 | `--default-theme` | Domyślny motyw: `light` lub `dark` |
-| `--readable-line-length` | Czytelna długość linii |
+| `--readable-line-length` | Czytelna długość wiersza |
 | `--strict-line-breaks` | Łamanie wiersza |
-| `--hide-title` | Ukryj tytuł w linii |
+| `--hide-title` | Ukryj tytuł w notatce |
 | `--sliding-window` | Tryb przesuwanego okna |
-| `--nav-order` | Kolejność nawigacji, ścieżki oddzielone przecinkami (pusty ciąg, aby wyczyścić) |
-| `--nav-hidden` | Ukryte elementy nawigacji, ścieżki oddzielone przecinkami (pusty ciąg, aby wyczyścić) |
+| `--nav-order` | Kolejność elementów menu, ścieżki oddzielone przecinkami (pusty ciąg, aby wyczyścić) |
+| `--nav-hidden` | Ukryte elementy menu, ścieżki oddzielone przecinkami (pusty ciąg, aby wyczyścić) |
 
 ### `ob publish-unlink`
 
-Rozłącza sejf ze stroną Publish.
+Odłącza sejf od witryny Publish.
 
 ```
 ob publish-unlink [--path <local-path>]

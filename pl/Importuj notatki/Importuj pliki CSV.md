@@ -16,7 +16,7 @@ Będziesz potrzebować oficjalnej wtyczki Obsidian [[Importer]], którą możesz
 1. Otwórz **[[Ustawienia]]**.
 2. Przejdź do **Wtyczki społeczności** i [zainstaluj Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Włącz wtyczkę Importer.
-4. Otwórz Importer w Ustawieniach lub za pomocą [[Lista poleceń|palety poleceń]].
+4. Otwórz Importer w Ustawieniach lub za pomocą [[Paleta poleceń|palety poleceń]].
 5. W sekcji **Format** wybierz **CSV (.csv).**
 6. Wybierz lokalizację pliku CSV.
 7. Wybierz **Importuj**, aby skonfigurować sposób konwersji danych z pliku CSV na notatki z [[Atrybuty|atrybutami]].
@@ -29,7 +29,7 @@ W kroku konfiguracji pól możesz wybrać sposób importowania danych. Importer 
 
 ## Szablony
 
-Użyj [[Szablony importera|szablonów Importer]], aby w pełni skonfigurować sposób importowania danych.
+Użyj [[Szablony importera|szablonów importera]], aby w pełni skonfigurować sposób importowania danych.
 
 Każda kolumna CSV jest dostępna za pomocą swojego nagłówka. Jeśli kolumna nie ma nagłówka, Importer używa wygenerowanej nazwy kolumny.
 
@@ -40,4 +40,4 @@ Użyj notacji nawiasowej, aby spacje i znaki interpunkcyjne były obsługiwane b
 {{source["Price ($)"]|yaml}}
 ```
 
-![[Szablony importera#Variables]]
+![[Szablony importera#Zmienne]]

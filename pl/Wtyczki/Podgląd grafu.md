@@ -2,11 +2,11 @@
 permalink: plugins/graph
 publish: true
 mobile: true
-description: 'Podgląd grafu to podstawowa wtyczka, która pozwala wizualizować powiązania między notatkami w Twoim sejfie.'
+description: 'Podgląd grafu to wbudowana wtyczka, która pozwala wizualizować powiązania między notatkami w twoim sejfie.'
 ---
 Podgląd grafu to [[Wbudowane wtyczki|wbudowana wtyczka]], która pozwala wizualizować relacje między notatkami w twoim sejfie.
 
-Aby otworzyć podgląd grafu, otwórz [[Lista poleceń|paletę poleceń]] i uruchom polecenie **Podgląd grafu: Otwórz podgląd grafu**.
+Aby otworzyć podgląd grafu, otwórz [[Paleta poleceń|paletę poleceń]] i uruchom **Podgląd grafu: Otwórz podgląd grafu**.
 
 - Koła reprezentują notatki, czyli _węzły_.
 - Linie reprezentują [[Łącza wewnętrzne]] między dwoma węzłami.
@@ -39,8 +39,8 @@ Ta sekcja kontroluje, które węzły są wyświetlane na grafie.
 - **Szukaj plików** pozwala filtrować notatki na podstawie wyszukiwanego terminu. Aby dowiedzieć się, jak pisać bardziej zaawansowane zapytania wyszukiwania, zapoznaj się z [[Wyszukiwarka]].
 - **Tagi** przełącza wyświetlanie tagów na grafie.
 - **Załączniki** przełącza wyświetlanie załączników na grafie.
-- **Tylko istniejące pliki** przełącza wyświetlanie tylko notatek istniejących w twoim sejfie. Ponieważ notatka nie musi istnieć, aby można było do niej linkować, opcja ta pomaga ograniczyć graf do notatek, które faktycznie znajdują się w twoim sejfie.
-- **Pliki bez łączy** przełącza wyświetlanie notatek bez żadnych linków.
+- **Tylko istniejące pliki** przełącza wyświetlanie tylko notatek istniejących w twoim sejfie. Ponieważ notatka nie musi istnieć, aby można było utworzyć do niej łącze, opcja ta pomaga ograniczyć graf do notatek, które faktycznie znajdują się w twoim sejfie.
+- **Pliki bez łączy** przełącza wyświetlanie notatek bez żadnych łączy.
 
 > [!info] Wykluczone pliki
 > Pliki pasujące do wzorców [[Ustawienia#Wykluczone pliki|Wykluczone pliki]] nie będą wyświetlane w podglądzie grafu.
@@ -49,7 +49,7 @@ Ta sekcja kontroluje, które węzły są wyświetlane na grafie.
 
 Twórz grupy notatek, aby odróżniać je od siebie za pomocą kolorów.
 
-Aby stworzyć nową grupę:
+Aby utworzyć nową grupę:
 
 1. Kliknij **Nowa grupa**.
 2. W polu wyszukiwania wpisz termin wyszukiwania dla notatek, które chcesz dodać do grupy.
@@ -73,7 +73,7 @@ Ta sekcja kontroluje siły działające na każdy węzeł na grafie.
 
 - **Siła przyciągania do środka** kontroluje, jak zwarty jest graf. Wyższa wartość tworzy bardziej okrągły graf.
 - **Siła odpychania** kontroluje, jak mocno dany węzeł odpycha inne węzły od siebie.
-- **Siła łączy** kontroluje siłę przyciągania każdego połączenia. Gdyby połączenie było gumką recepturką, siła łączy określałaby, jak mocno jest naciągnięta.
+- **Siła łączy** kontroluje siłę przyciągania każdego połączenia. Gdyby połączenie było gumką recepturką, siła połączenia kontroluje, jak mocno lub luźno jest naciągnięta.
 - **Długość łączy** kontroluje długość linii między poszczególnymi notatkami.
 
 ## Uruchamianie animacji poklatkowej

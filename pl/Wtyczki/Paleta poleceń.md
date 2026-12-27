@@ -3,30 +3,30 @@ permalink: plugins/command-palette
 ---
 [[Wbudowane wtyczki|Wtyczka]] Paleta poleceń pozwala uruchomić dowolne polecenie bezpośrednio z klawiatury. Umożliwia także przeglądanie wszystkich dostępnych poleceń i ich [[Skróty klawiszowe|skrótów klawiszowych]].
 
-Aby uruchomić polecenie z Palety poleceń:
+Aby uruchomić polecenie z palety poleceń:
 
-1. Naciśnij `Ctrl+P` (lub `Cmd+P` na macOS), aby otworzyć Paletę poleceń.
+1. Naciśnij `Ctrl+P` (lub `Cmd+P` na macOS), aby otworzyć paletę poleceń.
 2. Wpisz nazwę polecenia, które chcesz uruchomić.
 3. Przejdź do polecenia za pomocą klawiszy strzałek.
 4. Naciśnij `Enter`.
 
 > [!tip] Wskazówka
-> Paleta poleceń obsługuje _dopasowanie rozmyte_, co pozwala wyszukiwać polecenia, nawet jeśli nie znasz ich dokładnych nazw. Na przykład wpisanie „scf” znajdzie polecenie **S**ave **c**urrent **f**ile (Zapisz bieżący plik).
+> Paleta poleceń obsługuje _dopasowanie rozmyte_, co pozwala wyszukiwać polecenia, nawet jeśli nie znasz ich dokładnych nazw. Na przykład wpisanie „zap” znajdzie polecenie **Z**apisz **a**ktywny **p**lik.
 
 Niektóre polecenia można też znaleźć, wpisując inne słowa o tym samym znaczeniu. Na przykład wpisanie „preferences” pozwala znaleźć polecenie **Otwórz ustawienia**. Nawet jeśli używasz Obsidian w języku innym niż angielski, nadal możesz wyszukiwać wbudowane polecenia według ich angielskich nazw.
 
-Od **wersji 1.8.3** ostatnio używane polecenia pojawiają się na górze Palety poleceń. Jednak te ostatnio używane polecenia nadal podlegają algorytmowi _dopasowania rozmytego_. Gdy zaczniesz filtrować, krótsze polecenia będą priorytetyzowane względem ostatnio używanych.
+Od **wersji 1.8.3** ostatnio używane polecenia pojawiają się na górze palety poleceń. Jednak te ostatnio używane polecenia nadal podlegają algorytmowi _dopasowania rozmytego_. Gdy zaczniesz filtrować, krótsze polecenia będą priorytetyzowane względem ostatnio używanych.
 
 ## Przypięte polecenia
 
-Możesz przypiąć często używane polecenia na górze Palety poleceń, aby szybko uzyskać do nich dostęp bez konieczności wpisywania ich nazwy.
+Możesz przypiąć często używane polecenia na górze palety poleceń, aby szybko uzyskać do nich dostęp bez konieczności wpisywania ich nazwy.
 
 > [!tip] Wskazówka
 > Jeśli chcesz szybko uruchamiać często używane polecenia, możesz także [[Skróty klawiszowe#Ustawianie skrótu klawiszowego|ustawić dla nich skróty klawiszowe]].
 
 ### Przypinanie polecenia
 
-W Palecie poleceń kliknij polecenie prawym przyciskiem myszy lub naciśnij je i przytrzymaj na urządzeniu mobilnym, a następnie wybierz **Przypnij**. Na iPhonie z [[Aplikacja mobilna#Interfejs natywny|interfejsem natywnym]] możesz też przesunąć polecenie w lewo.
+W Palecie poleceń kliknij polecenie prawym przyciskiem myszy lub dotknij go i przytrzymaj na urządzeniu mobilnym, a następnie wybierz **Przypnij**. Na iPhonie z [[Aplikacja mobilna#Interfejs natywny|interfejsem natywnym]] możesz też przesunąć polecenie w lewo.
 
 W tym samym menu dla przypiętych poleceń dostępna jest opcja **Odepnij**. Jeśli masz fizyczną klawiaturę, możesz też wybrać **Przejdź do skrótów klawiszowych**, aby ustawić skrót klawiszowy.
 
@@ -34,7 +34,7 @@ Aby przypiąć polecenie w ustawieniach:
 
 1. Otwórz **[[Ustawienia]]**.
 2. Na panelu bocznym kliknij **Paleta poleceń** w sekcji **Opcje wtyczek**.
-3. Obok **Nowe przypięte polecenie** kliknij **Wybierz polecenie**.
+3. Obok **Nowe przypięte polecenie** kliknij **Wybierz polecenie...**.
 4. Wybierz polecenie, które chcesz przypiąć, z listy.
 5. Naciśnij `Enter`.
 

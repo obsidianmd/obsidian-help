@@ -10,7 +10,7 @@ Znajdź zasoby wsparcia, zgłaszaj problemy z bezpieczeństwem lub naruszenia re
 
 Jeśli masz pytanie dotyczące korzystania z Obsidian lub chcesz poznać innych użytkowników Obsidian, możesz dołączyć do jednego z naszych kanałów społecznościowych:
 
-- [[Sejf testowy|Odkryj sejf piaskownicy]]
+- [[Sejf testowy|Odkryj sejf testowy]]
 - [Dołącz do naszego serwera Discord](https://discord.gg/obsidianmd)
 - [Odwiedź forum](https://forum.obsidian.md/)
 
@@ -23,35 +23,35 @@ Jeśli chcesz zaproponować funkcję w Obsidian, przejdź do [Feature requests](
 
 Jeśli chcesz zgłosić błąd w Obsidian, przejdź do [Bug reports](https://forum.obsidian.md/c/bug-reports/7). Zgłoszenia błędów są przenoszone do [Bug graveyard](https://forum.obsidian.md/c/bug-graveyard/12) po ich rozwiązaniu.
 
-### Zbieranie informacji debugowania
+### Zbieranie informacji diagnostycznych
 
-Gdy napotkasz błąd lub potrzebujesz pomocy od [[#Kontakt ze wsparciem Obsidian|wsparcia Obsidian]], dostarczenie informacji debugowania może być bardzo pomocne. Oto jak je uzyskać:
+Gdy napotkasz błąd lub potrzebujesz pomocy od [[#Kontakt z pomocą techniczną Obsidian|pomocy technicznej Obsidian]], dostarczenie informacji diagnostycznych może być bardzo pomocne. Oto jak je uzyskać:
 
-1. Otwórz [[Lista poleceń|paletę poleceń]].
-2. Wpisz **Pokaż informacje debugowania**.
-3. Wybierz podświetloną opcję **Pokaż informacje debugowania**.
+1. Otwórz [[Paleta poleceń|paletę poleceń]].
+2. Wpisz **Pokaż informacje diagnostyczne**.
+3. Wybierz podświetloną opcję **Pokaż informacje diagnostyczne**.
 4. Wybierz **Kopiuj do schowka**.
-5. Wklej skopiowane informacje do zgłoszenia błędu lub e-maila do wsparcia Obsidian.
+5. Wklej skopiowane informacje do zgłoszenia błędu lub e-maila do pomocy technicznej Obsidian.
 
 ### Sprawdzanie czasu uruchamiania
 
 Możesz sprawdzić, ile czasu zajmuje uruchomienie Obsidian, korzystając z funkcji **Czas uruchamiania**.
 
 1. Otwórz **[[Ustawienia]] → Ogólne → Zaawansowane**.
-2. Obok opcji **Informuj, jeśli uruchamianie trwa dłużej niż powinno** wybierz **ikonę timera**.
+2. Obok opcji **Powiadamiaj, gdy uruchamianie trwa dłużej niż zwykle** wybierz **ikonę timera**.
 3. Pojawi się okno **Czas uruchamiania** ze szczegółowymi informacjami o czasie:
    - **Całkowity czas uruchamiania aplikacji**: Ogólny czas uruchomienia.
-   - **Inicjalizacja**: Czas poświęcony na ładowanie samej aplikacji.
-   - **Sejf**: Czas ładowania plików sejfu.
-   - **Przestrzeń robocza**: Czas przywracania kart i układu.
+   - **Inicjalizacja**: Czas poświęcony na wczytanie samej aplikacji.
+   - **Sejf**: Czas wczytywania plików sejfu.
+   - **Obszar roboczy**: Czas przywracania kart i układu.
    - **Wbudowane wtyczki**: Czas wykorzystany przez aktywne wbudowane wtyczki.
 4. Możesz wybrać **Kopiuj do schowka**, aby skopiować raport do celów rozwiązywania problemów lub udostępnienia.
 
-Dodatkowo możesz włączyć opcję **Informuj, jeśli uruchamianie trwa dłużej niż powinno**, aby otrzymywać ostrzeżenie, gdy uruchamianie jest nietypowo wolne.
+Dodatkowo możesz włączyć opcję **Powiadamiaj, gdy uruchamianie trwa dłużej niż zwykle**, aby otrzymywać ostrzeżenie, gdy uruchamianie jest nietypowo wolne.
 
 ### Przechwytywanie logów konsoli
 
-Gdy musisz zgłosić błąd związany z wtyczką Obsidian lub gdy [[#Kontakt ze wsparciem Obsidian|wsparcie Obsidian]] prosi Cię o dostarczenie informacji z logów, może być konieczne uzyskanie dostępu do konsoli Obsidian z poziomu aplikacji. Oto jak to zrobić w zależności od systemu operacyjnego:
+Gdy musisz zgłosić błąd związany z wtyczką Obsidian lub gdy [[#Kontakt z pomocą techniczną Obsidian|pomoc techniczna Obsidian]] prosi cię o dostarczenie informacji z logów, może być konieczne uzyskanie dostępu do konsoli Obsidian z poziomu aplikacji. Oto jak to zrobić w zależności od systemu operacyjnego:
 
 - **Windows/Linux**: `Ctrl+Shift+I`
 - **macOS**: `Command+Option+I`
@@ -66,16 +66,16 @@ Po otwarciu konsoli deweloperskiej:
 3. Wybierz jeden z czerwonych komunikatów o błędach.
 4. Wybierz opcję **Zapisz jako...** Spowoduje to zapisanie wszystkich błędów z konsoli.
 5. Zapisz plik logu na swoim urządzeniu.
-6. Dołącz plik logu do zgłoszenia błędu lub e-maila do wsparcia Obsidian.
+6. Dołącz plik logu do zgłoszenia błędu lub e-maila do pomocy technicznej Obsidian.
 
 ![[help-support-console-menu.png#interface|600]]
 
 > [!warning]+ Dostęp do konsoli na urządzeniach mobilnych
 > Urządzenia mobilne i tablety mają ograniczony dostęp do konsoli deweloperskiej. Dla tych użytkowników zalecamy korzystanie z wtyczki społeczności [Logstravaganza](https://community.obsidian.md/plugins/logstravaganza), która automatycznie generuje dane logów konsoli w notatce Markdown.
 
-### Kontakt ze wsparciem Obsidian
+### Kontakt z pomocą techniczną Obsidian
 
-Obsidian oferuje wsparcie przez e-mail wyłącznie w sprawie zapytań dotyczących [[Licencja komercyjna|licencji komercyjnych]], konta, płatności i usług dodatkowych ([[Wprowadzenie do Obsidian Sync|Obsidian Sync]] i [[Wprowadzenie do Obsidian Publish|Obsidian Publish]]). Jeśli potrzebujesz pomocy w którejkolwiek z tych kwestii, [napisz do zespołu Obsidian](mailto:support@obsidian.md).
+Obsidian oferuje pomoc techniczną przez e-mail wyłącznie w sprawie zapytań dotyczących [[Licencja komercyjna|licencji komercyjnych]], konta, płatności i usług dodatkowych ([[Wprowadzenie do Obsidian Sync|Obsidian Sync]] i [[Wprowadzenie do Obsidian Publish|Obsidian Publish]]). Jeśli potrzebujesz pomocy w którejkolwiek z tych kwestii, [napisz do zespołu Obsidian](mailto:support@obsidian.md).
 
 ## Zgłaszanie problemów z bezpieczeństwem
 
@@ -92,7 +92,7 @@ Zgłoś incydent na jednym z następujących kanałów społeczności:
 
 ## Wkład w rozwój Obsidian
 
-Zainteresowany wykorzystaniem swoich umiejętności i wolnego czasu dla Obsidian? Oto obszary, w których szczególnie potrzebujemy Twojej pomocy:
+Zainteresowany wykorzystaniem swoich umiejętności i wolnego czasu dla Obsidian? Oto obszary, w których szczególnie potrzebujemy twojej pomocy:
 
 - Pomagaj innym użytkownikom Obsidian, odpowiadając na pytania na naszym [serwerze Discord](https://discord.gg/obsidianmd), naszym [forum](https://forum.obsidian.md/) lub na reddicie [ObsidianMD](https://old.reddit.com/r/ObsidianMD/).
 - [[Deweloperzy|Deweloperzy]], naprawdę potrzebujemy Waszej pomocy w rozbudowie naszej [dokumentacji deweloperskiej Obsidian](https://github.com/obsidianmd/obsidian-developer-docs).

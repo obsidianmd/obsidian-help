@@ -5,10 +5,10 @@ Dziennik to [[Wbudowane wtyczki|wbudowana wtyczka]], która otwiera notatkę na 
 
 Aby otworzyć dzisiejszy dziennik, możesz:
 
-- Uruchomić polecenie **Otwórz dzisiejszy dziennik** z [[Lista poleceń|palety poleceń]].
+- Uruchomić polecenie **Otwórz dzisiejszy dziennik** z [[Paleta poleceń|palety poleceń]].
 - [[Skróty klawiszowe#Ustawianie skrótu klawiszowego|Użyć skrótu klawiszowego]] dla polecenia **Otwórz dzisiejszy dziennik**.
 
-Domyślnie Obsidian tworzy nową pustą notatkę o nazwie odpowiadającej dzisiejszej dacie w formacie YYYY-MM-DD.
+Domyślnie Obsidian tworzy nową pustą notatkę o nazwie odpowiadającej dzisiejszej dacie w formacie RRRR-MM-DD.
 
 > [!tip] Jeśli wolisz przechowywać codzienne notatki w osobnym folderze, możesz ustawić <u>Lokalizację nowych plików</u> w opcjach wtyczki, aby zmienić miejsce, w którym Obsidian tworzy nowe codzienne notatki.
 
@@ -21,9 +21,9 @@ Domyślnie Obsidian tworzy nową pustą notatkę o nazwie odpowiadającej dzisie
 
 ## Tworzenie codziennej notatki z szablonu
 
-Jeśli Twoje codzienne notatki mają tę samą strukturę, możesz użyć [[Szablony|szablonu]], aby dodawać predefiniowaną zawartość do codziennych notatek podczas ich tworzenia.
+Jeśli twoje codzienne notatki mają tę samą strukturę, możesz użyć [[Wtyczki/Szablony|szablonu]], aby dodawać predefiniowaną zawartość do codziennych notatek podczas ich tworzenia.
 
-1. Stwórz nową notatkę o nazwie „Szablon dzienny” z następującą treścią (lub dowolną inną, która Ci odpowiada!):
+1. Utwórz nową notatkę o nazwie „Szablon dzienny” z następującą treścią (lub dowolną inną, która ci odpowiada!):
 
    ```md
    # {{date:YYYY-MM-DD}}
@@ -41,7 +41,7 @@ Obsidian użyje szablonu przy następnym tworzeniu nowej codziennej notatki.
 
 ## Dziennik a atrybuty
 
-Gdy wtyczka Dziennik jest aktywowana i w dowolnej notatce znajduje się atrybut daty, Obsidian automatycznie spróbuje wygenerować łącze do codziennej notatki dla tego konkretnego dnia. Na przykład, jeśli notatka o nazwie `example.md` zawiera atrybut daty `2023-01-01`, data ta zostanie przekształcona w klikalne łącze w sekcji [[Podglądy i tryb edycji#Podgląd na żywo|podglądu na żywo]].
+Gdy wtyczka Dziennik jest aktywowana i w dowolnej notatce znajduje się atrybut daty, Obsidian automatycznie spróbuje wygenerować łącze do codziennej notatki dla tego konkretnego dnia. Na przykład, jeśli notatka o nazwie `example.md` zawiera atrybut daty `2023-01-01`, data ta zostanie przekształcona w klikalne łącze w sekcji [[Tryby edycji i odczytu#Podgląd na żywo|podglądu na żywo]].
 
 ![[daily-notes-and-date-properties.png#interface|300]]
 ^daily-notes-date

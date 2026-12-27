@@ -4,43 +4,43 @@ publish: true
 mobile: true
 description: 'Dowiedz się, jak publikować swoje treści za pomocą Obsidian Publish.'
 ---
-Ta strona wyjaśnia, jak zarządzać opublikowaną zawartością. Aby dowiedzieć się, jak dostosować styl swojej strony, zobacz [[Dostosuj swoją stronę]].
+Ta strona wyjaśnia, jak zarządzać opublikowaną zawartością. Aby dowiedzieć się, jak dostosować styl swojej witryny, zobacz [[Dostosuj swoją witrynę]].
 
 ## Wymagania wstępne
 
 - Konto Obsidian. Jeśli go nie masz, [zarejestruj się teraz](https://obsidian.md/auth?returnto=%2Faccount%2Fpublish#signup).
 - Aktywna subskrypcja Obsidian Publish. Jeśli jej nie masz, wykup ją w [panelu swojego konta](https://obsidian.md/account/publish).
-- Wbudowana wtyczka **Opublikuj** jest [[Skonfiguruj Obsidian Publish#Włącz Obsidian Publish|włączona]].
-- [[Zarządzaj stronami#Tworzenie nowej strony|Strona Obsidian Publish]] została utworzona.
+- Wbudowana wtyczka **Publikowanie** jest [[Skonfiguruj Obsidian Publish#Włącz Obsidian Publish|włączona]].
+- [[Zarządzaj witrynami#Tworzenie nowej witryny|Witryna Publish]] została utworzona.
 
 ## Publikowanie notatek
 
-1. Otwórz [[Lista poleceń|paletę poleceń]] i uruchom polecenie **Opublikuj: Opublikuj zmiany...**.
+1. Otwórz [[Paleta poleceń|paletę poleceń]] i uruchom **Publikowanie: Opublikuj zmiany...**.
 2. W oknie dialogowym **Opublikuj zmiany** wybierz **NOWE**, aby wyświetlić wszystkie nieopublikowane notatki.
 3. Zaznacz notatki, które chcesz opublikować.
 4. Wybierz **Opublikuj**.
 
 ## Cofanie publikacji notatek
 
-Notatki pozostają w Twoim lokalnym sejfie nawet po cofnięciu ich publikacji.
+Notatki pozostają w twoim lokalnym sejfie nawet po cofnięciu ich publikacji.
 
-1. Otwórz [[Lista poleceń|paletę poleceń]] i uruchom polecenie **Opublikuj: Opublikuj zmiany...**.
+1. Otwórz [[Paleta poleceń|paletę poleceń]] i uruchom **Publikowanie: Opublikuj zmiany...**.
 2. W oknie dialogowym **Opublikuj zmiany** wybierz **BEZ ZMIAN**, aby wyświetlić wszystkie opublikowane notatki.
 3. Zaznacz notatki, których publikację chcesz cofnąć.
 4. Wybierz **Opublikuj**.
 
 ## Aktualizowanie opublikowanej notatki
 
-1. Otwórz [[Lista poleceń|paletę poleceń]] i uruchom polecenie **Opublikuj: Opublikuj zmiany...**.
+1. Otwórz [[Paleta poleceń|paletę poleceń]] i uruchom **Publikowanie: Opublikuj zmiany...**.
 2. W oknie dialogowym **Opublikuj zmiany** wybierz **ZMIENIONE**, aby wyświetlić wszystkie notatki zmodyfikowane od ostatniej publikacji.
 3. Zaznacz notatki, które chcesz zaktualizować.
 4. Wybierz **Opublikuj**.
 
-> [!hint] Usuwanie przemianowanych lub usuniętych notatek i obrazów z Obsidian Publish odbywa się w tym kroku. Musisz ręcznie zaznaczyć pole wyboru, aby usunąć te dane, ponieważ ze względów bezpieczeństwa pole to nie jest automatycznie zaznaczane.
+> [!hint] Usuwanie przemianowanych lub usuniętych notatek i obrazów z Publish odbywa się w tym kroku. Musisz ręcznie zaznaczyć pole wyboru, aby usunąć te dane, ponieważ ze względów bezpieczeństwa nie są one automatycznie zaznaczane.
 
 ## Publikowanie powiązanych danych
 
-Podczas publikowania notatek zawierających linki do innych notatek lub osadzone obrazy mogą wystąpić uszkodzone linki, jeśli powiązane notatki nie zostaną również opublikowane. **Obsidian Publish** pomaga temu zapobiec, automatycznie zaznaczając multimedia powiązane z notatkami, które już wybrałeś.
+Podczas publikowania notatek zawierających łącza do innych notatek lub osadzone obrazy mogą wystąpić uszkodzone łącza, jeśli powiązane notatki nie zostaną również opublikowane. **Obsidian Publish** pomaga temu zapobiec, automatycznie zaznaczając multimedia powiązane z notatkami, które już wybrałeś.
 
 Aby uwzględnić wszystkie powiązane notatki, wybierz **Dodaj połączone** w oknie dialogowym **Opublikuj zmiany**.
 
@@ -54,7 +54,7 @@ Ustaw `publish: true` w [[Atrybuty|atrybutach]] notatki, aby automatycznie uwzgl
 
 Możesz również automatycznie zaznaczać notatki i powiązane obrazy w określonych folderach, dodając je jako foldery **Uwzględnione**:
 
-1. Otwórz [[Lista poleceń|paletę poleceń]] i uruchom polecenie **Opublikuj: Opublikuj zmiany...**.
+1. Otwórz [[Paleta poleceń|paletę poleceń]] i uruchom **Publikowanie: Opublikuj zmiany...**.
 2. Wybierz ikonę **Ustaw filtry publikacji** ![[lucide-filter.svg#icon]].
 3. W sekcji **Uwzględnione foldery** wybierz **Zarządzaj**.
 4. Wybierz foldery, które chcesz uwzględnić, z podpowiedzi.
@@ -67,7 +67,7 @@ Aby zignorować notatkę w Obsidian Publish, ustaw `publish: false` w [[Atrybuty
 
 Możesz również automatycznie ignorować notatki i obrazy w określonych folderach, dodając je jako foldery **Pominięte**:
 
-1. Otwórz [[Lista poleceń|paletę poleceń]] i uruchom polecenie **Opublikuj: Opublikuj zmiany...**.
+1. Otwórz [[Paleta poleceń|paletę poleceń]] i uruchom **Publikowanie: Opublikuj zmiany...**.
 2. Wybierz ikonę **Ustaw filtry publikacji** ![[lucide-filter.svg#icon]].
 3. W sekcji **Pominięte foldery** wybierz **Zarządzaj**.
 4. Wybierz foldery, które chcesz wykluczyć, z podpowiedzi.

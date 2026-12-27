@@ -5,9 +5,9 @@ mobile: true
 ---
 Canvas to [[Wbudowane wtyczki|wbudowana wtyczka]] do wizualnego tworzenia notatek. Zapewnia nieskończoną przestrzeń do rozmieszczania notatek i łączenia ich z innymi notatkami, załącznikami i stronami internetowymi.
 
-Rozmieszczanie notatek w przestrzeni 2D pomaga dostrzec i zrozumieć powiązania między nimi. Łącz notatki liniami i grupuj powiązane notatki.
+Wizualne tworzenie notatek pomaga w zrozumieniu notatek poprzez organizowanie ich w przestrzeni 2D. Łącz notatki liniami i grupuj powiązane notatki, aby lepiej zrozumieć relacje między nimi.
 
-Obsidian zapisuje tablice jako pliki `.canvas` przy użyciu otwartego formatu [JSON Canvas](https://jsoncanvas.org/).
+Dane Canvas tworzone w Obsidian są zapisywane jako pliki `.canvas` przy użyciu otwartego formatu plików [JSON Canvas](https://jsoncanvas.org/).
 
 ## Tworzenie nowej tablicy
 
@@ -15,12 +15,12 @@ Aby rozpocząć korzystanie z Canvas, najpierw musisz utworzyć plik do przechow
 
 **Paleta poleceń:**
 
-1. Otwórz [[Lista poleceń|paletę poleceń]].
-2. Wybierz **Canvas: Utwórz nową tablicę**, aby utworzyć tablicę w tym samym folderze co aktywny plik.
+1. Otwórz [[Paleta poleceń|paletę poleceń]].
+2. Wybierz **Tablica: Utwórz nową tablicę**, aby utworzyć tablicę w tym samym folderze co aktywny plik.
 
-**Przeglądarka plików:**
+**Eksplorator plików:**
 
-- W [[Przeglądarka plików|przeglądarce plików]] kliknij prawym przyciskiem myszy folder, w którym chcesz utworzyć tablicę.
+- W [[Eksplorator plików|eksploratorze plików]] kliknij prawym przyciskiem myszy folder, w którym chcesz utworzyć tablicę.
 - Wybierz **Nowa tablica**.
 
 > [!note] Rozszerzenie pliku .canvas
@@ -32,7 +32,7 @@ Możesz przeciągać pliki na tablicę z Obsidian lub z innych aplikacji. Na prz
 
 ### Dodawanie kart tekstowych
 
-Możesz dodawać karty zawierające tylko tekst, które nie odwołują się do pliku. Możesz używać Markdown, linków i bloków kodu tak samo jak w notatce.
+Możesz dodawać karty zawierające tylko tekst, które nie odwołują się do pliku. Możesz używać Markdown, łączy i bloków kodu tak samo jak w notatce.
 
 Aby dodać nową kartę tekstową do tablicy:
 
@@ -45,12 +45,12 @@ Aby przekonwertować kartę tekstową na plik:
 1. Kliknij prawym przyciskiem myszy kartę tekstową, a następnie wybierz **Zapisz jako plik...**.
 2. Wprowadź nazwę notatki, a następnie wybierz **Zapisz**.
 
-> [!note] Karty zawierające tylko tekst i linki zwrotne
+> [!note] Uwaga
 > Karty zawierające tylko tekst nie pojawiają się w [[Linki zwrotne|linkach zwrotnych]]. Aby się pojawiły, musisz je przekonwertować na plik.
 
 ### Dodawanie kart z notatek
 
-Aby dodać notatkę ze sejfu do tablicy:
+Aby dodać notatkę z sejfu do tablicy:
 
 1. Wybierz lub przeciągnij ikonę dokumentu na dole tablicy.
 2. Wybierz notatkę, którą chcesz dodać.
@@ -60,13 +60,13 @@ Możesz również dodać notatki z menu kontekstowego tablicy:
 1. Kliknij prawym przyciskiem myszy tablicę, a następnie wybierz **Dodaj notatkę z sejfu**.
 2. Wybierz notatkę, którą chcesz dodać.
 
-Możesz też przeciągać notatki z [[Przeglądarka plików|przeglądarki plików]] na tablicę.
+Możesz też dodać je do tablicy, przeciągając plik z [[Eksplorator plików|eksploratora plików]].
 
 Aby wyświetlić tylko część notatki na karcie, kliknij prawym przyciskiem myszy kartę i wybierz **Ogranicz do nagłówka...** lub **Ogranicz do bloku...**. Następnie wybierz nagłówek lub blok.
 
 ### Dodawanie kart z multimediów
 
-Aby dodać multimedia ze sejfu do tablicy:
+Aby dodać multimedia z sejfu do tablicy:
 
 1. Wybierz lub przeciągnij ikonę pliku obrazu na dole tablicy.
 2. Wybierz plik multimedialny, który chcesz dodać.
@@ -76,7 +76,7 @@ Możesz również dodać multimedia z menu kontekstowego tablicy:
 1. Kliknij prawym przyciskiem myszy tablicę, a następnie wybierz **Dodaj multimedia z sejfu**.
 2. Wybierz plik multimedialny, który chcesz dodać.
 
-Możesz też przeciągać pliki multimedialne z [[Przeglądarka plików|przeglądarki plików]] na tablicę.
+Możesz też dodać je do tablicy, przeciągając plik z [[Eksplorator plików|eksploratora plików]].
 
 ### Dodawanie kart ze stron internetowych
 
@@ -87,7 +87,7 @@ Aby osadzić stronę internetową na tablicy:
 
 Możesz również zaznaczyć adres URL w przeglądarce, a następnie przeciągnąć go na tablicę, aby osadzić go w karcie.
 
-Aby otworzyć stronę internetową w przeglądarce, naciśnij `Ctrl` (lub `Cmd` na macOS) i kliknij etykietę karty. Możesz też kliknąć prawym przyciskiem myszy kartę i wybrać **Otwórz łącze zewnętrzne**.
+Aby otworzyć stronę internetową w przeglądarce, naciśnij `Ctrl` (lub `Cmd` na macOS) i kliknij etykietę karty. Możesz też kliknąć prawym przyciskiem myszy kartę i wybrać **Otwórz w przeglądarce**.
 
 Kliknij prawym przyciskiem myszy kartę strony internetowej, aby wyświetlić więcej opcji.
 
@@ -97,7 +97,7 @@ Kliknij prawym przyciskiem myszy kartę strony internetowej, aby wyświetlić wi
 
 ### Dodawanie kart z baz danych
 
-Aby wyświetlić [[Wprowadzenie do baz danych|bazę danych]] na tablicy, przeciągnij plik bazy danych z przeglądarki plików na tablicę. Karta wyświetli bazę danych.
+Aby wyświetlić [[Wprowadzenie do baz danych|bazę danych]] na tablicy, przeciągnij plik bazy danych z eksploratora plików na tablicę. Karta wyświetli bazę danych.
 
 Karta bazy danych pokazuje domyślny widok bazy. Aby wyświetlić inny widok:
 
@@ -108,13 +108,13 @@ Aby wrócić do domyślnego widoku, ponownie wybierz **Przypnij widok...**, a na
 
 ### Dodawanie kart z folderów
 
-Przeciągnij folder z [[Przeglądarka plików|przeglądarki plików]], aby dodać wszystkie pliki z tego folderu do tablicy.
+Przeciągnij folder z [[Eksplorator plików|eksploratora plików]], aby dodać wszystkie pliki z tego folderu do tablicy.
 
 ### Edytowanie karty
 
 Kliknij dwukrotnie kartę tekstową lub kartę notatki, aby rozpocząć jej edycję. Kliknij poza kartą, aby zakończyć edycję. Możesz również nacisnąć `Escape`, aby zakończyć edycję karty.
 
-Możesz też edytować kartę, klikając ją prawym przyciskiem myszy i wybierając **Edycja**. Możesz również zaznaczyć kartę, a następnie wybrać **Edycja** ![[lucide-square-pen.svg#icon]] w kontrolkach zaznaczenia.
+Możesz też edytować kartę, klikając ją prawym przyciskiem myszy i wybierając **Edytuj**. Możesz również zaznaczyć kartę, a następnie wybrać **Edytuj** ![[lucide-square-pen.svg#icon]] w kontrolkach zaznaczenia.
 
 ### Usuwanie karty
 
@@ -166,7 +166,7 @@ Aby zachować proporcje podczas zmiany rozmiaru, naciśnij `Shift` podczas zmian
 
 Aby wyrównać kilka kart, zaznacz dwie lub więcej kart. W kontrolkach zaznaczenia wybierz **Wyrównaj**, a następnie wybierz opcję.
 
-- **Wyrównaj do lewej**, **Wyrównaj do środka** i **Wyrównaj do prawej** ustawiają karty wzdłuż linii pionowej.
+- **Wyrównaj do lewej**, **Wyrównaj do środka w poziomie** i **Wyrównaj do prawej** ustawiają karty wzdłuż linii pionowej.
 - **Wyrównaj do góry**, **Wyrównaj do środka w pionie** i **Wyrównaj do dołu** ustawiają karty wzdłuż linii poziomej.
 - **Rozmieść w rzędzie**, **Rozmieść w kolumnie** i **Rozmieść w siatce** przenoszą karty do wybranego układu.
 - **Rozłóż równo w poziomie** i **Rozłóż równo w pionie** rozmieszczają karty w równych odstępach.
@@ -174,7 +174,7 @@ Aby wyrównać kilka kart, zaznacz dwie lub więcej kart. W kontrolkach zaznacze
 
 ## Łączenie kart
 
-Rysuj linie między kartami, aby pokazać relacje między nimi. Używaj kolorów i etykiet, aby opisać, jak są ze sobą powiązane.
+Rysuj linie między kartami, aby tworzyć relacje między nimi. Używaj kolorów i etykiet, aby opisać, jak są ze sobą powiązane.
 
 ### Łączenie dwóch kart
 
@@ -183,8 +183,8 @@ Aby połączyć dwie karty linią skierowaną:
 1. Najedź kursorem na jedną z krawędzi karty, aż zobaczysz wypełnione kółko.
 2. Przeciągnij kółko do krawędzi innej karty, aby je połączyć.
 
-> [!tip]- Tworzenie karty z nowego połączenia
-> Jeśli przeciągniesz linię bez połączenia jej z inną kartą, możesz utworzyć nową kartę na drugim końcu linii.
+> [!tip] Wskazówka
+> Jeśli przeciągniesz linię bez połączenia jej z inną kartą, możesz następnie dodać kartę, z którą chcesz ją połączyć.
 
 ### Rozłączanie dwóch kart
 
@@ -200,7 +200,7 @@ Możesz również rozłączyć dwie karty, klikając prawym przyciskiem myszy li
 Aby przenieść jeden z końców linii połączenia:
 
 1. Najedź kursorem na linię połączenia, aż pojawią się dwa małe kółka na linii.
-2. Przeciągnij kółko do innej karty, aby ponownie je połączyć.
+2. Przeciągnij kółko nad końcem, który chcesz ponownie połączyć, do innej karty.
 
 ### Nawigowanie po połączeniu
 
@@ -268,7 +268,7 @@ Aby zmienić tło, zaznacz grupę, a następnie wybierz **Edytuj tło**.
 
 ## Nawigowanie po tablicy
 
-Aby poruszać się po tablicy, przesuwaj ją i zmieniaj powiększenie.
+W miarę dodawania kolejnych kart do tablicy warto wiedzieć, jak po niej nawigować, aby zobaczyć jej poszczególne części. Dowiedz się, jak przesuwać i powiększać, aby łatwo poruszać się po tablicy.
 
 ### Przesuwanie tablicy
 
@@ -297,7 +297,7 @@ Aby przywrócić domyślny poziom powiększenia, wybierz **Przywróć domyślne 
 
 ### Przejdź do grupy
 
-Aby szybko przejść do grupy na dużej tablicy, otwórz paletę poleceń i wybierz **Canvas: Przejdź do grupy**. Pojawi się lista grup na tablicy. Wybierz grupę, do której chcesz przejść, a tablica przesunie się, aby ją wyśrodkować.
+Aby szybko przejść do grupy na dużej tablicy, otwórz paletę poleceń i wybierz **Tablica: Przejdź do grupy**. Pojawi się lista grup na tablicy. Wybierz grupę, do której chcesz przejść, a tablica przesunie się, aby ją wyśrodkować.
 
 ## Ustawienia tablicy
 
@@ -312,10 +312,10 @@ Wybierz **Ustawienia tablic** ![[lucide-settings.svg#icon]] nad kontrolkami tabl
 Możesz wyeksportować tablicę jako obraz PNG na komputerze. Eksportowanie obrazu nie jest dostępne w aplikacji Obsidian na urządzeniach mobilnych.
 
 1. Otwórz tablicę, którą chcesz wyeksportować.
-2. Otwórz paletę poleceń i wybierz **Canvas: Eksportuj jako obraz**.
+2. Otwórz paletę poleceń i wybierz **Tablica: Eksportuj jako obraz**.
 3. Wybierz ustawienia.
     - **Widoczny obszar** określa, co wyeksportować. Wybierz **Cała tablica** dla całej tablicy lub **Tylko widoczny obszar** dla części, którą aktualnie widzisz.
-    - **Powiększanie** określa jakość obrazu. Większe powiększenie tworzy większy, ostrzejszy obraz. Okno dialogowe pokazuje szacowany rozmiar obrazu.
+    - **Powiększenie** określa jakość obrazu. Większe powiększenie tworzy większy, ostrzejszy obraz. Okno dialogowe pokazuje szacowany rozmiar obrazu.
     - **Pokaż logo** dodaje logo Obsidian w lewym dolnym rogu. Ta opcja jest domyślnie włączona.
     - **Tryb prywatny** ukrywa cały tekst na tablicy. Ta opcja jest domyślnie wyłączona.
 4. Wybierz **Zapisz**.
@@ -333,9 +333,9 @@ Aby ponowić zmianę, wybierz **Ponów**. Możesz też nacisnąć `Ctrl+Y` lub `
 
 Na komputerze wybierz **Pomoc dotycząca tablic** ![[lucide-help-circle.svg#icon]] pod kontrolkami tablicy, aby wyświetlić listę skrótów do przesuwania, powiększania, zaznaczania i przenoszenia kart.
 
-## Osadzanie tablicy
+## Osadzanie Canvas
 
-Możesz osadzić tablicę w notatce, używając standardowej składni osadzania. Więcej informacji znajdziesz w sekcji [[Osadzanie plików#Osadzanie Canvas w notatce|Osadzanie Canvas w notatce]].
+Możesz osadzić Canvas w notatce, używając standardowej składni osadzania. Więcej informacji znajdziesz w sekcji [[Osadzanie plików#Osadzanie Canvas w notatce|Osadzanie Canvas w notatce]].
 
 ## Korzystanie z Canvas na urządzeniach mobilnych
 
@@ -370,8 +370,8 @@ Stuknij kartę, aby ją zaznaczyć. Nad kartą pojawi się pasek narzędzi.
 
 - **Usuń** ![[lucide-trash-2.svg#icon]] usuwa kartę.
 - **Ustaw kolor** ![[lucide-palette.svg#icon]] zmienia kolor karty.
-- **Dopasuj do zaznaczenia** przybliża tablicę do karty.
-- **Edycja** ![[lucide-square-pen.svg#icon]] edytuje kartę.
+- **Dopasuj do zaznaczenia** dopasowuje widok do karty.
+- **Edytuj** ![[lucide-square-pen.svg#icon]] edytuje kartę.
 
 ### Przenoszenie karty
 
@@ -387,8 +387,8 @@ Stuknij kartę, aby ją zaznaczyć. Nad kartą pojawi się pasek narzędzi.
 
 Dotknij i przytrzymaj kartę. Menu zawiera następujące elementy.
 
-- **Dopasuj do zaznaczenia** przybliża tablicę do karty.
-- **Edycja** edytuje kartę.
+- **Dopasuj do zaznaczenia** dopasowuje widok do karty.
+- **Edytuj** edytuje kartę.
 - **Zapisz jako plik...** konwertuje kartę tekstową na notatkę.
 - **Duplikuj** tworzy kopię karty.
 - **Usuń** usuwa kartę.
@@ -398,7 +398,7 @@ Dotknij i przytrzymaj kartę. Menu zawiera następujące elementy.
 Aby edytować kartę tekstową lub kartę notatki, użyj jednej z metod.
 
 - Stuknij kartę, aby ją zaznaczyć, a następnie stuknij ją dwukrotnie. Otworzy się klawiatura.
-- Stuknij kartę, aby ją zaznaczyć, a następnie wybierz **Edycja** ![[lucide-square-pen.svg#icon]] na pasku narzędzi nad kartą.
+- Stuknij kartę, aby ją zaznaczyć, a następnie wybierz **Edytuj** ![[lucide-square-pen.svg#icon]] na pasku narzędzi nad kartą.
 
 ### Etykietowanie połączenia
 
@@ -438,7 +438,7 @@ Aby usunąć połączenie, użyj jednej z metod.
 
 ### Grupowanie kart
 
-Aby stworzyć grupę:
+Aby utworzyć grupę:
 
 1. Dotknij i przytrzymaj pusty obszar tablicy.
 2. Wybierz **Utwórz grupę**.
@@ -450,13 +450,13 @@ Aby zmienić nazwę grupy, stuknij dwukrotnie jej nazwę. Otworzy się klawiatur
 
 ### Kontrolki tablicy
 
-Kontrolki po prawej stronie tablicy zmieniają widok i ustawienia.
+Kontrolki po prawej stronie tablicy zmieniają podgląd i ustawienia.
 
 - **Powiększ** i **Pomniejsz** zmieniają poziom powiększenia.
 - **Przywróć domyślne powiększenie** przywraca domyślny poziom powiększenia.
 - **Dopasuj do ekranu** wyświetla każdą kartę na tablicy.
 - **Cofnij** i **Ponów** cofają lub ponawiają ostatnią zmianę.
-- W menu **Ustawienia tablic** są opcje **Przyciągaj do siatki**, **Przyciągaj do elementów** i **Tylko do odczytu**.
+- **Ustawienia tablic** zawiera opcje **Przyciągaj do siatki**, **Przyciągaj do elementów** i **Tylko do odczytu**.
 
 ## Zaawansowane wskazówki
 

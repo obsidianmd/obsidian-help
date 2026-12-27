@@ -30,7 +30,7 @@ Obsidian zapisuje plik w domyślnej lokalizacji załączników i osadza go w not
 
 ### Rysowanie
 
-Rysunki są zapisywane jako obrazy. Obsidian dodaje `#invert` do osadzenia, dzięki czemu czarny atrament pozostaje czytelny w trybie ciemnym. Zobacz [[Osadzanie plików#Odwracanie kolorów obrazu w trybie ciemnym|Odwracanie obrazu w trybie ciemnym]].
+Rysunki są zapisywane jako obrazy. Obsidian dodaje `#invert` do osadzenia, dzięki czemu czarny atrament pozostaje czytelny w trybie ciemnym. Zobacz [[Osadzanie plików#Odwracanie kolorów obrazu w trybie ciemnym|Odwracanie kolorów obrazu w trybie ciemnym]].
 
 ### Skanowanie dokumentu
 
@@ -40,9 +40,9 @@ Po zeskanowaniu stron wybierz **Zapisz jako PDF**, aby zachować je w jednym pli
 
 Domyślnie załączniki są dodawane do katalogu głównego sejfu.
 
-Domyślną lokalizację załączników możesz zmienić w **[[Ustawienia]] → Pliki i łącza → Domyślna lokalizacja załączników**.
+Domyślną lokalizację załączników możesz zmienić w **[[Ustawienia]] → Pliki i łącza → Domyślna lokalizacja nowych załączników**.
 
 - **W folderze głównym** — dodaje załącznik do katalogu głównego sejfu.
-- **W folderze określonym poniżej** — dodaje załącznik do wskazanego folderu.
-- **W tym samym folderze, w którym znajduje się aktywny plik** — dodaje załącznik do tego samego folderu, w którym znajduje się notatka, do której go dodano.
-- **W podfolderze aktywnego folderu** — dodaje załączniki do wskazanego folderu obok notatki, do której dodano załącznik. Jeśli folder nie istnieje, Obsidian utworzy go podczas dodawania załącznika.
+- **Folder określony poniżej** — dodaje załącznik do wskazanego folderu.
+- **Folder aktywnego pliku** — dodaje załącznik do tego samego folderu, w którym znajduje się notatka, do której go dodano.
+- **Podfolder w folderze aktywnego pliku** — dodaje załączniki do wskazanego folderu obok notatki, do której dodano załącznik. Jeśli folder nie istnieje, Obsidian utworzy go podczas dodawania załącznika.

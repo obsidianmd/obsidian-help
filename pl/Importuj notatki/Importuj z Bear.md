@@ -7,22 +7,22 @@ Obsidian umożliwia łatwą migrację notatek z Bear za pomocą [[Importer|wtycz
 
 ## Eksportowanie danych z Bear
 
-Obsidian obsługuje formaty kopii zapasowych Bear `.bear2bk` i `ApplicationData.zip`.
+Obsidian obsługuje formaty kopii zapasowej Bear: `.bear2bk` i `ApplicationData.zip`.
 
 ### iOS
 
 1. Otwórz Bear.
-2. Przejdź do **Ustawienia** → **Zaawansowane** → **Udostępnij dane aplikacji**.
-3. Wybierz lokalizację dla pliku kopii zapasowej.
-4. Powinieneś teraz mieć jeden plik `ApplicationData.zip` zawierający wszystkie Twoje notatki.
+2. Przejdź do **Settings** → **Advanced** → **Share Application Data**.
+3. Wybierz lokalizację pliku kopii zapasowej.
+4. Powinieneś mieć teraz jeden plik `ApplicationData.zip` ze wszystkimi notatkami.
 
 ### macOS
 
 1. Otwórz Bear.
-2. Przejdź do **Plik** → **Utwórz kopię zapasową notatek**.
-3. Wybierz lokalizację dla pliku kopii zapasowej.
-4. Kliknij **Eksportuj notatki**.
-5. Powinieneś teraz mieć jeden plik `.bear2bk` zawierający wszystkie Twoje notatki.
+2. Przejdź do **File** → **Backup notes**.
+3. Wybierz lokalizację pliku kopii zapasowej.
+4. Kliknij **Export notes**.
+5. Powinieneś mieć teraz jeden plik `.bear2bk` ze wszystkimi notatkami.
 
 ## Importowanie danych z Bear do Obsidian
 
@@ -31,11 +31,11 @@ Będziesz potrzebować oficjalnej wtyczki Obsidian [[Importer]], którą możesz
 1. Otwórz **[[Ustawienia]]**.
 2. Przejdź do **Wtyczki społeczności** i [zainstaluj Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Włącz wtyczkę Importer.
-4. Otwórz Importer w ustawieniach lub za pomocą [[Lista poleceń|palety poleceń]].
+4. Otwórz Importer w ustawieniach lub za pomocą [[Paleta poleceń|palety poleceń]].
 5. W polu **Format pliku** wybierz **Bear (.bear2bk, .zip)**.
 6. Wskaż lokalizację pliku kopii zapasowej Bear.
-7. Kliknij **Importuj**, aby sprawdzić wygenerowany szablon i zobaczyć podgląd przykładów z Twoich notatek.
-8. Kliknij ponownie **Importuj** i poczekaj, aż import się zakończy.
+7. Wybierz **Importuj**, aby przejrzeć wygenerowany szablon i podgląd przykładów z twoich notatek.
+8. Wybierz **Importuj** ponownie i poczekaj, aż import się zakończy.
 
 ## Szablony
 

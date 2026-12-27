@@ -8,8 +8,8 @@ Użyj funkcji znajdź i zamień, aby szukać w aktywnej notatce. Aby szukać w c
 
 ## Otwieranie okna znajdź i zamień
 
-- Aby znaleźć tekst w aktywnej notatce, otwórz [[Lista poleceń|Listę poleceń]] i wybierz **Znajdź w widoku**.
-- Aby znaleźć i zamienić tekst w aktywnej notatce, wybierz **Znajdź i zastąp w notatce** z palety poleceń.
+- Aby znaleźć tekst w aktywnej notatce, otwórz [[Paleta poleceń|paletę poleceń]] i wybierz **Znajdź w widoku**.
+- Aby znaleźć i zastąpić tekst w aktywnej notatce, wybierz **Znajdź i zastąp w notatce** z palety poleceń.
 - Możesz również wybrać **Więcej opcji** ![[lucide-more-horizontal.svg#icon]] w notatce, a następnie wybrać **Znajdź w notatce**. Aby zastąpić tekst z tego miejsca, wybierz **Znajdź i zastąp** na pasku wyszukiwania lub **Znajdź lub zastąp** na urządzeniu mobilnym. Zobacz [[Menu więcej opcji]].
 
 > [!tip]- Skróty klawiszowe
@@ -33,5 +33,5 @@ Wyszukiwanie ignoruje znaki diakrytyczne, więc `cafe` znajdzie również `café
 
 1. Rozpocznij zamianę, korzystając z jednej z powyższych metod.
 2. W polu **Znajdź...** wpisz tekst, który chcesz zastąpić.
-3. W polu **Zamień...** wpisz tekst zastępczy.
-4. Wybierz **Zamień**, aby zastąpić bieżące dopasowanie, lub **Zamień wszystkie**, aby zastąpić każde dopasowanie w aktywnej notatce.
+3. W polu **Zastąp...** wpisz tekst zastępczy.
+4. Wybierz **Zastąp**, aby zastąpić bieżące dopasowanie, lub **Zastąp wszystkie**, aby zastąpić każde dopasowanie w aktywnej notatce.

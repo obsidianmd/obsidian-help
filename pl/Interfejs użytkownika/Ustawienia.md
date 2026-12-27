@@ -4,13 +4,13 @@ publish: true
 mobile: true
 description: 'Dowiedz się, jak dostosowywać Obsidian za pomocą interfejsu Ustawień.'
 ---
-Ustawienia pozwalają dostosować Obsidian do własnych potrzeb. Konfiguruj ogólne opcje, preferencje edytora, wygląd, skróty klawiszowe oraz zarządzaj zarówno wbudowanymi wtyczkami, jak i wtyczkami społeczności.
+Ustawienia pozwalają dostosować Obsidian do własnych potrzeb. Konfiguruj ogólne opcje, preferencje edytora, wygląd, skróty klawiszowe oraz zarządzaj zarówno wbudowanymi, jak i wtyczkami społeczności.
 
 ## Otwieranie ustawień
 
 ### Komputer
 
-Na [[Panel boczny#Otwieranie ukrytych paneli bocznych|panelu bocznym]] wybierz **[[Ustawienia]]** ![[lucide-cog.svg#icon]]. Ustawienia możesz również otworzyć za pomocą [[Lista poleceń|palety poleceń]].
+Na [[Panel boczny#Otwieranie ukrytych paneli bocznych|panelu bocznym]] wybierz **[[Ustawienia]]** ![[lucide-cog.svg#icon]]. Ustawienia możesz również otworzyć za pomocą [[Paleta poleceń|palety poleceń]].
 
 ### Urządzenia mobilne
 
@@ -30,7 +30,7 @@ Strona Ogólne zawiera informacje o wersji, ustawienia aktualizacji, preferencje
 
 ### Wersja i aktualizacje
 
-Na górze strony wyświetlana jest aktualna wersja Obsidian i wersja instalatora. Wybierz **Sprawdź aktualizacje**, aby ręcznie sprawdzić dostępność nowych wersji, lub wybierz **[Przeczytaj dziennik zmian](<https://obsidian.md/changelog/>)**, aby zobaczyć informacje o wersji.
+Na górze strony wyświetlana jest aktualna wersja Obsidian i wersja instalatora. Wybierz **Sprawdź aktualizacje**, aby ręcznie sprawdzić dostępność nowych wersji, lub wybierz **[Przeczytaj historię zmian](<https://obsidian.md/changelog/>)**, aby zobaczyć informacje o wersji.
 
 **Aktualizacje automatyczne**
 
@@ -61,7 +61,7 @@ Wyświetl informacje o swoim koncie, w tym nazwę użytkownika i e-mail. Wybierz
 
 **Licencja Catalyst**
 
-Wyświetl status swojej licencji Catalyst. Jeśli posiadasz aktywną [[Licencja Catalyst|licencję Catalyst]], tutaj pojawi się Twój poziom licencji.
+Wyświetl status swojej licencji Catalyst. Jeśli posiadasz aktywną [[Licencja Catalyst|licencję Catalyst]], tutaj pojawi się twój poziom licencji.
 
 **Licencja komercyjna**
 
@@ -74,7 +74,7 @@ Wybierz sposób wyświetlania dat i godzin w całej aplikacji, np. w [[Atrybuty|
 - **Format daty** — Sposób wyświetlania dat. Domyślnie daty odpowiadają regionowi systemowemu.
 - **Pierwszy dzień tygodnia** — Dzień, od którego zaczyna się tydzień w kalendarzach. Tylko na komputerze, ponieważ urządzenia mobilne korzystają z systemowego selektora daty.
 - **Format 24-godzinny** — Wyświetla godziny jako `14:00` zamiast `2:00 PM`.
-- **Cyfry** — Cyfry używane w nazwach dzienników, szablonach i innych sformatowanych datach. To ustawienie pojawia się, gdy Twój język ma własne cyfry, np. arabskie lub bengalskie.
+- **Cyfry** — Cyfry używane w nazwach dzienników, szablonach i innych sformatowanych datach. To ustawienie pojawia się, gdy twój język, np. arabski lub bengalski, ma własne cyfry.
 
 ### Zaawansowane
 
@@ -84,7 +84,7 @@ Po włączeniu Obsidian wyświetla powiadomienie, jeśli uruchamianie jest niezw
 
 #### Przyspieszenie sprzętowe
 
-Włącza przyspieszenie sprzętowe, które używa karty graficznej, aby Obsidian działał płynniej. Wyłączenie tej opcji może poważnie obniżyć wydajność aplikacji, ale może rozwiązać niektóre rzadkie problemy.
+Włącza przyspieszenie sprzętowe, które wykorzystuje procesor graficzny, aby Obsidian działał płynniej. Wyłączenie tej opcji może poważnie obniżyć wydajność aplikacji, ale może rozwiązać niektóre rzadkie problemy.
 
 ## Edytor
 
@@ -92,15 +92,15 @@ Strona Edytor zawiera ustawienia dotyczące sposobu wyświetlania i edytowania n
 
 ### Zawsze przechodź do nowej karty
 
-Po otwarciu łącza w nowej karcie od razu przechodzi do tej karty.
+Gdy otworzysz łącze w nowej karcie, przejdź do niej natychmiast.
 
 ### Domyślny tryb nowych kart
 
-Domyślny widok, w którym otwierana jest nowa karta z plikiem Markdown. Opcje obejmują:
+Domyślny tryb, w którym otwierana jest nowa karta z plikiem Markdown. Dostępne opcje:
 
-- **Odczyt** — Wyświetla notatkę bez składni Markdown. Zobacz [[Podglądy i tryb edycji#Widok czytania|Tryb odczytu]].
-- **Edycja** — Formatuje Markdown podczas pisania. Zobacz [[Podglądy i tryb edycji#Podgląd na żywo|Podgląd na żywo]].
-- **Źródło** — Wyświetla całą składnię Markdown. Zobacz [[Podglądy i tryb edycji#Tryb źródłowy|Tryb źródłowy]].
+- **Odczyt** — Wyświetla notatkę bez składni Markdown. Zobacz [[Tryby edycji i odczytu#Tryb odczytu|Tryb odczytu]].
+- **Edycja** — Formatuje Markdown podczas pisania. Zobacz [[Tryby edycji i odczytu#Podgląd na żywo|Podgląd na żywo]].
+- **Źródło** — Wyświetla całą składnię Markdown. Zobacz [[Tryby edycji i odczytu#Tryb źródłowy|Tryb źródłowy]].
 
 ### Pokaż tryb edycji na pasku stanu
 
@@ -110,15 +110,15 @@ Wyświetla przełącznik trybu edycji na [[Pasek stanu|pasku stanu]].
 
 #### Tytuł w notatce
 
-Wyświetla nazwę pliku jako edytowalny tytuł w treści pliku. Tytuł w notatce działa jako nagłówek w Obsidian, ale nie dodaje nagłówka do notatki.
+Wyświetla nazwę pliku jako edytowalny tytuł nad treścią notatki. Tytuł w notatce działa w Obsidian jak nagłówek, ale nie dodaje nagłówka do notatki.
 
 #### Czytelna długość wiersza
 
-Ogranicza maksymalną długość linii. Mieści mniej treści na ekranie, ale sprawia, że długie akapity są bardziej czytelne.
+Ogranicza maksymalną długość wiersza. Mieści mniej treści na ekranie, ale sprawia, że długie akapity są bardziej czytelne.
 
 #### Ścisłe łamanie wierszy
 
-Specyfikacja Markdown ignoruje pojedyncze [[Podstawowa składnia formatowania#Łamanie wiersza|łamania wierszy]] w widoku czytania. Wyłącz tę opcję, aby pojedyncze łamania wierszy były widoczne.
+Specyfikacja Markdown ignoruje pojedyncze [[Podstawowa składnia formatowania#Łamanie wiersza|łamania wierszy]] w trybie odczytu. Wyłącz tę opcję, aby pojedyncze łamania wierszy były widoczne.
 
 #### Atrybuty w notatce
 
@@ -142,7 +142,7 @@ Wyświetla pionowe linie między elementami listy.
 
 #### Od prawej do lewej (RTL)
 
-Ustawia domyślny kierunek tekstu w notatkach od prawej do lewej.
+Ustawia kierunek wyświetlania tekstu notatek od prawej do lewej.
 
 #### Automatyczne zamykanie nawiasów
 
@@ -152,7 +152,7 @@ Automatycznie zamyka nawiasy i cudzysłowy.
 
 Automatycznie zamyka znaczniki pogrubienia, kursywy, kodu i inne.
 
-#### Inteligentne listy
+#### Inteligentne wcięcia list
 
 Automatycznie ustawia wcięcia i prawidłowo rozmieszcza elementy listy.
 
@@ -184,7 +184,7 @@ Natywne sprawdzanie pisowni automatycznie wykrywa język używany przez system o
 
 #### Szerokość wcięcia
 
-Liczba spacji, którą zajmuje na ekranie znak tabulacji.
+Liczba spacji, którym odpowiada tabulator.
 
 ### Zaawansowane
 
@@ -208,7 +208,7 @@ To ustawienie nie dotyczy sytuacji, gdy [[Łącza wewnętrzne|łącze wewnętrzn
 
 ### Domyślny szablon nowych notatek
 
-Wybierz notatkę, której zawartość będzie dodawana do każdej nowo tworzonej pustej notatki, np. za pomocą polecenia **Nowa notatka**, eksploratora plików, Canvas lub łącza do notatki, która jeszcze nie istnieje. [[Dziennik|Dzienniki]] i [[Kreator niepowtarzalnych notatek|niepowtarzalne notatki]] używają własnych szablonów.
+Wybierz notatkę, której zawartość będzie dodawana do każdej nowo tworzonej pustej notatki, np. za pomocą polecenia **Nowa notatka**, eksploratora plików, tablicy lub łącza do notatki, która jeszcze nie istnieje. [[Dziennik|Dzienniki]] i [[Kreator niepowtarzalnych notatek|niepowtarzalne notatki]] używają własnych szablonów.
 
 ### Domyślna lokalizacja nowych załączników
 
@@ -235,7 +235,7 @@ Po włączeniu Obsidian automatycznie aktualizuje łącza wewnętrzne po zmianie
 
 #### Używaj Wikilinków
 
-Automatycznie generuj Wikilinki dla `[[łączy]]` i `![[obrazów]]` zamiast łączy i obrazów w formacie Markdown. Wyłącz tę opcję, aby generować łącza w formacie Markdown.
+Automatycznie generuj odnośniki wiki dla `[[łączy]]` i `![[obrazów]]` zamiast łączy i obrazów w formacie Markdown. Wyłącz tę opcję, aby generować łącza w formacie Markdown.
 
 #### Pokaż wszystkie typy plików
 
@@ -243,13 +243,13 @@ Pokaż pliki z dowolnym rozszerzeniem, nawet jeśli Obsidian nie może ich otwor
 
 ### Kosz
 
-#### Potwierdzenie usunięcia pliku
+#### Potwierdzaj przed usunięciem plików
 
 Pytaj przed usunięciem pliku.
 
 #### Usunięte pliki
 
-Co dzieje się z plikiem po usunięciu. Opcje obejmują:
+Co zrobić z plikami po ich usunięciu. Opcje obejmują:
 
 - **Przenieś do kosza systemowego** — Pliki są przenoszone do kosza systemu operacyjnego.
 - **Przenieś do kosza Obsidian** — Pliki są przenoszone do folderu `.trash` w sejfie.
@@ -259,7 +259,7 @@ Co dzieje się z plikiem po usunięciu. Opcje obejmują:
 
 #### Wykluczone pliki
 
-Wykluczone pliki będą ukryte w [[Wyszukiwarka|wyszukiwaniu]], [[Podgląd grafu|podglądzie grafu]] oraz we wzmiankach bez łącza ([[Linki zwrotne]] i [[Łącza wychodzące]]), a także mniej widoczne w [[Okno szybkiego wyboru|oknie szybkiego wyboru]] i podpowiedziach łączy. Wybierz **Zarządzaj**, aby skonfigurować wykluczone pliki.
+Wykluczone pliki będą ukryte w [[Wyszukiwarka|wyszukiwaniu]], [[Podgląd grafu|podglądu grafu]] oraz w niepowiązanych wzmiankach ([[Linki zwrotne]] i [[Łącza wychodzące]]), a także mniej widoczne w [[Okno szybkiego wyboru|oknie szybkiego wyboru]] i podpowiedziach łączy. Wybierz **Zarządzaj**, aby skonfigurować wykluczone pliki.
 
 #### Własny folder konfiguracji
 
@@ -319,40 +319,40 @@ Rozmiar czcionki jest zapisywany osobno na każdym urządzeniu i nie jest synchr
 
 #### Szybka regulacja rozmiaru czcionki
 
-Reguluj rozmiar czcionki za pomocą `Ctrl+Scroll` (Windows/Linux) lub `Cmd+Scroll` (macOS), albo gestów szczypania na trackpadzie. Możesz również użyć poleceń **Zwiększ rozmiar czcionki** i **Zmniejsz rozmiar czcionki** w [[Lista poleceń|palecie poleceń]] lub przypisać im [[Skróty klawiszowe|skróty klawiszowe]].
+Reguluj rozmiar czcionki za pomocą `Ctrl+Scroll` (Windows/Linux) lub `Cmd+Scroll` (macOS), albo gestów szczypania na trackpadzie. Możesz również użyć poleceń **Zwiększ rozmiar czcionki** i **Zmniejsz rozmiar czcionki** w [[Paleta poleceń|palecie poleceń]] lub przypisać im [[Skróty klawiszowe|skróty klawiszowe]].
 
 ### Zaawansowane
 
 #### Własna ikona aplikacji
 
-Wybierz własną ikonę aplikacji. Wybierz **Wybierz**, aby wybrać plik ikony (`.icns`, `.ico`, `.png` lub `.svg`). Dowiedz się więcej o [[Wygląd#Niestandardowa ikonka aplikacji|własnych ikonach aplikacji]].
+Ustawia własną ikonę aplikacji. Kliknij **Wybierz**, aby wskazać plik ikony (`.icns`, `.ico`, `.png` lub `.svg`). Dowiedz się więcej o [[Wygląd#Niestandardowa ikonka aplikacji|własnych ikonach aplikacji]].
 
 #### Półprzezroczyste okno
 
-Włącz efekt półprzezroczystości, aby zwiększyć poczucie głębi. Najlepiej używać w trybie ciemnym. Nieobsługiwane w systemie Linux.
+Włącza efekt półprzezroczystości, który dodaje wrażenie głębi. Najlepiej sprawdza się w trybie ciemnym. Nieobsługiwane w systemie Linux.
 
 > [!info]+ Tylko macOS
-> Ta funkcja jest zaprojektowana głównie dla macOS. Dowiedz się więcej o [[Wygląd#Przezroczystość|przezroczystości]].
+> Ta funkcja jest zaprojektowana głównie dla macOS. Dowiedz się więcej o [[Wygląd#Przezroczystość|półprzezroczystości]].
 
 ### Snippety CSS
 
-Zarządzaj i przeglądaj [[Snippety CSS|snippety CSS]] przechowywane w sejfie. Snippety CSS są przechowywane w `/vault/.obsidian/snippets/`. Wybierz ikonę odświeżania, aby odświeżyć snippety, lub ikonę folderu ![[lucide-folder-open.svg#icon]], aby otworzyć folder snippetów.
+Zarządzaj [[Snippety CSS|snippetami CSS]] zapisanymi w sejfie i przeglądaj je. Snippety CSS są przechowywane w `/vault/.obsidian/snippets/`. Kliknij ikonę odświeżania, aby odświeżyć snippety, lub ikonę folderu ![[lucide-folder-open.svg#icon]], aby otworzyć folder snippetów.
 
 ## Interfejs
 
-Strona Interfejs zawiera ustawienia dotyczące elementów aplikacji otaczających notatki.
+Strona Interfejs zawiera ustawienia elementów aplikacji wokół notatek.
 
 ### Pokaż pasek tytułu karty
 
-Pokazuje pasek tytułu u góry każdej karty.
+Wyświetla nagłówek na górze każdej karty.
 
-### Pokaż wstążkę
+### Pokaż pasek boczny
 
-Wyświetla pionowy pasek narzędzi z boku okna. Nowe sejfy ukrywają wstążkę. Dowiedz się więcej o [[Wstążka|wstążce]].
+Pokazuje pasek boczny przy krawędzi okna. W nowych sejfach pasek boczny jest ukryty. Dowiedz się więcej o [[Pasek boczny|pasku bocznym]].
 
-### Wstążka
+### Pasek boczny
 
-Wybierz polecenia wyświetlane w menu wstążki. To ustawienie jest dostępne na tabletach oraz na komputerach, gdy opcja **Pokaż wstążkę** jest włączona. Zobacz [[Wstążka#Dostosowywanie wstążki|Dostosowywanie wstążki]].
+Wybierz polecenia wyświetlane na pasku bocznym. To ustawienie jest dostępne na tabletach oraz na komputerach, gdy opcja **Pokaż pasek boczny** jest włączona. Zobacz [[Pasek boczny#Dostosowywanie paska bocznego|Dostosowywanie paska bocznego]].
 
 ### Urządzenia mobilne
 
@@ -370,7 +370,7 @@ Przyciski nawigacji unoszą się nad treścią, zamiast być przypięte. W inter
 
 #### Nawigacja
 
-Wybierz przyciski wyświetlane u dołu ekranu. Dostępne na telefonach z włączonym **Interfejsem natywnym**, z wyjątkiem iPhone Duo. Dowiedz się, jak [[Nawigacja#Pasek nawigacji|dostosować pasek nawigacji]].
+Wybierz przyciski wyświetlane u dołu ekranu. Dostępne na telefonach z włączoną opcją **Interfejs natywny**, z wyjątkiem iPhone'a Duo. Dowiedz się, jak [[Nawigacja#Pasek nawigacji|dostosować pasek nawigacji]].
 
 #### Pasek narzędzi edytora
 
@@ -378,17 +378,17 @@ Wybierz przyciski wyświetlane nad klawiaturą. Dowiedz się, jak [[Klawiatura#D
 
 #### Polecenia edytora
 
-Wybierz polecenia wyświetlane jako pierwsze w sekcji **Polecenia** na pasku narzędzi edytora. Dowiedz się, jak [[Klawiatura#Dostosowywanie listy poleceń|dostosować listę poleceń]].
+Wybierz polecenia wyświetlane na początku listy, którą otwiera przycisk **Polecenia** na pasku narzędzi edytora. Dowiedz się, jak [[Klawiatura#Dostosowywanie listy poleceń|dostosować listę poleceń]].
 
-#### Polecenie po przeciągnięciu w dół
+#### Szybka czynność
 
-Wybierz polecenie uruchamiane po przeciągnięciu w dół od góry ekranu. Dowiedz się więcej o [[Aplikacja mobilna#Polecenie po pociągnięciu w dół|poleceniu po przeciągnięciu w dół]].
+Wybierz polecenie uruchamiane po przeciągnięciu w dół od góry ekranu. Dowiedz się więcej o [[Aplikacja mobilna#Szybka czynność|szybkiej czynności]].
 
 ### Zaawansowane
 
 #### Powiększenie
 
-Ustawia powiększenie całej aplikacji. Dostosuj za pomocą suwaka.
+Ustawia ogólne powiększenie aplikacji. Dostosuj je za pomocą suwaka.
 
 #### Menu systemowe
 
@@ -396,11 +396,11 @@ Menu w całej aplikacji będą zgodne z systemem operacyjnym. Motyw nie będzie 
 
 #### Styl ramki okna
 
-Określa styl paska tytułowego okien Obsidian. Wymaga całkowitego zamknięcia i ponownego uruchomienia aplikacji. Opcje obejmują:
+Określa styl paska tytułowego okien Obsidian. Zmiana wymaga ponownego uruchomienia aplikacji. Dostępne opcje:
 
-- **Ramka Obsidian** — Używa niestandardowej ramki okna Obsidian.
-- **Ramka systemowa** — Używa domyślnej ramki okna systemu operacyjnego.
-- **Ukryta ramka** — Całkowicie ukrywa pasek tytułowy.
+- **Ramka Obsidian**: niestandardowa ramka okna Obsidian.
+- **Ramka systemowa**: domyślna ramka okna systemu operacyjnego.
+- **Ukryta ramka**: całkowicie ukrywa pasek tytułowy.
 
 #### Otwórz ustawienia w nowym oknie
 
@@ -434,4 +434,4 @@ Wyświetla liczbę zainstalowanych wtyczek społeczności. Wybierz **Sprawdź ak
 
 ### Zainstalowane wtyczki
 
-Wyświetlaj zainstalowane wtyczki społeczności i zarządzaj nimi. Użyj paska wyszukiwania, aby filtrować wtyczki po nazwie. Każda wtyczka posiada ikony ustawień, skrótów klawiszowych, wsparcia finansowego, odinstalowania oraz przełącznik do włączania i wyłączania.
+Wyświetl i zarządzaj zainstalowanymi wtyczkami społeczności. Użyj paska wyszukiwania, aby filtrować wtyczki po nazwie. Każda wtyczka posiada ikony ustawień, skrótów klawiszowych, wsparcia finansowego, odinstalowania oraz przełącznik do włączania i wyłączania.

@@ -27,19 +27,19 @@ Wyniki promptów można dalej modyfikować za pomocą [[Filtry|filtrów]]. Filtr
 
 ## Pierwsze kroki
 
-Interpreter działa z prawie każdym dostawcą modeli językowych, w tym z opcjami działającymi prywatnie na Twoim urządzeniu. Aby skonfigurować Interpretera:
+Interpreter działa z prawie każdym dostawcą modeli językowych, w tym z opcjami działającymi prywatnie na twoim urządzeniu. Aby skonfigurować Interpretera:
 
 1. Przejdź do sekcji **Interpreter** w ustawieniach Web Clipper.
 2. Włącz **Włącz Interpreter**.
-3. Skonfiguruj operatora i model, zobacz sekcję [[Interpretowanie stron internetowych#Modele|modele]] poniżej.
+3. Skonfiguruj dostawcę i model, zobacz sekcję [[Interpreter#Modele|modele]] poniżej.
 4. Dodaj [[Zmienne|zmienne promptów]] do swoich [[Obsidian Web Clipper/Szablony|szablonów]].
-5. Jeśli Twój szablon zawiera zmienne promptów, sekcja Interpretera będzie widoczna, gdy [[Wycinanie stron internetowych|wycinasz stronę]]. Kliknij **wyślij zapytanie**, aby przetworzyć zmienne promptów.
+5. Jeśli twój szablon zawiera zmienne promptów, sekcja Interpretera będzie widoczna, gdy [[Wycinanie stron internetowych|wycinasz stronę]]. Kliknij **Wyślij zapytanie**, aby przetworzyć zmienne promptów.
 
 ## Jak to działa
 
-Gdy Interpreter jest włączony *i* Twój szablon zawiera [[Zmienne#Zmienne promptów|zmienne promptów]], w oknie rozszerzenia wyświetlana jest nowa sekcja Interpretera, nad przyciskiem **Zapisz w Obsidian**. Ta sekcja pozwala wybrać model i uruchomić Interpretera dla bieżącej strony.
+Gdy Interpreter jest włączony *i* twój szablon zawiera [[Zmienne#Zmienne promptów|zmienne promptów]], w oknie rozszerzenia wyświetlana jest nowa sekcja Interpretera, nad przyciskiem **Zapisz w Obsidian**. Ta sekcja pozwala wybrać model i uruchomić Interpretera dla bieżącej strony.
 
-Po kliknięciu **wyślij zapytanie** Interpreter wysyła kontekst strony do wybranego modelu wraz ze *wszystkimi* promptami z szablonu w jednym żądaniu. W zależności od wybranego operatora modelu może to być wywołanie zewnętrzne lub lokalne na Twoim urządzeniu. Model ocenia Twoje prompty w kontekście strony i zwraca odpowiedzi. Interpreter następnie zastępuje zmienne promptów danymi odpowiedzi.
+Po kliknięciu **Wyślij zapytanie** Interpreter wysyła kontekst strony do wybranego modelu wraz ze *wszystkimi* promptami z szablonu w jednym żądaniu. W zależności od wybranego dostawcy modelu może to być wywołanie zewnętrzne lub lokalne na twoim urządzeniu. Model ocenia twoje prompty w kontekście strony i zwraca odpowiedzi. Interpreter następnie zastępuje zmienne promptów danymi odpowiedzi.
 
 Cały proces może trwać od milisekund do ponad 30 sekund, w zależności od używanego modelu i ilości przetwarzanych danych.
 
@@ -62,13 +62,13 @@ Spowoduje to uruchomienie Interpretera tylko na elemencie `#main` strony interne
 ## Modele
 
 > [!warning] Prywatność
-> Korzystając z zewnętrznego operatora modelu, akceptujesz jego warunki i politykę prywatności. Żądania Interpretera są wysyłane bezpośrednio do wybranego operatora. Obsidian nie zbiera ani nie przechowuje żadnych danych o Twoich żądaniach.
+> Korzystając z zewnętrznego dostawcy modelu, akceptujesz jego warunki i politykę prywatności. Żądania Interpretera są wysyłane bezpośrednio do wybranego dostawcy. Obsidian nie zbiera ani nie przechowuje żadnych danych o twoich żądaniach.
 
-### Wstępnie skonfigurowani operatorzy
+### Wstępnie skonfigurowani dostawcy
 
-Interpreter zawiera kilku wstępnie skonfigurowanych operatorów. Aby korzystać z tych operatorów, potrzebujesz klucza API, który możesz uzyskać, logując się na konto operatora. Musisz również zdecydować, których modeli użyć.
+Interpreter zawiera kilku wstępnie skonfigurowanych dostawców. Aby korzystać z tych dostawców, potrzebujesz klucza API, który możesz uzyskać, logując się na konto dostawcy. Musisz również zdecydować, których modeli użyć.
 
-| Operator           | Klucz&nbsp;API                                              | Modele                                                                               |
+| Dostawca           | Klucz&nbsp;API                                              | Modele                                                                               |
 | ------------------ | ----------------------------------------------------------- | ------------------------------------------------------------------------------------ |
 | Anthropic          | [Klucz&nbsp;API](https://console.anthropic.com/settings/keys) | [Modele](https://docs.anthropic.com/en/docs/about-claude/models)                     |
 | Azure&nbsp;OpenAI  | [Klucz&nbsp;API](https://oai.azure.com/portal/)               | [Modele](https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models) |
@@ -86,14 +86,14 @@ Interpreter zawiera kilku wstępnie skonfigurowanych operatorów. Aby korzystać
 
 Ogólnie zalecamy używanie małych modeli z Web Clipper, ponieważ są szybsze i działają wystarczająco dokładnie w tym zastosowaniu. Przykłady mniejszych modeli to **Anthropic Claude Haiku**, **Google Gemini Flash**, **Llama** z parametrami 3B lub 8B, lub seria modeli **OpenAI Mini**.
 
-### Niestandardowi operatorzy i modele
+### Własni dostawcy i modele
 
-Aby dodać niestandardowego operatora i/lub model, przejdź do **[[Ustawienia]]** Web Clipper → **Interpreter**:
+Aby dodać własnego dostawcę lub model, przejdź do **[[Ustawienia]]** Web Clipper → **Interpreter**:
 
-- **Dodaj operatora** aby skonfigurować wstępnie zdefiniowanych i niestandardowych operatorów.
-- **Dodaj model** aby skonfigurować wstępnie zdefiniowane i niestandardowe modele.
+- **Dodaj dostawcę**, aby skonfigurować wstępnie zdefiniowanych i własnych dostawców.
+- **Dodaj model**, aby skonfigurować wstępnie zdefiniowane i własne modele.
 
-Dodając niestandardowego operatora, zalecamy użycie jego endpointu chat completions jako **Adres URL** — zazwyczaj kończy się on na `/chat/completions`.
+Gdy dodajesz własnego dostawcę, w polu **Bazowy adres URL** podaj jego endpoint chat completions. Zazwyczaj kończy się on na `/chat/completions`.
 
 ### Modele lokalne
 
@@ -101,11 +101,11 @@ Interpreter może korzystać z modeli lokalnych, które zapewniają większą pr
 
 #### Ollama
 
-[Ollama](https://ollama.com/) pozwala uruchamiać modele językowe lokalnie i prywatnie na Twoim urządzeniu.
+[Ollama](https://ollama.com/) pozwala uruchamiać modele językowe lokalnie i prywatnie na twoim urządzeniu.
 
-Po pobraniu i zainstalowaniu Ollama dodaj Ollama za pomocą **Dodaj operatora** w ustawieniach Interpretera. Ollama nie wymaga klucza API. Następnie wybierz model z [listy modeli](https://ollama.com/search). Na przykład, jeśli chcesz użyć [Llama 3.2](https://ollama.com/library/llama3.2), kliknij **Dodaj model**, a następnie:
+Po pobraniu i zainstalowaniu Ollama dodaj Ollama za pomocą **Dodaj dostawcę** w ustawieniach Interpretera. Ollama nie wymaga klucza API. Następnie wybierz model z [listy modeli](https://ollama.com/search). Na przykład, jeśli chcesz użyć [Llama 3.2](https://ollama.com/library/llama3.2), kliknij **Dodaj model**, a następnie:
 
-- **Operator:** Ollama
+- **Dostawca:** Ollama
 - **Wyświetlana nazwa:** Llama 3.2, tę wartość można dostosować.
 - **ID modelu:** `llama3.2`, musi dokładnie odpowiadać ID modelu z Ollama.
 
@@ -113,7 +113,7 @@ Po pobraniu i zainstalowaniu Ollama dodaj Ollama za pomocą **Dodaj operatora** 
 
 Aby umożliwić rozszerzeniu przeglądarki interakcję z Ollama, musisz [dać mu wyraźne uprawnienia](https://github.com/ollama/ollama/issues/2308) podczas uruchamiania serwera, w przeciwnym razie zobaczysz błąd `403`.
 
-Zamknij aplikację Ollama i uruchom następujące polecenie w terminalu. Protokół należy zmienić na protokół rozszerzenia Twojej przeglądarki, jeśli nie używasz Chrome lub Firefox.
+Zamknij aplikację Ollama i uruchom następujące polecenie w terminalu. Protokół należy zmienić na protokół rozszerzenia twojej przeglądarki, jeśli nie używasz Chrome lub Firefox.
 
 ```
 OLLAMA_ORIGINS=moz-extension://*,chrome-extension://*,safari-web-extension://* ollama serve
