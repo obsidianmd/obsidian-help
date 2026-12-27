@@ -1,7 +1,7 @@
 ---
 permalink: plugins/workspaces
 ---
-Obszary robocze to [[Wbudowane wtyczki|wbudowana wtyczka]], która pozwala zarządzać i przełączać się między różnymi układami aplikacji w zależności od zadania, na przykład prowadzenie dziennika, czytanie lub pisanie.
+Obszary robocze to [[Wbudowane wtyczki|wbudowana wtyczka]], która pozwala zarządzać różnymi układami aplikacji i przełączać się między nimi w zależności od zadania, na przykład prowadzenia dziennika, czytania lub pisania.
 
 Obszar roboczy zawiera informacje o otwartych plikach i kartach oraz szerokości i widoczności każdego panelu bocznego.
 

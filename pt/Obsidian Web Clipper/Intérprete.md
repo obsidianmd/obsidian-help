@@ -57,7 +57,7 @@ Para definir um contexto mais direcionado, use [[Variáveis#Variáveis de seleto
 {{selectorHtml:#main}}
 ```
 
-Isto executaria o Interpreter apenas no elemento `#main` de uma página web, se existir. [[Filtros#Processamento HTML|Filtros de processamento HTML]] como `remove_html`, `strip_tags` e `strip_attr` podem ser úteis para reduzir ainda mais o comprimento do contexto e acelerar o processamento.
+Isto executaria o Interpreter apenas no elemento `#main` de uma página web, se existir. [[Filtros#Processamento de HTML|Filtros de processamento HTML]] como `remove_html`, `strip_tags` e `strip_attr` podem ser úteis para reduzir ainda mais o comprimento do contexto e acelerar o processamento.
 
 ## Modelos
 

@@ -16,7 +16,7 @@ Zakúpili ste si Obsidian Sync a ste pripravení začať. Tento sprievodca vám 
 
 V tejto časti vytvoríte nový [[Lokálne a vzdialené trezory|vzdialený trezor]] a prepojíte ho s existujúcim lokálnym trezorom. Na tento účel nemusíte vytvárať nový, prázdny lokálny trezor.
 
-> [!info] Je váš aktuálny trezor v priečinku iCloud, OneDrive, Dropbox alebo inej synchronizačnej služby? Ak **áno**, alebo si **nie ste istí**, prečítajte si prosím [[Často kladené otázky#Môžem používať synchronizáciu treťou stranou spolu s Obsidian Sync?|toto]] a [[Prechod na Obsidian Sync]] pred pokračovaním.
+> [!info] Je váš aktuálny trezor v priečinku iCloud, OneDrive, Dropbox alebo inej synchronizačnej služby? Ak **áno**, alebo si **nie ste istí**, prečítajte si prosím [[Často kladené otázky#Môžem používať synchronizáciu treťou stranou s Obsidian Sync?|toto]] a [[Prechod na Obsidian Sync]] pred pokračovaním.
 
 **Predpoklady**
 

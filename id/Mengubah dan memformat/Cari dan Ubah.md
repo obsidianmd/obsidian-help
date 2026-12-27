@@ -8,15 +8,15 @@ Gunakan cari dan ganti untuk mencari di dalam catatan yang aktif. Untuk mencari 
 
 ## Membuka cari dan ganti
 
-- Untuk mencari teks di catatan yang aktif, buka [[Palet perintah]] dan pilih **Cari di dalam berkas**.
-- Untuk mencari dan mengganti teks di catatan yang aktif, pilih **Cari dan ganti di dalam berkas** dari palet perintah.
-- Anda juga dapat memilih **Opsi lain** ![[lucide-more-horizontal.svg#icon]] di catatan, lalu pilih **Cari...** atau **Ganti...**. Lihat [[Menu opsi lain]].
+- Untuk mencari teks di catatan yang aktif, buka [[Palet perintah]] dan pilih **Cari dalam tampilan**.
+- Untuk mencari dan mengganti teks di catatan yang aktif, pilih **Cari dan ganti di dalam catatan** dari Palet perintah.
+- Anda juga dapat memilih **Opsi lain** ![[lucide-more-horizontal.svg#icon]] di catatan, lalu pilih **Cari dalam catatan**. Untuk mengganti teks dari sana, pilih **Cari dan ganti** di bilah pencarian, atau **Cari atau ganti** di seluler. Lihat [[Menu opsi lain]].
 
 > [!tip]- Pintasan keyboard
 > Berikut adalah pintasan keyboard bawaan.
 >
-> - `Ctrl+F` (Windows dan Linux) atau `Command+F` (macOS) untuk **Cari di dalam berkas**.
-> - `Ctrl+H` (Windows dan Linux) atau `Command+Option+F` (macOS) untuk **Cari dan ganti di dalam berkas**.
+> - `Ctrl+F` (Windows dan Linux) atau `Command+F` (macOS) untuk **Cari dalam tampilan**.
+> - `Ctrl+H` (Windows dan Linux) atau `Command+Option+F` (macOS) untuk **Cari dan ganti di dalam catatan**.
 >
 > Anda dapat mengubahnya di [[Pintasan]].
 
@@ -26,6 +26,8 @@ Gunakan cari dan ganti untuk mencari di dalam catatan yang aktif. Untuk mencari 
 2. Masukkan teks yang ingin Anda cari.
 3. Pilih **Sebelumnya** atau **Berikutnya** untuk berpindah antar kecocokan.
 4. Pilih **Cari semua** untuk memilih setiap kecocokan di catatan yang aktif.
+
+Pencarian mengabaikan aksen, sehingga `cafe` juga menemukan `café`.
 
 ## Mengganti kecocokan
 

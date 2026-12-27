@@ -1,13 +1,13 @@
 ---
 permalink: bases/views/list
 ---
-Daftar adalah jenis [[Tampilan|tampilan]] yang dapat Anda gunakan di [[Pengenalan Basis|Basis]].
+Daftar adalah jenis [[Bases/Tampilan|tampilan]] yang dapat Anda gunakan di [[Pengenalan Basis|Basis]].
 
 Pilih ![[lucide-list.svg#icon]]  **Daftar** dari menu tampilan untuk menampilkan file sebagai [[Sintaksis format dasar#Daftar|daftar]] dengan penanda berpoin atau bernomor.
 
 ## Pengaturan
 
-Pengaturan tampilan daftar dapat dikonfigurasi di [[Tampilan#Pengaturan tampilan|Pengaturan tampilan]].
+Pengaturan tampilan daftar dapat dikonfigurasi di [[Bases/Tampilan#Pengaturan tampilan|Pengaturan tampilan]].
 
 - Penanda: poin, angka, atau tidak ada
 - Indentasi properti

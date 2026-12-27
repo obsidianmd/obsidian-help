@@ -5,7 +5,7 @@ Obsidianissa on monia tapoja raahata ja pudottaa elementtejä. Tämä koskee vä
 
 ### Välilehtien raahaaminen
 
-- Voit [[Välilehdet#Järjestä välilehdet|järjestää välilehtiä]] ja jakaa välilehtiryhmiä pääsisältöalueella ja [[Sivupalkki|sivupalkeissa]].
+- Voit [[Välilehdet#Järjestä välilehtiä|järjestää välilehtiä]] ja jakaa välilehtiryhmiä pääsisältöalueella ja [[Sivupalkki|sivupalkeissa]].
 
 ### Raahauksen lähteet
 

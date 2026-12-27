@@ -11,7 +11,7 @@ Selectează ![[lucide-table.svg#icon]]  **Tabel** din meniul de vizualizare pent
 
 ## Setări
 
-Setările vizualizării de tip tabel pot fi configurate în [[Afișaje#View settings|Setările vizualizării]].
+Setările vizualizării de tip tabel pot fi configurate în [[Afișaje#Setările vizualizării|Setările vizualizării]].
 
 ### Înălțimea rândului
 
@@ -29,7 +29,7 @@ Rezumatele sunt asociate vizualizării, nu bazei. Fiecare vizualizare poate afi�
 2. Selectează ![[lucide-calculator.svg#icon]] **Rezumă…**.
 3. Alege una dintre funcțiile de rezumat incluse implicit, sau selectează ![[lucide-square-function.svg#icon]] **Adaugă rezumat** pentru a-ți defini propria funcție.
 
-Rezumatul apare în partea de jos a coloanei. Când rezultatele sunt [[Afișaje#Sort and group results|grupate]], rezumatul pentru fiecare grup este afișat în partea de sus a grupului.
+Rezumatul apare în partea de jos a coloanei. Când rezultatele sunt [[Afișaje#Sortarea și gruparea rezultatelor|grupate]], rezumatul pentru fiecare grup este afișat în partea de sus a grupului.
 
 Odată adăugată bara de rezumat, poți adăuga mai multe rezumate pentru alte coloane dând clic pe celula de rezumat. Bara de rezumat este ascunsă dacă toate rezumatele sunt eliminate.
 

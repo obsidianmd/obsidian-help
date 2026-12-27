@@ -2,7 +2,7 @@
 permalink: community-directory
 description: Ce afișează pagina publică de prezentare a unui plugin sau a unei teme în directorul comunității Obsidian.
 ---
-Fiecare modul și temă are o pagină publică de prezentare în [Directorul comunității Obsidian](https://community.obsidian.md). Selectează un modul din [[Module comunitare#Răsfoiește modulele comunitare|Răsfoiește]], sau o temă din [[Teme#Răsfoiește temele|Răsfoiește]], în Obsidian, sau navighează direct pe [community.obsidian.md](https://community.obsidian.md), pentru a deschide pagina de prezentare.
+Fiecare modul și temă are o pagină publică de prezentare în [Directorul comunității Obsidian](https://community.obsidian.md). Selectează un modul din [[Module comunitare#Răsfoiți modulele comunității|Răsfoiește]], sau o temă din [[Teme#Răsfoiți temele|Răsfoiește]], în Obsidian, sau navighează direct pe [community.obsidian.md](https://community.obsidian.md), pentru a deschide pagina de prezentare.
 
 Această pagină te va ajuta să înțelegi ce face fiecare secțiune, din perspectiva unui utilizator Obsidian.
 

@@ -23,7 +23,7 @@ Pentru a crea o notă nouă în locația implicită pentru note noi:
 2. Scrie numele notei, apoi apasă `Enter`.
 
 > [!tip]- Schimbă locația implicită
-> Poți schimba locația implicită pentru note noi sub **[[Setări|Setări]] → [[Setări#Files and links|Fișiere și legături]] → [[Setări#Default location for new notes|Locația implicită pentru note noi]]**.
+> Poți schimba locația implicită pentru note noi sub **[[Setări|Setări]] → [[Setări#Fișiere și legături|Fișiere și legături]] → [[Setări#Alegeți locul implicit al unei note noi|Locația implicită pentru note noi]]**.
 
 Pentru a crea o notă nouă într-un director anume:
 
@@ -76,14 +76,14 @@ Pentru a restrânge toate directoarele:
 1. Dă clic dreapta pe fișierul pe care vrei să-l ștergi, apoi selectează **Delete**.
 2. Dacă ți se cere să confirmi că vrei să ștergi fișierul, selectează **Delete**.
 
-Pentru mai multe informații, consultă [[Gestionează notițele#Delete a note|Șterge o notă]].
+Pentru mai multe informații, consultă [[Gestionează notițele#Ștergeți o notă|Șterge o notă]].
 
 ## Redenumește un fișier sau un director
 
 1. Dă clic dreapta pe fișierul pe care vrei să-l redenumești, apoi selectează **Rename**.
 2. Scrie noul nume, apoi apasă `Enter`.
 
-Pentru mai multe informații, consultă [[Gestionează notițele#Rename a note|Redenumește o notă]].
+Pentru mai multe informații, consultă [[Gestionează notițele#Redenumiți o notă|Redenumește o notă]].
 
 ## Mută un fișier sau un director
 
@@ -110,11 +110,11 @@ Dă clic dreapta pe un fișier sau un director din Exploratorul de fișiere.
 **Fișiere**
 
 - **Open in new tab** și **Open to the right** deschid fișierul într-o filă nouă sau într-un panou în dreapta.
-- **Open in new window** deschide fișierul în propria fereastră. Vezi [[Ferestre pop-out]].
+- **Open in new window** deschide fișierul în propria fereastră. Vezi [[Ferestre desprinse|Ferestre pop-out]].
 - **Duplicate** creează o copie a fișierului.
 - **Move file to...** mută fișierul într-un alt director. Vezi [[#Mută un fișier sau un director]].
-- **Bookmark...** adaugă fișierul la marcajele tale. Necesită modulul Bookmarks. Vezi [[Marcaje#Add a bookmark]].
-- **Merge entire file with...** combină nota cu alta. Necesită modulul Note composer. Vezi [[Compozitor de notițe#Merge notes]].
+- **Bookmark...** adaugă fișierul la marcajele tale. Necesită modulul Bookmarks. Vezi [[Marcaje#Adaugă un marcaj]].
+- **Îmbină fișierul cu...** combină nota cu alta. Necesită modulul Note composer. Vezi [[Compozitor de notițe#Îmbină note]].
 - **Publish current file** publică nota pe site-ul tău. Necesită Obsidian Publish. Vezi [[Introducere în Obsidian Publish|Publish]].
 - **Copy path** copiază locația fișierului ca URL Obsidian, din directorul seifului sau din rădăcina sistemului.
 - **Open version history** afișează versiunile anterioare ale fișierului. Necesită un abonament activ Obsidian Sync. Vezi [[Istoricul versiunilor]].

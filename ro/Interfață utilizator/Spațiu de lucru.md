@@ -12,22 +12,22 @@ Spațiul de lucru este containerul principal pentru toate componentele care alc�
 
 În aplicația desktop Obsidian, spațiul de lucru include:
 
-- [[Panglică]], care rulează vertical pe partea stângă a aplicației
+- [[Panglică]], care rulează vertical pe partea stângă a aplicației când este activată
 - [[Bara laterală|Bare laterale]] pe partea stângă și dreaptă (pot fi restrânse)
-    - [[Bara laterală#Tab groups|Grupurile de file din bara laterală]] (pot fi împărțite vertical)
-    - [[Bara laterală#Tabs|Filele din bara laterală]]
-- [[File#Organize your tabs and windows|Grupuri de file]] în zona principală de conținut (pot fi împărțite vertical sau orizontal)
+    - [[Bara laterală#Grupuri de file|Grupurile de file din bara laterală]] (pot fi împărțite vertical)
+    - [[Bara laterală#File|Filele din bara laterală]]
+- [[File#Organizarea filelor și ferestrelor|Grupuri de file]] în zona centrală de conținut (pot fi împărțite vertical sau orizontal)
     - [[File]]
-    - [[Meniul Mai multe opțiuni]] în colțul din dreapta sus al fiecărei însemnări
+    - [[Meniul Mai multe opțiuni]] în colțul din dreapta sus al fiecărei note
 - [[Bara de status]] în colțul din dreapta jos
 
 ## Mobil
 
 În aplicația mobilă Obsidian, spațiul de lucru include:
 
-- [[File]], gestionate din contorul de file din [[Aplicația mobilă#Navigation bar|Bara de navigare]]
-- [[Meniul Mai multe opțiuni#Mobil|Meniul Mai multe opțiuni]] pentru însemnarea activă
+- [[File]], gestionate din bara de navigare pe telefoane sau din partea de sus a ecranului pe tablete
+- [[Meniul Mai multe opțiuni#Mobil|Meniul Mai multe opțiuni]] pentru nota activă
 - [[Bara laterală|Bare laterale]] (deschise folosind gesturi de glisare la stânga și la dreapta)
-- [[Aplicația mobilă#Navigation bar|Bara de navigare]] din partea de jos a ecranului
-- [[Panglică|Meniul panglicii]] în bara de navigare (conține acțiuni personalizabile)
-- [[Aplicația mobilă|Bara de instrumente a editorului]] deasupra tastaturii atunci când editați
+- [[Navigare#Bara de navigare|Bara de navigare]] din partea de jos a ecranului pe telefoane
+- [[Panglică]] în partea stângă pe tablete
+- [[Tastatură#Bara de instrumente a editorului|Bara de instrumente a editorului]] deasupra tastaturii atunci când editați

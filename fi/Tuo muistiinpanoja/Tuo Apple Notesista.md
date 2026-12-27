@@ -14,12 +14,16 @@ Tarvitset virallisen Obsidianin [[Tuontityökalu]]-lisäosan, jonka voit [asenta
 1. Avaa **[[Asetukset]]**.
 2. Siirry kohtaan **Yhteisön lisäosat** ja [asenna Tuontityökalu](obsidian://show-plugin?id=obsidian-importer).
 3. Ota Tuontityökalu käyttöön.
-4. Avaa **Tuontityökalu** komentovalikosta tai nauhavalikosta.
-5. Valitse **Muotoilu**-kohdasta **Apple Notes**.
-6. Napsauta **Tuo**.
-7. Napsauta **Avaa** ponnahdusikkunassa, jonka otsikko on `Select the "group.com.apple.notes" folder to allow Obsidian to read Apple Notes data`.
-8. Odota, kunnes tuonti on valmis.
-9. Valmista tuli!
+4. Avaa Tuontityökalu asetuksista tai [[Komentovalikko|komentovalikosta]].
+5. Valitse **Tiedostomuoto**-kohdasta **Apple Notes**.
+6. Valitse **Tuo**.
+7. Valitse **Avaa** ponnahdusikkunassa, jonka otsikko on `Select the "group.com.apple.notes" folder to allow Obsidian to read Apple Notes data`.
+8. Tarkista luotu malline ja esikatsele esimerkkejä muistiinpanoistasi.
+9. Valitse **Tuo** ja odota, kunnes tuonti on valmis.
+
+## Tuotujen muistiinpanojen mukauttaminen
+
+Ennen tuonnin aloittamista Tuontityökalu näyttää valitsemiesi Apple Notes -muistiinpanojen pohjalta luodun esikatselun. Voit muokata luotua mallinetta, määreitä ja muistiinpanon nimeä tai valita Markdown-mallineen holvistasi. Katso [[Tuontimallineet]].
 
 ## Tuettu sisältö
 
@@ -36,11 +40,14 @@ Apple tallentaa skannaukset useissa eri muodoissa riippuen siitä, miten ne on l
 * Uudemmilla macOS- tai iOS-versioilla luodut tai katsellut skannaukset viedään yleensä rajattuina kuvina.
 * Skannaukset, joita on muokattu iOS 17:ssä esitellyillä ominaisuuksilla, viedään yleensä PDF-tiedostoina.
 
-## Vaihtoehtoiset vientimenetelmät
+## Mallineet
 
-Apple ei tarjoa natiivia vaihtoehtoa muistiinpanojen viemiseen. Saatavilla on kuitenkin useita kolmannen osapuolen työkaluja, kuten Chintan Ghaten [Exporter](https://apps.apple.com/us/app/exporter/id1099120373). Huomioithan, että useimmat työkalut ovat rajallisia sen suhteen, mitä tietoja ne vievät Apple Notesista, eivätkä ne välttämättä tuota yhteensopivinta mahdollista tulostetta. Nämä työkalut toimivat parhaiten, jos Apple Notes -muistiinpanosi ovat pääasiassa pelkkää tekstiä ja sisältävät vähän liitteitä tai erikoisominaisuuksia, kuten piirroksia ja skannauksia.
+[[Tuontimallineet|Tuontimallineilla]] voit määrittää tarkasti, miten Apple Notes -tietosi tuodaan.
 
-Käyttämästäsi työkalusta riippuen vienti voi olla Markdown- tai HTML-muodossa. Noudata ohjeita sen mukaan, mihin tiedostomuotoon veit tietosi:
+![[Tuontimallineet#Muuttujat]]
 
-- [[Tuo HTML-tiedostoja]]
-- [[Tuo Markdown-tiedostoja]]
+Lisäksi Apple Notes tarjoaa seuraavan muuttujan.
+
+| Muuttuja       | Kuvaus                        |
+| -------------- | ----------------------------- |
+| `{{isPinned}}` | Onko muistiinpano kiinnitetty. |

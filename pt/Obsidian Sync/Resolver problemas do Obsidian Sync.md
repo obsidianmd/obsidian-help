@@ -55,7 +55,7 @@ Notas de reunião (Conflicted copy MeuMacBook2 202411281430).md
 O ficheiro de conflito contém as alterações do dispositivo onde o conflito foi detetado. O ficheiro original mantém a versão remota. Pode comparar ambos os ficheiros e mesclar o conteúdo manualmente.
 
 > [!info]+ Consulte o registo de sincronização
-> Para verificar quando ocorreram conflitos, abra o [[Ícone de estado e mensagens#Atividade do Sync|Registo de sincronização]]. Filtre por "Merge Conflicts" ou pesquise por "Conflict".
+> Para verificar quando ocorreram conflitos, abra o [[Ícone de estado e mensagens#Registo de atividade do Sync|Registo de sincronização]]. Filtre por "Merge Conflicts" ou pesquise por "Conflict".
 
 ### O Sync eliminou uma nota que acabei de criar em dois dispositivos
 

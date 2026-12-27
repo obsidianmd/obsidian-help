@@ -7,7 +7,7 @@ Nếu bạn muốn tham chiếu một tệp bằng các tên khác nhau, hãy c�
 
 Sử dụng bí danh cho những thứ như từ viết tắt, biệt danh, hoặc để tham chiếu đến một ghi chú bằng ngôn ngữ khác.
 
-Nếu bạn chỉ muốn thay đổi cách một liên kết hiển thị ở một nơi, hãy xem cách [[Liên kết nội bộ#Thay đổi văn bản hiển thị liên kết|Thay đổi văn bản hiển thị liên kết]] thay vào đó.
+Nếu bạn chỉ muốn thay đổi cách một liên kết hiển thị ở một nơi, hãy xem cách [[Liên kết nội bộ#Thay đổi văn bản hiển thị của liên kết|Thay đổi văn bản hiển thị liên kết]] thay vào đó.
 
 ![[Liên kết nội bộ#^callout-internal-links-link-text]]
 

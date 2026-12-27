@@ -44,4 +44,4 @@ Snímky obnovy súboru zvyčajne zaberajú minimálne miesto na disku, pretože 
 
 - **Režim uzamknutia Apple**: Táto funkcia nie je dostupná na zariadeniach Apple so zapnutým [režimom uzamknutia](https://support.apple.com/en-us/105120), pokiaľ Obsidian nemá výnimku.
 - **Typy súborov**: Pomocou Obnovy súboru je možné obnoviť iba súbory `.md` a `.canvas`.
-- **Umiestnenie trezora**: Ak presuniete trezor na iné miesto bez použitia [[Spravovať trezory#Presunutie trezora do iného priečinka|prepínača trezorov]], existujúce snímky nemusia byť dostupné.
+- **Umiestnenie trezora**: Ak presuniete trezor na iné miesto bez použitia [[Spravovať trezory#Presunutie trezoru do iného priečinka|prepínača trezorov]], existujúce snímky nemusia byť dostupné.

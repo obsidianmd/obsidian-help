@@ -2,7 +2,7 @@
 permalink: plugins/file-explorer
 publish: true
 mobile: true
-description: Eksplorator plików to podstawowa wtyczka umożliwiająca zarządzanie plikami i folderami w sejfie.
+description: Eksplorator plików to wbudowana wtyczka umożliwiająca zarządzanie plikami i folderami w sejfie.
 ---
 Eksplorator plików to [[Wbudowane wtyczki|wbudowana wtyczka]], która pozwala zarządzać plikami i folderami w twoim sejfie. Możesz przeglądać notatki i inne [[Obsługiwane formaty plików]] w swoim sejfie oraz wykonywać wiele typowych operacji na plikach:
 
@@ -53,7 +53,7 @@ Gdy otworzysz notatkę, Eksplorator plików może automatycznie przewinąć do n
 
 Aby przełączyć automatyczne ujawnianie:
 
-- Wybierz **Automatyczne ujawnianie aktywnego pliku** ![[lucide-gallery-vertical.svg#icon]] u góry Eksploratora plików.
+- Wybierz **Automatycznie pokazuj aktywny plik** ![[lucide-gallery-vertical.svg#icon]] u góry Eksploratora plików.
 
 Po włączeniu Eksplorator plików będzie automatycznie podążać za aktywną notatką i ją ujawniać.
 
@@ -112,8 +112,8 @@ Kliknij prawym przyciskiem myszy plik lub folder w Eksploratorze plików.
 - **Duplikuj** tworzy kopię pliku.
 - **Przenieś plik do...** przenosi plik do innego folderu. Zobacz [[#Przenoszenie pliku lub folderu]].
 - **Dodaj do ulubionych...** dodaje plik do ulubionych. Wymaga wtyczki Ulubione. Zobacz [[Ulubione#Dodawanie do ulubionych|Dodawanie do ulubionych]].
-- **Scal cały plik z...** łączy notatkę z inną. Wymaga wtyczki Edytor notatek. Zobacz [[Edytor notatek#Scalanie notatek|Scalanie notatek]].
-- **Opublikuj aktywny plik** publikuje notatkę na twojej stronie. Wymaga Obsidian Publish. Zobacz [[Wprowadzenie do Obsidian Publish|Publish]].
+- **Scal plik z...** łączy notatkę z inną. Wymaga wtyczki Edytor notatek. Zobacz [[Edytor notatek#Scalanie notatek|Scalanie notatek]].
+- **Opublikuj aktywny plik** publikuje notatkę w twojej witrynie. Wymaga Obsidian Publish. Zobacz [[Wprowadzenie do Obsidian Publish|Publish]].
 - **Kopiuj ścieżkę** kopiuje lokalizację pliku jako adres URL Obsidian, ze ścieżką z folderu sejfu lub z katalogu głównego systemu.
 - **Otwórz historię wersji** pokazuje wcześniejsze wersje pliku. Wymaga aktywnej subskrypcji Obsidian Sync. Zobacz [[Historia wersji]].
 - **Otwórz w aplikacji domyślnej** otwiera plik w aplikacji, której komputer używa dla danego typu pliku.

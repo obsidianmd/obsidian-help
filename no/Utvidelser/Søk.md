@@ -4,9 +4,11 @@ publish: true
 mobile: true
 description: Søk er en kjerneplugin som hjelper deg med å finne data i Obsidian-hvelvet ditt ved å bruke søkeord og operatorer for å begrense resultatene.
 ---
-Søk er en [[Kjerneutvidelser|kjerneutvidelse]] som hjelper deg med å finne data i Obsidian-hvelvet ditt ved å bruke søketermer og operatorer for å begrense resultatene.
+Søk er et [[Kjerneutvidelser|grunntillegg]] som hjelper deg med å finne data i Obsidian-hvelvet ditt ved å bruke søketermer og operatorer for å begrense resultatene.
 
-Som standard finner du Søk i venstre sidefelt ![[lucide-search.svg#icon]]. Du kan også åpne Søk ved å trykke `Ctrl+Shift+F` (Windows/Linux) eller `Command+Shift+F` (macOS).
+Som standard finner du Søk i venstre sidepanel ![[lucide-search.svg#icon]]. Du kan også åpne Søk ved å trykke `Ctrl+Shift+F` (Windows/Linux) eller `Command+Shift+F` (macOS).
+
+Bruk [[Finn og erstatt]] for å søke bare i det aktive notatet.
 
 - **Søk i valgt tekst**: Hvis du markerer tekst i redigeringsprogrammet og åpner Søk med hurtigtasten, viser Søk deg søkeresultatene for den markerte teksten.
 - **Søk i nylige søketermer**: Åpne Søk med en tom søketerm for å liste opp nylige søketermer. Klikk på en av dem for å bruke søketermen igjen.
@@ -21,9 +23,9 @@ En søketerm er ordet eller frasen du skriver inn i søkefeltet. Å lære seg å
 > [!tip]- Søke i stier og filnavn
 > Som standard kan du bare søke i stier og filnavn for notater og Canvas-filer. For å søke etter en sti eller et filnavn for en hvilken som helst fil i hvelvet, bruk `path`- eller `file`-operatoren.
 
-Hvert ord i søketermen matches uavhengig i hver fil. For å søke etter en eksakt frase, omslutter du den med anførselstegn, for eksempel `"star wars"`. For å søke etter tekst med anførselstegn innenfor en eksakt frase, kan du _escape_ anførselstegnene ved å legge til en omvendt skråstrek (`\`) foran anførselstegnet, for eksempel `"they said \"hello\" to each other"`.
+Hvert ord i søketermen matches uavhengig i hver fil. For å søke etter en eksakt frase, omslutter du den med anførselstegn, for eksempel `"star wars"`. For å søke etter tekst med anførselstegn innenfor en eksakt frase, kan du _maskere_ anførselstegnene ved å legge til en omvendt skråstrek (`\`) foran anførselstegnet, for eksempel `"they said \"hello\" to each other"`.
 
-Du kan kontrollere om resultatene skal inneholde _alle_ ordene i søketermen, eller _et av_ ordene:
+Du kan kontrollere om resultatene skal inneholde _alle_ ordene i søketermen, eller _minst ett av_ ordene:
 
 - `meeting work` returnerer filer som inneholder både `meeting` og `work`.
 - `meeting OR work` returnerer filer som inneholder enten `meeting` eller `work`.
@@ -53,8 +55,8 @@ For å filtrere resultater ved hjelp av mindre enn (`<`) og større enn (`>`) op
 - `meeting [duration:<5]` returnerer filer der meeting er til stede, og duration er mindre enn 5.
 - `meeting [duration:>5]` returnerer filer der meeting er til stede, og duration er større enn 5.
 
-> [!tip]- Forklar søketerm
-> Hvis du trenger å feilsøke en kompleks søketerm, kan du klikke på **Forklar søketerm** i Søk for en forklaring av søketermen din.
+> [!tip]- Forklar søkelogikk
+> For å feilsøke et komplekst søk, velg **Flere valg** ![[lucide-more-horizontal.svg#icon]] ved siden av søkefeltet, og velg deretter **Forklar søkelogikk**. På mobil finner du menyen ved siden av visningsvelgeren i sidepanelet.
 
 ## Søkeoperatorer
 
@@ -102,7 +104,7 @@ Både egenskap og verdi tillater underspørringer, som parenteser for gruppering
 
 ## Endre sensitivitet for store/små bokstaver
 
-Som standard skiller ikke søketermer mellom store og små bokstaver. Hvis du vil søke etter den eksakte bokstavstørrelsen i søketermen, velg **Skill mellom store og små bokstaver** ![[obsidian-icon-upper-lowercase.svg#icon]] inne i søkefeltet.
+Som standard skiller ikke søketermer mellom store og små bokstaver. Hvis du vil søke etter den eksakte bokstavstørrelsen i søketermen, velg **Skill mellom store og små bokstaver** ![[obsidian-icon-upper-lowercase.svg#icon]] inne i søkefeltet. Du finner også dette valget under **Flere valg** ![[lucide-more-horizontal.svg#icon]].
 
 Denne innstillingen kan slås av og på. Hvis ikonet **Skill mellom store og små bokstaver** er uthevet, betyr det at du for øyeblikket gjør et søk som skiller mellom store og små bokstaver.
 
@@ -110,16 +112,17 @@ Denne innstillingen kan slås av og på. Hvis ikonet **Skill mellom store og sm�
 
 1. Skriv inn en [[#Søketermer|søketerm]].
 2. Under søkefeltet, velg nedtrekkslisten til høyre.
-3. Velg sorteringsrekkefølgen du ønsker. Standard er "Sorter etter navn (A til Å)".
+3. Velg sorteringsrekkefølgen du ønsker. Standard er "Relevans".
 
 Følgende alternativer er tilgjengelige:
 
-- Sorter etter navn (A til Å)
-- Sort etter navn (Å til A)
-- Sorter etter redigeringstid (ny til gammel)
-- Sorter etter redigeringstid (gammel til ny)
-- Sorter etter opprettelsesstid (ny til gammel)
-- Sorter etter opprettelsesstid (gammel til ny)
+- Relevans
+- Filnavn (A til Å)
+- Filnavn (Å til A)
+- Endringstid (ny til gammel)
+- Endringstid (gammel til ny)
+- Opprettelsestid (ny til gammel)
+- Opprettelsestid (gammel til ny)
 
 ## Kopier søkeresultater
 
@@ -144,13 +147,15 @@ For mer informasjon om hvordan du skriver regulære uttrykk, se FreeCodeCamps [P
 
 ## Konfigurer søkeinnstillinger
 
-For å konfigurere Søk, velg **Søkeinnstillinger** ![[lucide-sliders-horizontal.svg#icon]] på høyre side av søkefeltet for å se bryterne.
+For å konfigurere Søk, velg **Flere valg** ![[lucide-more-horizontal.svg#icon]] ved siden av søkefeltet. På mobil finner du menyen ved siden av visningsvelgeren i sidepanelet.
 
 | Innstilling | Beskrivelse |
 |-------------------------|-----------------------------------------------------------------------------|
-| **Forklar søketerm** | Bryter ned søketermene og forklarer dem i ren tekst. |
-| **Lukk resultater** | Slår av og på om søkekonteksten skal vises. |
-| **Vis mer kontekst** | Utvider søkeresultatet for å vise mer tekst rundt treffet. |
+| **Skill mellom store og små bokstaver** | Finner bare tekst med samme bruk av store og små bokstaver. |
+| **Lukk resultater** | Skjuler teksten som samsvarer med søket, under hvert filnavn. |
+| **Vis mer kontekst** | Viser mer tekst rundt hvert treff. |
+| **Forklar søkelogikk** | Forklarer søketermen din i ren tekst. |
+| **Sorter** | Endrer [[#Endre sorteringsrekkefølge for resultater\|rekkefølgen på resultatene]]. |
 
 ## Bygg inn søkeresultater i et notat
 
@@ -162,6 +167,6 @@ embed OR search
 ```
 ````
 
-[[Introduksjon til Obsidian Publish|Obsidian Publish]] støtter ikke innebygde [[Publish-begrensninger#Søk|søkeresultater]]. For å se et live gjengitt eksempel, bruk kodeblokken ovenfor i hvelvet ditt.
+[[Introduksjon til Obsidian Publish|Obsidian Publish]] støtter ikke innebygde [[Publish-begrensninger#Søk|søkeresultater]]. Bruk kodeblokken ovenfor i hvelvet ditt for å se hvordan søkeresultatene vises.
 
 ![[search-query-rendered.png]]

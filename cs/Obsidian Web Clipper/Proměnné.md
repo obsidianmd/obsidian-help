@@ -30,9 +30,9 @@ Hlavní obsahová proměnná je `{{content}}`, která obsahuje obsah článku, n
 | `{{highlights}}`    | [[Zvýrazňovač\|Zvýrazněné části]] s textem a časovými značkami                 |
 | `{{image}}`         | URL obrázku pro sdílení na sociálních sítích                                   |
 | `{{language}}`      | Jazyk stránky                                                                  |
-| `{{model}}`         | Název modelu [[Překladač|Překladače]]                                          |
-| `{{modelId}}`       | ID modelu [[Překladač|Překladače]]                                             |
-| `{{modelProvider}}` | Poskytovatel modelu [[Překladač|Překladače]]                                   |
+| `{{model}}`         | Název modelu [[Překladač\|Překladače]]                                          |
+| `{{modelId}}`       | ID modelu [[Překladač\|Překladače]]                                             |
+| `{{modelProvider}}` | Poskytovatel modelu [[Překladač\|Překladače]]                                   |
 | `{{published}}`     | Datum publikování, lze formátovat pomocí filtru `date`                         |
 | `{{selection}}`     | Výběr ve formátu Markdown                                                      |
 | `{{selectionHtml}}` | Výběr ve formátu HTML                                                          |
@@ -101,7 +101,7 @@ Selektorové proměnné lze také používat přímo v [[Logika|logice šablon]]
 
 ## Proměnné Schema.org
 
-Schema proměnné umožňují extrahovat data z [schema.org](https://schema.org/) JSON-LD na stránce. Data schema.org lze také použít k automatickému [[Obsidian Web Clipper/Šablony#Schema.org matching|spuštění šablony]].
+Schema proměnné umožňují extrahovat data z [schema.org](https://schema.org/) JSON-LD na stránce. Data schema.org lze také použít k automatickému [[Obsidian Web Clipper/Šablony#Porovnávání schema.org|spuštění šablony]].
 
 - `{{schema:@Type:key}}` vrací hodnotu klíče ze schématu.
 - `{{schema:@Type:parent.child}}` vrací hodnotu vnořené vlastnosti.

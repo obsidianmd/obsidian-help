@@ -112,7 +112,7 @@ translation=Przykład
 
 [heading.bases/Formulas]
 original=Formulas
-translation=Wzory
+translation=Formuły
 
 [heading.bases/Properties]
 original=Properties
@@ -124,7 +124,7 @@ translation=Podsumowania
 
 [heading.bases/Default Summary Formulas]
 original=Default Summary Formulas
-translation=Domyślne wzory podsumowań
+translation=Domyślne formuły podsumowań
 
 [heading.bases/Views]
 original=Views
@@ -132,15 +132,15 @@ translation=Widoki
 
 [heading.bases/Note properties]
 original=Note properties
-translation=Właściwości notatki
+translation=Atrybuty notatki
 
 [heading.bases/File properties]
 original=File properties
-translation=Właściwości pliku
+translation=Atrybuty pliku
 
 [heading.bases/Access properties with `this`]
 original=Access properties with `this`
-translation=Dostęp do właściwości za pomocą `this`
+translation=Dostęp do atrybutów za pomocą `this`
 
 [heading.bases/Operators]
 original=Operators
@@ -248,7 +248,7 @@ translation=Ikony
 
 [heading.bases/Use a formula to define icons]
 original=Use a formula to define icons
-translation=Użyj wzoru do definiowania ikon
+translation=Użyj formuły do definiowania ikon
 
 [heading.bases/Colors]
 original=Colors
@@ -264,7 +264,7 @@ translation=Kafelki mapy
 
 [heading.bases/Useful links]
 original=Useful links
-translation=Przydatne linki
+translation=Przydatne łącza
 
 [heading.bases/Tips]
 original=Tips
@@ -336,15 +336,15 @@ translation=Szerokość kolumny
 
 [heading.formulas/What formulas can do]
 original=What formulas can do
-translation=Co potrafią wzory
+translation=Co potrafią formuły
 
 [heading.formulas/Create a formula property]
 original=Create a formula property
-translation=Tworzenie atrybutu wzoru
+translation=Tworzenie atrybutu formuły
 
 [heading.formulas/Write a formula]
 original=Write a formula
-translation=Pisanie wzoru
+translation=Pisanie formuły
 
 [heading.formulas/Reference properties]
 original=Reference properties
@@ -360,7 +360,7 @@ translation=Używanie funkcji
 
 [heading.formulas/Formula examples]
 original=Formula examples
-translation=Przykłady wzorów
+translation=Przykłady formuł
 
 [heading.formulas/Calculate a deadline]
 original=Calculate a deadline
@@ -396,7 +396,7 @@ translation=Typy danych
 
 [heading.formulas/Reference other formulas]
 original=Reference other formulas
-translation=Odwoływanie się do innych wzorów
+translation=Odwoływanie się do innych formuł
 
 [heading.properties/Add properties to a note]
 original=Add properties to a note
@@ -540,7 +540,7 @@ translation=Osadzanie tweeta
 
 [heading.edit-and-read/Reading view]
 original=Reading view
-translation=Widok czytania
+translation=Tryb odczytu
 
 [heading.edit-and-read/Editing view]
 original=Editing view
@@ -912,7 +912,7 @@ translation=Uruchamianie animacji poklatkowej
 
 [heading.plugins/Local Graph]
 original=Local Graph
-translation=Lokalny graf
+translation=Graf lokalny
 
 [heading.plugins/Reader view]
 original=Reader view
@@ -1092,7 +1092,7 @@ translation=Powiększanie tablicy
 
 [heading.plugins/Zoom to fit]
 original=Zoom to fit
-translation=Dopasuj do podglądu
+translation=Dopasuj do ekranu
 
 [heading.plugins/Zoom to selection]
 original=Zoom to selection
@@ -1100,7 +1100,7 @@ translation=Dopasuj do zaznaczenia
 
 [heading.plugins/Reset zoom]
 original=Reset zoom
-translation=Zresetuj przybliżenie
+translation=Przywróć domyślne powiększenie
 
 [heading.plugins/Advanced tips]
 original=Advanced tips
@@ -1296,7 +1296,7 @@ translation=Importowanie pliku .zip z Notion
 
 [heading.import/Importing large workspaces]
 original=Importing large workspaces
-translation=Importowanie dużych obszarów roboczych
+translation=Importowanie dużych przestrzeni roboczych
 
 [heading.import/Export your data from Roam Research]
 original=Export your data from Roam Research
@@ -1388,7 +1388,7 @@ translation=Zmienne
 
 [heading.import/Source values for properties]
 original=Source values for properties
-translation=Wartości źródłowe dla właściwości
+translation=Wartości źródłowe dla atrybutów
 
 [heading.import/Example template]
 original=Example template
@@ -1476,7 +1476,7 @@ translation=Wyświetl pasek boczny
 
 [heading.ribbon/Mobile]
 original=Mobile
-translation=Mobilny
+translation=Urządzenia mobilne
 
 [heading.ribbon/Quick access]
 original=Quick access
@@ -1904,7 +1904,7 @@ translation=Zainstalowane wtyczki
 
 [heading.settings/Installed plugins]
 original=Installed plugins
-translation=Zainstalowane wtyczki społeczności
+translation=Zainstalowane wtyczki
 
 [heading.settings/Inline title]
 original=Inline title
@@ -2180,11 +2180,11 @@ translation=Widżety
 
 [heading.ios/Lock Screen and Control Center widgets]
 original=Lock Screen and Control Center widgets
-translation=Widżety ekranu blokady i Centrum sterowania
+translation=Widżety na ekranie blokady i w Centrum sterowania
 
 [heading.ios/Home Screen widgets]
 original=Home Screen widgets
-translation=Widżety ekranu głównego
+translation=Widżety na ekranie głównym
 
 [heading.ios/Customizing widgets]
 original=Customizing widgets
@@ -2304,11 +2304,11 @@ translation=Ochrona hasłem
 
 [heading.publish/Add a site password]
 original=Add a site password
-translation=Dodawanie hasła strony
+translation=Dodawanie hasła witryny
 
 [heading.publish/Remove a site password]
 original=Remove a site password
-translation=Usuwanie hasła strony
+translation=Usuwanie hasła witryny
 
 [heading.publish/Data collection]
 original=Data collection
@@ -2324,7 +2324,7 @@ translation=Dostęp
 
 [heading.publish/Managing access to Obsidian Publish on your network]
 original=Managing access to Obsidian Publish on your network
-translation=Zarządzanie dostępem do Obsidian Publish w Twojej sieci
+translation=Zarządzanie dostępem do Obsidian Publish w twojej sieci
 
 [heading.publish/Static assets]
 original=Static assets
@@ -2340,19 +2340,19 @@ translation=Włącz funkcje interfejsu
 
 [heading.publish/Customize navigation]
 original=Customize navigation
-translation=Dostosuj nawigację
+translation=Dostosuj menu
 
 [heading.publish/Accessing Customize navigation options]
 original=Accessing Customize navigation options
-translation=Dostęp do opcji dostosowywania nawigacji
+translation=Dostęp do opcji dostosowywania menu
 
 [heading.publish/Adjust navigation items]
 original=Adjust navigation items
-translation=Dostosuj elementy nawigacji
+translation=Dostosuj elementy menu
 
 [heading.publish/Hide and unhide navigation items]
 original=Hide and unhide navigation items
-translation=Ukrywanie i pokazywanie elementów nawigacji
+translation=Ukrywanie i pokazywanie elementów menu
 
 [heading.publish/Quick start]
 original=Quick start
@@ -2376,7 +2376,7 @@ translation=Obsługiwane nagłówki HTTP X-Headers
 
 [heading.publish/Redirect old site to custom domain]
 original=Redirect old site to custom domain
-translation=Przekierowanie starej strony na niestandardową domenę
+translation=Przekierowanie starej witryny na niestandardową domenę
 
 [heading.publish/Troubleshoot]
 original=Troubleshoot
@@ -2456,7 +2456,7 @@ translation=CSS i motywy
 
 [heading.publish/Sitemap]
 original=Sitemap
-translation=Mapa strony
+translation=Mapa witryny
 
 [heading.publish/Permalinks]
 original=Permalinks
@@ -2492,11 +2492,11 @@ translation=Otwieranie przez pasek boczny
 
 [heading.publish/Create a new site]
 original=Create a new site
-translation=Tworzenie nowej strony
+translation=Tworzenie nowej witryny
 
 [heading.publish/Set a site name]
 original=Set a site name
-translation=Ustaw nazwę strony
+translation=Ustaw nazwę witryny
 
 [heading.publish/Select notes to publish]
 original=Select notes to publish
@@ -2512,11 +2512,11 @@ translation=Jak korzystać z Obsidian Publish
 
 [heading.publish/Add a collaborator to a site]
 original=Add a collaborator to a site
-translation=Dodawanie współpracownika do strony
+translation=Dodawanie współpracownika do witryny
 
 [heading.publish/Remove a collaborator from a site]
 original=Remove a collaborator from a site
-translation=Usuwanie współpracownika ze strony
+translation=Usuwanie współpracownika z witryny
 
 [heading.publish/Sync changes between collaborators]
 original=Sync changes between collaborators
@@ -2528,23 +2528,23 @@ translation=Uprawnienia
 
 [heading.publish/Delete an existing site]
 original=Delete an existing site
-translation=Usuwanie istniejącej strony
+translation=Usuwanie istniejącej witryny
 
 [heading.publish/Switch between sites]
 original=Switch between sites
-translation=Przełączanie między stronami
+translation=Przełączanie między witrynami
 
 [heading.publish/Change the site ID]
 original=Change the site ID
-translation=Zmiana ID strony
+translation=Zmiana ID witryny
 
 [heading.publish/View site options]
 original=View site options
-translation=Wyświetlanie opcji strony
+translation=Wyświetlanie opcji witryny
 
 [heading.publish/Site options]
 original=Site options
-translation=Opcje strony
+translation=Opcje witryny
 
 [heading.publish/Appearance]
 original=Appearance
@@ -2552,7 +2552,7 @@ translation=Wygląd
 
 [heading.publish/Reading experience]
 original=Reading experience
-translation=Przeglądanie strony
+translation=Czytanie
 
 [heading.publish/Components]
 original=Components
@@ -2560,7 +2560,7 @@ translation=Komponenty
 
 [heading.publish/Other site settings]
 original=Other site settings
-translation=Inne ustawienia strony
+translation=Inne ustawienia witryny
 
 [heading.publish/Redirect old notes]
 original=Redirect old notes
@@ -2620,7 +2620,7 @@ translation=Sieć i dostęp
 
 [heading.sync/Managing access to Obsidian Sync on your network]
 original=Managing access to Obsidian Sync on your network
-translation=Zarządzanie dostępem do Obsidian Sync w Twojej sieci
+translation=Zarządzanie dostępem do Obsidian Sync w twojej sieci
 
 [heading.sync/Limitations]
 original=Limitations
@@ -3068,7 +3068,7 @@ translation=Modele
 
 [heading.web-clipper/Preset providers]
 original=Preset providers
-translation=Wstępnie skonfigurowani operatorzy
+translation=Wstępnie skonfigurowani dostawcy
 
 [heading.web-clipper/Choosing a model]
 original=Choosing a model
@@ -3076,7 +3076,7 @@ translation=Wybór modelu
 
 [heading.web-clipper/Custom providers and models]
 original=Custom providers and models
-translation=Niestandardowi operatorzy i modele
+translation=Własni dostawcy i modele
 
 [heading.web-clipper/Local models]
 original=Local models
@@ -3344,7 +3344,7 @@ translation=Zgłaszanie błędów i propozycje funkcji
 
 [heading.resources/Collect debug information]
 original=Collect debug information
-translation=Zbieranie informacji debugowania
+translation=Zbieranie informacji diagnostycznych
 
 [heading.resources/Check startup time]
 original=Check startup time
@@ -3356,7 +3356,7 @@ translation=Przechwytywanie logów konsoli
 
 [heading.resources/Contact Obsidian support]
 original=Contact Obsidian support
-translation=Kontakt ze wsparciem Obsidian
+translation=Kontakt z pomocą techniczną Obsidian
 
 [heading.resources/Report a security issue]
 original=Report a security issue
@@ -3584,7 +3584,7 @@ translation=Zdalny sejf
 
 [heading.glossary/View]
 original=View
-translation=Podgląd
+translation=Widok
 
 [heading.glossary/Link]
 original=Link
@@ -4284,7 +4284,7 @@ translation=Znajdowanie
 
 [heading.more-options-menu/Paths, history, and linked views]
 original=Paths, history, and linked views
-translation=Ścieżki, historia i połączone podglądy
+translation=Ścieżki, historia i połączone widoki
 
 [heading.more-options-menu/Your computer]
 original=Your computer
@@ -4348,7 +4348,7 @@ translation=ChatGPT i Codex
 
 [heading.skills/GitHub Copilot, OpenCode, and other agents]
 original=GitHub Copilot, OpenCode, and other agents
-translation=GitHub Copilot, OpenCode i inne agenty
+translation=GitHub Copilot, OpenCode i inni agenci
 
 [heading.skills/Included skills]
 original=Included skills
@@ -4513,3 +4513,131 @@ translation=Atrybut obrazu
 [heading.bases/views/cards/Image property]
 original=Image property
 translation=Atrybut obrazu
+
+[heading.connectors/Install]
+original=Install
+translation=Instalacja
+
+[heading.connectors/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode i inni agenci
+
+[heading.connectors/Included skills]
+original=Included skills
+translation=Dołączone umiejętności
+
+[heading.connectors/Requirements]
+original=Requirements
+translation=Wymagania
+
+[heading.connectors/Privacy]
+original=Privacy
+translation=Prywatność
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=Lokalizacje
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=Dostosowywanie lokalizacji
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=Używanie szablonu podczas udostępniania
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=Widżety
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=Zapis głosowy
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=Ustawienia zapisu głosowego
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=Obsługiwane języki
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=Widżety i kafelki Szybkich ustawień
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=Lokalizacje zapisu
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=Szablony szybkiego zapisu
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=Widżety na ekranie blokady i w Centrum sterowania
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=Widżety na ekranie głównym
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=Dostosowywanie widżetów
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=Dodawanie widżetu
+
+[heading.keyboard/Editor toolbar]
+original=Editor toolbar
+translation=Pasek narzędzi edytora
+
+[heading.keyboard/Contextual options]
+original=Contextual options
+translation=Opcje kontekstowe
+
+[heading.keyboard/Customize the editor toolbar]
+original=Customize the editor toolbar
+translation=Dostosowywanie paska narzędzi edytora
+
+[heading.keyboard/Customize the command list]
+original=Customize the command list
+translation=Dostosowywanie listy poleceń
+
+[heading.keyboard/Switch keyboards]
+original=Switch keyboards
+translation=Przełączanie klawiatur
+
+[heading.keyboard/Formatting keyboard]
+original=Formatting keyboard
+translation=Klawiatura formatowania
+
+[heading.keyboard/Select text]
+original=Select text
+translation=Zaznaczanie tekstu
+
+[heading.keyboard/Edit tables]
+original=Edit tables
+translation=Edycja tabel
+
+[heading.navigation/Header]
+original=Header
+translation=Nagłówek
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=Pasek nawigacji
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=Panele boczne
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=Przełączanie kart
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=Przełącznik kart

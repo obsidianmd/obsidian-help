@@ -7,7 +7,7 @@ Obsidian działa jako aplikacja lokalna na urządzeniach każdego członka twoje
 
 ## Instalacja i aktualizacja Obsidian
 
-Twój zespół może pobrać Obsidian z naszej [strony pobierania](https://obsidian.md/download). Wydania są również dostępne na naszej [stronie wydań GitHub](https://github.com/obsidianmd/obsidian-releases/releases), która zawiera łącza do [dziennika zmian](https://obsidian.md/changelog/).
+Twój zespół może pobrać Obsidian z naszej [strony pobierania](https://obsidian.md/download). Wydania są również dostępne na naszej [stronie wydań GitHub](https://github.com/obsidianmd/obsidian-releases/releases), która zawiera łącza do [historii zmian](https://obsidian.md/changelog/).
 
 > [!tip] Dla użytkowników Windows, którzy potrzebują instalatora systemowego, uniwersalny plik `.exe` zawiera opcję instalacji Obsidian dla wszystkich użytkowników.
 

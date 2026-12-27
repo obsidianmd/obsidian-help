@@ -340,7 +340,7 @@ Includere icone e immagini quando rendono più facile spiegare concetti difficil
 
 - Le immagini dovrebbero essere in formato `.png` o `.svg`.
 - Se un'immagine appare troppo grande nella nota, ridimensionala al di fuori di Obsidian, o regola le sue dimensioni come spiegato in [[Incorporare file#Incorporare un'immagine in una nota|incorporare un'immagine in una nota]].
-- In rari casi, potresti voler posizionare immagini particolarmente grandi o complesse in un [[Riquadri#Riquadri comprimibili|riquadro compresso]].
+- In rari casi, potresti voler posizionare immagini particolarmente grandi o complesse in un [[Riquadri#Riquadri riducibili|riquadro compresso]].
 - Per finestre pop-up o modali, l'immagine dovrebbe mostrare l'intera finestra dell'applicazione Obsidian.
  ![[Style-guide-modal-example.png#interface]]
 

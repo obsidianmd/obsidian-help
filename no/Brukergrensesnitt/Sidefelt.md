@@ -18,8 +18,8 @@ På skrivebord og større nettbrett åpner du et skjult sidefelt ved å velge ve
 
 På mobil og mindre nettbrett kan du åpne skjulte sidefelt på følgende måter:
 
-- Sveip til venstre eller høyre
-- Velg venstre utvid ![[obsidian-icon-side-bar-left.svg#icon]] ikonet (kun venstre sidefelt)
+- Sveip til høyre for å åpne venstre sidepanel, eller til venstre for å åpne høyre sidepanel
+- Velg ikonet for å utvide venstre sidepanel ![[obsidian-icon-side-bar-left.svg#icon]] eller høyre sidepanel ![[obsidian-icon-side-bar-right.svg#icon]] øverst på skjermen
 - Bruk alternativene *Toggle left* eller *Toggle right* i [[Kommandovelger|kommandovelgeren]].
 
 ## Faner

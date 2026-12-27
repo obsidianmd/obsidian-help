@@ -32,6 +32,7 @@ Będziesz potrzebować oficjalnej wtyczki Obsidian [[Importer]], którą możesz
 - Wszystkie listy kontrolne zostaną zaimportowane jako elementy najwyższego poziomu, ponieważ Google Keep nie eksportuje informacji o wcięciach.
 - Przypomnienia i przypisania użytkowników do notatek nie zostaną zaimportowane, ponieważ te funkcje nie są obsługiwane przez Obsidian.
 
+
 ## Szablony
 
 Użyj [[Szablony importera|szablonów importera]], aby w pełni skonfigurować sposób importowania danych z Google Keep.

@@ -4,7 +4,7 @@ cssclasses:
   - soft-embed
 publish: true
 mobile: true
-description: 'Dowiedz się, jak linkować do notatek, załączników i innych plików ze swoich notatek, korzystając z linków wewnętrznych.'
+description: 'Dowiedz się, jak tworzyć łącza do notatek, załączników i innych plików ze swoich notatek, korzystając z łączy wewnętrznych.'
 ---
 Dowiedz się, jak tworzyć odnośniki do notatek, załączników i innych plików w swoich notatkach, używając _łączy wewnętrznych_. Łącząc notatki, możesz utworzyć sieć wiedzy. ^b15695
 
@@ -50,6 +50,8 @@ Aby utworzyć łącze w trybie edycji, użyj jednego z poniższych sposobów:
 - Zaznacz tekst w edytorze, a następnie wpisz `[[`.
 - Otwórz [[Paleta poleceń|paletę poleceń]], a następnie wybierz Łącze wewnętrzne.
 
+Aby ponownie użyć łącza, kliknij je prawym przyciskiem myszy i wybierz **Kopiuj łącze**. Skopiowane łącze używa formatu łączy ustawionego w sejfie.
+
 Chociaż możesz tworzyć łącza do dowolnych [[Obsługiwane formaty plików|obsługiwanych formatów plików]], łącza do formatów innych niż Markdown muszą zawierać rozszerzenie pliku, na przykład `[[Figure 1.png]]`.
 
 > [!tip] Dodanie wykrzyknika (!) przed łączem wewnętrznym pozwala osadzić powiązaną zawartość. Więcej szczegółów znajdziesz w [[Osadzanie plików]].
@@ -77,7 +79,7 @@ Na przykład `[[O Obsidian#Łącza to obywatele pierwszej klasy]]` utworzy łąc
 
 Możesz dodać wiele symboli hash dla każdego podnagłówka.
 
-Na przykład `[[Pomoc i wsparcie#Zgłaszanie błędów i propozycje funkcji]]` utworzy łącze do [[Pomoc i wsparcie#Zgłaszanie błędów i propozycje funkcji]].
+Na przykład `[[Pomoc i wsparcie#Pytania i porady#Zgłaszanie błędów i propozycje funkcji]]` utworzy łącze do [[Pomoc i wsparcie#Pytania i porady#Zgłaszanie błędów i propozycje funkcji]].
 
 **Wyszukiwanie nagłówków w całym sejfie**
 
@@ -170,7 +172,7 @@ Na przykład, jeśli regularnie odwołujesz się do `[[Three laws of motion]]` j
 > Użyj [[#Zmiana wyświetlanego tekstu łącza|wyświetlanego tekstu łącza]], gdy chcesz dostosować wygląd łącza *w konkretnym miejscu*.  
 > 
 > Użyj [[Aliasy|aliasów]], gdy chcesz odwoływać się do tej samej notatki, używając *różnych nazw* w całym sejfie.
-^callout-internal-links-łącze-text
+^callout-internal-links-link-text
 
 ## Podgląd powiązanego pliku
 

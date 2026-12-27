@@ -7,19 +7,19 @@ Obsidian te permite migrar fácilmente tus notas desde Roam Research usando el [
 
 ## Exportar tus datos de Roam Research
 
-1. En Roam Research, haz clic en **Más acciones** ( `•••` ) en la esquina superior derecha, y luego selecciona **Export All**.
+1. En Roam Research, haz clic en **Más acciones** ( `•••` ) en la esquina superior derecha, y luego selecciona **Exportar todo**.
    
    ![[Roam-exporting.png#interface]]
-2. En **Export Format**, selecciona "JSON", y luego selecciona **Export All** para descargar un archivo con tus notas.
+2. En **Formato de exportación**, selecciona "JSON", y luego selecciona **Exportar todo** para descargar un archivo con tus notas.
 
 ## Importar tus datos de Roam Research en Obsidian
 
 Necesitarás el complemento oficial [[Importador]] de Obsidian, que puedes [instalar aquí](obsidian://show-plugin?id=obsidian-importer).
 
 1. Abre **[[Configuración]]**.
-2. Ve a **Complementos creados por la comunidad** e [instala Importador](obsidian://show-plugin?id=obsidian-importer).
+2. Ve a **Complementos de la comunidad** e [instala Importador](obsidian://show-plugin?id=obsidian-importer).
 3. Activa el complemento Importador.
-4. Abre el complemento **Importador** usando la paleta de comandos o el icono del menú de cinta.
+4. Abre el Importador desde Ajustes o usando la [[Paleta de comandos]].
 5. En **Formato de archivo** elige **Roam Research (.json).**
 6. Selecciona la ubicación de tu archivo `.json`.
 7. En **Carpeta de salida**, elige dónde deben importarse tus archivos.

@@ -10,13 +10,13 @@ Ez az oldal a publikált tartalmak kezelését ismerteti. A webhely stílusának
 
 - Egy Obsidian-fiók. Ha még nincs, [regisztráljon most](https://obsidian.md/auth?returnto=%2Faccount%2Fpublish#signup).
 - Aktív Obsidian Publish előfizetés. Ha még nincs, fizessen elő a [fiók irányítópultján](https://obsidian.md/account/publish).
-- A **Publish** alap bővítmény [[Az Obsidian Publish beállítása#Az Obsidian Publish engedélyezése|engedélyezve]] van.
-- Egy [[Webhelyek kezelése#Új webhely létrehozása|Publish webhely]] létre van hozva.
+- A **Publikálás** alap bővítmény [[Az Obsidian Publish beállítása#Az Obsidian Publish engedélyezése|engedélyezve]] van.
+- Egy [[Webhelyek kezelése#Új webhely létrehozása|Obsidian Publish-webhely]] létre van hozva.
 
 ## Jegyzetek publikálása
 
-1. A **Szalag** menüben válassza a **Változtatások publikálása** ![[lucide-send.svg#icon]] lehetőséget.
-2. A **Változtatások publikálása** párbeszédablakban válassza az **ÚJ** fület az összes még nem publikált jegyzet megtekintéséhez.
+1. Nyissa meg a [[Parancspaletta|parancspalettát]], és futtassa a **Publikálás: Változtatások publikálása...** parancsot.
+2. A **Változtatások publikálása** párbeszédablakban válassza az **ÚJ** lehetőséget az összes még nem publikált jegyzet megtekintéséhez.
 3. Jelölje ki a publikálni kívánt jegyzeteket.
 4. Válassza a **Publikálás** lehetőséget.
 
@@ -24,19 +24,19 @@ Ez az oldal a publikált tartalmak kezelését ismerteti. A webhely stílusának
 
 A jegyzetek a helyi széfben maradnak a publikálás visszavonása után is.
 
-1. A **Szalag** menüben válassza a **Változtatások publikálása** ![[lucide-send.svg#icon]] lehetőséget.
-2. A **Változtatások publikálása** párbeszédablakban válassza a **VÁLTOZATLAN** fület az összes publikált jegyzet megtekintéséhez.
+1. Nyissa meg a [[Parancspaletta|parancspalettát]], és futtassa a **Publikálás: Változtatások publikálása...** parancsot.
+2. A **Változtatások publikálása** párbeszédablakban válassza a **VÁLTOZATLAN** lehetőséget az összes publikált jegyzet megtekintéséhez.
 3. Jelölje ki azokat a jegyzeteket, amelyek publikálását vissza szeretné vonni.
 4. Válassza a **Publikálás** lehetőséget.
 
 ## Publikált jegyzet frissítése
 
-1. A **Szalag** menüben válassza a **Változtatások publikálása** ![[lucide-send.svg#icon]] lehetőséget.
-2. A **Változtatások publikálása** párbeszédablakban válassza a **VÁLTOZÁSOK** fület az utolsó publikálás óta módosított jegyzetek megtekintéséhez.
+1. Nyissa meg a [[Parancspaletta|parancspalettát]], és futtassa a **Publikálás: Változtatások publikálása...** parancsot.
+2. A **Változtatások publikálása** párbeszédablakban válassza a **MEGVÁLTOZOTT** lehetőséget az utolsó publikálás óta módosított összes jegyzet megtekintéséhez.
 3. Jelölje ki a frissíteni kívánt jegyzeteket.
 4. Válassza a **Publikálás** lehetőséget.
 
-> [!hint] Az átnevezett vagy eltávolított jegyzetek és képek törlése a Publish-ből ebben a lépésben történik. Az adatok törléséhez manuálisan kell bejelölnie a jelölőnégyzetet, mivel biztonsági okokból nem kerül automatikusan kiválasztásra.
+> [!hint] Az átnevezett vagy eltávolított jegyzetek és képek törlése az Obsidian Publish szolgáltatásból ebben a lépésben történik. Az adatok törléséhez manuálisan kell bejelölnie a jelölőnégyzetet, mivel biztonsági okokból nem kerül automatikusan kiválasztásra.
 
 ## Hivatkozott adatok publikálása
 
@@ -54,8 +54,8 @@ Publikálás előtt tekintse át a frissített kijelölést, hogy megbizonyosodj
 
 Megadott mappákban lévő jegyzeteket és hivatkozott képeket is automatikusan kijelölhet, ha **Beleértett** mappákként adja hozzá őket:
 
-1. A **Szalag** menüben válassza a **Változtatások publikálása** ![[lucide-send.svg#icon]] lehetőséget, vagy nyissa meg a [[Parancspaletta|parancspalettát]] és írja be: **Publish: Változtatások publikálása...**.
-2. Válassza a **Kiadványszűrők kezelése** ![[lucide-filter.svg#icon]] ikont.
+1. Nyissa meg a [[Parancspaletta|parancspalettát]], és futtassa a **Publikálás: Változtatások publikálása...** parancsot.
+2. Válassza a **Publikálási szűrők kezelése** ![[lucide-filter.svg#icon]] ikont.
 3. A **Beleértett mappák** szakaszban válassza a **Kezelés** lehetőséget.
 4. Válassza ki a beleérteni kívánt mappákat a javaslatlistából.
 5. A mappa felkerül a beleértett listára.
@@ -67,8 +67,8 @@ Egy jegyzet figyelmen kívül hagyásához az Obsidian Publish-ben állítsa be 
 
 Megadott mappákban lévő jegyzeteket és képeket is automatikusan figyelmen kívül hagyhat, ha **Kizárt** mappákként adja hozzá őket:
 
-1. A **Szalag** menüben válassza a **Változtatások publikálása** ![[lucide-send.svg#icon]] lehetőséget, vagy nyissa meg a [[Parancspaletta|parancspalettát]] és írja be: **Publish: Változtatások publikálása...**.
-2. Válassza a **Kiadványszűrők kezelése** ![[lucide-filter.svg#icon]] ikont.
+1. Nyissa meg a [[Parancspaletta|parancspalettát]], és futtassa a **Publikálás: Változtatások publikálása...** parancsot.
+2. Válassza a **Publikálási szűrők kezelése** ![[lucide-filter.svg#icon]] ikont.
 3. A **Kizárt mappák** szakaszban válassza a **Kezelés** lehetőséget.
 4. Válassza ki a kizárni kívánt mappákat a javaslatlistából.
 5. A mappa felkerül a kizárt listára.

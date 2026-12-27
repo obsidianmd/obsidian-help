@@ -7,7 +7,7 @@ Pokud chcete na soubor odkazovat pomocí různých názvů, zvažte přidání _
 
 Aliasy můžete použít pro zkratky, přezdívky nebo pro odkazování na poznámku v jiném jazyce.
 
-Pokud chcete změnit pouze to, jak odkaz vypadá na jednom místě, podívejte se na [[Interní odkazy#Změna zobrazeného textu odkazu|Změna zobrazeného textu odkazu]].
+Pokud chcete změnit pouze to, jak odkaz vypadá na jednom místě, podívejte se na [[Interní odkazy#Změna zobrazovaného textu odkazu|Změna zobrazeného textu odkazu]].
 
 ![[Interní odkazy#^callout-internal-links-link-text]]
 

@@ -16,6 +16,7 @@ Para além das funções [[Funções#Global|Globais]], a maioria das funções d
 - [[Funções#Tipo Número|Número]]
 - [[Funções#Tipo Lista|Lista]]
 - [[Funções#Tipo Ligação|Ligação]]
+- [[Funções#Tipo URL|URL]]
 - [[Funções#Tipo Ficheiro|Ficheiro]]
 - [[Funções#Tipo Objeto|Objeto]]
 - [[Funções#Tipo Expressão regular|Expressão regular]]
@@ -65,7 +66,7 @@ As funções globais são utilizadas sem um tipo.
 - `condition` é a expressão a avaliar.
 - `trueResult` é o resultado se `condition` for verdadeira.
 - `falseResult` é o resultado opcional se `condition` for falsa. Se omitido, assume o valor `null`.
-- Retorna `trueResult` se `condition` for verdadeira ou truthy, caso contrário retorna `falseResult`.
+- Retorna `trueResult` se `condition` for verdadeira ou se o seu valor for convertido em `true`. Caso contrário, retorna `falseResult`.
 - Exemplo: `if(isModified, "Modified", "Unmodified")`
 
 ### `image()`
@@ -84,9 +85,10 @@ As funções globais são utilizadas sem um tipo.
 
 ### `link()`
 
-`link(path: string | file, display?: value): Link`
+`link(path: string | file, display?: value): Link | URL`
 
 - Analisa uma string `path` e retorna um objeto Link que é renderizado como uma ligação para o caminho fornecido.
+- Se `path` for um URL, retorna um objeto URL.
 - Opcionalmente, forneça o parâmetro `display` para definir o texto de apresentação da ligação.
 
 ### `list()`
@@ -477,7 +479,7 @@ Funções que pode utilizar com uma lista ordenada de elementos, como `[1, 2, 3]
 
 `list.reverse(): list`
 
-- Inverte a lista no local.
+- Inverte a ordem dos elementos na própria lista.
 - Exemplo: `[1,2,3].reverse()` retorna `[3,2,1]`.
 
 ### `slice()`
@@ -522,6 +524,10 @@ Funções que pode utilizar numa ligação. As ligações podem ser criadas a pa
 
 - Retorna `true` se o ficheiro representado pela `link` tiver uma ligação para `file`.
 
+## Tipo URL
+
+Funções que pode utilizar com um URL como `link("https://obsidian.md")`. Os URLs podem utilizar todas as funções do [[Funções#Tipo String|tipo String]], mas não as do [[Funções#Tipo Ligação|tipo Ligação]].
+
 ## Tipo Ficheiro
 
 Funções que pode utilizar com um ficheiro no cofre.
@@ -535,11 +541,11 @@ Os seguintes campos estão disponíveis para ficheiros:
 | `file.name`       | `string` | O nome deste ficheiro.                                     |
 | `file.basename`   | `string` | O nome deste ficheiro sem a extensão.                      |
 | `file.path`       | `string` | O caminho completo para este ficheiro, relativo à raiz do cofre. |
-| `file.folder`     | `string` | O caminho completo para a pasta principal.                 |
+| `file.folder`     | `string` | O caminho completo para a pasta que contém o ficheiro.     |
 | `file.ext`        | `string` | A extensão deste ficheiro.                                 |
 | `file.size`       | `number` | O tamanho deste ficheiro, em bytes.                        |
 | `file.properties` | `object` | As propriedades da nota para este ficheiro.                |
-| `file.tags`       | `list`   | As etiquetas deste ficheiro. Inclui etiquetas inline.      |
+| `file.tags`       | `list`   | As etiquetas deste ficheiro. Inclui etiquetas no corpo da nota. |
 | `file.links`      | `list`   | As ligações internas dentro deste ficheiro.                |
 | `file.ctime`      | `date`   | Marca temporal de quando este ficheiro foi criado.         |
 | `file.mtime`      | `date`   | Marca temporal de quando este ficheiro foi modificado pela última vez. |

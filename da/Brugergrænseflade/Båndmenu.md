@@ -7,60 +7,50 @@ aliases:
   - Brugergrænseflade/Båndmenu
 mobile: true
 ---
+Båndmenuen er et område til almindelige kommandoer i Obsidian.
 
-Båndmenuen er det lodrette område helt til venstre i Obsdian og anvendes til almindelige kommandoer.
+I desktopversionen af Obsidian er båndmenuen en del af det [[Sidebjælke#Åbn skjulte sidepaneler|venstre sidepanel]] og forbliver synlig, selv når venstre sidepanel er lukket. Nye bokse skjuler båndmenuen på desktop. For at slå den til, se [[#Vis båndmenuen]].
 
-I desktopversionen af Obsidian er båndmenuen en del af det venstre [[Sidepanel]] og er altid synlig selv hvis venstre sidepanel er skjult.
-
-I mobilversionen af Obsidian kan du tilgå båndmenuen ved at tappe på **Menuen** ![[lucide-menu.svg#icon]] i nederste højre hjørne, når du ikke er ved at redigere en note.
+På tablets er den til venstre, ligesom på desktop, når **Vis båndmenu** er slået til. Telefoner bruger i stedet [[Navigation#Navigationslinje|navigationslinjen]], hvor du kan tilføje knapper til de kommandoer, du bruger mest.
 
 ## Handlinger
 
-Hver handling er vist som et ikon i båndmenuen. Føres musemarkøren hen over et ikon vil et værktøjstip blive vist; Et klik eller tryk vil aktivere handlingen.
+Hver handling er vist som et ikon i båndmenuen. Når du fører musemarkøren hen over et ikon, vises et værktøjstip. Når du vælger ikonet, aktiveres den tilhørende handling. På tablets kan du trykke på disse ikoner for at aktivere dem.
 
-1. Åbne en ny boks ![[obsidian-icon-vault-switcher.svg#icon]]
-2. Tilgå hjælp (Åbner **Hjælpeboksen** på **Desktop versionen**)  ![[lucide-help-circle.svg#icon]]
-3. Åbne indstillinger ![[lucide-settings.svg#icon]]
-
-
-I mobilversionen kan båndmnuen beruges som en hurtig tilgang til en funktion, som kan konfigureres ved at følge instruktionerne i [[#På mobil|mobil afsnittet]] under tilpasning af båndmenuen.
+Når båndmenuen er skjult, kan du køre de fleste af dens handlinger fra [[Fastgjorte kommandoer|kommandopaletten]]. Boksskifteren, hjælp og [[Indstillinger]] findes i [[Administrer bokse|Boksprofilen]] nederst i det venstre sidepanel.
 
 ## Tilpasning af båndmenuen
 
-Dine tilpasninger af båndmenuen huskes over sessioner og synkroniseres med andre enheder og på mobil appen, når app indstillinger, specifikt `workspace.json` filen, bliver synkroniseret.
-
+Dit tilpassede layout for båndmenuen huskes på tværs af sessioner. Det synkroniseres med andre enheder og mobilappen, når appens indstillinger (i filerne `workspace.json` og `workspace-mobile.json`) bliver synkroniseret.
 
 ### På desktop
 
-I desktop versionen kan du tilpasse båndmenuen sådan:
+I desktopversionen kan du tilpasse båndmenuen sådan:
 
-- Flyt rundt på rækkefølgen af båndmenu handlingerne ved at trække og slippe ikonerne i den rækkefølge du ønsker dem
-- For at skjule specifikke handlinger kan du højreklikke på et ledigt område i båndmenuen og fjerne markeringen på den handling, som du vil skjule
+- Skift rækkefølgen af handlingerne i båndmenuen ved at trække og slippe ikonerne.
+- For at skjule specifikke handlinger kan du højreklikke på et ledigt område i båndmenuen og fjerne markeringen af de handlinger, du vil skjule.
 
+#### Skjul båndmenuen
 
-### På mobil
+Du kan skjule båndmenuen på en af disse måder:
 
-I mobilversionen kan du udføre hurtige handlinger, omarrangere handlinger, og tilpasse en handlings synlighed på båndmenuen. For at tilgå disse tilpasninger, skal du:
+- Højreklik på båndmenuen og vælg **Skjul båndmenu**.
+- Vælg **Visning** → **Båndmenu** i appmenuen.
+- Åbn **[[Indstillinger]]** → **Brugerflade**, og slå **Vis båndmenu** fra.
 
-1. Åben Obsidians **Indstilinger**  ![[lucide-cog.svg#icon]]
-2. Navigere til **Udseende** sektionen
-3. Rul ned til **Grænseflade** sektionen
-4. Klik på **Administrer** knappen under **Båndmenu** punktet
+#### Vis båndmenuen
 
-#### Hurtig tilgang
+For at vise båndmenuen i venstre side af vinduet kan du bruge en af disse:
 
-Hurtig tilgang funktionen er som standard sat til "Åben båndmenu" med et *kort tryk*.
-Hvis du vælger en anden måde som hurtig tilgang:
+- Vælg **Visning** → **Båndmenu** i appmenuen.
+- Højreklik på knappen til venstre sidepanel ![[obsidian-icon-side-bar-left.svg#icon]] og vælg **Båndmenu**.
+- Åbn **[[Indstillinger]]** → **Brugerflade**, og slå **Vis båndmenu** til.
 
-- Vil den valgte mulighed blive udløst af et *kort tryk*
-- Tilgangen til båndmenuen vil ændre sig til et *langt tryk*
+> [!tip] Brugerdefineret CSS
+> Hvis du bruger et fællesskabstema eller brugerdefineret CSS, skal du sikre dig, at det ikke skjuler båndmenuen via brugerdefinerede stilregler.
 
-> [!info] Mulighederne for hurtig tilgang afhænger af indstillingerne i Obsidian og de kerneplugins du har aktiveret.
+### På tablets
 
-#### Ændringer i rækkefølgen og synlighed
-
-For at ændre rækkefølgen af handlinger i båndmenuen skal du trykke og holde **Træk og slip** ![[lucide-menu.svg#icon]] knappen og flytte den valgte handling op eller ned.
-
-Du kan vise eller skjule handliner i beåndmenuen bed at anvende de røde **Fjern** ![[lucide-minus-circle.svg#icon]] knapper eller de grønne **Tilføj** ![[lucide-plus-circle.svg#icon]] knapper for at skifte mellem deres synlighed.
-
-![[ribbon-rearrange-visibility.jpeg#interface]]
+1. Åbn **[[Indstillinger]] → Grænseflade → Konfiguration af båndmenu**.
+2. Træk i ![[lucide-menu.svg#icon]] for at flytte en handling, eller tryk på ![[lucide-x.svg#icon]] for at skjule den.
+3. For at vise en skjult handling skal du vælge den under **Andre båndelementer**.

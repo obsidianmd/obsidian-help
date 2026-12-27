@@ -19,13 +19,13 @@ Lokasi yang tepat mungkin berbeda jika Anda memindahkan folder data atau menggun
 
 1. Buka **[[Pengaturan]] → Plugin komunitas** dan [pasang Importer](obsidian://show-plugin?id=obsidian-importer).
 2. Aktifkan plugin Importer.
-3. Buka **Importer** menggunakan [[Palet perintah]] atau ikon bilah alat.
+3. Buka Importer di Pengaturan atau menggunakan [[Palet perintah]].
 4. Di bagian **Format file**, pilih **Tomboy/Gnote (.note)**.
 5. Pilih file `.note` individual atau folder yang memuatnya.
-6. Tinjau opsi impor, templat yang dihasilkan, dan contoh pratinjau.
+6. Tinjau pengaturan impor, template yang dihasilkan, dan contoh pratinjau.
 7. Pilih **Impor** dan tunggu hingga proses impor selesai.
 
-## Templat
+## Template
 
 Gunakan [[Template Importer|Template Importer]] untuk mengonfigurasi sepenuhnya cara data Anda diimpor.
 

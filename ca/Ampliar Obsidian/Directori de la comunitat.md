@@ -2,7 +2,7 @@
 permalink: community-directory
 description: El que mostra la pàgina pública d'un connector o tema al directori de la comunitat d'Obsidian.
 ---
-Cada connector i tema té una pàgina de llistat pública al [directori de la comunitat d'Obsidian](https://community.obsidian.md). Selecciona un connector des de [[Connectors de la comunitat#Navegar connectors de la comunitat|Navegar]], o un tema des de [[Temes#Navegar temes|Navegar]], dins d'Obsidian, o navega directament a [community.obsidian.md](https://community.obsidian.md), per obrir la seva pàgina de llistat.
+Cada connector i tema té una pàgina de llistat pública al [directori de la comunitat d'Obsidian](https://community.obsidian.md). Selecciona un connector des de [[Connectors de la comunitat#Navegar pels connectors de la comunitat|Navegar]], o un tema des de [[Temes#Navegar pels temes|Navegar]], dins d'Obsidian, o navega directament a [community.obsidian.md](https://community.obsidian.md), per obrir la seva pàgina de llistat.
 
 Aquesta pàgina t'ajudarà a entendre què fa cada secció, des del punt de vista d'un usuari d'Obsidian.
 

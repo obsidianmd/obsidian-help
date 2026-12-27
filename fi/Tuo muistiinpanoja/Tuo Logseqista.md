@@ -17,9 +17,9 @@ Tarvitset virallisen Obsidianin [[Tuontityökalu]]-lisäosan, jonka voit [asenta
 
 1. Avaa **[[Asetukset]] → Yhteisön lisäosat** ja [asenna Tuontityökalu](obsidian://show-plugin?id=obsidian-importer).
 2. Ota Tuontityökalu-lisäosa käyttöön.
-3. Avaa **Tuontityökalu** [[Komentovalikko|komentovalikon]] tai nauhavalikko-kuvakkeen kautta.
-4. Valitse kohdasta **Muotoilu** vaihtoehto **Logseq**.
-5. Valitse kohdasta **Valitse kansio** graafisi juurikansio. Valitse kansio, joka sisältää `pages`- ja `journals`-kansiot, älä kumpaakaan niistä erikseen.
+3. Avaa Tuontityökalu asetuksista tai [[Komentovalikko|komentovalikosta]].
+4. Valitse kohdasta **Tiedostomuoto** vaihtoehto **Logseq**.
+5. Valitse kohdasta **Valitse kansiot** graafisi juurikansio. Valitse kansio, joka sisältää `pages`- ja `journals`-kansiot, älä kumpaakaan niistä erikseen.
 6. Tarkista havaitut kansiot ja jätä pois ne, joita et halua tuoda.
 7. Valitse tulostekansio ja se, mihin tuodut liitteet tallennetaan.
 8. Tarkista tuontiasetukset ja esikatsele esimerkkejä muunnetuista muistiinpanoista.
@@ -29,7 +29,7 @@ Tarvitset virallisen Obsidianin [[Tuontityökalu]]-lisäosan, jonka voit [asenta
 
 - Valkotauluja ei tuoda.
 - Kyselyt säilytetään koodilohkoina, jos valitset niiden säilyttämisen.
-- Logseqin dynaamiset mallimakrot jäävät sellaisenaan tekstiksi.
+- Logseqin dynaamiset mallinemakrot jäävät sellaisenaan tekstiksi.
 - Logseqin muistikorttiaikataulutusta, PDF-merkintöjä ja muita sovelluskohtaisia tietoja ei siirretä.
 
 ## Asetukset
@@ -38,7 +38,7 @@ Tuontityökalu muuntaa yleiset Logseq-käytännöt, mukaan lukien:
 
 - Sivujen ominaisuudet Obsidianin [[Määreet|määreiksi]].
 - Sivujen aliakset, tunnisteet, nimiavaruudet ja linkit.
-- Työnkulkutilat tehtäväluettelon valintaruuduiksi, joissa prioriteetit ja päivämäärät säilytetään luettavana tekstinä.
+- Työnkulkutilat luettelomerkkien tilalla oleviksi valintaruuduiksi, joissa prioriteetit ja päivämäärät säilytetään luettavana tekstinä.
 - Lohkotunnukset, lohkoviittaukset ja lohkoupotteet Obsidianin linkeiksi ja upotteiksi.
 - Päiväkirjatiedostojen nimet ja päivämäärälinkit.
 - Korostukset, numeroidut luettelot, Org-lohkot, mediaupotteet ja linkitetyt tiedostot graafin `assets`-kansiosta.
@@ -58,7 +58,7 @@ Logseq käyttää sisäkkäisiä luettelomerkkejä sivun rakenteena. Oletuksena 
 Logseqin kyselyillä, muistikorteilla ja ajanseurantamerkinnöillä ei ole suoria vastineita Obsidianissa. Tuontiasetuksissa voit valita, säilytetäänkö kukin sisältötyyppi. Säilytettäessä ne jäävät tekstiksi ilman muotoilua.
 
 - **Säilytä kyselyt** säilyttää kyselyt koodilohkoina tai rivin sisäisenä koodina.
-- **Säilytä muistikortit** säilyttää `#card`-merkinnät ja aukkotehtävien käärimet tekstinä ilman muotoilua.
+- **Säilytä muistikortit** säilyttää `#card`-merkinnät ja aukkotehtävien aukkoja ympäröivät merkinnät tekstinä ilman muotoilua.
 - **Säilytä ajanseuranta** säilyttää `LOGBOOK`- ja `CLOCK`-merkinnät tekstinä ilman muotoilua.
 
 ## Mallineet

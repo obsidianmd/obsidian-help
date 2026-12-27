@@ -55,7 +55,7 @@ Pour utiliser l'un des thèmes communautaires pour votre site :
 **Remarques :**
 
 - Si le style ne se met pas à jour dans les minutes qui suivent, essayez de vider le cache de votre navigateur.
-- Vous pouvez basculer entre le mode clair et le mode sombre dans les [[Gérer les sites#Options d'affichage du site|options du site]].
+- Vous pouvez basculer entre le mode clair et le mode sombre dans les [[Gérer les sites#Voir les options du site|options du site]].
 - De nombreux thèmes communautaires utilisent **Style Settings** pour la personnalisation du style, mais ces paramètres ne fonctionnent pas sur Obsidian Publish.
 
 > [!tip] Développer des thèmes
@@ -65,7 +65,7 @@ Pour utiliser l'un des thèmes communautaires pour votre site :
 
 Vous pouvez activer ou désactiver plusieurs fonctionnalités d'interface pour votre site, comme la vue graphique ou une table des matières.
 
-Parcourez les fonctionnalités d'interface disponibles dans les sections **Expérience de lecture** et **Composants** des [[Gérer les sites#Options d'affichage du site|options du site]].
+Parcourez les fonctionnalités d'interface disponibles dans les sections **Expérience de lecture** et **Composants** des [[Gérer les sites#Voir les options du site|options du site]].
 
 ### Personnaliser la navigation
 
@@ -73,9 +73,9 @@ Dans Obsidian Publish, vous avez la possibilité de personnaliser l'ordre de nav
 
 #### Accéder aux options de personnalisation de la navigation
 
-1. Dans le [[Ruban]], sélectionnez **Publier les modifications** ![[lucide-send.svg#icon]] ou ouvrez la [[Palette de commandes]] et tapez **Publish: Publish changes...**
+1. Ouvrez la [[Palette de commandes]] et exécutez **Publier : Publier les modifications**.
 2. Dans la boîte de dialogue **Publier les modifications**, sélectionnez **Modifier les options du site** ![[lucide-cog.svg#icon]].
-3. Sous **Paramètres des composants**, à côté de **Personnaliser la navigation**, sélectionnez le bouton **gérer**.
+3. Sous **Paramètres des composants**, à côté de **Personnaliser la navigation**, sélectionnez le bouton **Gérer**.
 
 Une nouvelle fenêtre pop-up intitulée **Navigation** apparaîtra au-dessus de votre fenêtre **Modifier les options du site**.
 
@@ -85,7 +85,7 @@ Dans la section intitulée **Aperçu de la navigation**, vous pouvez ajuster l'o
 
 1. Sélectionnez le dossier ou la note que vous souhaitez ajuster.
 2. Glissez la note ou le dossier vers le haut ou le bas jusqu'à l'emplacement souhaité.
-3. Dans le coin inférieur droit de la fenêtre **Navigation**, sélectionnez **Terminé**.
+3. Dans le coin inférieur droit de la fenêtre **Navigation**, sélectionnez **Terminer**.
 
 Publish enverra vos modifications de navigation à votre site.
 
@@ -95,7 +95,7 @@ S'il y a des notes ou des dossiers que vous avez publiés mais que vous ne souha
 
 1. Sélectionnez le dossier ou la note que vous souhaitez ajuster.
 2. Faites un clic droit et sélectionnez **Masquer dans la navigation**. L'élément devrait maintenant disparaître de l'**Aperçu de la navigation**.
-3. Dans le coin inférieur droit de la fenêtre **Navigation**, sélectionnez **Terminé**.
+3. Dans le coin inférieur droit de la fenêtre **Navigation**, sélectionnez **Terminer**.
 
 Publish enverra vos modifications de navigation à votre site.
 
@@ -107,11 +107,11 @@ Publish enverra vos modifications de navigation à votre site.
 
 Non. La structure de navigation des fichiers pour les notes au sein des dossiers doit être maintenue. Vous pouvez ajuster l'ordre des notes au sein des dossiers (y compris la racine du coffre), et l'ordre des dossiers au sein d'autres dossiers.
 
-**Puis-je modifier l'ordre de plusieurs notes et dossiers avant de sélectionner Terminé ?**
+**Puis-je modifier l'ordre de plusieurs notes et dossiers avant de sélectionner Terminer ?**
 
 Oui.
 
 **Comment puis-je annuler ces modifications ?**
 
-- **Ordre d'affichage** : Sélectionnez l'icône **Restaurer les valeurs par défaut** (flèche de rotation dans le sens antihoraire) à côté de **Ordre d'affichage des éléments de navigation**. Cela restaurera vos éléments de navigation dans l'ordre alphabétique.
-- **État masqué** : Sélectionnez l'icône **Restaurer les valeurs par défaut** (flèche de rotation dans le sens antihoraire) à côté de **Masquer des pages ou dossiers de la navigation**. Cela rendra à nouveau visibles vos éléments de navigation masqués.
+- **Ordre d'affichage** : Sélectionnez l'icône **Restaurer par défaut** (flèche de rotation dans le sens antihoraire) à côté de **Ordre d'affichage des éléments de navigation**. Cela restaurera vos éléments de navigation dans l'ordre alphabétique.
+- **État masqué** : Sélectionnez l'icône **Restaurer par défaut** (flèche de rotation dans le sens antihoraire) à côté de **Masquer des pages ou des dossiers de la navigation**. Cela rendra à nouveau visibles vos éléments de navigation masqués.

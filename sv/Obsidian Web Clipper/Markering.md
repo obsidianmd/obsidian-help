@@ -11,13 +11,13 @@ Markeringar kan sparas till Obsidian med hjälp av tillägget. Du kan definiera 
 
 ## Använd markeringsverktyget
 
-Markeringsverktyget kan användas på webbsidor i realtid eller i [[Läsare]]. I Reader-vyn ger en textmarkering dig möjligheten att markera den.
+Markeringsverktyget kan användas på webbsidor i realtid eller i [[Läsare]]. När du väljer text i läsvyn får du möjlighet att lägga till en markering.
 
-Du kan också automatiskt lägga till markeringar genom att aktivera markeringsverktyget:
+Du kan också automatiskt lägga till det du väljer i dina markeringar genom att aktivera markeringsverktyget:
 
-- Markeringsikonen i tilläggspanelen eller Reader-verktygsfältet.
-- Tangentbordsgenvägar som kan anpassas i tilläggsinställningarna.
-- Kontextmeny, genom att högerklicka på webbsidan du besöker.
+- ![[lucide-highlighter.svg#icon]] **Markeringsikonen** i tilläggspanelen eller i läsarens verktygsfält.
+- **Tangentbordsgenväg** som kan anpassas i tilläggsinställningarna.
+- **Kontextmeny**, genom att högerklicka på webbsidan du besöker.
 
 När markeringsverktyget är aktiverat kommer all markerad text, bilder och element att läggas till i dina markeringar. Alla metoder ovan låter dig också avsluta markeringsverktyget.
 
@@ -37,7 +37,7 @@ Dessa alternativ ändrar `{{content}}`-[[Variabler|variabeln]] i din mall. Du ka
 
 ## Visa och sök markeringar
 
-Alla markeringar du skapar kan visas på din markeringssida. Du kan öppna denna sida genom att gå till **Inställningar** → **Highlighter**.
+Alla markeringar du skapar kan visas på din markeringssida. Du kan öppna denna sida genom att gå till **Inställningar** → **Markeringsverktyg**.
 
 ## Exportera markeringar
 

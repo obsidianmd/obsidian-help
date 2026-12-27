@@ -1125,3 +1125,127 @@ translation=Requisits
 [heading.skills/Privacy]
 original=Privacy
 translation=Privacitat
+
+[heading.connectors/Install]
+original=Install
+translation=Instal·lar
+
+[heading.connectors/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode i altres agents
+
+[heading.connectors/Included skills]
+original=Included skills
+translation=Habilitats incloses
+
+[heading.connectors/Requirements]
+original=Requirements
+translation=Requisits
+
+[heading.connectors/Privacy]
+original=Privacy
+translation=Privacitat
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=Captura de veu
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=Configuració de la captura de veu
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=Idiomes compatibles
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=Widgets i fitxes de configuració ràpida
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=Ubicacions de captura
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=Plantilles de captura ràpida
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=Ubicacions
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=Personalització d'ubicacions
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=Utilitzar una plantilla en compartir
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=Ginys de pantalla de bloqueig i Centre de control
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=Ginys de la pantalla d'inici
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=Personalitzar ginys
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=Afegir un giny
+
+[heading.keyboard/Editor toolbar]
+original=Editor toolbar
+translation=Barra d'eines de l'editor
+
+[heading.keyboard/Contextual options]
+original=Contextual options
+translation=Opcions contextuals
+
+[heading.keyboard/Customize the editor toolbar]
+original=Customize the editor toolbar
+translation=Personalitzar la barra d'eines de l'editor
+
+[heading.keyboard/Customize the command list]
+original=Customize the command list
+translation=Personalitzar la llista d'ordres
+
+[heading.keyboard/Switch keyboards]
+original=Switch keyboards
+translation=Canviar de teclat
+
+[heading.keyboard/Formatting keyboard]
+original=Formatting keyboard
+translation=Teclat de format
+
+[heading.keyboard/Select text]
+original=Select text
+translation=Seleccionar text
+
+[heading.keyboard/Edit tables]
+original=Edit tables
+translation=Editar taules
+
+[heading.navigation/Header]
+original=Header
+translation=Capçalera
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=Barra de navegació
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=Barres laterals
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=Canviar de pestanyes
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=Selector de pestanyes

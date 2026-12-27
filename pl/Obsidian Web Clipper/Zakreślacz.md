@@ -25,8 +25,8 @@ Po włączeniu zakreślacza każdy zaznaczony tekst, obrazy i elementy zostaną 
 
 Istnieją trzy opcje wstawiania wyróżnień do wyciętych notatek:
 
-- **Wyróżnij zawartość strony** — dodaje wyróżnienia bezpośrednio w tekście za pomocą [[Obsidian Flavored Markdown|składni]] `==highlight==`.
-- **Zastąp zawartość strony** — zwraca listę wyróżnień, bez żadnej zawartości strony.
+- **Wyróżnij treść strony** — dodaje wyróżnienia bezpośrednio w tekście za pomocą [[Obsidian Flavored Markdown|składni]] `==highlight==`.
+- **Zastąp treść strony** — zwraca listę wyróżnień, bez żadnej treści strony.
 - **Nic nie rób** — zwraca oryginalną zawartość bez wyróżnień.
  
 Te opcje zmieniają [[Zmienne|zmienną]] `{{content}}` w twoim szablonie. Możesz również dodawać wyróżnienia bezpośrednio do swojego szablonu za pomocą zmiennej `{{highlights}}`, na przykład:

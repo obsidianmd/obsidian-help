@@ -20,14 +20,14 @@ De belangrijkste inhoudsvariabele is `{{content}}`, die de artikelinhoud bevat, 
 | Variabele           | Beschrijving                                                                   |
 | ------------------- | ------------------------------------------------------------------------------ |
 | `{{author}}`        | Auteur van de pagina                                                           |
-| `{{content}}`       | Artikelinhoud, [[Markeerder|markeringen]], of selectie, in Markdown-formaat |
-| `{{contentHtml}}`   | Artikelinhoud, [[Markeerder|markeringen]], of selectie, in HTML-formaat     |
+| `{{content}}`       | Artikelinhoud, [[Markeerder\|markeringen]], of selectie, in Markdown-formaat |
+| `{{contentHtml}}`   | Artikelinhoud, [[Markeerder\|markeringen]], of selectie, in HTML-formaat     |
 | `{{date}}`          | Huidige datum, kan worden opgemaakt met het `date`-filter                      |
 | `{{description}}`   | Beschrijving of fragment                                                       |
 | `{{domain}}`        | Domein                                                                         |
 | `{{favicon}}`       | Favicon-URL                                                                    |
 | `{{fullHtml}}`      | Onverwerkte HTML voor de volledige pagina-inhoud                               |
-| `{{highlights}}`    | [[Markeerder|Markeringen]] met tekst en tijdstempels                        |
+| `{{highlights}}`    | [[Markeerder\|Markeringen]] met tekst en tijdstempels                        |
 | `{{image}}`         | URL van social share-afbeelding                                                |
 | `{{language}}`      | Paginataal                                                                     |
 | `{{model}}`         | [[Webpagina's interpreteren\|Interpreter]]-modelnaam                           |

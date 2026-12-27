@@ -17,7 +17,7 @@ De er flere måder, at tilføje en egenskab til en note på:
 
 - Benyt **Tilføj filegenskab** [[Kommandopaletten|kommandoen]]
 - Benyt genvejstasten **`Cmd/Ctrl+;`**
-- Vælg **Tilføj filegenskab** fra [[Menuen Flere muligheder]] (ved at trykke på ikonet med de tre lodrette punktummer eller ved at højreklikke på fanen)
+- Vælg **Tilføj filegenskab** fra [[Flere muligheder-menu|Menuen Flere muligheder]] (ved at trykke på ikonet med de tre lodrette punktummer eller ved at højreklikke på fanen)
 - Skrive `---` helt i begyndelsen af en note
 
 Når du tilføjer en egenskab, vil der blive tilføjet en række i toppen af noten med to værdier: _Navnet_ på egenskaben og egenskabens _værdi_.
@@ -50,7 +50,7 @@ Egenskaber har deres egen [[Søg|søge syntaks]] som du kan anvende sammen med a
 
 ### Skabeloner
 
-Du kan også tilføje egenskaber til [[Skabeloner|skabeloner]].
+Du kan også tilføje egenskaber til [[Plugin/Skabeloner|skabeloner]].
 
 Når du indsætter en skabelon i en aktiv note, vil alle egenskaberne fra skabelonen blive tilføjet til noten. Obsidian vil tilføje egenskaberne til alle eventuelle eksisterende egenskaber i noten. ^templates-properties
 
@@ -207,17 +207,9 @@ date: 2020-08-21
 ---
 ```
 
-Datovælgeren følger dit operativsystems standard dato og tid format. Du kan ændre den i dit systems indstillinger:
+På desktop kan du skrive en dato eller vælge en fra kalenderen. På mobil åbner Obsidian din enheds datovælger.
 
-> [!info]- Windows
-> **[[Indstillinger]] → Time & Language → Language & Region → Regional Format → Change Formats**
-> 
-> ![[Windows-OS-DateTime.png#interface]]
-
-> [!info]- Mac OS
-> **System Preferences → Language and Region → Date format**
-> 
-> ![[Mac-OS-DateTime.png|450]]
+Datoer vises som standard i dit systems format. For at ændre det skal du åbne **[[Indstillinger]] → Generelt** og vælge et **Datoformat**. Dette ændrer kun, hvordan datoer ser ud, ikke hvordan de gemmes. Se [[Indstillinger#Formater]].
 
 Hvis du har [[Daglige noter|daglige noter]] pluginnet aktiveret, vil dato egenskaben også fungere som et internt link til den tilsvarende note for den dag.
 
@@ -233,7 +225,7 @@ time: 2020-08-21T10:30:00
 ---
 ```
 
-Ligesom [[#Dato|datoegenskaber]] følger dato- og tidsvælgeren dit operativsystems standardformat. Du kan ændre det i dit systems indstillinger.
+Ligesom [[#Dato|datoegenskaber]] følger datoer og tider som standard dit systems format. Ændr det med **Datoformat** og **24-timers tidsformat** under **[[Indstillinger]] → Generelt**.
 
 ### Tags
 
@@ -283,11 +275,11 @@ Følgende standardegenskaber kan anvendes sammen med [[Introduktion til Obsidian
 
 | Egenskab      | Beskrivelse                                                                                                |
 | ------------- | ---------------------------------------------------------------------------------------------------------- |
-| `publish`     | Se [[Udgiv dit indhold#Automatically select data to publish\|Automatically select data to publish]]. |
+| `publish`     | Se [[Udgiv dit indhold#Vælg automatisk data til udgivelse\|Automatically select data to publish]]. |
 | `permalink`   | Se [[Permalinks\|Permalinks]].                                                                            |
-| `description` | Se [[Forhåndsvisning af links på sociale medier#Description\|Description]].                                               |
-| `image`       | Se [[Forhåndsvisning af links på sociale medier#Image\|Image]].                                                           |
-| `cover`       | Se [[Forhåndsvisning af links på sociale medier#Image\|Image]].                                                           |
+| `description` | Se [[Forhåndsvisning af links på sociale medier#Beskrivelse\|Description]].                                               |
+| `image`       | Se [[Forhåndsvisning af links på sociale medier#Billede\|Image]].                                                           |
+| `cover`       | Se [[Forhåndsvisning af links på sociale medier#Billede\|Image]].                                                           |
 
 ### Udfasede egenskaber
 

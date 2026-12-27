@@ -6,7 +6,7 @@ description: 'Dowiedz się, jak osadzać pliki z sejfu w notatkach, aby ponownie
 ---
 Osadzone pliki wyświetlają swoją treść bezpośrednio w notatce i pozostają aktualne, gdy zmienia się plik źródłowy.
 
-Aby osadzić plik ze sejfu, dodaj wykrzyknik (`!`) przed [[Łącza wewnętrzne|łączem wewnętrznym]]. Możesz osadzać pliki w dowolnym z [[Obsługiwane formaty plików|obsługiwanych formatów plików]].
+Aby osadzić plik z sejfu, dodaj wykrzyknik (`!`) przed [[Łącza wewnętrzne|łączem wewnętrznym]]. Możesz osadzać pliki w dowolnym z [[Obsługiwane formaty plików|obsługiwanych formatów plików]].
 
 > [!tip] Osadzanie przez przeciągnij i upuść
 > Na komputerze możesz również przeciągnąć i upuścić obsługiwane pliki bezpośrednio do notatki, aby osadzić je automatycznie.
@@ -52,10 +52,20 @@ Jeśli określisz tylko szerokość, obraz zostanie przeskalowany zgodnie z oryg
 Możesz również osadzić obraz hostowany zewnętrznie, używając łącza w formacie Markdown. Szerokość i wysokość kontrolujesz w ten sam sposób, co w przypadku odnośnika wiki.
 
 ```md
-![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Załączniki/Engelbart.jpg)
+![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
 ```
 
-![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Załączniki/Engelbart.jpg)
+![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
+
+### Odwracanie kolorów obrazu w trybie ciemnym
+
+Dodaj `#invert` do celu łącza, aby odwrócić kolory obrazu w trybie ciemnym. Dzięki temu czarny atrament na przezroczystym tle pozostaje czytelny, na przykład w rysunkach lub diagramach.
+
+```md
+![[Drawing.png#invert]]
+```
+
+Aby jednocześnie ustawić szerokość, dodaj ją po `#invert`. Na przykład `![[Drawing.png#invert|300]]`.
 
 ## Osadzanie pliku audio w notatce
 

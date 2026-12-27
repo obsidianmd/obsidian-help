@@ -23,7 +23,7 @@ Isto é outro parágrafo.
 Uma linha em branco entre linhas de texto cria parágrafos separados. Este é o funcionamento padrão no Markdown.
 
 > [!tip]- Múltiplos espaços em branco
-> Múltiplos espaços em branco adjacentes dentro e entre parágrafos são colapsados em um único espaço quando exibidos na [[Visualizações e modo de edição#Visualizar|visualização de Leitura]] ou em sites do [[Introdução ao Obsidian Publish|Obsidian Publish]].
+> Múltiplos espaços em branco adjacentes dentro e entre parágrafos são colapsados em um único espaço quando exibidos na [[Visualizações e modo de edição#Modo de visualização|visualização de Leitura]] ou em sites do [[Introdução ao Obsidian Publish|Obsidian Publish]].
 > 
 > ```md
 > Múltiplos          espaços          adjacentes

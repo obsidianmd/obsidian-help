@@ -2,9 +2,9 @@
 permalink: bases/functions
 publish: true
 mobile: true
-description: Ta strona opisuje funkcje używane w bazach danych Obsidian do manipulowania danymi z atrybutów w filtrach i wzorach.
+description: Ta strona opisuje funkcje używane w bazach danych Obsidian do manipulowania danymi z atrybutów w filtrach i formułach.
 ---
-Funkcje są używane w [[Wprowadzenie do baz danych|bazach danych]] do manipulowania danymi z [[Atrybuty|atrybutów]] w [[Widoki#Filtry|filtrach]] i [[Wzory|wzorach]]. Zapoznaj się z referencją [[Składnia baz danych|składni baz danych]], aby dowiedzieć się więcej o tym, jak możesz używać funkcji.
+Funkcje są używane w [[Wprowadzenie do baz danych|bazach danych]] do manipulowania danymi z [[Atrybuty|atrybutów]] w [[Widoki#Filtry|filtrach]] i [[Formuły|formułach]]. Zajrzyj do [[Składnia baz danych|opisu składni baz danych]], aby dowiedzieć się więcej o tym, jak możesz używać funkcji.
 
 Funkcje baz danych zachowują się zgodnie z JavaScript. Pełną dokumentację referencyjną znajdziesz na stronie [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference).
 
@@ -29,7 +29,7 @@ Funkcje globalne są używane bez typu.
 
 `escapeHTML(html: string): string`
 
-- Escapuje znaki specjalne w ciągu znaków, aby był bezpieczny do umieszczenia w HTML.
+- Zamienia znaki specjalne w ciągu znaków na encje HTML, aby można było bezpiecznie umieścić ten ciąg w HTML.
 
 ### `date()`
 
@@ -97,7 +97,7 @@ Funkcje globalne są używane bez typu.
 
 - Jeśli podany element jest listą, zwraca go bez zmian.
 - W przeciwnym razie opakowuje podany `element` w listę, tworząc listę z jednym elementem.
-- Użyj tej funkcji, gdy atrybut zawiera mieszankę ciągów znaków lub list w całym sejfie.
+- Użyj tej funkcji, gdy w różnych plikach sejfu atrybut zawiera ciąg znaków lub listę.
 - Przykład: `list("value")` zwraca `["value"]`.
 
 ### `max()`
@@ -139,7 +139,7 @@ Funkcje globalne są używane bez typu.
 `random(): number`
 
 - Zwraca losową liczbę między 0 a 1.
-- Generowanie liczb odświeża się za każdym razem, gdy widok jest ładowany. Nawigacja między widokami zmienia losową liczbę.
+- Losowa liczba jest generowana ponownie przy każdym wczytaniu widoku. Nawigacja między widokami zmienia losową liczbę.
 
 ## Typ dowolny
 
@@ -545,7 +545,7 @@ Następujące pola są dostępne dla plików:
 | `file.ext`        | `string` | Rozszerzenie tego pliku.                                            |
 | `file.size`       | `number` | Rozmiar tego pliku w bajtach.                                       |
 | `file.properties` | `object` | Atrybuty notatki tego pliku.                                        |
-| `file.tags`       | `list`   | Tagi tego pliku. Zawiera tagi wbudowane.                            |
+| `file.tags`       | `list`   | Tagi tego pliku. Obejmuje tagi w treści notatki.                    |
 | `file.links`      | `list`   | Łącza wewnętrzne w tym pliku.                                       |
 | `file.ctime`      | `date`   | Znacznik czasu utworzenia tego pliku.                                |
 | `file.mtime`      | `date`   | Znacznik czasu ostatniej modyfikacji tego pliku.                    |

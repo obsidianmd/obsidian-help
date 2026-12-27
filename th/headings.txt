@@ -4289,3 +4289,131 @@ translation=ข้อกำหนด
 [heading.skills/Privacy]
 original=Privacy
 translation=ความเป็นส่วนตัว
+
+[heading.connectors/Install]
+original=Install
+translation=ติดตั้ง
+
+[heading.connectors/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode และ agent อื่นๆ
+
+[heading.connectors/Included skills]
+original=Included skills
+translation=สกิลที่รวมมา
+
+[heading.connectors/Requirements]
+original=Requirements
+translation=ข้อกำหนด
+
+[heading.connectors/Privacy]
+original=Privacy
+translation=ความเป็นส่วนตัว
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=วิดเจ็ต
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=บันทึกเสียง
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=การตั้งค่าบันทึกเสียง
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=ภาษาที่รองรับ
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=วิดเจ็ตและไทล์ Quick Settings
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=ตำแหน่งบันทึก
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=เทมเพลตบันทึกด่วน
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=วิดเจ็ตหน้าจอล็อกและศูนย์ควบคุม
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=วิดเจ็ตหน้าจอหลัก
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=การปรับแต่งวิดเจ็ต
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=เพิ่มวิดเจ็ต
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=ตำแหน่ง
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=การปรับแต่งตำแหน่ง
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=การใช้เทมเพลตเมื่อแชร์
+
+[heading.keyboard/Editor toolbar]
+original=Editor toolbar
+translation=แถบเครื่องมือเอดิเตอร์
+
+[heading.keyboard/Contextual options]
+original=Contextual options
+translation=ตัวเลือกตามบริบท
+
+[heading.keyboard/Customize the editor toolbar]
+original=Customize the editor toolbar
+translation=ปรับแต่งแถบเครื่องมือเอดิเตอร์
+
+[heading.keyboard/Customize the command list]
+original=Customize the command list
+translation=ปรับแต่งรายการคำสั่ง
+
+[heading.keyboard/Switch keyboards]
+original=Switch keyboards
+translation=สลับแป้นพิมพ์
+
+[heading.keyboard/Formatting keyboard]
+original=Formatting keyboard
+translation=แป้นพิมพ์จัดรูปแบบ
+
+[heading.keyboard/Select text]
+original=Select text
+translation=เลือกข้อความ
+
+[heading.keyboard/Edit tables]
+original=Edit tables
+translation=แก้ไขตาราง
+
+[heading.navigation/Header]
+original=Header
+translation=ส่วนหัว
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=แถบนำทาง
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=แถบด้านข้าง
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=สลับแท็บ
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=ตัวสลับแท็บ

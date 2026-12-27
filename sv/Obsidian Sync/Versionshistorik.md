@@ -43,10 +43,9 @@ Sync-historiken visas sedan i [[Sidofält|höger sidofält]].
 
 **Mobil** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Öppna [[Ribbon]] ![[lucide-menu.svg#icon]].
-2. Öppna **kommandopaletten**. ![[lucide-terminal.svg#icon]]
-3. Skriv "Sync".
-4. Välj alternativet "Sync: Show Sync history".
+1. Svep nedåt från toppen av en anteckning för att öppna **kommandopaletten**.
+2. Skriv "Sync".
+3. Välj alternativet "Sync: Show Sync history".
 
 Sync-historiken visas sedan som ett rullgardinsalternativ i [[Sidofält|höger sidofält]].
 

@@ -6,31 +6,51 @@ aliases:
   - Deling af fjernbokse
   - Obsidian Sync/Deling af fjernbokse
 ---
-Her kan du lære, hvordan du kan dele fjernbokse med andre brugere.
+Med [[Introduktion til Obsidian Sync|Obsidian Sync]] kan du samarbejde med dit team i en delt boks.
 
-Deling kræver at brugerene har et aktivt Obsidian Sync abonnement for at kunne tilgå en delt boks. Når du tilslutter dig en anden brugers fjernboks tæller din [[Begrænsninger#Hvor mange fjernbokse kan jeg have?|begrænsning]] af antal bokse ikke.
+Alle deltagere skal have et aktivt Sync-abonnement for at få adgang til en delt boks. Når du tilslutter dig en delt boks, tæller den ikke med i din [[Ofte stillede spørgsmål#Hvor mange fjernbokse kan jeg have?|grænse for antal bokse]].
 
-Uover at ejeren kan tilføje nye brugere til sin fjernboks, så har alle brugere af fjernboksen de samme rettigheder som ejeren af boksen. Finkornede tilladelser understøttes ikke.
+Hvis den eksterne boks er [[Sikkerhed og privatliv|krypteret fra ende til ende]], skal deltagerne indtaste krypteringsadgangskoden, når de konfigurerer boksen.
 
-Hvis boksen er [[Obsidian Sync/Sikkerhed og privatliv|slutpunkt-til-slutpunkt (end-to-end) krypteret]], skal alle brugere indtaste kodeordet, når de forbinder deres lokale boks til fjernboksen.
+## Administrer brugere
 
-> [!warning]
-> Undgå at arbejde på den samme note på samme tid, da det kan føre til at ændringer bliver tabt under synkronseringsprocessen.
+### Tilføj brugere
 
-## Del en fjernboks med en anden bruger
+Sådan inviterer du en bruger til at dele en ekstern boks:
 
-Sådan inviterer du en bruger til at få adgang din fjernboks:
+1. Åbn **[[Indstillinger]]**.
+2. I sidemenuen vælger du **Sync**.
+3. Ved siden af **Ekstern boks** vælger du **Administrer**.
+4. Ved siden af den eksterne boks, du vil dele, vælger du **Administrer deling** ![[lucide-users.svg#icon]].
+5. I **Inviter bruger** indtaster du e-mailadressen på den bruger, du vil invitere.
+6. Vælg **Tilføj**.
 
-1. Åben **Indstillinger**
-2. I sidemenuen vælger du **Sync**
-3. Ved siden af **Fjernboks** vælger du **Administrer**
-4. Ved siden af af den fjernboks du vil dele, sælger du **Administrer deling** (Ikonet med to personer)
-5. I tekstfeltet **Angiv email** skriver du brugerens email for den person, du vil invitere
-6. Vælg **Tilføj**
+### Fjern brugere
 
-## Stop deling af en fjernboks for en anden bruger
+1. Åbn **[[Indstillinger]]**.
+2. I sidemenuen vælger du **Sync**.
+3. Ved siden af **Ekstern boks** vælger du **Administrer**.
+4. Ved siden af den bruger, du vil fjerne adgangen for, vælger du **Fjern bruger** ![[lucide-x.svg#icon]].
 
-1. Åben **Indstillinger**
-2. I sidemenuen vælger du **Sync**
-3. Ved siden af **Fjernboks** klikker du på **Administrer** knsppen
-4. Klik på **Fjern bruger** knappen ved siden af den bruger, du vil fjerne adgangen til
+## Samarbejd med dit team
+
+### Tilladelser
+
+Finkornede tilladelser understøttes endnu ikke. Alle deltagere har de samme rettigheder som ejeren af boksen med én undtagelse: Kun ejeren af boksen kan invitere deltagere.
+
+### Redigering i realtid
+
+Delte bokse giver teams mulighed for at samarbejde om et sæt filer, men Obsidian understøtter endnu ikke, at flere brugere redigerer den samme fil sammen i realtid. Du kan ikke se den anden brugers markør, og brugerens ændringer vises først, når de er synkroniseret.
+
+Hvis flere brugere redigerer den samme fil på samme tid, bliver [[Fejlfinding af Obsidian Sync#Konfliktløsning|ændringerne flettet]] under synkroniseringen. Du kan se og gendanne ændringer ved hjælp af [[Versionshistorik]].
+
+![[version-history-collaboration.png]]^version-history-image
+
+## Begrænsninger
+
+Vær opmærksom på, at Obsidian Sync har [[Ofte stillede spørgsmål|begrænsninger]], der kan påvirke dit team:
+
+- Der kan højst være 20 brugere i en delt boks.
+- Den maksimale filstørrelse for vedhæftninger afhænger af [[Abonnementer og lagergrænser|abonnementet]] hos den bruger, der er vært for den eksterne boks: 5 MB for Standard-abonnementet og 200 MB for Plus-abonnementet.
+
+Få mere at vide om [[Sync for teams]].

@@ -14,5 +14,5 @@ A Tulajdonságok nézet egy [[Alap bővítmények|alap bővítmény]], amely ké
 A „Minden tulajdonság" nézetben a következőket teheted:
 
 - Tulajdonságok rendezése név vagy gyakoriság (a széfben való összes használat száma) szerint.
-- Kattints egy tulajdonságra a [[Keresés]] nézet megnyitásához, ahol a [[Keresés#Keresés tulajdonságok között|tulajdonság keresési]] szintaxis előre ki van töltve.
+- Kattints egy tulajdonságra a [[Keresés]] nézet megnyitásához, ahol a [[Keresés#Keresés tulajdonságokban|tulajdonság keresési]] szintaxis előre ki van töltve.
 - Jobb kattintással átnevezheted a tulajdonságot globálisan.

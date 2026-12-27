@@ -6,12 +6,12 @@ publish: true
 mobile: true
 description: Mallar är ett kärntillägg som låter dig infoga fördefinierade textstycken i din aktiva anteckning.
 ---
-Mallar är ett [[Kärntillägg|kärntillägg]] som låter dig infoga fördefinierade textstycken i din aktiva anteckning.
+Mallar är ett [[Kärntillägg|grundtillägg]] som låter dig infoga fördefinierade textstycken i din aktiva anteckning.
 
 ## Ställ in din mallmapp
 
-1. I det nedre vänstra hörnet, välj **[[Inställningar]]** ![[lucide-cog.svg#icon]].
-2. Under **Kärntillägg → Mallar → Mallmappens plats**, ange mappen som innehåller dina mallar.
+1. I det nedre vänstra hörnet, markera **[[Inställningar]]** ![[lucide-cog.svg#icon]].
+2. Under **Grundtillägg → Mallar → Mallmappens plats**, ange mappen som innehåller dina mallar.
 
 ## Mallvariabler
 
@@ -29,7 +29,7 @@ För att ställa in en formatsträng, lägg till ett kolon (`:`) följt av en st
 
 Du kan använda `{{date}}` och `{{time}}` med formatsträngar på samma sätt, till exempel `{{time:YYYY-MM-DD}}`.
 
-Du kan ändra standardformaten för datum och tid under **[[Inställningar]] → Kärntillägg → Mallar → Datumformat** och **[[Inställningar]] → Kärntillägg → Mallar → Tidsformat**. ^template-settings-date-time-formatting
+Du kan ändra standardformaten för datum och tid under **[[Inställningar]] → Grundtillägg → Mallar → Datumformat** och **[[Inställningar]] → Grundtillägg → Mallar → Tidsformat**. ^template-settings-date-time-formatting
 
 > [!tip]- Använd datum- och tidsvariabler i andra tillägg
 > Du kan också använda mallvariablerna `{{date}}` och `{{time}}` i tilläggen [[Dagliga anteckningar]] och [[Unik anteckningsskapare]].
@@ -77,14 +77,16 @@ tags:
 
 ## Infoga en mall i den aktiva anteckningen
 
-> [!todo] [[#Ställ in din mallmapp]] innan du infogar en mall.
+> [!todo] [[#Ställ in din mallmapp]] innan du infogar en mall. Kommandot **Infoga mall** visas bara när mallmappen är inställd och du redigerar en anteckning.
 
-1. I ribbonen, välj **Infoga mall**.
-2. Välj mallen som ska infogas vid markörens position i den aktiva anteckningen.
+1. Öppna [[Kommandopalett|kommandopaletten]] och kör **Mallar: Infoga mall**.
+2. Markera mallen som ska infogas vid markörens position i den aktiva anteckningen.
 
-För att infoga en mall med [[Kommandopalett|kommandopaletten]] eller [[Snabbkommandon#Ställ in ett snabbkommando|en anpassad tangentbordsgenväg]], använd kommandot `Mallar: Infoga mall`.
+För att infoga mallar med en tangentbordsgenväg, [[Snabbkommandon#Ställa in en tangentbordsgenväg|ställ in ett kortkommando]] för `Mallar: Infoga mall`.
 
 Mallens innehåll infogas vid din aktuella markörposition. Om din markör inte är i anteckningens brödtext infogas innehållet vid din senaste markörposition.
+
+Om du vill utgå från samma mall för varje ny anteckning, ställ in en [[Inställningar#Standardmall för nya anteckningar|standardmall för nya anteckningar]].
 
 ### Mallegenskaper
 

@@ -49,7 +49,7 @@ Ak cloudová služba má synchronizáciu na pozadí, niektoré z týchto proceso
 
 Obsidian Sync vám umožňuje vytvoriť vzdialený trezor, ktorý slúži ako centralizované úložisko prostredníctvom služby [[Úvod do Obsidian Sync|Obsidian Sync]]. To vám umožňuje vybrať takmer akýkoľvek priečinok na akomkoľvek zariadení na ukladanie súborov – či už na externom pevnom disku, v `C:\`, alebo v úložisku aplikácie na Androide.
 
-Máme však zoznam odporúčaných umiestnení pre váš lokálny trezor, ak na tom istom zariadení používate aj [[#Súborové synchronizačné služby]] – hlavne kdekoľvek, čo nie je v [[Prechod na Obsidian Sync#Presuňte váš trezor z vašej synchronizačnej služby tretej strany alebo cloudového úložiska|synchronizačnej službe tretej strany]].
+Máme však zoznam odporúčaných umiestnení pre váš lokálny trezor, ak na tom istom zariadení používate aj [[#Súborové synchronizačné služby]] – hlavne kdekoľvek, čo nie je v [[Prechod na Obsidian Sync#Presuňte váš trezor mimo synchronizačnú službu tretej strany alebo cloudové úložisko|synchronizačnej službe tretej strany]].
 
 Nižšie uvedený diagram zobrazuje zjednodušenú verziu fungovania Obsidian Sync:
 

@@ -19,6 +19,7 @@ Parametr `action` to akcja, którą chcesz wykonać. Dostępne akcje obejmują:
 - `unique` aby utworzyć nową unikatową notatkę.
 - `search` aby otworzyć wyszukiwanie.
 - `choose-vault` aby otworzyć menedżer sejfów.
+- `capture` aby otworzyć Szybki zapis (tylko na urządzeniach mobilnych).
 
 > [!warning] Kodowanie
 > Upewnij się, że wartości są prawidłowo zakodowane w formacie URI. Na przykład znaki ukośnika `/` muszą być zakodowane jako `%2F`, a znaki spacji muszą być zakodowane jako `%20`.
@@ -96,7 +97,7 @@ Akcja `new` tworzy nową notatkę w sejfie, opcjonalnie z pewną zawartością.
 - `heading` (opcjonalne) dodaj zawartość do sekcji pod tym nagłówkiem zamiast do całego pliku. Wymaga `append` lub `prepend`.
 - `spacing` (opcjonalne) sposób oddzielenia zawartości od istniejącej treści. Wymaga `append` lub `prepend`.
   - `spacing=auto` (domyślnie) pozostawia pusty wiersz między nimi.
-  - `spacing=newline` rozpoczyna zawartość w nowego wiersza.
+  - `spacing=newline` rozpoczyna zawartość w nowym wierszu.
   - `spacing=inline` dodaje zawartość bez znaku nowego wiersza.
 - `overwrite` (opcjonalne) nadpisz istniejący plik, jeśli taki istnieje, ale tylko wtedy, gdy ani `append`, ani `prepend` nie jest ustawione.
 - `x-success` (opcjonalne) zobacz [[#Używanie parametrów x-callback-url]].
@@ -158,6 +159,29 @@ Akcja `choose-vault` otwiera [[Zarządzaj sejfami|menedżer sejfów]].
 ### Przykłady
 
 - `obsidian://choose-vault`
+
+## Szybki zapis
+
+Akcja `capture` otwiera [[Szybki zapis]] na urządzeniach mobilnych. Wymaga systemu iOS lub iPadOS 26 lub nowszego albo Androida 8.0 lub nowszego.
+
+### Przykłady
+
+- `obsidian://capture`
+  Otwiera Szybki zapis w trybie tekstowym z ostatnio używaną lokalizacją zapisu.
+- `obsidian://capture?type=text&location=Inbox`
+  Otwiera Szybki zapis w trybie tekstowym z lokalizacją zapisu o nazwie `Inbox`.
+- `obsidian://capture?type=voice&location=Daily%20Notes`
+  Otwiera Szybki zapis i rozpoczyna zapis głosowy w lokalizacji zapisu o nazwie `Daily Notes`.
+- `obsidian://capture?type=showNewLocation`
+  Otwiera Szybki zapis bezpośrednio z formularzem nowej lokalizacji zapisu.
+
+### Parametry
+
+- `type` (opcjonalne) określa rodzaj zapisu.
+  - `type=text` (domyślnie) otwiera zapis tekstowy.
+  - `type=voice` otwiera zapis głosowy i rozpoczyna nagrywanie.
+  - `type=showNewLocation` otwiera formularz nowej lokalizacji zapisu.
+- `location` (opcjonalne) nazwa zapisanej lokalizacji zapisu. Ignorowane, gdy `type=showNewLocation`.
 
 ## Integracja z Hook
 

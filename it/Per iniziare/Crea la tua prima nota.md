@@ -40,6 +40,6 @@ Per saperne di più su come formattare le note usando Markdown, consulta [[Sinta
 
 ## Scopri di più
 
-Scopri come [[Collegamenti interni|collegare le note]] per creare una rete di pensieri connessi.
+Scopri come [[Collega le note|collegare le note]] per creare una rete di pensieri connessi.
 
 Potresti anche voler esplorare il [[Vault sandbox]] per scoprire altre funzionalità dell'applicazione.

@@ -11,4 +11,4 @@ Elementele barei de stare sunt adăugate atât de [[Module de bază|modulele de 
 
 De exemplu, modulul [[Număr de cuvinte]] adaugă numărul de cuvinte și caractere, care nu este apăsabil, iar [[Introducere în Obsidian Sync|modulul Sync]] adaugă o pictogramă care arată atât starea sincronizării, cât și jurnalul de sincronizare atunci când este apăsată. 
 
-Versiunea desktop a barei de stare prezentată mai sus include informații despre [[Referințe|referințele]] prezente, [[Moduri de vizualizare și editare#Editing view|modul de editare]] curent și numărul curent de cuvinte și caractere din modulul de numărare a cuvintelor.
+Versiunea desktop a barei de stare prezentată mai sus include informații despre [[Referințe|referințele]] prezente, [[Moduri de vizualizare și editare#Modul de editare|modul de editare]] curent și numărul curent de cuvinte și caractere din modulul de numărare a cuvintelor.

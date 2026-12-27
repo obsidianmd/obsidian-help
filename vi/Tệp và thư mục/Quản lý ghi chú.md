@@ -34,7 +34,7 @@ Trên máy tính, bạn có thể mở và chỉnh sửa các tệp Markdown ri�
 
 Bạn cũng có thể sử dụng menu **Mở bằng** của hệ điều hành và chọn **Obsidian**. Để mở tệp Markdown trong Obsidian theo mặc định, hãy đặt nó làm ứng dụng mặc định cho tệp `.md`.
 
-Các hình ảnh nhúng và liên kết đến các tệp cục bộ khác được giải quyết tương đối so với thư mục của tệp Markdown. Sử dụng [[Dàn ý]] để điều hướng các tiêu đề và [[Liên kết đi ra]] để duyệt các tệp được liên kết.
+Các hình ảnh nhúng và liên kết đến các tệp cục bộ khác được giải quyết tương đối so với thư mục của tệp Markdown. Sử dụng [[Đề cương|Dàn ý]] để điều hướng các tiêu đề và [[Liên kết đi ra]] để duyệt các tệp được liên kết.
 
 ### Xem trước tệp với Quick Look
 

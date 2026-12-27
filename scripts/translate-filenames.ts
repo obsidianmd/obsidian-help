@@ -20,18 +20,9 @@
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
+import { type LLMConfig, loadLLMConfig, callLLM } from "./llm.ts";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
-const SCRIPTS_DIR = import.meta.dirname;
-
-// Load .env
-const envPath = path.resolve(ROOT, ".env");
-if (fs.existsSync(envPath)) {
-  for (const line of fs.readFileSync(envPath, "utf8").split("\n")) {
-    const m = line.match(/^([^#=]+)=(.*)$/);
-    if (m) process.env[m[1].trim()] = m[2].trim();
-  }
-}
 
 const args = process.argv.slice(2);
 const locale = args[0];
@@ -45,31 +36,6 @@ if (!locale) {
 const enDir = path.join(ROOT, "en");
 const localeDir = path.join(ROOT, locale);
 const filenamesTxtPath = path.join(localeDir, "filenames.txt");
-
-// ─── Config ──────────────────────────────────────────────────────────────────
-
-interface LLMConfig {
-  apiEndpoint: string;
-  apiKey: string;
-  model: string;
-  delayMs?: number;
-}
-
-function loadConfig(): LLMConfig {
-  const configPath = path.join(SCRIPTS_DIR, "llm-config.json");
-  const file = fs.existsSync(configPath) ? JSON.parse(fs.readFileSync(configPath, "utf8")) : {};
-  const config: LLMConfig = {
-    apiEndpoint: process.env.LLM_API_ENDPOINT ?? file.apiEndpoint ?? "https://api.anthropic.com/v1/messages",
-    apiKey: process.env.ANTHROPIC_API_KEY ?? file.apiKey ?? "",
-    model: process.env.LLM_MODEL ?? file.model ?? "claude-opus-4-6",
-    delayMs: file.delayMs,
-  };
-  if (!config.apiKey) {
-    console.error("No API key. Set ANTHROPIC_API_KEY or add apiKey to llm-config.json.");
-    process.exit(1);
-  }
-  return config;
-}
 
 // ─── filenames.txt ────────────────────────────────────────────────────────────
 
@@ -257,26 +223,6 @@ function buildRelevantGlossary(glossary: Map<string, string>, inputs: string[]):
   return entries.join("\n");
 }
 
-async function callLLM(config: LLMConfig, system: string, user: string): Promise<string> {
-  const res = await fetch(config.apiEndpoint, {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-      "x-api-key": config.apiKey,
-      "anthropic-version": "2023-06-01",
-    },
-    body: JSON.stringify({
-      model: config.model,
-      max_tokens: 4096,
-      system,
-      messages: [{ role: "user", content: user }],
-    }),
-  });
-  if (!res.ok) throw new Error(`LLM error ${res.status}: ${await res.text()}`);
-  const data = await res.json() as { content: Array<{ text: string }> };
-  return data.content[0].text;
-}
-
 function extractJSON(text: string): Record<string, string> {
   let s = text.trim();
   if (s.startsWith("```")) {
@@ -302,8 +248,12 @@ RULES:
 OFFICIAL APP TRANSLATIONS (use these exactly — do not translate differently):
 ${relevant}` : ""}`;
 
-  const result = await callLLM(config, system,
-    `Translate these folder names to ${langName}:\n${JSON.stringify(folders, null, 2)}`);
+  const result = await callLLM(
+    config,
+    system,
+    `Translate these folder names to ${langName}:\n${JSON.stringify(folders, null, 2)}`,
+    8192,
+  );
   return extractJSON(result);
 }
 
@@ -329,15 +279,23 @@ RULES:
 OFFICIAL APP TRANSLATIONS (use these exactly — do not translate differently):
 ${relevant}` : ""}`;
 
-  const result = await callLLM(config, system,
-    `Translate these Obsidian Help file names to ${langName}. Keys are permalinks (keep them as keys), values are English names to translate:\n${JSON.stringify(input, null, 2)}`);
+  const result = await callLLM(
+    config,
+    system,
+    `Translate these Obsidian Help file names to ${langName}. Keys are permalinks (keep them as keys), values are English names to translate:\n${JSON.stringify(input, null, 2)}`,
+    8192,
+  );
   return extractJSON(result);
 }
 
 // ─── Main ─────────────────────────────────────────────────────────────────────
 
 async function main() {
-  const config = loadConfig();
+  const config = loadLLMConfig();
+  if (!config) {
+    console.error("No LLM configured. Set OPENAI_API_KEY, ANTHROPIC_API_KEY, LLM_PROVIDER=codex, or add apiKey to scripts/llm-config.json.");
+    process.exit(1);
+  }
   const langName = LANGUAGE_NAMES[locale] ?? locale;
   const glossary = loadFullGlossary(locale);
   console.log(`Loaded glossary (${glossary.size} terms)`);

@@ -13,25 +13,25 @@ Für eine verbesserte Zugriffskontrolle auf deiner Publish-Website kannst du ein
 
 ### Ein Website-Passwort hinzufügen
 
-1. Klicke in der Werkzeugleiste links im Anwendungsfenster auf **Änderungen veröffentlichen** ![[lucide-send.svg#icon]].
-2. Klicke im Dialog **Änderungen veröffentlichen** auf **Seiteneinstellungen ändern** ![[lucide-cog.svg#icon]].
-3. Klicke unter **Sonstige Seiteneinstellungen** neben **Passwörter** auf **Verwalten**.
+1. Öffne die [[Befehlspalette]] und führe **Veröffentlichen: Änderungen veröffentlichen** aus.
+2. Klicke im Dialog **Änderungen veröffentlichen** auf **Website-Einstellungen ändern** ![[lucide-cog.svg#icon]].
+3. Klicke unter **Sonstige Website-Einstellungen** neben **Passwörter** auf **Verwalten**.
 4. Klicke auf **Neues Passwort**.
 5. Gib unter **Passwort** ein Passwort für deine Website ein.
-6. (optional) Gib unter **Spitzname** einen Spitznamen für das Passwort ein, zum Beispiel den Namen der Person, der du Zugang zur Website geben möchtest.
+6. (Optional) Gib unter **Spitzname** einen Spitznamen für das Passwort ein, zum Beispiel den Namen der Person, der du Zugang zur Website geben möchtest.
 7. Klicke auf **Dieses Passwort hinzufügen**.
 
 ### Ein Website-Passwort entfernen
 
-1. Klicke in der Werkzeugleiste links im Anwendungsfenster auf **Änderungen veröffentlichen** ![[lucide-send.svg#icon]].
-2. Klicke im Dialog **Änderungen veröffentlichen** auf **Seiteneinstellungen ändern** ![[lucide-cog.svg#icon]].
-3. Klicke unter **Sonstige Seiteneinstellungen** neben **Passwörter** auf **Verwalten**.
+1. Öffne die [[Befehlspalette]] und führe **Veröffentlichen: Änderungen veröffentlichen** aus.
+2. Klicke im Dialog **Änderungen veröffentlichen** auf **Website-Einstellungen ändern** ![[lucide-cog.svg#icon]].
+3. Klicke unter **Sonstige Website-Einstellungen** neben **Passwörter** auf **Verwalten**.
 5. Klicke auf das Kreuz-Symbol neben dem Passwort, das du löschen möchtest.
 
 ## Datenerfassung
 ### Besucherdaten
 
-Standardmäßig erfasst Obsidian Publish **keine** Besucherdaten, speichert keine Cookies und verarbeitet keine personenbezogenen Daten. Du kannst jedoch Analytik implementieren oder andere Nutzerdaten erfassen, indem du [[Website anpassen|deine Website anpasst]].
+Standardmäßig erfasst Obsidian Publish **keine** Besucherdaten, speichert keine Cookies und verarbeitet keine personenbezogenen Daten. Du kannst jedoch eine Webanalyse einrichten oder andere Nutzerdaten erfassen, indem du [[Website anpassen|deine Website anpasst]].
 
 Als Website-Betreiber bist du dafür verantwortlich, die DSGVO und Datenschutzvorschriften in deiner Region einzuhalten. Dazu gehört die Erstellung eines eigenen Hinweisbanners, der über publish.js implementiert werden kann, sowie das Hinzufügen einer Datenschutzrichtlinien-Seite zu deiner Website.
 

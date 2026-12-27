@@ -55,7 +55,7 @@ Notes de reunió (Conflicted copy ElMeuMacBook2 202411281430).md
 El fitxer de conflicte conté els canvis del dispositiu on es va detectar el conflicte. El fitxer original conserva la versió remota. Podeu comparar ambdós fitxers i fusionar el contingut manualment.
 
 > [!info]+ Consulteu el registre de sincronització
-> Per comprovar quan han passat conflictes, obriu el [[Icona d'estat i missatges#Activitat de sincronització|registre de sincronització]]. Filtreu per "Merge Conflicts" o cerqueu "Conflict".
+> Per comprovar quan han passat conflictes, obriu el [[Icona d'estat i missatges#Registre d'activitat de Sync|registre de sincronització]]. Filtreu per "Merge Conflicts" o cerqueu "Conflict".
 
 ### Sync ha suprimit una nota que acabava de crear en dos dispositius
 
@@ -84,7 +84,7 @@ Una altra causa comuna és la doble sincronització. Això passa quan Obsidian S
 
 ---
 
-Finalment, això pot passar quan restaureu un fitxer en un dispositiu, però llavors s'elimina d'un dispositiu secundari. Això passa quan el nom del fitxer té [[Icona d'estat i missatges#Missatges d'elements omesos|caràcters il·legals]].
+Finalment, això pot passar quan restaureu un fitxer en un dispositiu, però llavors s'elimina d'un dispositiu secundari. Això passa quan el nom del fitxer té [[Icona d'estat i missatges#Missatges d'omissió|caràcters il·legals]].
 
 ## Android
 

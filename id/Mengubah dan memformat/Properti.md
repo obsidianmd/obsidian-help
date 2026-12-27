@@ -16,7 +16,7 @@ Ada beberapa cara untuk menambahkan properti ke catatan:
 
 - Gunakan [[Palet perintah|perintah]] **Tambah properti berkas**.
 - Gunakan [[Pintasan|pintasan keyboard]] **`Cmd/Ctrl+;`**.
-- Pilih **Tambah properti berkas** dari [[Menu opsi lainnya]] (dimunculkan oleh ikon tiga titik atau dengan mengklik kanan tab).
+- Pilih **Tambah properti berkas** dari [[Menu opsi lain|Menu opsi lainnya]] (dimunculkan oleh ikon tiga titik atau dengan mengklik kanan tab).
 - Ketik `---` di bagian paling awal file.
 
 Setelah Anda menambahkan properti, sebuah baris akan muncul di bagian atas file dengan dua input: _nama_ properti dan _value_ properti.
@@ -206,17 +206,9 @@ date: 2020-08-21
 ---
 ```
 
-Pemilih tanggal mengikuti format tanggal dan waktu bawaan sistem operasi Anda. Anda dapat mengubahnya di preferensi sistem Anda:
+Di desktop, ketik tanggal atau pilih dari kalender. Di seluler, Obsidian membuka pemilih tanggal perangkat Anda.
 
-> [!info]- Windows
-> **[[Pengaturan]] → Time & Language → Language & Region → Regional Format → Change Formats**
-> 
-> ![[Windows-OS-DateTime.png#interface]]
-
-> [!info]- Mac OS
-> **System Preferences → Language and Region → Date format**
-> 
-> ![[Mac-OS-DateTime.png|450]]
+Tanggal ditampilkan dalam format sistem Anda secara bawaan. Untuk mengubahnya, buka **[[Pengaturan]] → Umum** dan pilih **Format tanggal**. Ini hanya mengubah tampilan tanggal, bukan cara penyimpanannya. Lihat [[Pengaturan#Format]].
 
 Dengan plugin [[Catatan harian]] diaktifkan, properti tanggal juga akan berfungsi sebagai tautan internal ke catatan harian yang sesuai untuk tanggal tersebut.
 
@@ -232,7 +224,7 @@ time: 2020-08-21T10:30:00
 ---
 ```
 
-Seperti [[#Tanggal|properti tanggal]], pemilih tanggal dan waktu mengikuti format bawaan sistem operasi Anda. Anda dapat mengubahnya di preferensi sistem Anda.
+Seperti [[#Tanggal|properti tanggal]], tanggal dan waktu mengikuti format sistem Anda secara bawaan. Ubah dengan **Format tanggal** dan **Format waktu 24 jam** di bawah **[[Pengaturan]] → Umum**.
 
 ### Tag
 
@@ -282,7 +274,7 @@ Properti bawaan berikut dapat digunakan dengan [[Pengantar Obsidian Publish|Obsi
 
 | Properti      | Deskripsi                                                                                                  |
 | ------------- | ---------------------------------------------------------------------------------------------------------- |
-| `publish`     | Lihat [[Publikasikan konten Anda#Secara otomatis memilih data untuk dipublikasikan\|Secara otomatis memilih data untuk dipublikasikan]]. |
+| `publish`     | Lihat [[Publikasikan konten Anda#Memilih data untuk dipublikasikan secara otomatis\|Secara otomatis memilih data untuk dipublikasikan]]. |
 | `permalink`   | Lihat [[Permalink\|Permalink]].                                                                            |
 | `description` | Lihat [[Pratinjau tautan media sosial#Deskripsi\|Deskripsi]].                                              |
 | `image`       | Lihat [[Pratinjau tautan media sosial#Gambar\|Gambar]].                                                    |

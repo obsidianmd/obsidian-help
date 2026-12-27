@@ -37,6 +37,6 @@ Mielőtt folytatnád, készíts egy [[Obsidian fájlok biztonsági mentése|bizt
 3. Kattints a **Széf fejlesztése** gombra. Ez az opció csak akkor látható, ha elérhető frissítés a távoli trezorodhoz.
 4. Ellenőrizd a biztonsági mentéseidet, majd kattints a **Folytatás** gombra.
 5. A **Tárhely neve** mezőbe írd be a távoli trezor nevét.
-6. A **Régió** mezőben válaszd ki a [[Az Obsidian Sync beállítása#Regionális sync szerverek|régiót]] a távoli trezorodhoz.
+6. A **Régió** mezőben válaszd ki a [[Az Obsidian Sync beállítása#Regionális szinkronizálási szerverek|régiót]] a távoli trezorodhoz.
 7. A **Titkosítási jelszó** mezőben válassz jelszót a széfedhez. Ez egy végpontok közötti titkosítással védett széfet hoz létre. A széf jelszava különálló az Obsidian-fiókoddal szemben, és minden széfedhez eltérő lehet. További információkért lásd: [[Biztonság és adatvédelem]].
 8. Miután újra feltöltötted az adataidat az új titkosítással, csatlakozz újra az új Sync széfhez a többi eszközödön.

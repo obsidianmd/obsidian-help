@@ -6,11 +6,11 @@ description: 'Obsidian Publish, masaüstü uygulamasını kullanmadan kasaları 
 ---
 [[Obsidian Publish'e giriş|Obsidian Publish]], masaüstü uygulamasını kullanmadan kasaları yayınlamak için başsız bir istemci sunar. CI işlem hatları ve otomatik iş akışları için kullanışlıdır. En son değişikliklerinizi bir zamanlama dahilinde veya bir derleme işlem hattının parçası olarak yayınlayın.
 
-Obsidian masaüstü uygulaması olmadan komut satırından [[Obsidian Publish'e giriş|Obsidian Publish]] ile etkileşim kurmak için [[Başsız Publish|Obsidian Headless]] **(açık beta)** yükleyin.
+Obsidian masaüstü uygulaması olmadan komut satırından [[Obsidian Publish'e giriş|Obsidian Publish]] ile etkileşim kurmak için [[Obsidian Headless]] **(açık beta)** yükleyin.
 
 ## Hızlı başlangıç
 
-[[Başsız Publish|Obsidian Headless]] **(açık beta)** yükleyin:
+[[Obsidian Headless]] **(açık beta)** yükleyin:
 
 ```shell
 npm install -g obsidian-headless

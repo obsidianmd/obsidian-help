@@ -33,7 +33,7 @@ Apresenta uma barra de progresso que mostra quanto do seu armazenamento de sincr
 > Pode demorar até 30 minutos para que a utilização atual seja atualizada devido ao processamento do lado do servidor.
 
 **Contactar suporte**
-Fornece instruções sobre como [[Ajuda e suporte#Contactar o suporte Obsidian|contactar o suporte Obsidian]], incluindo opções para **Copiar informações de depuração** e **Suporte de email**.
+Fornece instruções sobre como [[Ajuda e suporte#Contactar o suporte do Obsidian|contactar o suporte Obsidian]], incluindo opções para **Copiar informações de depuração** e **Suporte de email**.
 
 ### Resolução de conflitos
 

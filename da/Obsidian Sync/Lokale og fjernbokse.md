@@ -51,7 +51,7 @@ Hvis cloudtjenesten har baggrundssynkronisering, kan nogle af disse processer fi
 
 Obsidian Sync giver dig mulighed for at oprette en fjernboks, der fungerer som centraliseret lagring gennem tjenesten [[Introduktion til Obsidian Sync|Obsidian Sync]]. Dette giver dig mulighed for at vælge næsten enhver mappe på enhver af dine enheder til at gemme dine filer – uanset om det er på en ekstern harddisk, i `C:\` eller i App-lagring på Android.
 
-Vi har dog en liste over anbefalede placeringer til din lokale boks, hvis du også bruger [[#Filbaserede synkroniseringstjenester]] på den samme enhed – primært et sted, der ikke er i en [[Skift til Obsidian Sync#Move your vault out of your third-party syncing service or cloud storage|tredjepartssynkroniseringstjeneste]].
+Vi har dog en liste over anbefalede placeringer til din lokale boks, hvis du også bruger [[#Filbaserede synkroniseringstjenester]] på den samme enhed – primært et sted, der ikke er i en [[Skift til Obsidian Sync#Flyt din boks ud af din tredjeparts synkroniseringstjeneste eller dit cloudlager|tredjepartssynkroniseringstjeneste]].
 
 Diagrammet nedenfor viser en forenklet version af, hvordan Obsidian Sync fungerer:
 

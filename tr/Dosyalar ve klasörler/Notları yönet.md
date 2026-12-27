@@ -49,7 +49,7 @@ Etkin bir notu yeniden adlandırmak için:
 
 Bir dosyayı yeniden adlandırdığınızda, Obsidian o dosyaya yönelik tüm bağlantıları otomatik olarak günceller.
 
-[[Dosya Gezgini#Bir dosya veya klasörü yeniden adlandırma|Dosya Gezgini]] kullanarak bir notu veya klasörü açmadan da yeniden adlandırabilirsiniz.
+[[Dosya Gezgini#Dosya veya klasörü yeniden adlandırma|Dosya Gezgini]] kullanarak bir notu veya klasörü açmadan da yeniden adlandırabilirsiniz.
 
 ## Bir notu silme
 
@@ -57,7 +57,7 @@ Bir notu silmek için, etkin bir notun sağ üst köşesindeki **Daha fazla seç
 
 Veya [[Komut Paleti]]'nden **Dosyayı sil** seçeneğini belirleyin.
 
-Ayrıca [[Dosya Gezgini#Bir dosya veya klasörü silme|Dosya Gezgini]] kullanarak da bir notu veya klasörü silebilirsiniz.
+Ayrıca [[Dosya Gezgini#Dosya veya klasör silme|Dosya Gezgini]] kullanarak da bir notu veya klasörü silebilirsiniz.
 
 > [!note] Sildiğim dosyalara ne olur?
 > Silinen dosyalara ne olacağını değiştirmek için **[[Ayarlar]] → Dosyalar ve Bağlantılar** altındaki aşağıdaki seçeneklerden birini belirleyin:

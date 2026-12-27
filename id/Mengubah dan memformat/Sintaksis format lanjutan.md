@@ -21,7 +21,7 @@ Anda dapat membuat tabel menggunakan garis vertikal (`|`) untuk memisahkan kolom
 
 Meskipun garis vertikal di kedua sisi tabel bersifat opsional, menyertakannya disarankan untuk keterbacaan.
 
-> [!tip] Dalam _Pratinjau langsung_, Anda dapat mengklik kanan tabel untuk menambah atau menghapus kolom dan baris. Anda juga dapat mengurutkan dan memindahkannya menggunakan menu konteks.
+> [!tip] Dalam _Pratinjau langsung_, Anda dapat mengklik kanan tabel untuk menambah atau menghapus kolom dan baris. Anda juga dapat mengurutkan dan memindahkannya menggunakan menu konteks. Untuk menghapus seluruh tabel, letakkan kursor Anda di sel dan jalankan **Tabel: Hapus tabel** dari [[Palet perintah]].
 
 Anda dapat menyisipkan tabel menggunakan perintah **Sisipkan tabel** dari [[Palet perintah]] atau dengan mengklik kanan dan memilih _Sisipkan → Tabel_. Ini akan memberikan Anda tabel dasar yang dapat diedit:
 

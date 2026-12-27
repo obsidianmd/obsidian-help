@@ -274,7 +274,7 @@ Convierte un array a una lista Markdown.
 
 ### `math`
 
-Formatea texto como [[Sintaxis de formato avanzado#Matemáticas|matemáticas]] en línea. El texto multilínea se convierte en un bloque matemático.
+Formatea texto como [[Sintaxis de formato avanzado#Ecuaciones|matemáticas]] en línea. El texto multilínea se convierte en un bloque matemático.
 
 - `"x^2 + y^2"|math` devuelve `$x^2 + y^2$`.
 

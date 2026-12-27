@@ -4,7 +4,7 @@ cssclasses:
   - soft-embed
 publish: true
 mobile: true
-description: 'Zakupiłeś Obsidian Sync i jesteś gotowy, aby zacząć. Ten przewodnik pomoże Ci skonfigurować i dostosować ustawienia Obsidian Sync do codziennego użytku.'
+description: 'Zakupiłeś Obsidian Sync i jesteś gotowy, aby zacząć. Ten przewodnik pomoże ci skonfigurować i dostosować ustawienia Obsidian Sync do codziennego użytku.'
 ---
 Zakupiono Obsidian Sync i można rozpocząć pracę. Ten przewodnik pomoże ci skonfigurować i dostosować ustawienia Obsidian Sync do codziennego użytku.
 
@@ -37,12 +37,12 @@ W tej sekcji utworzysz nowy [[Sejfy lokalne i zdalne|zdalny sejf]] i połączysz
 
 1. Otwórz **[[Ustawienia]]**.
 2. Na panelu bocznym w sekcji **Opcje** wybierz **Wbudowane wtyczki**.
-3. Włącz przełącznik **Sync**.
+3. Włącz przełącznik **Synchronizacja**.
 
 ### Utwórz nowy zdalny sejf
 
 1. Otwórz **[[Ustawienia]]**.
-2. Na panelu bocznym wybierz **Sync**.
+2. Na panelu bocznym wybierz **Synchronizacja**.
 3. Obok **Zdalny sejf** wybierz **Wybierz**.
 4. Wybierz **Utwórz nowy sejf**.
 5. W polu **Nazwa sejfu** wprowadź nazwę zdalnego sejfu.
@@ -61,12 +61,12 @@ W tej sekcji utworzysz nowy [[Sejfy lokalne i zdalne|zdalny sejf]] i połączysz
 
 #### Dostosuj ustawienia Obsidian Sync
 
-1. Przejdź do **[[Ustawienia]]** → **Sync**, jeśli to konieczne.
+1. Przejdź do **[[Ustawienia]]** → **Synchronizacja**, jeśli to konieczne.
 2. Jeśli nazwa urządzenia nie została jeszcze dodana, dodaj ją, aby ułatwić czytanie dzienników Sync!
 3. Włącz lub wyłącz ustawienia w sekcjach **Synchronizacja selektywna** i **Synchronizacja ustawień sejfu**, aby wskazać, które elementy powinny być synchronizowane ze zdalnym sejfem i z niego.
     - **Uwaga**: Jeśli niedawno rozłączyłeś się ze zdalnym sejfem i łączysz się ponownie bez ponownego uruchomienia aplikacji, niektóre ustawienia mogą być już włączone.
 4. Jeśli wprowadzisz zmiany w jakichkolwiek ustawieniach, uruchom ponownie Obsidian całkowicie.
-5. Po ponownym uruchomieniu Obsidian wróć do **[[Ustawienia]]** → **Sync**.
+5. Po ponownym uruchomieniu Obsidian wróć do **[[Ustawienia]]** → **Synchronizacja**.
 
 #### Rozpocznij synchronizację z Obsidian Sync
 
@@ -124,7 +124,7 @@ Jeśli już utworzyłeś lokalny sejf na tym urządzeniu i chcesz połączyć go
 #### Połącz ze zdalnym sejfem
 
 1. Otwórz **[[Ustawienia]]**.
-2. Na panelu bocznym wybierz **Sync**.
+2. Na panelu bocznym wybierz **Synchronizacja**.
 3. Obok **Zdalny sejf** kliknij **Wybierz**.
 4. Kliknij **Połącz** obok zdalnego sejfu, z którym chcesz się połączyć.
 5. W polu **Hasło szyfrowania** wprowadź hasło do swojego sejfu, jeśli je posiadasz.
@@ -143,7 +143,7 @@ Utworzyłeś i połączyłeś się ze zdalnym sejfem. Być może zsynchronizowa�
 ### Rozłącz ze zdalnym sejfem
 
 1. Otwórz **[[Ustawienia]]** Obsidian.
-2. Wybierz **Sync** na panelu bocznym.
+2. Wybierz **Synchronizacja** na panelu bocznym.
 3. Kliknij przycisk **Rozłącz** obok Zdalnych sejfów.
 
 Jesteś teraz rozłączony ze zdalnym sejfem i synchronizacja na tym urządzeniu nie jest już aktywna.
@@ -153,7 +153,7 @@ Jesteś teraz rozłączony ze zdalnym sejfem i synchronizacja na tym urządzeniu
 > [!tip] Usunięcie zdalnego sejfu nie spowoduje usunięcia lokalnych danych na twoim urządzeniu.
 
 1. Otwórz **[[Ustawienia]]**.
-2. Na panelu bocznym wybierz **Sync**.
+2. Na panelu bocznym wybierz **Synchronizacja**.
 3. Wybierz **Zarządzaj** obok Zdalnych sejfów. Otworzy się okno z listą twoich zdalnych sejfów.
 4. Wybierz ikonę kosza ![[lucide-trash-2.svg#icon]] obok zdalnego sejfu, który chcesz usunąć.
 5. Potwierdź usunięcie, wybierając czerwony przycisk **Usuń**.

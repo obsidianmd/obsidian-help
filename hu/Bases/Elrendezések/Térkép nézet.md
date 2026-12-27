@@ -44,7 +44,7 @@ Ezeket a [példafájlokat](https://github.com/obsidianmd/obsidian-maps/tree/mast
 
 ## Beállítások
 
-A térkép nézet beállításai a [[Nézetek#Nézet beállítások|Nézet beállításokban]] konfigurálhatók.
+A térkép nézet beállításai a [[Nézetek#Nézet beállításai|Nézet beállításokban]] konfigurálhatók.
 
 - Beágyazott magasság
 - Középpont koordináták
@@ -56,7 +56,7 @@ A térkép nézet beállításai a [[Nézetek#Nézet beállítások|Nézet beál
 
 #### Koordináták
 
-A gombostűk megjelenítéséhez a térképen nyisd meg a [[Nézetek#Nézet beállítások|nézet beállításokat]] és válassz egy **jelölő koordináta** tulajdonságot. A tulajdonságnak szélességi és hosszúsági koordinátákat kell tartalmaznia. A következő formátumok elfogadottak:
+A gombostűk megjelenítéséhez a térképen nyisd meg a [[Nézetek#Nézet beállításai|nézet beállításokat]] és válassz egy **jelölő koordináta** tulajdonságot. A tulajdonságnak szélességi és hosszúsági koordinátákat kell tartalmaznia. A következő formátumok elfogadottak:
 
 ```yaml
 # Szöveges tulajdonság

@@ -25,4 +25,4 @@ Om du använder Obsidian-tillägg från tredje part rekommenderar vi att du anv�
 
 Webbvisaren är baserad på samma [Chromium](https://developer.chrome.com/docs/apps/reference/webviewTag)-funktion som låter dig bädda in webbsidor i [[Canvas]]. Webbvisaren har [granskats oberoende](https://obsidian.md/blog/cure53-second-client-audit/) för att verifiera att den har implementerats på ett säkert sätt.
 
-Obsidian-tillägg [[Tilläggssäkerhet#Tilläggsmöjligheter|körs inte i sandlåda]] och har djup kontroll över appen. Denna design möjliggör kraftfull funktionalitet men medför också säkerhetsavvägningar. Medan Obsidian körs har tredjepartstillägg full åtkomst till cookies i webbvisaren.
+Obsidian-tillägg [[Tilläggssäkerhet#Tilläggens kapacitet|körs inte i sandlåda]] och har djup kontroll över appen. Denna design möjliggör kraftfull funktionalitet men medför också säkerhetsavvägningar. Medan Obsidian körs har tredjepartstillägg full åtkomst till cookies i webbvisaren.

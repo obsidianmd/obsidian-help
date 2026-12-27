@@ -28,7 +28,7 @@ Per trobar instruccions sobre com instal·lar les versions d'accés anticipat al
 
 1. Baixeu i instal·leu [Discord](<https://discord.com>).
 2. Uniu-vos al [servidor de Discord d'Obsidian](https://discord.gg/obsidianmd).
-3. [[Llicència Catalyst#Obteniu la vostra insígnia de Discord|Obteniu la vostra insígnia de Discord]] per accedir als canals Insider.
+3. [[Llicència Catalyst#Obtén la teva insígnia de Discord|Obteniu la vostra insígnia de Discord]] per accedir als canals Insider.
 4. Al canal `#insider-welcome`, trobareu instruccions per accedir a la vostra descàrrega segons el vostre tipus de dispositiu.
 
 ## Informar de problemes i altres comentaris

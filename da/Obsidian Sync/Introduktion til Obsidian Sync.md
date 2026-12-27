@@ -16,19 +16,19 @@ publish: true
 
 - [[Opsæt Obsidian Sync]]
 	- Opsæt Sync på alle dine enheder.
-- [[Skift til Obsidian Sync]]
+- [[Skift til Obsidian Sync|Skift til Obsidian Sync]]
 	- Forbered din Obsidian-boks til at bruge Sync.
 - [[Sync indstillinger og selektiv synkronisering|Selektiv synkronisering]]
 	- Konfigurer hvilke filer og indstillinger der synkroniseres.
 - [[Abonnementer og lagergrænser]]
 	- Lær om Sync-abonnementsplaner.
-- [[Abonnementer og lagergrænser|Fjernboks-lager]]
-	- Administrer dit fjernboks-lager.
+- [[Abonnementer og lagergrænser|Lagerplads i den eksterne boks]]
+	- Administrer lagerpladsen i din eksterne boks.
 - [[Versionshistorik]]
 	- Vis eller gendan tidligere versioner af en note.
 - [[Statusikon og meddelelser]]
-	- Oversigt over Sync-loggen og statusikonerne.
-- [[Obsidian Sync/Sikkerhed og privatliv|Sikkerhed og privatliv]]
+	- Oversigt over synkroniseringsloggen og statusikonerne.
+- [[Sikkerhed og privatliv]]
 	- Hvordan Obsidian holder dine Sync-data sikre.
 - [[Samarbejd i en delt boks|Samarbejde]]
 	- Tilføj teammedlemmer til en delt boks.
@@ -47,6 +47,6 @@ Hvis du bruger Obsidian Sync sammen med andre cloud-lagringstjenester som Dropbo
 
 Se [[Ofte stillede spørgsmål]] for hyppigt stillede spørgsmål og yderligere detaljer om Obsidian Sync.
 
-> [\!warning] Denne funktion er ikke tilgængelig på Apple-enheder med [Lockdown-tilstand](https://support.apple.com/en-us/105120) aktiveret, medmindre Obsidian er undtaget.
+> [!warning] Denne funktion er ikke tilgængelig på Apple-enheder med [Lockdown-tilstand](https://support.apple.com/en-us/105120) aktiveret, medmindre Obsidian er undtaget.
 
 Oplever du uventede afbrydelser i din Sync-service? Tjek [serverstatus](https://status.obsidian.md) her.

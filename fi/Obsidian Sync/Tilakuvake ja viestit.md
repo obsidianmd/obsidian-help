@@ -19,7 +19,7 @@ Kuvakkeen napsauttaminen tai napauttaminen avaa kontekstivalikon, jossa on seura
 - ![[obsidian-icon-sync-paused.svg#icon]] Keskeytä (tai ![[lucide-circle-play.svg#icon]] Jatka, jos keskeytetty)
 - ![[lucide-history.svg#icon]] [[Versiohistoria]] (harmaa, jos muistiinpanoa ei ole avoinna)
 - ![[lucide-align-left.svg#icon]] Avaa [[#Syncin sisäinen loki|Sync-loki]]
-- ![[lucide-trash-2.svg#icon]] [[Versiohistoria#Palauta poistettu tiedosto|Poistetut tiedostot]]
+- ![[lucide-trash-2.svg#icon]] [[Versiohistoria#Poistetun tiedoston palauttaminen|Poistetut tiedostot]]
 - ![[lucide-cog.svg#icon]] [[Synkronoinnin asetukset ja valikoiva synkronointi|Synkronoinnin asetukset]]
 
 ## Syncin sisäinen loki
@@ -51,7 +51,7 @@ Voit suodattaa Sync-lokia valinnoilla **Kaikki**, **Virheet**, **Ohitetut** ja *
 Nämä ovat yleisiä päivittäisiä viestejä, joita saatat kohdata.
 
 **Connecting to server**
-Obsidian yrittää muodostaa yhteyttä etäholvisi [[Obsidian Sync/Turvallisuus ja yksityisyys#Mistä löydän nykyisen Sync-palvelimeni ja missä se sijaitsee?|Sync-palvelimeen]].
+Obsidian yrittää muodostaa yhteyttä etäholvisi [[Obsidian Sync/Turvallisuus ja yksityisyys#Mistä löydän nykyisen Sync-palvelimeni ja missä se on isännöity?|Sync-palvelimeen]].
 
 **Connected to server. Detecting changes...**
 Obsidian on muodostanut yhteyden ja vertaa paikallista holvia etäholviin määrittääkseen, tarvitaanko muutoksia.
@@ -62,7 +62,7 @@ Obsidian on muodostanut yhteyden ja vertaa paikallista holvia etäholviin määr
 - Paikallinen ja etäholvi ovat täysin synkronoituja.
 
 **Merging conflicted file**
-Synkronoinnin aikana havaittiin ristiriita, ja tiedosto yhdistettiin sen sijaan, että se olisi korvattu. Lisätietoja löydät kohdasta [[Obsidian Syncin vianmääritys#Ristiriitojen ratkaisu|ristiriitojen ratkaisu]]. Jos yhdistäminen oli ei-toivottu, voit palauttaa aiemmat versiot [[Versiohistoria|versiohistorian]] tai [[Tiedoston palautus|tiedoston palautuksen]] kautta.
+Synkronoinnin aikana havaittiin ristiriita, ja tiedosto yhdistettiin sen sijaan, että se olisi korvattu. Lisätietoja löydät kohdasta [[Obsidian Syncin vianmääritys#Ristiriitojen ratkaiseminen|ristiriitojen ratkaisu]]. Jos yhdistäminen oli ei-toivottu, voit palauttaa aiemmat versiot [[Versiohistoria|versiohistorian]] tai [[Tiedoston palautus|tiedoston palautuksen]] kautta.
 
 **Rejected server change**
 Etäholvin muutokset ovat vanhempia kuin paikallisen laitteesi versio, joten paikallinen versio säilytetään ja etämuutos ohitetaan.
@@ -112,7 +112,7 @@ Tämä virhe voi ilmetä seuraavissa tapauksissa:
 2. Sync-tilaus oli ei-aktiivinen yli 30 päivää, jolloin etäholvi poistettiin.
 3. Tilaus peruutettiin tai hyvitettiin, mikä johti etäholvin poistamiseen.
 
-Näissä tapauksissa sinun on [[Obsidian Syncin käyttöönotto#Katkaise yhteys etäholviin|katkaistava yhteys etäholviin]] ja [[Obsidian Syncin käyttöönotto#Luo uusi etäholvi|luotava uusi etäholvi]], varmistaen samalla paikallisten tietojesi säilyminen.
+Näissä tapauksissa sinun on [[Obsidian Syncin käyttöönotto#Yhteyden katkaiseminen etäholviin|katkaistava yhteys etäholviin]] ja [[Obsidian Syncin käyttöönotto#Luo uusi etäholvi|luotava uusi etäholvi]], varmistaen samalla paikallisten tietojesi säilyminen.
 
 **Failed to authenticate: Your subscription to Obsidian Sync has expired**
 Tilisi on nyt täysin vanhentuneessa tilassa, koska emme pystyneet käsittelemään tallennettua maksutapaa.

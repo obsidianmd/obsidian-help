@@ -3,7 +3,7 @@ permalink: import/evernote
 cssclasses:
   - soft-embed
 ---
-O Obsidian permite que você migre facilmente suas notas do Evernote usando o [[Importador|plugin Importador]]. Isso converterá seus dados do Evernote em arquivos Markdown duráveis, que você pode usar com o Obsidian e muitos outros aplicativos.
+O Obsidian permite que você migre facilmente suas notas do Evernote usando o [[Importador|plugin Importador]]. Isso converte seus dados do Evernote em arquivos Markdown duráveis, que você pode usar com o Obsidian e muitos outros aplicativos.
 
 ## Exportar seus dados do Evernote
 
@@ -14,7 +14,7 @@ Você pode encontrar as instruções do Evernote para exportar seus dados [no si
 1. Vá para a tela de Cadernos.
 2. Clique em **Mais ações** ( `•••` ) e escolha **Exportar Caderno...**
 3. Selecione **ENEX** como o formato de arquivo.
-3. Escolha uma destinação para o arquivo `.enex` exportado.
+3. Escolha um local para o arquivo `.enex` exportado.
 
 ## Importar seus dados do Evernote para o Obsidian
 
@@ -23,13 +23,13 @@ Você precisará do plugin oficial [[Importador]] do Obsidian, que pode ser [ins
 1. Abra as **[[Configurações]]**.
 2. Vá para **Plugins da comunidade** e [instale o Importador](obsidian://show-plugin?id=obsidian-importer).
 3. Ative o plugin Importador.
-4. Abra o plugin **Importador** usando a paleta de comandos ou o ícone no menu lateral.
+4. Abra o Importador nas Configurações ou usando a [[Paleta de comandos]].
 5. Em **Formato de arquivo** escolha **Evernote (.enex)**.
-6. Selecione a destinação do seu arquivo de backup do Evernote.
-7. Clique em **Importar** e aguarde até que a importação seja concluída.
-8. Pronto!
+6. Selecione o local do seu arquivo de backup do Evernote.
+7. Selecione **Importar** para revisar o modelo gerado e visualizar exemplos das suas notas.
+8. Selecione **Importar** novamente e aguarde até que a importação seja concluída.
 
-## Opções avançadas de importação
+## Opções de importação
 
 ### Manter a hierarquia de etiquetas
 
@@ -54,6 +54,8 @@ Supondo que você tenha um caderno chamado ```CadernoA``` em uma pilha chamada `
 
 Isso resulta nas notas convertidas sendo geradas dentro da pasta Pilha1/CadernoA.
 
-### Mais opções
+## Modelos
 
-Para opções de importação mais avançadas do Evernote, você também pode tentar [importar via Yarle](https://github.com/akosbalasko/yarle).
+Use os [[Modelos do importador|modelos do importador]] para configurar por completo como seus dados do Evernote são importados.
+
+![[Modelos do importador#Variáveis]]

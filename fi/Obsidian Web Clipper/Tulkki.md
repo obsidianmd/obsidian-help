@@ -37,7 +37,7 @@ Tulkki toimii lähes minkä tahansa kielimallin tarjoajan kanssa, mukaan lukien 
 
 ## Miten se toimii
 
-Kun tulkki on käytössä *ja* mallineesi sisältää [[Muuttujat#Kehotemuuttujat|kehotemuuttujia]], laajennusikkunassa näytetään uusi Tulkki-osio **Lisää Obsidianiin** -painikkeen yläpuolella. Tässä osiossa voit valita mallin ja suorittaa tulkin nykyiselle sivulle.
+Kun tulkki on käytössä *ja* mallineesi sisältää [[Muuttujat#Kehoitemuuttujat|kehotemuuttujia]], laajennusikkunassa näytetään uusi Tulkki-osio **Lisää Obsidianiin** -painikkeen yläpuolella. Tässä osiossa voit valita mallin ja suorittaa tulkin nykyiselle sivulle.
 
 Kun napsautat **Tulkitse**, tulkki lähettää sivun kontekstin valitsemallesi mallille yhdessä *kaikkien* mallineesi kehotteiden kanssa yhdessä pyynnössä. Valitsemastasi mallin tarjoajasta riippuen tämä voi olla ulkoinen kutsu tai paikallinen laitteellesi. Malli arvioi kehotteesi sivun kontekstin perusteella ja palauttaa vastauksensa. Tulkki korvaa sitten kehotemuuttujat vastausten tiedoilla.
 

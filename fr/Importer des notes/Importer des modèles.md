@@ -2,7 +2,7 @@
 permalink: import/templates
 description: 'Personnalisez le nom de la note, les propriétés et le contenu créés par Importer.'
 ---
-[[Importateur depuis des fichiers Markdown|L'importateur]] vous permet de définir des modèles qui contrôlent la façon dont vos notes sont importées depuis d'autres applications. Cela signifie que vous pouvez modifier le titre, les propriétés et le contenu des notes que vous importez.
+[[Importer|L'importateur]] vous permet de définir des modèles qui contrôlent la façon dont vos notes sont importées depuis d'autres applications. Cela signifie que vous pouvez modifier le titre, les propriétés et le contenu des notes que vous importez.
 
 ## Éditer le modèle d'import
 

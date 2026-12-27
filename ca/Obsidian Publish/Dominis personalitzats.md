@@ -25,27 +25,27 @@ Els passos següents utilitzen CloudFlare per configurar un domini personalitzat
 **CloudFlare:**
 
 1. Obre Cloudflare al domini on vols allotjar el teu lloc Publish, com ara `elmeulloc.com`, fins i tot si vols un subdomini com `notes.elmeulloc.com`.
-2. Ves a **DNS** i fes clic a **Add Record**.
+2. Ves a **DNS** i fes clic a **Afegeix un registre**.
 3. Selecciona **CNAME**.
-4. A **name**, introdueix el teu domini o subdomini, per exemple `notes.elmeulloc.com`.
-5. A **target**, introdueix `publish-main.obsidian.md`. No incloguis la teva sub-URL personal en aquest valor. Obsidian Publish ho gestiona des de la teva configuració.
+4. A **nom**, introdueix el teu domini o subdomini, per exemple `notes.elmeulloc.com`.
+5. A **destinació**, introdueix `publish-main.obsidian.md`. No incloguis la teva sub-URL personal en aquest valor. Obsidian Publish ho gestiona des de la teva configuració.
 6. Assegura't que l'**estat del proxy** estigui activat. Hauria d'estar activat per defecte.
 7. Ves a **SSL/TLS** i estableix el mode de xifratge SSL/TLS a "Full" per configurar el certificat SSL/TLS automàticament.
 
 > [!note] Nota
-> Per redirigir tant `elmeulloc.com` com `www.elmeulloc.com` a Obsidian Publish, necessites crear una [Page Rule](https://support.cloudflare.com/hc/en-us/articles/200172336-Creating-Page-Rules) amb la configuració següent:
+> Per redirigir tant `mysite.com` com `www.mysite.com` a Obsidian Publish, necessites crear una [regla de pàgina](https://support.cloudflare.com/hc/en-us/articles/200172336-Creating-Page-Rules) amb la configuració següent:
 >
-> - Coincidència d'URL: `www.elmeulloc.com/*`
+> - Coincidència d'URL: `www.mysite.com/*`
 > - Redirecció d'URL - 301 Redirecció permanent
-> - URL de redirecció: `https://elmeulloc.com/$1`
+> - URL de redirecció: `https://mysite.com/$1`
 >
-> Després d'haver creat la regla de pàgina, crea un registre CNAME per a `www.elmeulloc.com` de la mateixa manera que ho vas fer per a `elmeulloc.com`.
+> Després d'haver creat la regla de pàgina, crea un registre CNAME per a `www.mysite.com` de la mateixa manera que ho vas fer per a `mysite.com`.
 
 **Obsidian:**
 
 1. Obre Obsidian al teu ordinador.
-2. A la [[Cinta]] de l'esquerra, fes clic a **Publica canvis** ![[lucide-send.svg#icon]].
-3. Dins de **Publica canvis**, selecciona **Canvia les opcions del lloc** ![[lucide-cog.svg#icon]].
+2. Obre la [[Paleta d'ordres]] i executa **Publica: Publica els canvis...**.
+3. Dins de **Publica els canvis**, selecciona **Canvia les opcions del lloc** ![[lucide-cog.svg#icon]].
 4. Al costat de **Domini personalitzat**, selecciona **Configurar**.
 5. A **URL personalitzada**, introdueix l'URL del teu domini o subdomini. Assegura't de no posar `www.` a la casella d'URL personalitzada.
 
@@ -58,9 +58,9 @@ També pots configurar SSL/TLS per al teu domini personalitzat utilitzant el teu
 
 Si ja tens un lloc web allotjat sota el teu domini o subdomini, també pots utilitzar aquesta opció i configurar el teu lloc web per carregar el teu lloc Obsidian Publish sota una ruta d'URL específica, en comptes d'allotjar el lloc complet.
 
-Redirigeix totes les peticions sota aquesta ruta d'URL a `https://publish.obsidian.md/serve?url=elmeulloc.com/les-meves-notes/...` i configura les opcions del lloc a Obsidian amb la mateixa ruta d'URL, establint l'**URL personalitzada** a `elmeulloc.com/les-meves-notes`.
+Envia totes les peticions sota aquesta ruta d'URL mitjançant el proxy a `https://publish.obsidian.md/serve?url=mysite.com/my-notes/...` i configura les opcions del lloc a Obsidian amb la mateixa ruta d'URL, establint l'**URL personalitzada** a `mysite.com/my-notes`.
 
-També pots configurar Obsidian Publish com a sub-URL d'un lloc que tens. Per exemple, `https://elmeulloc.com/les-meves-notes/`. Per aconseguir-ho, has d'allotjar el teu propi servidor i redirigir totes les peticions al nostre servidor a `https://publish.obsidian.md/`.
+També pots configurar Obsidian Publish com a sub-URL d'un lloc que tens. Per exemple, `https://mysite.com/my-notes/`. Per aconseguir-ho, has d'allotjar el teu propi servidor i enviar totes les peticions mitjançant el proxy al nostre servidor a `https://publish.obsidian.md/`.
 
 Els exemples de configuració de proxy següents no són exhaustius, però proporcionen mètodes habituals per a aquesta implementació.
 
@@ -175,7 +175,7 @@ http:
 
 ### Capçaleres HTTP X admeses
 
-Si el teu servei de proxy no permet rutes de consulta, pots utilitzar `https://publish.obsidian.md/` amb una capçalera personalitzada `x-obsidian-custom-domain` establerta a l'URL del teu lloc `elmeulloc.com/la-meva-subruta`.
+Si el teu servei de proxy no permet rutes de consulta, pots utilitzar `https://publish.obsidian.md/` amb una capçalera personalitzada `x-obsidian-custom-domain` establerta a l'URL del teu lloc `mysite.com/my-subpath`.
 
 ## Redirigir el lloc antic al domini personalitzat
 

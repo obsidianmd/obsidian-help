@@ -4,15 +4,15 @@ localized: '2026-03-18'
 cssclasses:
   - soft-embed
 ---
-Obsidian vous permet d'importer des données depuis des fichiers CSV à l'aide du [[Importer des notes|module Importer]] officiel. C'est utile si vous avez des données tabulaires stockées dans des applications telles qu'Excel, Google Sheets, Numbers, Notion ou Airtable.
+Obsidian vous permet d'importer des données depuis des fichiers CSV à l'aide du [[Importer|module Importer]] officiel. C'est utile si vous avez des données tabulaires stockées dans des applications telles qu'Excel, Google Sheets, Numbers, Notion ou Airtable.
 
 L'import CSV génère des fichiers Markdown pour chaque ligne et un fichier [[Introduction aux Bases|Base]] qui affiche tous les fichiers importés sous forme de tableau.
 
-Si vous importez des notes depuis une application spécifique, vous voudrez peut-être d'abord consulter la liste des applications prises en charge par le [[Importer des notes|module Importer]] pour vérifier s'il existe un convertisseur spécifique qui préservera mieux les données que vous migrez.
+Si vous importez des notes depuis une application spécifique, vous voudrez peut-être d'abord consulter la liste des applications prises en charge par le [[Importer|module Importer]] pour vérifier s'il existe un convertisseur spécifique qui préservera mieux les données que vous migrez.
 
 ## Créer des notes à partir de données CSV dans Obsidian
 
-Vous aurez besoin du module officiel Obsidian [[Importer des notes|Importer]], que vous pouvez [installer ici](obsidian://show-plugin?id=obsidian-importer).
+Vous aurez besoin du module officiel Obsidian [[Importer]], que vous pouvez [installer ici](obsidian://show-plugin?id=obsidian-importer).
 
 1. Ouvrez les **[[Paramètres]]**.
 2. Allez dans **Modules complémentaires** et [installez Importer](obsidian://show-plugin?id=obsidian-importer).

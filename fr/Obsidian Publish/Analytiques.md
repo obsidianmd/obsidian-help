@@ -14,7 +14,7 @@ Pour utiliser les analytiques sur votre site [[Introduction à Obsidian Publish|
 
 Pour activer Google Analytics sur votre site Obsidian Publish :
 
-1. Dans le ruban, à gauche de la fenêtre de l'application, cliquez sur **Publier les modifications** ![[lucide-send.svg#icon]].
+1. Ouvrez la [[Palette de commandes]] et exécutez **Publier : Publier les modifications**.
 2. Dans la boîte de dialogue **Publier les modifications**, cliquez sur **Modifier les options du site** ![[lucide-cog.svg#icon]].
 3. Dans **Code de suivi Google Analytics**, entrez votre code de suivi.
 

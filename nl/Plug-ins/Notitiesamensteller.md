@@ -11,14 +11,13 @@ Wanneer je de notitie selecteert om mee samen te voegen, kun je kiezen uit de vo
 
 - `Enter`: Voegt de bronnotitie toe aan het _einde_ van de doelnotitie.
 - `Shift+Enter`: Voegt de bronnotitie toe aan het _begin_ van de doelnotitie.
-- `Ctrl+Enter` (of `Cmd+Enter` op macOS): Maakt een nieuwe notitie aan met de inhoud van de bronnotitie.
 
 Om de actieve notitie samen te voegen met een andere notitie in je kluis:
 
 **Verkenner**
 
 1. Klik in de Verkenner met de rechtermuisknop op de notitie die je wilt samenvoegen.
-2. Klik op **Volledig bestand samenvoegen met...**.
+2. Klik op **Bestand samenvoegen met...**.
 3. Selecteer de notitie waarmee je wilt samenvoegen.
 4. Klik op **Voeg samen** om te bevestigen.
 
@@ -29,8 +28,16 @@ Om de actieve notitie samen te voegen met een andere notitie in je kluis:
 3. Selecteer de notitie waarmee je wilt samenvoegen.
 4. Klik op **Voeg samen** om te bevestigen.
 
+Voordat je notities samenvoegt, vraagt Notitiesamensteller je om bevestiging en geeft aan wat er met de bronnotitie gebeurt. Wil je beide notities bewaren en hun inhoud samenvoegen in een aparte notitie, kies dan **In nieuwe notitie** in plaats van **Samenvoegen**.
+
 > [!tip] Tip
-> Standaard vraagt Notitiesamensteller je om bevestiging bij het samenvoegen van notities. Als je de bevestiging uitschakelt en je per ongeluk een notitie samenvoegt, kun je deze nog steeds herstellen met de [[Bestanden herstellen]]-plug-in.
+> Als je per ongeluk een notitie samenvoegt, kun je deze herstellen met de [[Bestanden herstellen]]-plug-in.
+
+### Meerdere notities samenvoegen
+
+1. Selecteer in de Verkenner twee of meer notities. Houd `Alt` (of `Option` op macOS) ingedrukt om ze een voor een te selecteren, of houd `Shift` ingedrukt om een reeks te selecteren.
+2. Klik met de rechtermuisknop op de selectie en kies **N notities samenvoegen**, waarbij N het aantal notities is.
+3. Kies **Samenvoegen** om de notities samen te voegen in de eerste notitie die je hebt geselecteerd, of kies **In nieuwe notitie** om ze samen te voegen in een nieuwe notitie en de oorspronkelijke notities te bewaren.
 
 ## Notitie extraheren
 

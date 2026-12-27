@@ -9,7 +9,7 @@ Obsidian'daki sekmeler, web tarayıcıları gibi diğer uygulamalardaki sekmeler
 Obsidian'da istediğiniz kadar sekme açabilirsiniz. Ayrıca sekmeleri düzenleyerek, uygulamayı bir sonraki açışınıza kadar korunan özel düzenler oluşturabilirsiniz.
 
 > [!note] Mobil sekmeler
-> Mobilde, açık sekmeleri [[Mobil uygulama#Gezinme çubuğu|Gezinme çubuğu]]ndaki sekme sayacından yönetebilirsiniz.
+> Telefonlarda, [[Navigasyon#Navigasyon çubuğu|navigasyon çubuğundaki]] sekmeler düğmesine dokunarak sekme geçiş ekranını açabilir veya sekmeler arasında geçiş yapmak için [[Navigasyon#Sekme değiştirme|navigasyon çubuğunu kaydırabilirsiniz]]. Tabletlerde sekmeler, masaüstündeki gibi ekranın üst kısmında yer alır.
 
 ## Yeni bir sekme açma
 

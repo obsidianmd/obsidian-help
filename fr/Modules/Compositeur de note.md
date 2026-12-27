@@ -1,7 +1,6 @@
 ---
 permalink: plugins/note-composer
 localized: '2026-03-18'
-
 ---
 Le Compositeur de note est un [[Modules principaux|module principal]] qui vous permet de fusionner deux notes ou d'extraire une partie d'une note dans une nouvelle note.
 
@@ -13,14 +12,13 @@ Lorsque vous sélectionnez la note dans laquelle fusionner, vous pouvez choisir 
 
 - `Entrée` : Ajoute la note source à la _fin_ de la note de destination.
 - `Maj+Entrée` : Ajoute la note source au _début_ de la note de destination.
-- `Ctrl+Entrée` (ou `Cmd+Entrée` sur macOS) : Crée une nouvelle note avec le contenu de la note source.
 
 Pour fusionner la note active avec une autre note de votre coffre :
 
 **Explorateur de fichiers**
 
 1. Dans l'explorateur de fichiers, faites un clic droit sur la note que vous souhaitez fusionner.
-2. Cliquez sur **Fusionner le fichier entier avec…**.
+2. Cliquez sur **Fusionner le fichier avec...**.
 3. Sélectionnez la note dans laquelle vous souhaitez fusionner.
 4. Cliquez sur **Fusionner** pour confirmer.
 
@@ -31,8 +29,16 @@ Pour fusionner la note active avec une autre note de votre coffre :
 3. Sélectionnez la note dans laquelle vous souhaitez fusionner.
 4. Cliquez sur **Fusionner** pour confirmer.
 
+Avant la fusion, le Compositeur de note vous demande de confirmer et vous indique ce qu'il advient de la note source. Pour conserver les deux notes et réunir leur contenu dans une note distincte, sélectionnez **Dans une nouvelle note** au lieu de **Fusionner**.
+
 > [!tip] Astuce
-> Par défaut, le Compositeur de note vous demande une confirmation avant de fusionner des notes. Si vous désactivez la confirmation et que vous fusionnez une note par erreur, vous pouvez toujours la récupérer avec le module [[Récupération de fichier]].
+> Si vous fusionnez une note par erreur, vous pouvez la récupérer avec le module [[Récupération de fichier]].
+
+### Fusionner plusieurs notes
+
+1. Dans l'explorateur de fichiers, sélectionnez au moins deux notes. Maintenez `Alt` (ou `Option` sur macOS) enfoncée pour les sélectionner une par une, ou `Maj` pour sélectionner une plage de notes.
+2. Faites un clic droit sur la sélection, puis sélectionnez **Fusionner N notes**, où N est le nombre de notes.
+3. Sélectionnez **Fusionner** pour les réunir dans la première note que vous avez sélectionnée, ou **Dans une nouvelle note** pour les réunir dans une nouvelle note et conserver les originales.
 
 ## Extraire une note
 

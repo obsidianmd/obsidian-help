@@ -9,7 +9,7 @@ Selecione ![[lucide-layout-grid.svg#icon]]  **Cartões** no menu de visualizaç�
 
 ## Configurações
 
-As configurações da visualização de cartões podem ser configuradas em [[Visualizações#Configurações de visualização|Configurações de visualização]].
+As configurações da visualização de cartões podem ser configuradas em [[Visualizações#Configurações da visualização|Configurações de visualização]].
 
 - Tamanho do cartão
 - Propriedade de imagem

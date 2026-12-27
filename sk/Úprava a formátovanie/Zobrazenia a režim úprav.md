@@ -9,6 +9,8 @@ Obsidian vám umožňuje ovládať spôsob čítania a úprav poznámok napísan
 > [!note] Poznámka
 > V predvolenom nastavení Obsidian otvára nové karty v režime úprav. Toto môžete zmeniť v **[[Nastavenia]] → Editor → Predvolené zobrazenie pre nové karty**.
 
+Ponuky a nastavenia používajú kratšie názvy: **Čítanie** pre Režim čítania, **Úpravy** pre Živý náhľad a **Zdroj** pre Režim zdroja. Niektoré ponuky uvádzajú iba **Čítanie** a **Zdroj**.
+
 ## Režim čítania
 
 *Režim čítania* zobrazuje vašu poznámku bez Markdown syntaxe a ponúka čistý, čitateľný formát pre sústredené prezeranie.
@@ -16,7 +18,8 @@ Obsidian vám umožňuje ovládať spôsob čítania a úprav poznámok napísan
 Prepnutie do *režimu čítania*:
 
 - Kliknite na prepínač zobrazenia ![[lucide-book-icon.svg#icon]] v pravom hornom rohu editora.
-- Alebo kliknite na interaktívnu ikonu stavu ![[lucide-edit-3.svg#icon]] alebo ![[lucide-code-xml.svg#icon]] v stavovom riadku a vyberte **Režim čítania**.
+- Alebo kliknite na interaktívnu ikonu stavu ![[lucide-edit-3.svg#icon]] alebo ![[lucide-code-xml.svg#icon]] v stavovom riadku a vyberte **Čítanie**.
+- Alebo vyberte **Viac možností** ![[lucide-more-horizontal.svg#icon]] a potom **Čítanie**.
 - Alebo stlačte `Ctrl+E` (`Cmd+E` na macOS).
 
 > [!note] Poznámka
@@ -40,12 +43,9 @@ V *režime úprav* definuje *režim editácie*, ako sa Markdown zobrazuje. Môž
 Prepnutie na *Živý náhľad*:
 
 - Kliknite na prepínač zobrazenia ![[lucide-edit-3.svg#icon]] v pravom hornom rohu editora.
-- Alebo kliknite na interaktívnu ikonu stavu ![[lucide-book-icon.svg#icon]] alebo ![[lucide-code-xml.svg#icon]] v stavovom riadku a vyberte **Živý náhľad**.
+- Alebo kliknite na interaktívnu ikonu stavu ![[lucide-book-icon.svg#icon]] alebo ![[lucide-code-xml.svg#icon]] v stavovom riadku a vyberte **Úpravy**.
 - Alebo stlačte `Ctrl+E` (`Cmd+E` na macOS).
-- Alebo použite [[Paleta príkazov|príkaz]] **Prepnúť režim úprav/režim náhľadu**.
-
-> [!note] Poznámka
-> V predvolenom nastavení je režim úprav nastavený na *Živý náhľad*. Toto môžete zmeniť v **[[Nastavenia]] → Editor → Predvolený režim úprav**.
+- Alebo použite [[Paleta príkazov|príkaz]] **Prepnúť režim čítania**.
 
 > [!tip] V mnohých prípadoch môže Živý náhľad eliminovať potrebu prepínania do [[#Režim čítania|režimu čítania]].
 
@@ -54,16 +54,13 @@ Prepnutie na *Živý náhľad*:
 *Režim zdroja* zobrazuje celú Markdown syntax presne tak, ako je napísaná. Použite ho, ak uprednostňujete obyčajný text alebo potrebujete presnú kontrolu formátovania.
 
 Prepnutie na *Režim zdroja*:
-- Kliknite na interaktívnu ikonu stavu ![[lucide-book-icon.svg#icon]] alebo ![[lucide-edit-3.svg#icon]] v stavovom riadku a vyberte **Režim zdroja**.
+
+- Kliknite na interaktívnu ikonu stavu ![[lucide-book-icon.svg#icon]] alebo ![[lucide-edit-3.svg#icon]] v stavovom riadku a vyberte **Zdroj**.
+- Alebo vyberte **Viac možností** ![[lucide-more-horizontal.svg#icon]] a potom **Zdroj**.
+- Alebo použite [[Paleta príkazov|príkaz]] **Prepnúť režim zdrojového kódu**.
 
 > [!note] Poznámka
-> V predvolenom nastavení je režim úprav nastavený na *Živý náhľad*. Zmeňte to na *Režim zdroja* v **[[Nastavenia]] → Editor → Predvolený režim úprav**.
-> 
-> Na prepnutie do *Režimu zdroja* teraz môžete dodatočne:
-> 
-> - Kliknúť na prepínač zobrazenia ![[lucide-edit-3.svg#icon]] v pravom hornom rohu poznámky.
-> - Alebo stlačiť `Ctrl+E` (`Cmd+E` na macOS).
-> - Alebo použiť [[Paleta príkazov|príkaz]] **Prepnúť režim úprav/režim náhľadu**.
+> Ak chcete otvárať nové karty v *Režime zdroja*, nastavte **[[Nastavenia]] → Editor → Predvolené zobrazenie pre nové karty** na **Zdroj**.
 
 > [!tip] Prepínanie *režimu editácie*
-> Na rýchle prepínanie medzi *Živým náhľadom* a *Režimom zdroja* si môžete nastaviť [[Klávesové skratky|klávesovú skratku]] pre [[Paleta príkazov|príkaz]] **Prepnúť režim náhľadu/režim zdrojového kódu**.
+> Na rýchle prepínanie medzi *Živým náhľadom* a *Režimom zdroja* si nastavte [[Klávesové skratky|klávesovú skratku]] pre [[Paleta príkazov|príkaz]] **Prepnúť režim zdrojového kódu**.

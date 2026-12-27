@@ -9,6 +9,8 @@ Obsidian låter dig styra hur du läser och redigerar anteckningar skrivna i Mar
 > [!note] Observera
 > Som standard öppnar Obsidian nya flikar i redigeringsläge. Du kan ändra detta under **[[Inställningar]] → Redigerare → Standardvy för nya tabbar**.
 
+Menyer och inställningar använder kortare namn: **Läsläge** för Läsvy, **Redigeringsläge** för Live-förhandsvisning och **Källkod** för Källkodsläge. Vissa menyer visar bara **Läsläge** och **Källkod**.
+
 ## Läsvy
 
 *Läsvy* visar din anteckning utan Markdown-syntax och erbjuder ett rent, lättläst format för fokuserad granskning.
@@ -16,7 +18,8 @@ Obsidian låter dig styra hur du läser och redigerar anteckningar skrivna i Mar
 För att växla till *Läsvy*:
 
 - Klicka på vyväxlaren ![[lucide-book-icon.svg#icon]] i det övre högra hörnet av redigeraren.
-- Eller klicka på den interaktiva statusikonen ![[lucide-edit-3.svg#icon]] eller ![[lucide-code-xml.svg#icon]] i statusfältet och välj **Läsvy**.
+- Eller klicka på den interaktiva statusikonen ![[lucide-edit-3.svg#icon]] eller ![[lucide-code-xml.svg#icon]] i statusfältet och välj **Läsläge**.
+- Eller välj **Fler alternativ** ![[lucide-more-horizontal.svg#icon]] och sedan **Läsläge**.
 - Eller tryck `Ctrl+E` (`Cmd+E` på macOS).
 
 > [!note] Observera
@@ -40,12 +43,9 @@ I *Redigerare* bestämmer *Redigeringsläget* hur Markdown visas. Du kan välja 
 För att växla till *Live-förhandsvisning*:
 
 - Klicka på vyväxlaren ![[lucide-edit-3.svg#icon]] i det övre högra hörnet av redigeraren.
-- Eller klicka på den interaktiva statusikonen ![[lucide-book-icon.svg#icon]] eller ![[lucide-code-xml.svg#icon]] i statusfältet och välj **Live-förhandsvisning**.
+- Eller klicka på den interaktiva statusikonen ![[lucide-book-icon.svg#icon]] eller ![[lucide-code-xml.svg#icon]] i statusfältet och välj **Redigeringsläge**.
 - Eller tryck `Ctrl+E` (`Cmd+E` på macOS).
-- Eller använd [[Kommandopalett|kommandot]] **Växla redigerings-/förhandsvy**.
-
-> [!note] Observera
-> Som standard är redigeringsvyn inställd på *Live-förhandsvisning*. Du kan ändra detta under **[[Inställningar]] → Redigerare → Normala skrivläget**.
+- Eller använd [[Kommandopalett|kommandot]] **Växla läsläge**.
 
 > [!tip] I många fall kan Live-förhandsvisning eliminera behovet av att växla till [[#Läsvy]].
 
@@ -54,16 +54,13 @@ För att växla till *Live-förhandsvisning*:
 *Källkodsläge* visar all Markdown-syntax exakt som den är skriven. Använd det om du föredrar oformaterad text eller behöver exakt formateringskontroll.
 
 För att växla till *Källkodsläge*:
-- Klicka på den interaktiva statusikonen ![[lucide-book-icon.svg#icon]] eller ![[lucide-edit-3.svg#icon]] i statusfältet och välj **Källkodsläge**.
+
+- Klicka på den interaktiva statusikonen ![[lucide-book-icon.svg#icon]] eller ![[lucide-edit-3.svg#icon]] i statusfältet och välj **Källkod**.
+- Eller välj **Fler alternativ** ![[lucide-more-horizontal.svg#icon]] och sedan **Källkod**.
+- Eller använd [[Kommandopalett|kommandot]] **Växla källkodsläge**.
 
 > [!note] Observera
-> Som standard är redigeringsvyn inställd på *Live-förhandsvisning*. Ändra detta till *Källkodsläge* under **[[Inställningar]] → Redigerare → Normala skrivläget**.
-> 
-> För att växla till *Källkodsläge* kan du nu dessutom:
-> 
-> - Klicka på vyväxlaren ![[lucide-edit-3.svg#icon]] i det övre högra hörnet av din anteckning.
-> - Eller trycka `Ctrl+E` (`Cmd+E` på macOS).
-> - Eller använda [[Kommandopalett|kommandot]] **Växla redigerings-/förhandsvy**.
+> För att öppna nya flikar i *Källkodsläge*, ställ in **[[Inställningar]] → Redigerare → Standardvy för nya tabbar** till **Källkod**.
 
 > [!tip] Växla *Redigeringsläge*
-> För att snabbt växla mellan *Live-förhandsvisning* och *Källkodsläge* kan du ställa in en [[Snabbkommandon|tangentbordsgenväg]] för [[Kommandopalett|kommandot]] **Växla förhandsvy/källkodsläge**.
+> För att snabbt växla mellan *Live-förhandsvisning* och *Källkodsläge* kan du ställa in ett [[Snabbkommandon|kortkommando]] för [[Kommandopalett|kommandot]] **Växla källkodsläge**.

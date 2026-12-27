@@ -51,7 +51,7 @@ Els sistemes de fitxers d'Android varien molt segons el dispositiu, però en gen
 
 Per moure una cambra forta existent d'iCloud al teu dispositiu, segueix aquests passos:
 
-> [!note] Si ja tens les dades en un altre dispositiu i has configurat Obsidian Sync, es recomana [[Configurar Obsidian Sync#Sincronitzar una cambra remota en un altre dispositiu|configurar una nova cambra forta local des de Sync]].
+> [!note] Si ja tens les dades en un altre dispositiu i has configurat Obsidian Sync, es recomana [[Configurar Obsidian Sync#Sincronitza una cambra remota en un altre dispositiu|configurar una nova cambra forta local des de Sync]].
 
 - Fes una [[Fes còpia de seguretat dels fitxers d'Obsidian|còpia de seguretat]] de la teva cambra forta.
 - Crea una nova cambra forta al teu dispositiu, assegurant-te que l'opció **Desar a iCloud Drive** estigui desactivada.

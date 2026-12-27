@@ -11,14 +11,13 @@ Khi bạn chọn ghi chú để hợp nhất vào, bạn có thể chọn giữa
 
 - `Enter`: Thêm ghi chú nguồn vào _cuối_ ghi chú đích.
 - `Shift+Enter`: Thêm ghi chú nguồn vào _đầu_ ghi chú đích.
-- `Ctrl+Enter` (hoặc `Cmd+Enter` trên macOS): Tạo một ghi chú mới với nội dung của ghi chú nguồn.
 
 Để hợp nhất ghi chú đang hoạt động với một ghi chú khác trong kho của bạn:
 
 **Trình khám phá tệp**
 
 1. Trong Trình khám phá tệp, nhấp chuột phải vào ghi chú bạn muốn hợp nhất.
-2. Nhấp vào **Kết hợp toàn bộ tập tin với...**.
+2. Nhấp vào **Hợp nhất tệp với...**.
 3. Chọn ghi chú bạn muốn hợp nhất vào.
 4. Nhấp **Hợp nhất** để xác nhận.
 
@@ -29,8 +28,16 @@ Khi bạn chọn ghi chú để hợp nhất vào, bạn có thể chọn giữa
 3. Chọn ghi chú bạn muốn hợp nhất vào.
 4. Nhấp **Hợp nhất** để xác nhận.
 
+Trước khi hợp nhất, Trình soạn thảo ghi chú yêu cầu bạn xác nhận và cho biết ghi chú nguồn sẽ được xử lý như thế nào. Để giữ lại cả hai ghi chú và đưa nội dung đã hợp nhất vào một ghi chú riêng, hãy chọn **Vào ghi chú mới** thay cho **Hợp nhất**.
+
 > [!tip] Mẹo
-> Theo mặc định, Trình soạn thảo ghi chú yêu cầu bạn xác nhận khi hợp nhất ghi chú. Nếu bạn vô hiệu hóa xác nhận và hợp nhất ghi chú nhầm, bạn vẫn có thể khôi phục nó bằng plugin [[Khôi phục tập tin]].
+> Nếu bạn hợp nhất nhầm một ghi chú, bạn có thể khôi phục ghi chú đó bằng plugin [[Khôi phục tập tin]].
+
+### Hợp nhất nhiều ghi chú
+
+1. Trong trình duyệt tệp, chọn hai ghi chú trở lên. Giữ `Alt` (hoặc `Option` trên macOS) để chọn từng ghi chú, hoặc giữ `Shift` để chọn một dãy ghi chú liền nhau.
+2. Nhấp chuột phải vào các ghi chú đã chọn, rồi chọn **Hợp nhất N ghi chú**, trong đó N là số ghi chú.
+3. Chọn **Hợp nhất** để gộp nội dung vào ghi chú bạn đã chọn đầu tiên, hoặc chọn **Vào ghi chú mới** để gộp nội dung vào một ghi chú mới và giữ lại các ghi chú gốc.
 
 ## Trích xuất ghi chú
 

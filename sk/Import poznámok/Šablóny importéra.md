@@ -53,7 +53,7 @@ Nasledujúce premenné sú k dispozícii na použitie v akejkoľvek šablóne Im
 
 ## Zdrojové hodnoty pre vlastnosti
 
-Pre formáty importu, ktoré podporujú [[Vlastnosti]], sú zdrojové hodnoty tiež dostupné ako premenné najvyššej úrovne pre pohodlie.
+Pre formáty importu, ktoré podporujú [[Úprava a formátovanie/Vlastnosti|Vlastnosti]], sú zdrojové hodnoty tiež dostupné ako premenné najvyššej úrovne pre pohodlie.
 
 Ak má zdrojová hodnota rovnaký názov ako zdieľaná premenná, pristupujte k nej cez `{{source}}`. Napríklad, ak váš zdroj importu má vlastnosť s názvom `content`, je dostupná ako `{{source.content}}`, zatiaľ čo `{{content}}` zostáva predvolenou premennou Importéra.
 

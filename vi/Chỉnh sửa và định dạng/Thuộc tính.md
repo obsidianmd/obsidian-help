@@ -204,17 +204,9 @@ date: 2020-08-21
 ---
 ```
 
-Bộ chọn ngày tuân theo định dạng ngày và giờ mặc định của hệ điều hành. Bạn có thể thay đổi nó trong tùy chọn hệ thống:
+Trên máy tính, nhập ngày hoặc chọn từ lịch. Trên di động, Obsidian sẽ mở bộ chọn ngày của thiết bị.
 
-> [!info]- Windows
-> **[[Cài đặt]] → Time & Language → Language & Region → Regional Format → Change Formats**
-> 
-> ![[Windows-OS-DateTime.png#interface]]
-
-> [!info]- Mac OS
-> **System Preferences → Language and Region → Date format**
-> 
-> ![[Mac-OS-DateTime.png|450]]
+Ngày được hiển thị theo định dạng hệ thống của bạn theo mặc định. Để thay đổi, mở **[[Cài đặt]] → Chung** và chọn **Định dạng ngày**. Điều này chỉ thay đổi cách hiển thị ngày, không thay đổi cách lưu trữ. Xem [[Cài đặt#Định dạng]].
 
 Với plugin [[Ghi chú hàng ngày]] được bật, thuộc tính ngày sẽ hoạt động thêm như một liên kết nội bộ đến ghi chú hằng ngày tương ứng cho ngày đó.
 
@@ -230,7 +222,7 @@ time: 2020-08-21T10:30:00
 ---
 ```
 
-Giống như [[#Ngày|thuộc tính ngày]], bộ chọn ngày và giờ tuân theo định dạng mặc định của hệ điều hành. Bạn có thể thay đổi nó trong tùy chọn hệ thống.
+Giống như [[#Ngày|thuộc tính ngày]], ngày và giờ tuân theo định dạng hệ thống của bạn theo mặc định. Thay đổi bằng **Định dạng ngày** và **Định dạng giờ 24 tiếng** trong **[[Cài đặt]] → Chung**.
 
 ### Thẻ
 

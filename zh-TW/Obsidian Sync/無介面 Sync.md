@@ -6,7 +6,7 @@ description: Obsidian Sync 提供無介面用戶端，無需使用桌面應用�
 ---
 [[Obsidian Sync 簡介|Obsidian Sync]] 提供無介面客戶端，讓您無需使用桌面應用程式即可同步保管庫。適用於 CI 管線、代理程式及自動化工作流程。可同步最新變動或持續保持檔案為最新狀態。
 
-安裝 [[無介面 Sync|Obsidian Headless]]**（開放測試版）**，即可從命令列與 [[Obsidian Sync 簡介|Obsidian Sync]] 互動，無需 Obsidian 桌面應用程式。無介面 Sync 使用與桌面應用程式相同的[[安全性與隱私|加密與隱私保護]]，包括端對端加密。
+安裝 [[Obsidian Headless]]**（開放測試版）**，即可從命令列與 [[Obsidian Sync 簡介|Obsidian Sync]] 互動，無需 Obsidian 桌面應用程式。無介面 Sync 使用與桌面應用程式相同的[[安全性與隱私|加密與隱私保護]]，包括端對端加密。
 
 ## 快速開始
 
@@ -14,7 +14,7 @@ description: Obsidian Sync 提供無介面用戶端，無需使用桌面應用�
 > 1. 務必在開始前備份資料，以防發生任何意外狀況。
 > 2. 請勿在同一裝置上*同時*使用桌面應用程式的同步功能與無介面 Sync，以免造成資料衝突。每台裝置只使用一種同步方式。
 
-安裝 [[無介面 Sync|Obsidian Headless]]**（開放測試版）**：
+安裝 [[Obsidian Headless]]**（開放測試版）**：
 
 ```shell
 npm install -g obsidian-headless
@@ -63,7 +63,7 @@ ob sync-create-remote --name "Vault Name" [--encryption <standard|e2ee>] [--pass
 | `--name` | 儲存庫名稱（必填） |
 | `--encryption` | `standard` 為託管加密，`e2ee` 為端對端加密 |
 | `--password` | 端對端加密密碼（若省略則會提示輸入） |
-| `--region` | 伺服器[[同步區域|區域]]（若省略則自動選擇） |
+| `--region` | 伺服器[[同步區域\|區域]]（若省略則自動選擇） |
 
 ### `ob sync-setup`
 
@@ -78,8 +78,8 @@ ob sync-setup --vault <id-or-name> [--path <local-path>] [--password <password>]
 | `--vault` | 遠端儲存庫 ID 或名稱（必填） |
 | `--path` | 本機目錄（預設：目前目錄） |
 | `--password` | 端對端加密密碼（若省略則會提示輸入） |
-| `--device-name` | 顯示於[[版本歷史|同步版本歷史]]中的裝置名稱 |
-| `--config-dir` | [[設定資料夾|設定目錄]]名稱（預設：`.obsidian`） |
+| `--device-name` | 顯示於[[版本歷史\|同步版本歷史]]中的裝置名稱 |
+| `--config-dir` | [[設定資料夾\|設定目錄]]名稱（預設：`.obsidian`） |
 
 ### `ob sync`
 

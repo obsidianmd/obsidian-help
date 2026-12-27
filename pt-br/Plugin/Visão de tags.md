@@ -14,3 +14,17 @@ O plugin oferece as seguintes opções:
 - **Expandir tudo** e **Recolher todos** expande e recolhe a hierarquia de etiquetas aninhadas.
 
 Você pode escolher expandir ou recolher cada nível aninhado separadamente clicando na seta ao lado dele.
+
+## Renomear uma etiqueta
+
+Ao renomear uma etiqueta, ela é atualizada em todas as notas, assim como as etiquetas aninhadas nela.
+
+1. Clique com o botão direito na etiqueta ou, em dispositivos móveis, toque nela e mantenha pressionado.
+2. Selecione **Renomear**.
+3. Digite o novo nome e pressione `Enter`.
+
+Se o novo nome já existir, o Obsidian pedirá confirmação antes de mesclar as duas etiquetas.
+
+## Aninhar uma etiqueta
+
+Arraste uma etiqueta sobre outra para aninhá-la. Você também pode clicar com o botão direito na etiqueta ou, em dispositivos móveis, tocar nela e manter pressionado. Em seguida, selecione **Mover para...**. Escolha a etiqueta pai ou selecione **Nível superior** para remover o aninhamento. Para saber mais sobre etiquetas aninhadas, consulte [[Etiquetas#Etiquetas aninhadas]].

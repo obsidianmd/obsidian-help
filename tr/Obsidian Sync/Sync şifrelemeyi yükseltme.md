@@ -37,6 +37,6 @@ Tüm yeni kasalar otomatik olarak en son şifrelemeyi kullanır. Mevcut kasalar,
 3. **Kasayı yükselt**'e tıklayın. Bu seçenek yalnızca uzak kasanız için bir yükseltme mevcut olduğunda görünecektir.
 4. Yedeklerinizi tekrar kontrol edin ve **Devam et**'e tıklayın.
 5. **Kasa adı** alanına uzak kasanın adını girin.
-6. **Bölge** alanında, uzak kasanız için sunucu [[Obsidian Sync kurulumu#Bölgesel sync sunucuları|bölgenizi]] seçin.
+6. **Bölge** alanında, uzak kasanız için sunucu [[Obsidian Sync kurulumu#Bölgesel senkronizasyon sunucuları|bölgenizi]] seçin.
 7. **Şifreleme şifresi** alanında kasanız için bir parola seçin. Bu, uçtan uca şifrelenmiş bir kasa oluşturur. Kasa parolası Obsidian hesabınızdan bağımsızdır ve kasalarınızın her biri için farklı olabilir. Daha fazla bilgi için [[Güvenlik ve gizlilik]] bölümüne bakın.
 8. Verilerinizi yeni şifreleme ile yeniden yükledikten sonra, diğer cihazlarınızda yeni Sync kasasına yeniden bağlanın.

@@ -9,7 +9,7 @@ Această pagină explică cum poți personaliza modul în care arată și se sim
 
 ## Fișiere statice
 
-Poți personaliza site-ul tău [[Publică-ți conținutul#Publish notes|publicând]] următoarele fișiere pe site-ul tău:
+Poți personaliza site-ul tău [[Publică-ți conținutul#Publică note|publicând]] următoarele fișiere pe site-ul tău:
 
 - `publish.css` pentru a adăuga CSS personalizat
 - `publish.js` pentru a adăuga JavaScript personalizat
@@ -51,12 +51,12 @@ Pentru a folosi una dintre temele comunitare pentru site-ul tău:
 4. Copiază fișierul CSS al temei pe care vrei să o folosești pentru site-ul tău.
 5. Lipește fișierul în directorul rădăcină al seifului tău.
 6. Redenumește fișierul CSS în `publish.css`.
-7. [[Publică-ți conținutul#Publish notes|Publică]] `publish.css`.
+7. [[Publică-ți conținutul#Publică note|Publică]] `publish.css`.
 
 **Note:**
 
 - Dacă stilul nu se actualizează în câteva minute, încearcă să reîmprospătezi memoria cache a browserului.
-- Poți comuta între modul luminos și modul întunecat în [[Gestionează site-urile#View site options|opțiunile siteului]].
+- Poți comuta între modul luminos și modul întunecat în [[Gestionează site-urile#Vizualizează opțiunile siteului|opțiunile siteului]].
 - Multe teme comunitare folosesc **Style Settings** pentru stilizare personalizată, dar aceste setări nu funcționează pe Obsidian Publish.
 
 > [!tip] Dezvoltarea temelor
@@ -64,9 +64,9 @@ Pentru a folosi una dintre temele comunitare pentru site-ul tău:
 
 ## Activează funcții de interfață
 
-Poți comuta mai multe funcții de interfață pentru site-ul tău, precum afișajul grafic sau un cuprins.
+Poți comuta mai multe funcții de interfață pentru site-ul tău, precum vizualizarea grafică sau un cuprins.
 
-Răsfoiește funcțiile de interfață disponibile în secțiunile **Experiența de citire** și **Componente** din [[Gestionează site-urile#View site options|opțiunile siteului]]
+Răsfoiește funcțiile de interfață disponibile în secțiunile **Experiența de citire** și **Componente** din [[Gestionează site-urile#Vizualizează opțiunile siteului|opțiunile siteului]]
 
 ### Personalizează navigarea
 
@@ -74,7 +74,7 @@ Răsfoiește funcțiile de interfață disponibile în secțiunile **Experiența
 
 #### Accesarea opțiunilor de personalizare a navigării
 
-1. În [[Panglică|Panglică]], selectează **Publică schimbările** ![[lucide-send.svg#icon]] sau deschide [[Paleta de comenzi|Paleta de comenzi]] și scrie **Publish: Publish changes...**
+1. Deschide [[Paleta de comenzi]] și execută comanda **Publică: Publică schimbările**.
 2. În fereastra de dialog **Publică schimbările**, selectează **Schimbă opțiunile siteului** ![[lucide-cog.svg#icon]].
 3. Sub **Setările componentelor**, lângă **Personalizează navigarea**, selectează butonul **gestionează**. 
 
@@ -100,7 +100,7 @@ Dacă există note sau directoare pe care le-ai publicat, dar pe care nu vrei s�
 
 Publish va trimite schimbările tale de navigare către site-ul tău. 
 
-> [!tip] Poți **afișa elementele ascunse** selectând căsuța de bifare din dreapta titlului **Previzualizare navigare**
+> [!tip] Poți afișa fișierele ascunse selectând caseta de selectare **Afișează elementele ascunse** din dreapta titlului **Previzualizare navigare**
 
 ## Întrebări frecvente
 
@@ -112,7 +112,7 @@ Nu. Structura de navigare a fișierelor pentru notele din directoare trebuie pă
 
 Da.
 
-**Cum revin la aceste schimbări?**
+**Cum anulez aceste schimbări?**
 
-- **Ordinea de afișare**: Selectează pictograma **Restaurare implicită** (săgeata de rotire în sens invers acelor de ceasornic) de lângă **Ordinea de afișare a elementelor de navigare**. Aceasta va restaura elementele tale de navigare la ordinea alfabetică.
-- **Starea de ascundere**: Selectează pictograma **Restaurare implicită** (săgeata de rotire în sens invers acelor de ceasornic) de lângă **Ascunde pagini sau directoare din navigare**. Aceasta va readuce elementele de navigare ascunse la o stare vizibilă.
+- **Ordinea de afișare**: Selectează pictograma **Restaurați varianta implicită** (săgeata de rotire în sens invers acelor de ceasornic) de lângă **Ordinea de afișare a elementelor de navigare**. Aceasta va restaura elementele tale de navigare la ordinea alfabetică.
+- **Starea de ascundere**: Selectează pictograma **Restaurați varianta implicită** (săgeata de rotire în sens invers acelor de ceasornic) de lângă **Ascunde pagini sau directoare din navigare**. Aceasta va readuce elementele de navigare ascunse la o stare vizibilă.

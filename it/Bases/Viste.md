@@ -48,8 +48,8 @@ Le viste possono essere visualizzate con diversi layout, tra cui ![[lucide-table
 | ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
 | [[Table view\|Tabella]]         | Visualizza i file come righe in una tabella. Le colonne vengono popolate dalle [[Properties\|proprietà]] nelle tue note.           | 1.9               |
 | [[Cards view\|Schede]]          | Visualizza i file come una griglia di schede. Ti permette di creare viste simili a gallerie con immagini.                          | 1.9               |
-| [[List view\|Elenco]]           | Visualizza i file come un [[Sintassi di formattazione di base#Lists\|elenco]] con marcatori puntati o numerati.                             | 1.10              |
-| [[Kanban view\|Kanban]]         | Visualizza i file come schede organizzate in colonne basate su una proprietà raggruppata.                                          | 1.14              |
+| [[List view\|Elenco]]           | Visualizza i file come un [[Sintassi di formattazione di base#Elenchi\|elenco]] con marcatori puntati o numerati.                             | 1.10              |
+| [[Vista Kanban\|Kanban]]         | Visualizza i file come schede organizzate in colonne basate su una proprietà raggruppata.                                          | 1.14              |
 | [[Map view\|Mappa]]             | Visualizza i file come segnaposti su una mappa interattiva. Richiede il plugin Mappe.                                             | 1.10              |
 
 

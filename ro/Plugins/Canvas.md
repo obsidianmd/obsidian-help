@@ -15,17 +15,13 @@ Pentru a începe să folosești Canvas, trebuie mai întâi să creezi un fișie
 
 **Paleta de comenzi:**
 
-1. Deschide [[Paleta de comenzi|Paleta de comenzi]].
-2. Selectează **Canvas: Create new canvas** pentru a crea o pânză în același director cu fișierul activ.
+1. Deschide [[Paleta de comenzi]].
+2. Selectează **Canvas: Creează o pânză nouă** pentru a crea o pânză în același director cu fișierul activ.
 
 **Exploratorul de fișiere:**
 
-- În [[Exploratorul de fișiere|Exploratorul de fișiere]], dă clic dreapta pe directorul în care vrei să creezi pânza.
-- Selectează **New canvas**.
-
-**Panglică:**
-
-- În meniul vertical al panglicii, selectează **Create new canvas** ![[lucide-layout-dashboard.svg#icon]] pentru a crea o pânză în același director cu fișierul activ.
+- În [[Exploratorul de fișiere]], dă clic dreapta pe directorul în care vrei să creezi pânza.
+- Selectează **Pânză nouă**.
 
 > [!note] Extensia de fișier .canvas
 > Obsidian stochează datele pânzei tale ca fișiere `.canvas`, folosind un format de fișier deschis numit [JSON Canvas](https://jsoncanvas.org/).
@@ -46,11 +42,11 @@ Poți adăuga carduri de text și dând dublu clic pe pânză.
 
 Pentru a converti un card de text într-un fișier:
 
-1. Dă clic dreapta pe cardul de text și apoi selectează **Convert to file...**.
-2. Introdu numele notei și apoi selectează **Save**.
+1. Dă clic dreapta pe cardul de text și apoi selectează **Convertește în fișier...**.
+2. Introdu numele notei și apoi selectează **Salvează**.
 
 > [!note] Cardurile doar de text și referințele
-> Cardurile doar de text nu apar în [[Referințe|Referințe]]. Pentru a le face să apară, trebuie să le convertești în fișiere.
+> Cardurile doar de text nu apar în [[Referințe]]. Pentru a le face să apară, trebuie să le convertești în fișiere.
 
 ### Adaugă carduri din note
 
@@ -61,12 +57,12 @@ Pentru a adăuga o notă din seiful tău în pânza ta:
 
 Poți adăuga note și din meniul contextual al pânzei:
 
-1. Dă clic dreapta pe pânză și apoi selectează **Add note from vault**.
+1. Dă clic dreapta pe pânză și apoi selectează **Adăugați o notă din seif**.
 2. Selectează nota pe care vrei să o adaugi.
 
-Poți trage note și din [[Exploratorul de fișiere|Exploratorul de fișiere]] în pânză.
+Poți trage note și din [[Exploratorul de fișiere]] în pânză.
 
-Pentru a afișa doar o parte dintr-o notă într-un card, dă clic dreapta pe card și selectează **Narrow to heading...** sau **Narrow to block...**. Apoi alege titlul sau blocul.
+Pentru a afișa doar o parte dintr-o notă într-un card, dă clic dreapta pe card și selectează **Restrânge la titlu...** sau **Restrânge la bloc...**. Apoi alege titlul sau blocul.
 
 ### Adaugă carduri din fișiere media
 
@@ -77,27 +73,27 @@ Pentru a adăuga conținut media din seiful tău în pânza ta:
 
 Poți adăuga fișiere media și din meniul contextual al pânzei:
 
-1. Dă clic dreapta pe pânză și apoi selectează **Add media from vault**.
+1. Dă clic dreapta pe pânză și apoi selectează **Adaugă conținut media din seif**.
 2. Selectează fișierul media pe care vrei să-l adaugi.
 
-Poți trage fișiere media și din [[Exploratorul de fișiere|Exploratorul de fișiere]] în pânză.
+Poți trage fișiere media și din [[Exploratorul de fișiere]] în pânză.
 
 ### Adaugă carduri din pagini web
 
 Pentru a încorpora o pagină web în pânza ta:
 
-1. Dă clic dreapta pe pânză și apoi selectează **Add web page**.
-2. Introdu adresa URL a paginii web și apoi selectează **Save**.
+1. Dă clic dreapta pe pânză și apoi selectează **Adaugă pagină web**.
+2. Introdu adresa URL a paginii web și apoi selectează **Salvează**.
 
 Poți, de asemenea, să selectezi o adresă URL în browserul tău și apoi să o tragi în pânză pentru a o încorpora într-un card.
 
-Pentru a deschide pagina web în browserul tău, apasă `Ctrl` (sau `Cmd` pe macOS) și selectează eticheta cardului. Sau, dă clic dreapta pe card și selectează **Open external link**.
+Pentru a deschide pagina web în browserul tău, apasă `Ctrl` (sau `Cmd` pe macOS) și selectează eticheta cardului. Sau, dă clic dreapta pe card și selectează **Deschideți legătura externă**.
 
 Dă clic dreapta pe un card de pagină web pentru mai multe opțiuni.
 
-- **Copy URL** copiază adresa paginii web.
-- **Change URL...** schimbă adresa pe care o afișează cardul.
-- **Reload page** reîncarcă pagina web.
+- **Copiază URL-ul** copiază adresa paginii web.
+- **Schimbă URL-ul...** schimbă adresa pe care o afișează cardul.
+- **Reîncarcă pagina** reîncarcă pagina web.
 
 ### Adaugă carduri din baze
 
@@ -105,26 +101,26 @@ Pentru a afișa o [[Introducere în Baze|bază]] în pânza ta, trage fișierul 
 
 Un card de bază afișează vizualizarea implicită a bazei. Pentru a afișa o vizualizare diferită:
 
-1. Dă clic dreapta pe card și apoi selectează **Pin view...**.
+1. Dă clic dreapta pe card și apoi selectează **Fixează vizualizarea...**.
 2. Selectează vizualizarea dorită.
 
-Pentru a reveni la vizualizarea implicită, selectează din nou **Pin view...** și apoi selectează **Show default view**.
+Pentru a reveni la vizualizarea implicită, selectează din nou **Fixează vizualizarea...** și apoi selectează **Afișează vizualizarea implicită**.
 
 ### Adaugă carduri din directoare
 
-Trage un director din [[Exploratorul de fișiere|Exploratorul de fișiere]] pentru a adăuga toate fișierele din acel director în pânză.
+Trage un director din [[Exploratorul de fișiere]] pentru a adăuga toate fișierele din acel director în pânză.
 
 ### Editează un card
 
 Dă dublu clic pe un card de text sau de notă pentru a începe să-l editezi. Selectează oriunde în afara cardului pentru a opri editarea. Poți apăsa și `Escape` pentru a opri editarea unui card.
 
-Poți edita un card și dând clic dreapta pe el și selectând **Edit**. Sau, selectează cardul și apoi selectează **Edit** ![[lucide-square-pen.svg#icon]] în controalele de selecție.
+Poți edita un card și dând clic dreapta pe el și selectând **Editare**. Sau, selectează cardul și apoi selectează **Editare** ![[lucide-square-pen.svg#icon]] în controalele de selecție.
 
 ### Șterge un card
 
-Elimină cardurile selectate dând clic dreapta pe oricare dintre ele și apoi selectând **Remove**. Sau, apasă `Backspace` (sau `Delete` pe macOS).
+Elimină cardurile selectate dând clic dreapta pe oricare dintre ele și apoi selectând **Elimină**. Sau, apasă `Backspace` (sau `Delete` pe macOS).
 
-Poți selecta și **Remove** ![[lucide-trash-2.svg#icon]] în controalele de selecție de deasupra selecției tale.
+Poți selecta și **Elimină** ![[lucide-trash-2.svg#icon]] în controalele de selecție de deasupra selecției tale.
 
 ### Înlocuiește carduri
 
@@ -133,7 +129,7 @@ Poți înlocui un card de notă sau media cu un alt card de același tip.
 Pentru a înlocui un card de notă:
 
 1. Dă clic dreapta pe cardul pe care vrei să-l înlocuiești.
-2. Selectează **Swap file**.
+2. Selectează **Schimbă fișierul**.
 3. Selectează nota cu care vrei să-l înlocuiești.
 
 ## Selectează carduri
@@ -168,13 +164,13 @@ Pentru a păstra raportul de aspect în timpul redimensionării, apasă `Shift` 
 
 ### Aliniază și aranjează carduri
 
-Pentru a alinia mai multe carduri, selectează două sau mai multe carduri. În controalele de selecție, selectează **Align** și apoi alege o opțiune.
+Pentru a alinia mai multe carduri, selectează două sau mai multe carduri. În controalele de selecție, selectează **Aliniază** și apoi alege o opțiune.
 
-- **Align left**, **Align center** și **Align right** aliniază cardurile pe o linie verticală.
-- **Align top**, **Align middle** și **Align bottom** aliniază cardurile pe o linie orizontală.
-- **Arrange in a row**, **Arrange in a column** și **Arrange in a grid** mută cardurile în acel aranjament.
-- **Distribute horizontal spacing** și **Distribute vertical spacing** spațiază cardurile uniform.
-- **Justify horizontally** și **Justify vertically** redimensionează fiecare card pentru a se potrivi cu lățimea sau înălțimea totală a selecției.
+- **Aliniază la stânga**, **Aliniază la centru** și **Aliniază la dreapta** aliniază cardurile pe o linie verticală.
+- **Aliniază sus**, **Aliniază la mijloc** și **Aliniază jos** aliniază cardurile pe o linie orizontală.
+- **Aranjează într-un rând**, **Aranjează într-o coloană** și **Aranjează într-o grilă** mută cardurile în acel aranjament.
+- **Distribuie spațierea orizontală** și **Distribuie spațierea verticală** spațiază cardurile uniform.
+- **Aliniere justificată orizontal** și **Aliniere justificată vertical** redimensionează fiecare card pentru a se potrivi cu lățimea sau înălțimea totală a selecției.
 
 ## Conectează carduri
 
@@ -197,7 +193,7 @@ Pentru a elimina conexiunea dintre două carduri:
 1. Plasează cursorul deasupra unei linii de conexiune până apar două cercuri mici pe linie.
 2. Trage unul dintre cercuri de pe card fără să-l conectezi la alt card.
 
-Poți deconecta două carduri și dând clic dreapta pe linia dintre ele și apoi selectând **Remove**. Sau, selectează linia și apoi apasă `Backspace` (sau `Delete` pe macOS).
+Poți deconecta două carduri și dând clic dreapta pe linia dintre ele și apoi selectând **Elimină**. Sau, selectează linia și apoi apasă `Backspace` (sau `Delete` pe macOS).
 
 ### Conectează un card la un card diferit
 
@@ -206,9 +202,9 @@ Pentru a muta unul dintre capetele unei linii de conexiune:
 1. Plasează cursorul deasupra unei linii de conexiune până apar două cercuri mici pe linie.
 2. Trage cercul spre un alt card pentru a-l reconecta.
 
-### Navighează o conexiune
+### Urmărește o conexiune
 
-Dacă două carduri conectate sunt la mare distanță, poți sări la cardul de la celălalt capăt al conexiunii. Dă clic dreapta pe linie aproape de un capăt și apoi selectează **Follow connection**. Pânza se mută la cardul de la capătul opus.
+Dacă două carduri conectate sunt la mare distanță, poți sări la cardul de la celălalt capăt al conexiunii. Dă clic dreapta pe linie aproape de un capăt și apoi selectează **Urmărește conexiunea**. Pânza se mută la cardul de la capătul opus.
 
 ### Adaugă o etichetă la o conexiune
 
@@ -219,24 +215,24 @@ Pentru a eticheta o conexiune:
 1. Dă dublu clic pe linie.
 2. Introdu eticheta și apoi apasă `Escape` sau selectează oriunde pe pânză.
 
-Poți eticheta o conexiune și selectând-o și apoi selectând **Edit label** din controalele de selecție.
+Poți eticheta o conexiune și selectând-o și apoi selectând **Editează eticheta** din controalele de selecție.
 
-Pentru a edita eticheta unei conexiuni, dă dublu clic pe linie sau dă clic dreapta pe linie și apoi selectează **Edit label**.
+Pentru a edita eticheta unei conexiuni, dă dublu clic pe linie sau dă clic dreapta pe linie și apoi selectează **Editează eticheta**.
 
-Pentru a elimina o etichetă, selectează conexiunea și apoi selectează **Remove label** în controalele de selecție.
+Pentru a elimina o etichetă, selectează conexiunea și apoi selectează **Elimină eticheta** în controalele de selecție.
 
 ### Schimbă direcția unei conexiuni
 
 În mod implicit, o conexiune are o săgeată la capătul care indică spre al doilea card. Pentru a schimba acest lucru:
 
 1. Selectează conexiunea.
-2. În controalele de selecție, selectează **Line direction**.
-3. Alege **Nondirectional**, **Unidirectional** sau **Bidirectional**.
+2. În controalele de selecție, selectează **Direcția liniei**.
+3. Alege **Fără direcție**, **Unidirecțional** sau **Bidirecțional**.
 
 ### Schimbă culoarea unui card sau a unei conexiuni
 
 1. Selectează cardurile sau conexiunile pe care vrei să le colorezi.
-2. În controalele de selecție, selectează **Set color** ![[lucide-palette.svg#icon]].
+2. În controalele de selecție, selectează **Setează culoarea** ![[lucide-palette.svg#icon]].
 3. Selectează o culoare.
 
 ## Grupează carduri
@@ -245,12 +241,12 @@ Pentru a elimina o etichetă, selectează conexiunea și apoi selectează **Remo
 
 Pentru a crea un grup gol:
 
-- Dă clic dreapta pe pânză și apoi selectează **Create group**.
+- Dă clic dreapta pe pânză și apoi selectează **Creează grup**.
 
 Pentru a grupa carduri înrudite:
 
 1. Selectează cardurile.
-2. Dă clic dreapta pe oricare dintre cardurile selectate și apoi selectează **Create group**.
+2. Dă clic dreapta pe oricare dintre cardurile selectate și apoi selectează **Creează grup**.
 
 **Redenumește grupul:** Dă dublu clic pe numele grupului pentru a-l edita, apoi apasă `Enter` pentru a salva.
 
@@ -259,16 +255,16 @@ Pentru a grupa carduri înrudite:
 Poți afișa o imagine în spatele cardurilor dintr-un grup.
 
 1. Selectează grupul.
-2. În controalele de selecție, selectează **Set background**.
+2. În controalele de selecție, selectează **Setează fundalul**.
 3. Alege o imagine din seiful tău.
 
-Pentru a schimba fundalul, selectează grupul și apoi selectează **Edit background**.
+Pentru a schimba fundalul, selectează grupul și apoi selectează **Editează fundalul**.
 
-- **Replace background** alege o imagine diferită.
-- **Remove background** elimină imaginea.
-- **Cover** face imaginea să umple grupul.
-- **Keep aspect ratio** păstrează proporțiile imaginii.
-- **Repeat** repetă imaginea pe toată suprafața grupului.
+- **Înlocuiește fundalul** alege o imagine diferită.
+- **Elimină fundalul** elimină imaginea.
+- **Acoperire** face imaginea să umple grupul.
+- **Păstrează raportul de aspect** păstrează proporțiile imaginii.
+- **Repetă** repetă imaginea pe toată suprafața grupului.
 
 ## Navighează pe pânză
 
@@ -276,7 +272,7 @@ Folosește deplasarea și mărirea/micșorarea pentru a te deplasa pe pânză.
 
 ### Deplasează-te pe pânză
 
-Pentru a muta pânza vertical și orizontal, cunoscut și sub numele de _panning_, poți folosi oricare dintre următoarele metode:
+Pentru a muta pânza vertical și orizontal, acțiune numită și _deplasare_, poți folosi oricare dintre următoarele metode:
 
 - Apasă `Space` și trage pânza.
 - Trage pânza folosind butonul din mijloc al mouse-ului.
@@ -284,81 +280,81 @@ Pentru a muta pânza vertical și orizontal, cunoscut și sub numele de _panning
 
 ### Mărește sau micșorează pânza
 
-Pentru a mări sau micșora pânza, apasă `Space` sau `Ctrl` (sau `Cmd` pe macOS) și derulează cu rotița mouse-ului. Sau, selectează **Zoom in** ![[lucide-plus.svg#icon]] și **Zoom out** ![[lucide-minus.svg#icon]] din controalele de mărire din colțul din dreapta sus.
+Pentru a mări sau micșora pânza, apasă `Space` sau `Ctrl` (sau `Cmd` pe macOS) și derulează cu rotița mouse-ului. Sau, selectează **Măriți** ![[lucide-plus.svg#icon]] și **Micșorați** ![[lucide-minus.svg#icon]] din controalele de mărire din colțul din dreapta sus.
 
-#### Mărește pentru a se potrivi
+#### Zoom pentru a încadra tot
 
-Pentru a mări pânza astfel încât fiecare element să fie vizibil, selectează **Zoom to fit** ![[lucide-maximize.svg#icon]]. Sau, folosește combinația de taste `Shift+1`.
+Pentru a ajusta zoomul astfel încât fiecare element să fie vizibil, selectează **Zoom pentru a încadra tot** ![[lucide-maximize.svg#icon]]. Sau, folosește combinația de taste `Shift+1`.
 
-#### Mărește la selecție
+#### Zoom la selecție
 
-Pentru a mări pânza astfel încât toate elementele selectate să fie vizibile, dă clic dreapta pe un card selectat și apoi selectează **Zoom to selection**. Sau, apasă `Shift+2`.
+Pentru a ajusta zoomul astfel încât toate elementele selectate să fie vizibile, dă clic dreapta pe un card selectat și apoi selectează **Zoom la selecție**. Sau, apasă `Shift+2`.
 
-#### Resetează mărirea
+#### Resetați zoomul
 
-Pentru a readuce nivelul de mărire la valoarea implicită, selectează **Reset zoom** în controalele de mărire din colțul din dreapta sus.
+Pentru a readuce nivelul de mărire la valoarea implicită, selectează **Resetați zoomul** în controalele de mărire din colțul din dreapta sus.
 
 
 ### Salt la un grup
 
-Pentru a te deplasa direct la un grup într-o pânză mare, deschide paleta de comenzi și selectează **Canvas: Jump to group**. Apare o listă cu grupurile din pânza ta. Selectează grupul la care vrei să ajungi, iar pânza se mută pentru a-l centra.
+Pentru a te deplasa direct la un grup într-o pânză mare, deschide paleta de comenzi și selectează **Canvas: Salt la grup**. Apare o listă cu grupurile din pânza ta. Selectează grupul la care vrei să ajungi, iar pânza se mută pentru a-l centra.
 
 ## Setările pânzei
 
-Selectează **Canvas settings** ![[lucide-settings.svg#icon]] deasupra controalelor pânzei pentru a schimba modul în care se comportă pânza ta.
+Selectează **Setări pânză** ![[lucide-settings.svg#icon]] deasupra controalelor pânzei pentru a schimba modul în care se comportă pânza ta.
 
-- **Snap to grid** aliniază cardurile la grila de fundal când le muți și le redimensionezi.
-- **Snap to objects** aliniază cardurile la cardurile din apropiere când le muți și le redimensionezi.
-- **Read-only** împiedică modificările pe pânză.
+- **Aliniază la grilă** aliniază cardurile la grila de fundal când le muți și le redimensionezi.
+- **Aliniază la obiecte** aliniază cardurile la cardurile din apropiere când le muți și le redimensionezi.
+- **Doar citire** împiedică modificările pe pânză.
 
 ## Exportă o pânză ca imagine
 
 Poți exporta o pânză ca imagine PNG pe desktop. Exportarea imaginii nu este disponibilă în aplicația Obsidian pe mobil.
 
 1. Deschide pânza pe care vrei să o exporți.
-2. Deschide paleta de comenzi și selectează **Canvas: Export as image**.
+2. Deschide paleta de comenzi și selectează **Canvas: Exportă ca imagine**.
 3. Alege setările.
-    - **Viewport** stabilește ce să se exporte. Selectează **Full canvas** pentru întreaga pânză sau **Viewport only** pentru partea vizibilă în prezent.
+    - **Zonă vizibilă** stabilește ce să se exporte. Selectează **Pânză completă** pentru întreaga pânză sau **Doar zona vizibilă** pentru partea vizibilă în prezent.
     - **Zoom** stabilește calitatea imaginii. O mărire mai mare produce o imagine mai mare și mai clară. Dialogul afișează dimensiunea estimată a imaginii.
-    - **Show logo** adaugă un logo Obsidian în stânga jos. Această opțiune este activată implicit.
-    - **Privacy mode** ascunde tot textul de pe pânza ta. Această opțiune este dezactivată implicit.
-4. Selectează **Save**.
+    - **Afișează logo-ul** adaugă un logo Obsidian în stânga jos. Această opțiune este activată implicit.
+    - **Mod de confidențialitate** ascunde tot textul de pe pânza ta. Această opțiune este dezactivată implicit.
+4. Selectează **Salvează**.
 5. Alege unde să salvezi fișierul. Numele fișierului este implicit numele pânzei tale, cu extensia `.png`.
 
 Nu poți exporta o pânză goală.
 
 ## Anulează și refă
 
-Pentru a anula ultima modificare, selectează **Undo** în controalele pânzei din partea dreaptă a pânzei. Sau, apasă `Ctrl+Z` (Windows și Linux) sau `Command+Z` (macOS).
+Pentru a anula ultima modificare, selectează **Anulează** în controalele pânzei din partea dreaptă a pânzei. Sau, apasă `Ctrl+Z` (Windows și Linux) sau `Command+Z` (macOS).
 
-Pentru a reface o modificare, selectează **Redo**. Sau, apasă `Ctrl+Y` sau `Ctrl+Shift+Z` (Windows și Linux), sau `Command+Y` sau `Command+Shift+Z` (macOS).
+Pentru a reface o modificare, selectează **Refacere**. Sau, apasă `Ctrl+Y` sau `Ctrl+Shift+Z` (Windows și Linux), sau `Command+Y` sau `Command+Shift+Z` (macOS).
 
 ## Ajutor pentru pânză
 
-Pe desktop, selectează **Canvas help** ![[lucide-help-circle.svg#icon]] sub controalele pânzei pentru a vedea o listă cu scurtăturile pentru deplasare, mărire, selectare și mutare a cardurilor.
+Pe desktop, selectează **Ajutor pentru pânză** ![[lucide-help-circle.svg#icon]] sub controalele pânzei pentru a vedea o listă cu scurtăturile pentru deplasare, zoom, selectare și mutare a cardurilor.
 
 ## Încorporează o pânză
 
-Poți încorpora o pânză într-o notă folosind sintaxa standard de încorporare. Pentru mai multe informații, consultă [[Încorporează fișiere#Embed a canvas in a note|Încorporează o pânză într-o notă]].
+Poți încorpora o pânză într-o notă folosind sintaxa standard de încorporare. Pentru mai multe informații, consultă [[Încorporează fișiere#Încorporează o pânză într-o însemnare|Încorporează o pânză într-o însemnare]].
 
 ## Folosește Canvas pe mobil
 
 Când deschizi o pânză pe un telefon sau o tabletă, Obsidian afișează trei indicii.
 
-- **Drag to pan**
-- **Pinch to zoom**
-- **Touch and hold to add / move / select**
+- **Trage pentru a deplasa**
+- **Ciupiți pentru zoom**
+- **Atinge și ține apăsat pentru a adăuga / muta / selecta**
 
 ### Deschide meniul pânzei
 
 Atinge și ține apăsat pe o zonă goală a pânzei. Meniul conține aceste elemente.
 
-- **Add card** adaugă un card de text.
-- **Add note from vault** adaugă o notă din seiful tău.
-- **Add media from vault** adaugă conținut media din seiful tău.
-- **Add web page** încorporează o pagină web.
-- **Create group** creează un grup gol.
-- **Snap to grid**, **Snap to objects** și **Read-only** sunt aceleași opțiuni ca în **Canvas settings**.
+- **Adaugă card** adaugă un card de text.
+- **Adăugați o notă din seif** adaugă o notă din seiful tău.
+- **Adaugă conținut media din seif** adaugă conținut media din seiful tău.
+- **Adaugă pagină web** încorporează o pagină web.
+- **Creează grup** creează un grup gol.
+- **Aliniază la grilă**, **Aliniază la obiecte** și **Doar citire** sunt aceleași opțiuni ca în **Setări pânză**.
 
 ### Adaugă carduri
 
@@ -372,10 +368,10 @@ Poți adăuga carduri din meniul pânzei. Poți, de asemenea, să selectezi o pi
 
 Atinge un card pentru a-l selecta. O bară de instrumente apare deasupra cardului.
 
-- **Remove** ![[lucide-trash-2.svg#icon]] șterge cardul.
-- **Set color** ![[lucide-palette.svg#icon]] schimbă culoarea cardului.
-- **Zoom to selection** mărește pânza la card.
-- **Edit** ![[lucide-square-pen.svg#icon]] editează cardul.
+- **Elimină** ![[lucide-trash-2.svg#icon]] șterge cardul.
+- **Setează culoarea** ![[lucide-palette.svg#icon]] schimbă culoarea cardului.
+- **Zoom la selecție** ajustează zoomul pentru a încadra cardul.
+- **Editare** ![[lucide-square-pen.svg#icon]] editează cardul.
 
 ### Mută un card
 
@@ -391,53 +387,53 @@ Atinge un card pentru a-l selecta. O bară de instrumente apare deasupra cardulu
 
 Atinge și ține apăsat un card. Meniul conține aceste elemente.
 
-- **Zoom to selection** mărește pânza la card.
-- **Edit** editează cardul.
-- **Convert to file...** convertește un card de text într-o notă.
-- **Duplicate** face o copie a cardului.
-- **Remove** șterge cardul.
+- **Zoom la selecție** ajustează zoomul pentru a încadra cardul.
+- **Editare** editează cardul.
+- **Convertește în fișier...** convertește un card de text într-o notă.
+- **Duplicați** face o copie a cardului.
+- **Elimină** șterge cardul.
 
 ### Editează un card
 
 Pentru a edita un card de text sau un card de notă, folosește oricare din metode.
 
 - Atinge cardul pentru a-l selecta, apoi atinge-l de două ori. Se deschide tastatura.
-- Atinge cardul pentru a-l selecta, apoi selectează **Edit** ![[lucide-square-pen.svg#icon]] în bara de instrumente de deasupra cardului.
+- Atinge cardul pentru a-l selecta, apoi selectează **Editare** ![[lucide-square-pen.svg#icon]] în bara de instrumente de deasupra cardului.
 
 ### Etichetează o conexiune
 
 1. Atinge linia pentru a o selecta.
-2. În bara de instrumente, selectează **Edit label** ![[lucide-square-pen.svg#icon]]. Se deschide tastatura.
+2. În bara de instrumente, selectează **Editează eticheta** ![[lucide-square-pen.svg#icon]]. Se deschide tastatura.
 3. Introdu eticheta.
 
-Pentru a elimina o etichetă, atinge linia și apoi selectează **Remove label** în bara de instrumente.
+Pentru a elimina o etichetă, atinge linia și apoi selectează **Elimină eticheta** în bara de instrumente.
 
 ### Schimbă direcția unei conexiuni
 
 1. Atinge linia pentru a o selecta.
-2. În bara de instrumente, selectează **Line direction**.
-3. Alege **Nondirectional**, **Unidirectional** sau **Bidirectional**.
+2. În bara de instrumente, selectează **Direcția liniei**.
+3. Alege **Fără direcție**, **Unidirecțional** sau **Bidirecțional**.
 
 ### Deschide meniul liniei
 
 Atinge și ține apăsată o linie care conectează două carduri. Meniul conține aceste elemente.
 
-- **Edit label** adaugă sau schimbă eticheta liniei.
-- **Follow connection** mută pânza la cardul de la capătul opus al liniei.
-- **Remove** șterge conexiunea.
+- **Editează eticheta** adaugă sau schimbă eticheta liniei.
+- **Urmărește conexiunea** mută pânza la cardul de la capătul opus al liniei.
+- **Elimină** șterge conexiunea.
 
 ### Conectează carduri
 
 1. Atinge un card pentru a-l selecta.
 2. Trage unul dintre cercurile de pe marginile sale spre un alt card.
 
-Dacă tragi linia și o eliberezi într-o zonă goală, se deschide un meniu cu **Add card** și **Add note from vault**. Selectează una pentru a adăuga un card la capătul liniei.
+Dacă tragi linia și o eliberezi într-o zonă goală, se deschide un meniu cu **Adaugă card** și **Adăugați o notă din seif**. Selectează una pentru a adăuga un card la capătul liniei.
 
 ### Deconectează carduri
 
 Pentru a elimina o conexiune, folosește oricare din metode.
 
-- Atinge linia, apoi selectează **Remove** ![[lucide-trash-2.svg#icon]].
+- Atinge linia, apoi selectează **Elimină** ![[lucide-trash-2.svg#icon]].
 - Trage capătul cu săgeata al liniei înapoi la cardul de la care a pornit. Linia dispare.
 
 ### Grupează carduri
@@ -445,7 +441,7 @@ Pentru a elimina o conexiune, folosește oricare din metode.
 Pentru a crea un grup:
 
 1. Atinge și ține apăsat pe o zonă goală a pânzei.
-2. Selectează **Create group**.
+2. Selectează **Creează grup**.
 3. Trage marginile grupului pentru a-i schimba dimensiunea.
 
 Pentru a adăuga carduri într-un grup, trage-le în zona grupului. Când muți grupul, cardurile din interior se mută și ele.
@@ -456,11 +452,11 @@ Pentru a redenumi un grup, atinge de două ori numele său. Se deschide tastatur
 
 Controalele din partea dreaptă a pânzei schimbă vizualizarea și setările.
 
-- **Zoom in** și **Zoom out** schimbă nivelul de mărire.
-- **Reset zoom** readuce pânza la nivelul de mărire implicit.
-- **Zoom to fit** afișează fiecare card din pânză.
-- **Undo** și **Redo** anulează sau repetă ultima modificare.
-- **Canvas settings** conține opțiunile **Snap to grid**, **Snap to objects** și **Read-only**.
+- **Măriți** și **Micșorați** schimbă nivelul de mărire.
+- **Resetați zoomul** readuce pânza la nivelul de mărire implicit.
+- **Zoom pentru a încadra tot** afișează fiecare card din pânză.
+- **Anulează** și **Refacere** anulează sau repetă ultima modificare.
+- **Setări pânză** conține opțiunile **Aliniază la grilă**, **Aliniază la obiecte** și **Doar citire**.
 
 ## Sfaturi avansate
 

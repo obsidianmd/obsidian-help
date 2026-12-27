@@ -12,7 +12,8 @@ Para crear una nueva bóveda vacía:
 1. A la derecha de **Crear nueva bóveda**, haz clic en **Crear**.
 2. En **Nombre de la bóveda**, ingresa el nombre de tu bóveda.
 3. Haz clic en **Explorar** para seleccionar dónde se creará tu nueva bóveda.
-4. Haz clic en **Crear**.
+4. Para reutilizar los ajustes, complementos, temas, fragmentos y atajos de teclado de otra bóveda, selecciona **Ajustes de otra bóveda** y luego elige la bóveda. Esta opción aparece si ya tienes una bóveda en este equipo.
+5. Haz clic en **Crear bóveda**.
 
 ## Abrir una carpeta existente
 

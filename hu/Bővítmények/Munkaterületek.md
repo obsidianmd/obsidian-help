@@ -7,14 +7,6 @@ Egy munkaterület információkat tartalmaz a megnyitott fájlokról és lapokr�
 
 ## Munkaterület mentése
 
-**Szalag:**
-
-1. A szalagon kattintson a **Munkaterület-elrendezések kezelése** ![[lucide-panels-top-left.svg#icon]] gombra.
-2. Adjon nevet a munkaterületnek.
-3. Válassza a **Mentés** lehetőséget.
-
-**Parancspaletta:**
-
 1. Nyomja meg a `Ctrl+P` (vagy `Cmd+P` macOS-en) billentyűkombinációt a [[Parancspaletta]] megnyitásához.
 2. Keresse meg a **Munkaterület-elrendezések kezelése** parancsot.
 3. Nyomja meg az `Enter` billentyűt a kiválasztott paranccsal.
@@ -25,26 +17,12 @@ Egy meglévő munkaterület frissítéséhez mentse a munkaterületet ugyanazzal
 
 ## Munkaterület betöltése
 
-**Szalag:**
-
-1. A szalagon kattintson a **Munkaterület-elrendezések kezelése** ![[lucide-panels-top-left.svg#icon]] gombra.
-2. A betölteni kívánt munkaterület mellett válassza a **Betöltés** lehetőséget.
-
-**Parancspaletta:**
-
 1. Nyomja meg a `Ctrl+P` (vagy `Cmd+P` macOS-en) billentyűkombinációt a [[Parancspaletta]] megnyitásához.
 2. Keresse meg a **Munkaterület-elrendezések kezelése** parancsot.
 3. Nyomja meg az `Enter` billentyűt a kiválasztott paranccsal.
 4. Válassza ki a betöltendő munkaterületet.
 
 ## Munkaterület törlése
-
-**Szalag:**
-
-1. A szalagon kattintson a **Munkaterület-elrendezések kezelése** ![[lucide-panels-top-left.svg#icon]] gombra.
-2. A törölni kívánt munkaterület mellett válassza az **Elrendezés törlése** ![[lucide-x.svg#icon]] lehetőséget.
-
-**Parancspaletta:**
 
 1. Nyomja meg a `Ctrl+P` (vagy `Cmd+P` macOS-en) billentyűkombinációt a [[Parancspaletta]] megnyitásához.
 2. Keresse meg a **Munkaterület-elrendezések kezelése** parancsot.

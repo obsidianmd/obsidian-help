@@ -4,7 +4,7 @@ cssclasses:
   - soft-embed
 publish: true
 mobile: true
-description: Obsidian Sync führt ein Protokoll aller Änderungen an deinen Notizen und prüft regelmäßig auf Aktualisierungen, wobei neue Versionen deiner Notizen erstellt werden.
+description: 'Obsidian Sync führt ein Protokoll aller Änderungen an deinen Notizen und prüft regelmäßig auf Aktualisierungen, wobei neue Versionen deiner Notizen erstellt werden.'
 ---
 [[Einführung in Obsidian Sync|Obsidian Sync]] prüft regelmäßig auf Aktualisierungen deiner [[Sync-Einstellungen und selektive Synchronisierung|synchronisierten Dateien]] und führt ein Protokoll aller Änderungen. Diese werden als neue Einträge im [[#Versionsverlauf]] gespeichert. Diese Informationen können auf verschiedene Arten abgerufen werden:
 
@@ -43,10 +43,9 @@ Der Synchronisierungsverlauf erscheint dann in der [[Seitenleiste|rechten Seiten
 
 **Mobil** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Öffne die [[Menüband|Werkzeugleiste]] ![[lucide-menu.svg#icon]].
-2. Öffne die **Befehlspalette**. ![[lucide-terminal.svg#icon]]
-3. Gib „Sync" ein.
-4. Wähle die Option „Sync: Synchronisierungsverlauf anzeigen".
+1. Wische vom oberen Rand einer Notiz nach unten, um die **Befehlspalette** zu öffnen.
+2. Gib „Sync" ein.
+3. Wähle die Option „Sync: Synchronisierungsverlauf anzeigen".
 
 Der Synchronisierungsverlauf erscheint dann als Dropdown-Option in der [[Seitenleiste|rechten Seitenleiste]].
 

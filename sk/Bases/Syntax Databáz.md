@@ -235,7 +235,7 @@ V databázach sa používajú tri druhy vlastností:
 
 ### Vlastnosti poznámky
 
-[[Vlastnosti|Vlastnosti poznámky]] sú dostupné len pre Markdown súbory a sú uložené v YAML úvodných metadátach každej poznámky. K týmto vlastnostiam je možné pristupovať vo formáte `note.author` alebo jednoducho `author` ako skrátený zápis.
+[[Úprava a formátovanie/Vlastnosti|Vlastnosti poznámky]] sú dostupné len pre Markdown súbory a sú uložené v YAML úvodných metadátach každej poznámky. K týmto vlastnostiam je možné pristupovať vo formáte `note.author` alebo jednoducho `author` ako skrátený zápis.
 
 ### Vlastnosti súboru
 
@@ -350,7 +350,7 @@ Reťazce, čísla a booleany sú „primitívne" hodnoty, ktoré nevyžadujú fu
 
 ### Dátumy a trvania
 
-Dátumy reprezentujú konkrétny dátum alebo dátum a čas v závislosti od funkcie použitej na ich vytvorenie alebo od typu, ktorý bol priradený k [[Vlastnosti|vlastnosti]].
+Dátumy reprezentujú konkrétny dátum alebo dátum a čas v závislosti od funkcie použitej na ich vytvorenie alebo od typu, ktorý bol priradený k [[Úprava a formátovanie/Vlastnosti|vlastnosti]].
 
 - Na vytvorenie dátumu použite funkciu `date`, napríklad `date("2025-01-01 12:00:00")`
 - Na úpravu dátumu pridajte alebo odoberte trvanie, napríklad `now() + "1 hour"` alebo `today() + "7d"`
@@ -367,7 +367,7 @@ Dátumy reprezentujú konkrétny dátum alebo dátum a čas v závislosti od fun
 
 ### Súbory a odkazy
 
-[[Prepojenie poznámok|Wiki odkazy]] vo [[Vlastnosti|vlastnostiach úvodných metadát]] sú automaticky rozpoznané ako objekty Link. Odkazy sa vykreslia ako klikateľný odkaz v [[Zobrazenia|zobrazení]].
+[[Prepojenie poznámok|Wiki odkazy]] vo [[Úprava a formátovanie/Vlastnosti|vlastnostiach úvodných metadát]] sú automaticky rozpoznané ako objekty Link. Odkazy sa vykreslia ako klikateľný odkaz v [[Zobrazenia|zobrazení]].
 
 - Na vytvorenie odkazu použite globálnu [[Funkcie|funkciu]] `link`, napríklad `link("filename")`.
 - Odkaz môžete vytvoriť z akéhokoľvek reťazca, napríklad `link(file.ctime.date().toString())`.
@@ -383,7 +383,7 @@ Odkazy sa dajú kontrolovať aj v zoznamoch pomocou contains, napríklad `author
 
 ### URL adresy
 
-URL adresy vo [[Vlastnosti|vlastnostiach úvodných metadát]] sú automaticky rozpoznané ako objekty URL. URL adresy sa vykreslia ako klikateľný odkaz v [[Zobrazenia|zobrazení]].
+URL adresy vo [[Úprava a formátovanie/Vlastnosti|vlastnostiach úvodných metadát]] sú automaticky rozpoznané ako objekty URL. URL adresy sa vykreslia ako klikateľný odkaz v [[Zobrazenia|zobrazení]].
 
 - Na vytvorenie URL použite globálnu [[Funkcie|funkciu]] `link`, napríklad `link("https://obsidian.md")`.
 - Na nastavenie zobrazovaného textu zadajte voliteľný reťazec ako druhý parameter, napríklad `link("https://obsidian.md", "Obsidian")`.

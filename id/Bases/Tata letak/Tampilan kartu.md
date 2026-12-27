@@ -1,13 +1,13 @@
 ---
 permalink: bases/views/cards
 ---
-Kartu adalah jenis [[Tampilan|tampilan]] yang dapat Anda gunakan di [[Pengenalan Basis|Basis]].
+Kartu adalah jenis [[Bases/Tampilan|tampilan]] yang dapat Anda gunakan di [[Pengenalan Basis|Basis]].
 
 Pilih ![[lucide-layout-grid.svg#icon]]  **Kartu** dari menu tampilan untuk menampilkan file sebagai tata letak grid seperti galeri dengan gambar sampul opsional.
 
 ## Pengaturan
 
-Pengaturan tampilan kartu dapat dikonfigurasi di [[Tampilan#Pengaturan tampilan|Pengaturan tampilan]].
+Pengaturan tampilan kartu dapat dikonfigurasi di [[Bases/Tampilan#Pengaturan tampilan|Pengaturan tampilan]].
 
 - Ukuran kartu
 - Properti gambar

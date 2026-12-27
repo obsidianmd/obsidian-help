@@ -12,7 +12,7 @@ For å bruke analyse på [[Introduksjon til Obsidian Publish|Obsidian Publish]]-
 
 For å aktivere Google Analytics for Obsidian Publish-nettstedet ditt:
 
-1. I verktøylinjen til venstre i programvinduet, klikk **Publiser endringer** ![[lucide-send.svg#icon]].
+1. Åpne [[Kommandovelger]] og kjør **Publiser: Publiser endringer...**.
 2. I dialogboksen **Publiser endringer**, klikk **Endre nettstedsalternativer** ![[lucide-cog.svg#icon]].
 3. I **Google Analytics-sporingskode**, skriv inn sporingskoden din.
 

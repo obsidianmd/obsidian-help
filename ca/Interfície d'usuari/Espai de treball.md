@@ -10,11 +10,11 @@ L'espai de treball és el contenidor principal per a tots els components que for
 
 A l'aplicació d'escriptori d'Obsidian, l'espai de treball inclou:
 
-- [[Cinta|Cinta]] que s'executa verticalment al costat esquerre de l'aplicació
+- [[Cinta]] que s'estén verticalment al costat esquerre de l'aplicació quan està activada
 - [[Barra lateral|Barres laterals]] als costats esquerre i dret (es poden contraure)
     - [[Barra lateral#Grups de pestanyes|Grups de pestanyes de la barra lateral]] (es poden dividir verticalment)
     - [[Barra lateral#Pestanyes|Pestanyes de la barra lateral]]
-- [[Pestanyes#Organitza les teves pestanyes i finestres|Grups de pestanyes]] a l'àrea de contingut central (es poden dividir verticalment o horitzontalment)
+- [[Pestanyes#Organitzar les vostres pestanyes i finestres|Grups de pestanyes]] a l'àrea de contingut central (es poden dividir verticalment o horitzontalment)
     - [[Pestanyes]]
     - [[Menú de més opcions]] a la cantonada superior dreta de cada nota
 - [[Barra d'estat]] a la cantonada inferior dreta
@@ -23,9 +23,9 @@ A l'aplicació d'escriptori d'Obsidian, l'espai de treball inclou:
 
 A l'aplicació mòbil d'Obsidian, l'espai de treball inclou:
 
-- [[Pestanyes]] gestionades des del comptador de pestanyes a la [[Aplicació mòbil#Barra de navegació|Barra de navegació]]
+- [[Pestanyes]] gestionades des de la barra de navegació als telèfons o des de la part superior de la pantalla a les tauletes
 - [[Menú de més opcions#Mòbil|Menú de més opcions]] per a la nota activa
 - [[Barra lateral|Barres laterals]] (s'obren amb gestos de lliscar a l'esquerra i a la dreta)
-- [[Aplicació mòbil#Barra de navegació|Barra de navegació]] a la part inferior de la pantalla
-- [[Cinta|Menú de la cinta]] a la barra de navegació (conté accions personalitzables)
-- [[Aplicació mòbil|Barra d'eines de l'editor]] sobre el teclat quan s'està editant
+- [[Navegació#Barra de navegació|Barra de navegació]] a la part inferior de la pantalla als telèfons
+- [[Cinta]] a l'esquerra a les tauletes
+- [[Teclat#Barra d'eines de l'editor|Barra d'eines de l'editor]] sobre el teclat quan s'està editant

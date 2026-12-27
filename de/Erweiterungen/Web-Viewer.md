@@ -25,4 +25,4 @@ Wenn du externe Obsidian-Erweiterungen verwendest, empfehlen wir, für sensible 
 
 Der Web-Viewer basiert auf derselben [Chromium](https://developer.chrome.com/docs/apps/reference/webviewTag)-Funktion, mit der du Webseiten in [[Canvas]] einbetten kannst. Der Web-Viewer wurde [unabhängig geprüft](https://obsidian.md/blog/cure53-second-client-audit/), um sicherzustellen, dass er sicher implementiert wurde.
 
-Obsidian-Erweiterungen [[Plugin-Sicherheit#Erweiterungsfähigkeiten|sind nicht in einer Sandbox isoliert]] und haben tiefgreifende Kontrolle über die App. Dieses Design ermöglicht leistungsstarke Funktionalität, bringt aber auch sicherheitsrelevante Kompromisse mit sich. Während Obsidian läuft, haben externe Erweiterungen vollen Zugriff auf Cookies im Web-Viewer.
+Obsidian-Erweiterungen [[Plugin-Sicherheit#Fähigkeiten von Erweiterungen|sind nicht in einer Sandbox isoliert]] und haben tiefgreifende Kontrolle über die App. Dieses Design ermöglicht leistungsstarke Funktionalität, bringt aber auch sicherheitsrelevante Kompromisse mit sich. Während Obsidian läuft, haben externe Erweiterungen vollen Zugriff auf Cookies im Web-Viewer.

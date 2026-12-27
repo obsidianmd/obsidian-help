@@ -51,7 +51,7 @@ Esta é uma comunidade grande e ativa. Por favor, seja respeitoso com a atençã
 
 **Plugins da comunidade e temas**: Para relatórios de bugs e solicitações de recursos, por favor abra uma issue no GitHub em vez de pingar o desenvolvedor no Discord.
 
-**Preocupações de segurança**: Se você tem um problema de segurança para relatar sobre o aplicativo, por favor [[Ajuda e suporte#Contatar o suporte Obsidian|contate o suporte Obsidian]].
+**Preocupações de segurança**: Se você tem um problema de segurança para relatar sobre o aplicativo, por favor [[Ajuda e suporte#Contatar o suporte do Obsidian|contate o suporte Obsidian]].
 
 Instruções para relatar violações do nosso código de conduta podem ser encontradas abaixo em [[#Relatar violações]]. Agradecemos sua cooperação em seguir estas diretrizes para manter um ambiente positivo e respeitoso dentro da comunidade Obsidian.
 
@@ -117,7 +117,7 @@ O Código de Conduta é aplicado pelos nossos moderadores, mas não podemos moni
 
 Mesmo que você não esteja diretamente envolvido, você é encorajado a relatar qualquer comportamento preocupante. Manteremos sua identidade o mais confidencial possível.
 
-Se seu relato está relacionado a uma preocupação de segurança com o próprio Obsidian, por favor [[Ajuda e suporte#Contatar o suporte Obsidian|envie um e-mail para o suporte Obsidian]] diretamente.
+Se seu relato está relacionado a uma preocupação de segurança com o próprio Obsidian, por favor [[Ajuda e suporte#Contatar o suporte do Obsidian|envie um e-mail para o suporte Obsidian]] diretamente.
 
 ### Relatar no Discord
 
@@ -144,7 +144,7 @@ Se nossos moderadores testemunharem ou receberem um relato sobre [[#outras ofens
 
 ## Recorrer de um banimento
 
-Se você acredita que foi banido por engano, pode [[Ajuda e suporte#Contatar o suporte Obsidian|contatar o suporte Obsidian]] com seu nome de usuário do Discord, Fórum ou Reddit, junto com a data do banimento. Um membro da equipe Obsidian revisará seu caso com a equipe de moderação e fornecerá uma decisão assim que a revisão for concluída.
+Se você acredita que foi banido por engano, pode [[Ajuda e suporte#Contatar o suporte do Obsidian|contatar o suporte Obsidian]] com seu nome de usuário do Discord, Fórum ou Reddit, junto com a data do banimento. Um membro da equipe Obsidian revisará seu caso com a equipe de moderação e fornecerá uma decisão assim que a revisão for concluída.
 
 Por favor, note que todas as decisões de recurso são finais e não podem ser contestadas novamente.
 

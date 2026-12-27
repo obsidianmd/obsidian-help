@@ -57,7 +57,7 @@ Catatan rapat (Conflicted copy MyMacBook2 202411281430).md
 File konflik berisi perubahan dari perangkat tempat konflik terdeteksi. File asli menyimpan versi jarak jauh. Anda dapat membandingkan kedua file dan menggabungkan kontennya secara manual.
 
 > [!info]+ Periksa log sinkronisasi
-> Untuk memeriksa kapan konflik terjadi, buka [[Ikon status dan pesan#Aktivitas sinkronisasi|Log sinkronisasi]]. Filter untuk "Merge Conflicts" atau cari "Conflict".
+> Untuk memeriksa kapan konflik terjadi, buka [[Ikon status dan pesan#Log aktivitas Sync|Log sinkronisasi]]. Filter untuk "Merge Conflicts" atau cari "Conflict".
 
 ### Sync menghapus catatan yang baru saja saya buat di dua perangkat
 

@@ -14,7 +14,7 @@ Det finnes flere måter å legge til en egenskap i et notat:
 
 - Bruk **Legg til filegenskap**-[[Kommandovelger|kommandoen]].
 - Bruk **`Cmd/Ctrl+;`** [[Hurtigtaster|hurtigtasten]].
-- Velg **Legg til filegenskap** fra [[Flere valg-menyen]] (åpnes via treprikk-ikonet eller ved å høyreklikke på fanen).
+- Velg **Legg til filegenskap** fra [[Flere valg-meny|Flere valg-menyen]] (åpnes via treprikk-ikonet eller ved å høyreklikke på fanen).
 - Skriv `---` helt i begynnelsen av en fil.
 
 Når du legger til en egenskap, vises en rad øverst i filen med to felt: egenskapens _navn_ og egenskapens _verdi_.
@@ -47,7 +47,7 @@ Egenskaper har sin egen [[Søk|søkesyntaks]] som du kan bruke sammen med andre 
 
 ### Maler
 
-Du kan legge til egenskaper i [[Maler|Maler]].
+Du kan legge til egenskaper i [[Utvidelser/Maler|Maler]].
 
 Når du setter inn en mal i det aktive notatet, legges alle egenskapene fra malen til i notatet. Obsidian vil også slå sammen eventuelle egenskaper som finnes i notatet ditt med egenskaper fra malen. ^templates-properties
 
@@ -204,17 +204,9 @@ date: 2020-08-21
 ---
 ```
 
-Datovelgeren følger operativsystemets standard dato- og klokkeslettformat. Du kan endre det i systeminnstillingene:
+På skrivebord kan du skrive inn en dato eller velge en fra kalenderen. På mobil åpner Obsidian enhetens datovelger.
 
-> [!info]- Windows
-> **[[Innstillinger]] → Tid og språk → Språk og region → Regionalt format → Endre formater**
-> 
-> ![[Windows-OS-DateTime.png#interface]]
-
-> [!info]- Mac OS
-> **Systeminnstillinger → Språk og region → Datoformat**
-> 
-> ![[Mac-OS-DateTime.png|450]]
+Datoer vises i systemets format som standard. For å endre det, åpne **[[Innstillinger]] → Generelt** og velg et **Datoformat**. Dette endrer bare hvordan datoer ser ut, ikke hvordan de lagres. Se [[Innstillinger#Formater]].
 
 Med [[Daglige notater]]-utvidelsen aktivert vil datoegenskapen i tillegg fungere som en intern lenke til det tilsvarende daglige notatet for den datoen.
 
@@ -230,7 +222,7 @@ time: 2020-08-21T10:30:00
 ---
 ```
 
-Som med [[#Dato|datoegenskaper]] følger dato- og tidsvelgeren operativsystemets standardformat. Du kan endre det i systeminnstillingene.
+Som med [[#Dato|datoegenskaper]] følger datoer og klokkeslett systemets format som standard. Endre det med **Datoformat** og **24-timersformat** under **[[Innstillinger]] → Generelt**.
 
 ### Tagger
 
@@ -280,7 +272,7 @@ Følgende standardegenskaper kan brukes med [[Introduksjon til Obsidian Publish|
 
 | Egenskap      | Beskrivelse                                                                                                |
 | ------------- | ---------------------------------------------------------------------------------------------------------- |
-| `publish`     | Se [[Publiser innholdet ditt#Velg automatisk data som skal publiseres\|Velg automatisk data som skal publiseres]]. |
+| `publish`     | Se [[Publiser innholdet ditt#Velg data for publisering automatisk\|Velg automatisk data som skal publiseres]]. |
 | `permalink`   | Se [[Permalenker\|Permalenker]].                                                                            |
 | `description` | Se [[Forhåndsvisning av lenker på sosiale medier#Beskrivelse\|Beskrivelse]].                                               |
 | `image`       | Se [[Forhåndsvisning av lenker på sosiale medier#Bilde\|Bilde]].                                                           |

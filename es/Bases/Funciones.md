@@ -16,6 +16,7 @@ Aparte de las funciones [[Funciones#Global|Globales]], la mayoría de las funcio
 - [[Funciones#Tipo número|Número]]
 - [[Funciones#Tipo lista|Lista]]
 - [[Funciones#Tipo enlace|Enlace]]
+- [[Funciones#Tipo URL|URL]]
 - [[Funciones#Tipo archivo|Archivo]]
 - [[Funciones#Tipo objeto|Objeto]]
 - [[Funciones#Tipo expresión regular|Expresión regular]]
@@ -65,7 +66,7 @@ Las funciones globales se utilizan sin un tipo.
 - `condition` es la expresión a evaluar.
 - `trueResult` es la salida si `condition` es verdadera.
 - `falseResult` es la salida opcional si `condition` es falsa. Si se omite, su valor por defecto es `null`.
-- Devuelve `trueResult` si `condition` es verdadera o truthy, de lo contrario devuelve `falseResult`.
+- Devuelve `trueResult` si `condition` es verdadera o se evalúa como verdadera. En caso contrario, devuelve `falseResult`.
 - Ejemplo: `if(isModified, "Modificado", "Sin modificar")`
 
 ### `image()`
@@ -79,15 +80,16 @@ Las funciones globales se utilizan sin un tipo.
 
 `icon(name: string): icon`
 
-- Devuelve un valor que se renderizará como un icono en una vista. El nombre del icono debe coincidir con un icono Lucide compatible.
+- Devuelve un valor que se renderizará como un ícono en una vista. El nombre del ícono debe coincidir con un ícono Lucide compatible.
 - Ejemplo: `icon("arrow-right")`.
 
 ### `link()`
 
-`link(path: string | file, display?: value): Link`
+`link(path: string | file, display?: value): Link | URL`
 
 - Analiza una cadena `path` y devuelve un objeto Link que se renderiza como un enlace a la ruta dada.
-- Opcionalmente proporciona el parámetro `display` para establecer el texto de visualización del enlace.
+- Si `path` es una URL, devuelve un objeto URL.
+- Opcionalmente proporciona el parámetro `display` para establecer el texto mostrado del enlace.
 
 ### `list()`
 
@@ -154,8 +156,8 @@ Funciones que puedes usar con cualquier valor. Esto incluye cadenas (por ejemplo
 
 `any.isType(type: string): boolean`
 
-- Devuelve true si el valor es del tipo proporcionado.
-- Ejemplo: `"ejemplo".isType("string")` y `true.isType("boolean")` ambos devuelven true.
+- Devuelve verdadero si el valor es del tipo proporcionado.
+- Ejemplo: `"ejemplo".isType("string")` y `true.isType("boolean")` devuelven verdadero.
 
 ### `toString()`
 
@@ -215,7 +217,7 @@ Los siguientes campos están disponibles para fechas:
 
 `date.isEmpty(): boolean`
 
-- Devuelve false.
+- Devuelve falso.
 
 ## Tipo cadena
 
@@ -232,7 +234,7 @@ Funciones que puedes usar con una secuencia de caracteres como `"hola"`.
 `string.contains(value: string): boolean`
 
 - `value` es la subcadena a buscar.
-- Devuelve true si la cadena contiene `value`.
+- Devuelve verdadero si la cadena contiene `value`.
 - Ejemplo: `"hello".contains("ell")` devuelve `true`.
 
 ### `containsAll()`
@@ -240,7 +242,7 @@ Funciones que puedes usar con una secuencia de caracteres como `"hola"`.
 `string.containsAll(...values: string): boolean`
 
 - `values` son una o más subcadenas a buscar.
-- Devuelve true si la cadena contiene todos los `values`.
+- Devuelve verdadero si la cadena contiene todos los `values`.
 - Ejemplo: `"hello".containsAll("h", "e")` devuelve `true`.
 
 ### `containsAny()`
@@ -248,7 +250,7 @@ Funciones que puedes usar con una secuencia de caracteres como `"hola"`.
 `string.containsAny(...values: string): boolean`
 
 - `values` son una o más subcadenas a buscar.
-- Devuelve true si la cadena contiene al menos uno de los `values`.
+- Devuelve verdadero si la cadena contiene al menos uno de los `values`.
 - Ejemplo: `"hello".containsAny("x", "y", "e")` devuelve `true`.
 
 ### `endsWith()`
@@ -256,14 +258,14 @@ Funciones que puedes usar con una secuencia de caracteres como `"hola"`.
 `string.endsWith(query: string): boolean`
 
 - `query` es la cadena a verificar al final.
-- Devuelve true si esta cadena termina con `query`.
+- Devuelve verdadero si esta cadena termina con `query`.
 - Ejemplo: `"hello".endsWith("lo")` devuelve `true`.
 
 ### `isEmpty()`
 
 `string.isEmpty(): boolean`
 
-- Devuelve true si la cadena no tiene caracteres, o no está presente.
+- Devuelve verdadero si la cadena no tiene caracteres, o no está presente.
 - Ejemplo: `"Hello world".isEmpty()` devuelve `false`.
 - Ejemplo: `"".isEmpty()` devuelve `true`.
 
@@ -322,7 +324,7 @@ Funciones que puedes usar con una secuencia de caracteres como `"hola"`.
 `string.startsWith(query: string): boolean`
 
 - `query` es la cadena a verificar al inicio.
-- Devuelve true si esta cadena comienza con `query`.
+- Devuelve verdadero si esta cadena comienza con `query`.
 - Ejemplo: `"hello".startsWith("he")` devuelve `true`.
 
 ### `title()`
@@ -368,7 +370,7 @@ Funciones que puedes usar con valores numéricos como `42`, `3.14`.
 
 `number.isEmpty(): boolean`
 
-- Devuelve true si el número no está presente.
+- Devuelve verdadero si el número no está presente.
 - Ejemplo: `(5).isEmpty()` devuelve `false`.
 
 ### `round()`
@@ -402,7 +404,7 @@ Funciones que puedes usar con una lista ordenada de elementos como `[1, 2, 3]`.
 `list.contains(value: any): boolean`
 
 - `value` es el elemento a buscar.
-- Devuelve true si la lista contiene `value`.
+- Devuelve verdadero si la lista contiene `value`.
 - Ejemplo: `[1,2,3].contains(2)` devuelve `true`.
 
 ### `containsAll()`
@@ -410,7 +412,7 @@ Funciones que puedes usar con una lista ordenada de elementos como `[1, 2, 3]`.
 `list.containsAll(...values: any): boolean`
 
 - `values` son uno o más elementos a buscar.
-- Devuelve true si la lista contiene todos los `values`.
+- Devuelve verdadero si la lista contiene todos los `values`.
 - Ejemplo: `[1,2,3].containsAll(2,3)` devuelve `true`.
 
 ### `containsAny()`
@@ -418,7 +420,7 @@ Funciones que puedes usar con una lista ordenada de elementos como `[1, 2, 3]`.
 `list.containsAny(...values: any): boolean`
 
 - `values` son uno o más elementos a buscar.
-- Devuelve true si la lista contiene al menos uno de los `values`.
+- Devuelve verdadero si la lista contiene al menos uno de los `values`.
 - Ejemplo: `[1,2,3].containsAny(3,4)` devuelve `true`.
 
 ### `filter()`
@@ -441,7 +443,7 @@ Funciones que puedes usar con una lista ordenada de elementos como `[1, 2, 3]`.
 
 `list.isEmpty(): boolean`
 
-- Devuelve true si la lista no tiene elementos.
+- Devuelve verdadero si la lista no tiene elementos.
 - Ejemplo: `[1,2,3].isEmpty()` devuelve `false`.
 
 ### `join()`
@@ -522,6 +524,10 @@ Funciones que puedes usar sobre un enlace. Los enlaces se pueden crear desde un 
 
 - Devuelve `true` si el archivo representado por `link` tiene un enlace a `file`.
 
+## Tipo URL
+
+Funciones que puedes usar con una URL como `link("https://obsidian.md")`. Las URL pueden usar todas las funciones del [[Funciones#Tipo cadena|tipo cadena]], pero no las del [[Funciones#Tipo enlace|tipo enlace]].
+
 ## Tipo archivo
 
 Funciones que puedes usar con un archivo en la bóveda.
@@ -548,7 +554,7 @@ Los siguientes campos están disponibles para archivos:
 
 `file.asLink(display?: string): Link`
 
-- `display` es el texto de visualización opcional para el enlace.
+- `display` es el texto mostrado opcional para el enlace.
 - Devuelve un objeto Link que se renderiza como un enlace funcional.
 - Ejemplo: `file.asLink()`
 
@@ -556,8 +562,8 @@ Los siguientes campos están disponibles para archivos:
 
 `file.hasLink(otherFile: file | string): boolean`
 
-- `otherFile` es otro objeto de archivo o ruta de cadena a verificar.
-- Devuelve true si `file` enlaza a `otherFile`.
+- `otherFile` es otro objeto de archivo o una ruta de archivo en forma de cadena que se quiere verificar.
+- Devuelve verdadero si `file` enlaza a `otherFile`.
 - Ejemplo: `file.hasLink(otherFile)` devuelve `true` si hay un enlace de `file` a `otherFile`.
 
 ### `hasProperty()`
@@ -571,7 +577,7 @@ Los siguientes campos están disponibles para archivos:
 `file.hasTag(...values: string): boolean`
 
 - `values` son uno o más nombres de etiquetas.
-- Devuelve true si el archivo tiene alguna de las etiquetas en `values`.
+- Devuelve verdadero si el archivo tiene alguna de las etiquetas en `values`.
 - Ejemplo: `file.hasTag("tag1", "tag2")` devuelve `true` si el archivo tiene la etiqueta `#tag1` o `#tag2`. También incluye cualquier [[Etiquetas#Etiquetas anidadas|etiqueta anidada]], como `#tag1/a` o `#tag2/b`.
 
 ### `inFolder()`
@@ -579,7 +585,7 @@ Los siguientes campos están disponibles para archivos:
 `file.inFolder(folder: string): boolean`
 
 - `folder` es el nombre de la carpeta a verificar.
-- Devuelve true si el archivo está en la carpeta especificada o en una de sus subcarpetas.
+- Devuelve verdadero si el archivo está en la carpeta especificada o en una de sus subcarpetas.
 - Ejemplo: `file.inFolder("notas")` devuelve `true`.
 
 ## Tipo objeto
@@ -590,7 +596,7 @@ Funciones que puedes usar con valores de objeto como `file.properties`, que cont
 
 `object.isEmpty(): boolean`
 
-- Devuelve true si el objeto no tiene propiedades propias.
+- Devuelve verdadero si el objeto no tiene propiedades propias.
 - Ejemplo: `file.properties.isEmpty()` devuelve `true` si el archivo no tiene propiedades.
 
 ### `keys()`
@@ -614,5 +620,5 @@ Funciones que puedes usar con un patrón de expresión regular. Ejemplo: `/abc/`
 `regexp.matches(value: string): boolean`
 
 - `value` es la cadena a probar.
-- Devuelve true si la expresión regular coincide con `value`.
+- Devuelve verdadero si la expresión regular coincide con `value`.
 - Ejemplo: `/abc/.matches("abcde")` devuelve `true`.

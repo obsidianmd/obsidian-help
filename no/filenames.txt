@@ -15,8 +15,8 @@ original=Aliases
 translation=Aliaser
 
 [file.android]
-original=Obsidian for Android
-translation=Obsidian for Android
+original=Android
+translation=Android
 
 [file.appearance]
 original=Appearance
@@ -97,6 +97,10 @@ translation=Community-utvidelser
 [file.configuration-folder]
 original=Configuration folder
 translation=Konfigurasjonsmappe
+
+[file.connectors]
+original=Connectors
+translation=Connectors
 
 [file.create-note]
 original=Create your first note
@@ -267,8 +271,12 @@ original=Download and install Obsidian
 translation=Last ned og installer Obsidian
 
 [file.ios]
-original=Obsidian for iOS and iPadOS
-translation=Obsidian for iOS og iPadOS
+original=iOS and iPadOS
+translation=iOS og iPadOS
+
+[file.keyboard]
+original=Keyboard
+translation=Tastatur
 
 [file.language]
 original=Language settings
@@ -301,6 +309,10 @@ translation=Flere valg-meny
 [file.multiple-cursors]
 original=Multiple cursors
 translation=Flere markører
+
+[file.navigation]
+original=Navigation
+translation=Navigasjon
 
 [file.obsidian]
 original=About Obsidian
@@ -514,6 +526,10 @@ translation=Forhåndsvisning av lenker på sosiale medier
 original=Troubleshoot Obsidian Publish
 translation=Feilsøk Obsidian Publish
 
+[file.quick-capture]
+original=Quick capture
+translation=Hurtignotat
+
 [file.refunds]
 original=Refund policy
 translation=Refusjonspolicy
@@ -537,6 +553,10 @@ translation=Sandkassehvelv
 [file.settings]
 original=Settings
 translation=Innstillinger
+
+[file.share-sheet]
+original=Share sheet
+translation=Del-ark
 
 [file.sidebar]
 original=Sidebar
@@ -722,6 +742,10 @@ translation=Feilsøk Web Clipper
 original=Variables
 translation=Variabler
 
+[file.widgets]
+original=Widgets
+translation=Widgeter
+
 [file.workspace]
 original=Workspace
 translation=Arbeidsområde
@@ -773,6 +797,10 @@ translation=Lisenser og betaling
 [folder.Linking notes and files]
 original=Linking notes and files
 translation=Lenke notater og filer
+
+[folder.Mobile]
+original=Mobile
+translation=Mobil
 
 [folder.Obsidian]
 original=Obsidian

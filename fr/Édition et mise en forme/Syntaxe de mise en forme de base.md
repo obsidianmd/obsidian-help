@@ -225,7 +225,7 @@ Si vous ne spécifiez que la largeur, l'image est redimensionnée selon son rapp
 ```
 
 > [!tip]- Astuce
-> Si vous souhaitez ajouter une image depuis votre coffre, vous pouvez également [[Incorporer des fichiers#Incorporer une image dans une note|incorporer une image dans une note]].
+> Si vous souhaitez ajouter une image depuis votre coffre, vous pouvez également [[Incorporer des fichiers#Intégrer une image dans une note|incorporer une image dans une note]].
 
 ## Citations
 

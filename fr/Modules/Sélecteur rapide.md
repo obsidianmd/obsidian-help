@@ -11,8 +11,8 @@ Le sélecteur rapide est un [[Modules principaux|module principal]] qui vous per
 
 Il existe plusieurs façons d'ouvrir le sélecteur rapide, lorsqu'il est activé :
 - Appuyez sur `Ctrl+O` (ou `Cmd+O` sur macOS) pour ouvrir le sélecteur rapide ;
-- Dans le ruban, cliquez sur **Ouvrir le sélecteur rapide** ![[lucide-file-search.svg#icon]] ;
-- Sur mobile, lorsque vous n'êtes pas en train de modifier une note, appuyez sur l'icône plus en bas au centre de l'application.
+- Sur le bureau, sélectionnez **Fichier** → **Ouvrir rapidement...** dans le menu de l'application ;
+- Sur les téléphones, lorsque vous n'êtes pas en train de modifier une note, sélectionnez ![[lucide-search.svg#icon]] dans la [[Navigation#Barre de navigation|barre de navigation]].
 
 ## Ouvrir une note avec le sélecteur rapide
 
@@ -34,3 +34,13 @@ Vous pouvez ouvrir la note sélectionnée dans un nouvel onglet en appuyant sur 
 
 > [!info] Fichiers exclus
 > Les fichiers correspondant à vos motifs de [[Paramètres#Fichiers exclus|Fichiers exclus]] sont dépriorisés dans les résultats du sélecteur rapide.
+
+## Rechercher dans le menu d'un fichier
+
+Vous pouvez exécuter une action sur un fichier, comme le renommer ou le déplacer, sans l'ouvrir au préalable.
+
+1. [[#Ouvrir le sélecteur rapide]] et trouvez le fichier.
+2. Appuyez sur la flèche `Droite` pour rechercher dans le menu du fichier. Sur iPhone avec l'[[Application mobile#Interface native|interface native]], balayez vers la gauche sur le fichier.
+3. Tapez pour trouver une action, puis sélectionnez-la ou appuyez sur `Entrée`.
+
+Pour rechercher dans le menu du fichier actif, exécutez **Sélecteur rapide : Rechercher dans le menu du fichier actuel** depuis la [[Palette de commandes]].

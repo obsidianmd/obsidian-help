@@ -33,7 +33,7 @@ Visar en förloppsindikator som visar hur mycket av ditt synkroniseringslagrings
 > Det kan ta upp till 30 minuter för den aktuella användningen att uppdateras på grund av bearbetning på serversidan.
 
 **Kontakta support**  
-Ger instruktioner om hur du [[Hjälp och support#Kontakta Obsidians support|kontaktar Obsidians support]], inklusive alternativ för att **Kopiera felsökningsinformation** och **E-posta support**.
+Ger instruktioner om hur du [[Hjälp och support#Kontakta Obsidian-support|kontaktar Obsidians support]], inklusive alternativ för att **Kopiera felsökningsinformation** och **E-posta support**.
 
 ### Konfliktlösning
 

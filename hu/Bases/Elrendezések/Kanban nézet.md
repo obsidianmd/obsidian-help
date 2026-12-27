@@ -32,7 +32,7 @@ Azok a fájlok, amelyeknek nincs értékük a kiválasztott tulajdonságnál, a 
 
 ## Beállítások
 
-A Kanban nézet beállításai a [[Nézetek#Nézet beállítások|Nézet beállításokban]] konfigurálhatók.
+A Kanban nézet beállításai a [[Nézetek#Nézet beállításai|Nézet beállításokban]] konfigurálhatók.
 
 - Oszlop szélessége
 - Kép tulajdonság

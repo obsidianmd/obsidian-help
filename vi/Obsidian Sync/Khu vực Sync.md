@@ -25,7 +25,7 @@ Trên mỗi thiết bị sử dụng kho từ xa, mở **[[Cài đặt]] → Syn
 - **Thư mục đã loại trừ**
 - Cài đặt riêng của thiết bị, chẳng hạn như **Tên thiết bị** và **Giải quyết xung đột**
 
-Xem [[Cài đặt Sync và đồng bộ hóa chọn lọc]] để biết mỗi cài đặt làm gì và cài đặt nào được bật theo mặc định.
+Xem [[Cài đặt đồng bộ và đồng bộ hóa chọn lọc|Cài đặt Sync và đồng bộ hóa chọn lọc]] để biết mỗi cài đặt làm gì và cài đặt nào được bật theo mặc định.
 
 ## Thay đổi khu vực Sync
 

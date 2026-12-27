@@ -19,17 +19,17 @@ Obsidian offre due modi per importare i tuoi dati di OneNote:
 
 Avrai bisogno del plugin ufficiale di Obsidian [[Importatore]], che puoi [installare qui](obsidian://show-plugin?id=obsidian-importer).
 
-1. Apri **[[Impostazioni|Impostazioni]]**.
+1. Apri **[[Impostazioni]]**.
 2. Vai su **Plugin della comunità** e [installa Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Abilita il plugin Importer.
-4. Apri il plugin **Importer** utilizzando la tavolozza dei comandi o l'icona nella barra degli strumenti.
+4. Apri Importer nelle Impostazioni o usando il [[Riquadro comandi]].
 5. In **Formato file** scegli **Microsoft OneNote**.
 6. Clicca su **Accedi** per aprire il browser web alla pagina di accesso Microsoft. Inserisci le credenziali del tuo account Microsoft che contiene i tuoi taccuini OneNote. Ulteriori informazioni sul processo di accesso Microsoft sono disponibili di seguito.
 7. Clicca su **Accetta** per concedere a Obsidian il permesso di visualizzare i tuoi taccuini OneNote.
 8. Clicca su **Apri collegamento** per consentire al browser di reindirizzarti all'app Obsidian.
-9. Nell'app Obsidian, la finestra di dialogo di Importer mostrerà ora che hai effettuato l'accesso e elencherà i tuoi taccuini e sezioni di OneNote. Seleziona le sezioni che desideri importare.
-10. Clicca su **Importa** e attendi il completamento dell'importazione.
-11. Fatto!
+9. Nell'app Obsidian, la finestra di dialogo di Importer mostrerà ora che hai effettuato l'accesso ed elencherà i tuoi taccuini e le tue sezioni di OneNote. Seleziona le sezioni che desideri importare.
+10. Seleziona **Importa** per esaminare il modello generato e vedere un'anteprima di alcuni esempi tratti dalle tue pagine.
+11. Seleziona di nuovo **Importa** e attendi il completamento dell'importazione.
 
 Se i tuoi taccuini appartengono a un account di lavoro o scolastico, OneNote potrebbe negare l'accesso al plugin dopo l'accesso. In tal caso, apparirà un pulsante **Usa accesso aziendale o scolastico** accanto a **Disconnetti**. Usalo per accedere nuovamente con le autorizzazioni più ampie richieste da quegli account. La tua organizzazione potrebbe dover approvare tali autorizzazioni prima che funzionino.
 
@@ -84,23 +84,29 @@ Puoi anche importare i file di sezione che OneNote conserva già sul disco, senz
 
 Avrai bisogno del plugin ufficiale di Obsidian [[Importatore]], che puoi [installare qui](obsidian://show-plugin?id=obsidian-importer).
 
-1. Apri **[[Impostazioni|Impostazioni]]**.
+1. Apri **[[Impostazioni]]**.
 2. Vai su **Plugin della comunità** e [installa Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Abilita il plugin Importer.
-4. Apri il plugin **Importer** utilizzando la tavolozza dei comandi o l'icona nella barra degli strumenti.
+4. Apri Importer nelle Impostazioni o usando il [[Riquadro comandi]].
 5. In **Formato file** scegli **Microsoft OneNote (.one, .onepkg)**.
 6. Scegli i file `.onepkg` e `.one` che vuoi importare. Puoi selezionare più di un file alla volta, così tutti i tuoi taccuini possono essere importati insieme.
 7. In **Sezioni da importare** vengono elencate le sezioni trovate in quei file, tutte selezionate. Deseleziona quelle che non vuoi.
 8. Opzionalmente, scegli una **Cartella di output** per l'importazione, dove salvare gli allegati, e cosa fare con le **Note esistenti** se importi lo stesso taccuino di nuovo.
-9. Clicca su **Importa** e attendi il completamento dell'importazione.
-10. Fatto!
+9. Seleziona **Importa** per esaminare il modello generato e vedere un'anteprima di alcuni esempi tratti dalle tue pagine.
+10. Seleziona di nuovo **Importa** e attendi il completamento dell'importazione.
 
 Ogni sezione diventa una cartella, e ogni pagina al suo interno diventa una nota. Una sottopagina viene salvata in una cartella con il nome della pagina superiore, il che mantiene la struttura mostrata da OneNote e impedisce a due sottopagine con lo stesso nome di entrare in conflitto. Le pagine nel cestino del taccuino non vengono importate.
 
 ### Limitazioni
 
 - Le sezioni protette da password sono memorizzate in forma crittografata, e le loro pagine vengono saltate. Rimuovi la password in OneNote ed esporta di nuovo per importarle.
-- I file protetti da diritti possono essere aperti solo da un account consentito dalla policy, e non possono essere letti da Importer.
+- I file con protezione dei diritti possono essere aperti solo da un account autorizzato dai criteri di accesso e non possono essere letti da Importer.
+
+## Modelli
+
+Usa i [[Modelli per l'importazione|modelli per l'importazione]] per configurare completamente il modo in cui vengono importati i tuoi dati di OneNote.
+
+![[Modelli per l'importazione#Variabili]]
 
 ## Privacy
 

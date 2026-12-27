@@ -25,27 +25,27 @@ Các bước sau đây sử dụng CloudFlare để cấu hình tên miền tùy
 **CloudFlare:**
 
 1. Mở Cloudflare tại tên miền bạn muốn lưu trữ trang Publish, ví dụ `mysite.com`, ngay cả khi bạn muốn dùng tên miền phụ như `notes.mysite.com`.
-2. Đi đến **DNS** và nhấp **Add Record**.
+2. Đi đến **DNS** và nhấp **Thêm bản ghi**.
 3. Chọn **CNAME**.
-4. Trong **name**, nhập tên miền hoặc tên miền phụ của bạn, ví dụ `notes.mysite.com`.
-5. Trong **target**, nhập `publish-main.obsidian.md`. Không bao gồm sub-URL cá nhân của bạn trong giá trị này. Obsidian Publish xử lý điều này từ cấu hình của bạn.
-6. Đảm bảo rằng **proxy status** đã được bật. Nó sẽ được bật theo mặc định.
+4. Trong **tên**, nhập tên miền hoặc tên miền phụ của bạn, ví dụ `notes.mysite.com`.
+5. Trong **đích**, nhập `publish-main.obsidian.md`. Không đưa URL phụ cá nhân của bạn vào giá trị này. Obsidian Publish xử lý điều này từ cấu hình của bạn.
+6. Đảm bảo rằng **trạng thái proxy** đã được bật. Nó sẽ được bật theo mặc định.
 7. Đi đến **SSL/TLS** và đặt chế độ mã hóa SSL/TLS thành "Full" để cấu hình chứng chỉ SSL/TLS tự động.
 
 > [!note] Ghi chú
-> Để chuyển hướng cả `mysite.com` và `www.mysite.com` đến Obsidian Publish, bạn cần tạo [Page Rule](https://support.cloudflare.com/hc/en-us/articles/200172336-Creating-Page-Rules) với các cài đặt sau:
+> Để chuyển hướng cả `mysite.com` và `www.mysite.com` đến Obsidian Publish, bạn cần tạo [quy tắc trang](https://support.cloudflare.com/hc/en-us/articles/200172336-Creating-Page-Rules) với các cài đặt sau:
 >
 > - Khớp URL: `www.mysite.com/*`
-> - Forward URL - 301 Permanent Redirect
+> - Chuyển tiếp URL - Chuyển hướng vĩnh viễn 301
 > - URL chuyển hướng: `https://mysite.com/$1`
 >
-> Sau khi bạn đã tạo page rule, hãy tạo bản ghi CNAME cho `www.mysite.com` giống như bạn đã làm cho `mysite.com`.
+> Sau khi bạn đã tạo quy tắc trang, hãy tạo bản ghi CNAME cho `www.mysite.com` giống như bạn đã làm cho `mysite.com`.
 
 **Obsidian:**
 
 1. Mở Obsidian trên máy tính của bạn.
-2. Trong [[Thanh công cụ]] ở bên trái, nhấp **Xuất bản thay đổi** ![[lucide-send.svg#icon]].
-3. Dưới **Xuất bản thay đổi**, chọn **Thay đổi cài đặt trang web** ![[lucide-cog.svg#icon]].
+2. Mở [[Khay lệnh|Bảng lệnh]] và chạy **Xuất bản: Xuất bản các thay đổi...**.
+3. Dưới **Xuất bản các thay đổi**, chọn **Thay đổi cài đặt trang web** ![[lucide-cog.svg#icon]].
 4. Bên cạnh **Tên miền tùy chỉnh**, chọn **Cấu hình**.
 5. Trong **URL tùy chỉnh**, nhập URL đến tên miền hoặc tên miền phụ của bạn. Đảm bảo không đặt `www.` trong ô URL tùy chỉnh.
 
@@ -60,7 +60,7 @@ Nếu bạn đã lưu trữ một trang web dưới tên miền hoặc tên mi�
 
 Proxy tất cả các yêu cầu dưới đường dẫn URL đó đến `https://publish.obsidian.md/serve?url=mysite.com/my-notes/...` và cấu hình cài đặt trang web trong Obsidian với cùng đường dẫn URL, bằng cách đặt **URL tùy chỉnh** thành `mysite.com/my-notes`.
 
-Bạn cũng có thể thiết lập Obsidian Publish dưới dạng sub-URL của trang web bạn sở hữu. Ví dụ, `https://mysite.com/my-notes/`. Để đạt được điều này, bạn phải lưu trữ máy chủ riêng và proxy tất cả các yêu cầu đến máy chủ của chúng tôi tại `https://publish.obsidian.md/`.
+Bạn cũng có thể thiết lập Obsidian Publish dưới dạng URL phụ của trang web bạn sở hữu. Ví dụ, `https://mysite.com/my-notes/`. Để đạt được điều này, bạn phải lưu trữ máy chủ riêng và proxy tất cả các yêu cầu đến máy chủ của chúng tôi tại `https://publish.obsidian.md/`.
 
 Các ví dụ thiết lập proxy sau đây không đầy đủ, nhưng cung cấp các phương pháp phổ biến cho việc triển khai này.
 
@@ -77,7 +77,7 @@ location /my-notes {
 ```
 
 
-Một số người dùng đã báo cáo rằng việc thêm `$request_uri` vào proxy pass có thể cần thiết:
+Một số người dùng đã báo cáo rằng việc thêm `$request_uri` vào chỉ thị `proxy_pass` có thể cần thiết:
 
 ```nginx
 location /my-notes {
@@ -113,7 +113,7 @@ Trong `netlify.toml`, [cấu hình chuyển hướng](https://docs.netlify.com/r
 
 ### Vercel
 
-Trong `vercel.json`, [cấu hình rewrites](https://vercel.com/docs/configuration#project/rewrites):
+Trong `vercel.json`, [cấu hình quy tắc viết lại URL](https://vercel.com/docs/configuration#project/rewrites):
 
 ```json
 {
@@ -173,9 +173,9 @@ http:
           x-obsidian-custom-domain: "mysite.com"
 ```
 
-### Các HTTP X-Header được hỗ trợ
+### Các tiêu đề HTTP X- được hỗ trợ
 
-Nếu dịch vụ proxy của bạn không cho phép đường dẫn truy vấn, bạn có thể sử dụng `https://publish.obsidian.md/` với header tùy chỉnh `x-obsidian-custom-domain` được đặt thành URL trang web của bạn `mysite.com/my-subpath`.
+Nếu dịch vụ proxy của bạn không cho phép đường dẫn truy vấn, bạn có thể sử dụng `https://publish.obsidian.md/` với tiêu đề tùy chỉnh `x-obsidian-custom-domain` được đặt thành URL trang web của bạn `mysite.com/my-subpath`.
 
 ## Chuyển hướng trang cũ sang tên miền tùy chỉnh
 
@@ -183,4 +183,4 @@ Nếu bạn muốn chuyển hướng khách truy cập từ trang `publish.obsid
 
 ## Khắc phục sự cố
 
-Sau khi bạn thiết lập tên miền tùy chỉnh, nếu bạn đã truy cập trang web từ liên kết `https://publish.obsidian.md/slug` trước đó, bạn có thể cần xóa bộ nhớ đệm trình duyệt để một số thứ (như phông chữ, đồ thị, hoặc truy cập mật khẩu) hoạt động đúng. Điều này là do các hạn chế bảo mật xuyên miền được áp dụng bởi các trình duyệt hiện đại. Tin tốt là người đọc trang web của bạn sẽ không bao giờ gặp vấn đề này nếu bạn chỉ để khách truy cập sử dụng tên miền tùy chỉnh của bạn.
+Sau khi bạn thiết lập tên miền tùy chỉnh, nếu bạn đã truy cập trang web từ liên kết `https://publish.obsidian.md/slug` trước đó, bạn có thể cần xóa bộ nhớ đệm trình duyệt để một số thứ (như phông chữ, đồ thị, hoặc tính năng truy cập bằng mật khẩu) hoạt động đúng. Điều này là do các hạn chế bảo mật xuyên miền được áp dụng bởi các trình duyệt hiện đại. Tin tốt là người đọc trang web của bạn sẽ không bao giờ gặp vấn đề này nếu bạn chỉ để khách truy cập sử dụng tên miền tùy chỉnh của bạn.

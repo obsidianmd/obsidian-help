@@ -13,7 +13,7 @@ Trình nhập là một [[Phần mở rộng từ cộng đồng]] chính thức
 
 ## Cài đặt Trình nhập
 
-1. Làm theo hướng dẫn trong [[Phần mở rộng từ cộng đồng#Cài đặt một plugin cộng đồng]]
+1. Làm theo hướng dẫn trong [[Phần mở rộng từ cộng đồng#Cài đặt plugin cộng đồng]]
 2. Tải xuống và kích hoạt [Trình nhập](obsidian://show-plugin?id=obsidian-importer) từ danh sách
 
 

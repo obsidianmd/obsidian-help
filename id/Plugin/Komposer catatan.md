@@ -13,14 +13,13 @@ Ketika Anda memilih catatan tujuan penggabungan, Anda dapat memilih antara metod
 
 - `Enter`: Menambahkan catatan sumber di _akhir_ catatan tujuan.
 - `Shift+Enter`: Menambahkan catatan sumber di _awal_ catatan tujuan.
-- `Ctrl+Enter` (atau `Cmd+Enter` di macOS): Membuat catatan baru dengan konten catatan sumber.
 
 Untuk menggabungkan catatan aktif dengan catatan lain di brankas Anda:
 
 **Penjelajah file**
 
 1. Di Penjelajah berkas, klik kanan catatan yang ingin Anda gabungkan.
-2. Klik **Gabungkan kesemua berkas dengan...**.
+2. Klik **Gabungkan file dengan...**.
 3. Pilih catatan tujuan penggabungan.
 4. Klik **Gabungkan** untuk mengonfirmasi.
 
@@ -31,8 +30,16 @@ Untuk menggabungkan catatan aktif dengan catatan lain di brankas Anda:
 3. Pilih catatan tujuan penggabungan.
 4. Klik **Gabungkan** untuk mengonfirmasi.
 
+Sebelum menggabungkan catatan, Komposer catatan meminta konfirmasi dan memberi tahu Anda apa yang akan terjadi pada catatan sumber. Untuk menyimpan kedua catatan dan menempatkan konten gabungannya dalam catatan terpisah, pilih **Ke catatan baru** sebagai ganti **Gabungkan**.
+
 > [!tip] Tip
-> Secara bawaan, Komposer catatan meminta Anda untuk mengonfirmasi saat menggabungkan catatan. Jika Anda menonaktifkan konfirmasi, dan Anda menggabungkan catatan secara tidak sengaja, Anda masih dapat memulihkannya dengan plugin [[Pemulih berkas]].
+> Jika Anda tidak sengaja menggabungkan catatan, Anda dapat memulihkannya dengan plugin [[Pemulih berkas]].
+
+### Gabungkan beberapa catatan
+
+1. Di Penjelajah file, pilih dua catatan atau lebih. Tahan `Alt` (atau `Option` di macOS) untuk memilih catatan satu per satu, atau `Shift` untuk memilih serangkaian catatan.
+2. Klik kanan pada catatan yang dipilih, lalu pilih **Gabungkan N catatan**, dengan N menunjukkan jumlah catatan.
+3. Pilih **Gabungkan** untuk menggabungkannya ke dalam catatan pertama yang Anda pilih, atau **Ke catatan baru** untuk menggabungkannya dalam catatan baru dan menyimpan catatan aslinya.
 
 ## Ekstrak catatan
 

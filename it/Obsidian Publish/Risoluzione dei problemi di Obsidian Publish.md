@@ -20,7 +20,7 @@ Stai usando un [[Plugin della comunità|plugin della community]] che modifica la
 
 **Ricevo uno strano errore di rete e ho un sito Publish molto grande.**
 
-È probabile che sia necessario esaminare il tuo database. [[Aiuto e supporto#Contattare il supporto di Obsidian|Contatta il supporto di Obsidian]] per assistenza.
+È probabile che sia necessario esaminare il tuo database. [[Aiuto e supporto#Contattare il supporto Obsidian|Contatta il supporto di Obsidian]] per assistenza.
 
 ## CSS e temi
 

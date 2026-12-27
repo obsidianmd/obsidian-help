@@ -29,7 +29,7 @@ Potrzebujesz oficjalnej wtyczki Obsidian [[Importer]], którą możesz [zainstal
 7. Wybierz **Importuj**, aby przejrzeć wygenerowany szablon i podgląd przykładów z twoich notatek.
 8. Wybierz **Importuj** ponownie i poczekaj, aż import się zakończy.
 
-## Zaawansowane opcje importu
+## Opcje importu
 
 ### Zachowanie hierarchii tagów
 

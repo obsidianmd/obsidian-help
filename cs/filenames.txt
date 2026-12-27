@@ -15,8 +15,8 @@ original=Aliases
 translation=Aliasy
 
 [file.android]
-original=Obsidian for Android
-translation=Obsidian pro Android
+original=Android
+translation=Android
 
 [file.appearance]
 original=Appearance
@@ -97,6 +97,10 @@ translation=Komunitní pluginy
 [file.configuration-folder]
 original=Configuration folder
 translation=Konfigurační složka
+
+[file.connectors]
+original=Connectors
+translation=Konektory
 
 [file.create-note]
 original=Create your first note
@@ -267,8 +271,12 @@ original=Download and install Obsidian
 translation=Stažení a instalace Obsidian
 
 [file.ios]
-original=Obsidian for iOS and iPadOS
-translation=Obsidian pro iOS a iPadOS
+original=iOS and iPadOS
+translation=iOS a iPadOS
+
+[file.keyboard]
+original=Keyboard
+translation=Klávesnice
 
 [file.language]
 original=Language settings
@@ -301,6 +309,10 @@ translation=Více možností menu
 [file.multiple-cursors]
 original=Multiple cursors
 translation=Více kurzorů
+
+[file.navigation]
+original=Navigation
+translation=Navigace
 
 [file.obsidian]
 original=About Obsidian
@@ -514,6 +526,10 @@ translation=Náhledy odkazů na sociálních sítích
 original=Troubleshoot Obsidian Publish
 translation=Řešení problémů s Obsidian Publish
 
+[file.quick-capture]
+original=Quick capture
+translation=Rychlé zachycení
+
 [file.refunds]
 original=Refund policy
 translation=Zásady vracení peněz
@@ -537,6 +553,10 @@ translation=Trezor pískoviště
 [file.settings]
 original=Settings
 translation=Nastavení
+
+[file.share-sheet]
+original=Share sheet
+translation=Panel sdílení
 
 [file.sidebar]
 original=Sidebar
@@ -722,6 +742,10 @@ translation=Řešení problémů s Web Clipper
 original=Variables
 translation=Proměnné
 
+[file.widgets]
+original=Widgets
+translation=Widgety
+
 [file.workspace]
 original=Workspace
 translation=Pracovní prostor
@@ -773,6 +797,10 @@ translation=Licence a platby
 [folder.Linking notes and files]
 original=Linking notes and files
 translation=Propojování poznámek a souborů
+
+[folder.Mobile]
+original=Mobile
+translation=Mobilní zařízení
 
 [folder.Obsidian]
 original=Obsidian

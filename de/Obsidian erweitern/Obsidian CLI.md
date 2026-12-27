@@ -9,7 +9,7 @@ Alles, was du in Obsidian tun kannst, lässt sich auch über die Befehlszeile er
 ![[obsidian-cli.mp4#interface]]
 
 > [!warning] Erfordert Obsidian 1.12 Installationsprogramm
-> Die Nutzung der CLI erfordert das Obsidian 1.12 Installationsprogramm. Siehe die [[Obsidian aktualisieren#Installer-Aktualisierungen|Anleitung zur Aktualisierung des Installationsprogramms]].
+> Die Nutzung der CLI erfordert das Obsidian 1.12 Installationsprogramm. Siehe die [[Obsidian aktualisieren#Aktualisierungen des Installationsprogramms|Anleitung zur Aktualisierung des Installationsprogramms]].
 
 ## Obsidian CLI installieren
 

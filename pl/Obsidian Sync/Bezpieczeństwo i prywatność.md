@@ -81,7 +81,7 @@ Serwery Obsidian Sync są hostowane przez [DigitalOcean](https://www.digitalocea
 ### Gdzie mogę znaleźć mój obecny serwer Sync i gdzie jest hostowany?
 
 Aby zlokalizować swój serwer Obsidian Sync, wykonaj następujące kroki:
-1. Przejdź do **[[Ustawienia]]** → **Sync** → **Kopiuj informacje debugowania**.
+1. Przejdź do **[[Ustawienia]]** → **Synchronizacja** → **Kopiuj informacje diagnostyczne**.
 2. Wklej skopiowane informacje do notatki lub pliku.
 3. Poszukaj wiersza podobnej do: `Host server: wss://sync-xx.obsidian.md`
 

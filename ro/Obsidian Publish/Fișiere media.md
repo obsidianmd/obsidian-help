@@ -17,7 +17,7 @@ Când încarci imagini direct pe Publish, este cel mai bine să folosești forma
 
 ![[Ghid de stil#Optimizare]]
 
-Dacă folosești un serviciu extern pentru a găzdui o imagine, îți recomandăm în continuare să dimensionezi imaginea după nevoie, conform [[Încorporează fișiere#Embed an image in a note|instrucțiunilor noastre de încorporare]].
+Dacă folosești un serviciu extern pentru a găzdui o imagine, îți recomandăm în continuare să dimensionezi imaginea după nevoie, conform [[Încorporează fișiere#Încorporează o imagine într-o însemnare|instrucțiunilor noastre de încorporare]].
 
 ## PDF-uri
 

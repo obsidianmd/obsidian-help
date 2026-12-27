@@ -44,4 +44,4 @@ Las instantáneas de recuperación de archivos normalmente usan un espacio míni
 
 - **Modo de bloqueo de Apple**: Esta función no está disponible en dispositivos Apple con el [modo de bloqueo](https://support.apple.com/en-us/105120) habilitado, a menos que Obsidian esté exento.
 - **Tipos de archivo**: Solo los archivos `.md` y `.canvas` pueden restaurarse usando la recuperación de archivos.
-- **Ubicación de la bóveda**: Si mueves tu bóveda a una ubicación diferente sin usar el [[Gestionar bóvedas#Mover la bóveda a una carpeta diferente|selector de bóvedas]], las instantáneas existentes podrían no estar accesibles.
+- **Ubicación de la bóveda**: Si mueves tu bóveda a una ubicación diferente sin usar el [[Gestionar bóvedas#Mover bóveda a una carpeta diferente|selector de bóvedas]], las instantáneas existentes podrían no estar accesibles.

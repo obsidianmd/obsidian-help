@@ -12,7 +12,7 @@ Hanya pemilik situs yang memerlukan langganan aktif untuk Obsidian Publish. Kola
 
 ## Menambahkan kolaborator ke situs
 
-1. Di [[Bilah alat]], pilih **Publikasikan perubahan** ![[lucide-send.svg#icon]] atau buka [[Palet perintah]] dan ketik **Publish: Publish changes...**
+1. Buka [[Palet perintah]] dan jalankan **Publikasikan: Publikasikan perubahan**.
 2. Pada dialog **Publikasikan perubahan**, klik **Ubah pengaturan situs** ![[lucide-cog.svg#icon]].
 3. Di samping **Kolaborasi situs**, pilih **Kelola**.
 4. Di **Undang pengguna**, masukkan email kolaborator.
@@ -20,21 +20,21 @@ Hanya pemilik situs yang memerlukan langganan aktif untuk Obsidian Publish. Kola
 
 ## Menghapus kolaborator dari situs
 
-1. Di [[Bilah alat]], pilih **Publikasikan perubahan** ![[lucide-send.svg#icon]] atau buka [[Palet perintah]] dan ketik **Publish: Publish changes...**
+1. Buka [[Palet perintah]] dan jalankan **Publikasikan: Publikasikan perubahan**.
 2. Pada dialog **Publikasikan perubahan**, klik **Ubah pengaturan situs** ![[lucide-cog.svg#icon]].
 3. Di samping **Kolaborasi situs**, pilih **Kelola**.
 4. Di samping kolaborator yang ingin Anda hapus, pilih **Hapus pengguna** ![[lucide-x.svg#icon]].
 
 ## Sinkronisasi perubahan antar kolaborator
 
-Obsidian Publish tidak menyinkronkan perubahan yang dipublikasikan antar brankas lokal secara otomatis. Sebagai gantinya, kolaborator perlu menyinkronkan perubahan dari kolaborator lain secara manual.
+Obsidian Publish tidak menyinkronkan perubahan yang dipublikasikan antar vault lokal secara otomatis. Sebagai gantinya, kolaborator perlu menyinkronkan perubahan dari kolaborator lain secara manual.
 
-Untuk memperbarui catatan lokal dengan perubahan dari situs langsung:
+Untuk memperbarui catatan lokal dengan perubahan dari situs yang dipublikasikan:
 
-1. Di [[Bilah alat]], pilih **Publikasikan perubahan** ![[lucide-send.svg#icon]] atau buka [[Palet perintah]] dan ketik **Publish: Publish changes...**
-2. Klik kanan atau tekan lama pada perubahan yang ingin Anda sinkronkan, lalu pilih **Gunakan versi nyata**. **Ini akan menimpa catatan di brankas lokal Anda.**
+1. Buka [[Palet perintah]] dan jalankan **Publikasikan: Publikasikan perubahan**.
+2. Klik kanan atau tekan lama pada perubahan yang ingin Anda sinkronkan, lalu pilih **Gunakan versi live**. **Ini akan menimpa catatan di vault lokal Anda.**
 
-> [!tip] Kami menyarankan Anda menggunakan alat lain untuk menyinkronkan perubahan antar brankas, seperti [[Pengantar Obsidian Sync|Obsidian Sync]] atau [git](https://git-scm.com/).
+> [!tip] Kami menyarankan Anda menggunakan alat lain untuk menyinkronkan perubahan antar vault, seperti [[Pengantar Obsidian Sync|Obsidian Sync]] atau [git](https://git-scm.com/).
 
 ## Izin
 

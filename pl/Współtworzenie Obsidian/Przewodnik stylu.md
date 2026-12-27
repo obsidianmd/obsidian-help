@@ -2,7 +2,7 @@
 permalink: style-guide
 publish: true
 mobile: true
-description: Ta strona wyjaśnia przewodnik stylistyczny dotyczący pisania naszej dokumentacji wsparcia.
+description: Ta strona wyjaśnia przewodnik stylistyczny dotyczący pisania naszej dokumentacji pomocy.
 ---
 Dokumentacja Obsidian jest zgodna z wytycznymi stylu wymienionymi na tej stronie. Wytyczne te opierają się na najlepszych praktykach branżowych, w szczególności na [Google developer documentation style guide](https://developers.google.com/style) i [Microsoft Style Guide](https://learn.microsoft.com/en-us/style-guide/). W przypadkach szczególnych nieuwzględnionych poniżej, należy zapoznać się z tymi zewnętrznymi przewodnikami jako odniesienia pomocnicze.
 
@@ -294,8 +294,8 @@ Używaj wewnętrznych odnośników wiki (`[[Nazwa notatki]]`) liberalnie, aby po
 
 **Przykład:**
 
-Pierwsze wspomnienie: „Dowiedz się o [[Wprowadzenie do Obsidian Sync|Obsidian Sync]], aby utrzymać swój sejf zaktualizowany na różnych urządzeniach."
-Późniejsze wspomnienie: „Możesz skonfigurować Sync dla każdego urządzenia osobno.”
+Pierwsza wzmianka: „Dowiedz się o [[Wprowadzenie do Obsidian Sync|Obsidian Sync]], aby twój sejf był aktualny na wszystkich urządzeniach.”
+Późniejsza wzmianka: „Możesz skonfigurować Sync dla każdego urządzenia osobno.”
 
 ### Treści specyficzne dla platformy
 
@@ -328,7 +328,7 @@ W wersji mobilnej możesz dostosować pasek boczny poprzez ustawienia:
 
 ## Ikony i obrazy
 
-Dołączaj ikony i obrazy, gdy ułatwiają wyjaśnianie rzeczy trudnych do opisania słowami, lub gdy musisz pokazać ważne części aplikacji Obsidian. Obrazy możesz zapisywać w folderze `Załączniki`.
+Dołączaj ikony i obrazy, gdy ułatwiają wyjaśnianie rzeczy trudnych do opisania słowami, lub gdy musisz pokazać ważne części aplikacji Obsidian. Obrazy możesz zapisywać w folderze `Attachments`.
 
 - Obraz powinien ułatwiać zrozumienie towarzyszącego mu tekstu.
 
@@ -338,7 +338,7 @@ Dołączaj ikony i obrazy, gdy ułatwiają wyjaśnianie rzeczy trudnych do opisa
 
 - Obrazy powinny być w formacie `.png` lub `.svg`.
 - Jeśli obraz wygląda na zbyt duży w notatce, zmniejsz go poza Obsidian lub dostosuj jego wymiary, jak wyjaśniono w [[Osadzanie plików#Osadzanie obrazu w notatce|osadzaniu obrazu w notatce]].
-- W rzadkich przypadkach możesz umieścić szczególnie duże lub złożone obrazy w [[Bloki informacyjne#Zwijalne bloki informacyjne|zwiniętym bloku informacyjnego]].
+- W rzadkich przypadkach możesz umieścić szczególnie duże lub złożone obrazy w [[Bloki informacyjne#Zwijalne bloki informacyjne|zwiniętym bloku informacyjnym]].
 - W przypadku okien wyskakujących lub modali, obraz powinien pokazywać całe okno aplikacji Obsidian.
  ![[Style-guide-modal-example.png#interface]]
 
@@ -350,7 +350,7 @@ Ikony [Lucide](https://lucide.dev/icons/) i niestandardowe ikony Obsidian mogą 
 
 **Wytyczne dotyczące ikon**
 
-- Przechowuj ikony w folderze `Załączniki/icons`.
+- Przechowuj ikony w folderze `Attachments/icons`.
 - Dodaj prefiks `lucide-` przed nazwą ikony Lucide.
 - Dodaj prefiks `obsidian-icon-` przed nazwą ikony Obsidian.
 
@@ -374,7 +374,7 @@ Ikony [Lucide](https://lucide.dev/icons/) i niestandardowe ikony Obsidian mogą 
 Znaczniki kotwicy obrazów są dostępne, aby dodać dekoracyjne zmiany do osadzonych obrazów.
 
 > [!warning] Ostrzeżenie dotyczące podglądu na żywo
-> Znaczniki kotwicy ikon nie będą wyświetlane poprawnie w **Podglądzie na żywo.** Użyj **Widoku czytania**, aby potwierdzić, że znacznik kotwicy został zastosowany.
+> Znaczniki kotwicy ikon nie będą wyświetlane poprawnie w **podglądzie na żywo.** Użyj **trybu odczytu**, aby potwierdzić, że znacznik kotwicy został zastosowany.
 
 **Ikona**
 

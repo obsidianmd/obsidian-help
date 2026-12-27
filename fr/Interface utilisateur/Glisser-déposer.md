@@ -7,7 +7,7 @@ Il existe de nombreuses façons de glisser-déposer des éléments dans Obsidian
 
 ### Glisser des onglets
 
-- Vous pouvez [[Onglets#Disposer les onglets|disposer les onglets]] et diviser les groupes d'onglets dans la zone de contenu principale et dans les [[Barre latérale|barres latérales]].
+- Vous pouvez [[Onglets#Organiser les onglets|disposer les onglets]] et diviser les groupes d'onglets dans la zone de contenu principale et dans les [[Barre latérale|barres latérales]].
 
 ### Sources de glissement
 

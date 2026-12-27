@@ -17,9 +17,9 @@ Du har brug for det officielle Obsidian [[Importér]]-plugin, som du kan [instal
 
 1. Åbn **[[Indstillinger]] → Fællesskabsplugins** og [installér Importer](obsidian://show-plugin?id=obsidian-importer).
 2. Aktivér Importer-pluginet.
-3. Åbn **Importer** via [[Fastgjorte kommandoer|kommandopaletten]] eller værktøjslinjeikonet.
+3. Åbn Importer i Indstillinger eller via [[Fastgjorte kommandoer|kommandopaletten]].
 4. Under **Filformat** vælg **Logseq**.
-5. Under **Vælg mappe** vælg rodmappen for din graf. Vælg den mappe, der indeholder `pages` og `journals`, ikke en af disse mapper individuelt.
+5. Under **Vælg mapper** vælg rodmappen for din graf. Vælg den mappe, der indeholder `pages` og `journals`, ikke en af disse mapper individuelt.
 6. Gennemgå de fundne mapper og ekskludér dem, du ikke ønsker at importere.
 7. Vælg en outputmappe og hvor importerede vedhæftninger skal gemmes.
 8. Gennemgå importindstillingerne og forhåndsvis eksempler på de konverterede noter.
@@ -27,16 +27,16 @@ Du har brug for det officielle Obsidian [[Importér]]-plugin, som du kan [instal
 
 ## Begrænsninger
 
-- Whiteboards importeres ikke.
+- Tavler importeres ikke.
 - Forespørgsler bevares som kodeblokke, hvis du vælger at beholde dem.
 - Dynamiske Logseq-skabelonmakroer forbliver som bogstavelig tekst.
-- Logseq-flashcard-planlægning, PDF-annoteringer og andre applikationsspecifikke data migreres ikke.
+- Planlægning af repetition af huskekort i Logseq, PDF-annoteringer og andre applikationsspecifikke data migreres ikke.
 
 ## Indstillinger
 
 Importer konverterer almindelige Logseq-konventioner, herunder:
 
-- Sideegenskaber til Obsidian-[[Egenskaber]].
+- Sideegenskaber til Obsidian-[[Redigering og formatering/Egenskaber|Egenskaber]].
 - Sidealiasser, tags, navnerum og links.
 - Arbejdsgangstilstande til afkrydsningsfelter i lister, med prioriteter og datoer bevaret som læsbar tekst.
 - Blok-ID'er, blokreferencer og blokindlejringer til Obsidian-links og indlejringer.
@@ -49,16 +49,16 @@ Som standard er **Brug daglige noter-indstillinger** aktiveret. Importerede jour
 
 Hvis du deaktiverer denne indstilling, skrives journaler til en `Journals`-mappe i den valgte outputmappe og bruger notenavnformatet `YYYY-MM-DD`.
 
-### Udfold dispositioner
+### Udjævn dispositioner
 
-Logseq bruger indlejrede punktopstillinger som en sides struktur. Som standard bevarer Importer denne dispositionsstruktur. Aktivér **Udfold dispositioner** for at konvertere dispositionsblokke til en kombination af afsnit, overskrifter og konventionelle lister. Opgaver og grupper af listelignende elementer forbliver listeelementer, men konverteringen er heuristisk. Gennemgå flere eksempler i forhåndsvisningen, før du importerer en stor graf.
+Logseq bruger indlejrede punktopstillinger som en sides struktur. Som standard bevarer Importer denne dispositionsstruktur. Aktivér **Udjævn dispositioner** for at konvertere dispositionsblokke til en kombination af afsnit, overskrifter og konventionelle lister. Opgaver og grupper af listelignende elementer forbliver listeelementer, men konverteringen er heuristisk. Gennemgå flere eksempler i forhåndsvisningen, før du importerer en stor graf.
 
 ### Bevar inkompatible data
 
-Logseq-forespørgsler, flashcards og tidsregistreringsposter har ingen direkte ækvivalenter i Obsidian. Importindstillingerne lader dig vælge, om du vil beholde hver type indhold. Når det beholdes, forbliver det som almindelig tekst.
+Logseq-forespørgsler, huskekort og tidsregistreringsposter har ingen direkte ækvivalenter i Obsidian. Importindstillingerne lader dig vælge, om du vil beholde hver type indhold. Når det beholdes, forbliver det som almindelig tekst.
 
-- **Behold forespørgsler** bevarer forespørgsler som afskærmede kodeblokke eller inline-kode.
-- **Behold flashcards** bevarer `#card`-markører og cloze-ombrydninger som almindelig tekst.
+- **Behold forespørgsler** bevarer forespørgsler som afgrænsede kodeblokke eller kode i løbende tekst.
+- **Behold huskekort** bevarer `#card`-markører og afgrænsere omkring skjult tekst som almindelig tekst.
 - **Behold tidsregistrering** bevarer `LOGBOOK`- og `CLOCK`-poster som almindelig tekst.
 
 ## Skabeloner

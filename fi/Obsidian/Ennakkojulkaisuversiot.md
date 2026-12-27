@@ -28,7 +28,7 @@ Löytääksesi ohjeet kokeiluversioiden asentamiseen mobiililaitteellesi, toimi 
 
 1. Lataa ja asenna [Discord](<https://discord.com>).
 2. Liity [Obsidianin Discord-palvelimelle](https://discord.gg/obsidianmd).
-3. [[Catalyst-lisenssi#Hanki Discord-merkkisi|Hanki Discord-merkkisi]] saadaksesi pääsyn insider-kanaviin.
+3. [[Catalyst-lisenssi#Hanki Discord-merkki|Hanki Discord-merkkisi]] saadaksesi pääsyn insider-kanaviin.
 4. Kanavalta `#insider-welcome` löydät ohjeet latauksen käyttöönottamiseen laitetyyppiisi perustuen.
 
 ## Ilmoita ongelmista ja anna muuta palautetta

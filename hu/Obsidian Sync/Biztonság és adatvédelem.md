@@ -58,7 +58,7 @@ Az Obsidian Sync további használatához javasoljuk a teljes újrabeállítást
 
 1. Készítsen teljes széf biztonsági mentést az elsődleges eszközén, arra az esetre, ha valami rosszul sülne el. Ez lehet olyan egyszerű, mint a széf mappa másolása, vagy egy zip fájl létrehozása a széfből.
 2. Válassza le a távoli trezort minden eszközéről. Ezt a **[[Beállítások]] → Sync → Távoli trezor kiválasztása → Kapcsolat megszakítása** menüpontban teheti meg.
-3. [[Az Obsidian Sync beállítása#Új távoli trezor létrehozása|Hozzon létre egy új távoli trezort]] az elsődleges eszközéről ugyanazon a Beállítások oldalon. Opcionálisan törölheti az előző távoli trezort, mivel úgysincs meg hozzá a jelszó. (Lehet, hogy törölnie kell az előző távoli trezort, ha elérte a [[Gyakran ismételt kérdések#Hány távoli trezorom lehet?|trezor korlátot]])
+3. [[Az Obsidian Sync beállítása#Új távoli széf létrehozása|Hozzon létre egy új távoli trezort]] az elsődleges eszközéről ugyanazon a Beállítások oldalon. Opcionálisan törölheti az előző távoli trezort, mivel úgysincs meg hozzá a jelszó. (Lehet, hogy törölnie kell az előző távoli trezort, ha elérte a [[Gyakran ismételt kérdések#Hány távoli trezort használhatok?|trezor korlátot]])
 4. Várja meg, amíg az elsődleges eszköze szinkronizál. Figyelje a szinkronizálási jelzőt a képernyő jobb alsó sarkában, amíg zöld pipát nem mutat.
 5. Csatlakoztassa minden eszközét ugyanahhoz az újonnan létrehozott távoli trezorhoz. Csatlakozáskor figyelmeztetést kap a széf összevonásról, ez várható és folytathatja. Várja meg, amíg minden eszköz teljesen szinkronizál, mielőtt a következőre lépne. Ez csökkenti a problémák esélyét.
 6. Most minden eszközének csatlakozva kell lennie az új távoli trezorhoz.

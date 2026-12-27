@@ -12,7 +12,8 @@ For å opprette et nytt tomt hvelv:
 1. Til høyre for **Opprett nytt hvelv**, klikk **Opprett**.
 2. I **Hvelvnavn**, skriv inn navnet på hvelvet ditt.
 3. Klikk **Bla gjennom** for å velge hvor det nye hvelvet ditt skal opprettes.
-4. Klikk **Opprett**.
+4. For å gjenbruke innstillinger, tillegg, temaer, utdrag og hurtigtaster fra et annet hvelv, velg **Innstillinger fra et hvelv**, og velg deretter hvelvet. Dette alternativet vises hvis du allerede har et hvelv på denne datamaskinen.
+5. Klikk **Opprett hvelv**.
 
 ## Åpne eksisterende mappe
 

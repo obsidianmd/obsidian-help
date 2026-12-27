@@ -1,6 +1,6 @@
 ---
 permalink: plugins/quick-switcher
-description: 'Okno szybkiego wyboru to podstawowa wtyczka, która pozwala wyszukiwać i otwierać notatki, korzystając wyłącznie z klawiatury.'
+description: 'Okno szybkiego wyboru to wbudowana wtyczka, która pozwala wyszukiwać i otwierać notatki, korzystając wyłącznie z klawiatury.'
 ---
 Okno szybkiego wyboru to [[Wbudowane wtyczki|wbudowana wtyczka]], która pozwala wyszukiwać i otwierać notatki używając jedynie klawiatury.
 
@@ -9,11 +9,11 @@ Okno szybkiego wyboru to [[Wbudowane wtyczki|wbudowana wtyczka]], która pozwala
 Istnieje kilka sposobów na otwarcie Okna szybkiego wyboru, gdy jest włączone:
 - Naciśnij `Ctrl+O` (lub `Cmd+O` na macOS), aby otworzyć Okno szybkiego wyboru;
 - Na komputerze wybierz w menu aplikacji **Plik** → **Okno szybkiego wyboru...**;
-- Na urządzeniu mobilnym, gdy nie edytujesz notatki, stuknij ikonę plusa na dole pośrodku aplikacji.
+- Na telefonach, gdy nie edytujesz notatki, dotknij ![[lucide-search.svg#icon]] na [[Nawigacja#Pasek nawigacji|pasku nawigacji]].
 
 ## Otwieranie notatki za pomocą Okna szybkiego wyboru
 
-1. [[#Otwieranie Okna szybkiego wyboru]].
+1. [[#Otwieranie Okna szybkiego wyboru|Otwórz okno szybkiego wyboru]].
 2. Wpisz tekst, aby wyszukać notatkę po nazwie lub aliasie.
 3. Przejdź do notatki za pomocą klawiszy strzałek.
 4. Naciśnij `Enter`, aby otworzyć wybraną notatkę.
@@ -30,4 +30,14 @@ Możesz otworzyć wybraną notatkę w nowej karcie, naciskając `Ctrl+Enter` (lu
 
 
 > [!info] Wykluczone pliki
-> Pliki pasujące do wzorców [[Ustawienia#Wykluczone pliki|Wykluczone pliki]] są depriorytetyzowane w wynikach Okna szybkiego wyboru.
+> Pliki pasujące do wzorców z ustawienia [[Ustawienia#Wykluczone pliki|Wykluczone pliki]] są niżej w wynikach Okna szybkiego wyboru.
+
+## Przeszukiwanie menu pliku
+
+Możesz wykonać czynność na pliku, np. zmienić jego nazwę lub go przenieść, bez konieczności otwierania go.
+
+1. [[#Otwieranie Okna szybkiego wyboru|Otwórz okno szybkiego wyboru]] i znajdź plik.
+2. Naciśnij strzałkę `W prawo`, aby przeszukać menu pliku. Na iPhonie z [[Aplikacja mobilna#Interfejs natywny|interfejsem natywnym]] przesuń palcem w lewo na pliku.
+3. Zacznij pisać, aby znaleźć czynność, a następnie wybierz ją lub naciśnij `Enter`.
+
+Aby przeszukać menu aktywnego pliku, uruchom polecenie **Okno szybkiego wyboru: Szukaj w menu aktywnego pliku** z [[Paleta poleceń|palety poleceń]].

@@ -11,7 +11,7 @@ Om te voorkomen dat er [[#Opslag en prestaties|te veel ruimte]] wordt ingenomen,
 > [!info]+ Informatie
 > Standaard worden momentopnames minimaal 5 minuten na elkaar opgeslagen en 7 dagen bewaard. Je kunt beide intervallen configureren onder **[[Instellingen]] → Ingebouwde plug-ins → Bestanden herstellen**.
 
-Momentopnames worden bewaard in de [[Hoe Obsidian gegevens opslaat#Globale instellingen|Globale instellingen]], buiten de kluis, om rekening te houden met kluisgerelateerd gegevensverlies. Dit betekent dat momentopnames worden opgeslagen met het absolute pad naar de notitie. Als je je kluis recent hebt verplaatst, moet je deze mogelijk terugzetten naar de locatie waar deze was toen de momentopname werd gemaakt.
+Momentopnames worden bewaard in de [[Hoe Obsidian gegevens opslaat#Algemene instellingen|Globale instellingen]], buiten de kluis, om rekening te houden met kluisgerelateerd gegevensverlies. Dit betekent dat momentopnames worden opgeslagen met het absolute pad naar de notitie. Als je je kluis recent hebt verplaatst, moet je deze mogelijk terugzetten naar de locatie waar deze was toen de momentopname werd gemaakt.
 
 > [!tip] Als je [[Introductie tot Obsidian Sync|Obsidian Sync]] of [[Notities synchroniseren tussen apparaten|andere synchronisatieservices]] gebruikt, worden momentopnames van Bestanden herstellen niet gesynchroniseerd tussen apparaten. Momentopnames zijn apparaatspecifiek en blijven lokaal op elk apparaat.
 

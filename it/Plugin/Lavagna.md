@@ -6,7 +6,7 @@ mobile: true
 ---
 Canvas è un [[Plugin principali|plugin principale]] per prendere appunti in modo visuale. Ti offre spazio infinito per disporre le note e collegarle ad altre note, allegati e pagine web.
 
-Prendere appunti visivamente ti aiuta a dare un senso alle tue note organizzandole in uno spazio 2D. Collega le note con linee e raggruppa quelle correlate per comprendere meglio le relazioni tra di esse.
+Disporre le note in uno spazio 2D ti aiuta a vedere e comprendere le relazioni tra di esse. Collega le note con linee e raggruppa quelle correlate.
 
 I dati Canvas che crei in Obsidian vengono salvati come file `.canvas` utilizzando il formato di file aperto [JSON Canvas](https://jsoncanvas.org/).
 
@@ -14,19 +14,15 @@ I dati Canvas che crei in Obsidian vengono salvati come file `.canvas` utilizzan
 
 Per iniziare a usare Canvas, devi prima creare un file che contenga la tua lavagna. Puoi creare una nuova lavagna utilizzando i seguenti metodi.
 
-**Tavolozza dei comandi:**
+**Riquadro comandi:**
 
-1. Apri la [[Riquadro comandi|tavolozza dei comandi]].
-2. Seleziona **Canvas: Crea nuova lavagna** per creare una lavagna nella stessa cartella del file attivo.
+1. Apri il [[Riquadro comandi]].
+2. Seleziona **Canvas: Crea nuovo canvas** per creare una lavagna nella stessa cartella del file attivo.
 
 **Esplora file:**
 
 - Nell'[[Esplora file|esplora file]], fai clic destro sulla cartella in cui vuoi creare la lavagna.
-- Seleziona **Nuova lavagna**.
-
-**Barra degli strumenti:**
-
-- Nella barra degli strumenti verticale, seleziona **Crea nuova lavagna** ![[lucide-layout-dashboard.svg#icon]] per creare una lavagna nella stessa cartella del file attivo.
+- Seleziona **Nuovo canvas**.
 
 > [!note] L'estensione .canvas
 > Obsidian memorizza i dati della tua lavagna come file `.canvas` utilizzando un formato di file aperto chiamato [JSON Canvas](https://jsoncanvas.org/).
@@ -50,12 +46,12 @@ Per convertire una scheda di testo in un file:
 1. Fai clic destro sulla scheda di testo e poi seleziona **Converti in file...**.
 2. Inserisci il nome della nota e poi seleziona **Salva**.
 
-> [!note] Nota
-> Le schede di solo testo non compaiono nei [[Riferimenti|Riferimenti]]. Per farle comparire, devi convertirle in un file.
+> [!note] Schede di solo testo e riferimenti
+> Le schede di solo testo non compaiono nei [[Riferimenti]]. Per farle comparire, devi convertirle in un file.
 
 ### Aggiungere schede da note
 
-Per aggiungere una nota dalla tua cassaforte alla lavagna:
+Per aggiungere una nota dal tuo vault alla lavagna:
 
 1. Seleziona o trascina l'icona del documento nella parte inferiore della lavagna.
 2. Seleziona la nota che vuoi aggiungere.
@@ -65,13 +61,13 @@ Puoi anche aggiungere note dal menu contestuale della lavagna:
 1. Fai clic destro sulla lavagna e poi seleziona **Aggiungi nota dal vault**.
 2. Seleziona la nota che vuoi aggiungere.
 
-Oppure, puoi aggiungerle alla lavagna trascinando il file dall'[[Esplora file|esplora file]].
+Puoi anche trascinare le note dall'[[Esplora file|esplora file]] nella lavagna.
 
 Per mostrare solo una parte di una nota in una scheda, fai clic destro sulla scheda e seleziona **Restringi all'intestazione...** o **Restringi al blocco...**. Poi scegli l'intestazione o il blocco.
 
 ### Aggiungere schede da media
 
-Per aggiungere media dalla tua cassaforte alla lavagna:
+Per aggiungere media dal tuo vault alla lavagna:
 
 1. Seleziona o trascina l'icona del file immagine nella parte inferiore della lavagna.
 2. Seleziona il file multimediale che vuoi aggiungere.
@@ -81,7 +77,7 @@ Puoi anche aggiungere media dal menu contestuale della lavagna:
 1. Fai clic destro sulla lavagna e poi seleziona **Aggiungi file multimediale dal vault**.
 2. Seleziona il file multimediale che vuoi aggiungere.
 
-Oppure, puoi aggiungerli alla lavagna trascinando il file dall'[[Esplora file|esplora file]].
+Puoi anche trascinare i file multimediali dall'[[Esplora file|esplora file]] nella lavagna.
 
 ### Aggiungere schede da pagine web
 
@@ -113,7 +109,7 @@ Per tornare alla vista predefinita, seleziona **Appunta vista...** di nuovo, e p
 
 ### Aggiungere schede da cartelle
 
-Trascina una cartella dall'esplora file per aggiungere tutti i file di quella cartella alla lavagna.
+Trascina una cartella dall'[[Esplora file|esplora file]] per aggiungere tutti i file di quella cartella alla lavagna.
 
 ### Modificare una scheda
 
@@ -139,7 +135,7 @@ Per sostituire una scheda nota:
 
 ## Selezionare le schede
 
-Seleziona le schede nella lavagna facendo clic su di esse. Puoi selezionare più schede trascinando una selezione intorno ad esse.
+Seleziona singole schede o trascina una selezione intorno a più schede.
 
 Puoi anche aggiungere e rimuovere schede da una selezione esistente premendo `Shift` e selezionandole.
 
@@ -155,7 +151,7 @@ Premi `Alt` (o `Option` su macOS) e trascina per duplicare la selezione.
 
 Puoi premere `Shift` mentre trascini per spostare in una sola direzione.
 
-Premi `Space` mentre sposti una selezione per disattivare l'aggancio alla griglia.
+Premi `Space` mentre sposti una selezione per disattivare l'aggancio.
 
 Selezionando una scheda la si porta in primo piano.
 
@@ -163,7 +159,7 @@ Selezionando una scheda la si porta in primo piano.
 
 Trascina uno qualsiasi dei bordi di una scheda per ridimensionarla.
 
-Puoi premere `Space` durante il ridimensionamento per disattivare l'aggancio alla griglia.
+Puoi premere `Space` durante il ridimensionamento per disattivare l'aggancio.
 
 Per mantenere le proporzioni durante il ridimensionamento, premi `Shift` mentre ridimensioni.
 
@@ -179,7 +175,7 @@ Per allineare diverse schede, seleziona due o più schede. Nei controlli di sele
 
 ## Collegare le schede
 
-Disegna linee tra le schede per creare relazioni tra di esse. Usa colori ed etichette per descrivere come sono correlate tra loro.
+Disegna linee tra le schede per mostrare le relazioni tra di esse. Usa colori ed etichette per descrivere come sono correlate tra loro.
 
 ### Collegare due schede
 
@@ -188,8 +184,8 @@ Per collegare due schede con una linea direzionale:
 1. Passa il cursore su uno dei bordi di una scheda finché non vedi un cerchio pieno.
 2. Trascina il cerchio fino al bordo di un'altra scheda per collegarle.
 
-> [!tip] Suggerimento
-> Se trascini la linea senza collegarla a un'altra scheda, puoi poi aggiungere la scheda a cui vuoi collegarla.
+> [!tip]- Creare una scheda da una nuova connessione
+> Se trascini la linea senza collegarla a un'altra scheda, puoi creare una nuova scheda all'altra estremità.
 
 ### Scollegare due schede
 
@@ -205,7 +201,7 @@ Puoi anche scollegare due schede facendo clic destro sulla linea tra di esse, e 
 Per spostare una delle estremità di una linea di connessione:
 
 1. Passa il cursore su una linea di connessione finché non appaiono due piccoli cerchi sulla linea.
-2. Trascina il cerchio sull'estremità che vuoi ricollegare, verso un'altra scheda.
+2. Trascina il cerchio verso un'altra scheda per ricollegarlo.
 
 ### Navigare una connessione
 
@@ -267,13 +263,13 @@ Per cambiare lo sfondo, seleziona il gruppo e poi seleziona **Modifica sfondo**.
 
 - **Sostituisci sfondo** sceglie un'immagine diversa.
 - **Rimuovi sfondo** rimuove l'immagine.
-- **Copertina** fa sì che l'immagine riempia il gruppo.
+- **Riempi** fa sì che l'immagine riempia il gruppo.
 - **Mantieni proporzioni** mantiene le proporzioni dell'immagine.
 - **Ripeti** affianca l'immagine nel gruppo.
 
 ## Navigare nella lavagna
 
-Man mano che aggiungi più schede alla tua lavagna, vorrai capire come navigare nella lavagna per visualizzarne una parte. Scopri come effettuare panoramiche e zoom per spostarti nella lavagna con facilità.
+Usa la panoramica e lo zoom per spostarti nella lavagna.
 
 ### Panoramica della lavagna
 
@@ -285,7 +281,7 @@ Per spostare la lavagna verticalmente e orizzontalmente, operazione nota anche c
 
 ### Zoom della lavagna
 
-Per fare lo zoom della lavagna, premi `Space` o `Ctrl` (o `Cmd` su macOS) e scorri con la rotella del mouse. Oppure, seleziona **Ingrandisci** ![[lucide-plus.svg#icon]] e **Riduci zoom** ![[lucide-minus.svg#icon]] dai controlli zoom nell'angolo in alto a destra.
+Per fare lo zoom della lavagna, premi `Space` o `Ctrl` (o `Cmd` su macOS) e scorri con la rotella del mouse. Oppure, seleziona **Aumenta zoom** ![[lucide-plus.svg#icon]] e **Riduci zoom** ![[lucide-minus.svg#icon]] dai controlli zoom nell'angolo in alto a destra.
 
 #### Adatta alla finestra
 
@@ -304,12 +300,12 @@ Per riportare il livello di zoom al valore predefinito, seleziona **Reimposta zo
 
 Per spostarti direttamente a un gruppo in una lavagna grande, apri il riquadro comandi e seleziona **Canvas: Salta al gruppo**. Apparirà un elenco dei gruppi nella tua lavagna. Seleziona il gruppo a cui vuoi andare, e la lavagna si centrerà su di esso.
 
-## Impostazioni della lavagna
+## Impostazioni Canvas
 
-Seleziona **Impostazioni lavagna** ![[lucide-settings.svg#icon]] sopra i controlli della lavagna per cambiare il comportamento della tua lavagna.
+Seleziona **Impostazioni Canvas** ![[lucide-settings.svg#icon]] sopra i controlli della lavagna per cambiare il comportamento della tua lavagna.
 
 - **Aggancia alla griglia** aggancia le schede alla griglia di sfondo quando le sposti e le ridimensioni.
-- **Aggancia agli oggetti** aggancia le schede agli oggetti vicini quando le sposti e le ridimensioni.
+- **Aggancia agli oggetti** aggancia le schede alle schede vicine quando le sposti e le ridimensioni.
 - **Sola lettura** impedisce le modifiche alla lavagna.
 
 ## Esportare una lavagna come immagine
@@ -319,7 +315,7 @@ Puoi esportare una lavagna come immagine PNG su desktop. L'esportazione di un'im
 1. Apri la lavagna che vuoi esportare.
 2. Apri il riquadro comandi e seleziona **Canvas: Esporta come immagine**.
 3. Scegli le tue impostazioni.
-    - **Area visibile** imposta cosa esportare. Seleziona **Tutta la lavagna** per l'intera lavagna, o **Solo area visibile** per la parte attualmente visibile.
+    - **Area visibile** imposta cosa esportare. Seleziona **Tutto il canvas** per l'intera lavagna, o **Solo area visibile** per la parte attualmente visibile.
     - **Zoom** imposta la qualità dell'immagine. Uno zoom maggiore produce un'immagine più grande e nitida. La finestra di dialogo mostra la dimensione stimata dell'immagine.
     - **Mostra logo** aggiunge il logo di Obsidian in basso a sinistra. Questa opzione è attiva per impostazione predefinita.
     - **Modalità privacy** nasconde tutto il testo sulla lavagna. Questa opzione è disattivata per impostazione predefinita.
@@ -334,13 +330,13 @@ Per annullare l'ultima modifica, seleziona **Annulla** nei controlli della lavag
 
 Per ripetere una modifica, seleziona **Ripeti**. Oppure, premi `Ctrl+Y` o `Ctrl+Shift+Z` (Windows e Linux), o `Command+Y` o `Command+Shift+Z` (macOS).
 
-## Aiuto lavagna
+## Aiuto Canvas
 
-Su desktop, seleziona **Aiuto lavagna** ![[lucide-help-circle.svg#icon]] sotto i controlli della lavagna per visualizzare un elenco delle scorciatoie per panoramica, zoom, selezione e spostamento delle schede.
+Su desktop, seleziona **Aiuto Canvas** ![[lucide-help-circle.svg#icon]] sotto i controlli della lavagna per visualizzare un elenco delle scorciatoie per panoramica, zoom, selezione e spostamento delle schede.
 
 ## Incorporare una lavagna
 
-Puoi incorporare una lavagna in una nota utilizzando la sintassi di incorporamento standard. Per maggiori informazioni, consulta [[Incorporare file#Embed a canvas in a note|Incorporare una lavagna in una nota]].
+Puoi incorporare una lavagna in una nota utilizzando la sintassi di incorporamento standard. Per maggiori informazioni, consulta [[Incorporare file#Incorporare un canvas in una nota|Incorporare un canvas in una nota]].
 
 ## Usare Canvas su mobile
 
@@ -354,12 +350,12 @@ Quando apri una lavagna su un telefono o tablet, Obsidian mostra tre suggeriment
 
 Tocca e tieni premuto su un'area vuota della lavagna. Il menu contiene le seguenti voci.
 
-- **Aggiungi annotazione** aggiunge una scheda di testo.
+- **Aggiungi card** aggiunge una scheda di testo.
 - **Aggiungi nota dal vault** aggiunge una nota dal tuo vault.
 - **Aggiungi file multimediale dal vault** aggiunge media dal tuo vault.
 - **Aggiungi pagina web** incorpora una pagina web.
 - **Crea gruppo** crea un gruppo vuoto.
-- **Aggancia alla griglia**, **Aggancia agli oggetti** e **Sola lettura** sono le stesse opzioni presenti in **Impostazioni lavagna**.
+- **Aggancia alla griglia**, **Aggancia agli oggetti** e **Sola lettura** sono le stesse opzioni presenti in **Impostazioni Canvas**.
 
 ### Aggiungere schede
 
@@ -432,7 +428,7 @@ Tocca e tieni premuto su una linea che collega due schede. Il menu contiene le s
 1. Tocca una scheda per selezionarla.
 2. Trascina uno dei cerchi sui suoi bordi verso un'altra scheda.
 
-Se trascini la linea e la rilasci in un'area vuota, si apre un menu con **Aggiungi annotazione** e **Aggiungi nota dal vault**. Seleziona una voce per aggiungere una scheda all'estremità della linea.
+Se trascini la linea e la rilasci in un'area vuota, si apre un menu con **Aggiungi card** e **Aggiungi nota dal vault**. Seleziona una voce per aggiungere una scheda all'estremità della linea.
 
 ### Scollegare le schede
 
@@ -457,11 +453,11 @@ Per rinominare un gruppo, tocca due volte il suo nome. Si apre la tastiera. Inse
 
 I controlli sul lato destro della lavagna cambiano la vista e le impostazioni.
 
-- **Ingrandisci** e **Riduci zoom** cambiano il livello di zoom.
+- **Aumenta zoom** e **Riduci zoom** cambiano il livello di zoom.
 - **Reimposta zoom** riporta la lavagna al livello di zoom predefinito.
 - **Adatta alla finestra** mostra tutte le schede nella lavagna.
 - **Annulla** e **Ripeti** annullano o ripetono l'ultima modifica.
-- **Impostazioni lavagna** contiene le opzioni **Aggancia alla griglia**, **Aggancia agli oggetti** e **Sola lettura**.
+- **Impostazioni Canvas** contiene le opzioni **Aggancia alla griglia**, **Aggancia agli oggetti** e **Sola lettura**.
 
 ## Suggerimenti avanzati
 

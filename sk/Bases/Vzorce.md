@@ -2,7 +2,7 @@
 permalink: formulas
 description: 'Vzorce vám umožňujú vytvárať vypočítané vlastnosti pomocou údajov z iných vlastností. Môžete vykonávať výpočty, manipulovať s textom, pracovať s dátumami a ďalšie.'
 ---
-Vzorce vám umožňujú vytvárať vypočítané vlastnosti v [[Úvod do Databáz|Databázach]] pomocou údajov z iných [[Vlastnosti|vlastností]]. Môžete vykonávať výpočty, manipulovať s textom, pracovať s dátumami a oveľa viac.
+Vzorce vám umožňujú vytvárať vypočítané vlastnosti v [[Úvod do Databáz|Databázach]] pomocou údajov z iných [[Úprava a formátovanie/Vlastnosti|vlastností]]. Môžete vykonávať výpočty, manipulovať s textom, pracovať s dátumami a oveľa viac.
 
 ## Čo vzorce dokážu
 
@@ -37,7 +37,7 @@ V editore vzorcov zadajte výraz pomocou vlastností, operátorov a funkcií.
 
 Vo vzorcoch môžete odkazovať na rôzne typy vlastností:
 
-- **Vlastnosti poznámky** — Vlastnosti z [[Vlastnosti|úvodných metadát]] poznámky.
+- **Vlastnosti poznámky** — Vlastnosti z [[Úprava a formátovanie/Vlastnosti|úvodných metadát]] poznámky.
 - **Vlastnosti súboru** — Vstavané vlastnosti ako `file.name`, `file.size` alebo `file.mtime`.
 - **Vlastnosti vzorcov** — Iné vzorce pomocou `formula.názov_vzorca`.
 

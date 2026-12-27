@@ -20,11 +20,11 @@ Irá precisar do plugin oficial [[Importador]] do Obsidian, que pode [instalar a
 1. Abra as **[[Definições]]**.
 2. Vá a **Plugins da comunidade** e [instale o Importador](obsidian://show-plugin?id=obsidian-importer).
 3. Ative o plugin Importador.
-4. Abra o plugin **Importador** utilizando a paleta de comandos ou o ícone na barra de ferramentas.
+4. Abra o Importador nas Definições ou utilizando a [[Paleta de comando]].
 5. Em **Formatação de ficheiro** escolha **Microsoft OneNote**.
 6. Clique em **Iniciar sessão** para abrir o seu navegador web na página de início de sessão da Microsoft. Introduza as credenciais da sua conta Microsoft que contém os seus Blocos de Notas do OneNote. Mais informações sobre o processo de início de sessão da Microsoft estão disponíveis abaixo.
 7. Clique em **Aceitar** para conceder permissão ao Obsidian para visualizar os seus Blocos de Notas do OneNote.
-8. Clique em **Abrir ligação** para permitir que o seu navegador o redirecione para a aplicação Obsidian.
+8. Clique em **Abrir link** para permitir que o seu navegador o redirecione para a aplicação Obsidian.
 9. Na aplicação Obsidian, o diálogo do Importador irá agora mostrar que tem sessão iniciada e listar os seus Blocos de Notas e Secções do OneNote. Selecione as secções que deseja importar.
 10. Selecione **Importar** para rever o modelo gerado e pré-visualizar exemplos das suas páginas.
 11. Selecione **Importar** novamente e aguarde até que a importação termine.
@@ -85,7 +85,7 @@ Irá precisar do plugin oficial [[Importador]] do Obsidian, que pode [instalar a
 1. Abra as **[[Definições]]**.
 2. Vá a **Plugins da comunidade** e [instale o Importador](obsidian://show-plugin?id=obsidian-importer).
 3. Ative o plugin Importador.
-4. Abra o plugin **Importador** utilizando a paleta de comandos ou o ícone na barra de ferramentas.
+4. Abra o Importador nas Definições ou utilizando a [[Paleta de comando]].
 5. Em **Formatação de ficheiro** escolha **Microsoft OneNote (.one, .onepkg)**.
 6. Escolha os ficheiros `.onepkg` e `.one` que deseja importar. Pode selecionar mais do que um ficheiro de cada vez, para que todos os seus blocos de notas possam ser importados juntos.
 7. Em **Secções a importar** são listadas as secções encontradas nesses ficheiros, com tudo selecionado. Desmarque o que não quiser.
@@ -104,7 +104,7 @@ Cada secção torna-se uma pasta, e cada página dentro dela torna-se uma nota. 
 
 Utilize [[Modelos do Importador|modelos do Importador]] para configurar completamente como os seus dados do OneNote são importados.
 
-![[Modelos do Importador#Variables]]
+![[Modelos do Importador#Variáveis]]
 
 ## Privacidade
 

@@ -10,44 +10,44 @@ Pode configurar um domínio ou subdomínio personalizado para o seu site [[Intro
 >
 > - [[#Configurar usando o CloudFlare]] utilizando o [modo Full](https://developers.cloudflare.com/ssl/origin-configuration/ssl-modes/full/).
 > - [[#Configurar usando um proxy]]
-> 
+>
 > Ainda não temos uma forma de provisionar um certificado SSL em seu nome.
 
 ## Configurar usando o CloudFlare
 
 A forma mais fácil de configurar um domínio ou subdomínio personalizado é criar uma conta no [CloudFlare](https://cloudflare.com) e deixar o CloudFlare gerir o DNS do seu domínio.
 
-Os passos seguintes utilizam o CloudFlare para configurar um domínio personalizado para o seu site Obsidian Publish, quer utilizando um domínio raiz (`meusite.com`) ou um subdomínio (`notas.meusite.com`).
+Os passos seguintes utilizam o CloudFlare para configurar um domínio personalizado para o seu site Obsidian Publish, quer utilizando um domínio raiz (`mysite.com`) ou um subdomínio (`notes.mysite.com`).
 
 > [!important] Importante
 > O CloudFlare é o **único fornecedor oficialmente suportado** para configurar domínios personalizados. Usar as seguintes instruções com qualquer outro fornecedor provavelmente não funcionará.
 
 **CloudFlare:**
 
-1. Abra o Cloudflare no domínio onde pretende alojar o seu site Publish, como `meusite.com`, mesmo que queira um subdomínio como `notas.meusite.com`.
-2. Vá a **DNS** e clique em **Add Record**.
+1. Abra o Cloudflare no domínio onde pretende alojar o seu site Publish, como `mysite.com`, mesmo que queira um subdomínio como `notes.mysite.com`.
+2. Vá a **DNS** e clique em **Adicionar registo**.
 3. Selecione **CNAME**.
-4. Em **name**, introduza o seu domínio ou subdomínio, por exemplo `notas.meusite.com`.
-5. Em **target**, introduza `publish-main.obsidian.md`. Não inclua o seu sub-URL pessoal neste valor. O Obsidian Publish trata disso a partir da sua configuração.
-6. Certifique-se de que o **proxy status** está ativado. Deve estar ativado por predefinição.
+4. Em **Nome**, introduza o seu domínio ou subdomínio, por exemplo `notes.mysite.com`.
+5. Em **Destino**, introduza `publish-main.obsidian.md`. Não inclua o seu sub-URL pessoal neste valor. O Obsidian Publish trata disso a partir da sua configuração.
+6. Certifique-se de que o **Estado do proxy** está ativado. Deve estar ativado por predefinição.
 7. Vá a **SSL/TLS** e defina o modo de encriptação SSL/TLS para "Full" para configurar o certificado SSL/TLS automaticamente.
 
 > [!note] Nota
-> Para redirecionar tanto `meusite.com` como `www.meusite.com` para o Obsidian Publish, precisa de criar uma [Page Rule](https://support.cloudflare.com/hc/en-us/articles/200172336-Creating-Page-Rules) com as seguintes definições:
+> Para redirecionar tanto `mysite.com` como `www.mysite.com` para o Obsidian Publish, precisa de criar uma [regra de página](https://support.cloudflare.com/hc/en-us/articles/200172336-Creating-Page-Rules) com as seguintes definições:
 >
-> - URL match: `www.meusite.com/*`
-> - Forward URL - 301 Permanent Redirect
-> - Redirect URL: `https://meusite.com/$1`
+> - Correspondência de URL: `www.mysite.com/*`
+> - Encaminhar URL - Redirecionamento permanente 301
+> - URL de redirecionamento: `https://mysite.com/$1`
 >
-> Depois de criar a regra de página, crie um registo CNAME para `www.meusite.com` tal como fez para `meusite.com`.
+> Depois de criar a regra de página, crie um registo CNAME para `www.mysite.com` tal como fez para `mysite.com`.
 
 **Obsidian:**
 
 1. Abra o Obsidian no seu computador.
-2. Na [[Barra de ferramentas]] à esquerda, clique em **Publicar alterações** ![[lucide-send.svg#icon]].
-3. Em **Publicar alterações**, selecione **Mudar configurações do site** ![[lucide-cog.svg#icon]].
+2. Abra a [[Paleta de comando|paleta de comandos]] e execute **Publicar: Publicar alterações**.
+3. Em **Publicar alterações**, selecione **Mudar opções do site** ![[lucide-cog.svg#icon]].
 4. Junto a **Domínio personalizado**, selecione **Configurar**.
-5. Em **Endereço personalizado**, introduza o URL do seu domínio ou subdomínio. Certifique-se de não colocar `www.` na caixa de URL personalizado.
+5. Em **Endereço personalizado**, introduza o URL do seu domínio ou subdomínio. Certifique-se de não colocar `www.` na caixa de endereço personalizado.
 
 > [!note] Nota
 > Se a configuração do seu domínio personalizado resultar num ciclo de redirecionamento, é provável que o modo de encriptação no CloudFlare tenha sido definido como "Flexible" em vez de "Full".
@@ -58,9 +58,9 @@ Também pode configurar SSL/TLS para o seu domínio personalizado utilizando o s
 
 Se já estiver a alojar um site no seu domínio ou subdomínio, também pode usar esta opção e configurar o seu site para carregar o seu site Obsidian Publish num caminho de URL específico, em vez de alojar o site completo.
 
-Encaminhe todos os pedidos sob esse caminho de URL para `https://publish.obsidian.md/serve?url=meusite.com/minhas-notas/...` e configure as opções do site no Obsidian para o mesmo caminho de URL, definindo o **Endereço personalizado** como `meusite.com/minhas-notas`.
+Encaminhe todos os pedidos sob esse caminho de URL para `https://publish.obsidian.md/serve?url=mysite.com/my-notes/...` e configure as opções do site no Obsidian para o mesmo caminho de URL, definindo o **Endereço personalizado** como `mysite.com/my-notes`.
 
-Também pode configurar o Obsidian Publish como um sub-URL de um site que possui. Por exemplo, `https://meusite.com/minhas-notas/`. Para conseguir isto, deve alojar o seu próprio servidor e encaminhar todos os pedidos para o nosso servidor em `https://publish.obsidian.md/`.
+Também pode configurar o Obsidian Publish como um sub-URL de um site que possui. Por exemplo, `https://mysite.com/my-notes/`. Para conseguir isto, deve alojar o seu próprio servidor e encaminhar todos os pedidos para o nosso servidor em `https://publish.obsidian.md/`.
 
 Os seguintes exemplos de configuração de proxy não são exaustivos, mas fornecem métodos comuns para esta implementação.
 
@@ -77,7 +77,7 @@ location /my-notes {
 ```
 
 
-Alguns utilizadores reportaram que adicionar `$request_uri` ao proxy pass pode ser necessário:
+Alguns utilizadores reportaram que adicionar `$request_uri` à diretiva `proxy_pass` pode ser necessário:
 
 ```nginx
 location /my-notes {
@@ -175,7 +175,7 @@ http:
 
 ### Cabeçalhos HTTP X suportados
 
-Se o seu serviço de proxy não permitir caminhos de consulta, pode usar `https://publish.obsidian.md/` com um cabeçalho personalizado `x-obsidian-custom-domain` definido como o URL do seu site `meusite.com/meu-subcaminho`.
+Se o seu serviço de proxy não permitir caminhos de consulta, pode usar `https://publish.obsidian.md/` com um cabeçalho personalizado `x-obsidian-custom-domain` definido como o URL do seu site `mysite.com/my-subpath`.
 
 ## Redirecionar site antigo para domínio personalizado
 

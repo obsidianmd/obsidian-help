@@ -1,0 +1,116 @@
+---
+permalink: publish/customize
+publish: true
+description: 'Dowiedz się, jak dostosować wygląd i styl swojej witryny Obsidian Publish.'
+---
+Ta strona wyjaśnia, jak możesz dostosować wygląd i sposób działania swojej witryny [[Wprowadzenie do Obsidian Publish|Obsidian Publish]].
+
+## Zasoby statyczne
+
+Możesz dostosować swoją witrynę, [[Opublikuj swoją zawartość#Publikowanie notatek|publikując]] następujące pliki w swojej witrynie:
+
+- `publish.css` aby dodać własny CSS
+- `publish.js` aby dodać własny JavaScript
+- `favicon-32x32.png` aby ustawić favicon
+
+**Uwagi:**
+
+- [Zmienne CSS dla Publish](https://docs.obsidian.md/Reference/CSS+variables/Publish/Publish) można znaleźć na naszej stronie z dokumentacją.
+- Ponieważ Obsidian nie obsługuje plików CSS ani JavaScript, musisz użyć innej aplikacji do ich tworzenia i edycji.
+- Zarówno `publish.css`, jak i `publish.js` muszą znajdować się w katalogu głównym (`/`) twojego sejfu.
+- Domyślnie `publish.css` i `publish.js` nie pojawiają się w eksploratorze plików, ale nadal możesz je opublikować z okna dialogowego **Opublikuj zmiany**.
+- Aby użyć niestandardowego JavaScript z `publish.js`, musisz skonfigurować [[Niestandardowe domeny]].
+
+W przypadku favicon, Obsidian Publish obsługuje następujące konwencje nazewnictwa, gdzie `32` oznacza wymiary ikony w pikselach:
+
+- `favicon-32.png`
+- `favicon-32x32.png`
+- `favicon.ico`
+
+Zalecamy dostarczenie jednego lub więcej z następujących wymiarów:
+
+- `favicon-32x32.png`
+- `favicon-128x128.png`
+- `favicon-152x152.png`
+- `favicon-167x167.png`
+- `favicon-180x180.png`
+- `favicon-192x192.png`
+- `favicon-196x196.png`
+
+Masz swobodę w umieszczaniu favicon w dowolnym miejscu w sejfie, pod warunkiem że zostaną opublikowane w twojej witrynie.
+
+## Użyj motywu społeczności
+
+Aby użyć jednego z motywów społeczności w swojej witrynie:
+
+1. Otwórz swój sejf w domyślnym eksploratorze plików swojego systemu operacyjnego.
+2. Przejdź do folderu ustawień sejfu (domyślnie: `.obsidian`).
+3. Otwórz folder `themes`.
+4. Skopiuj plik CSS motywu, którego chcesz użyć w swojej witrynie.
+5. Wklej plik do folderu głównego swojego sejfu.
+6. Zmień nazwę pliku CSS na `publish.css`.
+7. [[Opublikuj swoją zawartość#Publikowanie notatek|Opublikuj]] `publish.css`.
+
+**Uwagi:**
+
+- Jeśli styl nie zaktualizuje się w ciągu kilku minut, spróbuj wyczyścić pamięć podręczną przeglądarki.
+- Możesz przełączać się między trybem jasnym i ciemnym w [[Zarządzaj witrynami#Wyświetlanie opcji witryny|opcjach witryny]].
+- Wiele motywów społeczności korzysta z **Style Settings** do niestandardowego stylowania, ale te ustawienia nie działają w Obsidian Publish.
+
+> [!tip] Tworzenie motywów
+> Nie możesz znaleźć odpowiedniego motywu? Dowiedz się, jak samodzielnie [zbudować motyw Publish](https://docs.obsidian.md/Themes/Obsidian+Publish+themes/Build+a+Publish+theme).
+
+## Włącz funkcje interfejsu
+
+Możesz włączać i wyłączać funkcje interfejsu w swojej witrynie, takie jak podgląd grafu czy spis treści.
+
+Przeglądaj dostępne funkcje interfejsu w sekcjach **Czytanie** i **Komponenty** w [[Zarządzaj witrynami#Wyświetlanie opcji witryny|opcjach witryny]].
+
+### Dostosuj menu
+
+W Obsidian Publish masz możliwość dostosowania kolejności elementów menu oraz wyświetlania plików i folderów w [[Eksplorator plików|eksploratorze plików]] Publish. Elementy menu są domyślnie wyświetlane w kolejności publikacji. Notatki, które nie zostały opublikowane, nie pojawią się w tym panelu.
+
+#### Dostęp do opcji dostosowywania menu
+
+1. Otwórz [[Paleta poleceń|paletę poleceń]] i uruchom **Publikowanie: Opublikuj zmiany...**.
+2. W oknie dialogowym **Opublikuj zmiany** wybierz **Zmień ustawienia witryny** ![[lucide-cog.svg#icon]].
+3. W sekcji **Komponenty**, obok **Dostosuj menu**, wybierz przycisk **Zarządzaj**.
+
+Pojawi się nowe okno pop-up zatytułowane **Elementy menu** nad oknem **Zmień ustawienia witryny**.
+
+#### Dostosuj elementy menu
+
+W sekcji oznaczonej jako **Podgląd menu** możesz dostosować kolejność wyświetlania opublikowanej zawartości.
+
+1. Wybierz folder lub notatkę, które chcesz dostosować.
+2. Przeciągnij notatkę lub folder w górę lub w dół, aż znajdzie się w pożądanym miejscu.
+3. W prawym dolnym rogu okna **Elementy menu** wybierz **Gotowe**.
+
+Publish wyśle zmiany menu do twojej witryny.
+
+#### Ukrywanie i pokazywanie elementów menu
+
+Jeśli istnieją notatki lub foldery, które opublikowałeś, ale nie chcesz, aby były widoczne w menu, możesz je ukryć.
+
+1. Wybierz folder lub notatkę, które chcesz dostosować.
+2. Kliknij prawym przyciskiem myszy i wybierz **Ukryj w menu**. Element powinien teraz zniknąć z **Podglądu menu**.
+3. W prawym dolnym rogu okna **Elementy menu** wybierz **Gotowe**.
+
+Publish wyśle zmiany menu do twojej witryny.
+
+> [!tip] Aby wyświetlić ukryte pliki, zaznacz pole wyboru **Pokaż ukryte** po prawej stronie tytułu **Podgląd menu**
+
+## FAQ
+
+**Czy mogę przenosić pliki z jednego folderu do innego w menu?**
+
+Nie. Menu musi zachować strukturę folderów, w których znajdują się notatki. Możesz dostosować kolejność notatek w folderach (w tym w katalogu głównym sejfu) oraz kolejność folderów w innych folderach.
+
+**Czy mogę edytować kolejność wielu notatek i folderów przed wybraniem Gotowe?**
+
+Tak.
+
+**Jak cofnąć te zmiany?**
+
+- **Kolejność wyświetlania**: Wybierz ikonę **Przywróć domyślne** (strzałka obracająca się przeciwnie do ruchu wskazówek zegara) obok **Kolejność wyświetlania elementów menu**. Spowoduje to przywrócenie alfabetycznej kolejności elementów menu.
+- **Status ukrycia**: Wybierz ikonę **Przywróć domyślne** (strzałka obracająca się przeciwnie do ruchu wskazówek zegara) obok **Ukryj strony lub foldery w menu**. Spowoduje to ponowne wyświetlenie ukrytych elementów menu.

@@ -72,9 +72,9 @@ Binnen Obsidian Publish kun je de navigatievolgorde en weergave van bestanden en
 
 #### Toegang tot opties voor navigatie aanpassen
 
-1. Selecteer in de [[Werkbalk]] **Publiceer veranderingen** ![[lucide-send.svg#icon]] of open het [[Opdrachtenpaneel]] en typ **Publish: Publiceer veranderingen...**
+1. Open het [[Opdrachtenpaneel]] en voer **Publiceren: Publiceer veranderingen** uit.
 2. Selecteer in het dialoogvenster **Publiceer veranderingen** de optie **Verander site-opties** ![[lucide-cog.svg#icon]].
-3. Selecteer onder **Onderdelen instellingen**, naast **Navigatie aanpassen**, de knop **Beheren**.
+3. Selecteer bij de instellingen voor **Onderdelen** naast **Navigatie aanpassen** de knop **Beheren**.
 
 Er verschijnt een nieuw pop-upvenster met de titel **Navigatie** over je venster **Verander site-opties**.
 
@@ -98,7 +98,7 @@ Als er notities of mappen zijn die je hebt gepubliceerd, maar die je niet zichtb
 
 Publish stuurt je navigatiewijzigingen naar je site.
 
-> [!tip] Je kunt verborgen bestanden **Toon verborgen onderdelen** door het selectievakje rechts van de titel **Navigatievoorbeeld** aan te vinken
+> [!tip] Je kunt verborgen bestanden weergeven door het selectievakje **Toon verborgen onderdelen** rechts van de titel **Navigatievoorbeeld** aan te vinken
 
 ## Veelgestelde vragen
 
@@ -112,5 +112,5 @@ Ja.
 
 **Hoe maak ik deze wijzigingen ongedaan?**
 
-- **Weergavevolgorde**: Selecteer het pictogram **Herstel standaard** (pijl tegen de klok in) naast **Volgorde van navigatieonderdelen**. Dit herstelt je navigatieonderdelen naar alfabetische volgorde.
-- **Verborgen status**: Selecteer het pictogram **Herstel standaard** (pijl tegen de klok in) naast **Pagina's en mappen uit de navigatie verbergen**. Dit herstelt je verborgen navigatieonderdelen naar een zichtbare status.
+- **Weergavevolgorde**: Selecteer het icoon **Herstel standaard** (pijl tegen de klok in) naast **Volgorde van navigatieonderdelen**. Hiermee zet je de navigatieonderdelen terug in alfabetische volgorde.
+- **Verborgen status**: Selecteer het icoon **Herstel standaard** (pijl tegen de klok in) naast **Pagina's en mappen uit de navigatie verbergen**. Hiermee maak je de verborgen navigatieonderdelen weer zichtbaar.

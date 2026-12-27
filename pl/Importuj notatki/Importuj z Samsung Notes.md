@@ -3,7 +3,7 @@ permalink: import/samsung-notes
 cssclasses:
   - soft-embed
 ---
-Obsidian umożliwia migrację notatek z Samsung Notes za pomocą [[Szablony importera|wtyczki Importer]]. Konwertuje ona notatki na trwałe pliki Markdown, których możesz używać z Obsidian i wieloma innymi aplikacjami.
+Obsidian umożliwia migrację notatek z Samsung Notes za pomocą [[Importer|wtyczki Importer]]. Konwertuje ona notatki na trwałe pliki Markdown, których możesz używać z Obsidian i wieloma innymi aplikacjami.
 
 ## Eksportowanie notatek z Samsung Notes
 
@@ -19,7 +19,7 @@ Jeśli masz wiele plików, możesz umieścić je w pliku `.zip` i zaimportować 
 
 ## Importowanie danych Samsung Notes do Obsidian
 
-Potrzebujesz oficjalnej wtyczki Obsidian [[Importuj notatki|Importer]], którą możesz [zainstalować tutaj](obsidian://show-plugin?id=obsidian-importer).
+Potrzebujesz oficjalnej wtyczki Obsidian [[Importer]], którą możesz [zainstalować tutaj](obsidian://show-plugin?id=obsidian-importer).
 
 1. Otwórz **[[Ustawienia]]**.
 2. Przejdź do **Wtyczki społeczności** i [zainstaluj Importer](obsidian://show-plugin?id=obsidian-importer).

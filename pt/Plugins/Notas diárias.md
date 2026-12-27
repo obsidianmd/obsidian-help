@@ -1,17 +1,16 @@
 ---
 permalink: plugins/daily-notes
 ---
-Notas diárias é um [[Plugins Base|plugin principal]] que abre uma nota com base na data de hoje, ou cria-a se ainda não existir. Utilize as notas diárias para criar diários, listas de tarefas ou registos diários de coisas que descobriu durante o dia.
+Notas diárias é um [[Plugins Base|plugin base]] que abre uma nota com base na data de hoje, ou cria-a se ainda não existir. Utilize as notas diárias para criar diários, listas de tarefas ou registos diários de coisas que descobriu durante o dia.
 
 Para abrir a nota diária de hoje, pode:
 
-- Clicar em **Abrir nota de hoje** ![[lucide-calendar.svg#icon]] na [[Barra de ferramentas|barra de ferramentas]].
-- Executar **Abrir nota de hoje** a partir da [[Paleta de comando]].
-- [[Atalhos de teclado#Definir um atalho de teclado|Usar um atalho de teclado]] para o comando **Abrir nota de hoje**.
+- Executar **Abrir nota diária de hoje** a partir da [[Paleta de comando]].
+- [[Atalhos de teclado#Definir um atalho de teclado|Usar um atalho de teclado]] para o comando **Abrir nota diária de hoje**.
 
-Por predefinição, o Obsidian cria uma nova nota vazia com o nome da data de hoje no formato AAAA-MM-DD.
+Por predefinição, o Obsidian cria uma nova nota vazia com o nome da data de hoje no formato YYYY-MM-DD.
 
-> [!tip] Se preferir ter as suas notas diárias numa pasta separada, pode definir a <u>Nova localização do ficheiro</u> nas opções do plugin para alterar onde o Obsidian cria novas notas diárias.
+> [!tip] Se preferir ter as suas notas diárias numa pasta separada, pode definir a <u>Localização dos novos ficheiros</u> nas opções do plugin para alterar onde o Obsidian cria novas notas diárias.
 
 > [!example]- Subpastas automáticas
 > Pode organizar automaticamente as suas notas diárias em pastas utilizando a funcionalidade **Formato da data**.
@@ -22,7 +21,7 @@ Por predefinição, o Obsidian cria uma nova nota vazia com o nome da data de ho
 
 ## Criar uma nota diária a partir de um modelo
 
-Se as suas notas diárias têm a mesma estrutura, pode usar um [[Plugins/Modelos|modelo]] para adicionar conteúdo pré-definido às suas notas diárias quando as cria.
+Se as suas notas diárias têm a mesma estrutura, pode usar um [[Modelos|modelo]] para adicionar conteúdo pré-definido às suas notas diárias quando as cria.
 
 1. Crie uma nova nota chamada "Modelo diário" com o seguinte texto (ou o que fizer sentido para si!):
 
@@ -42,7 +41,7 @@ O Obsidian utiliza o modelo na próxima vez que criar uma nova nota diária.
 
 ## Notas diárias e propriedades
 
-Quando o plugin Notas diárias está ativado e uma propriedade de data está presente em qualquer nota, o Obsidian tentará automaticamente gerar uma ligação para a nota diária desse dia específico. Por exemplo, se uma nota intitulada `example.md` incluir uma propriedade de data como `2023-01-01`, esta data será transformada numa ligação clicável na secção de [[Vistas e modo de edição#Pré-visualização em direto|pré-visualização em direto]].
+Quando o plugin Notas diárias está ativado e uma propriedade de data está presente em qualquer nota, o Obsidian tentará automaticamente gerar um link para a nota diária desse dia específico. Por exemplo, se uma nota intitulada `example.md` incluir uma propriedade de data como `2023-01-01`, esta data será transformada num link clicável na secção de [[Vistas e modo de edição#Pré-visualização em direto|pré-visualização em tempo real]].
 
 ![[daily-notes-and-date-properties.png#interface|300]]
 ^daily-notes-date

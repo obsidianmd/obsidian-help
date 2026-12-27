@@ -59,6 +59,16 @@ Poți încorpora și o imagine găzduită extern folosind o legătură Markdown.
 
 ![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
 
+### Inversează o imagine în modul întunecat
+
+Adaugă `#invert` la destinația legăturii pentru a inversa culorile unei imagini în modul întunecat. Aceasta păstrează lizibilitatea cernelii negre pe un fundal transparent, cum ar fi într-un desen sau o diagramă.
+
+```md
+![[Drawing.png#invert]]
+```
+
+Pentru a seta și lățimea, adaugă-o după `#invert`. De exemplu, `![[Drawing.png#invert|300]]`.
+
 ## Încorporează un fișier audio într-o însemnare
 
 Pentru a încorpora un fișier audio:

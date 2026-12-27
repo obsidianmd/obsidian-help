@@ -204,17 +204,9 @@ date: 2020-08-21
 ---
 ```
 
-O seletor de data segue o formato predefinido de data e hora do seu sistema operativo. Pode alterá-lo nas preferências do sistema:
+No ambiente de trabalho, escreva uma data ou escolha uma no calendário. No móvel, o Obsidian abre o seletor de data do seu dispositivo.
 
-> [!info]- Windows
-> **[[Definições]] → Hora e Idioma → Idioma e Região → Formato Regional → Alterar Formatos**
-> 
-> ![[Windows-OS-DateTime.png#interface]]
-
-> [!info]- Mac OS
-> **Preferências do Sistema → Idioma e Região → Formato da data**
-> 
-> ![[Mac-OS-DateTime.png|450]]
+As datas são apresentadas no formato do seu sistema por predefinição. Para o alterar, abra **[[Definições]] → Geral** e escolha um **Formato da data**. Isto apenas altera a aparência das datas, não a forma como são armazenadas. Consulte [[Definições#Formatos]].
 
 Com o plugin [[Notas diárias]] ativado, a propriedade de data funcionará adicionalmente como uma ligação interna para a nota diária correspondente a essa data.
 
@@ -230,7 +222,7 @@ time: 2020-08-21T10:30:00
 ---
 ```
 
-Tal como as [[#Data|propriedades de data]], o seletor de data e hora segue o formato predefinido do seu sistema operativo. Pode alterá-lo nas preferências do sistema.
+Tal como as [[#Data|propriedades de data]], as datas e horas seguem o formato do seu sistema por predefinição. Altere-o com **Formato da data** e **Formato de 24 horas** em **[[Definições]] → Geral**.
 
 ### Etiquetas
 

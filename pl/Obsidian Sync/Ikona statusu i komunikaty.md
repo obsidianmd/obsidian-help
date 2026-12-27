@@ -13,7 +13,7 @@ Ikona statusu synchronizacji znajduje się na [[Pasek stanu|pasku stanu]] w wers
 - ![[obsidian-icon-sync-synced.svg#icon]] **Zsynchronizowane**: Obsidian Sync w pełni zsynchronizował twoje pliki. Ta ikona jest zazwyczaj zielona.
 - ![[obsidian-icon-sync-syncing.svg#icon]] **Synchronizowanie**: Obsidian aktualnie aktualizuje zdalny sejf. Ta ikona jest zazwyczaj fioletowa.
 - ![[obsidian-icon-sync-paused.svg#icon]] **Wstrzymano**: Synchronizacja została wstrzymana, ale Obsidian nadal jest połączony ze zdalnym sejfem. Ikona jest zazwyczaj fioletowa.
-- ![[obsidian-icon-sync-disconnected.svg#icon]] **Rozłączono**: Wtyczka podstawowa Sync jest aktywna, ale [[Sejfy lokalne i zdalne|sejf lokalny]] nie jest połączony ze zdalnym sejfem. Ta ikona jest zazwyczaj czerwona.
+- ![[obsidian-icon-sync-disconnected.svg#icon]] **Rozłączono**: Wbudowana wtyczka Synchronizacja jest aktywna, ale [[Sejfy lokalne i zdalne|sejf lokalny]] nie jest połączony ze zdalnym sejfem. Ta ikona jest zazwyczaj czerwona.
 
 Kliknięcie lub dotknięcie ikony otwiera menu kontekstowe z następującymi opcjami:
 - ![[obsidian-icon-sync-paused.svg#icon]] Wstrzymaj (lub ![[lucide-circle-play.svg#icon]] Wznów, jeśli wstrzymano)
@@ -29,7 +29,7 @@ Obsidian Sync zawiera szczegółowy dziennik synchronizacji, który śledzi wszy
 **Dostęp do dziennika aktywności:**
 - Kliknij ikonę statusu synchronizacji na pasku stanu
 - Przejdź do **[[Ustawienia]] → Synchronizacja → Dziennik aktywności**
-- Użyj **Paleta poleceń → Sync: Otwórz dziennik aktywności**
+- Użyj **Paleta poleceń → Synchronizacja: Otwórz dziennik aktywności**
 
 Dziennik zawiera znaczniki czasu i szczegóły każdej operacji synchronizacji, co jest przydatne przy rozwiązywaniu problemów z synchronizacją.
 
@@ -42,9 +42,9 @@ Dziennik kategoryzuje wiadomości na następujące typy:
 - [[#Wiadomości o pominięciach]]
 - [[#Wiadomości dotyczące konta]]
 
-Możesz filtrować dziennik synchronizacji według **Wszystkie**, **Błędy**, **Pominięte** i **Scal konflikty**. Dodatkowo możesz przeszukiwać dziennik synchronizacji za pomocą pola wyszukiwania w oknie Sync.
+Możesz filtrować dziennik synchronizacji według **Wszystkie**, **Błędy**, **Pominięte** i **Konflikty scalania**. Dodatkowo możesz przeszukiwać dziennik synchronizacji za pomocą pola wyszukiwania w oknie Sync.
 
-> [!summary] Poniżej zamieściliśmy niektóre z wiadomości, które prawdopodobnie napotkałeś. Lista nie jest wyczerpująca. Jeśli doświadczasz problemu i masz wiadomość z dziennika synchronizacji, co do której nie masz pewności, [[Pomoc i wsparcie#Kontakt ze wsparciem Obsidian|skontaktuj się z pomocą techniczną Obsidian]].
+> [!summary] Poniżej zamieściliśmy niektóre z wiadomości, które prawdopodobnie napotkałeś. Lista nie jest wyczerpująca. Jeśli doświadczasz problemu i masz wiadomość z dziennika synchronizacji, co do której nie masz pewności, [[Pomoc i wsparcie#Kontakt z pomocą techniczną Obsidian|skontaktuj się z pomocą techniczną Obsidian]].
 
 ### Wiadomości ogólne
 
@@ -56,7 +56,7 @@ Obsidian próbuje połączyć się z [[Obsidian Sync/Bezpieczeństwo i prywatno�
 **Connected to server. Detecting changes...**  
 Obsidian nawiązał połączenie i porównuje sejf lokalny ze zdalnym sejfem, aby określić, czy potrzebne są zmiany.
 
-> [!info] Ta wiadomość może również wskazywać na inne potencjalne problemy z Sync. Jeśli widzisz ją wielokrotnie i uważasz, że nadal są elementy do synchronizacji, [[Pomoc i wsparcie#Kontakt ze wsparciem Obsidian|skontaktuj się z pomocą techniczną Obsidian]].
+> [!info] Ta wiadomość może również wskazywać na inne potencjalne problemy z Sync. Jeśli widzisz ją wielokrotnie i uważasz, że nadal są elementy do synchronizacji, [[Pomoc i wsparcie#Kontakt z pomocą techniczną Obsidian|skontaktuj się z pomocą techniczną Obsidian]].
 
 **Fully synced**  
 - Sejf lokalny i zdalny są w pełni zsynchronizowane.

@@ -6,7 +6,7 @@ description: 'Obsidian Sync tilbyr en hodeløs klient for å synkronisere hvelv 
 ---
 [[Introduksjon til Obsidian Sync|Obsidian Sync]] tilbyr en hodeløs klient for å synkronisere hvelv uten å bruke skrivebordsappen. Nyttig for CI-pipelines, agenter og automatiserte arbeidsflyter. Synkroniser de siste endringene eller hold filer kontinuerlig oppdatert.
 
-Installer [[Hodeløs Sync|Obsidian Headless]] **(åpen beta)** for å samhandle med [[Introduksjon til Obsidian Sync|Obsidian Sync]] fra kommandolinjen uten Obsidian-skrivebordsappen. Hodeløs Sync bruker den samme [[Sikkerhet og personvern|krypteringen og personvernbeskyttelsen]] som skrivebordsappen, inkludert ende-til-ende-kryptering.
+Installer [[Obsidian Headless]] **(åpen beta)** for å samhandle med [[Introduksjon til Obsidian Sync|Obsidian Sync]] fra kommandolinjen uten Obsidian-skrivebordsappen. Hodeløs Sync bruker den samme [[Sikkerhet og personvern|krypteringen og personvernbeskyttelsen]] som skrivebordsappen, inkludert ende-til-ende-kryptering.
 
 ## Hurtigstart
 
@@ -14,7 +14,7 @@ Installer [[Hodeløs Sync|Obsidian Headless]] **(åpen beta)** for å samhandle 
 > 1. Sikkerhetskopier alltid dataene dine før du begynner i tilfelle noe uventet skjer.
 > 2. Ikke bruk *både* skrivebordsappens Sync og Hodeløs Sync på samme enhet, da det kan forårsake datakonflikter. Bruk kun én synkroniseringsmetode per enhet.
 
-Installer [[Hodeløs Sync|Obsidian Headless]] **(åpen beta)**:
+Installer [[Obsidian Headless]] **(åpen beta)**:
 
 ```shell
 npm install -g obsidian-headless

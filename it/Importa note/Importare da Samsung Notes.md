@@ -24,8 +24,8 @@ Se si hanno molti file, è possibile inserirli in un file `.zip` e importare que
 1. Aprire **[[Impostazioni]]**.
 2. Andare su **Plugin della comunità** e [installare l'Importatore](obsidian://show-plugin?id=obsidian-importer).
 3. Abilitare il plugin Importatore.
-4. Aprire il plugin **Importatore** utilizzando il riquadro comandi o l'icona nella barra multifunzione.
-5. In **Formattazione file**, scegliere **Samsung Notes (.sdocx)**.
+4. Aprire l'Importatore nelle Impostazioni o utilizzando il [[Riquadro comandi]].
+5. In **Formato file**, scegliere **Samsung Notes (.sdocx)**.
 6. Selezionare i file `.sdocx`, o un file `.zip` che li contiene.
 7. Selezionare **Importa** per rivedere il modello generato e visualizzare in anteprima esempi dalle note.
 8. Selezionare **Importa** di nuovo e attendere il completamento dell'importazione.
@@ -40,6 +40,6 @@ Se si hanno molti file, è possibile inserirli in un file `.zip` e importare que
 
 ## Modelli
 
-Utilizzare i [[Modelli per l'importazione]] per configurare completamente il modo in cui i dati di Samsung Notes vengono importati.
+Utilizzare i [[Modelli per l'importazione|modelli per l'importazione]] per configurare completamente il modo in cui i dati di Samsung Notes vengono importati.
 
 ![[Modelli per l'importazione#Variabili]]

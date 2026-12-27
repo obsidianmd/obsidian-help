@@ -35,6 +35,8 @@ Tạo thẻ lồng nhau bằng cách sử dụng dấu gạch chéo (`/`) trong 
 - Trong [[Cửa sổ thẻ]], thẻ lồng nhau được hiển thị thuộc về thẻ cha của chúng.  
 - Trong [[Giới thiệu về Cơ sở|Cơ sở]], thẻ lồng nhau được nhận diện bởi hàm [[Hàm#hasTag|`hasTag`]], vì vậy `file.hasTag("a")` sẽ khớp cả `#a` và `#a/b`.  
 
+Để đổi tên thẻ hoặc di chuyển thẻ vào bên trong một thẻ khác, xem [[Cửa sổ thẻ#Đổi tên thẻ|Đổi tên thẻ]] và [[Cửa sổ thẻ#Lồng thẻ|Lồng thẻ]].
+
 ## Định dạng thẻ
 
 Bạn có thể sử dụng bất kỳ ký tự nào sau đây trong thẻ:
@@ -44,6 +46,7 @@ Bạn có thể sử dụng bất kỳ ký tự nào sau đây trong thẻ:
 - Dấu gạch dưới (`_`)
 - Dấu gạch nối (`-`)
 - Dấu gạch chéo (`/`) cho [[#Thẻ lồng nhau]]
+- Các ký tự Unicode thường được chấp nhận, bao gồm emoji và các ký hiệu khác
 
 Thẻ phải chứa ít nhất một ký tự không phải số. Ví dụ, #1984 không phải là thẻ hợp lệ, nhưng #y1984 thì có.
 

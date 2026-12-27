@@ -14,5 +14,5 @@ Tampilan properti adalah [[Plugin inti|plugin inti]] yang menambahkan dua tampil
 Dengan tampilan "Semua properti" Anda dapat:
 
 - Mengurutkan properti berdasarkan nama atau frekuensi (jumlah total penggunaan di brankas Anda).
-- Mengklik properti untuk membuka tampilan [[Cari]] dengan sintaksis [[Cari#Cari properti|pencarian properti]] yang sudah terisi.
+- Mengklik properti untuk membuka tampilan [[Cari]] dengan sintaksis [[Cari#Mencari properti|pencarian properti]] yang sudah terisi.
 - Mengklik kanan properti untuk mengganti namanya secara global.

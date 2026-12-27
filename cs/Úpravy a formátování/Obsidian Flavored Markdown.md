@@ -32,8 +32,8 @@ Obsidian podporuje [CommonMark](https://commonmark.org/), [GitHub Flavored Markd
 | `~~Text~~`      | [[Základní syntaxe formátování#Tučné, kurzíva, zvýraznění\|Přeškrtnutí]]  |
 | `==Text==`      | [[Základní syntaxe formátování#Tučné, kurzíva, zvýraznění\|Zvýraznění]]   |
 | `` ``` ``       | [[Základní syntaxe formátování#Bloky kódu\|Bloky kódu]]                    |
-| `- [ ]`         | [[Základní syntaxe formátování#Seznam úkolů\|Nedokončený úkol]]           |
-| `- [x]`         | [[Základní syntaxe formátování#Seznam úkolů\|Dokončený úkol]]             |
+| `- [ ]`         | [[Základní syntaxe formátování#Seznamy úkolů\|Nedokončený úkol]]           |
+| `- [x]`         | [[Základní syntaxe formátování#Seznamy úkolů\|Dokončený úkol]]             |
 | `> [!note]`     | [[Zvýrazněné bloky]]                                                       |
 | (viz odkaz)     | [[Rozšířená syntaxe formátování#Tabulky\|Tabulky]]                         |
 

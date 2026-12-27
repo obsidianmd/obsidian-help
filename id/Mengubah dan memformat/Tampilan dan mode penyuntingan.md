@@ -11,6 +11,8 @@ Obsidian memungkinkan Anda mengontrol cara membaca dan mengedit catatan yang dit
 > [!note] Catatan
 > Secara bawaan, Obsidian membuka tab baru dalam mode pengeditan. Anda dapat mengubah ini di **[[Pengaturan]] → Editor → Tampilan bawaan untuk tab baru**.
 
+Menu dan pengaturan menggunakan nama yang lebih singkat: **Baca** untuk Tampilan baca, **Edit** untuk Pratinjau Langsung, dan **Sumber** untuk Mode Sumber. Beberapa menu hanya menampilkan **Baca** dan **Sumber**.
+
 ## Tampilan baca
 
 *Tampilan baca* menampilkan catatan Anda tanpa sintaksis Markdown, menawarkan format yang bersih dan mudah dibaca untuk tinjauan yang fokus.
@@ -18,7 +20,8 @@ Obsidian memungkinkan Anda mengontrol cara membaca dan mengedit catatan yang dit
 Untuk beralih ke *Tampilan baca*:
 
 - Klik peralih tampilan ![[lucide-book-icon.svg#icon]] di pojok kanan atas editor.
-- Atau klik ikon status interaktif ![[lucide-edit-3.svg#icon]] atau ![[lucide-code-xml.svg#icon]] di bilah status dan pilih **Tampilan baca**.
+- Atau klik ikon status interaktif ![[lucide-edit-3.svg#icon]] atau ![[lucide-code-xml.svg#icon]] di bilah status dan pilih **Baca**.
+- Atau pilih **Opsi lain** ![[lucide-more-horizontal.svg#icon]] lalu **Baca**.
 - Atau tekan `Ctrl+E` (`Cmd+E` di macOS).
 
 > [!note] Catatan
@@ -42,12 +45,9 @@ Saat dalam *Tampilan pengeditan*, *Mode pengeditan* menentukan bagaimana Markdow
 Untuk beralih ke *Pratinjau Langsung*:
 
 - Klik peralih tampilan ![[lucide-edit-3.svg#icon]] di pojok kanan atas editor.
-- Atau klik ikon status interaktif ![[lucide-book-icon.svg#icon]] atau ![[lucide-code-xml.svg#icon]] di bilah status dan pilih **Pratinjau Langsung**.
+- Atau klik ikon status interaktif ![[lucide-book-icon.svg#icon]] atau ![[lucide-code-xml.svg#icon]] di bilah status dan pilih **Edit**.
 - Atau tekan `Ctrl+E` (`Cmd+E` di macOS).
-- Atau gunakan [[Palet perintah|perintah]] **Ubah mode pengubah/pratinjau**.
-
-> [!note] Catatan
-> Secara bawaan, tampilan pengeditan diatur ke *Pratinjau Langsung*. Anda dapat mengubah ini di **[[Pengaturan]] → Editor → Mode ubah bawaan**.
+- Atau gunakan [[Palet perintah|perintah]] **Alihkan tampilan baca**.
 
 > [!tip] Dalam banyak kasus, Pratinjau Langsung dapat menghilangkan kebutuhan untuk beralih ke [[#Tampilan baca]].
 
@@ -56,16 +56,13 @@ Untuk beralih ke *Pratinjau Langsung*:
 *Mode Sumber* menampilkan semua sintaksis Markdown persis seperti yang ditulis. Gunakan ini jika Anda lebih suka teks biasa atau membutuhkan kontrol format yang presisi.
 
 Untuk beralih ke *Mode Sumber*:
-- Klik ikon status interaktif ![[lucide-book-icon.svg#icon]] atau ![[lucide-edit-3.svg#icon]]  di bilah status dan pilih **Mode Sumber**.
+
+- Klik ikon status interaktif ![[lucide-book-icon.svg#icon]] atau ![[lucide-edit-3.svg#icon]] di bilah status dan pilih **Sumber**.
+- Atau pilih **Opsi lain** ![[lucide-more-horizontal.svg#icon]] lalu **Sumber**.
+- Atau gunakan [[Palet perintah|perintah]] **Alihkan mode sumber**.
 
 > [!note] Catatan
-> Secara bawaan, tampilan pengeditan diatur ke *Pratinjau Langsung*. Ubah ini ke *Mode Sumber* di **[[Pengaturan]] → Editor → Mode ubah bawaan**.
-> 
-> Untuk beralih ke *Mode Sumber*, sekarang Anda juga dapat:
-> 
-> - Klik peralih tampilan ![[lucide-edit-3.svg#icon]] di pojok kanan atas catatan Anda.
-> - Atau tekan `Ctrl+E` (`Cmd+E` di macOS).
-> - Atau gunakan [[Palet perintah|perintah]] **Ubah mode pengubah/pratinjau**.
+> Untuk membuka tab baru dalam *Mode Sumber*, atur **[[Pengaturan]] → Editor → Tampilan bawaan untuk tab baru** ke **Sumber**.
 
 > [!tip] Beralih *Mode pengeditan*
-> Untuk beralih antara *Pratinjau Langsung* dan *Mode Sumber* dengan cepat, Anda dapat mengatur [[Pintasan|Pintasan keyboard]] untuk [[Palet perintah|perintah]] **Pengalih Pratinjau Nyata/Mode Sumber**.
+> Untuk beralih antara *Pratinjau Langsung* dan *Mode Sumber* dengan cepat, atur [[Pintasan|pintasan keyboard]] untuk [[Palet perintah|perintah]] **Alihkan mode sumber**.

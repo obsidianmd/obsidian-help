@@ -16,6 +16,7 @@ Ngoài các hàm [[Hàm#Toàn cục|Toàn cục]], hầu hết các hàm phụ t
 - [[Hàm#Kiểu Số|Số]]
 - [[Hàm#Kiểu Danh sách|Danh sách]]
 - [[Hàm#Kiểu Liên kết|Liên kết]]
+- [[Hàm#Kiểu URL|URL]]
 - [[Hàm#Kiểu Tệp|Tệp]]
 - [[Hàm#Kiểu Đối tượng|Đối tượng]]
 - [[Hàm#Kiểu Biểu thức chính quy|Biểu thức chính quy]]
@@ -41,8 +42,8 @@ Các hàm toàn cục được sử dụng mà không cần kiểu.
 
 `duration(value: string): duration`
 
-- Phân tích chuỗi thành khoảng thời gian. Xem [[Cú pháp Cơ sở#Số học ngày|phần số học ngày]] để biết định dạng chuỗi `value`.
-- Không cần phân tích rõ ràng khi thực hiện số học ngày (ví dụ, `now() + '1d'`), nhưng cần thiết khi thực hiện phép tính trên khoảng thời gian (ví dụ, `now() + (duration('1d') * 2)`).
+- Phân tích chuỗi thành khoảng thời gian. Xem [[Cú pháp Cơ sở#Phép tính ngày tháng|phần phép tính ngày tháng]] để biết định dạng chuỗi `value`.
+- Không cần phân tích tường minh khi thực hiện phép tính ngày tháng (ví dụ, `now() + '1d'`), nhưng cần thiết khi thực hiện phép tính trên khoảng thời gian (ví dụ, `now() + (duration('1d') * 2)`).
 - Khi thực hiện phép tính trên khoảng thời gian với số vô hướng, khoảng thời gian phải ở bên trái. Ví dụ `duration('5h') * 2`, thay vì `2 * duration('5h')`.
 
 ### `file()`
@@ -65,7 +66,7 @@ Các hàm toàn cục được sử dụng mà không cần kiểu.
 - `condition` là biểu thức cần đánh giá.
 - `trueResult` là kết quả nếu `condition` đúng.
 - `falseResult` là kết quả tùy chọn nếu `condition` sai. Nếu bị bỏ qua, giá trị mặc định là `null`.
-- Trả về `trueResult` nếu `condition` là đúng hoặc truthy, ngược lại trả về `falseResult`.
+- Trả về `trueResult` nếu `condition` là `true` hoặc cho giá trị `true` khi ép kiểu thành boolean, ngược lại trả về `falseResult`.
 - Ví dụ: `if(isModified, "Modified", "Unmodified")`
 
 ### `image()`
@@ -84,9 +85,10 @@ Các hàm toàn cục được sử dụng mà không cần kiểu.
 
 ### `link()`
 
-`link(path: string | file, display?: value): Link`
+`link(path: string | file, display?: value): Link | URL`
 
 - Phân tích chuỗi `path` và trả về đối tượng Link hiển thị dưới dạng liên kết đến đường dẫn đã cho.
+- Nếu `path` là URL, trả về đối tượng URL.
 - Tùy chọn cung cấp tham số `display` để đặt văn bản hiển thị của liên kết.
 
 ### `list()`
@@ -166,7 +168,7 @@ Các hàm bạn có thể sử dụng với bất kỳ giá trị nào. Bao gồ
 
 ## Kiểu Ngày
 
-Các hàm bạn có thể sử dụng với ngày và giờ như `date("2025-05-27")`. Phép so sánh ngày có thể được thực hiện bằng [[Cú pháp Cơ sở#Số học ngày|số học ngày]].
+Các hàm bạn có thể sử dụng với ngày và giờ như `date("2025-05-27")`. Phép so sánh ngày có thể được thực hiện bằng [[Cú pháp Cơ sở#Phép tính ngày tháng|phép tính ngày tháng]].
 
 ### Trường
 
@@ -521,6 +523,10 @@ Các hàm bạn có thể sử dụng trên liên kết. Liên kết có thể �
 `link.linksTo(file): boolean`
 
 - Trả về `true` nếu tệp được đại diện bởi `link` có liên kết đến `file`.
+
+## Kiểu URL
+
+Các hàm bạn có thể sử dụng với URL như `link("https://obsidian.md")`. URL có thể dùng tất cả các hàm của [[Hàm#Kiểu Chuỗi|kiểu Chuỗi]], nhưng không thể dùng các hàm của [[Hàm#Kiểu Liên kết|kiểu Liên kết]].
 
 ## Kiểu Tệp
 

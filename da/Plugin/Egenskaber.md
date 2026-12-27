@@ -8,7 +8,7 @@ aliases:
   - Egenskabsvisning
   - Plugins/Egenskabsvisning
 ---
-"Egenskabsvisning" er et [[Kerneplugins|kerneplugin]], som tilføjer to views i sidebaren, som du kan benytte til at håndtere [[Egenskaber|egenskaber]]:
+"Egenskabsvisning" er et [[Kerneplugins|kerneplugin]], som tilføjer to views i sidebaren, som du kan benytte til at håndtere [[Redigering og formatering/Egenskaber|egenskaber]]:
 
 - **Fil egenskaber** viser et view med egenskaber for den aktive note
 - **Alle egenskaber** viser en liste af all egenskaber i din boks og deres type

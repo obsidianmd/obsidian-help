@@ -11,7 +11,7 @@ Orice puteți face în Obsidian puteți face din linia de comandă. Obsidian CLI
 ![[obsidian-cli.mp4#interface]]
 
 > [!warning] Necesită pachetul de instalare Obsidian 1.12
-> Utilizarea CLI necesită pachetul de instalare Obsidian 1.12. Consultați [[Actualizează Obsidian#Actualizări ale pachetului de instalare|ghidul de actualizare a versiunii pachetului de instalare]].
+> Utilizarea CLI necesită pachetul de instalare Obsidian 1.12. Consultați [[Actualizează Obsidian#Actualizări ale instalatorului|ghidul de actualizare a versiunii pachetului de instalare]].
 
 ## Instalați Obsidian CLI
 
@@ -536,7 +536,7 @@ inline             # prepend without newline
 
 ### `move`
 
-Mută sau redenumește un fișier (implicit: fișierul activ). Aceasta va actualiza automat [[Legături interne]] dacă opțiunea este activată în [[Setări#Actualizează automat legăturile interne|setările seifului]].
+Mută sau redenumește un fișier (implicit: fișierul activ). Aceasta va actualiza automat [[Legături interne]] dacă opțiunea este activată în [[Setări#Permiteți actualizarea automată a legăturilor interne|setările seifului]].
 
 ```bash
 file=<name>        # file name
@@ -546,7 +546,7 @@ to=<path>          # (required) destination folder or path
 
 ### `rename`
 
-Redenumește un fișier (implicit: fișierul activ). Extensia fișierului este păstrată automat dacă este omisă din noul nume. Folosiți [[#`move`|move]] pentru a redenumi și muta un fișier în același timp. Aceasta va actualiza automat [[Legături interne]] dacă opțiunea este activată în [[Setări#Actualizează automat legăturile interne|setările seifului]].
+Redenumește un fișier (implicit: fișierul activ). Extensia fișierului este păstrată automat dacă este omisă din noul nume. Folosiți [[#`move`|move]] pentru a redenumi și muta un fișier în același timp. Aceasta va actualiza automat [[Legături interne]] dacă opțiunea este activată în [[Setări#Permiteți actualizarea automată a legăturilor interne|setările seifului]].
 
 ```bash
 file=<name>        # file name

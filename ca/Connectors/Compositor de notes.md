@@ -11,14 +11,13 @@ Quan seleccionis la nota on vols fusionar, pots escollir entre els mètodes seg�
 
 - `Enter`: Afegeix la nota d'origen al _final_ de la nota de destinació.
 - `Shift+Enter`: Afegeix la nota d'origen a l'_inici_ de la nota de destinació.
-- `Ctrl+Enter` (o `Cmd+Enter` a macOS): Crea una nota nova amb el contingut de la nota d'origen.
 
 Per fusionar la nota activa amb una altra nota de la teva cambra forta:
 
 **Explorador de fitxers**
 
 1. A l'explorador de fitxers, fes clic dret a la nota que vols fusionar.
-2. Fes clic a **Fusiona tot el fitxer amb...**.
+2. Fes clic a **Fusiona el fitxer amb...**.
 3. Selecciona la nota on vols fusionar.
 4. Fes clic a **Fusiona** per confirmar.
 
@@ -29,8 +28,16 @@ Per fusionar la nota activa amb una altra nota de la teva cambra forta:
 3. Selecciona la nota on vols fusionar.
 4. Fes clic a **Fusiona** per confirmar.
 
+Abans de fusionar les notes, el compositor de notes et demana confirmació i t'indica què passarà amb la nota d'origen. Per conservar totes dues notes i combinar-ne el contingut en una nota separada, selecciona **En una nota nova** en lloc de **Fusiona**.
+
 > [!tip] Consell
-> Per defecte, el compositor de notes et demana confirmació en fusionar notes. Si desactives la confirmació i fusiones una nota per error, encara la pots recuperar amb el connector [[Recuperació de fitxers]].
+> Si fusiones una nota per error, la pots recuperar amb el connector [[Recuperació de fitxers]].
+
+### Fusionar diverses notes
+
+1. A l'explorador de fitxers, selecciona dues notes o més. Mantén premuda la tecla `Alt` (o `Option` a macOS) per seleccionar-les una per una, o `Shift` per seleccionar un interval.
+2. Fes clic dret a la selecció i selecciona **Fusiona N notes**, on N és el nombre de notes.
+3. Selecciona **Fusiona** per combinar-les en la primera nota que has seleccionat, o **En una nota nova** per combinar-les en una nota nova i conservar les originals.
 
 ## Extreure nota
 

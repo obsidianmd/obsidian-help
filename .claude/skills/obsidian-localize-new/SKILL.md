@@ -207,7 +207,7 @@ npx tsx scripts/publish-all.ts                 # publish all locales (to push up
 
 ## Notes
 
-- `ANTHROPIC_API_KEY` must be set, or `scripts/llm-config.json` must exist
+- Set `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, or `LLM_PROVIDER=codex` (uses your Codex login), or configure `scripts/llm-config.json`
 - The LLM never translates: Obsidian, Sync, Publish, Canvas, Markdown, CSS, API
 - `translate-filenames.ts` automatically loads official plugin name translations from `../obsidian-translations/translations/<lang>.txt` and passes them to the LLM — this prevents mismatches between filename and content translations (e.g. "Backlinks" vs "Links inversos")
 - Callout types (`[!warning]`) include explicit titles in EN source — these get translated automatically

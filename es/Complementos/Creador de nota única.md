@@ -9,12 +9,6 @@ Por ejemplo, si creas una nueva nota a las 09:45 del 1 de enero de 2024, el Crea
 
 ## Crear una nota única
 
-**Menú de cinta:**
-
-- En el menú de cinta, haz clic en **Crear nueva nota única** ![[obsidian-icon-sheets-in-box.svg#icon]].
-
-**Paleta de comandos:**
-
 1. Presiona `Ctrl+P` (o `Cmd+P` en macOS) para abrir la [[Paleta de comandos]].
 2. Busca el comando **Crear nueva nota única**.
 3. Presiona `Enter` con el comando seleccionado.

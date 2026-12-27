@@ -18,7 +18,7 @@ Jegyzet beágyazásához:
 ![[Belső hivatkozások]]
 ```
 
-Beágyazhat hivatkozásokat [[Belső hivatkozások#Hivatkozás egy jegyzet fejlécére|fejlécekre]] és [[Belső hivatkozások#Hivatkozás egy jegyzet blokkjára|blokkokra]] is.
+Beágyazhat hivatkozásokat [[Belső hivatkozások#Hivatkozás egy jegyzet fejlécére|fejlécekre]] és [[Belső hivatkozások#Hivatkozás egy blokk-ra a jegyzetben|blokkokra]] is.
 
 ```md
 ![[Belső hivatkozások#^b15695]]
@@ -55,6 +55,16 @@ Külső helyen tárolt képet is beágyazhat Markdown hivatkozás használatáva
 ```
 
 ![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
+
+### Kép invertálása sötét módban
+
+Adja hozzá a `#invert` értéket a hivatkozás célhelyéhez, hogy a kép színeit invertálja sötét módban. Ezáltal az átlátszó háttéren lévő fekete tinta olvasható marad, például rajzok vagy diagramok esetén.
+
+```md
+![[Drawing.png#invert]]
+```
+
+A szélesség beállításához adja hozzá az értéket a `#invert` után. Például: `![[Drawing.png#invert|300]]`.
 
 ## Hangfájl beágyazása egy jegyzetbe
 
@@ -96,7 +106,7 @@ A PDF-ek megtekintéséről és kereséséről további információkért lásd:
 
 ## Vászon beágyazása egy jegyzetbe
 
-Egy [[Vászon|vászon]] beágyazásához:
+Egy [[Canvas|vászon]] beágyazásához:
 
 ```md
 ![[My canvas.canvas]]
@@ -107,7 +117,7 @@ Egy [[Vászon|vászon]] beágyazásához:
 
 ## Lista beágyazása egy jegyzetbe
 
-Egy lista beágyazásához egy másik jegyzetből először adjon hozzá egy [[Belső hivatkozások#Hivatkozás egy jegyzet blokkjára|blokk-azonosítót]] a listához:
+Egy lista beágyazásához egy másik jegyzetből először adjon hozzá egy [[Belső hivatkozások#Hivatkozás egy blokk-ra a jegyzetben|blokk-azonosítót]] a listához:
 
 ```md
 

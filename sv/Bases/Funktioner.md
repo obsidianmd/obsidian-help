@@ -4,21 +4,22 @@ publish: true
 mobile: true
 description: Den här sidan beskriver de funktioner som används i Obsidian Bases för att manipulera data från egenskaper i filter och formler.
 ---
-Funktioner används i [[Introduktion till baser|baser]] för att manipulera data från [[Egenskaper|egenskaper]] i [[Vyer#Filter|filter]] och [[Formler|formler]]. Se referensen för [[Baser-syntax|baser-syntax]] för att läsa mer om hur du kan använda funktioner.
+Funktioner används i [[Introduktion till baser|Bases]] för att manipulera data från [[Egenskaper|egenskaper]] i [[Vyer#Filter|filter]] och [[Formler|formler]]. Se referensen för [[Baser-syntax|baser-syntax]] för att läsa mer om hur du kan använda funktioner.
 
-Basers funktioner följer JavaScript-beteende. För fullständig referensdokumentation, se [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference).
+Funktionerna i Bases följer JavaScript-beteende. För fullständig referensdokumentation, se [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference).
 
 Förutom [[Funktioner#Globala|Globala]] funktioner beror de flesta funktioner på vilken typ av värde du vill modifiera:
 
-- [[Funktioner#Any-typ|Any]]
-- [[Funktioner#Date-typ|Date]]
-- [[Funktioner#String-typ|String]]
-- [[Funktioner#Number-typ|Number]]
-- [[Funktioner#List-typ|List]]
-- [[Funktioner#Link-typ|Link]]
-- [[Funktioner#File-typ|File]]
-- [[Funktioner#Object-typ|Object]]
-- [[Funktioner#Reguljärt uttryck-typ|Reguljärt uttryck]]
+- [[Funktioner#Valfri typ|Valfri]]
+- [[Funktioner#Datumtyp|Datum]]
+- [[Funktioner#Strängtyp|Sträng]]
+- [[Funktioner#Nummertyp|Nummer]]
+- [[Funktioner#Listtyp|Lista]]
+- [[Funktioner#Länktyp|Länk]]
+- [[Funktioner#URL-typ|URL]]
+- [[Funktioner#Filtyp|Fil]]
+- [[Funktioner#Objekttyp|Objekt]]
+- [[Funktioner#Typ för reguljära uttryck|Reguljärt uttryck]]
 
 ## Globala
 
@@ -28,7 +29,7 @@ Globala funktioner används utan en typ.
 
 `escapeHTML(html: string): string`
 
-- Escapar specialtecken i en sträng för att göra den säker att inkludera i HTML.
+- Ersätter specialtecken i en sträng med HTML-entiteter så att strängen kan inkluderas säkert i HTML.
 
 ### `date()`
 
@@ -56,7 +57,7 @@ Globala funktioner används utan en typ.
 
 `html(html: string): html`
 
-- Konverterar en sträng till ett kodsnutt som renderas som HTML.
+- Konverterar en sträng till en kodsnutt som renderas som HTML.
 
 ### `if()`
 
@@ -65,7 +66,7 @@ Globala funktioner används utan en typ.
 - `condition` är uttrycket som ska utvärderas.
 - `trueResult` är utdata om `condition` är sant.
 - `falseResult` är den valfria utdatan om `condition` är falskt. Om det utelämnas antas `null`.
-- Returnerar `trueResult` om `condition` är sant eller truthy, annars returneras `falseResult`.
+- Returnerar `trueResult` om `condition` är sant eller tolkas som sant, annars returneras `falseResult`.
 - Exempel: `if(isModified, "Modified", "Unmodified")`
 
 ### `image()`
@@ -84,9 +85,10 @@ Globala funktioner används utan en typ.
 
 ### `link()`
 
-`link(path: string | file, display?: value): Link`
+`link(path: string | file, display?: value): Link | URL`
 
 - Tolkar en sträng `path` och returnerar ett Link-objekt som renderas som en länk till den angivna sökvägen.
+- Om `path` är en URL returneras ett URL-objekt i stället.
 - Ange valfritt parametern `display` för att ställa in länkens visningstext.
 
 ### `list()`
@@ -139,7 +141,7 @@ Globala funktioner används utan en typ.
 - Returnerar ett slumpmässigt nummer mellan 0 och 1.
 - Nummergenereringen uppdateras varje gång en vy laddas. Att navigera mellan vyer ändrar det slumpmässiga numret.
 
-## Any-typ
+## Valfri typ
 
 Funktioner du kan använda med valfritt värde. Detta inkluderar strängar (t.ex. `"hello"`), nummer (t.ex. `42`), listor (t.ex. `[1,2,3]`), objekt och mer.
 
@@ -154,8 +156,8 @@ Funktioner du kan använda med valfritt värde. Detta inkluderar strängar (t.ex
 
 `any.isType(type: string): boolean`
 
-- Returnerar true om värdet är av den angivna typen.
-- Exempel: `"example".isType("string")` och `true.isType("boolean")` returnerar båda true.
+- Returnerar `true` om värdet är av den angivna typen.
+- Exempel: `"example".isType("string")` och `true.isType("boolean")` returnerar båda `true`.
 
 ### `toString()`
 
@@ -164,7 +166,7 @@ Funktioner du kan använda med valfritt värde. Detta inkluderar strängar (t.ex
 - Returnerar strängrepresentationen av valfritt värde.
 - Exempel: `(123).toString()` returnerar `"123"`.
 
-## Date-typ
+## Datumtyp
 
 Funktioner du kan använda med datum och tid som `date("2025-05-27")`. Datumjämförelser kan göras med [[Baser-syntax#Datumaritmetik|datumaritmetik]].
 
@@ -215,9 +217,9 @@ Följande fält är tillgängliga för datum:
 
 `date.isEmpty(): boolean`
 
-- Returnerar false.
+- Returnerar `false`.
 
-## String-typ
+## Strängtyp
 
 Funktioner du kan använda med en sekvens av tecken som `"hello"`.
 
@@ -232,7 +234,7 @@ Funktioner du kan använda med en sekvens av tecken som `"hello"`.
 `string.contains(value: string): boolean`
 
 - `value` är delsträngen att söka efter.
-- Returnerar true om strängen innehåller `value`.
+- Returnerar `true` om strängen innehåller `value`.
 - Exempel: `"hello".contains("ell")` returnerar `true`.
 
 ### `containsAll()`
@@ -240,7 +242,7 @@ Funktioner du kan använda med en sekvens av tecken som `"hello"`.
 `string.containsAll(...values: string): boolean`
 
 - `values` är en eller flera delsträngar att söka efter.
-- Returnerar true om strängen innehåller alla `values`.
+- Returnerar `true` om strängen innehåller alla `values`.
 - Exempel: `"hello".containsAll("h", "e")` returnerar `true`.
 
 ### `containsAny()`
@@ -248,22 +250,22 @@ Funktioner du kan använda med en sekvens av tecken som `"hello"`.
 `string.containsAny(...values: string): boolean`
 
 - `values` är en eller flera delsträngar att söka efter.
-- Returnerar true om strängen innehåller minst ett av `values`.
+- Returnerar `true` om strängen innehåller minst ett av `values`.
 - Exempel: `"hello".containsAny("x", "y", "e")` returnerar `true`.
 
 ### `endsWith()`
 
 `string.endsWith(query: string): boolean`
 
-- `query` är strängen att kontrollera i slutet.
-- Returnerar true om denna sträng slutar med `query`.
+- `query` är strängen att leta efter i slutet.
+- Returnerar `true` om denna sträng slutar med `query`.
 - Exempel: `"hello".endsWith("lo")` returnerar `true`.
 
 ### `isEmpty()`
 
 `string.isEmpty(): boolean`
 
-- Returnerar true om strängen inte har några tecken, eller inte finns.
+- Returnerar `true` om strängen inte har några tecken, eller inte finns.
 - Exempel: `"Hello world".isEmpty()` returnerar `false`.
 - Exempel: `"".isEmpty()` returnerar `true`.
 
@@ -306,7 +308,7 @@ Funktioner du kan använda med en sekvens av tecken som `"hello"`.
 - `end` är det valfria exkluderande slutindexet.
 - Returnerar en delsträng från `start` (inkluderande) till `end` (exkluderande).
 - Exempel: `"hello".slice(1, 4)` returnerar `"ell"`.
-- Om `end` utelämnas skärs till slutet av strängen.
+- Om `end` utelämnas sträcker sig delsträngen till slutet av strängen.
 
 ### `split()`
 
@@ -321,8 +323,8 @@ Funktioner du kan använda med en sekvens av tecken som `"hello"`.
 
 `string.startsWith(query: string): boolean`
 
-- `query` är strängen att kontrollera i början.
-- Returnerar true om denna sträng börjar med `query`.
+- `query` är strängen att leta efter i början.
+- Returnerar `true` om denna sträng börjar med `query`.
 - Exempel: `"hello".startsWith("he")` returnerar `true`.
 
 ### `title()`
@@ -339,7 +341,7 @@ Funktioner du kan använda med en sekvens av tecken som `"hello"`.
 - Tar bort blanksteg från båda ändarna av strängen.
 - Exempel: `"  hi  ".trim()` returnerar `"hi"`.
 
-## Number-typ
+## Nummertyp
 
 Funktioner du kan använda med numeriska värden som `42`, `3.14`.
 
@@ -368,7 +370,7 @@ Funktioner du kan använda med numeriska värden som `42`, `3.14`.
 
 `number.isEmpty(): boolean`
 
-- Returnerar true om numret inte finns.
+- Returnerar `true` om numret inte finns.
 - Exempel: `(5).isEmpty()` returnerar `false`.
 
 ### `round()`
@@ -387,9 +389,9 @@ Funktioner du kan använda med numeriska värden som `42`, `3.14`.
 - Returnerar en sträng med numret i fixpunktsnotation.
 - Exempel: `(3.14159).toFixed(2)` returnerar `"3.14"`.
 
-## List-typ
+## Listtyp
 
-Funktioner du kan använda med en ordnad lista av element som `[1, 2, 3]`.
+Funktioner du kan använda med en lista vars element har en bestämd ordning, till exempel `[1, 2, 3]`.
 
 ### Fält
 
@@ -402,7 +404,7 @@ Funktioner du kan använda med en ordnad lista av element som `[1, 2, 3]`.
 `list.contains(value: any): boolean`
 
 - `value` är elementet att söka efter.
-- Returnerar true om listan innehåller `value`.
+- Returnerar `true` om listan innehåller `value`.
 - Exempel: `[1,2,3].contains(2)` returnerar `true`.
 
 ### `containsAll()`
@@ -410,7 +412,7 @@ Funktioner du kan använda med en ordnad lista av element som `[1, 2, 3]`.
 `list.containsAll(...values: any): boolean`
 
 - `values` är ett eller flera element att söka efter.
-- Returnerar true om listan innehåller alla `values`.
+- Returnerar `true` om listan innehåller alla `values`.
 - Exempel: `[1,2,3].containsAll(2,3)` returnerar `true`.
 
 ### `containsAny()`
@@ -418,7 +420,7 @@ Funktioner du kan använda med en ordnad lista av element som `[1, 2, 3]`.
 `list.containsAny(...values: any): boolean`
 
 - `values` är ett eller flera element att söka efter.
-- Returnerar true om listan innehåller minst ett av `values`.
+- Returnerar `true` om listan innehåller minst ett av `values`.
 - Exempel: `[1,2,3].containsAny(3,4)` returnerar `true`.
 
 ### `filter()`
@@ -426,7 +428,7 @@ Funktioner du kan använda med en ordnad lista av element som `[1, 2, 3]`.
 `list.filter(value: Boolean): list`
 
 - Filtrerar listan och behåller bara element där uttrycket är sant.
-- `value` är värdet av ett objekt i listan.
+- `value` är värdet av ett element i listan.
 - `index` är indexet för det aktuella värdet.
 - Exempel: `[1,2,3,4].filter(value > 2)` returnerar `[3,4]`.
 
@@ -441,7 +443,7 @@ Funktioner du kan använda med en ordnad lista av element som `[1, 2, 3]`.
 
 `list.isEmpty(): boolean`
 
-- Returnerar true om listan inte har några element.
+- Returnerar `true` om listan inte har några element.
 - Exempel: `[1,2,3].isEmpty()` returnerar `false`.
 
 ### `join()`
@@ -457,7 +459,7 @@ Funktioner du kan använda med en ordnad lista av element som `[1, 2, 3]`.
 `list.map(value: Any): list`
 
 - Transformerar varje element i listan med ett uttryck.
-- `value` är värdet av ett objekt i listan.
+- `value` är värdet av ett element i listan.
 - `index` är indexet för det aktuella värdet.
 - Exempel: `[1,2,3,4].map(value + 1)` returnerar `[2,3,4,5]`.
 
@@ -467,8 +469,8 @@ Funktioner du kan använda med en ordnad lista av element som `[1, 2, 3]`.
 
 - Reducerar listan till ett enda värde genom att köra ett uttryck för varje element. Uttrycket måste returnera nästa värde av `acc`. Använd `value` för det aktuella elementet, `index` för dess position och `acc` för det ackumulerade resultatet hittills.
 - `expression` utvärderas för varje element i listan.
-- `value` är värdet av det aktuella objektet i listan.
-- `index` är indexet för det aktuella objektet.
+- `value` är värdet av det aktuella elementet i listan.
+- `index` är indexet för det aktuella elementet.
 - `acc` är det ackumulerade värdet hittills.
 - Exempel (summa): `[1,2,3].reduce(acc + value, 0)` returnerar `6`.
 - Exempel (max): `values.filter(value.isType("number")).reduce(if(acc == null || value > acc, value, acc), null)` returnerar det största numret, eller `null` om inget finns.
@@ -488,7 +490,7 @@ Funktioner du kan använda med en ordnad lista av element som `[1, 2, 3]`.
 - `end` är det valfria exkluderande slutindexet.
 - Returnerar en ytlig kopia av en del av listan från `start` (inkluderande) till `end` (exkluderande).
 - Exempel: `[1,2,3,4].slice(1,3)` returnerar `[2,3]`.
-- Om `end` utelämnas skärs till slutet av listan.
+- Om `end` utelämnas sträcker sig kopian till slutet av listan.
 
 ### `sort()`
 
@@ -505,7 +507,7 @@ Funktioner du kan använda med en ordnad lista av element som `[1, 2, 3]`.
 - Tar bort duplicerade element.
 - Exempel: `[1,2,2,3].unique()` returnerar `[1,2,3]`.
 
-## Link-typ
+## Länktyp
 
 Funktioner du kan använda på en länk. Länkar kan skapas från en fil (`file.asLink()`) eller en sökväg (`link("path")`).
 
@@ -522,7 +524,11 @@ Funktioner du kan använda på en länk. Länkar kan skapas från en fil (`file.
 
 - Returnerar `true` om filen som representeras av `link` har en länk till `file`.
 
-## File-typ
+## URL-typ
+
+Funktioner du kan använda med en URL som `link("https://obsidian.md")`. URL:er kan använda alla funktioner för [[Funktioner#Strängtyp|strängtypen]], men inga funktioner för [[Funktioner#Länktyp|länktypen]].
+
+## Filtyp
 
 Funktioner du kan använda med en fil i valvet.
 
@@ -539,7 +545,7 @@ Följande fält är tillgängliga för filer:
 | `file.ext`        | `string` | Filändelsen för denna fil.                               |
 | `file.size`       | `number` | Storleken på denna fil, i byte.                          |
 | `file.properties` | `object` | Anteckningsegenskaperna för denna fil.                   |
-| `file.tags`       | `list`   | Taggarna för denna fil. Inkluderar inline-taggar.        |
+| `file.tags`       | `list`   | Taggarna för denna fil. Inkluderar taggar i löptexten.    |
 | `file.links`      | `list`   | De interna länkarna inom denna fil.                      |
 | `file.ctime`      | `date`   | Tidsstämpel för när denna fil skapades.                  |
 | `file.mtime`      | `date`   | Tidsstämpel för när denna fil senast ändrades.           |
@@ -557,7 +563,7 @@ Följande fält är tillgängliga för filer:
 `file.hasLink(otherFile: file | string): boolean`
 
 - `otherFile` är ett annat filobjekt eller en strängsökväg att kontrollera.
-- Returnerar true om `file` länkar till `otherFile`.
+- Returnerar `true` om `file` länkar till `otherFile`.
 - Exempel: `file.hasLink(otherFile)` returnerar `true` om det finns en länk från `file` till `otherFile`.
 
 ### `hasProperty()`
@@ -571,7 +577,7 @@ Följande fält är tillgängliga för filer:
 `file.hasTag(...values: string): boolean`
 
 - `values` är ett eller flera taggnamn.
-- Returnerar true om filen har någon av taggarna i `values`.
+- Returnerar `true` om filen har någon av taggarna i `values`.
 - Exempel: `file.hasTag("tag1", "tag2")` returnerar `true` om filen har taggen `#tag1` eller `#tag2`. Det inkluderar även [[Taggar#Nästlade taggar|nästlade taggar]], som `#tag1/a` eller `#tag2/b`.
 
 ### `inFolder()`
@@ -579,10 +585,10 @@ Följande fält är tillgängliga för filer:
 `file.inFolder(folder: string): boolean`
 
 - `folder` är mappnamnet att kontrollera.
-- Returnerar true om filen finns i den angivna mappen eller en av dess undermappar.
+- Returnerar `true` om filen finns i den angivna mappen eller en av dess undermappar.
 - Exempel: `file.inFolder("notes")` returnerar `true`.
 
-## Object-typ
+## Objekttyp
 
 Funktioner du kan använda med objektvärden som `file.properties`, som innehåller en samling nyckel-värdepar.
 
@@ -590,7 +596,7 @@ Funktioner du kan använda med objektvärden som `file.properties`, som innehål
 
 `object.isEmpty(): boolean`
 
-- Returnerar true om objektet inte har några egna egenskaper.
+- Returnerar `true` om objektet inte har några egna egenskaper.
 - Exempel: `file.properties.isEmpty()` returnerar `true` om filen inte har några egenskaper.
 
 ### `keys()`
@@ -605,7 +611,7 @@ Funktioner du kan använda med objektvärden som `file.properties`, som innehål
 
 - Returnerar en lista som innehåller objektets värden.
 
-## Reguljärt uttryck-typ
+## Typ för reguljära uttryck
 
 Funktioner du kan använda med ett reguljärt uttrycksmönster. Exempel: `/abc/`.
 
@@ -614,5 +620,5 @@ Funktioner du kan använda med ett reguljärt uttrycksmönster. Exempel: `/abc/`
 `regexp.matches(value: string): boolean`
 
 - `value` är strängen att testa.
-- Returnerar true om det reguljära uttrycket matchar `value`.
+- Returnerar `true` om det reguljära uttrycket matchar `value`.
 - Exempel: `/abc/.matches("abcde")` returnerar `true`.

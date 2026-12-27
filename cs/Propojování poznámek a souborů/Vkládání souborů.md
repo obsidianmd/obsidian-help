@@ -56,6 +56,16 @@ Můžete také vložit externě hostovaný obrázek pomocí Markdown odkazu. Š�
 
 ![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
 
+### Invertování obrázku v tmavém režimu
+
+Přidejte `#invert` k cíli odkazu pro invertování barev obrázku v tmavém režimu. Díky tomu zůstane černý inkoust na průhledném pozadí čitelný, například u kreseb nebo diagramů.
+
+```md
+![[Drawing.png#invert]]
+```
+
+Pro nastavení šířky ji přidejte za `#invert`. Například `![[Drawing.png#invert|300]]`.
+
 ## Vložení zvukového souboru do poznámky
 
 Pro vložení zvukového souboru:

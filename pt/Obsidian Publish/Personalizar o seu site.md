@@ -53,7 +53,7 @@ Para utilizar um dos temas da comunidade no seu site:
 
 **Notas:**
 
-- Se o estilo não atualizar dentro de alguns minutos, tente limpar a cache do seu navegador.
+- Se o estilo não atualizar dentro de alguns minutos, tente atualizar a cache do seu navegador.
 - Pode alternar entre o modo claro e escuro nas [[Gerir sites#Ver opções do site|opções do site]].
 - Muitos temas da comunidade utilizam **Style Settings** para estilização personalizada, mas estas definições não funcionam no Obsidian Publish.
 
@@ -72,11 +72,11 @@ No Obsidian Publish, tem a possibilidade de personalizar a ordem de navegação 
 
 #### Aceder às opções de personalização de navegação
 
-1. Na [[Barra de ferramentas]], selecione **Publicar alterações** ![[lucide-send.svg#icon]] ou abra a [[Paleta de comando]] e escreva **Publish: Publicar alterações...**
-2. Na caixa de diálogo **Publicar alterações**, selecione **Mudar configurações do site** ![[lucide-cog.svg#icon]].
-3. Em **Definições de componentes**, junto a **Personalizar navegação**, selecione o botão **gerir**.
+1. Abra a [[Paleta de comando]] e execute **Publicar: Publicar alterações**.
+2. Na caixa de diálogo **Publicar alterações**, selecione **Mudar opções do site** ![[lucide-cog.svg#icon]].
+3. Em **Definições de componentes**, junto a **Personalizar navegação**, selecione o botão **Gerir**.
 
-Aparecerá uma nova janela pop-up intitulada **Navegação** sobre a janela **Mudar configurações do site**.
+Aparecerá uma nova janela pop-up intitulada **Navegação** sobre a janela **Mudar opções do site**.
 
 #### Ajustar itens de navegação
 
@@ -98,7 +98,7 @@ Se existirem notas ou pastas que publicou, mas que não pretende que sejam visí
 
 O Publish enviará as suas alterações de navegação para o seu site.
 
-> [!tip] Pode **Mostrar ocultos** selecionando a caixa de seleção à direita do título **Pré-visualização de navegação**
+> [!tip] Pode mostrar os ficheiros ocultos selecionando a caixa de seleção **Mostrar ocultos** à direita do título **Pré-visualização de navegação**
 
 ## Perguntas frequentes
 
@@ -112,5 +112,5 @@ Sim.
 
 **Como reverter estas alterações?**
 
-- **Ordem de apresentação**: Selecione o ícone **Restaurar ao padrão** (seta de rotação no sentido anti-horário) junto a **Ordem de apresentação dos itens de navegação**. Isto restaurará os seus itens de navegação para a ordem alfabética.
-- **Estado oculto**: Selecione o ícone **Restaurar ao padrão** (seta de rotação no sentido anti-horário) junto a **Ocultar páginas ou pastas da navegação**. Isto restaurará os seus itens de navegação ocultos para um estado visível.
+- **Ordem de apresentação**: Selecione o ícone **Restaurar predefinição** (seta de rotação no sentido anti-horário) junto a **Ordem de apresentação dos itens de navegação**. Isto restaurará os seus itens de navegação para a ordem alfabética.
+- **Estado oculto**: Selecione o ícone **Restaurar predefinição** (seta de rotação no sentido anti-horário) junto a **Ocultar páginas ou pastas da navegação**. Isto restaurará os seus itens de navegação ocultos para um estado visível.

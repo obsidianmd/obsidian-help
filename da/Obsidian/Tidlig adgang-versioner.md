@@ -32,7 +32,7 @@ For at få instruktioner på, hvordan du installerer indsiderversioner på din m
 
 1. Helt og installér [Discord](<https://discord.com>).
 2. Tilslut dig [Obsidians Discord server](https://discord.gg/obsidianmd).
-3. [[Catalyst-licens#Discord badge|Få dit Discord badge]], så du kan tilgå insiderkanaler
+3. [[Catalyst-licens#Få dit Discord badge|Få dit Discord badge]], så du kan tilgå insiderkanaler
 4. Du kan finde instruktioner i `#insider-welcome` kanalen om hvordan du får adgang til at hente insiderversioner til din enhedtype
 
 ## Rapportér problemer og andet feedback
@@ -61,7 +61,7 @@ For at deaktivere insiderversioner og vende tilbage til din sidst installerede o
    - Mac: `~/Library/Application Support/obsidian/obsidian-VERSION.asar`
    - Linux: `~/.config/obsidian/obsidian-VERSION.asar`
 4. Genstart Obsidian
-5. Hvis Obsidian ikke er på den seneste offentlige version bagefter, skal du opdatere [[Opdatér Obsidian#Installer updates|installationsversionen]].
+5. Hvis Obsidian ikke er på den seneste offentlige version bagefter, skal du opdatere [[Opdatér Obsidian#Opdatering af installationsfunktionen|installationsversionen]].
 
 ## Sådan skifter du tilbage til en officiel udgave af Obsidian på en mobil enhed
 

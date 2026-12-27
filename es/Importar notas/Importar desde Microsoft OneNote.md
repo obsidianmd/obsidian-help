@@ -18,9 +18,9 @@ Obsidian ofrece dos formas de importar tus datos de OneNote:
 Necesitarás el complemento oficial de Obsidian [[Importador]], que puedes [instalar aquí](obsidian://show-plugin?id=obsidian-importer).
 
 1. Abre **[[Configuración]]**.
-2. Ve a **Complementos creados por la comunidad** e [instala Importador](obsidian://show-plugin?id=obsidian-importer).
+2. Ve a **Complementos de la comunidad** e [instala Importador](obsidian://show-plugin?id=obsidian-importer).
 3. Activa el complemento Importador.
-4. Abre el complemento **Importador** usando la paleta de comandos o el icono del menú de cinta.
+4. Abre el Importador desde Ajustes o usando la [[Paleta de comandos]].
 5. En **Formato de archivo** elige **Microsoft OneNote**.
 6. Haz clic en **Iniciar sesión** para abrir tu navegador web en la página de inicio de sesión de Microsoft. Ingresa las credenciales de tu cuenta de Microsoft que contiene tus cuadernos de OneNote. Más información sobre el proceso de inicio de sesión de Microsoft está disponible a continuación.
 7. Haz clic en **Aceptar** para otorgar a Obsidian permiso para ver tus cuadernos de OneNote.
@@ -75,7 +75,7 @@ Para exportar una sola sección, elige **Sección** en el paso 3 y **Sección de
 
 También puedes importar los archivos de sección que OneNote ya mantiene en disco, sin necesidad de exportar nada:
 
-- Los cuadernos almacenados en tu computadora están en `Documentos\OneNote Notebooks`, un archivo `.one` por sección.
+- Los cuadernos almacenados en tu computadora están en `Documents\OneNote Notebooks`, un archivo `.one` por sección.
 - Las copias de seguridad de cuadernos sincronizados están en `%LOCALAPPDATA%\Microsoft\OneNote\16.0\Backup`.
 
 ### Importar tus archivos de OneNote
@@ -83,9 +83,9 @@ También puedes importar los archivos de sección que OneNote ya mantiene en dis
 Necesitarás el complemento oficial de Obsidian [[Importador]], que puedes [instalar aquí](obsidian://show-plugin?id=obsidian-importer).
 
 1. Abre **[[Configuración]]**.
-2. Ve a **Complementos creados por la comunidad** e [instala Importador](obsidian://show-plugin?id=obsidian-importer).
+2. Ve a **Complementos de la comunidad** e [instala Importador](obsidian://show-plugin?id=obsidian-importer).
 3. Activa el complemento Importador.
-4. Abre el complemento **Importador** usando la paleta de comandos o el icono del menú de cinta.
+4. Abre el Importador desde Ajustes o usando la [[Paleta de comandos]].
 5. En **Formato de archivo** elige **Microsoft OneNote (.one, .onepkg)**.
 6. Elige los archivos `.onepkg` y `.one` que deseas importar. Puedes seleccionar más de un archivo a la vez, para que todos tus cuadernos se importen juntos.
 7. En **Secciones a importar** se listan las secciones encontradas en esos archivos, con todo marcado. Desmarca lo que no desees.

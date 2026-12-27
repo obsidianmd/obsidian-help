@@ -9,4 +9,4 @@ Statusitems worden toegevoegd door zowel [[Ingebouwde plug-ins|kernplug-ins]] al
 
 Bijvoorbeeld, de [[Woordenaantal|woordenaantal]]-plug-in voegt het woord- en tekenaantal toe dat niet klikbaar is, en de [[Introductie tot Obsidian Sync|Sync-plug-in]] voegt een pictogram toe dat zowel de synchronisatiestatus toont als het synchronisatieverslag weergeeft wanneer erop wordt geklikt.
 
-De desktopversie van de statusbalk die hierboven is afgebeeld, bevat informatie over de aanwezige [[Terugverwijzing|terugverwijzingen]], de huidige [[Weergaven en bewerkingsmodus#Editor|editorweergave]], en het huidige woord- en tekenaantal van de woordenaantal-plug-in.
+De desktopversie van de statusbalk die hierboven is afgebeeld, bevat informatie over de aanwezige [[Terugverwijzing|terugverwijzingen]], de huidige [[Weergaven en bewerkingsmodus#Bewerkingsweergave|editorweergave]], en het huidige woord- en tekenaantal van de woordenaantal-plug-in.

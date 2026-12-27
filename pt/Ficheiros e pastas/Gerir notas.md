@@ -24,7 +24,7 @@ Também pode criar notas utilizando o [[Explorador de ficheiros#Criar uma nova n
 No desktop, pode abrir e editar ficheiros Markdown individuais fora do seu cofre. Os ficheiros abrem na sua janela atual e permanecem na sua localização original.
 
 > [!note] Requer o Obsidian 1.14 e o instalador mais recente
-> [[Atualizar o Obsidian#Atualizações do instalador|Atualize o seu instalador]] descarregando o Obsidian a partir de [obsidian.md/download](https://obsidian.md/download) e reinstalando a aplicação.
+> [[Atualizar Obsidian#Atualizações do instalador|Atualize o seu instalador]] descarregando o Obsidian a partir de [obsidian.md/download](https://obsidian.md/download) e reinstalando a aplicação.
 
 Para abrir um ficheiro Markdown:
 
@@ -34,7 +34,7 @@ Para abrir um ficheiro Markdown:
 
 Também pode utilizar o menu **Abrir com** do seu sistema operativo e selecionar **Obsidian**. Para abrir ficheiros Markdown no Obsidian por predefinição, defina-o como a aplicação predefinida para ficheiros `.md`.
 
-As incorporações de imagens e ligações para outros ficheiros locais são resolvidas relativamente à pasta do ficheiro Markdown. Utilize o [[Esquema]] para navegar por cabeçalhos e as [[Ligações de saída]] para explorar ficheiros ligados.
+As incorporações de imagens e ligações para outros ficheiros locais são resolvidas relativamente à pasta do ficheiro Markdown. Utilize o [[Índice|Esquema]] para navegar por cabeçalhos e as [[Links Externos|Ligações de saída]] para explorar ficheiros ligados.
 
 ### Pré-visualizar ficheiros com o Quick Look
 

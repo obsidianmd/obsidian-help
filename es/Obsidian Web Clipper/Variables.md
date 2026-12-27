@@ -89,11 +89,11 @@ La sintaxis es `{{selector:selectorCss?atributo}}`, donde `?atributo` es opciona
 - `{{selector:.author}}` devuelve el contenido de texto de cualquier elemento `.author` en la página.
 - `{{selector:img.hero?src}}` devuelve el atributo `src` de la imagen con clase `hero`.
 - `{{selector:a.main-link?href}}` devuelve el atributo `href` de la etiqueta anchor con clase `main-link`.
-- `{{selectorHtml:body|markdown}}` devuelve el HTML completo del elemento `body`, convertido a Markdown usando el [[Filtros#Procesamiento HTML|filtro]] `markdown`.
+- `{{selectorHtml:body|markdown}}` devuelve el HTML completo del elemento `body`, convertido a Markdown usando el [[Filtros#Procesamiento de HTML|filtro]] `markdown`.
 - Los selectores CSS anidados y combinadores están soportados si necesitas más especificidad.
-- Si múltiples elementos coinciden con el selector, se devuelve un arreglo, que puedes procesar con [[Filtros#Arreglos y objetos|filtros de arreglos y objetos]] como `join` o `map`.
+- Si múltiples elementos coinciden con el selector, se devuelve un arreglo, que puedes procesar con [[Filtros#Arrays y objetos|filtros de arreglos y objetos]] como `join` o `map`.
 
-Las variables de selector también se pueden usar directamente en la [[Plantillas#Lógica de plantilla|lógica de plantilla]]:
+Las variables de selector también se pueden usar directamente en la [[Lógica#Lógica de plantilla|lógica de plantilla]]:
 
 - En bucles: `{% for comment in selector:.comment %}...{% endfor %}`
 - En condicionales: `{% if selector:.premium-badge %}...{% endif %}`

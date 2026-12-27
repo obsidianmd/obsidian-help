@@ -15,8 +15,8 @@ original=Aliases
 translation=Alias
 
 [file.android]
-original=Obsidian for Android
-translation=Obsidian para Android
+original=Android
+translation=Android
 
 [file.appearance]
 original=Appearance
@@ -97,6 +97,10 @@ translation=Complementos de la comunidad
 [file.configuration-folder]
 original=Configuration folder
 translation=Carpeta de configuración
+
+[file.connectors]
+original=Connectors
+translation=Conectores
 
 [file.create-note]
 original=Create your first note
@@ -267,8 +271,12 @@ original=Download and install Obsidian
 translation=Descargar e instalar Obsidian
 
 [file.ios]
-original=Obsidian for iOS and iPadOS
-translation=Obsidian para iOS e iPadOS
+original=iOS and iPadOS
+translation=iOS e iPadOS
+
+[file.keyboard]
+original=Keyboard
+translation=Teclado
 
 [file.language]
 original=Language settings
@@ -301,6 +309,10 @@ translation=Menú de más opciones
 [file.multiple-cursors]
 original=Multiple cursors
 translation=Cursores múltiples
+
+[file.navigation]
+original=Navigation
+translation=Navegación
 
 [file.obsidian]
 original=About Obsidian
@@ -514,6 +526,10 @@ translation=Vistas previas de enlaces en redes sociales
 original=Troubleshoot Obsidian Publish
 translation=Solucionar problemas de Obsidian Publish
 
+[file.quick-capture]
+original=Quick capture
+translation=Captura rápida
+
 [file.refunds]
 original=Refund policy
 translation=Política de reembolso
@@ -537,6 +553,10 @@ translation=Bóveda de pruebas
 [file.settings]
 original=Settings
 translation=Configuración
+
+[file.share-sheet]
+original=Share sheet
+translation=Hoja de compartir
 
 [file.sidebar]
 original=Sidebar
@@ -722,6 +742,10 @@ translation=Solución de problemas de Web Clipper
 original=Variables
 translation=Variables
 
+[file.widgets]
+original=Widgets
+translation=Widgets
+
 [file.workspace]
 original=Workspace
 translation=Espacio de trabajo
@@ -773,6 +797,10 @@ translation=Licencias y pago
 [folder.Linking notes and files]
 original=Linking notes and files
 translation=Enlazar notas y archivos
+
+[folder.Mobile]
+original=Mobile
+translation=Móvil
 
 [folder.Obsidian]
 original=Obsidian

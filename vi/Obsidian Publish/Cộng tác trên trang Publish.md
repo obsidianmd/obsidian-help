@@ -12,16 +12,16 @@ Chỉ chủ sở hữu trang web cần có đăng ký hoạt động cho Obsidia
 
 ## Thêm cộng tác viên vào trang web
 
-1. Trong [[Thanh công cụ]], chọn **Xuất bản các thay đổi...** ![[lucide-send.svg#icon]] hoặc mở [[Khay lệnh]] và nhập **Publish: Publish changes...**
-2. Trong hộp thoại **Xuất bản các thay đổi...**, nhấp **Thay đổi cài đặt trang web** ![[lucide-cog.svg#icon]].
+1. Mở [[Khay lệnh]] và chạy **Xuất bản: Xuất bản các thay đổi...**.
+2. Trong hộp thoại **Xuất bản các thay đổi**, nhấp **Thay đổi cài đặt trang web** ![[lucide-cog.svg#icon]].
 3. Bên cạnh **Hợp tác trang web**, chọn **Quản lý**.
 4. Trong **Mời người dùng**, nhập email của cộng tác viên.
 5. Chọn **Thêm**.
 
 ## Xóa cộng tác viên khỏi trang web
 
-1. Trong [[Thanh công cụ]], chọn **Xuất bản các thay đổi...** ![[lucide-send.svg#icon]] hoặc mở [[Khay lệnh]] và nhập **Publish: Publish changes...**
-2. Trong hộp thoại **Xuất bản các thay đổi...**, nhấp **Thay đổi cài đặt trang web** ![[lucide-cog.svg#icon]].
+1. Mở [[Khay lệnh]] và chạy **Xuất bản: Xuất bản các thay đổi...**.
+2. Trong hộp thoại **Xuất bản các thay đổi**, nhấp **Thay đổi cài đặt trang web** ![[lucide-cog.svg#icon]].
 3. Bên cạnh **Hợp tác trang web**, chọn **Quản lý**.
 4. Bên cạnh cộng tác viên bạn muốn xóa, chọn **Xóa người dùng** ![[lucide-x.svg#icon]].
 
@@ -29,10 +29,10 @@ Chỉ chủ sở hữu trang web cần có đăng ký hoạt động cho Obsidia
 
 Obsidian Publish không tự động đồng bộ hóa các thay đổi đã xuất bản giữa các kho lưu trữ cục bộ. Thay vào đó, các cộng tác viên cần đồng bộ hóa thủ công các thay đổi từ các cộng tác viên khác.
 
-Để cập nhật ghi chú cục bộ với các thay đổi từ trang web trực tiếp:
+Để cập nhật ghi chú cục bộ với các thay đổi từ trang web đang hoạt động:
 
-1. Trong [[Thanh công cụ]], chọn **Xuất bản các thay đổi...** ![[lucide-send.svg#icon]] hoặc mở [[Khay lệnh]] và nhập **Publish: Publish changes...**
-2. Nhấp chuột phải hoặc nhấn giữ vào thay đổi bạn muốn đồng bộ hóa, sau đó chọn **Sử dụng phiên bản trực tiếp**. **Điều này sẽ ghi đè ghi chú trong kho lưu trữ cục bộ của bạn.**
+1. Mở [[Khay lệnh]] và chạy **Xuất bản: Xuất bản các thay đổi...**.
+2. Nhấp chuột phải hoặc nhấn giữ vào thay đổi bạn muốn đồng bộ hóa, sau đó chọn **Sử dụng phiên bản trực tuyến**. **Điều này sẽ ghi đè ghi chú trong kho lưu trữ cục bộ của bạn.**
 
 > [!tip] Chúng tôi khuyến nghị bạn sử dụng một công cụ khác để đồng bộ hóa các thay đổi giữa các kho, chẳng hạn như [[Giới thiệu về Obsidian Sync|Obsidian Sync]] hoặc [git](https://git-scm.com/).
 

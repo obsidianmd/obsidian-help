@@ -3,8 +3,7 @@ permalink: import/apple-journal
 cssclasses:
   - soft-embed
 ---
-Az Obsidian lehetővé teszi, hogy könnyedén átállítsd a naplóbejegyzéseidet az Apple Journalből az [[Importáló|Importáló bővítmény]] segítségével.
-Ez a naplóidat tartós Markdown fájlokká alakítja, amelyeket az Obsidiannel és sok más alkalmazással is használhatsz.
+Az Obsidian lehetővé teszi, hogy könnyedén átállítsd a naplóbejegyzéseidet az Apple Journalből az [[Importáló|Importáló bővítmény]] segítségével. Ez a naplóidat tartós Markdown fájlokká alakítja, amelyeket az Obsidiannel és sok más alkalmazással is használhatsz.
 
 ## Adatok exportálása az Apple Journalből
 
@@ -30,17 +29,19 @@ Szükséged lesz a hivatalos Obsidian [[Importáló]] bővítményre, amelyet [i
 1. Nyisd meg a **[[Beállítások]]** menüt.
 2. Menj a **Közösségi bővítmények** részhez, és [telepítsd az Importálót](obsidian://show-plugin?id=obsidian-importer).
 3. Engedélyezd az Importáló bővítményt.
-4. Nyisd meg az **Importáló** bővítményt a parancspaletta vagy a szalag ikon segítségével.
+4. Nyisd meg az Importálót a Beállításokban vagy a [[Parancspaletta|parancspaletta]] segítségével.
 5. A **Fájlformátum** alatt válaszd az **Apple Journal (HTML Export)** lehetőséget.
 6. Az **Importálandó fájlok** mezőben válaszd ki az exportált adatokat tartalmazó mappát, általában az _AppleJournalEntries_ mappát, vagy egyedi fájlokat az _Entries_ mappából.
 7. Tekintsd át és szerkeszd a többi importálási beállítást.
-8. Válaszd az Importálás lehetőséget, és várd meg, amíg az importálás befejeződik.
-9. Kész is vagy!
+8. Válaszd az **Importálás** lehetőséget a létrehozott sablon áttekintéséhez és a bejegyzéseidből vett példák előnézetének megtekintéséhez.
+9. Válaszd ismét az **Importálás** lehetőséget, és várd meg, amíg az importálás befejeződik.
 
+## Sablonok
 
-## Támogatott tartalom
+Az [[Importáló sablonok|Importáló sablonok]] segítségével teljes mértékben testre szabhatod az Apple Journal-adatok importálását.
 
-A bővítmény képes importálni a Journal metaadatait metaadatokként, például _hangulat_, _névjegyek_, _hely_ és _edzés-útvonal_.
+![[Importáló sablonok#Változók]]
 
-> [!note] Megjegyzés
-> A bővítmény nem importálja az erőforrásokat. A mellékletek, például fotók, videók és hangfelvételek figyelmen kívül maradnak.
+Ha a **Metaadatok hozzáadása** beállítás engedélyezve van, az Apple Journal metaadatai [[Tulajdonságok|tulajdonságokká]] alakulnak. A bejegyzéstől függően ilyen lehet a `state-of-mind`, a `contact`, a `location`, a `motion-activity`, a `third-party-media` és a `workout-route`.
+
+Ezeket a metaadatokat a `properties` változóval érheted el. Egy helyhez például használd a `{{properties.location}}` kifejezést, egy lelkiállapothoz pedig a `{{properties["state-of-mind"]}}` kifejezést.

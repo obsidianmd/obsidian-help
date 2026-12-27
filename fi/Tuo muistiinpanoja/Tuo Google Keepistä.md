@@ -21,14 +21,34 @@ Tarvitset virallisen Obsidianin [[Tuontityökalu]]-lisäosan, jonka voit [asenta
 1. Avaa **[[Asetukset]]**.
 2. Siirry kohtaan **Yhteisön lisäosat** ja [asenna Tuontityökalu](obsidian://show-plugin?id=obsidian-importer).
 3. Ota Tuontityökalu-lisäosa käyttöön.
-4. Avaa **Tuontityökalu**-lisäosa komentovalikon tai nauhavalikko-kuvakkeen kautta.
+4. Avaa Tuontityökalu asetuksista tai [[Komentovalikko|komentovalikosta]].
 5. Valitse kohdasta **Tiedostomuoto** vaihtoehto **Google Keep (.zip).**
 6. Valitse `.zip`-tiedostosi sijainti.
-7. Napsauta **Tuo** ja odota, kunnes tuonti on valmis.
-8. Valmis!
+7. Valitse **Tuo**, niin voit tarkistaa luodun mallineen ja esikatsella esimerkkejä muistiinpanoistasi.
+8. Valitse **Tuo** uudelleen ja odota, kunnes tuonti on valmis.
 
-### Tuetut ominaisuudet
+## Rajoitukset
 
 - Kaikki tehtäväluettelot tuodaan ylätason kohteina, koska Google Keep ei vie sisennysinformaatiota.
 - Muistiinpanojen muistutuksia ja käyttäjämäärityksiä ei tuoda, koska Obsidian ei tue näitä ominaisuuksia.
-- Kaikki muu tieto tuodaan sisällön ja tunnisteiden yhdistelmänä.
+
+
+## Mallineet
+
+[[Tuontimallineet|Tuontimallineilla]] voit määrittää tarkasti, miten Google Keep -tietosi tuodaan.
+
+![[Tuontimallineet#Muuttujat]]
+
+Lisäksi Google Keep tarjoaa muuttujia alkuperäiselle tekstille, luetteloille, tunnisteille, liitteille, väreille, jakotiedoille, tehtäville, merkinnöille ja muistiinpanon tilalle.
+
+| Muuttuja          | Kuvaus                                                |
+| ----------------- | ----------------------------------------------------- |
+| `{{isArchived}}`  | Onko muistiinpano arkistoitu.                          |
+| `{{isPinned}}`    | Onko muistiinpano kiinnitetty.                         |
+| `{{isTrashed}}`   | Onko muistiinpano roskakorissa.                        |
+| `{{color}}`       | Google Keep -värin nimi.                               |
+| `{{labels}}`      | Tunnistetietueiden taulukko.                           |
+| `{{sharees}}`     | Taulukko henkilöistä, joille muistiinpano on jaettu.     |
+| `{{annotations}}` | Linkkimerkintätietueiden taulukko.                     |
+
+Alkuperäinen Google Keep -otsikko on saatavilla muuttujasta `{{source.title}}`. Yhteinen `{{title}}`-muuttuja sisältää tuodun muistiinpanon otsikon.

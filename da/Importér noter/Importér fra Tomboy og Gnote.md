@@ -19,11 +19,11 @@ Den nøjagtige placering kan variere, hvis du har flyttet datamappen eller bruge
 
 1. Åbn **[[Indstillinger]] → Fællesskabsplugins** og [installér Importér](obsidian://show-plugin?id=obsidian-importer).
 2. Aktivér Importér-pluginet.
-3. Åbn **Importér** ved hjælp af [[Fastgjorte kommandoer|kommandopaletten]] eller værktøjslinjens ikon.
-4. Under **Filformat**, vælg **Tomboy/Gnote (.note)**.
+3. Åbn Importér i Indstillinger eller ved hjælp af [[Fastgjorte kommandoer|kommandopaletten]].
+4. Under **Filformat** skal du markere **Tomboy/Gnote (.note)**.
 5. Vælg individuelle `.note`-filer eller mappen, der indeholder dem.
 6. Gennemgå importindstillingerne, den genererede skabelon og forhåndsvisningseksempler.
-7. Vælg **Importér** og vent på, at importen afsluttes.
+7. Markér **Importér** og vent på, at importen afsluttes.
 
 ## Skabeloner
 

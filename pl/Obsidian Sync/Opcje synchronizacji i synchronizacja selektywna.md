@@ -24,7 +24,7 @@ Przypisz unikalną nazwę urządzeniu, które jest aktualnie synchronizowane. Po
 Wybierz sposób rozwiązywania konfliktów, gdy modyfikujesz plik na wielu urządzeniach. To ustawienie jest specyficzne dla urządzenia, podobnie jak [[#Synchronizacja selektywna]].
 
 **Usunięte pliki**
-Zawiera przycisk **Widok** lub **Przywróć** usunięte pliki. Więcej szczegółów znajdziesz w [[Historia wersji]].
+Zawiera przyciski **Pokaż** i **Przywróć**, które pozwalają przeglądać i przywracać usunięte pliki. Więcej szczegółów znajdziesz w [[Historia wersji]].
 
 **Wykorzystane miejsce**
 Wyświetla pasek postępu pokazujący, ile miejsca w pamięci synchronizacji jest wykorzystywane.
@@ -33,7 +33,7 @@ Wyświetla pasek postępu pokazujący, ile miejsca w pamięci synchronizacji jes
 > Aktualizacja bieżącego użycia może zająć do 30 minut ze względu na przetwarzanie po stronie serwera.
 
 **Skontaktuj się z pomocą techniczną**
-Zawiera instrukcje dotyczące [[Pomoc i wsparcie#Kontakt ze wsparciem Obsidian|kontaktu z pomocą techniczną Obsidian]], w tym opcje **Kopiuj informacje diagnostyczne** i **Napisz do pomocy technicznej**.
+Zawiera instrukcje dotyczące [[Pomoc i wsparcie#Kontakt z pomocą techniczną Obsidian|kontaktu z pomocą techniczną Obsidian]], w tym opcje **Kopiuj informacje diagnostyczne** i **Napisz do pomocy technicznej**.
 
 ### Rozwiązywanie konfliktów
 

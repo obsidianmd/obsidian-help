@@ -10,12 +10,12 @@ Bu sayfa, yayınlanmış içeriğinizi nasıl yöneteceğinizi açıklar. Siteni
 
 - Bir Obsidian hesabı. Hesabınız yoksa [hemen kaydolun](https://obsidian.md/auth?returnto=%2Faccount%2Fpublish#signup).
 - Etkin bir Obsidian Publish aboneliği. Aboneliğiniz yoksa [hesap panelinizden](https://obsidian.md/account/publish) abone olun.
-- **Publish** çekirdek eklentisi [[Obsidian Publish'i kurma#Obsidian Publish'i etkinleştirin|etkinleştirilmiş]] olmalıdır.
-- Bir [[Siteleri yönet#Yeni bir site oluşturma|Publish sitesi]] oluşturulmuş olmalıdır.
+- **Yayınla** çekirdek eklentisi [[Obsidian Publish'i kurma#Obsidian Publish'i etkinleştirin|etkinleştirilmiş]] olmalıdır.
+- Bir [[Siteleri yönet#Yeni bir site oluşturma|Obsidian Publish sitesi]] oluşturulmuş olmalıdır.
 
 ## Notları yayınlama
 
-1. **Araç çubuğu**'nda **Değişiklikleri yayınla** ![[lucide-send.svg#icon]] öğesini seçin.
+1. [[Komut Paleti]]'ni açın ve **Yayınla: Değişiklikleri yayınla** komutunu çalıştırın.
 2. **Değişiklikleri yayınla** iletişim kutusunda, yayınlanmamış tüm notları görüntülemek için **YENİ** seçeneğini belirleyin.
 3. Yayınlamak istediğiniz notları seçin.
 4. **Yayınla** öğesini seçin.
@@ -24,19 +24,19 @@ Bu sayfa, yayınlanmış içeriğinizi nasıl yöneteceğinizi açıklar. Siteni
 
 Notlar, yayından kaldırdıktan sonra bile yerel kasanızda kalır.
 
-1. **Araç çubuğu**'nda **Değişiklikleri yayınla** ![[lucide-send.svg#icon]] öğesini seçin.
+1. [[Komut Paleti]]'ni açın ve **Yayınla: Değişiklikleri yayınla** komutunu çalıştırın.
 2. **Değişiklikleri yayınla** iletişim kutusunda, yayınlanmış tüm notları görüntülemek için **DEĞİŞMEMİŞ** seçeneğini belirleyin.
 3. Yayından kaldırmak istediğiniz notları seçin.
 4. **Yayınla** öğesini seçin.
 
 ## Yayınlanmış bir notu güncelleme
 
-1. **Araç çubuğu**'nda **Değişiklikleri yayınla** ![[lucide-send.svg#icon]] öğesini seçin.
-2. **Değişiklikleri yayınla** iletişim kutusunda, son yayınlamadan bu yana değiştirilen tüm notları görüntülemek için **DEĞİŞİKLİKLER** seçeneğini belirleyin.
+1. [[Komut Paleti]]'ni açın ve **Yayınla: Değişiklikleri yayınla** komutunu çalıştırın.
+2. **Değişiklikleri yayınla** iletişim kutusunda, son yayınlamadan bu yana değiştirilen tüm notları görüntülemek için **DEĞİŞTİRİLEN** seçeneğini belirleyin.
 3. Güncellemek istediğiniz notları seçin.
 4. **Yayınla** öğesini seçin.
 
-> [!hint] Yeniden adlandırılmış veya kaldırılmış notları ve görselleri Publish'ten silme işlemi bu adımda gerçekleşir. Bu verileri silmek için onay kutusunu manuel olarak seçmeniz gerekir, çünkü güvenlik nedeniyle otomatik olarak seçilmez.
+> [!hint] Yeniden adlandırılmış veya kaldırılmış notları ve görselleri Obsidian Publish'ten silme işlemi bu adımda gerçekleşir. Bu verileri silmek için onay kutusunu manuel olarak seçmeniz gerekir, çünkü güvenlik nedeniyle otomatik olarak seçilmez.
 
 ## Bağlantılı verileri yayınlama
 
@@ -52,10 +52,10 @@ Yayınlamadan önce, henüz yayınlamaya hazır olmadığınız verileri içerme
 
 Bir notu yayınlama için yeni veya değiştirilmiş olarak otomatik dahil etmek üzere notun [[Özellikler]] bölümünde `publish: true` ayarlayın.
 
-Belirli klasörlerdeki notları ve bağlantılı görselleri **Dahil edilen** klasörler olarak ekleyerek otomatik olarak da seçebilirsiniz:
+Belirli klasörleri **Dahil edilen klasörler** listesine ekleyerek bu klasörlerdeki notları ve bağlantılı görselleri otomatik olarak da seçebilirsiniz:
 
-1. **Araç çubuğu**'nda **Değişiklikleri yayınla** ![[lucide-send.svg#icon]] öğesini seçin veya [[Komut Paleti]]'ni açın ve **Publish: Değişiklikleri yayınla...** yazın.
-2. **Yayınlama filtrelerini yönetme** ![[lucide-filter.svg#icon]] simgesini seçin.
+1. [[Komut Paleti]]'ni açın ve **Yayınla: Değişiklikleri yayınla** komutunu çalıştırın.
+2. **Yayınlama filtrelerini yönet** ![[lucide-filter.svg#icon]] simgesini seçin.
 3. **Dahil edilen klasörler** bölümünde **Yönet** seçeneğini belirleyin.
 4. Önericiden dahil etmek istediğiniz klasörleri seçin.
 5. Klasör, dahil edilen listeye eklenir.
@@ -65,10 +65,10 @@ Belirli klasörlerdeki notları ve bağlantılı görselleri **Dahil edilen** kl
 
 Obsidian Publish'te bir notu yoksaymak için notun [[Özellikler]] bölümünde `publish: false` ayarlayın. Not artık yayınlanacak notlar listesinde görünmez.
 
-Belirli klasörlerdeki notları ve görselleri **Hariç tutulan** klasörler olarak ekleyerek otomatik olarak da yoksayabilirsiniz:
+Belirli klasörleri **Hariç tutulan klasörler** listesine ekleyerek bu klasörlerdeki notları ve görselleri otomatik olarak da yoksayabilirsiniz:
 
-1. **Araç çubuğu**'nda **Değişiklikleri yayınla** ![[lucide-send.svg#icon]] öğesini seçin veya [[Komut Paleti]]'ni açın ve **Publish: Değişiklikleri yayınla...** yazın.
-2. **Yayınlama filtrelerini yönetme** ![[lucide-filter.svg#icon]] simgesini seçin.
+1. [[Komut Paleti]]'ni açın ve **Yayınla: Değişiklikleri yayınla** komutunu çalıştırın.
+2. **Yayınlama filtrelerini yönet** ![[lucide-filter.svg#icon]] simgesini seçin.
 3. **Hariç tutulan klasörler** bölümünde **Yönet** seçeneğini belirleyin.
 4. Önericiden hariç tutmak istediğiniz klasörleri seçin.
 5. Klasör, hariç tutulan listeye eklenir.

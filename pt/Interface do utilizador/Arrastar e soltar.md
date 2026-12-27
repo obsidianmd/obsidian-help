@@ -5,7 +5,7 @@ Existem muitas formas de arrastar e largar elementos no Obsidian. Isto inclui se
 
 ### Arrastar separadores
 
-- Pode [[Separadores#Dispor separadores|dispor separadores]] e dividir grupos de separadores na área de conteúdo principal e nas [[Barra lateral|barras laterais]].
+- Pode [[Separadores#Organizar separadores|dispor separadores]] e dividir grupos de separadores na área de conteúdo principal e nas [[Barra lateral|barras laterais]].
 
 ### Origens de arrastamento
 

@@ -25,7 +25,7 @@ Avaa jokaisella etäholvia käyttävällä laitteella **[[Asetukset]] → Sync**
 - **Pois jätetyt kansiot**
 - Laitekohtaiset asetukset, kuten **Laitteen nimi** ja **Jos ilmenee ristiriita**
 
-Katso [[Syncin asetukset ja valikoiva synkronointi]], mitä kukin asetus tekee ja mitkä ovat oletuksena käytössä.
+Katso [[Synkronoinnin asetukset ja valikoiva synkronointi|Syncin asetukset ja valikoiva synkronointi]], mitä kukin asetus tekee ja mitkä ovat oletuksena käytössä.
 
 ## Sync-alueen vaihtaminen
 

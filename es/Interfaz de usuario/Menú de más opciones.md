@@ -19,47 +19,53 @@ En escritorio, también puedes hacer clic derecho en la pestaña de la nota. Ese
 
 ### Vista y disposición
 
-- **Enlaces entrantes en el documento** muestra los enlaces de retorno de la nota dentro de la misma. Necesita el complemento de Enlaces de retorno. Ver [[Enlace de retorno#Mostrar enlaces de retorno en una nota|Mostrar enlaces de retorno en una nota]].
-- **Vista de lectura** y **Modo de código fuente** cambian cómo se ve la nota y cómo la editas. Ver [[Vistas y modo de edición]].
-- **Dividir a la derecha** y **Dividir abajo** abren la nota en un nuevo panel. Ver [[Pestañas]].
+- **Leer** y **Fuente** cambian cómo se ve la nota y cómo la editas. Ver [[Vistas y modo de edición]].
 - **Abrir en una nueva ventana** abre la nota en su propia ventana. Ver [[Ventanas emergentes]].
 
 ### Gestionar la nota
 
-- **Renombrar** cambia el nombre de la nota. Ver [[Gestionar notas#Renombrar una nota|Renombrar una nota]].
+- **Renombrar...** cambia el nombre de la nota. Ver [[Gestionar notas#Renombrar una nota|Renombrar una nota]].
 - **Mover archivo a...** mueve la nota a otra carpeta. Ver [[Explorador de archivos]].
 - **Marcar...** añade la nota a tus marcadores. Necesita el complemento de Marcadores. Ver [[Marcadores#Añadir un marcador|Añadir un marcador]].
-- **Combinar el archivo entero con...** combina la nota con otra. Necesita el complemento Compositor de notas. Ver [[Compositor de notas#Fusionar notas|Fusionar notas]].
+- **Fusionar el archivo con...** combina la nota con otra. Necesita el complemento Compositor de notas. Ver [[Compositor de notas#Fusionar notas|Fusionar notas]].
 - **Publicar el archivo actual** publica la nota en tu sitio. Necesita Obsidian Publish.
 - **Copiar URL de Publish** copia la dirección de la nota publicada. Necesita Obsidian Publish.
-- **Añadir propiedad** añade una propiedad a la nota. Ver [[Propiedades]].
-- **Exportar PDF** guarda la nota como PDF. Ver [[PDFs#Exportar una nota a PDF|Exportar una nota a PDF]].
+- **Añadir propiedad de archivo** añade una propiedad a la nota. Ver [[Propiedades]].
+- **Exportar a PDF...** guarda la nota como PDF. Ver [[PDFs#Exportar una nota a PDF|Exportar una nota a PDF]].
 - **Eliminar archivo** elimina la nota. Ver [[Gestionar notas#Eliminar una nota|Eliminar una nota]].
 
 ### Buscar
 
-- **Buscar...** y **Reemplazar...** buscan texto en la nota y lo reemplazan. Ver [[Buscar y reemplazar]].
+- **Buscar en la nota** busca texto en la nota y puede reemplazarlo. Ver [[Buscar y reemplazar]].
 
 ### Rutas, historial y vistas enlazadas
 
 - **Copiar ruta** copia la ubicación de la nota como una URL de Obsidian, desde la carpeta de la bóveda o desde la raíz del sistema.
 - **Abrir el historial de versiones** muestra versiones anteriores de la nota. Necesita una suscripción activa a Obsidian Sync. Ver [[Historial de versiones]].
-- **Abrir en vista enlazada** abre una vista que sigue a la nota, como el gráfico local. Ver [[Pestañas#Vistas enlazadas|Vistas enlazadas]].
+- **Abrir vista enlazada** abre una vista que sigue a la nota, como el grafo local. Ver [[Pestañas#Vistas enlazadas|Vistas enlazadas]].
 
 ### Tu computadora
 
 - **Abrir en la app por defecto** abre el archivo en la aplicación que tu computadora usa para ese tipo de archivo.
-- **Mostrar en el sistema de archivos** muestra el archivo en tu gestor de archivos. En macOS, el elemento dice **Mostrar en el Finder**. En Windows y Linux, dice **Mostrar en carpeta**.
-- **Mostrar en el explorador de archivos** resalta la nota en el Explorador de archivos.
+- **Mostrar en el sistema de archivos** muestra el archivo en tu gestor de archivos. En macOS, el elemento dice **Mostrar en el Finder**. En Windows y Linux, dice **Mostrar en el explorador del sistema**.
+- **Mostrar archivo en la navegación** resalta la nota en el Explorador de archivos.
 
 ### Menú de pestaña
 
 Haz clic derecho en una pestaña para ver todo lo anterior, más estos elementos.
 
 - **Cerrar** cierra la pestaña.
+- **Dividir a la derecha** y **Dividir abajo** abren la nota en un nuevo panel. Ver [[Pestañas#Dividir un grupo de pestañas|Dividir un grupo de pestañas]].
 - **Fijar** fija la pestaña. Ver [[Pestañas#Fijar una pestaña|Fijar una pestaña]].
-- **Vincular con pestaña...** enlaza la pestaña con una vista como el gráfico local o el esquema, de modo que esa vista siga a esta pestaña.
+- **Vincular con pestaña...** enlaza la pestaña con una vista como el grafo local o el esquema, de modo que esa vista siga a esta pestaña.
 - **Mover a una nueva ventana** mueve la pestaña a su propia ventana.
+
+### Menú del margen
+
+Haz clic derecho en el margen vacío junto a una nota para cambiar cómo se muestra la nota.
+
+- **Longitud de línea legible** y **Números de línea** cambian el ajuste para todas las notas. **Números de línea** solo aparece mientras editas.
+- **Título en línea**, **Propiedades** y **Enlaces entrantes** muestran u ocultan esa parte de la nota en la pestaña actual, sin cambiar tus ajustes. **Propiedades** no aparece en el modo de código fuente, y **Enlaces entrantes** necesita el complemento de Enlaces entrantes. Ver [[Enlace de retorno#Mostrar enlaces de retorno en una nota|Mostrar enlaces entrantes en una nota]].
 
 ## Móvil
 
@@ -67,20 +73,21 @@ En móvil, selecciona **Más opciones** en la nota. El menú combina elementos d
 
 Estos elementos funcionan igual que en escritorio.
 
-- **Vista de lectura** y **Modo de código fuente**
-- **Renombrar**
+- **Leer** y **Fuente**
+- **Renombrar...**
 - **Mover archivo a...**
-- **Combinar el archivo entero con...**
-- **Añadir propiedad**
-- **Buscar...** y **Reemplazar...**
+- **Fusionar el archivo con...**
+- **Añadir propiedad de archivo**
+- **Buscar en la nota**
 - **Copiar ruta**, con las opciones **como URL de Obsidian** y **desde la carpeta de la bóveda**
 - **Abrir el historial de versiones**
-- **Abrir en vista enlazada**
+- **Abrir vista enlazada**
 - **Copiar URL de Publish**
 - **Eliminar archivo**
 
 El menú móvil también tiene estos elementos.
 
-- **Cerrar** cierra la nota.
-- **Fijar** fija la pestaña.
-- **Compartir** comparte la nota. En iOS, esto abre la hoja de compartir.
+- **Copiar como Markdown** copia la nota completa, incluyendo sus propiedades.
+- **Compartir** comparte la nota usando la hoja de compartir de tu dispositivo.
+
+Para cerrar o fijar una pestaña en un teléfono, usa el selector de pestañas. Ver [[Navegación#Barra de navegación|Barra de navegación]].

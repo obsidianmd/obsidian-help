@@ -37,6 +37,6 @@ Sebelum Anda melanjutkan, buat [[Cadangkan file Obsidian Anda|cadangan]] brankas
 3. Klik **Tingkatkan brankas**. Opsi ini hanya akan terlihat jika peningkatan tersedia untuk brankas jarak jauh Anda.
 4. Periksa kembali cadangan Anda dan klik **Lanjutkan**.
 5. Di **Nama vault**, masukkan nama brankas jarak jauh.
-6. Di **Wilayah**, pilih [[Menyiapkan Obsidian Sync#Server sync regional|wilayah]] server untuk brankas jarak jauh Anda.
+6. Di **Wilayah**, pilih [[Menyiapkan Obsidian Sync#Server sinkronisasi regional|wilayah]] server untuk brankas jarak jauh Anda.
 7. Di **Kata sandi enkripsi**, pilih kata sandi untuk brankas Anda. Ini membuat brankas dengan enkripsi ujung-ke-ujung. Kata sandi brankas terpisah dari akun Obsidian Anda dan dapat berbeda untuk setiap brankas Anda. Untuk informasi lebih lanjut, lihat [[Keamanan dan privasi]].
 8. Setelah Anda mengunggah ulang data dengan enkripsi baru, hubungkan kembali ke brankas Sync baru di perangkat lain Anda.

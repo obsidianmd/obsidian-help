@@ -6,11 +6,11 @@ description: O Obsidian Publish oferece um cliente headless para publicar cofres
 ---
 O [[Introdução ao Obsidian Publish|Obsidian Publish]] oferece um cliente sem interface para publicar cofres sem utilizar a aplicação de desktop. Útil para pipelines de CI e fluxos de trabalho automatizados. Publique as suas últimas alterações com uma agenda definida ou como parte de um pipeline de construção.
 
-Instale o [[Publish sem interface|Obsidian Headless]] **(beta aberto)** para interagir com o [[Introdução ao Obsidian Publish|Obsidian Publish]] a partir da linha de comandos sem a aplicação de desktop do Obsidian.
+Instale o [[Obsidian Headless]] **(beta aberto)** para interagir com o [[Introdução ao Obsidian Publish|Obsidian Publish]] a partir da linha de comandos sem a aplicação de desktop do Obsidian.
 
 ## Começo rápido
 
-Instale o [[Publish sem interface|Obsidian Headless]] **(beta aberto)**:
+Instale o [[Obsidian Headless]] **(beta aberto)**:
 
 ```shell
 npm install -g obsidian-headless

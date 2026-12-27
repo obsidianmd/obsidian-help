@@ -21,7 +21,7 @@ A **beágyazás** egy külső tartalomra való hivatkozás helyettesítését je
 
 ## Metaadatok
 
-A metaadatok a [[#tulajdonság|tulajdonságok]] meghatározásának egy módja, amelynél [YAML](https://yaml.org/) vagy [JSON](https://www.json.org/) formátumot adunk a jegyzet elejéhez. Lásd még: [[Tulajdonságok#Tulajdonság formátum|Tulajdonság formátum]].
+A metaadatok a [[#tulajdonság|tulajdonságok]] meghatározásának egy módja, amelynél [YAML](https://yaml.org/) vagy [JSON](https://www.json.org/) formátumot adunk a jegyzet elejéhez. Lásd még: [[Tulajdonságok#Tulajdonságok formátuma|Tulajdonság formátum]].
 
 ## Gráf
 

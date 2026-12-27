@@ -2,7 +2,7 @@
 permalink: plugins/graph
 publish: true
 mobile: true
-description: 'Podgląd grafu to podstawowa wtyczka, która pozwala wizualizować powiązania między notatkami w Twoim sejfie.'
+description: 'Podgląd grafu to wbudowana wtyczka, która pozwala wizualizować powiązania między notatkami w twoim sejfie.'
 ---
 Podgląd grafu to [[Wbudowane wtyczki|wbudowana wtyczka]], która pozwala wizualizować relacje między notatkami w twoim sejfie.
 
@@ -36,7 +36,7 @@ Kliknij **Przywróć ustawienia domyślne** w prawym górnym rogu okna ustawień
 
 Ta sekcja kontroluje, które węzły są wyświetlane na grafie.
 
-- **Wyszukiwarka plików** pozwala filtrować notatki na podstawie wyszukiwanego terminu. Aby dowiedzieć się, jak pisać bardziej zaawansowane zapytania wyszukiwania, zapoznaj się z [[Wyszukiwarka]].
+- **Szukaj plików** pozwala filtrować notatki na podstawie wyszukiwanego terminu. Aby dowiedzieć się, jak pisać bardziej zaawansowane zapytania wyszukiwania, zapoznaj się z [[Wyszukiwarka]].
 - **Tagi** przełącza wyświetlanie tagów na grafie.
 - **Załączniki** przełącza wyświetlanie załączników na grafie.
 - **Tylko istniejące pliki** przełącza wyświetlanie tylko notatek istniejących w twoim sejfie. Ponieważ notatka nie musi istnieć, aby można było utworzyć do niej łącze, opcja ta pomaga ograniczyć graf do notatek, które faktycznie znajdują się w twoim sejfie.
@@ -82,7 +82,7 @@ Notatki i załączniki pojawiają się w kolejności chronologicznej na podstawi
 
 ![[obsidian-graph-view.png#interface]]
 
-## Lokalny graf
+## Graf lokalny
 
 Aby otworzyć lokalny podgląd grafu, użyj polecenia **Otwórz graf lokalny**. Podczas gdy podgląd grafu pokazuje wszystkie notatki w twoim sejfie, lokalny podgląd grafu pokazuje notatki połączone z aktywną notatką.
 

@@ -8,10 +8,10 @@ Obsidian vous permet de migrer facilement vos notes depuis Roam Research en util
 
 ## Exporter vos données depuis Roam Research
 
-1. Dans Roam Research, cliquez sur **Plus d'actions** ( `•••` ) dans le coin supérieur droit, puis sélectionnez **Export All**.
+1. Dans Roam Research, cliquez sur **Plus d'actions** ( `•••` ) dans le coin supérieur droit, puis sélectionnez **Tout exporter**.
    
    ![[Roam-exporting.png#interface]]
-2. Dans **Export Format**, sélectionnez « JSON », puis cliquez sur **Export All** pour télécharger une archive contenant vos notes.
+2. Dans **Format d'exportation**, sélectionnez « JSON », puis sélectionnez **Tout exporter** pour télécharger une archive contenant vos notes.
 
 ## Importer vos données Roam Research dans Obsidian
 
@@ -20,13 +20,13 @@ Vous aurez besoin du module officiel Obsidian [[Importer]], que vous pouvez [ins
 1. Ouvrez les **[[Paramètres]]**.
 2. Allez dans **Modules complémentaires** et [installez Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Activez le module Importer.
-4. Ouvrez le module **Importer** en utilisant la palette de commandes ou l'icône du ruban.
-5. Sous **File format**, choisissez **Roam Research (.json).**
+4. Ouvrez Importer dans les Paramètres ou en utilisant la [[Palette de commandes]].
+5. Sous **Format de fichier**, choisissez **Roam Research (.json).**
 6. Sélectionnez l'emplacement de votre fichier `.json`.
-7. Sous **Output folder**, choisissez où vos fichiers doivent être importés.
-8. Si vous souhaitez également importer les pièces jointes, activez **Download all attachments**.
-9. Sélectionnez **Import** pour examiner le modèle généré et prévisualiser des exemples de vos pages.
-10. Sélectionnez **Import** à nouveau et attendez que l'importation soit terminée.
+7. Sous **Dossier de destination**, choisissez où vos fichiers doivent être importés.
+8. Si vous souhaitez également importer les pièces jointes, activez **Télécharger toutes les pièces jointes**.
+9. Sélectionnez **Importer** pour examiner le modèle généré et prévisualiser des exemples de vos pages.
+10. Sélectionnez **Importer** à nouveau et attendez que l'importation soit terminée.
 
 ![[Roam-Importer-importing.png]]
 

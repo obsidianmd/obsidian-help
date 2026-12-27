@@ -1173,3 +1173,131 @@ translation=דרישות
 [heading.skills/Privacy]
 original=Privacy
 translation=פרטיות
+
+[heading.connectors/Install]
+original=Install
+translation=התקנה
+
+[heading.connectors/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode, וסוכנים אחרים
+
+[heading.connectors/Included skills]
+original=Included skills
+translation=כישורים כלולים
+
+[heading.connectors/Requirements]
+original=Requirements
+translation=דרישות
+
+[heading.connectors/Privacy]
+original=Privacy
+translation=פרטיות
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=מיקומים
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=התאמה אישית של מיקומים
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=שימוש בתבנית בעת שיתוף
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=ווידג'טים למסך נעילה ומרכז בקרה
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=ווידג'טים למסך הבית
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=התאמה אישית של ווידג'טים
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=הוספת ווידג'ט
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=ווידג׳טים
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=לכידה קולית
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=הגדרות לכידה קולית
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=שפות נתמכות
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=ווידג׳טים ואריחי הגדרות מהירות
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=מיקומי לכידה
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=תבניות לכידה מהירה
+
+[heading.keyboard/Editor toolbar]
+original=Editor toolbar
+translation=סרגל הכלים של העורך
+
+[heading.keyboard/Contextual options]
+original=Contextual options
+translation=אפשרויות לפי הקשר
+
+[heading.keyboard/Customize the editor toolbar]
+original=Customize the editor toolbar
+translation=התאמה אישית של סרגל הכלים של העורך
+
+[heading.keyboard/Customize the command list]
+original=Customize the command list
+translation=התאמה אישית של רשימת הפקודות
+
+[heading.keyboard/Switch keyboards]
+original=Switch keyboards
+translation=מעבר בין מקלדות
+
+[heading.keyboard/Formatting keyboard]
+original=Formatting keyboard
+translation=מקלדת העיצוב
+
+[heading.keyboard/Select text]
+original=Select text
+translation=בחירת טקסט
+
+[heading.keyboard/Edit tables]
+original=Edit tables
+translation=עריכת טבלאות
+
+[heading.navigation/Header]
+original=Header
+translation=כותרת עליונה
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=סרגל הניווט
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=סרגלי צד
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=החלפת כרטיסיות
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=מעבר כרטיסיות

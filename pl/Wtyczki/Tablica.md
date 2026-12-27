@@ -50,7 +50,7 @@ Aby przekonwertować kartę tekstową na plik:
 
 ### Dodawanie kart z notatek
 
-Aby dodać notatkę ze sejfu do tablicy:
+Aby dodać notatkę z sejfu do tablicy:
 
 1. Wybierz lub przeciągnij ikonę dokumentu na dole tablicy.
 2. Wybierz notatkę, którą chcesz dodać.
@@ -66,7 +66,7 @@ Aby wyświetlić tylko część notatki na karcie, kliknij prawym przyciskiem my
 
 ### Dodawanie kart z multimediów
 
-Aby dodać multimedia ze sejfu do tablicy:
+Aby dodać multimedia z sejfu do tablicy:
 
 1. Wybierz lub przeciągnij ikonę pliku obrazu na dole tablicy.
 2. Wybierz plik multimedialny, który chcesz dodać.
@@ -108,7 +108,7 @@ Aby wrócić do domyślnego widoku, ponownie wybierz **Przypnij widok...**, a na
 
 ### Dodawanie kart z folderów
 
-Przeciągnij folder z eksploratora plików, aby dodać wszystkie pliki z tego folderu do tablicy.
+Przeciągnij folder z [[Eksplorator plików|eksploratora plików]], aby dodać wszystkie pliki z tego folderu do tablicy.
 
 ### Edytowanie karty
 
@@ -166,7 +166,7 @@ Aby zachować proporcje podczas zmiany rozmiaru, naciśnij `Shift` podczas zmian
 
 Aby wyrównać kilka kart, zaznacz dwie lub więcej kart. W kontrolkach zaznaczenia wybierz **Wyrównaj**, a następnie wybierz opcję.
 
-- **Wyrównaj do lewej**, **Wyrównaj do środka w pionie** i **Wyrównaj do prawej** ustawiają karty wzdłuż linii pionowej.
+- **Wyrównaj do lewej**, **Wyrównaj do środka w poziomie** i **Wyrównaj do prawej** ustawiają karty wzdłuż linii pionowej.
 - **Wyrównaj do góry**, **Wyrównaj do środka w pionie** i **Wyrównaj do dołu** ustawiają karty wzdłuż linii poziomej.
 - **Rozmieść w rzędzie**, **Rozmieść w kolumnie** i **Rozmieść w siatce** przenoszą karty do wybranego układu.
 - **Rozłóż równo w poziomie** i **Rozłóż równo w pionie** rozmieszczają karty w równych odstępach.
@@ -282,17 +282,18 @@ Aby przesuwać tablicę w pionie i poziomie, co nazywane jest również _panoram
 
 Aby powiększyć tablicę, naciśnij `Space` lub `Ctrl` (lub `Cmd` na macOS) i przewijaj kółkiem myszy. Możesz też wybrać **Powiększ** ![[lucide-plus.svg#icon]] i **Pomniejsz** ![[lucide-minus.svg#icon]] z kontrolek powiększenia w prawym górnym rogu.
 
-#### Dopasuj do podglądu
+#### Dopasuj do ekranu
 
-Aby powiększyć tablicę tak, aby każdy element był widoczny, wybierz **Dopasuj do ekranu** ![[lucide-maximize.svg#icon]]. Możesz też użyć skrótu klawiszowego `Shift+1`.
+Aby dostosować powiększenie tablicy tak, aby każdy element był widoczny, wybierz **Dopasuj do ekranu** ![[lucide-maximize.svg#icon]]. Możesz też użyć skrótu klawiszowego `Shift+1`.
 
 #### Dopasuj do zaznaczenia
 
-Aby powiększyć tablicę tak, aby wszystkie zaznaczone elementy były widoczne, kliknij prawym przyciskiem myszy zaznaczoną kartę, a następnie wybierz **Dopasuj do zaznaczenia**. Możesz też użyć skrótu klawiszowego `Shift+2`.
+Aby dostosować powiększenie tablicy tak, aby wszystkie zaznaczone elementy były widoczne, kliknij prawym przyciskiem myszy zaznaczoną kartę, a następnie wybierz **Dopasuj do zaznaczenia**. Możesz też użyć skrótu klawiszowego `Shift+2`.
 
-#### Zresetuj przybliżenie
+#### Przywróć domyślne powiększenie
 
-Aby przywrócić domyślny stopień przybliżenia, wybierz **Zresetuj przybliżenie** w kontrolkach powiększenia w prawym górnym rogu.
+Aby przywrócić domyślny poziom powiększenia, wybierz **Przywróć domyślne powiększenie** w kontrolkach powiększenia w prawym górnym rogu.
+
 
 ### Przejdź do grupy
 
@@ -314,7 +315,7 @@ Możesz wyeksportować tablicę jako obraz PNG na komputerze. Eksportowanie obra
 2. Otwórz paletę poleceń i wybierz **Tablica: Eksportuj jako obraz**.
 3. Wybierz ustawienia.
     - **Widoczny obszar** określa, co wyeksportować. Wybierz **Cała tablica** dla całej tablicy lub **Tylko widoczny obszar** dla części, którą aktualnie widzisz.
-    - **Przybliżenie** określa jakość obrazu. Większe przybliżenie tworzy większy, ostrzejszy obraz. Okno dialogowe pokazuje szacowany rozmiar obrazu.
+    - **Powiększenie** określa jakość obrazu. Większe powiększenie tworzy większy, ostrzejszy obraz. Okno dialogowe pokazuje szacowany rozmiar obrazu.
     - **Pokaż logo** dodaje logo Obsidian w lewym dolnym rogu. Ta opcja jest domyślnie włączona.
     - **Tryb prywatny** ukrywa cały tekst na tablicy. Ta opcja jest domyślnie wyłączona.
 4. Wybierz **Zapisz**.
@@ -346,7 +347,7 @@ Po otwarciu tablicy na telefonie lub tablecie Obsidian wyświetla trzy wskazówk
 
 ### Otwieranie menu tablicy
 
-Kliknij i przytrzymaj pusty obszar tablicy. Menu zawiera następujące elementy.
+Dotknij i przytrzymaj pusty obszar tablicy. Menu zawiera następujące elementy.
 
 - **Dodaj kartę** dodaje kartę tekstową.
 - **Dodaj notatkę z sejfu** dodaje notatkę z sejfu.
@@ -369,13 +370,13 @@ Stuknij kartę, aby ją zaznaczyć. Nad kartą pojawi się pasek narzędzi.
 
 - **Usuń** ![[lucide-trash-2.svg#icon]] usuwa kartę.
 - **Ustaw kolor** ![[lucide-palette.svg#icon]] zmienia kolor karty.
-- **Dopasuj do zaznaczenia** przybliża tablicę do karty.
+- **Dopasuj do zaznaczenia** dopasowuje widok do karty.
 - **Edytuj** ![[lucide-square-pen.svg#icon]] edytuje kartę.
 
 ### Przenoszenie karty
 
 1. Stuknij kartę, aby ją zaznaczyć.
-2. Kliknij i przytrzymaj zaznaczoną kartę, a następnie przeciągnij ją na nową pozycję.
+2. Dotknij i przytrzymaj zaznaczoną kartę, a następnie przeciągnij ją na nową pozycję.
 
 ### Zmiana rozmiaru karty
 
@@ -384,9 +385,9 @@ Stuknij kartę, aby ją zaznaczyć. Nad kartą pojawi się pasek narzędzi.
 
 ### Otwieranie menu karty
 
-Kliknij i przytrzymaj kartę. Menu zawiera następujące elementy.
+Dotknij i przytrzymaj kartę. Menu zawiera następujące elementy.
 
-- **Dopasuj do zaznaczenia** przybliża tablicę do karty.
+- **Dopasuj do zaznaczenia** dopasowuje widok do karty.
 - **Edytuj** edytuje kartę.
 - **Zapisz jako plik...** konwertuje kartę tekstową na notatkę.
 - **Duplikuj** tworzy kopię karty.
@@ -415,7 +416,7 @@ Aby usunąć etykietę, stuknij linię, a następnie wybierz **Usuń etykietę**
 
 ### Otwieranie menu linii
 
-Kliknij i przytrzymaj linię łączącą dwie karty. Menu zawiera następujące elementy.
+Dotknij i przytrzymaj linię łączącą dwie karty. Menu zawiera następujące elementy.
 
 - **Edytuj etykietę** dodaje lub zmienia etykietę linii.
 - **Przejdź po połączeniu** przenosi tablicę do karty na przeciwległym końcu linii.
@@ -439,7 +440,7 @@ Aby usunąć połączenie, użyj jednej z metod.
 
 Aby utworzyć grupę:
 
-1. Kliknij i przytrzymaj pusty obszar tablicy.
+1. Dotknij i przytrzymaj pusty obszar tablicy.
 2. Wybierz **Utwórz grupę**.
 3. Przeciągnij krawędzie grupy, aby zmienić jej rozmiar.
 
@@ -451,8 +452,8 @@ Aby zmienić nazwę grupy, stuknij dwukrotnie jej nazwę. Otworzy się klawiatur
 
 Kontrolki po prawej stronie tablicy zmieniają podgląd i ustawienia.
 
-- **Powiększ** i **Pomniejsz** zmieniają poziom przybliżenia.
-- **Zresetuj przybliżenie** przywraca domyślny poziom przybliżenia.
+- **Powiększ** i **Pomniejsz** zmieniają poziom powiększenia.
+- **Przywróć domyślne powiększenie** przywraca domyślny poziom powiększenia.
 - **Dopasuj do ekranu** wyświetla każdą kartę na tablicy.
 - **Cofnij** i **Ponów** cofają lub ponawiają ostatnią zmianę.
 - **Ustawienia tablic** zawiera opcje **Przyciągaj do siatki**, **Przyciągaj do elementów** i **Tylko do odczytu**.

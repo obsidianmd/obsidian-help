@@ -8,7 +8,7 @@ aliases:
 ---
 Folosiți explicații pentru a include conținut suplimentar fără a întrerupe fluxul notelor dvs.
 
-Pentru a crea o explicație, adăugați `[!info]` pe primul rând al unui citat, unde `info` este _identificatorul de tip_. Identificatorul de tip determină aspectul și comportamentul explicației. Pentru a vedea toate tipurile disponibile, consultați [[#Supported types]]. Explicațiile sunt de asemenea acceptate nativ pe [[Introducere în Obsidian Publish|Obsidian Publish]].
+Pentru a crea o explicație, adăugați `[!info]` pe primul rând al unui citat, unde `info` este _identificatorul de tip_. Identificatorul de tip determină aspectul și comportamentul explicației. Pentru a vedea toate tipurile disponibile, consultați [[#Tipuri acceptate]]. Explicațiile sunt de asemenea acceptate nativ pe [[Introducere în Obsidian Publish|Obsidian Publish]].
 
 ```markdown
 > [!info] Here's a callout title
@@ -134,7 +134,7 @@ Puteți folosi mai multe tipuri de explicații și alias-uri. Fiecare tip vine c
 
 Pentru a folosi aceste stiluri implicite, înlocuiți `info` din exemple cu oricare dintre aceste tipuri, precum `[!tip]` sau `[!warning]`. Tipurile de explicații pot fi schimbate și făcând clic dreapta pe o explicație în modul Live Preview.
 
-Cu excepția cazului în care [[#Customize callouts|le personalizați]], orice tip neacceptat revine implicit la tipul `note`. Identificatorul de tip nu ține cont de majuscule și minuscule.
+Cu excepția cazului în care [[#Personalizați explicațiile|le personalizați]], orice tip neacceptat revine implicit la tipul `note`. Identificatorul de tip nu ține cont de majuscule și minuscule.
 
 > [!note]
 > ```md

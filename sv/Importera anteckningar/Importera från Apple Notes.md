@@ -12,14 +12,18 @@ För närvarande stöder Importerare bara migrering från Apple Notes på macOS.
 Du behöver det officiella Obsidian-tillägget [[Importerare]], som du kan [installera här](obsidian://show-plugin?id=obsidian-importer).
 
 1. Öppna **[[Inställningar]]**.
-2. Gå till **Gemenskapstillägg** och [installera Importerare](obsidian://show-plugin?id=obsidian-importer).
+2. Gå till **Användartillägg** och [installera Importerare](obsidian://show-plugin?id=obsidian-importer).
 3. Aktivera Importerare-tillägget.
-4. Öppna **Importerare**-tillägget med kommandopaletten eller ribbon-ikonen.
+4. Öppna Importerare i Inställningar eller via [[Kommandopalett|kommandopaletten]].
 5. Under **Filformat** välj **Apple Notes**.
 6. Klicka på **Importera**.
 7. Klicka på **Öppna** i popupen som visas med titeln `Select the "group.com.apple.notes" folder to allow Obsidian to read Apple Notes data`.
-8. Vänta tills importen är klar.
-9. Du är klar!
+8. Granska den genererade mallen och förhandsgranska exempel från dina anteckningar.
+9. Klicka på **Importera** och vänta tills importen är klar.
+
+## Anpassa importerade anteckningar
+
+Innan importen börjar visar Importerare en förhandsgranskning som genereras från ditt urval i Apple Notes. Du kan redigera den genererade mallen, egenskaperna och anteckningens namn, eller välja en Markdown-mall från ditt valv. Se [[Mallar för Importer]].
 
 ## Innehåll som stöds
 
@@ -36,11 +40,14 @@ Apple lagrar skanningar i olika format beroende på hur de skapades. För att be
 * Skanningar som skapats eller visats på nyare versioner av macOS eller iOS exporteras vanligtvis som beskurna bilder.
 * Skanningar som har redigerats med funktionerna som introducerades i iOS 17 exporteras vanligtvis som PDF:er.
 
-## Alternativa exportmetoder
+## Mallar
 
-Apple erbjuder inget inbyggt alternativ för att exportera dina anteckningar. Dock finns det flera tredjepartsverktyg som [Exporter](https://apps.apple.com/us/app/exporter/id1099120373) av Chintan Ghate. Observera att de flesta verktyg är begränsade i vilken data de exporterar från Apple Notes och kanske inte ger den mest kompatibla utdatan. Dessa verktyg fungerar bäst om dina Apple Notes främst består av text och har få bilagor eller specialfunktioner som teckningar och skanningar.
+Använd [[Mallar för Importer]] för att konfigurera exakt hur dina Apple Notes-data importeras.
 
-Beroende på vilket verktyg du använde kan exporten vara i Markdown-format eller HTML-format. Följ instruktionerna baserat på filformatet du exporterade till:
+![[Mallar för Importer#Variabler]]
 
-- [[Importera HTML-filer]]
-- [[Importera Markdown-filer]]
+Apple Notes tillhandahåller dessutom följande variabel.
+
+| Variabel       | Beskrivning                   |
+| -------------- | ----------------------------- |
+| `{{isPinned}}` | Om anteckningen är fäst.      |

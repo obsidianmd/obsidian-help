@@ -8,28 +8,13 @@
  *   npx tsx scripts/translate-locale.ts <locale> --dry-run               # preview only
  *   npx tsx scripts/translate-locale.ts <locale> --file <rel-path>       # translate a single file
  *
- * Requires scripts/llm-config.json:
- * {
- *   "apiEndpoint": "https://api.anthropic.com/v1/messages",
- *   "apiKey": "sk-ant-...",
- *   "model": "claude-opus-4-6",
- *   "termsPath": "../../obsidian-translations/terms.txt",
- *   "delayMs": 1000
- * }
+ * Requires OPENAI_API_KEY, ANTHROPIC_API_KEY, LLM_PROVIDER=codex, or scripts/llm-config.json.
  */
 
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
-
-// Load .env from repo root
-const envPath = path.resolve(import.meta.dirname, "../.env");
-if (fs.existsSync(envPath)) {
-  for (const line of fs.readFileSync(envPath, "utf8").split("\n")) {
-    const m = line.match(/^([^#=]+)=(.*)$/);
-    if (m) process.env[m[1].trim()] = m[2].trim();
-  }
-}
+import { type LLMConfig, loadLLMConfig, callLLM, isOutOfCredit } from "./llm.ts";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const SCRIPTS_DIR = import.meta.dirname;
@@ -58,38 +43,6 @@ const enDir = path.join(ROOT, "en");
 const localeDir = path.join(ROOT, locale);
 const headingsTxtPath = path.join(localeDir, "headings.txt");
 const filenamesTxtPath = path.join(localeDir, "filenames.txt");
-
-// ─── Config ──────────────────────────────────────────────────────────────────
-
-interface LLMConfig {
-  apiEndpoint: string;
-  apiKey: string;
-  model: string;
-  termsPath?: string;
-  delayMs?: number;
-}
-
-function loadConfig(): LLMConfig {
-  const configPath = path.join(SCRIPTS_DIR, "llm-config.json");
-  const file: Partial<LLMConfig> = fs.existsSync(configPath)
-    ? JSON.parse(fs.readFileSync(configPath, "utf8"))
-    : {};
-
-  const config: LLMConfig = {
-    apiEndpoint: process.env.LLM_API_ENDPOINT ?? file.apiEndpoint ?? "https://api.anthropic.com/v1/messages",
-    apiKey: process.env.ANTHROPIC_API_KEY ?? file.apiKey ?? "",
-    model: process.env.LLM_MODEL ?? file.model ?? "claude-opus-4-6",
-    termsPath: file.termsPath,
-    delayMs: file.delayMs,
-  };
-
-  if (!config.apiKey) {
-    console.error("No API key found. Set ANTHROPIC_API_KEY env var or add apiKey to scripts/llm-config.json.");
-    process.exit(1);
-  }
-
-  return config;
-}
 
 // ─── headings.txt ─────────────────────────────────────────────────────────────
 // Format: INI-style, one section per heading entry.
@@ -389,31 +342,6 @@ const LANGUAGE_NAMES: Record<string, string> = {
   ar: "Arabic", da: "Danish", vi: "Vietnamese", km: "Khmer", id: "Indonesian",
 };
 
-async function callLLM(config: LLMConfig, systemPrompt: string, userMessage: string): Promise<string> {
-  const response = await fetch(config.apiEndpoint, {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-      "x-api-key": config.apiKey,
-      "anthropic-version": "2023-06-01",
-    },
-    body: JSON.stringify({
-      model: config.model,
-      max_tokens: 16384,
-      system: systemPrompt,
-      messages: [{ role: "user", content: userMessage }],
-    }),
-  });
-
-  if (!response.ok) {
-    const err = await response.text();
-    throw new Error(`LLM API error ${response.status}: ${err}`);
-  }
-
-  const result = await response.json() as { content: Array<{ text: string }> };
-  return result.content[0].text;
-}
-
 const LANGUAGE_NOTES: Record<string, string> = {
   de: "Use informal 'du' (not formal 'Sie') throughout. This matches the voice used on the Obsidian main website. Use 'du/dir/dein/deine' for second-person address, and informal verb conjugations (e.g. 'kannst du', 'klicke', 'wähle', 'öffne'). Never use 'Sie/Ihnen/Ihr/Ihre'. Target register: calm, practical documentation voice — direct and clear, not chatty or formal.",
   ko: "Use 해요체 (endings: -아요/어요/해요/이에요/예요). This is modern Korean product documentation — polite, practical, and low-emotion. Do NOT use 합니다체 (-습니다/-ㅂ니다). Do NOT use chatty, blog-style, or marketing-style Korean either. Target register: calm docs voice, like a well-written product manual in 해요체.",
@@ -531,7 +459,7 @@ async function translateFile(
   console.log(`  Translating  ${file.relPath}`);
   if (dryRun) return;
 
-  const raw = await callLLM(config, systemPrompt, enContent.trim());
+  const raw = await callLLM(config, systemPrompt, enContent.trim(), 32768);
   await saveTranslated(file, raw, enContent, headingsMap, basenameToPermalink, enToLocale);
 }
 
@@ -622,7 +550,7 @@ async function translateDescriptionFields(files: FileInfo[], config: LLMConfig):
       continue;
     }
 
-    const raw = await callLLM(config, "You are a professional translator.", userMsg);
+    const raw = await callLLM(config, "You are a professional translator.", userMsg, 32768);
     const translated = raw.split("\n").filter(l => /^\d+\./.test(l.trim()));
     for (let i = 0; i < entries.length && i < translated.length; i++) {
       const frDesc = translated[i].replace(/^\d+\.\s*/, "").trim();
@@ -640,9 +568,17 @@ async function translateDescriptionFields(files: FileInfo[], config: LLMConfig):
 }
 
 async function main() {
-  const config = loadConfig();
-  const termsPath = config.termsPath
-    ? path.resolve(SCRIPTS_DIR, config.termsPath)
+  const config = loadLLMConfig();
+  if (!config) {
+    console.error("No LLM configured. Set OPENAI_API_KEY, ANTHROPIC_API_KEY, LLM_PROVIDER=codex, or add apiKey to scripts/llm-config.json.");
+    process.exit(1);
+  }
+  const configPath = path.join(SCRIPTS_DIR, "llm-config.json");
+  const fileTermsPath = fs.existsSync(configPath)
+    ? (JSON.parse(fs.readFileSync(configPath, "utf8")) as { termsPath?: string }).termsPath
+    : undefined;
+  const termsPath = fileTermsPath
+    ? path.resolve(SCRIPTS_DIR, fileTermsPath)
     : path.resolve(ROOT, "../obsidian-translations/terms.txt");
 
   const glossary = loadGlossary(termsPath, locale);
@@ -682,7 +618,7 @@ async function main() {
       console.log(`  Editing  ${file.relPath}`);
       if (dryRun) { done++; continue; }
       try {
-        const raw = await callLLM(config, editPrompt, file.content.trim());
+        const raw = await callLLM(config, editPrompt, file.content.trim(), 32768);
         const newRaw = matter.stringify("\n" + raw.trim() + "\n", file.frontmatter, { lineWidth: -1 } as any);
         fs.writeFileSync(file.absPath, newRaw, "utf8");
         done++;
@@ -724,6 +660,7 @@ async function main() {
 
   // ── Translate ──
   let done = 0;
+  let outOfCredit = false;
   const translated: FileInfo[] = [];
   for (const file of toTranslate) {
     const enContent = enFiles.get(file.permalink)?.content ?? "";
@@ -743,6 +680,12 @@ async function main() {
       done++;
     } catch (err) {
       console.error(`  ERROR  ${file.relPath}: ${err}`);
+      if (isOutOfCredit(err)) {
+        console.error(`\nStopping: out of LLM credit or usage limit reached`);
+        outOfCredit = true;
+        process.exitCode = 1;
+        break;
+      }
     }
 
     if (!dryRun && done < toTranslate.length) {
@@ -757,7 +700,7 @@ async function main() {
   }
 
   // ── Translate descriptions for just-translated files ──
-  if (translated.length > 0) {
+  if (translated.length > 0 && !outOfCredit) {
     await translateDescriptionFields(translated, config);
   }
 

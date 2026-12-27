@@ -338,7 +338,7 @@ Zahrňte ikony a obrázky, keď uľahčujú vysvetlenie vecí, ktoré je ťažk�
 
 - Obrázky by mali byť vo formáte `.png` alebo `.svg`.
 - Ak obrázok vyzerá v poznámke príliš veľký, zmenšite ho mimo Obsidian alebo upravte jeho rozmery podľa popisu v [[Vkladanie súborov#Vloženie obrázka do poznámky|vložení obrázka do poznámky]].
-- V ojedinelých prípadoch môžete umiestniť obzvlášť veľké alebo zložité obrázky do [[Popisy#Zbaliteľné popisy|zbaleného zvýrazneného bloku]].
+- V ojedinelých prípadoch môžete umiestniť obzvlášť veľké alebo zložité obrázky do [[Popisy#Zbaliteľné zvýraznené bloky|zbaleného zvýrazneného bloku]].
 - Pre vyskakovacie okná alebo modálne okná by obrázok mal zobrazovať celé okno aplikácie Obsidian.
  ![[Style-guide-modal-example.png#interface]]
 
@@ -434,7 +434,7 @@ Nefunkčné odkazy môžete skontrolovať pomocou [[Komunitné pluginy|komunitn�
 
 Táto dokumentácia sa upravuje na GitHube a hostuje online prostredníctvom [[Úvod do Obsidian Publish|Obsidian Publish]], ktorý zahŕňa [[Náhľady odkazov na sociálnych sieťach#Popis|popisy]] pre sociálne karty a ďalšie [[SEO]] prvky.
 
-Ak stránka, na ktorej pracujete, nemá [[Vlastnosti|vlastnosť]] `description`, pridajte ju prosím. Popis by mal mať 150 znakov alebo menej a poskytovať objektívny súhrn obsahu stránky.
+Ak stránka, na ktorej pracujete, nemá [[Úprava a formátovanie/Vlastnosti|vlastnosť]] `description`, pridajte ju prosím. Popis by mal mať 150 znakov alebo menej a poskytovať objektívny súhrn obsahu stránky.
 
 **Dobre**: Naučte sa vytvárať šablóny, ktoré automaticky zachytávajú a organizujú metadáta webových stránok pomocou Web Clipper.
 **Mohlo by sa vylepšiť**: Naučte sa, ako vytvárať šablóny, ktoré automaticky zachytávajú a organizujú metadáta z webových stránok pomocou Web Clipper.

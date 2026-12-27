@@ -15,7 +15,7 @@ Vous aurez besoin du module officiel Obsidian [[Importer]], que vous pouvez [ins
 1. Ouvrez les **[[Paramètres]]**.
 2. Allez dans **Modules complémentaires** et [installez Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Activez le module Importer.
-4. Ouvrez le module **Importer** en utilisant la palette de commandes ou l'icône du ruban.
+4. Ouvrez Importer dans les Paramètres ou en utilisant la [[Palette de commandes]].
 5. Sous **Format de fichier**, choisissez **Apple Notes**.
 6. Sélectionnez **Importer**.
 7. Sélectionnez **Ouvrir** dans la fenêtre contextuelle intitulée `Select the "group.com.apple.notes" folder to allow Obsidian to read Apple Notes data`.

@@ -6,7 +6,7 @@ description: 'Az Obsidian Sync egy fej nélküli (headless) klienst kínál a t�
 ---
 Az [[Bevezetés az Obsidian Sync használatába|Obsidian Sync]] fej nélküli klienst kínál széfek szinkronizálásához az asztali alkalmazás használata nélkül. Hasznos CI pipeline-okhoz, ügynökökhöz és automatizált munkafolyamatokhoz. Szinkronizálja a legújabb változásokat, vagy tartsa a fájlokat folyamatosan naprakészen.
 
-Telepítse az [[Fej nélküli Sync|Obsidian Headless-t]] **(nyílt béta)**, hogy parancssorból kommunikáljon az [[Bevezetés az Obsidian Sync használatába|Obsidian Sync-kel]] az Obsidian asztali alkalmazás nélkül. A Fej nélküli Sync ugyanazokat a [[Biztonság és adatvédelem|titkosítási és adatvédelmi megoldásokat]] használja, mint az asztali alkalmazás, beleértve a végpontok közötti titkosítást.
+Telepítse az [[Obsidian Headless|Obsidian Headless-t]] **(nyílt béta)**, hogy parancssorból kommunikáljon az [[Bevezetés az Obsidian Sync használatába|Obsidian Sync-kel]] az Obsidian asztali alkalmazás nélkül. A Fej nélküli Sync ugyanazokat a [[Biztonság és adatvédelem|titkosítási és adatvédelmi megoldásokat]] használja, mint az asztali alkalmazás, beleértve a végpontok közötti titkosítást.
 
 ## Gyors indítás
 
@@ -14,7 +14,7 @@ Telepítse az [[Fej nélküli Sync|Obsidian Headless-t]] **(nyílt béta)**, hog
 > 1. Mindig készítsen biztonsági mentést az adatairól a kezdés előtt, arra az esetre, ha valami váratlan történne.
 > 2. Ne használja *egyszerre* az asztali alkalmazás Sync-jét és a Fej nélküli Sync-et ugyanazon az eszközön, mert ez adatkonfliktusokat okozhat. Eszközönként csak egy szinkronizálási módszert használjon.
 
-Telepítse az [[Fej nélküli Sync|Obsidian Headless-t]] **(nyílt béta)**:
+Telepítse az [[Obsidian Headless|Obsidian Headless-t]] **(nyílt béta)**:
 
 ```shell
 npm install -g obsidian-headless

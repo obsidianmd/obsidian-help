@@ -7,14 +7,14 @@ Apenas as notas que escolher publicar são enviadas para os servidores do Obsidi
 
 ## Proteção por palavra-passe
 
-Para um controlo de acesso melhorado no seu site publish, aplique uma palavra-passe ao site. Os visitantes serão solicitados a introduzir uma palavra-passe ao tentar aceder ao mesmo. Se decidir remover a palavra-passe do site mais tarde, todo o site voltará a ficar visível para o público.
+Para um controlo de acesso melhorado no seu site publicado, aplique uma palavra-passe ao site. Será pedida uma palavra-passe aos visitantes quando tentarem aceder ao site. Se decidir remover a palavra-passe do site mais tarde, todo o site voltará a ficar visível para o público.
 
 > [!warning] A proteção individual por palavra-passe para notas publicadas não é atualmente suportada.
 
 ### Adicionar uma palavra-passe ao site
 
-1. Na barra de ferramentas, à esquerda da janela da aplicação, clique em **Publicar alterações** ![[lucide-send.svg#icon]].
-2. Na caixa de diálogo **Publicar alterações**, clique em **Mudar configurações do site** ![[lucide-cog.svg#icon]].
+1. Abra a [[Paleta de comando|paleta de comandos]] e execute **Publicar: Publicar alterações**.
+2. Na caixa de diálogo **Publicar alterações**, clique em **Mudar opções do site** ![[lucide-cog.svg#icon]].
 3. Em **Outras definições do site**, junto a **Palavras-passe**, clique em **Gerir**.
 4. Clique em **Nova palavra-passe**.
 5. Em **Palavra-passe**, introduza uma palavra-passe para o seu site.
@@ -23,8 +23,8 @@ Para um controlo de acesso melhorado no seu site publish, aplique uma palavra-pa
 
 ### Remover uma palavra-passe do site
 
-1. Na barra de ferramentas, à esquerda da janela da aplicação, clique em **Publicar alterações** ![[lucide-send.svg#icon]].
-2. Na caixa de diálogo **Publicar alterações**, clique em **Mudar configurações do site** ![[lucide-cog.svg#icon]].
+1. Abra a [[Paleta de comando|paleta de comandos]] e execute **Publicar: Publicar alterações**.
+2. Na caixa de diálogo **Publicar alterações**, clique em **Mudar opções do site** ![[lucide-cog.svg#icon]].
 3. Em **Outras definições do site**, junto a **Palavras-passe**, clique em **Gerir**.
 5. Clique no ícone de cruz junto à palavra-passe que pretende eliminar.
 
@@ -37,15 +37,15 @@ Como proprietário do site, é responsável por cumprir o RGPD e as regulamenta�
 
 ## Acesso
 
-O Obsidian contrata a [Cloudflare](https://www.cloudflare.com) para fornecer alojamento de sites para os nossos sites Publish. Os servidores estão alojados em São Francisco, CA.
+O Obsidian contrata a [Cloudflare](https://www.cloudflare.com) para fornecer alojamento para os nossos sites do Obsidian Publish. Os servidores estão alojados em São Francisco, CA.
 
 ### Gerir o acesso ao Obsidian Publish na sua rede
 
 Para regular o acesso ao Obsidian Publish na sua rede, precisa de gerir os seguintes domínios:
 
-- Frontend: `publish.obsidian.md`
-- Backend: `publish-main.obsidian.md`
+- Interface: `publish.obsidian.md`
+- Serviços de servidor: `publish-main.obsidian.md`
 
-Adicionalmente, os serviços de backend utilizam os seguintes subdomínios: `publish-xx.obsidian.md`, onde `xx` é um número entre `1 - 100`.
+Adicionalmente, os serviços de servidor utilizam os seguintes subdomínios: `publish-xx.obsidian.md`, onde `xx` é um número entre `1 - 100`.
 
 > [!tip] Se o seu sistema de firewall o suportar, recomendamos adicionar à lista de permissões `publish-*.obsidian.md` para acomodar a nossa expansão contínua de subdomínios.

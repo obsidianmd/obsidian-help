@@ -55,7 +55,7 @@ Meeting notes (Conflicted copy MyMacBook2 202411281430).md
 Tệp xung đột chứa các thay đổi từ thiết bị nơi xung đột được phát hiện. Tệp gốc giữ phiên bản từ xa. Bạn có thể so sánh cả hai tệp và hợp nhất nội dung theo cách thủ công.
 
 > [!info]+ Kiểm tra nhật ký đồng bộ hóa
-> Để kiểm tra khi nào xung đột xảy ra, hãy mở [[Biểu tượng và thông báo trạng thái#Hoạt động đồng bộ hóa|Nhật ký đồng bộ hóa]]. Lọc theo "Merge Conflicts" hoặc tìm kiếm "Conflict".
+> Để kiểm tra khi nào xung đột xảy ra, hãy mở [[Biểu tượng và thông báo trạng thái#Nhật ký hoạt động đồng bộ|Nhật ký đồng bộ hóa]]. Lọc theo "Merge Conflicts" hoặc tìm kiếm "Conflict".
 
 ### Sync đã xóa một ghi chú tôi vừa tạo trên hai thiết bị
 
@@ -65,7 +65,7 @@ Nếu bạn tạo một ghi chú cục bộ trên một thiết bị và, trong 
 
 ### Sync không đồng bộ các cập nhật plugin và cài đặt của tôi
 
-Obsidian [[Câu hỏi thường gặp#Obsidian Sync có tải lại trực tiếp cài đặt của tôi không?|không tải lại trực tiếp tất cả cài đặt]]. Sau khi bạn cập nhật cài đặt hoặc plugin, bạn cần khởi động lại Obsidian trên các thiết bị khác để thấy các thay đổi. Trên thiết bị di động, bạn có thể cần buộc thoát ứng dụng.
+Obsidian [[Câu hỏi thường gặp#Obsidian Sync có tải lại cài đặt theo thời gian thực không?|không tải lại trực tiếp tất cả cài đặt]]. Sau khi bạn cập nhật cài đặt hoặc plugin, bạn cần khởi động lại Obsidian trên các thiết bị khác để thấy các thay đổi. Trên thiết bị di động, bạn có thể cần buộc thoát ứng dụng.
 
 > [!example]- Thay đổi chủ đề
 > - Trên thiết bị chính của bạn (thường là máy tính), bạn thay đổi chủ đề về mặc định từ một chủ đề tùy chỉnh.
@@ -84,7 +84,7 @@ Một nguyên nhân phổ biến khác là đồng bộ kép. Điều này xảy
 
 ---
 
-Cuối cùng, điều này có thể xảy ra khi bạn khôi phục một tệp trên một thiết bị, nhưng sau đó nó bị xóa từ thiết bị phụ. Điều này xảy ra khi tên tệp có [[Biểu tượng và thông báo trạng thái#Thông báo đã bỏ qua|ký tự không hợp lệ]].
+Cuối cùng, điều này có thể xảy ra khi bạn khôi phục một tệp trên một thiết bị, nhưng sau đó nó bị xóa từ thiết bị phụ. Điều này xảy ra khi tên tệp có [[Biểu tượng và thông báo trạng thái#Thông báo bỏ qua|ký tự không hợp lệ]].
 
 ## Android
 

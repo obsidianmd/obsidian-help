@@ -56,8 +56,8 @@ const ATTACHMENT_EXTS = new Set([
 const PLACEHOLDER_TARGETS = new Set(["example", "exemple", "beispiel", "örnek"]);
 
 // Matches [[target]], [[target|display]], [[target#heading]], and ![[...]] embeds.
-// Capture groups: 1=bang 2=target 3=#heading 4=|display
-const WIKILINK_RE = /(!?)\[\[([^\]|#]+)(#[^\]|]*)?(\|[^\]]*)?\]\]/g;
+// Capture groups: 1=bang 2=target 3=#heading 4=|display, or \|display in a table
+const WIKILINK_RE = /(!?)\[\[((?:[^\]|#\\]|\\(?!\|))+)(#(?:[^\]|\\]|\\(?!\|))*)?(\\?\|[^\]]*)?\]\]/g;
 
 function slugNormalize(s: string): string {
   return s.toLowerCase().replace(/[-_]/g, " ").replace(/\s+/g, " ").trim();
@@ -331,9 +331,12 @@ function processLocale(locale: string): { fixes: Fix[]; unresolved: Fix[] } {
         // Preserve rendered text by keeping the old target as display text.
         // Not for embeds: there "|" is the size parameter (![[image|500]]),
         // not an alias, so an alias there would be meaningless or harmful.
-        const shownDisplay = bang
-          ? (display ?? "")
-          : (display ? String(display) : `|${target}`);
+        // A bare "|" in a table row, quoted or not, would split the cell.
+        const inTable = /^\s*(?:>\s*)*\|/.test(line);
+        const pipe = inTable ? "\\|" : "|";
+        const shownDisplay = display
+          ? (inTable && String(display).startsWith("|") ? `\\${display}` : String(display))
+          : (bang ? "" : `${pipe}${target}`);
         return `${bang}[[${hit.to}${heading ?? ""}${shownDisplay}]]`;
       });
 

@@ -7,7 +7,7 @@ Ada banyak cara untuk menyeret dan melepas elemen di Obsidian. Ini termasuk tab,
 
 ### Menyeret tab
 
-- Anda dapat [[Tab#Atur tab|mengatur tab]] dan membagi grup tab di area konten utama dan di [[Bilah samping|bilah samping]].
+- Anda dapat [[Tab#Mengatur tab|mengatur tab]] dan membagi grup tab di area konten utama dan di [[Bilah samping|bilah samping]].
 
 ### Sumber penyeretan
 

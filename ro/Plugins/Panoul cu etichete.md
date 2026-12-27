@@ -16,3 +16,17 @@ Modulul oferă următoarele opțiuni:
 - **Expand all** și **Collapse all** extind și restrâng ierarhia etichetelor imbricate.
 
 Poți alege să extinzi sau să restrângi fiecare nivel imbricat separat, dând clic pe săgeata de lângă el.
+
+## Redenumește o etichetă
+
+Când redenumești o etichetă, aceasta este actualizată în fiecare notă, împreună cu toate etichetele imbricate sub ea.
+
+1. Dă clic dreapta pe etichetă sau, pe mobil, apasă lung pe ea.
+2. Selectează **Redenumește**.
+3. Introdu numele nou, apoi apasă `Enter`.
+
+Dacă numele nou există deja, Obsidian îți cere confirmarea înainte de a îmbina cele două etichete.
+
+## Imbrichează o etichetă
+
+Trage o etichetă peste alta pentru a o imbrica sub aceasta. Poți și să dai clic dreapta pe etichetă sau, pe mobil, să apeși lung pe ea, apoi să selectezi **Mută în...**. Alege eticheta părinte sau selectează **Nivel principal** pentru a scoate eticheta din ierarhie. Pentru mai multe informații despre etichetele imbricate, consultă [[Etichete#Etichete imbricate]].

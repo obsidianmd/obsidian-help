@@ -37,7 +37,7 @@ Dziękujemy, że jesteś wczesnym użytkownikiem! Żadna z tych zniżek nie łą
 Jeśli już korzystasz z ceny early bird, składanie wniosku o zniżkę generalnie nie ma sensu. Pamiętaj jednak, że cena early bird jest osobna dla Sync i Publish, więc jeśli nie udało ci się uzyskać ceny early bird dla jednej z usług, nadal możesz złożyć wniosek o zniżkę.
 
 **Co jeśli moja instytucja edukacyjna lub organizacja non-profit nie zapewnia adresu e-mail?**
-W takim przypadku możesz przesłać inne formy weryfikacji, takie jak legitymacja studencka, wyciąg z indeksu lub identyfikator pracownika, do [[Pomoc i wsparcie#Kontakt ze wsparciem Obsidian|wsparcia Obsidian]]. Pamiętaj, aby dołączyć również adres e-mail swojego konta Obsidian. Nasz zespół rozpatrzy twój wniosek i skontaktuje się z tobą. Dziękujemy za cierpliwość!
+W takim przypadku możesz przesłać inne formy weryfikacji, takie jak legitymacja studencka, wyciąg z indeksu lub identyfikator pracownika, do [[Pomoc i wsparcie#Kontakt z pomocą techniczną Obsidian|pomocy technicznej Obsidian]]. Pamiętaj, aby dołączyć również adres e-mail swojego konta Obsidian. Nasz zespół rozpatrzy twój wniosek i skontaktuje się z tobą. Dziękujemy za cierpliwość!
 
 ### Zwroty
 

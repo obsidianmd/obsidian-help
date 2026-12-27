@@ -15,7 +15,7 @@ Der er flere måder at tilføje Markdown-filer til din Obsidian-boks:
 
 ## Importér Markdown-filer med Importer
 
-Brug det officielle [[Importér|Importer-plugin]], når du vil vælge mapper inden for en import, importere et `.zip`-arkiv, standardisere formatering, flytte inline-tags til [[Egenskaber|egenskaber]] eller anvende en skabelon.
+Brug det officielle [[Importér|Importer-plugin]], når du vil vælge mapper inden for en import, importere et `.zip`-arkiv, standardisere formatering, flytte inline-tags til [[Redigering og formatering/Egenskaber|egenskaber]] eller anvende en skabelon.
 
 1. Åbn **[[Indstillinger]] → Fællesskabsplugins**, og [installér Importer](obsidian://show-plugin?id=obsidian-importer).
 2. Aktivér Importer-pluginet.

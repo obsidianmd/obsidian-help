@@ -3,11 +3,11 @@ permalink: import/notion
 cssclasses:
   - soft-embed
 ---
-Obsidian ermöglicht es dir, deine Notizen einfach von Notion zu migrieren, indem du das [[Importprogramm|Importprogramm-Plugin]] verwendest. Dies konvertiert deine Notion-Daten in langlebige Markdown-Dateien, die du offline mit Obsidian und vielen anderen Apps verwenden kannst.
+Obsidian ermöglicht es dir, deine Daten einfach von Notion zu migrieren, indem du die Erweiterung [[Importprogramm]] verwendest. Sie konvertiert deinen Notion-Workspace in langlebige Markdown-Dateien, die du offline mit Obsidian und vielen anderen Apps verwenden kannst.
 
 Obsidian bietet zwei Möglichkeiten, deine Notion-Daten zu importieren:
 
-1. **Notion-Konto (empfohlen)** verbindet sich direkt mit deinem Workspace und ermöglicht es, Datenbanken und Formeln zu bewahren, die in [[Einführung in Bases|Basen]] konvertiert werden. Erfordert ein Notion-Integrationstoken und eine Internetverbindung.
+1. **Notion-Konto (empfohlen)** verbindet sich direkt mit deinem Workspace und ermöglicht es, Datenbanken und Formeln zu bewahren, die in [[Einführung in Bases|Bases]] konvertiert werden. Erfordert ein Notion-Integrationstoken und eine Internetverbindung.
 2. **Datei-Import** verwendet die `.zip`-Exportdateien von Notion. Bewahrt keine Datenbanken, erfordert aber kein API-Token und keine Internetverbindung.
 
 ## Importierte Seiten anpassen
@@ -23,23 +23,23 @@ Um über die API auf deine Notion-Daten zuzugreifen, benötigst du ein Zugriffst
 Das Token ist eine lange Zeichenfolge aus Zahlen und Buchstaben, die typischerweise mit `ntn_...` beginnt und es dir ermöglicht, deine Daten von Notion herunterzuladen.
 
 1. Melde dich in deinem [Notion Connections](https://app.notion.com/developers/connections)-Dashboard an.
-2. Wähle **New connection**.
-	1. Gib deiner Verbindung einen Namen, z. B. „Personal". Jeder Name kann verwendet werden.
-	2. Wähle **Access token** als Authentifizierungsmethode.
-	3. Wähle den Workspace, den du exportieren möchtest, als **Installable in** aus.
+2. Wähle **Neue Verbindung**.
+	1. Gib deiner Verbindung einen Namen, z. B. „Personal“. Jeder Name kann verwendet werden.
+	2. Wähle **Zugriffstoken** als Authentifizierungsmethode.
+	3. Wähle unter **Installierbar in** den Workspace aus, den du exportieren möchtest.
 
 ![[notion-integration.png#interface]]
 
-3. Klicke auf **Create connection**.
-4. Im Tab **Configuration** ist dein API-Token im Feld **Access token** zugänglich.
-5. Wähle **Show** und dann **Copy**.
+3. Klicke auf **Verbindung erstellen**.
+4. Im Tab **Konfiguration** ist dein API-Token im Feld **Zugriffstoken** zugänglich.
+5. Wähle **Anzeigen** und dann **Kopieren**.
 6. Speichere das Token an einem sicheren Ort wie deinem Passwort-Manager.
 
 ![[notion-token.png#interface]]
 
 Als Nächstes gibst du deiner Verbindung Zugriff auf die Notion-Seiten und Datenbanken, die du importieren möchtest.
 
-1. Gehe zum Tab **Content access** der Verbindung, die du gerade erstellt hast.
+1. Gehe zum Tab **Inhaltszugriff** der Verbindung, die du gerade erstellt hast.
 2. Füge die Seiten und Datenbanken hinzu, die du importieren möchtest.
 
 ![[notion-content.png#interface]]
@@ -48,14 +48,14 @@ Du kannst nun deine Daten mit dem Obsidian-Importprogramm konvertieren.
 
 ### Deine Notion-Daten über die API importieren
 
-Du benötigst das offizielle Obsidian-[[Importprogramm]]-Plugin, das du [hier installieren](obsidian://show-plugin?id=obsidian-importer) kannst.
+Du benötigst die offizielle Obsidian-Erweiterung [[Importprogramm]], die du [hier installieren](obsidian://show-plugin?id=obsidian-importer) kannst.
 
 1. Öffne die **[[Einstellungen]]**.
 2. Gehe zu **Community-Erweiterungen** und [installiere das Importprogramm](obsidian://show-plugin?id=obsidian-importer).
-3. Aktiviere das Importprogramm-Plugin.
-4. Öffne das **Importprogramm**-Plugin über die Befehlspalette oder das Werkzeugleisten-Symbol.
-5. Wähle unter **Format** die Option **Notion (API)**.
-6. Klicke unter **API token** auf **Verknüpfen...**, um ein neues Geheimnis hinzuzufügen. Gib als **ID** einen Namen wie `notion` ein, und füge als **Geheimnis** dein **Access token** von Notion ein.
+3. Aktiviere die Erweiterung Importprogramm.
+4. Öffne das Importprogramm in den Einstellungen oder über die [[Befehlspalette]].
+5. Wähle unter **Dateiformat** die Option **Notion (API)**.
+6. Klicke unter **API-Token** auf **Verknüpfen...**, um ein neues Geheimnis hinzuzufügen. Gib als **ID** einen Namen wie `notion` ein, und füge als **Geheimnis** dein **Zugriffstoken** von Notion ein.
 7. Klicke auf **Laden**, um die Datenbanken und Seiten auszuwählen, die du importieren möchtest.
 8. Überprüfe und bearbeite die Import-Optionen.
 9. Wähle **Importieren**, um die generierte Vorlage zu überprüfen und Vorschaubeispiele deiner Seiten anzuzeigen.
@@ -72,7 +72,7 @@ Aufgrund von Einschränkungen der Notion-API sind einige Daten nicht verfügbar 
 
 - Datenbankansichten außer Boards werden nicht importiert, und Boards behalten ihre Filter, Sortierungen oder Untergruppen nicht bei.
 - Bei einem Board, das nach einer Mehrfachauswahl-, Personen- oder Relationseigenschaft gruppiert ist, wird eine Karte mit mehreren Werten in eine einzelne Spalte für diese Wertekombination eingeordnet.
-- [Verknüpfte Datenquellen](https://developers.notion.com/docs/working-with-databases#additional-types-of-databases) werden nicht importiert: *„Die API von Notion unterstützt derzeit keine verknüpften Datenquellen. Wenn du eine Datenbank mit deiner Integration teilst, stelle sicher, dass sie die ursprüngliche Datenquelle enthält!"*
+- [Verknüpfte Datenquellen](https://developers.notion.com/docs/working-with-databases#additional-types-of-databases) werden nicht importiert: *„Die API von Notion unterstützt derzeit keine verknüpften Datenquellen. Wenn du eine Datenbank mit deiner Integration teilst, stelle sicher, dass sie die ursprüngliche Datenquelle enthält!“*
 - `People`-Funktionen: `name()` und `email()`
 - `Text`-Funktionen: `style()` und `unstyle()`
 
@@ -89,12 +89,12 @@ Der Datei-Import ist eine alternative Möglichkeit, deine Notion-Daten zu import
 
 Um deine Daten für den Import vorzubereiten, musst du deinen gesamten Workspace mit dem HTML-Exportformat von Notion exportieren. Wir empfehlen, nicht den Markdown-Export von Notion zu verwenden, da dieser wichtige Daten auslässt. Du musst Administratorzugriff auf den Notion-Workspace haben, um alle Workspace-Inhalte exportieren zu können.
 
-1. Gehe zu **Settings** oben in der Notion-Seitenleiste.
-2. Wähle unter **Workspace** die Option **General**.
-3. Finde und wähle **Export all workspace content**.
-4. Wähle unter **Export format** die Option **HTML**.
-5. Wähle **Include everything**.
-6. Aktiviere **Create folders for subpages**.
+1. Gehe zu **Einstellungen** oben in der Notion-Seitenleiste.
+2. Wähle unter **Workspace** die Option **Allgemein**.
+3. Suche und wähle **Alle Workspace-Inhalte exportieren**.
+4. Wähle unter **Exportformat** die Option **HTML**.
+5. Wähle **Alles einschließen**.
+6. Aktiviere **Ordner für Unterseiten erstellen**.
 7. Du erhältst eine `.zip`-Datei per E-Mail oder direkt im Browser.
 
 ![[notion-export.png#interface]]
@@ -103,15 +103,15 @@ Um deine Daten für den Import vorzubereiten, musst du deinen gesamten Workspace
 
 ### Deine Notion-.zip-Datei importieren
 
-Du benötigst das offizielle Obsidian-[[Importprogramm]]-Plugin, das du [hier installieren](obsidian://show-plugin?id=obsidian-importer) kannst.
+Du benötigst die offizielle Obsidian-Erweiterung [[Importprogramm]], die du [hier installieren](obsidian://show-plugin?id=obsidian-importer) kannst.
 
 1. Öffne die **[[Einstellungen]]**.
 2. Gehe zu **Community-Erweiterungen** und [installiere das Importprogramm](obsidian://show-plugin?id=obsidian-importer).
-3. Aktiviere das Importprogramm-Plugin.
-4. Öffne das **Importprogramm**-Plugin über die Befehlspalette oder das Werkzeugleisten-Symbol.
-5. Wähle unter **Format** die Option **Notion (.zip)**.
+3. Aktiviere die Erweiterung Importprogramm.
+4. Öffne das Importprogramm in den Einstellungen oder über die [[Befehlspalette]].
+5. Wähle unter **Dateiformat** die Option **Notion (.zip)**.
 6. Wähle die `.zip`-Datei mit den Notion-Dateien, die du importieren möchtest. *Es wird empfohlen, alle deine Notion-Daten auf einmal zu importieren, damit interne Links korrekt zugeordnet werden können.*
-7. _Optional_ wähle einen Ordner für den Import. Deine Notion-Seiten und Datenbanken werden in diesem Ordner verschachtelt.
+7. Wähle _optional_ einen Ordner für den Import. Deine Notion-Seiten und Datenbanken werden in diesem Ordner abgelegt.
 8. Aktiviere **Übergeordnete Seiten in Unterordnern speichern**, um die Notion-Struktur beizubehalten. *Beachte, dass du in Notion Inhalte in Ordner schreiben kannst – das ist in Obsidian nicht möglich und diese Seiten werden als Unterseite im Ordner hinzugefügt.*
 9. Wähle **Importieren**, um die generierte Vorlage zu überprüfen und Vorschaubeispiele deiner Seiten anzuzeigen.
 10. Wähle erneut **Importieren** und warte, bis der Import abgeschlossen ist.
@@ -137,6 +137,6 @@ Wenn du diesen Fehler siehst, kannst du die Datei von Notion entpacken und dann 
 
 ## Vorlagen
 
-Verwende [[Importer-Vorlagen|Importprogramm-Vorlagen]], um vollständig zu konfigurieren, wie deine Notion-Daten importiert werden.
+Verwende [[Importer-Vorlagen]], um vollständig zu konfigurieren, wie deine Notion-Daten importiert werden.
 
-![[Importer-Vorlagen#Variables]]
+![[Importer-Vorlagen#Variablen]]

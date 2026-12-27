@@ -21,7 +21,7 @@ Tämä sanasto sisältää yleisen Obsidian-terminologian.
 
 ## Alkulehdet
 
-Alkulehdet ovat tapa määritellä [[#määre|määreitä]] lisäämällä [YAML](https://yaml.org/)- tai [JSON](https://www.json.org/)-muotoista tietoa muistiinpanon alkuun. Katso myös [[Määreet#Määreen muoto|Määreen muoto]].
+Alkulehdet ovat tapa määritellä [[#määre|määreitä]] lisäämällä [YAML](https://yaml.org/)- tai [JSON](https://www.json.org/)-muotoista tietoa muistiinpanon alkuun. Katso myös [[Määreet#Määreiden muoto|Määreen muoto]].
 
 ## Verkko
 
@@ -52,7 +52,7 @@ Markdown on merkintäkieli tekstin muotoiluun ja ensisijainen tiedostomuoto Obsi
 **Lisäosa** laajentaa Obsidiania lisätoiminnoilla.
 
 - [[Sisäänrakennetut lisäosat]] ovat Obsidian-tiimin kirjoittamia ja sisältyvät oletuksena.
-- [[Yhteisön lisäosat]] ovat kolmansien osapuolien kehittäjien kirjoittamia ja ne täytyy [[Yhteisön lisäosat#Yhteisön lisäosan asentaminen|asentaa]] ennen käyttöä.
+- [[Yhteisön lisäosat]] ovat kolmansien osapuolien kehittäjien kirjoittamia ja ne täytyy [[Yhteisön lisäosat#Asenna yhteisön lisäosa|asentaa]] ennen käyttöä.
 
 Voit [rakentaa oman lisäosan](https://docs.obsidian.md/Plugins/Getting+started/Build+a+plugin).
 

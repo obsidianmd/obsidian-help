@@ -12,7 +12,7 @@ Alleen de site-eigenaar heeft een actief abonnement op Obsidian Publish nodig. M
 
 ## Een medewerker toevoegen aan een site
 
-1. Selecteer in de [[Werkbalk]] de optie **Publiceer veranderingen** ![[lucide-send.svg#icon]] of open het [[Opdrachtenpaneel]] en typ **Publish: Publiceer veranderingen...**
+1. Open het [[Opdrachtenpaneel]] en voer de opdracht **Publiceren: Publiceer veranderingen** uit.
 2. Klik in het dialoogvenster **Publiceer veranderingen** op **Verander site-opties** ![[lucide-cog.svg#icon]].
 3. Selecteer naast **Site-samenwerking** de optie **Beheren**.
 4. Voer bij **Gebruiker uitnodigen** het e-mailadres van de medewerker in.
@@ -20,7 +20,7 @@ Alleen de site-eigenaar heeft een actief abonnement op Obsidian Publish nodig. M
 
 ## Een medewerker verwijderen van een site
 
-1. Selecteer in de [[Werkbalk]] de optie **Publiceer veranderingen** ![[lucide-send.svg#icon]] of open het [[Opdrachtenpaneel]] en typ **Publish: Publiceer veranderingen...**
+1. Open het [[Opdrachtenpaneel]] en voer de opdracht **Publiceren: Publiceer veranderingen** uit.
 2. Klik in het dialoogvenster **Publiceer veranderingen** op **Verander site-opties** ![[lucide-cog.svg#icon]].
 3. Selecteer naast **Site-samenwerking** de optie **Beheren**.
 4. Selecteer naast de medewerker die je wilt verwijderen de optie **Verwijder gebruiker** ![[lucide-x.svg#icon]].
@@ -31,7 +31,7 @@ Obsidian Publish synchroniseert gepubliceerde wijzigingen niet automatisch tusse
 
 Om een lokale notitie bij te werken met wijzigingen van de live site:
 
-1. Selecteer in de [[Werkbalk]] de optie **Publiceer veranderingen** ![[lucide-send.svg#icon]] of open het [[Opdrachtenpaneel]] en typ **Publish: Publiceer veranderingen...**
+1. Open het [[Opdrachtenpaneel]] en voer de opdracht **Publiceren: Publiceer veranderingen** uit.
 2. Klik met de rechtermuisknop of houd de wijziging ingedrukt die je wilt synchroniseren en selecteer vervolgens **Gebruik live-versie**. **Dit zal de notitie in je lokale kluis overschrijven.**
 
 > [!tip] We raden aan om een andere tool te gebruiken om wijzigingen tussen kluizen te synchroniseren, zoals [[Introductie tot Obsidian Sync|Obsidian Sync]] of [git](https://git-scm.com/).

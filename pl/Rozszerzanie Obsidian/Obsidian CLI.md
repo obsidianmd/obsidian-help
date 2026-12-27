@@ -30,7 +30,7 @@ Obsidian CLI obsługuje zarówno pojedyncze polecenia, jak i terminalowy interfe
 > [!info] Aplikacja Obsidian musi być uruchomiona
 > Obsidian CLI wymaga, aby aplikacja Obsidian była uruchomiona. Jeśli Obsidian nie jest uruchomiony, pierwsze wykonane polecenie uruchomi Obsidian.
 >
-> Szukasz synchronizacji bez aplikacji desktopowej? Zobacz [[Bezobsługowy Sync|Obsidian Headless]].
+> Szukasz synchronizacji bez aplikacji desktopowej? Zobacz [[Obsidian Headless]].
 
 ### Uruchomienie polecenia
 
@@ -240,8 +240,8 @@ Polecenia dla [[Ulubione]].
 Wylistuj ulubione.
 
 ```bash
-total              # zwróć liczbę zakładek
-verbose            # uwzględnij typy zakładek
+total              # zwróć liczbę ulubionych
+verbose            # uwzględnij typy ulubionych
 format=json|tsv|csv  # format wyjścia (domyślnie: tsv)
 ```
 
@@ -250,12 +250,12 @@ format=json|tsv|csv  # format wyjścia (domyślnie: tsv)
 Dodaj do ulubionych.
 
 ```bash
-file=<path>        # plik do dodania do zakładek
+file=<path>        # plik do dodania do ulubionych
 subpath=<subpath>  # podścieżka (nagłówek lub blok) w pliku
-folder=<path>      # folder do dodania do zakładek
-search=<query>     # zapytanie wyszukiwania do dodania do zakładek
-url=<url>          # URL do dodania do zakładek
-title=<title>      # tytuł zakładki
+folder=<path>      # folder do dodania do ulubionych
+search=<query>     # zapytanie wyszukiwania do dodania do ulubionych
+url=<url>          # URL do dodania do ulubionych
+title=<title>      # tytuł w ulubionych
 ```
 
 ## Paleta poleceń
@@ -835,7 +835,7 @@ path=<path>        # ścieżka pliku
 
 ### `publish:open`
 
-Otwórz plik na opublikowanej stronie (domyślnie: aktywny plik).
+Otwórz plik w opublikowanej witrynie (domyślnie: aktywny plik).
 
 ```bash
 file=<name>        # nazwa pliku
@@ -1088,7 +1088,7 @@ task daily line=3 done             # Oznacz zadanie z dziennika jako ukończone
 
 ## Szablony
 
-Polecenia dla [[Szablony]].
+Polecenia dla [[Wtyczki/Szablony|Szablony]].
 
 ### `templates`
 

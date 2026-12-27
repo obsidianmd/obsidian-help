@@ -7,14 +7,21 @@ Met Obsidian kun je eenvoudig je notities migreren vanuit Bear met behulp van de
 
 ## Je gegevens exporteren vanuit Bear
 
-Obsidian gebruikt Bear's back-upformaat `.bear2bk`-bestanden. Je vindt Bear's instructies voor het maken van de back-up [op de website van Bear](https://bear.app/faq/backup-restore/).
+Obsidian kan de back-upnotaties `.bear2bk` en `ApplicationData.zip` van Bear gebruiken.
+
+### iOS
 
 1. Open Bear.
-2. Maak een back-up
-	1. Op macOS: **Archief** → **Backup notes**.
-	2. Op iOS: klik op het meer-menu (⋮) bovenaan de zijbalk en kies **Backup all notes**.
+2. Ga naar **Instellingen** → **Geavanceerd** → **Applicatiegegevens delen**.
 3. Kies een locatie voor je back-upbestand.
-4. Klik op **Export notes**.
+4. Je zou nu één `ApplicationData.zip`-bestand moeten hebben dat al je notities bevat.
+
+### macOS
+
+1. Open Bear.
+2. Ga naar **Bestand** → **Maak back-up van notities**.
+3. Kies een locatie voor je back-upbestand.
+4. Klik op **Exporteer notities**.
 5. Je zou nu één `.bear2bk`-bestand moeten hebben dat al je notities bevat.
 
 ## Je Bear-gegevens importeren in Obsidian
@@ -24,8 +31,14 @@ Je hebt de officiële Obsidian [[Importeren]]-plug-in nodig, die je [hier kunt i
 1. Open **[[Instellingen]]**.
 2. Ga naar **Communityplug-ins** en [installeer Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Schakel de Importer-plug-in in.
-4. Open de **Importer**-plug-in via het opdrachtenpalet of het werkbalkpictogram.
-5. Kies onder **Bestandsformaat** de optie **Bear (.bear2bk)**.
+4. Open Importer in Instellingen of via het [[Opdrachtenpaneel]].
+5. Kies onder **Bestandsopmaak** de optie **Bear (.bear2bk, .zip)**.
 6. Selecteer de locatie van je Bear-back-upbestand.
-7. Klik op **Importeren** en wacht tot het importeren is voltooid.
-8. Je bent klaar!
+7. Selecteer **Importeren** om het gegenereerde sjabloon te bekijken en voorbeelden uit je notities te zien.
+8. Selecteer opnieuw **Importeren** en wacht tot het importeren is voltooid.
+
+## Sjablonen
+
+Gebruik [[Importeur-sjablonen]] om volledig in te stellen hoe je Bear-gegevens worden geïmporteerd.
+
+![[Importeur-sjablonen#Variabelen]]

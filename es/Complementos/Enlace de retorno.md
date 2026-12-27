@@ -2,7 +2,7 @@
 permalink: plugins/backlinks
 publish: true
 mobile: false
-description: Con el complemento de Enlace de retorno, puedes ver todos los enlaces de retorno de la nota activa.
+description: 'Con el complemento de Enlace de retorno, puedes ver todos los enlaces de retorno de la nota activa.'
 aliases:
   - How to/Trabajando con backlinks
   - Plugins/Backlinks
@@ -66,4 +66,6 @@ Para mostrar enlaces de retorno en una nota:
 1. Abre la [[Paleta de comandos]].
 2. Selecciona **Enlace de retorno: Alternar enlace de retorno en el documento**.
 
-O bien, habilita **Enlace de retorno en el documento** en las opciones del complemento de Enlace de retorno para alternar automáticamente los enlaces de retorno cuando abras una nueva nota.
+En escritorio, también puedes hacer clic derecho en el margen de la nota y seleccionar **Enlace de retorno**.
+
+Para mostrar enlaces de retorno en todas las notas, activa **Mostrar enlaces entrantes al final de las notas** en las opciones del complemento de Enlace de retorno.

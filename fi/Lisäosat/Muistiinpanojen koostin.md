@@ -11,7 +11,6 @@ Kun valitset muistiinpanon, johon yhdistät, voit valita seuraavista tavoista:
 
 - `Enter`: Lisää lähdemuistiinpanon kohdemuistiinpanon _loppuun_.
 - `Shift+Enter`: Lisää lähdemuistiinpanon kohdemuistiinpanon _alkuun_.
-- `Ctrl+Enter` (tai `Cmd+Enter` macOS:ssa): Luo uuden muistiinpanon lähdemuistiinpanon sisällöllä.
 
 Aktiivisen muistiinpanon yhdistäminen toiseen holvin muistiinpanoon:
 
@@ -29,8 +28,16 @@ Aktiivisen muistiinpanon yhdistäminen toiseen holvin muistiinpanoon:
 3. Valitse muistiinpano, johon haluat yhdistää.
 4. Vahvista valitsemalla **Yhdistä**.
 
+Ennen yhdistämistä Muistiinpanojen koostin pyytää vahvistuksen ja kertoo, mitä lähdemuistiinpanolle tapahtuu. Jos haluat säilyttää molemmat muistiinpanot ja koota niiden sisällön erilliseen muistiinpanoon, valitse **Uuteen muistiinpanoon** vaihtoehdon **Yhdistä** sijaan.
+
 > [!tip] Vinkki
-> Oletuksena Muistiinpanojen koostin pyytää vahvistuksen muistiinpanoja yhdistettäessä. Jos poistat vahvistuksen käytöstä ja yhdistät muistiinpanon vahingossa, voit silti palauttaa sen [[Tiedoston palautus]] -lisäosalla.
+> Jos yhdistät muistiinpanon vahingossa, voit palauttaa sen [[Tiedoston palautus]] -lisäosalla.
+
+### Usean muistiinpanon yhdistäminen
+
+1. Valitse tiedostoselaimessa vähintään kaksi muistiinpanoa. Pidä `Alt`-näppäintä (`Option` macOS:ssa) painettuna, kun valitset muistiinpanoja yksitellen, tai pidä `Shift`-näppäintä painettuna, kun valitset peräkkäisiä muistiinpanoja.
+2. Napsauta valintaa hiiren kakkospainikkeella ja valitse **Yhdistä N muistiinpanoa**, jossa N on valittujen muistiinpanojen määrä.
+3. Valitse **Yhdistä**, jos haluat yhdistää muistiinpanot ensimmäisenä valitsemaasi muistiinpanoon, tai **Uuteen muistiinpanoon**, jos haluat yhdistää ne uudeksi muistiinpanoksi ja säilyttää alkuperäiset.
 
 ## Muistiinpanon eriyttäminen
 

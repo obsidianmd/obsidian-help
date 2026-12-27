@@ -7,7 +7,7 @@ description: 'Obsidian Sync는 데스크톱 앱을 사용하지 않고 보관함
 
 [[Obsidian Sync 소개|Obsidian Sync]]는 데스크톱 앱을 사용하지 않고 보관함을 동기화할 수 있는 헤드리스 클라이언트를 제공해요. CI 파이프라인, 에이전트, 자동화된 워크플로우에 유용해요. 최신 변경 사항을 동기화하거나 파일을 지속적으로 최신 상태로 유지할 수 있어요.
 
-[[헤드리스 Sync|Obsidian Headless]] **(오픈 베타)**를 설치하면 Obsidian 데스크톱 앱 없이 명령줄에서 [[Obsidian Sync 소개|Obsidian Sync]]와 상호작용할 수 있어요. 헤드리스 Sync는 종단 간 암호화를 포함하여 데스크톱 앱과 동일한 [[보안 및 개인정보 보호|암호화 및 개인정보 보호]]를 사용해요.
+[[Obsidian Headless]] **(오픈 베타)**를 설치하면 Obsidian 데스크톱 앱 없이 명령줄에서 [[Obsidian Sync 소개|Obsidian Sync]]와 상호작용할 수 있어요. 헤드리스 Sync는 종단 간 암호화를 포함하여 데스크톱 앱과 동일한 [[보안 및 개인정보 보호|암호화 및 개인정보 보호]]를 사용해요.
 
 ## 빠른 시작
 
@@ -15,7 +15,7 @@ description: 'Obsidian Sync는 데스크톱 앱을 사용하지 않고 보관함
 > 1. 예기치 않은 상황에 대비하여 시작하기 전에 항상 데이터를 백업하세요.
 > 2. 동일한 기기에서 데스크톱 앱 동기화와 헤드리스 동기화를 *동시에* 사용하지 마세요. 데이터 충돌이 발생할 수 있어요. 기기당 하나의 동기화 방법만 사용하세요.
 
-[[헤드리스 Sync|Obsidian Headless]] **(오픈 베타)** 설치:
+[[Obsidian Headless]] **(오픈 베타)** 설치:
 
 ```shell
 npm install -g obsidian-headless

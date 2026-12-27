@@ -10,7 +10,7 @@ Aplicațiile vin și pleacă, dar datele dumneavoastră ar trebui să dureze. Ob
 ## Importați din alte aplicații și formate de fișiere
 
 - <span class="icon-app icon-notion"></span> [[Importă din Notion|Notion]]
-- <span class="icon-app icon-airtable"></span> [[Importă din Airtable|Airtable]]
+- <span class="icon-app icon-airtable"></span> [[Importare din Airtable|Airtable]]
 - <span class="icon-app icon-onenote"></span> [[Importă din Microsoft OneNote|Microsoft OneNote]]
 - <span class="icon-app icon-evernote"></span> [[Importă din Evernote|Evernote]]
 - <span class="icon-app icon-apple-notes"></span> [[Importă din Apple Notes|Apple Notes]]
@@ -19,9 +19,9 @@ Aplicațiile vin și pleacă, dar datele dumneavoastră ar trebui să dureze. Ob
 - <span class="icon-app icon-bear"></span> [[Importă din Bear|Bear]]
 - <span class="icon-app icon-craft"></span> [[Importă din Craft|Craft]]
 - <span class="icon-app icon-roam"></span> [[Importă din Roam Research|Roam Research]]
-- <span class="icon-app icon-logseq"></span> [[Importă din Logseq|Logseq]]
+- <span class="icon-app icon-logseq"></span> [[Importare din Logseq|Logseq]]
 - <span class="icon-app icon-md"></span> [[Importă din Samsung Notes|Samsung Notes]]
-- <span class="icon-app icon-md"></span> [[Importă din Tomboy și Gnote|Tomboy și Gnote]]
+- <span class="icon-app icon-md"></span> [[Importare din Tomboy și Gnote|Tomboy și Gnote]]
 - <span class="icon-app icon-html"></span> [[Importă fișiere HTML|Fișiere HTML]]
 - <span class="icon-app icon-md"></span> [[Importă fișiere CSV]]
 - <span class="icon-app icon-md"></span> [[Importă fișiere Markdown|Fișiere Markdown]]

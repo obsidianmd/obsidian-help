@@ -15,5 +15,5 @@ Vue des propriétés est un [[Modules principaux|module principal]] qui ajoute d
 Avec la vue « Toutes les propriétés », vous pouvez :
 
 - Trier les propriétés par nom ou par fréquence (nombre total d'utilisations dans votre coffre).
-- Cliquer sur une propriété pour ouvrir la vue [[Rechercher]] avec la syntaxe de [[Rechercher#Rechercher des propriétés|recherche de propriétés]] pré-remplie.
+- Cliquer sur une propriété pour ouvrir la vue [[Rechercher]] avec la syntaxe de [[Rechercher#Rechercher dans les propriétés|recherche de propriétés]] pré-remplie.
 - Faire un clic droit sur une propriété pour la renommer globalement.

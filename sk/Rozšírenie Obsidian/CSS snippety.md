@@ -45,7 +45,7 @@ Po zapnutí Obsidian automaticky deteguje zmeny v CSS snippetoch a aplikuje ich 
 
 Obsidian ponúka niekoľko metód, ktoré uľahčujú a zefektívňujú písanie CSS.
 
-Obsahuje množstvo [CSS premenných](https://docs.obsidian.md/Reference/CSS+variables/CSS+variables) na jednoduchú úpravu častí Obsidian a vstavaný [[Vlastnosti#Typ vlastnosti|typ vlastnosti]] na zmenu vzhľadu jednej alebo viacerých poznámok.
+Obsahuje množstvo [CSS premenných](https://docs.obsidian.md/Reference/CSS+variables/CSS+variables) na jednoduchú úpravu častí Obsidian a vstavaný [[Úprava a formátovanie/Vlastnosti#Typ vlastnosti|typ vlastnosti]] na zmenu vzhľadu jednej alebo viacerých poznámok.
 
 > [!example] Premenné
 > Vytvorte súbor s názvom `headers.css` s nasledujúcim obsahom na zmenu farieb šiestich [[Základná syntax formátovania#Nadpisy|úrovní nadpisov]] na dúhu:
@@ -62,7 +62,7 @@ Obsahuje množstvo [CSS premenných](https://docs.obsidian.md/Reference/CSS+vari
 > ```
 
 > [!example] CSS triedy
-> Priraďte názov vlastnej CSS triedy (alebo zoznam CSS tried) preddefinovanej [[Vlastnosti|vlastnosti]] `cssclasses`, aby jedna alebo viacero poznámok vyzerali inak ako ostatné.
+> Priraďte názov vlastnej CSS triedy (alebo zoznam CSS tried) preddefinovanej [[Úprava a formátovanie/Vlastnosti|vlastnosti]] `cssclasses`, aby jedna alebo viacero poznámok vyzerali inak ako ostatné.
 > 
 > **CSS**:
 > ```css

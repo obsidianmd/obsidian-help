@@ -30,9 +30,9 @@ A fő tartalomváltozó a `{{content}}`, amely a cikk tartalmát, a [[Kiemelő|k
 | `{{highlights}}`    | [[Kiemelő\|Kiemelések]] szöveggel és időbélyegekkel                           |
 | `{{image}}`         | Közösségi megosztási kép URL-je                                                |
 | `{{language}}`      | Az oldal nyelve                                                                |
-| `{{model}}`         | [[Interpreter|Értelmező]] modell neve                                                      |
-| `{{modelId}}`       | [[Interpreter|Értelmező]] modell azonosítója                                               |
-| `{{modelProvider}}` | [[Interpreter|Értelmező]] modell szolgáltatója                                             |
+| `{{model}}`         | [[Interpreter\|Értelmező]] modell neve                                                      |
+| `{{modelId}}`       | [[Interpreter\|Értelmező]] modell azonosítója                                               |
+| `{{modelProvider}}` | [[Interpreter\|Értelmező]] modell szolgáltatója                                             |
 | `{{published}}`     | Publikálás dátuma, formázható a `date` szűrővel                               |
 | `{{selection}}`     | Kijelölés Markdown formátumban                                                 |
 | `{{selectionHtml}}` | Kijelölés HTML formátumban                                                     |
@@ -101,7 +101,7 @@ A szelektor változók közvetlenül is használhatók a [[Logika|sablon logiká
 
 ## Schema.org változók
 
-A schema változók lehetővé teszik adatok kinyerését az oldal [schema.org](https://schema.org/) JSON-LD adataiból. A schema.org adatok arra is használhatók, hogy automatikusan [[Obsidian Web Clipper/Sablonok#Schema.org illesztés|aktiváljanak egy sablont]].
+A schema változók lehetővé teszik adatok kinyerését az oldal [schema.org](https://schema.org/) JSON-LD adataiból. A schema.org adatok arra is használhatók, hogy automatikusan [[Obsidian Web Clipper/Sablonok#Schema.org egyeztetés|aktiváljanak egy sablont]].
 
 - `{{schema:@Típus:kulcs}}` a schema adott kulcsának értékét adja vissza.
 - `{{schema:@Típus:szülő.gyermek}}` egy beágyazott tulajdonság értékét adja vissza.

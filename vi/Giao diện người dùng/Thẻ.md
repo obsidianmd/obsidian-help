@@ -9,7 +9,7 @@ Thẻ trong Obsidian hoạt động tương tự như thẻ trong các ứng d�
 Bạn có thể mở bao nhiêu thẻ tùy thích trong Obsidian. Bạn cũng có thể sắp xếp các thẻ để tạo bố cục tùy chỉnh và bố cục này sẽ được giữ lại cho đến lần mở ứng dụng tiếp theo.
 
 > [!note] Thẻ trên di động
-> Trên di động, bạn có thể quản lý các thẻ đang mở từ bộ đếm thẻ trong [[Ứng dụng di động#Thanh điều hướng|Thanh điều hướng]].
+> Trên điện thoại, mở bộ chuyển đổi thẻ từ nút thẻ trong [[Điều hướng#Thanh điều hướng|thanh điều hướng]], hoặc [[Điều hướng#Chuyển đổi tab|vuốt thanh điều hướng]] để chuyển thẻ. Trên máy tính bảng, các thẻ nằm ở đầu màn hình, giống như trên máy tính.
 
 ## Mở thẻ mới
 

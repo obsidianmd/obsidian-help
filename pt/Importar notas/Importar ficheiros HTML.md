@@ -14,7 +14,7 @@ Irá necessitar do plugin oficial [[Importador]] do Obsidian, que pode [instalar
 1. Abra as **[[Definições]]**.
 2. Aceda a **Plugins da comunidade** e [instale o Importador](obsidian://show-plugin?id=obsidian-importer).
 3. Ative o plugin Importador.
-4. Abra o Importador nas Definições ou utilizando a [[Paleta de comandos]].
+4. Abra o Importador nas Definições ou utilizando a [[Paleta de comando|Paleta de comandos]].
 5. Em **Formatação do ficheiro** escolha **HTML (.html).**
 6. Selecione a localização dos seus ficheiros ou pastas HTML.
 7. Selecione **Importar** para rever o modelo gerado e pré-visualizar exemplos dos seus ficheiros.

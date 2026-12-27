@@ -11,14 +11,13 @@ Keď vyberiete poznámku, do ktorej chcete zlúčiť, môžete si vybrať z nasl
 
 - `Enter`: Pridá zdrojovú poznámku na _koniec_ cieľovej poznámky.
 - `Shift+Enter`: Pridá zdrojovú poznámku na _začiatok_ cieľovej poznámky.
-- `Ctrl+Enter` (alebo `Cmd+Enter` na macOS): Vytvorí novú poznámku s obsahom zdrojovej poznámky.
 
 Ak chcete zlúčiť aktívnu poznámku s inou poznámkou vo vašom trezore:
 
 **Prieskumník súborov**
 
 1. V prieskumníku súborov kliknite pravým tlačidlom myši na poznámku, ktorú chcete zlúčiť.
-2. Kliknite na **Zlúčiť celý súbor s...**.
+2. Kliknite na **Zlúčiť súbor s...**.
 3. Vyberte poznámku, do ktorej chcete zlúčiť.
 4. Kliknite na **Zlúčiť** pre potvrdenie.
 
@@ -29,8 +28,16 @@ Ak chcete zlúčiť aktívnu poznámku s inou poznámkou vo vašom trezore:
 3. Vyberte poznámku, do ktorej chcete zlúčiť.
 4. Kliknite na **Zlúčiť** pre potvrdenie.
 
+Pred zlúčením vás Zlučovač poznámok požiada o potvrdenie a oznámi vám, čo sa stane so zdrojovou poznámkou. Ak chcete zachovať obe poznámky a ich kombinovaný obsah umiestniť do samostatnej poznámky, vyberte namiesto **Zlúčiť** možnosť **Do novej poznámky**.
+
 > [!tip] Tip
-> V predvolenom nastavení vás Zlučovač poznámok požiada o potvrdenie pri zlučovaní poznámok. Ak potvrdenie vypnete a zlúčite poznámku omylom, stále ju môžete obnoviť pomocou pluginu [[Obnova súboru]].
+> Ak zlúčite poznámku omylom, môžete ju obnoviť pomocou pluginu [[Obnova súboru]].
+
+### Zlúčenie viacerých poznámok
+
+1. V prieskumníku súborov vyberte dve alebo viac poznámok. Podržte `Alt` (alebo `Option` na macOS) pre výber po jednej, alebo `Shift` pre výber rozsahu.
+2. Kliknite pravým tlačidlom myši na výber a potom vyberte **Zlúčiť N poznámok**, kde N je počet poznámok.
+3. Vyberte **Zlúčiť** na ich kombináciu do prvej vybranej poznámky, alebo **Do novej poznámky** na ich kombináciu do novej poznámky a zachovanie originálov.
 
 ## Extrahovanie poznámky
 

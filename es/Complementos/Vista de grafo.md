@@ -6,7 +6,7 @@ description: La vista de grafo es un complemento principal que te permite visual
 ---
 La vista de grafo es un [[Complementos principales|complemento principal]] que te permite visualizar las relaciones entre las notas de tu bóveda.
 
-Para abrir la vista de grafo, haz clic en **Abrir vista gráfica** en la [[Menú de cinta]].
+Para abrir la vista de grafo, abre la [[Paleta de comandos]] y ejecuta **Vista de grafo: Abrir vista de grafo**.
 
 - Los círculos representan notas, o _nodos_.
 - Las líneas representan [[Enlaces internos]] entre dos nodos.
@@ -28,7 +28,7 @@ Puedes mantener presionada la tecla Mayús mientras usas el teclado para acelera
 
 ## Ajustes
 
-Para abrir los ajustes del grafo, haz clic en el icono de engranaje en la esquina superior derecha de la vista de grafo.
+Para abrir los ajustes del grafo, haz clic en el ícono de engranaje en la esquina superior derecha de la vista de grafo.
 
 Haz clic en **Restaurar ajustes por defecto** en la esquina superior derecha del cuadro de ajustes para restablecer cualquier cambio que hayas realizado.
 
@@ -51,13 +51,13 @@ Crea grupos de notas para distinguirlas entre sí usando colores.
 
 Para crear un nuevo grupo:
 
-1. Haz clic en **Nuevo grupo de marcadores**.
+1. Haz clic en **Nuevo grupo**.
 2. En el cuadro de búsqueda, escribe un término de búsqueda para las notas que deseas agregar al grupo.
 3. Haz clic en el círculo de color para asignar un color al grupo.
 
 Para aprender a escribir términos de búsqueda más avanzados, consulta [[Búsqueda]].
 
-### Mostrar
+### Visualización
 
 Esta sección controla cómo se visualizan los nodos y enlaces en el grafo.
 
@@ -78,12 +78,12 @@ Esta sección controla las fuerzas que actúan sobre cada nodo en el grafo.
 
 ## Iniciar una animación de lapso de tiempo
 
-Las notas y adjuntos aparecen en orden cronológico según su fecha de creación.
+Las notas y adjuntos aparecen en orden cronológico según su fecha y hora de creación.
 
 ![[obsidian-graph-view.png#interface]]
 
 ## Grafo local
 
-Para abrir una vista de grafo local, usa el comando **Abrir gráfico local**. Mientras que la vista de grafo muestra todas las notas de tu bóveda, una vista de grafo local te muestra las notas conectadas a la nota activa.
+Para abrir una vista de grafo local, usa el comando **Abrir grafo local**. Mientras que la vista de grafo muestra todas las notas de tu bóveda, una vista de grafo local te muestra las notas conectadas a la nota activa.
 
 La vista de grafo local puede usar todos los [[#Ajustes]] disponibles en la vista de grafo global. Además, puedes cambiar la profundidad del grafo local. Cada nivel de profundidad mostrará notas conectadas a las notas reveladas en la profundidad anterior. Para controlar la profundidad del grafo local, usa el control deslizante en la parte superior del panel de ajustes de filtros del grafo local.

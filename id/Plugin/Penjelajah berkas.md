@@ -23,7 +23,7 @@ Untuk membuat catatan baru di lokasi bawaan untuk catatan baru:
 2. Ketik nama catatan, lalu tekan `Enter`.
 
 > [!tip]- Mengubah lokasi bawaan
-> Anda dapat mengubah lokasi bawaan untuk catatan baru di **[[Pengaturan]] → [[Pengaturan#Berkas dan Tautan|Berkas & Tautan]] → [[Pengaturan#Lokasi bawaan untuk catatan baru|Lokasi bawaan untuk catatan baru]]**.
+> Anda dapat mengubah lokasi bawaan untuk catatan baru di **[[Pengaturan]] → [[Pengaturan#File & Tautan|Berkas & Tautan]] → [[Pengaturan#Lokasi bawaan untuk catatan baru|Lokasi bawaan untuk catatan baru]]**.
 
 Untuk membuat catatan baru di folder tertentu:
 
@@ -76,14 +76,14 @@ Untuk melipat semua folder:
 1. Klik kanan pada file yang ingin Anda hapus, lalu pilih **Hapus**.
 2. Jika diminta untuk mengonfirmasi bahwa Anda ingin menghapus file, pilih **Hapus**.
 
-Untuk informasi lebih lanjut, lihat [[Kelola catatan#Menghapus catatan|Menghapus catatan]].
+Untuk informasi lebih lanjut, lihat [[Kelola catatan#Hapus catatan|Menghapus catatan]].
 
 ## Mengganti nama file atau folder
 
 1. Klik kanan pada file yang ingin Anda ganti namanya, lalu pilih **Ubah judul berkas**.
 2. Ketik nama baru, lalu tekan `Enter`.
 
-Untuk informasi lebih lanjut, lihat [[Kelola catatan#Mengganti nama catatan|Mengganti nama catatan]].
+Untuk informasi lebih lanjut, lihat [[Kelola catatan#Ganti nama catatan|Mengganti nama catatan]].
 
 ## Memindahkan file atau folder
 
@@ -101,7 +101,7 @@ Untuk memindahkan file atau folder, Anda dapat menggunakan seret dan lepas atau 
 
 ## Menggunakan menu konteks
 
-Menu konteks mencantumkan tindakan yang tersedia untuk file atau folder. Banyak item file juga muncul di [[Menu opsi lainnya]].
+Menu konteks mencantumkan tindakan yang tersedia untuk file atau folder. Banyak item file juga muncul di [[Menu opsi lain|Menu opsi lainnya]].
 
 ### Desktop
 
@@ -113,8 +113,8 @@ Klik kanan pada file atau folder di Penjelajah berkas.
 - **Buka di jendela baru** membuka file di jendelanya sendiri. Lihat [[Jendela pop-out]].
 - **Duplikasi** membuat salinan file.
 - **Pindahkan berkas ke...** memindahkan file ke folder lain. Lihat [[#Memindahkan file atau folder]].
-- **Tandai...** menambahkan file ke bookmark Anda. Memerlukan plugin Bookmark. Lihat [[Penanda#Menambahkan bookmark]].
-- **Gabungkan kesemua berkas dengan...** menggabungkan catatan dengan catatan lain. Memerlukan plugin Komposer catatan. Lihat [[Komposer catatan#Menggabungkan catatan]].
+- **Tandai...** menambahkan file ke bookmark Anda. Memerlukan plugin Bookmark. Lihat [[Penanda#Menambahkan penanda]].
+- **Gabungkan file dengan...** menggabungkan catatan dengan catatan lain. Memerlukan plugin Komposer catatan. Lihat [[Komposer catatan#Gabungkan catatan]].
 - **Publikasikan file saat ini** mempublikasikan catatan ke situs Anda. Memerlukan Obsidian Publish. Lihat [[Pengantar Obsidian Publish|Publish]].
 - **Salin path** menyalin lokasi file sebagai URL Obsidian, dari folder brankas, atau dari root sistem.
 - **Buka riwayat versi** menampilkan versi file sebelumnya. Memerlukan langganan Obsidian Sync yang aktif. Lihat [[Riwayat versi]].

@@ -245,6 +245,6 @@ Condiționalele și buclele pot fi combinate:
 Logica șablonului este procesată în următoarea ordine:
 
 1. **Logica șablonului** — `{% if %}`, `{% for %}`, `{% set %}` și `{{variables}}` sunt evaluate primele
-2. **Variabile prompt** — [[Variabile#Prompt variables|Variabilele prompt]] precum `{{"summarize this"|prompt}}` sunt trimise către Interpreter după ce logica șablonului este completă
+2. **Variabile prompt** — [[Variabile#Variabile prompt|Variabilele prompt]] precum `{{"summarize this"|prompt}}` sunt trimise către Interpreter după ce logica șablonului este completă
 
 Aceasta înseamnă că poți folosi logica șablonului pentru a construi prompturi dinamic, dar rezultatele prompturilor nu sunt disponibile pentru a fi folosite în condiționale sau bucle.

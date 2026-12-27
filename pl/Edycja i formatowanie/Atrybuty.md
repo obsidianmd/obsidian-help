@@ -4,7 +4,7 @@ cssclasses:
   - soft-embed
 publish: true
 mobile: false
-description: 'Atrybuty pozwalają organizować informacje dotyczące notatki. Atrybuty zawierają dane strukturalne, takie jak tekst, linki, daty, pola wyboru i liczby.'
+description: 'Atrybuty pozwalają organizować informacje dotyczące notatki. Atrybuty zawierają dane strukturalne, takie jak tekst, łącza, daty, pola wyboru i liczby.'
 ---
 Atrybuty pozwalają organizować informacje o notatce. Atrybuty zawierają ustrukturyzowane dane, takie jak tekst, łącza, daty, pola wyboru i liczby. Atrybuty mogą być również używane w połączeniu z [[Wtyczki społeczności|wtyczkami społeczności]], które potrafią wykonywać przydatne operacje na ustrukturyzowanych danych.
 
@@ -204,17 +204,9 @@ date: 2020-08-21
 ---
 ```
 
-Selektor daty korzysta z domyślnego formatu daty i godziny systemu operacyjnego. Możesz go zmienić w ustawieniach systemowych:
+Na komputerze wpisz datę lub wybierz ją z kalendarza. Na urządzeniu mobilnym Obsidian otwiera systemowy selektor daty.
 
-> [!info]- Windows
-> **[[Ustawienia]] → Czas i język → Język i region → Format regionalny → Zmień formaty**
-> 
-> ![[Windows-OS-DateTime.png#interface]]
-
-> [!info]- Mac OS
-> **Preferencje systemowe → Język i region → Format daty**
-> 
-> ![[Mac-OS-DateTime.png|450]]
+Daty są domyślnie wyświetlane w formacie systemowym. Aby go zmienić, otwórz **[[Ustawienia]] → Ogólne** i wybierz **Format daty**. To zmienia tylko sposób wyświetlania dat, nie sposób ich przechowywania. Zobacz [[Ustawienia#Formaty]].
 
 Gdy wtyczka [[Dziennik]] jest włączona, atrybut daty będzie dodatkowo działać jako łącze wewnętrzne do odpowiedniej codziennej notatki dla tej daty.
 
@@ -230,7 +222,7 @@ time: 2020-08-21T10:30:00
 ---
 ```
 
-Podobnie jak [[#Data|atrybuty daty]], selektor daty i godziny korzysta z domyślnego formatu systemu operacyjnego. Możesz go zmienić w ustawieniach systemowych.
+Podobnie jak [[#Data|atrybuty daty]], daty i godziny domyślnie korzystają z formatu systemowego. Zmień go za pomocą opcji **Format daty** i **Format 24-godzinny** w **[[Ustawienia]] → Ogólne**.
 
 ### Tagi
 
@@ -272,7 +264,7 @@ Obsidian zawiera zestaw domyślnych atrybutów:
 | ------------ | ------ | ------------------------------------------------------------ |
 | `tags`       | Lista  | Zobacz [[Edycja i formatowanie/Tagi\|Tagi]].                |
 | `aliases`    | Lista  | Zobacz [[Aliasy]].                                           |
-| `cssclasses` | Lista  | Pozwala stylizować poszczególne notatki za pomocą [[Snippety CSS|snippetów CSS]]. |
+| `cssclasses` | Lista  | Pozwala stylizować poszczególne notatki za pomocą [[Snippety CSS\|snippetów CSS]]. |
 
 ### Atrybuty dla Obsidian Publish
 

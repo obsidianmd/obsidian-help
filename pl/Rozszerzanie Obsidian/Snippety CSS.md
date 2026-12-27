@@ -6,7 +6,7 @@ description: 'Dowiedz się, jak zmieniać elementy wyglądu aplikacji Obsidian b
 ---
 Dowiedz się, jak modyfikować aspekty wyglądu aplikacji Obsidian bez konieczności [budowania motywu](https://docs.obsidian.md/Themes/App+themes/Build+a+theme).
 
-> [!tip] Jeśli szukasz wskazówek dotyczących obsługi CSS dla [[Wprowadzenie do Obsidian Publish|Obsidian Publish]], koniecznie zapoznaj się z [[Dostosuj swoją stronę]].
+> [!tip] Jeśli szukasz wskazówek dotyczących obsługi CSS dla [[Wprowadzenie do Obsidian Publish|Obsidian Publish]], koniecznie zapoznaj się z [[Dostosuj swoją witrynę]].
 
 CSS to język kontrolujący wygląd HTML. Dodając snippety CSS, możesz zmieniać części interfejsu użytkownika Obsidian, takie jak rozmiar i kolor nagłówków. Obsidian posiada [zmienne CSS](https://docs.obsidian.md/Reference/CSS+variables/CSS+variables), które ułatwiają dostosowywanie interfejsu.
 

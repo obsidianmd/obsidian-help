@@ -244,6 +244,6 @@ Les conditionnels et les boucles peuvent être combinés :
 La logique de modèle est traitée dans l'ordre suivant :
 
 1. **Logique de modèle** — `{% if %}`, `{% for %}`, `{% set %}` et `{{variables}}` sont évalués en premier
-2. **Variables de prompt** — Les [[Variables#Variables de prompt|variables de prompt]] comme `{{"summarize this"|prompt}}` sont envoyées à l'interpréteur après que la logique de modèle est terminée
+2. **Variables de prompt** — Les [[Variables#Variables d'invite|variables de prompt]] comme `{{"summarize this"|prompt}}` sont envoyées à l'interpréteur après que la logique de modèle est terminée
 
 Cela signifie que vous pouvez utiliser la logique de modèle pour construire des prompts dynamiquement, mais les résultats des prompts ne sont pas disponibles pour une utilisation dans les conditionnels ou les boucles.

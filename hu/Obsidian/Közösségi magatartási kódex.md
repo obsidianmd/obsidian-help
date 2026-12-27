@@ -51,7 +51,7 @@ Ez egy nagy és aktív közösség. Kérjük, légy tekintettel mások figyelmé
 
 **Közösségi bővítmények és témák**: Hibajelentésekhez és funkciókérelmekhez kérjük, nyiss GitHub issue-t a fejlesztő Discordon való pingelése helyett.
 
-**Biztonsági aggályok**: Ha biztonsági problémát szeretnél jelenteni az alkalmazással kapcsolatban, kérjük, [[Súgó és támogatás#Contact Obsidian support|lépj kapcsolatba az Obsidian támogatással]].
+**Biztonsági aggályok**: Ha biztonsági problémát szeretnél jelenteni az alkalmazással kapcsolatban, kérjük, [[Súgó és támogatás#Kapcsolatfelvétel az Obsidian támogatással|lépj kapcsolatba az Obsidian támogatással]].
 
 A magatartási kódex megsértésének bejelentésére vonatkozó utasítások az alábbiakban, a [[#Szabálysértések bejelentése]] részben találhatók. Nagyra értékeljük az együttműködésedet ezen irányelvek betartásában, hogy pozitív és tiszteletteljes környezetet tartsunk fenn az Obsidian közösségen belül.
 
@@ -73,7 +73,7 @@ A kampányolás ugyanazon kérések folyamatos ismétlése. Ez vonatkozik mind a
 
 #### Túlzott önreklámozás
 
-Szívesen látjuk, ha megosztod, amit az Obsidianhoz készítettél — útmutatókat, videókat, segédprogramokat, eszközöket és egyebeket. Fantasztikus látni, mit alkotnak a közösség tagjai. Tartalomkészítőként természetes, hogy saját munkádra hivatkozol, és erre biztosítunk egy helyet a `#content-update` csatornán a [[Súgó és támogatás#Questions and advice|Discordunkon]].
+Szívesen látjuk, ha megosztod, amit az Obsidianhoz készítettél — útmutatókat, videókat, segédprogramokat, eszközöket és egyebeket. Fantasztikus látni, mit alkotnak a közösség tagjai. Tartalomkészítőként természetes, hogy saját munkádra hivatkozol, és erre biztosítunk egy helyet a `#content-update` csatornán a [[Súgó és támogatás#Kérdések és tanácsok|Discordunkon]].
 
 De vannak korlátok.
 
@@ -117,7 +117,7 @@ A Magatartási Kódexet moderátoraink tartatják be, de nem tudunk minden inter
 
 Még ha nem is érintetted közvetlenül, ösztönözzük bármilyen aggályos viselkedés bejelentését. A személyazonosságodat a lehető legbizalmasabban kezeljük.
 
-Ha a bejelentésed magával az Obsidiannel kapcsolatos biztonsági aggályra vonatkozik, kérjük, közvetlenül [[Súgó és támogatás#Contact Obsidian support|küldj e-mailt az Obsidian támogatásnak]].
+Ha a bejelentésed magával az Obsidiannel kapcsolatos biztonsági aggályra vonatkozik, kérjük, közvetlenül [[Súgó és támogatás#Kapcsolatfelvétel az Obsidian támogatással|küldj e-mailt az Obsidian támogatásnak]].
 
 ### Bejelentés Discordon
 
@@ -144,7 +144,7 @@ Ha moderátoraink észlelnek vagy bejelentést kapnak [[#Egyéb szabálysértés
 
 ## Kitiltás fellebbezése
 
-Ha úgy gondolod, hogy tévesen tiltottak ki, [[Súgó és támogatás#Contact Obsidian support|lépj kapcsolatba az Obsidian támogatással]] a Discord, Fórum vagy Reddit felhasználóneveddel, valamint a kitiltás dátumával. Az Obsidian csapat egy tagja a moderátori csapattal együtt felülvizsgálja az ügyedet, és döntést hoz a felülvizsgálat befejezése után.
+Ha úgy gondolod, hogy tévesen tiltottak ki, [[Súgó és támogatás#Kapcsolatfelvétel az Obsidian támogatással|lépj kapcsolatba az Obsidian támogatással]] a Discord, Fórum vagy Reddit felhasználóneveddel, valamint a kitiltás dátumával. Az Obsidian csapat egy tagja a moderátori csapattal együtt felülvizsgálja az ügyedet, és döntést hoz a felülvizsgálat befejezése után.
 
 Kérjük, vedd figyelembe, hogy minden fellebbezési döntés végleges és nem fellebbezhető tovább.
 

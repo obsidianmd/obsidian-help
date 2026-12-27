@@ -6,11 +6,11 @@ description: Obsidian Publish מציע לקוח ללא ממשק גרפי לפר�
 ---
 [[מבוא ל-Obsidian Publish|Obsidian Publish]] מציע לקוח ללא ממשק לפרסום כספות ללא שימוש באפליקציית שולחן העבודה. שימושי לצינורות CI וזרימות עבודה אוטומטיות. פרסמו את השינויים האחרונים שלכם על פי לוח זמנים או כחלק מצינור בנייה.
 
-התקינו את [[Publish ללא ממשק|Obsidian Headless]] **(בטא פתוחה)** כדי לעבוד עם [[מבוא ל-Obsidian Publish|Obsidian Publish]] משורת הפקודה ללא אפליקציית Obsidian לשולחן העבודה.
+התקינו את [[Obsidian Headless]] **(בטא פתוחה)** כדי לעבוד עם [[מבוא ל-Obsidian Publish|Obsidian Publish]] משורת הפקודה ללא אפליקציית Obsidian לשולחן העבודה.
 
 ## התחלה מהירה
 
-התקינו את [[Publish ללא ממשק|Obsidian Headless]] **(בטא פתוחה)**:
+התקינו את [[Obsidian Headless]] **(בטא פתוחה)**:
 
 ```shell
 npm install -g obsidian-headless

@@ -33,7 +33,7 @@ Metadane początkowe to sposób definiowania [[#Atrybut|atrybutów]] poprzez dod
 
 ## Łącze
 
-**Łącze** odwołuje się do innej notatki lub pliku. [[Łącza wewnętrzne|Łącze wewnętrzny]] wskazuje na plik znajdujący się w bieżącym sejfie. [[Podstawowa składnia formatowania#Łącza zewnętrzne|Łącze zewnętrzny]] wskazuje na lokalizację poza sejfem, zwykle stronę internetową.
+**Łącze** odwołuje się do innej notatki lub pliku. [[Łącza wewnętrzne|Łącze wewnętrzne]] wskazuje na plik znajdujący się w bieżącym sejfie. [[Podstawowa składnia formatowania#Łącza zewnętrzne|Łącze zewnętrzne]] wskazuje na lokalizację poza sejfem, zwykle stronę internetową.
 
 ## Obszar główny
 
@@ -76,7 +76,7 @@ W wersji mobilnej jest reprezentowana przez przycisk menu ![[lucide-menu.svg#ico
 
 ## Panel boczny
 
-Obszar zawierający pomocnicze [[#Podgląd|podglądy]] zorganizowane jako [[#Karta|karty]]. Panel boczny można podzielić na wiele [[#Grupa kart|grup kart]].
+Obszar zawierający pomocnicze [[#Widok|widoki]] zorganizowane jako [[#Karta|karty]]. Panel boczny można podzielić na wiele [[#Grupa kart|grup kart]].
 
 Obsidian w wersji desktopowej posiada dwa panele boczne, po jednym z każdej strony [[#Obszar główny|obszaru głównego]]. Oba panele boczne są dostępne za pomocą ikon w lewym górnym i prawym górnym rogu aplikacji Obsidian, a także przez przesunięcie palcem w lewo lub w prawo. Ikona w prawym górnym rogu musi być przytrzymana, aby otworzyć okno.
 
@@ -91,7 +91,7 @@ Obsidian w wersji desktopowej posiada dwa panele boczne, po jednym z każdej str
 
 ## Karta
 
-**Karta** zawiera [[#Podgląd|podgląd]]. Karty można przenosić w obrębie [[#Obszar główny|obszaru głównego]] i [[#Panel boczny|paneli bocznych]]. Zobacz także [[Karty]].
+**Karta** zawiera [[#Widok|widok]]. Karty można przenosić w obrębie [[#Obszar główny|obszaru głównego]] i [[#Panel boczny|paneli bocznych]]. Zobacz także [[Karty]].
 
 ## Grupa kart
 
@@ -117,6 +117,6 @@ Obsidian w wersji desktopowej posiada dwa panele boczne, po jednym z każdej str
 
 [[Sejfy lokalne i zdalne|Zdalny sejf]] to kopia twojego lokalnego sejfu, utrzymywana za pomocą [[Wprowadzenie do Obsidian Sync|Obsidian Sync]]. Dane zdalnego sejfu są aktualizowane na podstawie zmian w danych lokalnych.
 
-## Podgląd
+## Widok
 
-**Podgląd** wyświetla informacje, na przykład [[Wyszukiwarka|podgląd wyszukiwania]].
+**Widok** wyświetla informacje, na przykład [[Wyszukiwarka|widok wyszukiwania]].

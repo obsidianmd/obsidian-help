@@ -338,7 +338,7 @@ Kelimelerle açıklaması zor olan şeyleri açıklamayı kolaylaştırdığınd
 
 - Görseller `.png` veya `.svg` biçiminde olmalıdır.
 - Bir görsel notta çok büyük görünüyorsa, Obsidian dışında küçültün veya [[Dosya gömme#Bir nota görsel gömme|bir nota görsel gömme]] bölümünde açıklandığı şekilde boyutlarını ayarlayın.
-- Nadir durumlarda, özellikle büyük veya karmaşık görselleri bir [[Belirtme çizgileri#Katlanabilir vurgulu bloklar|katlanabilir vurgulu blok]] içine yerleştirmek isteyebilirsiniz.
+- Nadir durumlarda, özellikle büyük veya karmaşık görselleri bir [[Belirtme çizgileri#Katlanabilir belirtme çizgileri|katlanabilir vurgulu blok]] içine yerleştirmek isteyebilirsiniz.
 - Açılır pencereler veya modaller için, görsel tüm Obsidian uygulama penceresini göstermelidir.
  ![[Style-guide-modal-example.png#interface]]
 

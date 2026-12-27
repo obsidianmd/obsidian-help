@@ -15,18 +15,14 @@ Obsidian lưu canvas dưới dạng tệp `.canvas` sử dụng định dạng m
 **Bảng lệnh:**
 
 1. Mở [[Khay lệnh]].
-2. Chọn **Canvas: Tạo bảng mới** để tạo canvas trong cùng thư mục với tệp đang hoạt động.
+2. Chọn **Canvas: Tạo canvas mới** để tạo canvas trong cùng thư mục với tệp đang hoạt động.
 
-**Trình khám phá tệp:**
+**Trình duyệt tệp:**
 
 - Trong [[Trình quản lý tệp]], nhấp chuột phải vào thư mục bạn muốn tạo canvas.
-- Chọn **Bảng mới**.
+- Chọn **Canvas mới**.
 
-**Thanh công cụ:**
-
-- Trong thanh công cụ dọc, chọn **Tạo bảng mới** ![[lucide-layout-dashboard.svg#icon]] để tạo canvas trong cùng thư mục với tệp đang hoạt động.
-
-> [!note] Extension tệp .canvas
+> [!note] Phần mở rộng tệp .canvas
 > Obsidian lưu trữ dữ liệu canvas của bạn dưới dạng tệp `.canvas` sử dụng định dạng tệp mở có tên [JSON Canvas](https://jsoncanvas.org/).
 
 ## Thêm thẻ
@@ -45,7 +41,7 @@ Bạn cũng có thể thêm thẻ văn bản bằng cách nhấp đúp vào canv
 
 Để chuyển đổi thẻ văn bản thành tệp:
 
-1. Nhấp chuột phải vào thẻ văn bản và chọn **Chuyển đổi thành tập tin...**.
+1. Nhấp chuột phải vào thẻ văn bản và chọn **Chuyển đổi thành tệp...**.
 2. Nhập tên ghi chú và chọn **Lưu**.
 
 > [!note] Thẻ chỉ chứa văn bản và liên kết ngược
@@ -60,7 +56,7 @@ Bạn cũng có thể thêm thẻ văn bản bằng cách nhấp đúp vào canv
 
 Bạn cũng có thể thêm ghi chú từ menu ngữ cảnh canvas:
 
-1. Nhấp chuột phải vào canvas và chọn **Thêm ghi chú từ kho lưu trữ**.
+1. Nhấp chuột phải vào canvas và chọn **Thêm ghi chú từ kho**.
 2. Chọn ghi chú bạn muốn thêm.
 
 Bạn cũng có thể kéo ghi chú từ [[Trình quản lý tệp]] vào canvas.
@@ -76,7 +72,7 @@ Bạn cũng có thể kéo ghi chú từ [[Trình quản lý tệp]] vào canvas
 
 Bạn cũng có thể thêm phương tiện từ menu ngữ cảnh canvas:
 
-1. Nhấp chuột phải vào canvas và chọn **Thêm phương tiện từ kho lưu trữ**.
+1. Nhấp chuột phải vào canvas và chọn **Thêm phương tiện từ kho**.
 2. Chọn tệp phương tiện bạn muốn thêm.
 
 Bạn cũng có thể kéo tệp phương tiện từ [[Trình quản lý tệp]] vào canvas.
@@ -100,7 +96,7 @@ Nhấp chuột phải vào thẻ trang web để xem thêm tùy chọn.
 
 ### Thêm thẻ từ cơ sở
 
-Để hiển thị một [[Giới thiệu về Cơ sở|cơ sở]] trong canvas, kéo tệp cơ sở từ Trình khám phá tệp vào canvas. Thẻ sẽ hiển thị cơ sở.
+Để hiển thị một [[Giới thiệu về Cơ sở|cơ sở]] trong canvas, kéo tệp cơ sở từ Trình duyệt tệp vào canvas. Thẻ sẽ hiển thị cơ sở.
 
 Thẻ cơ sở hiển thị chế độ xem mặc định của cơ sở. Để hiển thị chế độ xem khác:
 
@@ -133,7 +129,7 @@ Bạn có thể hoán đổi thẻ ghi chú hoặc thẻ phương tiện với t
 
 1. Nhấp chuột phải vào thẻ bạn muốn thay thế.
 2. Chọn **Hoán đổi tệp**.
-3. Chọn ghi chú bạn muốn thay thế.
+3. Chọn ghi chú bạn muốn dùng để thay thế.
 
 ## Chọn thẻ
 
@@ -169,7 +165,7 @@ Bạn có thể nhấn `Space` trong khi thay đổi kích thước để tắt 
 
 Để căn chỉnh nhiều thẻ, chọn hai thẻ trở lên. Trong các điều khiển lựa chọn, chọn **Căn chỉnh**, rồi chọn một tùy chọn.
 
-- **Căn chỉnh bên trái**, **Căn chỉnh chính giữa**, và **Căn chỉnh bên phải** căn các thẻ theo một đường thẳng đứng.
+- **Căn trái**, **Căn giữa**, và **Căn phải** căn các thẻ theo một đường thẳng đứng.
 - **Căn chỉnh bên trên**, **Căn chỉnh giữa**, và **Căn chỉnh bên dưới** căn các thẻ theo một đường ngang.
 - **Sắp xếp theo hàng**, **Sắp xếp theo cột**, và **Sắp xếp theo lưới** di chuyển các thẻ vào bố cục đó.
 - **Phân phối khoảng cách ngang** và **Phân phối khoảng cách dọc** phân bố các thẻ đều nhau.
@@ -207,7 +203,7 @@ Bạn cũng có thể ngắt kết nối hai thẻ bằng cách nhấp chuột p
 
 ### Điều hướng kết nối
 
-Nếu hai thẻ được kết nối ở xa nhau, bạn có thể nhảy đến thẻ ở đầu còn lại của kết nối. Nhấp chuột phải vào đường nối gần một đầu, rồi chọn **Theo dõi kết nối**. Canvas sẽ di chuyển đến thẻ ở đầu đối diện.
+Nếu hai thẻ được kết nối ở xa nhau, bạn có thể nhảy đến thẻ ở đầu còn lại của kết nối. Nhấp chuột phải vào đường nối gần một đầu, rồi chọn **Đi theo kết nối**. Canvas sẽ di chuyển đến thẻ ở đầu đối diện.
 
 ### Thêm nhãn cho kết nối
 
@@ -229,7 +225,7 @@ Bạn cũng có thể gắn nhãn cho kết nối bằng cách chọn nó rồi 
 Theo mặc định, kết nối có mũi tên ở đầu trỏ đến thẻ thứ hai. Để thay đổi điều này:
 
 1. Chọn kết nối.
-2. Trong các điều khiển lựa chọn, chọn **Hướng dòng**.
+2. Trong các điều khiển lựa chọn, chọn **Hướng đường nối**.
 3. Chọn **Không hướng**, **Một chiều**, hoặc **Hai chiều**.
 
 ### Thay đổi màu của thẻ hoặc kết nối
@@ -265,13 +261,13 @@ Bạn có thể hiển thị hình ảnh phía sau các thẻ trong nhóm.
 
 - **Thay thế nền** chọn hình ảnh khác.
 - **Xóa nền** xóa hình ảnh.
-- **Bao phủ** làm hình ảnh lấp đầy nhóm.
+- **Phủ kín** làm hình ảnh lấp đầy nhóm.
 - **Giữ tỷ lệ khung hình** giữ tỷ lệ của hình ảnh.
 - **Lặp lại** xếp hình ảnh lặp lại trên toàn nhóm.
 
 ## Điều hướng canvas
 
-Sử dụng di chuyển và phóng to để di chuyển qua canvas.
+Sử dụng thao tác di chuyển và thu phóng để di chuyển qua canvas.
 
 ### Di chuyển canvas
 
@@ -281,9 +277,9 @@ Sử dụng di chuyển và phóng to để di chuyển qua canvas.
 - Kéo canvas bằng nút chuột giữa.
 - Cuộn chuột để di chuyển theo chiều dọc, và nhấn `Shift` trong khi cuộn để di chuyển theo chiều ngang.
 
-### Phóng to canvas
+### Thu phóng canvas
 
-Để phóng to canvas, nhấn `Space` hoặc `Ctrl` (hoặc `Cmd` trên macOS) và cuộn bằng con lăn chuột. Hoặc, chọn **Phóng to** ![[lucide-plus.svg#icon]] và **Thu nhỏ** ![[lucide-minus.svg#icon]] từ các điều khiển thu phóng ở góc trên bên phải.
+Để thu phóng canvas, nhấn `Space` hoặc `Ctrl` (hoặc `Cmd` trên macOS) và cuộn bằng con lăn chuột. Hoặc, chọn **Phóng to** ![[lucide-plus.svg#icon]] và **Thu nhỏ** ![[lucide-minus.svg#icon]] từ các điều khiển thu phóng ở góc trên bên phải.
 
 #### Thu phóng để vừa khung
 
@@ -304,7 +300,7 @@ Sử dụng di chuyển và phóng to để di chuyển qua canvas.
 
 ## Cài đặt Canvas
 
-Chọn **Cài đặt Bảng** ![[lucide-settings.svg#icon]] phía trên các điều khiển canvas để thay đổi cách canvas hoạt động.
+Chọn **Cài đặt Canvas** ![[lucide-settings.svg#icon]] phía trên các điều khiển canvas để thay đổi cách canvas hoạt động.
 
 - **Gắn vào lưới** gắn các thẻ vào lưới nền khi bạn di chuyển và thay đổi kích thước chúng.
 - **Gắn vào các đối tượng** gắn các thẻ vào các thẻ gần kề khi bạn di chuyển và thay đổi kích thước chúng.
@@ -317,10 +313,10 @@ Bạn có thể xuất canvas thành hình ảnh PNG trên máy tính. Xuất h�
 1. Mở canvas bạn muốn xuất.
 2. Mở bảng lệnh và chọn **Canvas: Xuất thành hình ảnh**.
 3. Chọn cài đặt của bạn.
-    - **Khung nhìn** đặt phần cần xuất. Chọn **Toàn bộ bảng** cho toàn bộ canvas, hoặc **Chỉ khu vực nhìn thấy** cho phần bạn đang thấy.
+    - **Khung nhìn** đặt phần cần xuất. Chọn **Toàn bộ canvas** cho toàn bộ canvas, hoặc **Chỉ khu vực nhìn thấy** cho phần bạn đang thấy.
     - **Thu phóng** đặt chất lượng hình ảnh. Thu phóng cao hơn tạo ra hình ảnh lớn hơn và sắc nét hơn. Hộp thoại hiển thị kích thước hình ảnh ước tính.
     - **Hiển thị biểu trưng** thêm biểu trưng Obsidian ở góc dưới bên trái. Tùy chọn này được bật theo mặc định.
-    - **Chế độ bảo mật** ẩn tất cả văn bản trên canvas. Tùy chọn này được tắt theo mặc định.
+    - **Chế độ riêng tư** ẩn tất cả văn bản trên canvas. Tùy chọn này được tắt theo mặc định.
 4. Chọn **Lưu**.
 5. Chọn nơi lưu tệp. Tên tệp mặc định là tên canvas của bạn, với phần mở rộng `.png`.
 
@@ -334,18 +330,18 @@ Bạn không thể xuất canvas trống.
 
 ## Trợ giúp Canvas
 
-Trên máy tính, chọn **Trợ giúp Bảng** ![[lucide-help-circle.svg#icon]] phía dưới các điều khiển canvas để xem danh sách các phím tắt cho di chuyển, thu phóng, chọn và di chuyển thẻ.
+Trên máy tính, chọn **Trợ giúp Canvas** ![[lucide-help-circle.svg#icon]] phía dưới các điều khiển canvas để xem danh sách các phím tắt để di chuyển khung nhìn, thu phóng, chọn và di chuyển thẻ.
 
 ## Nhúng canvas
 
-Bạn có thể nhúng canvas vào ghi chú bằng cú pháp nhúng tiêu chuẩn. Để biết thêm thông tin, hãy tham khảo [[Nhúng tệp#Embed a canvas in a note|Nhúng canvas vào ghi chú]].
+Bạn có thể nhúng canvas vào ghi chú bằng cú pháp nhúng tiêu chuẩn. Để biết thêm thông tin, hãy tham khảo [[Nhúng tệp#Nhúng canvas vào ghi chú|Nhúng canvas vào ghi chú]].
 
 ## Sử dụng Canvas trên di động
 
 Khi bạn mở canvas trên điện thoại hoặc máy tính bảng, Obsidian hiển thị ba gợi ý.
 
 - **Kéo để di chuyển**
-- **Kéo nhẹ để thu phóng**
+- **Chụm để thu phóng**
 - **Chạm và giữ để thêm / di chuyển / chọn**
 
 ### Mở menu canvas
@@ -353,8 +349,8 @@ Khi bạn mở canvas trên điện thoại hoặc máy tính bảng, Obsidian h
 Chạm và giữ vùng trống trên canvas. Menu có các mục sau.
 
 - **Thêm thẻ** thêm một thẻ văn bản.
-- **Thêm ghi chú từ kho lưu trữ** thêm ghi chú từ kho của bạn.
-- **Thêm phương tiện từ kho lưu trữ** thêm phương tiện từ kho của bạn.
+- **Thêm ghi chú từ kho** thêm ghi chú từ kho của bạn.
+- **Thêm phương tiện từ kho** thêm phương tiện từ kho của bạn.
 - **Thêm trang web** nhúng trang web.
 - **Tạo nhóm** tạo một nhóm trống.
 - **Gắn vào lưới**, **Gắn vào các đối tượng**, và **Chỉ đọc** là các tùy chọn giống như trong **Cài đặt Canvas**.
@@ -392,7 +388,7 @@ Chạm và giữ thẻ. Menu có các mục sau.
 
 - **Thu phóng để vừa với lựa chọn** thu phóng canvas đến thẻ.
 - **Chỉnh sửa** chỉnh sửa thẻ.
-- **Chuyển đổi thành tập tin...** chuyển đổi thẻ văn bản thành ghi chú.
+- **Chuyển đổi thành tệp...** chuyển đổi thẻ văn bản thành ghi chú.
 - **Nhân bản** tạo bản sao của thẻ.
 - **Xóa** xóa thẻ.
 
@@ -414,7 +410,7 @@ Chạm và giữ thẻ. Menu có các mục sau.
 ### Thay đổi hướng kết nối
 
 1. Chạm vào đường nối để chọn nó.
-2. Trong thanh công cụ, chọn **Hướng dòng**.
+2. Trong thanh công cụ, chọn **Hướng đường nối**.
 3. Chọn **Không hướng**, **Một chiều**, hoặc **Hai chiều**.
 
 ### Mở menu đường nối
@@ -422,7 +418,7 @@ Chạm và giữ thẻ. Menu có các mục sau.
 Chạm và giữ đường nối kết nối hai thẻ. Menu có các mục sau.
 
 - **Chỉnh sửa nhãn** thêm hoặc thay đổi nhãn của đường nối.
-- **Theo dõi kết nối** di chuyển canvas đến thẻ ở đầu đối diện của đường nối.
+- **Đi theo kết nối** di chuyển canvas đến thẻ ở đầu đối diện của đường nối.
 - **Xóa** xóa kết nối.
 
 ### Kết nối thẻ
@@ -430,7 +426,7 @@ Chạm và giữ đường nối kết nối hai thẻ. Menu có các mục sau.
 1. Chạm vào thẻ để chọn nó.
 2. Kéo một trong các vòng tròn ở cạnh thẻ đến thẻ khác.
 
-Nếu bạn kéo đường nối và thả vào vùng trống, menu sẽ mở với **Thêm thẻ** và **Thêm ghi chú từ kho lưu trữ**. Chọn một mục để thêm thẻ ở cuối đường nối.
+Nếu bạn kéo đường nối và thả vào vùng trống, menu sẽ mở với **Thêm thẻ** và **Thêm ghi chú từ kho**. Chọn một mục để thêm thẻ ở cuối đường nối.
 
 ### Ngắt kết nối thẻ
 

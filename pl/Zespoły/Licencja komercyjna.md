@@ -23,7 +23,7 @@ Jeśli potrzebujesz faktury za tę transakcję, możesz [[Wprowadzenie do licenc
 
 **Zakup za pomocą zamówienia zakupu**
 
-W przypadku zakupów za pomocą zamówienia zakupu (PO) skontaktuj się z [[Pomoc i wsparcie#Kontakt ze wsparciem Obsidian|pomocą Obsidian]].
+W przypadku zakupów za pomocą zamówienia zakupu (PO) skontaktuj się z [[Pomoc i wsparcie#Kontakt z pomocą techniczną Obsidian|pomocą techniczną Obsidian]].
 
 Twoje zamówienie zakupu musi zawierać:
 
@@ -49,7 +49,7 @@ Aby opcjonalnie zastosować licencję komercyjną w instalacji Obsidian, wykonaj
 
 ## Organizacje wspierające
 
-Jeśli twoja organizacja zakupiła co najmniej 25 licencji komercyjnych, możesz poprosić o wyróżnienie jako [organizacja wspierająca](https://obsidian.md/enterprise/). Jeśli chcesz, aby twoja organizacja została dodana lub usunięta ze strony, [[Pomoc i wsparcie#Kontakt ze wsparciem Obsidian|skontaktuj się z pomocą Obsidian]].
+Jeśli twoja organizacja zakupiła co najmniej 25 licencji komercyjnych, możesz poprosić o wyróżnienie jako [organizacja wspierająca](https://obsidian.md/enterprise/). Jeśli chcesz, aby twoja organizacja została dodana lub usunięta ze strony, [[Pomoc i wsparcie#Kontakt z pomocą techniczną Obsidian|skontaktuj się z pomocą techniczną Obsidian]].
 
 Twoje logo powinno być dostarczone jako plik SVG, wypełniający kwadrat o wymiarach 32 na 32 piksele, używający wyłącznie koloru białego, bez koloru tła.
 

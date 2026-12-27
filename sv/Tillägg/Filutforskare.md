@@ -21,7 +21,7 @@ För att skapa en ny anteckning på standardplatsen för nya anteckningar:
 2. Skriv namnet på anteckningen och tryck sedan på `Enter`.
 
 > [!tip]- Ändra standardplats
-> Du kan ändra standardplatsen för nya anteckningar under **[[Inställningar]] → [[Inställningar#Filer och länkar|Filer och länkar]] → [[Inställningar#Stället där nya anteckningar hamnar|Stället där nya anteckningar hamnar]]**.
+> Du kan ändra standardplatsen för nya anteckningar under **[[Inställningar]] → [[Inställningar#Filer och länkar|Filer och länkar]] → [[Inställningar#Plats där nya anteckningar hamnar|Stället där nya anteckningar hamnar]]**.
 
 För att skapa en ny anteckning i en specifik mapp:
 
@@ -81,7 +81,7 @@ För mer information, se [[Hantera anteckningar#Radera en anteckning|Radera en a
 1. Högerklicka på filen du vill byta namn på och välj sedan **Byt namn**.
 2. Skriv det nya namnet och tryck sedan på `Enter`.
 
-För mer information, se [[Hantera anteckningar#Byta namn på en anteckning|Byta namn på en anteckning]].
+För mer information, se [[Hantera anteckningar#Byt namn på en anteckning|Byta namn på en anteckning]].
 
 ## Flytta en fil eller mapp
 
@@ -108,11 +108,11 @@ Högerklicka på en fil eller mapp i filutforskaren.
 **Filer**
 
 - **Öppna i ny flik** och **Öppna till höger** öppnar filen i en ny flik eller i en panel till höger.
-- **Öppna i nytt fönster** öppnar filen i ett eget fönster. Se [[Popupfönster]].
+- **Öppna i nytt fönster** öppnar filen i ett eget fönster. Se [[Fristående fönster|Popupfönster]].
 - **Duplicera** skapar en kopia av filen.
 - **Flytta fil till...** flyttar filen till en annan mapp. Se [[#Flytta en fil eller mapp]].
 - **Bokmärk...** lägger till filen i dina bokmärken. Kräver tillägget Bokmärken. Se [[Bokmärken#Lägg till ett bokmärke]].
-- **Slå samman hela filen med...** kombinerar anteckningen med en annan. Kräver tillägget Anteckningshantering. Se [[Anteckningshantering#Slå samman anteckningar]].
+- **Sammanfoga filen med...** kombinerar anteckningen med en annan. Kräver tillägget Anteckningshantering. Se [[Anteckningskompositör#Sammanfoga anteckningar|Anteckningshantering]].
 - **Publicera aktuell fil** publicerar anteckningen till din webbplats. Kräver Obsidian Publish. Se [[Introduktion till Obsidian Publish|Publish]].
 - **Kopiera sökväg** kopierar filens plats som en Obsidian-URL, från valvmappen eller från systemroten.
 - **Öppna versionshistorik** visar tidigare versioner av filen. Kräver en aktiv Obsidian Sync-prenumeration. Se [[Versionshistorik]].
@@ -125,7 +125,7 @@ Högerklicka på en fil eller mapp i filutforskaren.
 
 - **Ny anteckning** och **Ny mapp** skapar en anteckning eller en mapp inuti mappen. Se [[#Skapa en ny anteckning]] och [[#Skapa en ny mapp]].
 - **Ny canvas** skapar en canvas i mappen. Se [[Canvas]].
-- **Ny base** skapar en base i mappen. Se [[Introduktion till Bases]].
+- **Ny base** skapar en base i mappen. Se [[Introduktion till baser|Introduktion till Bases]].
 - **Duplicera** skapar en kopia av mappen.
 - **Flytta mapp till...** flyttar mappen till en annan mapp.
 - **Sök i mapp** söker bara bland filerna i mappen. Se [[Sök]].

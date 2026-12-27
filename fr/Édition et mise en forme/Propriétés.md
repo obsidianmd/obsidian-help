@@ -44,7 +44,7 @@ Une fois qu'un type de propriété est attribué à un nom de propriété, toute
 
 ### Rechercher des propriétés
 
-Les propriétés disposent de leur propre [[Rechercher|syntaxe de recherche]] que vous pouvez utiliser avec d'autres termes et opérateurs de recherche. [[Rechercher#Rechercher des propriétés|Voir la syntaxe de recherche pour les propriétés]].
+Les propriétés disposent de leur propre [[Rechercher|syntaxe de recherche]] que vous pouvez utiliser avec d'autres termes et opérateurs de recherche. [[Rechercher#Rechercher dans les propriétés|Voir la syntaxe de recherche pour les propriétés]].
 
 ### Modèles
 
@@ -205,17 +205,9 @@ date: 2020-08-21
 ---
 ```
 
-Le sélecteur de date suit le format de date et d'heure par défaut de votre système d'exploitation. Vous pouvez le modifier dans les préférences de votre système :
+Sur ordinateur, tapez une date ou choisissez-en une dans le calendrier. Sur mobile, Obsidian ouvre le sélecteur de date de votre appareil.
 
-> [!info]- Windows
-> **[[Paramètres]] → Heure et langue → Langue et région → Format régional → Modifier les formats**
-> 
-> ![[Windows-OS-DateTime.png#interface]]
-
-> [!info]- Mac OS
-> **Préférences Système → Langue et région → Format de date**
-> 
-> ![[Mac-OS-DateTime.png|450]]
+Les dates sont affichées dans le format de votre système par défaut. Pour le modifier, ouvrez **[[Paramètres]] → Général** et choisissez un **Format de date**. Cela ne change que l'apparence des dates, pas la façon dont elles sont stockées. Voir [[Paramètres#Formats]].
 
 Avec le module [[Notes quotidiennes]] activé, la propriété de date fonctionnera en plus comme un lien interne vers la note quotidienne correspondant à cette date.
 
@@ -231,7 +223,7 @@ time: 2020-08-21T10:30:00
 ---
 ```
 
-Comme pour les [[#Date|propriétés de type date]], le sélecteur de date et d'heure suit le format par défaut de votre système d'exploitation. Vous pouvez le modifier dans les préférences de votre système.
+Comme pour les [[#Date|propriétés de type date]], les dates et heures suivent le format de votre système par défaut. Modifiez-le avec **Format de date** et **Format horaire sur 24 heures** dans **[[Paramètres]] → Général**.
 
 ### Mots-clés
 
@@ -281,7 +273,7 @@ Les propriétés par défaut suivantes peuvent être utilisées avec [[Introduct
 
 | Propriété     | Description                                                                                                              |
 | ------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| `publish`     | Voir [[Publier votre contenu#Sélectionner automatiquement les notes à publier\|Sélectionner automatiquement les notes à publier]]. |
+| `publish`     | Voir [[Publier votre contenu#Sélectionner automatiquement les données à publier\|Sélectionner automatiquement les notes à publier]]. |
 | `permalink`   | Voir [[Permaliens\|Permaliens]].                                                                                        |
 | `description` | Voir [[Aperçus de liens sur les réseaux sociaux#Description\|Description]].                                              |
 | `image`       | Voir [[Aperçus de liens sur les réseaux sociaux#Image\|Image]].                                                          |

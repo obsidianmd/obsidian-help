@@ -82,8 +82,8 @@ ob sync-setup --vault <id-or-name> [--path <local-path>] [--password <password>]
 | `--vault` | 远程仓库 ID 或名称（必填） |
 | `--path` | 本地目录（默认：当前目录） |
 | `--password` | 端到端加密密码（省略时会提示输入） |
-| `--device-name` | 在[[版本历史|同步版本历史]]中显示的设备名称 |
-| `--config-dir` | [[设置文件夹|设置文件夹]]名称（默认：`.obsidian`） |
+| `--device-name` | 在[[版本历史\|同步版本历史]]中显示的设备名称 |
+| `--config-dir` | [[设置文件夹\|设置文件夹]]名称（默认：`.obsidian`） |
 
 ### `ob sync`
 

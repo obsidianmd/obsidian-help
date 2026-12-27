@@ -27,7 +27,7 @@ Metadata halaman dapat dikustomisasi menggunakan [[Properti#Properti untuk Obsid
 
 | Properti      | Deskripsi                                                                                                         |
 | ------------- | ----------------------------------------------------------------------------------------------------------------- |
-| `publish`     | Lihat [[Publikasikan konten Anda#Secara otomatis memilih data untuk dipublikasikan\|Secara otomatis memilih data untuk dipublikasikan]]. |
+| `publish`     | Lihat [[Publikasikan konten Anda#Memilih data untuk dipublikasikan secara otomatis\|Secara otomatis memilih data untuk dipublikasikan]]. |
 | `permalink`   | Lihat [[Permalink\|Permalink]].                                                                                   |
 | `description` | Lihat [[Pratinjau tautan media sosial#Deskripsi\|Deskripsi]].                                                     |
 | `image`       | Lihat [[Pratinjau tautan media sosial#Gambar\|Gambar]].                                                           |

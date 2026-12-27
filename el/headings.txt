@@ -1197,3 +1197,127 @@ translation=Απαιτήσεις
 [heading.skills/Privacy]
 original=Privacy
 translation=Απόρρητο
+
+[heading.connectors/Install]
+original=Install
+translation=Εγκατάσταση
+
+[heading.connectors/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode και άλλοι agents
+
+[heading.connectors/Included skills]
+original=Included skills
+translation=Περιλαμβανόμενες δεξιότητες
+
+[heading.connectors/Requirements]
+original=Requirements
+translation=Απαιτήσεις
+
+[heading.connectors/Privacy]
+original=Privacy
+translation=Απόρρητο
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=Widgets Οθόνης Κλειδώματος και Κέντρου Ελέγχου
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=Widgets Αρχικής Οθόνης
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=Προσαρμογή widgets
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=Προσθήκη widget
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=Φωνητική καταγραφή
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=Ρυθμίσεις φωνητικής καταγραφής
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=Υποστηριζόμενες γλώσσες
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=Widgets και πλακίδια Γρήγορων Ρυθμίσεων
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=Τοποθεσίες καταγραφής
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=Πρότυπα γρήγορης καταγραφής
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=Τοποθεσίες
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=Προσαρμογή τοποθεσιών
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=Χρήση προτύπου κατά την κοινοποίηση
+
+[heading.keyboard/Editor toolbar]
+original=Editor toolbar
+translation=Γραμμή εργαλείων συντάκτη
+
+[heading.keyboard/Contextual options]
+original=Contextual options
+translation=Επιλογές ανάλογα με το περιεχόμενο
+
+[heading.keyboard/Customize the editor toolbar]
+original=Customize the editor toolbar
+translation=Προσαρμογή της γραμμής εργαλείων συντάκτη
+
+[heading.keyboard/Customize the command list]
+original=Customize the command list
+translation=Προσαρμογή της λίστας εντολών
+
+[heading.keyboard/Switch keyboards]
+original=Switch keyboards
+translation=Εναλλαγή πληκτρολογίων
+
+[heading.keyboard/Formatting keyboard]
+original=Formatting keyboard
+translation=Πληκτρολόγιο μορφοποίησης
+
+[heading.keyboard/Select text]
+original=Select text
+translation=Επιλογή κειμένου
+
+[heading.keyboard/Edit tables]
+original=Edit tables
+translation=Επεξεργασία πινάκων
+
+[heading.navigation/Header]
+original=Header
+translation=Κεφαλίδα
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=Μπάρα πλοήγησης
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=Πλαϊνές μπάρες
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=Αλλαγή καρτελών
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=Εναλλαγή καρτελών

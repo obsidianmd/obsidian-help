@@ -55,7 +55,7 @@ Megbeszélés jegyzetei (Conflicted copy MyMacBook2 202411281430).md
 Az ütközési fájl tartalmazza azon eszköz módosításait, amelyen az ütközést észlelték. Az eredeti fájl megtartja a távoli verziót. Összehasonlíthatja mindkét fájlt, és kézzel vonhatja össze a tartalmat.
 
 > [!info]+ Ellenőrizze a Sync naplót
-> Az ütközések előfordulásának ellenőrzéséhez nyissa meg a [[Állapotikon és üzenetek#Szinkronizálási tevékenység|Sync naplót]]. Szűrjön az „Merge Conflicts" kifejezésre, vagy keressen rá a „Conflict" szóra.
+> Az ütközések előfordulásának ellenőrzéséhez nyissa meg a [[Állapotikon és üzenetek#Szinkronizálási tevékenységnapló|Sync naplót]]. Szűrjön az „Merge Conflicts" kifejezésre, vagy keressen rá a „Conflict" szóra.
 
 ### A Sync törölte a jegyzetemet, amit épp két eszközön hoztam létre
 
@@ -84,7 +84,7 @@ Egy másik gyakori ok a dupla szinkronizálás. Ez akkor történik, amikor az O
 
 ---
 
-Végül ez akkor is előfordulhat, amikor visszaállít egy fájlt az egyik eszközön, de az egy másodlagos eszközről törlődik. Ez akkor történik, amikor a fájlnév [[Állapotikon és üzenetek#Kihagyottak|tiltott karaktereket]] tartalmaz.
+Végül ez akkor is előfordulhat, amikor visszaállít egy fájlt az egyik eszközön, de az egy másodlagos eszközről törlődik. Ez akkor történik, amikor a fájlnév [[Állapotikon és üzenetek#Kihagyási üzenetek|tiltott karaktereket]] tartalmaz.
 
 ## Android
 

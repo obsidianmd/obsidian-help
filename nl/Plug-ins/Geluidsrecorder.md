@@ -9,8 +9,8 @@ Geluidsrecorder is een [[Ingebouwde plug-ins|kernplug-in]] waarmee je audio kunt
 ## Audio opnemen in een notitie
 
 1. Maak een nieuwe notitie aan of open een bestaande notitie.
-2. Klik in de werkbalk op **Start/stop opname** ![[lucide-mic.svg#icon]] om de opname te starten. De opname begint zodra het pictogram van kleur verandert.
-3. Klik nogmaals op het pictogram om de opname te stoppen en toe te voegen aan je notitie.
+2. Open het [[Opdrachtenpaneel]] en voer **Geluidsrecorder: Start geluidsopname** uit.
+3. Voer **Geluidsrecorder: Stop geluidsopname** uit om de opname te stoppen en toe te voegen aan je notitie.
 
 Obsidian slaat het opgenomen audiobestand op in je kluis en [[Bestanden insluiten|sluit het in]] aan het einde van de actieve notitie.
 

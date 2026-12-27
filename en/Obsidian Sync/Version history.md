@@ -46,10 +46,9 @@ Sync history will then appear in the [[Sidebar|right sidebar]].
 
 **Mobile** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Open the [[Ribbon]] ![[lucide-menu.svg#icon]].
-2. Open the **Command palette**. ![[lucide-terminal.svg#icon]]
-3. Type "Sync".
-4. Select the "Sync: Show Sync history" option.
+1. Pull down from the top of a note to open the **Command palette**.
+2. Type "Sync".
+3. Select the "Sync: Show Sync history" option.
 
 Sync history will then appear as a dropdown option in the [[Sidebar|right sidebar]].
 

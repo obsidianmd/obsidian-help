@@ -6,7 +6,7 @@ description: Questa pagina descrive le funzioni utilizzate in Obsidian Base per 
 aliases:
   - Functions
 ---
-Le funzioni vengono utilizzate in [[Introduzione a Base|Base]] per manipolare i dati dalle [[Proprietà|proprietà]] nei [[Viste#Filtri|filtri]] e nelle [[Formule|formule]]. Consulta il riferimento alla [[Sintassi di Base|sintassi delle Base]] per scoprire di più su come puoi utilizzare le funzioni.
+Le funzioni vengono utilizzate in [[Introduzione a Base|Base]] per manipolare i dati dalle [[Proprietà|proprietà]] nei [[Viste#Filtri|filtri]] e nelle [[Formule|formule]]. Consulta il riferimento alla [[Sintassi di Base|sintassi di Base]] per scoprire di più su come puoi utilizzare le funzioni.
 
 Le funzioni di Base seguono il comportamento di JavaScript. Per la documentazione di riferimento completa, consulta [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference).
 
@@ -18,6 +18,7 @@ Oltre alle funzioni [[Funzioni#Globali|Globali]], la maggior parte delle funzion
 - [[Funzioni#Tipo numero|Numero]]
 - [[Funzioni#Tipo elenco|Elenco]]
 - [[Funzioni#Tipo collegamento|Collegamento]]
+- [[Funzioni#Tipo URL|URL]]
 - [[Funzioni#Tipo file|File]]
 - [[Funzioni#Tipo oggetto|Oggetto]]
 - [[Funzioni#Tipo espressione regolare|Espressione regolare]]
@@ -67,7 +68,7 @@ Le funzioni globali vengono utilizzate senza un tipo.
 - `condition` è l'espressione da valutare.
 - `trueResult` è il risultato se `condition` è vera.
 - `falseResult` è il risultato opzionale se `condition` è falsa. Se omesso, il valore predefinito è `null`.
-- Restituisce `trueResult` se `condition` è vera o truthy, altrimenti restituisce `falseResult`.
+- Restituisce `trueResult` se `condition` è vera o viene valutata come vera, altrimenti restituisce `falseResult`.
 - Esempio: `if(isModified, "Modificato", "Non modificato")`
 
 ### `image()`
@@ -86,9 +87,10 @@ Le funzioni globali vengono utilizzate senza un tipo.
 
 ### `link()`
 
-`link(path: string | file, display?: value): Link`
+`link(path: string | file, display?: value): Link | URL`
 
 - Analizza una stringa `path` e restituisce un oggetto Link che viene renderizzato come collegamento al percorso specificato.
+- Se `path` è un URL, restituisce un oggetto URL.
 - Opzionalmente fornisci il parametro `display` per impostare il testo visualizzato dal collegamento.
 
 ### `list()`
@@ -156,8 +158,8 @@ Funzioni che puoi utilizzare con qualsiasi valore. Questo include stringhe (es. 
 
 `any.isType(type: string): boolean`
 
-- Restituisce true se il valore è del tipo fornito.
-- Esempio: `"esempio".isType("string")` e `true.isType("boolean")` restituiscono entrambi true.
+- Restituisce `true` se il valore è del tipo fornito.
+- Esempio: `"esempio".isType("string")` e `true.isType("boolean")` restituiscono entrambi `true`.
 
 ### `toString()`
 
@@ -217,7 +219,7 @@ I seguenti campi sono disponibili per le date:
 
 `date.isEmpty(): boolean`
 
-- Restituisce false.
+- Restituisce `false`.
 
 ## Tipo stringa
 
@@ -234,7 +236,7 @@ Funzioni che puoi utilizzare con una sequenza di caratteri come `"ciao"`.
 `string.contains(value: string): boolean`
 
 - `value` è la sottostringa da cercare.
-- Restituisce true se la stringa contiene `value`.
+- Restituisce `true` se la stringa contiene `value`.
 - Esempio: `"hello".contains("ell")` restituisce `true`.
 
 ### `containsAll()`
@@ -242,7 +244,7 @@ Funzioni che puoi utilizzare con una sequenza di caratteri come `"ciao"`.
 `string.containsAll(...values: string): boolean`
 
 - `values` sono una o più sottostringhe da cercare.
-- Restituisce true se la stringa contiene tutti i `values`.
+- Restituisce `true` se la stringa contiene tutti i `values`.
 - Esempio: `"hello".containsAll("h", "e")` restituisce `true`.
 
 ### `containsAny()`
@@ -250,7 +252,7 @@ Funzioni che puoi utilizzare con una sequenza di caratteri come `"ciao"`.
 `string.containsAny(...values: string): boolean`
 
 - `values` sono una o più sottostringhe da cercare.
-- Restituisce true se la stringa contiene almeno uno dei `values`.
+- Restituisce `true` se la stringa contiene almeno uno dei `values`.
 - Esempio: `"hello".containsAny("x", "y", "e")` restituisce `true`.
 
 ### `endsWith()`
@@ -258,14 +260,14 @@ Funzioni che puoi utilizzare con una sequenza di caratteri come `"ciao"`.
 `string.endsWith(query: string): boolean`
 
 - `query` è la stringa da verificare alla fine.
-- Restituisce true se questa stringa termina con `query`.
+- Restituisce `true` se questa stringa termina con `query`.
 - Esempio: `"hello".endsWith("lo")` restituisce `true`.
 
 ### `isEmpty()`
 
 `string.isEmpty(): boolean`
 
-- Restituisce true se la stringa non ha caratteri, o non è presente.
+- Restituisce `true` se la stringa non ha caratteri, o non è presente.
 - Esempio: `"Hello world".isEmpty()` restituisce `false`.
 - Esempio: `"".isEmpty()` restituisce `true`.
 
@@ -324,14 +326,14 @@ Funzioni che puoi utilizzare con una sequenza di caratteri come `"ciao"`.
 `string.startsWith(query: string): boolean`
 
 - `query` è la stringa da verificare all'inizio.
-- Restituisce true se questa stringa inizia con `query`.
+- Restituisce `true` se questa stringa inizia con `query`.
 - Esempio: `"hello".startsWith("he")` restituisce `true`.
 
 ### `title()`
 
 `string.title(): string`
 
-- Converte la stringa in title case (prima lettera di ogni parola maiuscola).
+- Converte la stringa in modo che la prima lettera di ogni parola sia maiuscola.
 - Esempio: `"hello world".title()` restituisce `"Hello World"`.
 
 ### `trim()`
@@ -370,7 +372,7 @@ Funzioni che puoi utilizzare con valori numerici come `42`, `3.14`.
 
 `number.isEmpty(): boolean`
 
-- Restituisce true se il numero non è presente.
+- Restituisce `true` se il numero non è presente.
 - Esempio: `(5).isEmpty()` restituisce `false`.
 
 ### `round()`
@@ -404,7 +406,7 @@ Funzioni che puoi utilizzare con un elenco ordinato di elementi come `[1, 2, 3]`
 `list.contains(value: any): boolean`
 
 - `value` è l'elemento da cercare.
-- Restituisce true se l'elenco contiene `value`.
+- Restituisce `true` se l'elenco contiene `value`.
 - Esempio: `[1,2,3].contains(2)` restituisce `true`.
 
 ### `containsAll()`
@@ -412,7 +414,7 @@ Funzioni che puoi utilizzare con un elenco ordinato di elementi come `[1, 2, 3]`
 `list.containsAll(...values: any): boolean`
 
 - `values` sono uno o più elementi da cercare.
-- Restituisce true se l'elenco contiene tutti i `values`.
+- Restituisce `true` se l'elenco contiene tutti i `values`.
 - Esempio: `[1,2,3].containsAll(2,3)` restituisce `true`.
 
 ### `containsAny()`
@@ -420,7 +422,7 @@ Funzioni che puoi utilizzare con un elenco ordinato di elementi come `[1, 2, 3]`
 `list.containsAny(...values: any): boolean`
 
 - `values` sono uno o più elementi da cercare.
-- Restituisce true se l'elenco contiene almeno uno dei `values`.
+- Restituisce `true` se l'elenco contiene almeno uno dei `values`.
 - Esempio: `[1,2,3].containsAny(3,4)` restituisce `true`.
 
 ### `filter()`
@@ -443,7 +445,7 @@ Funzioni che puoi utilizzare con un elenco ordinato di elementi come `[1, 2, 3]`
 
 `list.isEmpty(): boolean`
 
-- Restituisce true se l'elenco non ha elementi.
+- Restituisce `true` se l'elenco non ha elementi.
 - Esempio: `[1,2,3].isEmpty()` restituisce `false`.
 
 ### `join()`
@@ -479,7 +481,7 @@ Funzioni che puoi utilizzare con un elenco ordinato di elementi come `[1, 2, 3]`
 
 `list.reverse(): list`
 
-- Inverte l'elenco.
+- Inverte l'ordine degli elementi direttamente nell'elenco.
 - Esempio: `[1,2,3].reverse()` restituisce `[3,2,1]`.
 
 ### `slice()`
@@ -524,6 +526,10 @@ Funzioni che puoi utilizzare su un collegamento. I collegamenti possono essere c
 
 - Restituisce `true` se il file rappresentato dal `link` ha un collegamento verso `file`.
 
+## Tipo URL
+
+Funzioni che puoi utilizzare con un URL come `link("https://obsidian.md")`. Con gli URL puoi utilizzare tutte le funzioni del [[Funzioni#Tipo stringa|tipo stringa]], ma nessuna delle funzioni del [[Funzioni#Tipo collegamento|tipo collegamento]].
+
 ## Tipo file
 
 Funzioni che puoi utilizzare con un file nel vault.
@@ -537,7 +543,7 @@ I seguenti campi sono disponibili per i file:
 | `file.name`       | `string` | Il nome di questo file.                                              |
 | `file.basename`   | `string` | Il nome di questo file senza l'estensione.                           |
 | `file.path`       | `string` | Il percorso completo di questo file, relativo alla radice del vault. |
-| `file.folder`     | `string` | Il percorso completo della cartella principale.                      |
+| `file.folder`     | `string` | Il percorso completo della cartella che contiene il file.            |
 | `file.ext`        | `string` | L'estensione di questo file.                                         |
 | `file.size`       | `number` | La dimensione di questo file, in byte.                               |
 | `file.properties` | `object` | Le proprietà della nota per questo file.                             |
@@ -550,7 +556,7 @@ I seguenti campi sono disponibili per i file:
 
 `file.asLink(display?: string): Link`
 
-- `display` è il testo di visualizzazione opzionale per il collegamento.
+- `display` è il testo visualizzato del collegamento, che è facoltativo.
 - Restituisce un oggetto Link che viene renderizzato come collegamento funzionante.
 - Esempio: `file.asLink()`
 
@@ -559,7 +565,7 @@ I seguenti campi sono disponibili per i file:
 `file.hasLink(otherFile: file | string): boolean`
 
 - `otherFile` è un altro oggetto file o percorso stringa da verificare.
-- Restituisce true se `file` ha un collegamento verso `otherFile`.
+- Restituisce `true` se `file` ha un collegamento verso `otherFile`.
 - Esempio: `file.hasLink(otherFile)` restituisce `true` se c'è un collegamento da `file` a `otherFile`.
 
 ### `hasProperty()`
@@ -573,15 +579,15 @@ I seguenti campi sono disponibili per i file:
 `file.hasTag(...values: string): boolean`
 
 - `values` sono uno o più nomi di etichette.
-- Restituisce true se il file ha una qualsiasi delle etichette in `values`.
-- Esempio: `file.hasTag("tag1", "tag2")` restituisce `true` se il file ha l'etichetta `#tag1` o `#tag2`. Include anche qualsiasi [[Etichette#Etichette annidate|etichetta annidata]], come `#tag1/a` o `#tag2/b`.
+- Restituisce `true` se il file ha una qualsiasi delle etichette in `values`.
+- Esempio: `file.hasTag("tag1", "tag2")` restituisce `true` se il file ha l'etichetta `#tag1` o `#tag2`. Include anche qualsiasi [[Etichette#Etichette nidificate|etichetta nidificata]], come `#tag1/a` o `#tag2/b`.
 
 ### `inFolder()`
 
 `file.inFolder(folder: string): boolean`
 
 - `folder` è il nome della cartella da verificare.
-- Restituisce true se il file si trova nella cartella specificata o in una delle sue sottocartelle.
+- Restituisce `true` se il file si trova nella cartella specificata o in una delle sue sottocartelle.
 - Esempio: `file.inFolder("notes")` restituisce `true`.
 
 ## Tipo oggetto
@@ -592,7 +598,7 @@ Funzioni che puoi utilizzare con valori di tipo oggetto come `file.properties`, 
 
 `object.isEmpty(): boolean`
 
-- Restituisce true se l'oggetto non ha proprietà proprie.
+- Restituisce `true` se l'oggetto non ha proprietà proprie.
 - Esempio: `file.properties.isEmpty()` restituisce `true` se il file non ha proprietà.
 
 ### `keys()`
@@ -616,5 +622,5 @@ Funzioni che puoi utilizzare con un pattern di espressione regolare. Esempio: `/
 `regexp.matches(value: string): boolean`
 
 - `value` è la stringa da testare.
-- Restituisce true se l'espressione regolare corrisponde a `value`.
+- Restituisce `true` se l'espressione regolare corrisponde a `value`.
 - Esempio: `/abc/.matches("abcde")` restituisce `true`.

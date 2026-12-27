@@ -44,7 +44,7 @@ Las vistas pueden mostrarse con diferentes disposiciones, incluyendo como ![[luc
 
 | Disposición                     | Descripción                                                                                                              | Versión&nbsp;de&nbsp;la&nbsp;app |
 | ------------------------------- | ------------------------------------------------------------------------------------------------------------------------ | -------------------------------- |
-| [[Vista de tabla\|Tabla]]       | Muestra archivos como filas en una tabla. Las columnas se completan a partir de las [[Propiedades|propiedades]] de tus notas. | 1.9                              |
+| [[Vista de tabla\|Tabla]]       | Muestra archivos como filas en una tabla. Las columnas se completan a partir de las [[Propiedades\|propiedades]] de tus notas. | 1.9                              |
 | [[Vista de tarjetas\|Tarjetas]] | Muestra archivos como una cuadrícula de tarjetas. Permite crear vistas tipo galería con imágenes.                        | 1.9                              |
 | [[Vista de lista\|Lista]]       | Muestra archivos como una [[Sintaxis de formato básico#Listas\|lista]] con viñetas o marcadores numerados.               | 1.10                             |
 | [[Vista Kanban\|Kanban]]        | Muestra archivos como tarjetas organizadas en columnas basadas en una propiedad agrupada.                                | 1.14                             |
@@ -66,7 +66,7 @@ Los filtros pueden aplicarse a todas las vistas de una base, o solo a una vista 
 
 Los filtros tienen tres componentes:
 
-1. **Propiedad** — te permite elegir una [[Propiedades|propiedad]] de tu bóveda, incluyendo [[Sintaxis de Bases#Propiedades del archivo|propiedades del archivo]].
+1. **Propiedad** — te permite elegir una [[Propiedades|propiedad]] de tu bóveda, incluyendo [[Sintaxis de Bases#Propiedades de archivo|propiedades del archivo]].
 2. **Operador** — te permite elegir cómo comparar las condiciones. La lista de operadores disponibles depende del tipo de propiedad (texto, fecha, número, etc.)
 3. **Valor** — te permite elegir el valor con el que estás comparando. Los valores pueden incluir matemáticas y [[Funciones|funciones]].
 

@@ -4,9 +4,9 @@ publish: true
 mobile: true
 description: Tìm hiểu về thanh bên trái và phải của Obsidian cũng như cách quản lý các tab và nhóm tab.
 ---
-Obsidian có hai thanh bên: thanh bên trái và thanh bên phải. Các thanh bên chứa các thẻ được tạo bởi các plugin, chẳng hạn như [[Liên kết đến]], [[Liên kết đi ra]] và [[Trình quản lý tệp]]. Trên máy tính để bàn, bạn cũng có thể kéo ghi chú vào thanh bên để giữ chúng hiển thị cùng với trình chỉnh sửa chính.
+Obsidian có hai thanh bên: thanh bên trái và thanh bên phải. Các thanh bên chứa các thẻ được tạo bởi các plugin, chẳng hạn như [[Liên kết đến]], [[Liên kết đi ra]] và [[Trình quản lý tệp]]. Trên máy tính để bàn, bạn cũng có thể kéo ghi chú vào thanh bên để giữ chúng hiển thị cùng với trình soạn thảo chính.
 
-Trên máy tính để bàn và máy tính bảng lớn hơn, thanh bên trái bao gồm [[Thanh công cụ]]. Trên di động và máy tính bảng nhỏ hơn, các thanh bên [[#Mở thanh bên ẩn|được thu gọn theo mặc định]].
+Trên máy tính để bàn và máy tính bảng lớn hơn, thanh bên trái cũng có thể hiển thị [[Thanh công cụ]]. Trên di động và máy tính bảng nhỏ hơn, các thanh bên [[#Mở thanh bên ẩn|được thu gọn theo mặc định]].
 
 ## Mở thanh bên ẩn
 
@@ -18,8 +18,8 @@ Trên máy tính để bàn và máy tính bảng lớn hơn, mở thanh bên đ
 
 Trên di động và máy tính bảng nhỏ hơn, bạn có thể mở các thanh bên ẩn bằng các cách sau:
 
-- Vuốt sang trái hoặc phải
-- Chọn biểu tượng mở rộng trái ![[obsidian-icon-side-bar-left.svg#icon]] (chỉ thanh bên trái)
+- Vuốt sang phải để mở thanh bên trái, hoặc sang trái để mở thanh bên phải
+- Chọn biểu tượng mở rộng trái ![[obsidian-icon-side-bar-left.svg#icon]] hoặc mở rộng phải ![[obsidian-icon-side-bar-right.svg#icon]] ở đầu màn hình
 - Sử dụng tùy chọn *Bật/Tắt Thanh Bên Trái* hoặc *Bật/Tắt Thanh Bên Phải* trong [[Khay lệnh]].
 
 ## Thẻ
@@ -28,15 +28,15 @@ Theo mặc định, các plugin tạo thẻ mới thay vì [[#Nhóm thẻ]] mớ
 
 Bạn có thể chuyển đổi giữa các thẻ bằng cách chọn biểu tượng. Chú thích công cụ sẽ xuất hiện để giúp bạn nhận diện các thẻ.
 
-Trong mỗi ngăn, bạn chỉ có thể thấy một thẻ tại bất kỳ thời điểm nào. Một số hành động tự động đưa thẻ vào chế độ xem. Ví dụ, khi bạn chọn một thẻ tag, thẻ của nó sẽ mở ra.
+Trong mỗi ngăn, bạn chỉ có thể thấy một thẻ tại bất kỳ thời điểm nào. Một số hành động tự động hiển thị một thẻ. Ví dụ, khi bạn chọn một thẻ gắn cho ghi chú, tab tương ứng sẽ mở ra.
 
 ### Mở hoặc mở lại thẻ
 
 Có nhiều cách để thêm thẻ vào thanh bên của bạn:
 
-- **Kích hoạt một plugin**: Nhiều plugin tự động tạo thẻ thanh bên khi được kích hoạt. Đi tới **Cài đặt → Phần mở rộng từ cộng đồng** (hoặc **Plugin cốt lõi**) và kích hoạt plugin cho thẻ bạn muốn.
-- **Chạy một lệnh**: Sử dụng [[Khay lệnh]] để tìm kiếm các lệnh mở thẻ cụ thể. Ví dụ, tìm "Liên kết đến" hoặc "Liên kết đi ra" để mở những thẻ đó.
-- **Kéo một ghi chú** (chỉ máy tính để bàn): Trên máy tính để bàn, bạn có thể kéo ghi chú từ [[Trình quản lý tệp]] hoặc từ thẻ trình chỉnh sửa vào thanh bên để mở nó ở đó.
+- **Kích hoạt một plugin**: Nhiều plugin tự động tạo thẻ thanh bên khi được kích hoạt. Đi tới **Cài đặt → Plugin cộng đồng** (hoặc **Plugin cốt lõi**) và kích hoạt plugin cho thẻ bạn muốn.
+- **Chạy một lệnh**: Sử dụng [[Khay lệnh]] để tìm kiếm các lệnh mở thẻ cụ thể. Ví dụ, tìm "Liên kết ngược" hoặc "Liên kết đi ra" để mở những thẻ đó.
+- **Kéo một ghi chú** (chỉ máy tính để bàn): Trên máy tính để bàn, bạn có thể kéo ghi chú từ [[Trình quản lý tệp]] hoặc từ thẻ trình soạn thảo vào thanh bên để mở nó ở đó.
 
 Nếu bạn đã đóng một thẻ và muốn lấy lại, các phương pháp tương tự sẽ mở lại nó.
 
@@ -48,7 +48,7 @@ Một số thẻ có thể được đóng qua menu chuột phải, trong khi m�
 
 Bạn có thể kéo và thả biểu tượng thẻ để sắp xếp lại chúng trong một nhóm thẻ.
 
-Trên máy tính để bàn, bạn cũng có thể kéo thẻ từ thanh bên vào vùng trình chỉnh sửa chính để mở chúng ở đó.
+Trên máy tính để bàn, bạn cũng có thể kéo thẻ từ thanh bên vào vùng trình soạn thảo chính để mở chúng ở đó.
 
 ### Ghim thẻ
 
@@ -58,10 +58,10 @@ Bạn có thể ghim một thẻ trong thanh bên để kiểm soát cách nó c
 
 Hành vi của một thẻ đã ghim trong thanh bên phụ thuộc vào loại nội dung của nó:
 
-- **Ghi chú và Cơ sở**: Thẻ ghi chú hoặc cơ sở đã ghim giữ nguyên vị trí. Các ghi chú mới mở dưới dạng thẻ riêng biệt trong trình chỉnh sửa chính thay vì thay thế thẻ đã ghim.
-- **Ngăn** (như [[Liên kết đến]] hoặc [[Liên kết đi ra]]): Một ngăn đã ghim giữ tập trung vào ghi chú được chọn cuối cùng. Việc chọn một ghi chú khác không cập nhật ngăn đã ghim.
+- **Ghi chú và Bases**: Thẻ ghi chú hoặc base đã ghim giữ nguyên vị trí. Các ghi chú mới mở dưới dạng thẻ riêng biệt trong trình soạn thảo chính thay vì thay thế thẻ đã ghim.
+- **Ngăn** (như [[Liên kết đến]] hoặc [[Liên kết đi ra]]): Ngăn đã ghim tiếp tục hiển thị nội dung liên quan đến ghi chú được chọn gần nhất. Việc chọn một ghi chú khác không cập nhật ngăn đã ghim.
 
-Để biết thông tin về ghim thẻ trong trình chỉnh sửa chính, xem [[Thẻ#Ghim một thẻ|Ghim một thẻ]].
+Để biết thông tin về ghim thẻ trong trình soạn thảo chính, xem [[Thẻ#Ghim thẻ|Ghim thẻ]].
 
 ## Nhóm thẻ
 

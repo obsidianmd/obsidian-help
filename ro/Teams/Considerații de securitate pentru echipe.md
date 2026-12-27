@@ -70,7 +70,7 @@ Obsidian susține [[Autentificare în doi factori|autentificarea în doi pași]]
 **Acceptați evaluări de securitate din partea companiei noastre?**
 Solicităm o sumă minimă cotată prin comandă de achiziție înainte de a lua în considerare realizarea unei evaluări de securitate. Aceste evaluări consumă adesea mult timp și pot să nu fie aplicabile aplicațiilor offline precum Obsidian, deoarece sunt de obicei orientate spre serviciile bazate pe cloud.
 
-Totuși, puteți renunța la această sumă cotată prin comandă de achiziție acceptând să plătiți un avans. Vă rugăm să [[Ajutor și suport#Contact Obsidian support|contactați asistența Obsidian]] pentru a afla mai multe despre această opțiune.
+Totuși, puteți renunța la această sumă cotată prin comandă de achiziție acceptând să plătiți un avans. Vă rugăm să [[Ajutor și suport#Contactează asistența Obsidian|contactați asistența Obsidian]] pentru a afla mai multe despre această opțiune.
 
 **Aveți certificări recunoscute legate de securitatea informației sau standarde de calitate, precum ISO27001, NIST, COBIT sau alte certificări ISO sau CSA?**
 Nu, deocamdată. Ar putea fi ceva ce vom explora în viitor, dar în prezent, ne concentrăm pe [auditurile noastre de securitate](https://obsidian.md/security).

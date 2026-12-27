@@ -6,7 +6,7 @@ aliases:
   - Plugins/Lærred
 mobile: true
 ---
-Lærred er et [[Kerneplugins|kerneplugin]] til visuel notetagning. Det giver dig uendeligt rum til at placere noter og forbinde dem med andre noter, vedhæftninger og websider.
+Canvas er et [[Kerneplugins|kerneplugin]] til visuel notetagning. Det giver dig uendeligt rum til at placere noter og forbinde dem med andre noter, vedhæftninger og websider.
 
 At arrangere dine noter i et 2D-rum hjælper dig med at se og forstå forbindelserne mellem dem. Forbind noter med linjer og gruppér relaterede noter sammen.
 
@@ -14,23 +14,19 @@ Obsidian gemmer lærreder som `.canvas`-filer ved hjælp af det åbne [JSON Canv
 
 ## Opret et nyt lærred
 
-For at anvende Lærred skal du først oprette en fil, der kan indeholde dit lærred. Du kan oprette et nyt lærred på en af følgende måder:
+For at anvende Canvas skal du først oprette en fil, der kan indeholde dit lærred. Du kan oprette et nyt lærred på en af følgende måder:
 
 **Kommandopaletten:**
 
-1. Åbn [[Kommandopaletten|kommandopaletten]].
-2. Vælg **Lærred: Opret nyt lærred** for at oprette et nyt lærred i samme mappe som den aktive fil.
+1. Åbn [[Fastgjorte kommandoer|kommandopaletten]].
+2. Vælg **Canvas: Opret nyt lærred** for at oprette et nyt lærred i samme mappe som den aktive fil.
 
 **Stifinderen:**
 
-- Højreklik i [[Stifinder|stifinderen]] på den mappe, som du vil oprette et nyt lærred i.
+- Højreklik i [[Filstifinder|stifinderen]] på den mappe, som du vil oprette et nyt lærred i.
 - Vælg **Nyt lærred**.
 
-**Værktøjslinjen:**
-
-- Vælg **Opret nyt lærred** ![[lucide-layout-dashboard.svg#icon]] i den lodrette værktøjslinje for at oprette et nyt lærred i samme mappe som den aktive fil.
-
-> [!note] .canvas fil endelse
+> [!note] Filendelsen .canvas
 > Obsidian gemmer dine lærredsdata som `.canvas`-filer ved hjælp af et åbent filformat kaldet [JSON Canvas](https://jsoncanvas.org/).
 
 ## Tilføj kort
@@ -49,7 +45,7 @@ Du kan også tilføje tekstkort ved at dobbeltklikke på lærredet.
 
 For at konvertere et tekstkort til en fil:
 
-1. Højreklik på tekstkortet og vælg **Konvertér til fil...**.
+1. Højreklik på tekstkortet og vælg **Konverter til fil...**.
 2. Skriv navnet på noten og vælg **Gem**.
 
 > [!note] Tekstkort og tilbagelinks
@@ -62,12 +58,12 @@ For at tilføje en note fra din boks til dit lærred:
 1. Vælg eller træk dokumentikonet i bunden af lærredet.
 2. Vælg den note, du vil tilføje.
 
-Du kan også tilføje noter fra popupmenuen i et lærred:
+Du kan også tilføje noter fra lærredets kontekstmenu:
 
-1. Højreklik på lærredet og vælg **Tilføj note fra boksen**.
+1. Højreklik på lærredet og vælg **Tilføj note fra boks**.
 2. Vælg den note, du vil tilføje.
 
-Du kan også trække noter fra [[Stifinder|stifinderen]] ind på lærredet.
+Du kan også trække noter fra [[Filstifinder|stifinderen]] ind på lærredet.
 
 For kun at vise en del af en note i et kort kan du højreklikke på kortet og vælge **Begræns til overskrift...** eller **Begræns til blok...**. Vælg derefter overskriften eller blokken.
 
@@ -78,12 +74,12 @@ For at tilføje et medie fra din boks til dit lærred:
 1. Vælg eller træk billedfilsikonet i bunden af lærredet.
 2. Vælg den mediefil, du vil tilføje.
 
-Du kan også tilføje medier fra popupmenuen i et lærred:
+Du kan også tilføje medier fra lærredets kontekstmenu:
 
-1. Højreklik på lærredet og vælg **Tilføj medie fra boksen**.
+1. Højreklik på lærredet og vælg **Tilføj medie fra boks**.
 2. Vælg den mediefil, du vil tilføje.
 
-Du kan også trække mediefiler fra [[Stifinder|stifinderen]] ind på lærredet.
+Du kan også trække mediefiler fra [[Filstifinder|stifinderen]] ind på lærredet.
 
 ### Tilføj kort fra websider
 
@@ -94,7 +90,7 @@ For at indlejre en webside på dit lærred:
 
 Du kan også vælge en URL i din browser og trække den ind på lærredet for at indlejre den i et kort.
 
-For at åbne websiden i din browser kan du trykke `Ctrl` (eller `Cmd` på macOS) og vælge kortets titel. Eller du kan højreklikke på kortet og vælge **Åbn eksternt link**.
+For at åbne websiden i din browser kan du trykke `Ctrl` (eller `Cmd` på macOS) og vælge kortets etiket. Eller du kan højreklikke på kortet og vælge **Åbn eksternt link**.
 
 Højreklik på et websidekort for flere muligheder.
 
@@ -115,19 +111,19 @@ For at gå tilbage til standardvisningen skal du vælge **Fastgør visning...** 
 
 ### Tilføj kort fra mapper
 
-Træk en mappe fra [[Stifinder|stifinderen]] ind på lærredet for at tilføje alle filer i den mappe.
+Træk en mappe fra [[Filstifinder|stifinderen]] ind på lærredet for at tilføje alle filer i den mappe.
 
 ### Rediger et kort
 
 Dobbeltklik på et tekst- eller notekort for at starte redigering af det. Vælg et sted uden for kortet for at afslutte redigeringen. Du kan også trykke `Escape` for at stoppe redigering af kortet.
 
-Du kan også redigere et kort ved at højreklikke på det og vælge **Rediger**. Eller vælg kortet og vælg **Rediger** ![[lucide-square-pen.svg#icon]] i popupmenuen.
+Du kan også redigere et kort ved at højreklikke på det og vælge **Rediger**. Eller vælg kortet og vælg **Rediger** ![[lucide-square-pen.svg#icon]] i værktøjslinjen til markeringen.
 
 ### Slet et kort
 
-Fjern valgte kort ved at højreklikke på dem og vælge **Fjern**. Eller tryk `Tilbage` (eller `Del` på macOS).
+Fjern valgte kort ved at højreklikke på et af dem og vælge **Fjern**. Eller tryk `Tilbagetast` (eller `Del` på macOS).
 
-Du kan også vælge **Fjern** ![[lucide-trash-2.svg#icon]] i popupmenuen over de valgte kort.
+Du kan også vælge **Fjern** ![[lucide-trash-2.svg#icon]] i værktøjslinjen over de valgte kort.
 
 ### Byt kort
 
@@ -136,14 +132,14 @@ Du kan udskifte et notekort eller et mediekort med et andet kort af samme type.
 For at bytte et notekort:
 
 1. Højreklik på det kort, som du vil erstatte.
-2. Vælg **Byt fil...**.
+2. Vælg **Byt fil**.
 3. Vælg den note, som du vil erstatte den med.
 
 ## Vælg kort
 
 Vælg individuelle kort, eller træk en markering rundt om flere kort.
 
-Du kan også tilføje og fjerne kort fra et valg ved at trykke `Skift` og klikke på dem.
+Du kan også tilføje kort til eller fjerne kort fra en eksisterende markering ved at trykke `Skift` og vælge dem.
 
 Tryk `Ctrl+a` (eller `Cmd+a` på macOS) for at vælge alle kortene på et lærred.
 
@@ -157,27 +153,27 @@ Tryk `Alt` (eller `Option` på macOS) og træk for at duplikere de valgte kort.
 
 Du kan trykke `Skift` mens du trækker for kun at flytte i én retning.
 
-Tryk `Mellemrum` mens du trækker for at forhindre fastgøring i gitter.
+Tryk `Mellemrum`, mens du flytter en markering, for at slå fastgøring fra.
 
 Når et kort vælges, flyttes det i front.
 
 ### Tilpas størrelsen på et kort
 
-Træk i et af kortets kanter for at tilpasse kortets størrelse.
+Træk i en af kortets kanter for at tilpasse kortets størrelse.
 
-Du kan trykke på `Mellemrum` mens du tilpasser størrelsen for at forhindre fastgøring til gitter.
+Du kan trykke på `Mellemrum`, mens du tilpasser størrelsen, for at slå fastgøring fra.
 
 For at opretholde højde-bredde-forholdet skal du trykke `Skift` mens du tilpasser størrelsen.
 
 ### Justér og arrangér kort
 
-For at justere flere kort skal du vælge to eller flere kort. I popupmenuen vælger du **Juster** og derefter en mulighed.
+For at justere flere kort skal du vælge to eller flere kort. I værktøjslinjen til markeringen vælger du **Juster** og derefter en mulighed.
 
 - **Venstrejuster**, **Centrer** og **Højrejuster** justerer kortene langs en lodret linje.
 - **Juster øverst**, **Juster til midten** og **Juster nederst** justerer kortene langs en vandret linje.
 - **Arranger i en række**, **Arranger i en kolonne** og **Arranger i et gitter** flytter kortene til det pågældende layout.
 - **Fordel vandret afstand** og **Fordel lodret afstand** fordeler kortene jævnt.
-- **Lige margener vandret** og **Lige margener lodret** tilpasser hvert kort, så det matcher den fulde bredde eller højde af det valgte.
+- **Stræk vandret** og **Stræk lodret** tilpasser hvert kort, så det matcher den fulde bredde eller højde af det valgte.
 
 ## Forbind kort
 
@@ -200,7 +196,7 @@ For at fjerne forbindelsen mellem to kort:
 1. Før musemarkøren over en forbindelseslinje, indtil du kan se to små cirkler på linjen.
 2. Træk en af cirklerne væk uden at forbinde den til et andet kort.
 
-Du kan også fjerne forbindelsen mellem to kort ved at højreklikke på linjen mellem dem og vælge **Fjern**. Eller vælg linjen og tryk `Tilbage` (eller `Del` på macOS).
+Du kan også fjerne forbindelsen mellem to kort ved at højreklikke på linjen mellem dem og vælge **Fjern**. Eller vælg linjen og tryk `Tilbagetast` (eller `Del` på macOS).
 
 ### Forbind et kort til et andet kort
 
@@ -211,7 +207,7 @@ For at flytte en af enderne af en forbindelseslinje:
 
 ### Navigér en forbindelse
 
-Hvis to forbundne kort er meget langt fra hinanden, kan du springe til kortet i den anden ende af forbindelsen. Højreklik på linjen tæt på den ene ende, og vælg derefter **Følg forbindelse**. Lærredet flyttes til kortet i den modsatte ende.
+Hvis to forbundne kort er langt fra hinanden, kan du springe til kortet i den anden ende af forbindelsen. Højreklik på linjen tæt på den ene ende, og vælg derefter **Følg forbindelse**. Lærredet flyttes til kortet i den modsatte ende.
 
 ### Tilføj en mærkat til en forbindelse
 
@@ -220,26 +216,26 @@ Du kan tilføje en mærkat til en linje for at beskrive relationen mellem to kor
 For at give en forbindelse en mærkat:
 
 1. Dobbeltklik på linjen.
-2. Skriv mærkatens navn og tryk `Escape` eller vælg et andet sted på lærredet.
+2. Skriv mærkaten og tryk `Escape` eller vælg et vilkårligt sted på lærredet.
 
-Du kan også give en forbindelse en mærkat ved at vælge den og vælge **Rediger mærkat** fra popupmenuen.
+Du kan også give en forbindelse en mærkat ved at vælge den og vælge **Rediger etiket** i værktøjslinjen til markeringen.
 
-For at redigere en forbindelses mærkat kan du dobbeltklikke på linjen, eller højreklikke på linjen og vælge **Rediger mærkat**.
+For at redigere en forbindelses mærkat kan du dobbeltklikke på linjen, eller højreklikke på linjen og vælge **Rediger etiket**.
 
-For at fjerne en mærkat skal du vælge forbindelsen og derefter vælge **Fjern mærkat** i popupmenuen.
+For at fjerne en mærkat skal du vælge forbindelsen og derefter vælge **Fjern etiket** i værktøjslinjen til markeringen.
 
 ### Skift retningen på en forbindelse
 
 Som standard har en forbindelse en pil i den ende, der peger mod det andet kort. For at ændre dette:
 
 1. Vælg forbindelsen.
-2. I popupmenuen vælger du **Linjeretning**.
+2. I værktøjslinjen til markeringen vælger du **Linjeretning**.
 3. Vælg **Uden retning**, **Ensrettet** eller **Tovejs**.
 
 ### Skift farve på et kort eller en forbindelse
 
 1. Vælg de kort eller forbindelser, som du vil give en farve.
-2. Vælg **Sæt farve** ![[lucide-palette.svg#icon]] i popupmenuen.
+2. Vælg **Indstil farve** ![[lucide-palette.svg#icon]] i værktøjslinjen til markeringen.
 3. Vælg en farve.
 
 ## Gruppering af kort
@@ -262,7 +258,7 @@ For at gruppere relaterede kort:
 Du kan vise et billede bag kortene i en gruppe.
 
 1. Vælg gruppen.
-2. I popupmenuen vælger du **Indstil baggrund**.
+2. I værktøjslinjen til markeringen vælger du **Indstil baggrund**.
 3. Vælg et billede fra din boks.
 
 For at ændre baggrunden skal du vælge gruppen og derefter vælge **Rediger baggrund**.
@@ -289,22 +285,22 @@ For at flytte lærredet vandret eller lodret, også kaldet _panorering_, kan du 
 
 For at zoome lærredet skal du trykke `Mellemrum` eller `Ctrl` (eller `Cmd` på macOS) og rulle med musens hjul. Eller vælg **Zoom ind** ![[lucide-plus.svg#icon]] og **Zoom ud** ![[lucide-minus.svg#icon]] i zoomkontrollerne i øverste højre hjørne.
 
-#### Zoom til at passe
+#### Tilpas zoom
 
-Vælg **Zoom til at passe** ![[lucide-maximize.svg#icon]] for at zoome lærredet, så alle elementer kan ses på en gang. Eller benyt genvejstasten `Shift+1`.
+Vælg **Tilpas zoom** ![[lucide-maximize.svg#icon]] for at zoome lærredet, så alle elementer kan ses på en gang. Eller benyt genvejstasten `Shift+1`.
 
-#### Zoom til valg
+#### Zoom til markering
 
-Højreklik på et valgt kort og vælg **Zoom til valg** for at zoome lærredet, så alle de valgte elementer kan ses. Eller tryk `Shift+2`.
+Højreklik på et valgt kort og vælg **Zoom til markering** for at zoome lærredet, så alle de valgte elementer kan ses. Eller tryk `Shift+2`.
 
 #### Nulstil zoom
 
-Vælg **Nulstil zoom** i zoomkontrollerne i øverste højre hjørne for at ændre zoomniveauet tilbage til standardstørrelsen.
+Vælg **Nulstil zoom** i zoomkontrollerne i øverste højre hjørne for at gendanne standardzoomniveauet.
 
 
 ### Spring til en gruppe
 
-For at flytte direkte til en gruppe på et stort lærred kan du åbne kommandopaletten og vælge **Lærred: Spring til gruppe**. En liste over grupperne på dit lærred vises. Vælg den gruppe, du vil gå til, og lærredet flyttes, så gruppen centreres.
+For at flytte direkte til en gruppe på et stort lærred kan du åbne kommandopaletten og vælge **Canvas: Spring til gruppe**. En liste over grupperne på dit lærred vises. Vælg den gruppe, du vil gå til, og lærredet flyttes, så gruppen centreres.
 
 ## Lærredsindstillinger
 
@@ -319,7 +315,7 @@ Vælg **Lærredsindstillinger** ![[lucide-settings.svg#icon]] over lærredskontr
 Du kan eksportere et lærred som et PNG-billede på desktop. Eksportering af billeder er ikke tilgængelig i Obsidian-appen på mobil.
 
 1. Åbn det lærred, du vil eksportere.
-2. Åbn kommandopaletten og vælg **Lærred: Eksportér som billede**.
+2. Åbn kommandopaletten og vælg **Canvas: Eksportér som billede**.
 3. Vælg dine indstillinger.
     - **Visningsområde** angiver, hvad der skal eksporteres. Vælg **Hele lærredet** for hele lærredet eller **Kun visningsområde** for den del, du kan se nu.
     - **Zoom** angiver billedkvaliteten. Et højere zoomniveau giver et større og skarpere billede. Dialogen viser den estimerede billedstørrelse.
@@ -330,11 +326,11 @@ Du kan eksportere et lærred som et PNG-billede på desktop. Eksportering af bil
 
 Du kan ikke eksportere et tomt lærred.
 
-## Fortryd og annuller fortrydelse
+## Fortryd og annuller fortryd
 
 For at fortryde din seneste ændring skal du vælge **Fortryd** i lærredskontrollerne i højre side af lærredet. Eller tryk `Ctrl+Z` (Windows og Linux) eller `Command+Z` (macOS).
 
-For at annullere en fortrydelse skal du vælge **Annuller fortrydelse**. Eller tryk `Ctrl+Y` eller `Ctrl+Shift+Z` (Windows og Linux) eller `Command+Y` eller `Command+Shift+Z` (macOS).
+For at annullere en fortrydelse skal du vælge **Annuller fortryd**. Eller tryk `Ctrl+Y` eller `Ctrl+Shift+Z` (Windows og Linux) eller `Command+Y` eller `Command+Shift+Z` (macOS).
 
 ## Lærredshjælp
 
@@ -342,11 +338,11 @@ På desktop kan du vælge **Lærredshjælp** ![[lucide-help-circle.svg#icon]] un
 
 ## Indlejr et lærred
 
-Du kan indlejre et lærred i en note ved hjælp af den standard indlejringssyntaks. For mere information, se [[Indlejr filer#Embed a canvas in a note|Indlejr et lærred i en note]].
+Du kan indlejre et lærred i en note ved hjælp af den almindelige indlejringssyntaks. For mere information, se [[Indlejr filer#Indlejr et lærred i en note|Indlejr et lærred i en note]].
 
-## Brug Lærred på mobil
+## Brug Canvas på mobil
 
-Når du åbner et lærred på en telefon eller tablet, viser Obsidian tre hints.
+Når du åbner et lærred på en telefon eller tablet, viser Obsidian tre tip.
 
 - **Træk for at panorere**
 - **Knib for at zoome**
@@ -376,8 +372,8 @@ Du kan tilføje kort fra lærredsmenuen. Du kan også vælge et ikon i bunden af
 Tryk på et kort for at vælge det. En værktøjslinje vises over kortet.
 
 - **Fjern** ![[lucide-trash-2.svg#icon]] sletter kortet.
-- **Sæt farve** ![[lucide-palette.svg#icon]] ændrer kortets farve.
-- **Zoom til valg** zoomer lærredet til kortet.
+- **Indstil farve** ![[lucide-palette.svg#icon]] ændrer kortets farve.
+- **Zoom til markering** zoomer lærredet til kortet.
 - **Rediger** ![[lucide-square-pen.svg#icon]] redigerer kortet.
 
 ### Flyt et kort
@@ -394,10 +390,10 @@ Tryk på et kort for at vælge det. En værktøjslinje vises over kortet.
 
 Tryk og hold på et kort. Menuen har disse elementer.
 
-- **Zoom til valg** zoomer lærredet til kortet.
+- **Zoom til markering** zoomer lærredet til kortet.
 - **Rediger** redigerer kortet.
-- **Konvertér til fil...** konverterer et tekstkort til en note.
-- **Dupliker** opretter en kopi af kortet.
+- **Konverter til fil...** konverterer et tekstkort til en note.
+- **Duplikér** opretter en kopi af kortet.
 - **Fjern** sletter kortet.
 
 ### Rediger et kort
@@ -410,10 +406,10 @@ For at redigere et tekstkort eller et notekort kan du bruge en af metoderne.
 ### Giv en forbindelse en mærkat
 
 1. Tryk på linjen for at vælge den.
-2. I værktøjslinjen vælger du **Rediger mærkat** ![[lucide-square-pen.svg#icon]]. Tastaturet åbnes.
+2. I værktøjslinjen vælger du **Rediger etiket** ![[lucide-square-pen.svg#icon]]. Tastaturet åbnes.
 3. Skriv mærkaten.
 
-For at fjerne en mærkat skal du trykke på linjen og derefter vælge **Fjern mærkat** i værktøjslinjen.
+For at fjerne en mærkat skal du trykke på linjen og derefter vælge **Fjern etiket** i værktøjslinjen.
 
 ### Skift retningen på en forbindelse
 
@@ -425,7 +421,7 @@ For at fjerne en mærkat skal du trykke på linjen og derefter vælge **Fjern m�
 
 Tryk og hold på en linje, der forbinder to kort. Menuen har disse elementer.
 
-- **Rediger mærkat** tilføjer eller ændrer linjens mærkat.
+- **Rediger etiket** tilføjer eller ændrer linjens mærkat.
 - **Følg forbindelse** flytter lærredet til kortet i den modsatte ende af linjen.
 - **Fjern** sletter forbindelsen.
 
@@ -453,7 +449,7 @@ For at oprette en gruppe:
 
 For at tilføje kort til en gruppe kan du trække dem ind i gruppens område. Når du flytter gruppen, flyttes kortene inde i den også.
 
-For at omdøbe en gruppe kan du dobbelttryk på dens navn. Tastaturet åbnes. Skriv det nye navn.
+For at omdøbe en gruppe kan du dobbelttrykke på dens navn. Tastaturet åbnes. Skriv det nye navn.
 
 ### Lærredskontroller
 
@@ -461,12 +457,12 @@ Kontroller i højre side af lærredet ændrer visningen og dine indstillinger.
 
 - **Zoom ind** og **Zoom ud** ændrer zoomniveauet.
 - **Nulstil zoom** vender lærredet tilbage til standardzoomniveauet.
-- **Zoom til at passe** viser alle kort på lærredet.
-- **Fortryd** og **Annuller fortrydelse** fortryder eller gentager din seneste ændring.
+- **Tilpas zoom** viser alle kort på lærredet.
+- **Fortryd** og **Annuller fortryd** fortryder eller gentager din seneste ændring.
 - **Lærredsindstillinger** har mulighederne **Fastgør til gitter**, **Fastgør til objekter** og **Skrivebeskyttet**.
 
 ## Avancerede tips
 
-Vi har lavet nogle korte videoer, der demonstrerer nogle avancerede anvendelser af Lærred.
+Vi har lavet nogle korte videoer, der demonstrerer nogle avancerede anvendelser af Canvas.
 
 Du kan [se alle 72 tips her](https://obsidian.md/canvas#protips). Tipvideoerne er kun synlige på desktop.

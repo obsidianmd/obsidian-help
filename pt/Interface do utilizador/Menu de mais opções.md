@@ -19,26 +19,24 @@ No computador, também pode clicar com o botão direito no separador da nota. Es
 
 ### Vista e esquema
 
-- **Links inversos no documento** mostra os links inversos da nota dentro da própria nota. Necessita do plugin Links inversos. Consulte [[Links inversos#Mostrar links inversos numa nota|Mostrar links inversos numa nota]].
-- **Vista de leitura** e **Modo de origem** alteram a aparência da nota e a forma como a edita. Consulte [[Vistas e modo de edição]].
-- **Dividir à direita** e **Dividir para baixo** abrem a nota num novo painel. Consulte [[Separadores]].
+- **Ler** e **Origem** alteram a aparência da nota e a forma como a edita. Consulte [[Vistas e modo de edição]].
 - **Abrir numa nova janela** abre a nota na sua própria janela. Consulte [[Janelas flutuantes]].
 
 ### Gerir a nota
 
-- **Renomear** altera o nome da nota. Consulte [[Gerir notas#Renomear uma nota|Renomear uma nota]].
+- **Renomear...** altera o nome da nota. Consulte [[Gerir notas#Renomear uma nota|Renomear uma nota]].
 - **Mover ficheiro para...** move a nota para outra pasta. Consulte [[Explorador de ficheiros]].
 - **Marcar...** adiciona a nota aos seus marcadores. Necessita do plugin Marcadores. Consulte [[Marcadores#Adicionar um marcador|Adicionar um marcador]].
-- **Fundir o ficheiro inteiro com...** combina a nota com outra. Necessita do plugin Compositor de notas. Consulte [[Compositor de notas#Mesclar notas|Mesclar notas]].
+- **Fundir o ficheiro com...** combina a nota com outra. Necessita do plugin Compositor de notas. Consulte [[Compositor de notas#Mesclar notas|Fundir notas]].
 - **Publicar ficheiro atual** publica a nota no seu site. Necessita do Obsidian Publish.
 - **Copiar URL de publicação** copia o endereço da nota publicada. Necessita do Obsidian Publish.
-- **Adicionar propriedade ao ficheiro** adiciona uma propriedade à nota. Consulte [[Propriedades]].
-- **Exportar PDF** guarda a nota como PDF. Consulte [[PDFs#Exportar uma nota para PDF|Exportar uma nota para PDF]].
+- **Adicionar propriedade do ficheiro** adiciona uma propriedade à nota. Consulte [[Propriedades]].
+- **Exportar para PDF...** guarda a nota como PDF. Consulte [[PDFs#Exportar uma nota para PDF|Exportar uma nota para PDF]].
 - **Eliminar ficheiro** elimina a nota. Consulte [[Gerir notas#Eliminar uma nota|Eliminar uma nota]].
 
 ### Localizar
 
-- **Encontrar...** e **Substituir...** pesquisam texto na nota e substituem-no. Consulte [[Encontrar e substituir]].
+- **Localizar na nota** pesquisa texto na nota e pode substituí-lo. Consulte [[Encontrar e substituir]].
 
 ### Caminhos, histórico e vistas ligadas
 
@@ -48,18 +46,26 @@ No computador, também pode clicar com o botão direito no separador da nota. Es
 
 ### O seu computador
 
-- **Abrir com aplicativo padrão** abre o ficheiro na aplicação que o seu computador utiliza para esse tipo de ficheiro.
-- **Revelar no sistema de ficheiros** mostra o ficheiro no seu gestor de ficheiros. No macOS, o item indica **Revelar no Finder**. No Windows e Linux, indica **Mostrar na pasta**.
-- **Revelar ficheiro no explorador de ficheiros** realça a nota no Explorador de ficheiros.
+- **Abrir na aplicação predefinida** abre o ficheiro na aplicação que o seu computador utiliza para esse tipo de ficheiro.
+- **Revelar no sistema de ficheiros** mostra o ficheiro no seu gestor de ficheiros. No macOS, o item indica **Revelar no Finder**. No Windows e Linux, indica **Mostrar no explorador do sistema**.
+- **Revelar ficheiro na navegação** realça a nota no Explorador de ficheiros.
 
 ### Menu do separador
 
 Clique com o botão direito num separador para ver tudo o que está acima, mais estes itens.
 
 - **Fechar** fecha o separador.
+- **Dividir à direita** e **Dividir para baixo** abrem a nota num novo painel. Consulte [[Separadores#Dividir um grupo de separadores|Dividir um grupo de separadores]].
 - **Fixar** fixa o separador. Consulte [[Separadores#Fixar um separador|Fixar um separador]].
-- **Ligar à aba...** liga o separador a uma vista como o grafo local ou esquema, para que essa vista acompanhe este separador.
+- **Vincular ao separador...** liga o separador a uma vista como o grafo local ou índice, para que essa vista acompanhe este separador.
 - **Mover para nova janela** move o separador para a sua própria janela.
+
+### Menu da margem
+
+Clique com o botão direito na margem vazia junto a uma nota para alterar a forma como a nota é apresentada.
+
+- **Linhas de tamanho legível** e **Números de linha** alteram a definição para todas as notas. **Números de linha** só aparece durante a edição.
+- **Título em linha**, **Propriedades** e **Backlinks** mostram ou ocultam essa parte da nota no separador atual, sem alterar as suas definições. **Propriedades** não aparece no modo de origem, e **Backlinks** necessita do plugin Backlinks. Consulte [[Links inversos#Mostrar links inversos numa nota|Mostrar backlinks numa nota]].
 
 ## Móvel
 
@@ -67,12 +73,12 @@ No móvel, selecione **Mais opções** na nota. O menu combina itens do menu do 
 
 Estes itens funcionam como no computador.
 
-- **Vista de leitura** e **Modo de origem**
-- **Renomear**
+- **Ler** e **Origem**
+- **Renomear...**
 - **Mover ficheiro para...**
-- **Fundir o ficheiro inteiro com...**
-- **Adicionar propriedade ao ficheiro**
-- **Encontrar...** e **Substituir...**
+- **Fundir o ficheiro com...**
+- **Adicionar propriedade do ficheiro**
+- **Localizar na nota**
 - **Copiar caminho**, com as opções **como URL do Obsidian** e **a partir da pasta do cofre**
 - **Abrir histórico de versões**
 - **Abrir vista ligada**
@@ -81,6 +87,7 @@ Estes itens funcionam como no computador.
 
 O menu móvel também tem estes itens.
 
-- **Fechar** fecha a nota.
-- **Fixar** fixa o separador.
-- **Partilhar** partilha a nota. No iOS, isto abre a folha de partilha.
+- **Copiar como Markdown** copia toda a nota, incluindo as suas propriedades.
+- **Partilhar** partilha a nota usando a folha de partilha do seu dispositivo.
+
+Para fechar ou fixar um separador num telemóvel, use o alternador de separadores. Consulte [[Navegação#Barra de navegação|Barra de navegação]].

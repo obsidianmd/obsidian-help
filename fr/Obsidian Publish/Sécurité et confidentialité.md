@@ -15,7 +15,7 @@ Pour un meilleur contrôle d'accès sur votre site Publish, appliquez un mot de 
 
 ### Ajouter un mot de passe de site
 
-1. Dans le ruban, à gauche de la fenêtre de l'application, cliquez sur **Publier les modifications** ![[lucide-send.svg#icon]].
+1. Ouvrez la [[Palette de commandes]] et exécutez la commande **Publier : Publier les modifications**.
 2. Dans la boîte de dialogue **Publier les modifications**, cliquez sur **Modifier les options du site** ![[lucide-cog.svg#icon]].
 3. Sous **Autres paramètres du site**, à côté de **Mots de passe**, cliquez sur **Gérer**.
 4. Cliquez sur **Nouveau mot de passe**.
@@ -25,7 +25,7 @@ Pour un meilleur contrôle d'accès sur votre site Publish, appliquez un mot de 
 
 ### Supprimer un mot de passe de site
 
-1. Dans le ruban, à gauche de la fenêtre de l'application, cliquez sur **Publier les modifications** ![[lucide-send.svg#icon]].
+1. Ouvrez la [[Palette de commandes]] et exécutez la commande **Publier : Publier les modifications**.
 2. Dans la boîte de dialogue **Publier les modifications**, cliquez sur **Modifier les options du site** ![[lucide-cog.svg#icon]].
 3. Sous **Autres paramètres du site**, à côté de **Mots de passe**, cliquez sur **Gérer**.
 5. Cliquez sur l'icône en forme de croix à côté du mot de passe que vous souhaitez supprimer.
@@ -33,7 +33,7 @@ Pour un meilleur contrôle d'accès sur votre site Publish, appliquez un mot de 
 ## Collecte de données
 ### Données des visiteurs
 
-Par défaut, Obsidian Publish **ne collecte pas** les données des visiteurs, ne stocke pas de cookies et ne traite pas d'informations personnelles. Cependant, vous pouvez implémenter des analytiques ou enregistrer d'autres données utilisateur en [[Personnaliser votre site|personnalisant votre site]].
+Par défaut, Obsidian Publish **ne collecte pas** les données des visiteurs, ne stocke pas de cookies et ne traite pas d'informations personnelles. Cependant, vous pouvez mettre en place des outils d'analyse ou enregistrer d'autres données utilisateur en [[Personnaliser votre site|personnalisant votre site]].
 
 En tant que propriétaire du site, vous êtes responsable du respect du RGPD et des réglementations en matière de confidentialité dans votre région. Cela inclut la création de votre propre bannière de notification, qui peut être implémentée à l'aide de publish.js, et l'ajout d'une page de politique de confidentialité à votre site.
 
@@ -45,9 +45,9 @@ Obsidian a un contrat avec [Cloudflare](https://www.cloudflare.com) pour fournir
 
 Pour réguler l'accès à Obsidian Publish sur votre réseau, vous devez gérer les domaines suivants :
 
-- Frontend : `publish.obsidian.md`
-- Backend : `publish-main.obsidian.md`
+- Côté client : `publish.obsidian.md`
+- Côté serveur : `publish-main.obsidian.md`
 
-De plus, les services backend utilisent les sous-domaines suivants : `publish-xx.obsidian.md`, où `xx` est un nombre allant de `1 à 100`.
+De plus, les services côté serveur utilisent les sous-domaines suivants : `publish-xx.obsidian.md`, où `xx` est un nombre allant de `1 - 100`.
 
 > [!tip] Si votre système de pare-feu le prend en charge, nous recommandons d'ajouter `publish-*.obsidian.md` à la liste blanche pour s'adapter à notre expansion continue des sous-domaines.

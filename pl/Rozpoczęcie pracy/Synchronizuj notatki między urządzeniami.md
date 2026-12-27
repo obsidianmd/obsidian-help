@@ -64,7 +64,7 @@ iCloud może być używany do synchronizacji sejfów między iOS a macOS. Jednak
     - Na innym urządzeniu macOS lub iOS otwórz **Obsidian**, przejdź do [[Zarządzaj sejfami|Przełącznika sejfów]] i wybierz **Otwórz folder jako sejf**. Przejdź do **iCloud Drive → Obsidian**.
 
 > [!warning]+ Lokalizacja folderu na iOS i iPadOS
-> Podczas korzystania z iCloud na urządzeniach mobilnych upewnij się, że twój sejf jest przechowywany w prawidłowej lokalizacji: `iCloud Drive/Obsidian/[Nazwa Twojego sejfu]`.
+> Podczas korzystania z iCloud na urządzeniach mobilnych upewnij się, że twój sejf jest przechowywany w prawidłowej lokalizacji: `iCloud Drive/Obsidian/[Nazwa twojego sejfu]`.
 > 
 > Sejfy powinny znajdować się w folderze **Obsidian** w iCloud Drive. Folder po prawej stronie z ikoną Obsidian jest prawidłowy. Nie używaj zwykłego folderu bez ikony aplikacji.
 > 

@@ -8,22 +8,24 @@ aliases:
 ---
 Cari adalah [[Plugin inti|plugin inti]] yang membantu Anda menemukan data di brankas Obsidian Anda dengan menggunakan istilah pencarian dan operator untuk mempersempit hasil.
 
-Secara bawaan, Anda dapat menemukan Cari di bilah samping kiri ![[lucide-search.svg#icon]]. Anda juga dapat membuka Cari dengan menekan `Ctrl+Shift+F` (Windows/Linux) atau `Command+Shift+F` (macOS).
+Secara bawaan, Anda dapat menemukan Cari di bilah sisi kiri ![[lucide-search.svg#icon]]. Anda juga dapat membuka Cari dengan menekan `Ctrl+Shift+F` (Windows/Linux) atau `Command+Shift+F` (macOS).
+
+Untuk mencari hanya di dalam catatan aktif, gunakan [[Cari dan Ubah]].
 
 - **Cari teks yang dipilih**: Jika Anda memilih teks di editor dan membuka Cari dengan pintasan keyboard, Cari akan menampilkan hasil pencarian untuk teks yang dipilih.
 - **Cari istilah pencarian terbaru**: Buka Cari dengan istilah pencarian kosong untuk menampilkan daftar istilah pencarian terbaru. Klik salah satu untuk menggunakan istilah pencarian tersebut lagi.
 
-> [!info] Berkas yang dikecualikan
-> File yang cocok dengan pola [[Pengaturan#Berkas yang dikecualikan|Berkas yang dikecualikan]] Anda tidak akan muncul dalam hasil pencarian.
+> [!info] File yang dikecualikan
+> File yang cocok dengan pola [[Pengaturan#File yang dikecualikan|File yang dikecualikan]] Anda tidak akan muncul dalam hasil pencarian.
 
 ## Istilah pencarian
 
 Istilah pencarian adalah kata atau frasa yang Anda masukkan di kolom pencarian. Mempelajari cara menulis istilah pencarian secara efektif dapat membantu Anda menemukan apa yang Anda cari dengan cepat, bahkan di brankas yang besar. Obsidian hanya mencari konten catatan dan Canvas.
 
-> [!tip]- Mencari path dan nama file
-> Secara bawaan, Anda hanya dapat mencari path dan nama file dari catatan dan Canvas. Untuk mencari path atau nama file dari file apa pun di brankas, gunakan operator `path` atau `file`.
+> [!tip]- Mencari jalur dan nama file
+> Secara bawaan, Anda hanya dapat mencari jalur dan nama file dari catatan dan Canvas. Untuk mencari jalur atau nama file dari file apa pun di brankas, gunakan operator `path` atau `file`.
 
-Setiap kata dalam istilah pencarian dicocokkan secara independen di dalam setiap file. Untuk mencari frasa yang tepat, apit dengan tanda kutip, misalnya `"star wars"`. Untuk mencari teks yang dikutip di dalam frasa yang tepat, Anda dapat _meng-escape_ tanda kutip dengan menambahkan garis miring terbalik (`\`) di depan tanda kutip, misalnya `"they said \"hello\" to each other"`.
+Setiap kata dalam istilah pencarian dicocokkan secara independen di dalam setiap file. Untuk mencari frasa yang tepat, apit dengan tanda kutip, misalnya `"star wars"`. Untuk mencari teks yang dikutip di dalam frasa yang tepat, Anda dapat _memperlakukan tanda kutip sebagai karakter literal_ dengan menambahkan garis miring terbalik (`\`) di depan tanda kutip, misalnya `"they said \"hello\" to each other"`.
 
 Anda dapat mengontrol apakah akan mengembalikan file yang berisi _semua_ kata dalam istilah pencarian Anda, atau _salah satu_ dari kata-kata tersebut:
 
@@ -55,8 +57,8 @@ Untuk memfilter hasil menggunakan operator kurang dari (`<`) dan lebih dari (`>`
 - `meeting [duration:<5]` mengembalikan file di mana meeting ada, dan duration kurang dari 5.
 - `meeting [duration:>5]` mengembalikan file di mana meeting ada, dan duration lebih dari 5.
 
-> [!tip]- Jelaskan istilah pencarian
-> Jika Anda perlu memecahkan masalah istilah pencarian yang kompleks, Anda dapat mengklik **Jelaskan istilah pencarian** di Cari untuk mendapatkan penjelasan tentang istilah pencarian Anda.
+> [!tip]- Jelaskan istilah penelusuran
+> Untuk memecahkan masalah pada pencarian yang kompleks, pilih **Opsi lain** ![[lucide-more-horizontal.svg#icon]] di samping kolom pencarian, lalu pilih **Jelaskan istilah penelusuran**. Di perangkat seluler, menu ini berada di samping peralih tampilan bilah sisi.
 
 ## Operator pencarian
 
@@ -67,7 +69,7 @@ Beberapa operator bahkan memungkinkan Anda menambahkan istilah pencarian bersara
 | Operator pencarian | Deskripsi                                                                                                                                                                                                                                                                                                          |
 | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `file:`            | Mencari teks di nama file. Mencocokkan file apa pun di brankas.<p/>Contoh: `file:.jpg` atau `file:202209`.                                                                                                                                                                                                        |
-| `path:`            | Mencari teks di path file. Mencocokkan file apa pun di brankas.<p/>Contoh: `path:"Daily notes/2022-07"`.                                                                                                                                                                                                          |
+| `path:`            | Mencari teks di jalur file. Mencocokkan file apa pun di brankas.<p/>Contoh: `path:"Daily notes/2022-07"`.                                                                                                                                                                                                         |
 | `content:`         | Mencari teks di konten file.<p/>Contoh: `content:"happy cat"`.                                                                                                                                                                                                                                                     |
 | `match-case:`      | Pencocokan peka huruf besar/kecil.<p/>Contoh: `match-case:HappyCat`.                                                                                                                                                                                                                                              |
 | `ignore-case:`     | Pencocokan tidak peka huruf besar/kecil.<p/>Contoh: `ignore-case:ikea`.                                                                                                                                                                                                                                           |
@@ -75,9 +77,9 @@ Beberapa operator bahkan memungkinkan Anda menambahkan istilah pencarian bersara
 | `line:`            | Mencari file yang berisi setidaknya satu baris yang cocok dengan `x`.<p/>Contoh: `line:(mix flour)`.<p/><br>**Catatan:** Menggunakan `-line` menegasikan pencarian, artinya akan mencari file di mana tidak ada baris yang cocok dengan `x`.                                                                       |
 | `block:`           | Mencari kecocokan dalam blok yang sama.<p/>Contoh: `block:(dog cat)`.<p/>**Catatan**: Karena `block:` memerlukan Cari untuk mengurai konten Markdown di setiap file, ini dapat menyebabkan istilah pencarian Anda membutuhkan waktu lebih lama untuk selesai.                                                      |
 | `section:`         | Mencari kecocokan dalam bagian yang sama (teks antara dua judul).<p/>Contoh: `section:(dog cat)`.                                                                                                                                                                                                                  |
-| `task:`            | Mencari kecocokan dalam [[Sintaksis format dasar#Daftar Tugas\|tugas]] berdasarkan blok per blok.<p/>Contoh: `task:call`.                                                                                                                                                                                         |
-| `task-todo:`       | Mencari kecocokan dalam [[Sintaksis format dasar#Daftar Tugas\|tugas]] yang *belum selesai* berdasarkan blok per blok.<p/>Contoh: `task-todo:call`.                                                                                                                                                                |
-| `task-done:`       | Mencari kecocokan dalam [[Sintaksis format dasar#Daftar Tugas\|tugas]] yang *telah selesai* berdasarkan blok per blok.<p/>Contoh: `task-done:call`.                                                                                                                                                                |
+| `task:`            | Mencari kecocokan dalam [[Sintaksis format dasar#Daftar tugas\|tugas]] berdasarkan blok per blok.<p/>Contoh: `task:call`.                                                                                                                                                                                         |
+| `task-todo:`       | Mencari kecocokan dalam [[Sintaksis format dasar#Daftar tugas\|tugas]] yang *belum selesai* berdasarkan blok per blok.<p/>Contoh: `task-todo:call`.                                                                                                                                                                |
+| `task-done:`       | Mencari kecocokan dalam [[Sintaksis format dasar#Daftar tugas\|tugas]] yang *telah selesai* berdasarkan blok per blok.<p/>Contoh: `task-done:call`.                                                                                                                                                                |
 
 ## Mencari properti
 
@@ -104,20 +106,21 @@ Baik properti maupun nilai memungkinkan sub-kueri, seperti tanda kurung untuk pe
 
 ## Mengubah sensitivitas huruf besar/kecil
 
-Secara bawaan, istilah pencarian tidak peka huruf besar/kecil. Jika Anda ingin mencari dengan huruf besar/kecil yang tepat dari istilah pencarian Anda, pilih **Sesuaikan huruf** ![[obsidian-icon-upper-lowercase.svg#icon]] di dalam bilah pencarian.
+Secara bawaan, istilah pencarian tidak peka huruf besar/kecil. Jika Anda ingin mencari dengan huruf besar/kecil yang tepat dari istilah pencarian Anda, pilih **Sesuaikan huruf** ![[obsidian-icon-upper-lowercase.svg#icon]] di dalam kolom pencarian. Anda juga dapat menemukannya di menu **Opsi lain** ![[lucide-more-horizontal.svg#icon]].
 
 Pengaturan ini dapat diaktifkan/dinonaktifkan. Jika ikon **Sesuaikan huruf** disorot, itu berarti Anda sedang melakukan pencarian yang peka huruf besar/kecil.
 
 ## Mengubah urutan pengurutan hasil
 
 1. Masukkan [[#Istilah pencarian|istilah pencarian]].
-2. Di bawah kolom pencarian, pilih dropdown di sebelah kanan.
-3. Pilih urutan pengurutan yang Anda inginkan. Bawaan adalah "Nama berkas (A ke Z)".
+2. Di bawah kolom pencarian, pilih menu tarik-turun di sebelah kanan.
+3. Pilih urutan pengurutan yang Anda inginkan. Bawaan adalah "Relevansi".
 
 Opsi berikut tersedia:
 
-- Nama berkas (A ke Z)
-- Nama berkas (Z ke A)
+- Relevansi
+- Nama file (A ke Z)
+- Nama file (Z ke A)
 - Waktu modifikasi (baru ke lama)
 - Waktu modifikasi (lama ke baru)
 - Waktu pembuatan (baru ke lama)
@@ -137,7 +140,7 @@ Ekspresi reguler adalah sekumpulan karakter yang mendeskripsikan pola teks. Untu
 
 Anda bahkan dapat menggabungkan ekspresi reguler dengan operator pencarian:
 
-- `path:/\d{4}-\d{2}-\d{2}/` mengembalikan file dengan tanggal di path file.
+- `path:/\d{4}-\d{2}-\d{2}/` mengembalikan file dengan tanggal di jalur file.
 
 Untuk informasi lebih lanjut tentang cara menulis ekspresi reguler, lihat [Panduan Regex Praktis](https://www.freecodecamp.org/news/practical-regex-guide-with-real-life-examples/) dari FreeCodeCamp atau [Ekspresi reguler](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) dari Mozilla.
 
@@ -146,13 +149,15 @@ Untuk informasi lebih lanjut tentang cara menulis ekspresi reguler, lihat [Pandu
 
 ## Mengonfigurasi pengaturan pencarian
 
-Untuk mengonfigurasi Cari, pilih **Pengaturan pencarian** ![[lucide-sliders-horizontal.svg#icon]] di sisi kanan bilah pencarian untuk melihat toggle.
+Untuk mengonfigurasi Cari, pilih **Opsi lain** ![[lucide-more-horizontal.svg#icon]] di samping kolom pencarian. Di perangkat seluler, menu ini berada di samping peralih tampilan bilah sisi.
 
-| Pengaturan                    | Deskripsi                                                                   |
-|-------------------------------|-----------------------------------------------------------------------------|
-| **Jelaskan istilah pencarian** | Menguraikan istilah pencarian dan menjelaskannya dalam teks biasa.          |
-| **Ciutkan hasil**             | Mengaktifkan/menonaktifkan apakah konteks pencarian ditampilkan.            |
-| **Tampilkan lebih banyak konteks** | Memperluas hasil pencarian untuk menampilkan lebih banyak teks di sekitar kecocokan. |
+| Pengaturan                         | Deskripsi                                                               |
+|------------------------------------|-------------------------------------------------------------------------|
+| **Sesuaikan huruf**                 | Hanya menemukan teks dengan penggunaan huruf besar dan kecil yang sama. |
+| **Ciutkan hasil**                   | Menyembunyikan teks yang cocok di bawah setiap nama file.               |
+| **Tampilkan lebih banyak konteks**  | Menampilkan lebih banyak teks di sekitar setiap kecocokan.             |
+| **Jelaskan istilah penelusuran**    | Menjelaskan istilah pencarian Anda dalam teks biasa.                    |
+| **Urutkan**                        | Mengubah [[#Mengubah urutan pengurutan hasil\|urutan hasil]].           |
 
 ## Menyematkan hasil pencarian di catatan
 
@@ -164,6 +169,6 @@ embed OR search
 ```
 ````
 
-[[Pengantar Obsidian Publish|Obsidian Publish]] tidak mendukung [[Batasan Publish#Search|hasil pencarian]] yang disematkan. Untuk melihat contoh yang dirender langsung, gunakan blok kode di atas di dalam brankas Anda.
+[[Pengantar Obsidian Publish|Obsidian Publish]] tidak mendukung [[Batasan Publish#Pencarian|hasil pencarian]] yang disematkan. Untuk melihat contoh yang dirender langsung, gunakan blok kode di atas di dalam brankas Anda.
 
 ![[search-query-rendered.png]]

@@ -94,7 +94,7 @@ La syntaxe est `{{selector:sélecteurCss?attribut}}`, où `?attribut` est option
 - Les sélecteurs CSS imbriqués et les combinateurs sont pris en charge si vous avez besoin de plus de spécificité.
 - Si plusieurs éléments correspondent au sélecteur, un tableau est retourné, que vous pouvez traiter avec les [[Filtres#Tableaux et objets|filtres de tableaux et d'objets]] comme `join` ou `map`.
 
-Les variables de sélecteur peuvent également être utilisées directement dans la [[Modèles#Logique de modèle|logique de modèle]] :
+Les variables de sélecteur peuvent également être utilisées directement dans la [[Logique#Logique de modèle|logique de modèle]] :
 
 - Dans les boucles : `{% for comment in selector:.comment %}...{% endfor %}`
 - Dans les conditions : `{% if selector:.premium-badge %}...{% endif %}`

@@ -14,3 +14,17 @@ A bővítmény a következő beállításokat kínálja:
 - **Mindet kinyit** és **Összes összecsukása** kibontja, illetve összecsukja a beágyazott címkék hierarchiáját.
 
 Az egyes beágyazott szinteket külön-külön is kibonthatja vagy összecsukhatja a mellettük lévő nyílra kattintva.
+
+## Címke átnevezése
+
+Egy címke átnevezése az összes jegyzetben frissíti a címkét és az alá beágyazott címkéket is.
+
+1. Kattintson a jobb gombbal a címkére, vagy mobilon nyomja meg és tartsa lenyomva.
+2. Válassza az **Átnevezés** lehetőséget.
+3. Adja meg az új nevet, majd nyomja meg az `Enter` billentyűt.
+
+Ha az új név már létezik, az Obsidian megerősítést kér a két címke egyesítése előtt.
+
+## Címke beágyazása
+
+Húzza a címkét egy másik címkére, hogy alá ágyazza. Úgy is megteheti, hogy a jobb gombbal a címkére kattint vagy mobilon lenyomva tartja, majd az **Áthelyezés ide…** lehetőséget választja. Válassza ki a szülőcímkét, vagy a beágyazás megszüntetéséhez válassza a **Legfelső szint** lehetőséget. A beágyazott címkékről bővebben lásd: [[Címkék#Beágyazott címkék]].

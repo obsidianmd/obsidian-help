@@ -63,4 +63,6 @@ Visszahivatkozások megjelenítése egy jegyzetben:
 1. Nyisd meg a [[Parancspaletta|Parancspalettát]].
 2. Válaszd a **Visszahivatkozások: Visszahivatkozások ki-/bekapcsolása a dokumentumban** lehetőséget.
 
-Vagy engedélyezd a **Visszahivatkozások a dokumentumban** opciót a Visszahivatkozások bővítmény beállításaiban, hogy automatikusan bekapcsolódjanak a visszahivatkozások új jegyzet megnyitásakor.
+Asztali gépen a jegyzet margójára is kattinthatsz a jobb egérgombbal, majd kiválaszthatod a **Visszahivatkozások** lehetőséget.
+
+Ha minden jegyzetben meg szeretnéd jeleníteni a visszahivatkozásokat, kapcsold be a **Visszahivatkozás megjelenítése jegyzetek alján** beállítást a Visszahivatkozások bővítmény beállításaiban.

@@ -19,6 +19,7 @@ El paràmetre `action` és l'acció que vols realitzar. Les accions disponibles 
 - `unique` per crear una nova nota única.
 - `search` per obrir una cerca.
 - `choose-vault` per obrir el gestor de cambres fortes.
+- `capture` per obrir la captura ràpida (només mòbil).
 
 > [!warning] Codificació
 > Assegura't que els teus valors estiguin correctament codificats per URI. Per exemple, els caràcters de barra inclinada `/` s'han de codificar com `%2F` i els caràcters d'espai s'han de codificar com `%20`.
@@ -158,6 +159,29 @@ L'acció `choose-vault` obre el [[Gestiona les cambres fortes|gestor de cambres 
 ### Exemples
 
 - `obsidian://choose-vault`
+
+## Captura ràpida
+
+L'acció `capture` obre la [[Captura ràpida]] al mòbil. Requereix iOS o iPadOS 26 o posterior, o Android 8.0 o posterior.
+
+### Exemples
+
+- `obsidian://capture`
+  Això obre la captura ràpida per a la captura de text utilitzant la darrera ubicació de captura utilitzada.
+- `obsidian://capture?type=text&location=Inbox`
+  Això obre la captura ràpida per a la captura de text a la ubicació de captura anomenada `Inbox`.
+- `obsidian://capture?type=voice&location=Daily%20Notes`
+  Això obre la captura ràpida i inicia la captura de veu a la ubicació de captura anomenada `Daily Notes`.
+- `obsidian://capture?type=showNewLocation`
+  Això obre la captura ràpida directament al formulari de nova ubicació de captura.
+
+### Paràmetres
+
+- `type` (opcional) determina el mode de captura.
+  - `type=text` (per defecte) obre la captura de text.
+  - `type=voice` obre la captura de veu i comença a enregistrar.
+  - `type=showNewLocation` obre el formulari de nova ubicació de captura.
+- `location` (opcional) el nom d'una ubicació de captura desada. S'ignora quan `type=showNewLocation`.
 
 ## Integrar amb Hook
 

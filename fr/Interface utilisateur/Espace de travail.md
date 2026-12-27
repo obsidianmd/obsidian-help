@@ -13,7 +13,7 @@ L'espace de travail est le conteneur principal de tous les composants qui consti
 
 Dans l'application de bureau Obsidian, l'espace de travail comprend :
 
-- Le [[Ruban]] disposé verticalement sur le côté gauche de l'application
+- Le [[Ruban]] disposé verticalement sur le côté gauche de l'application, lorsqu'il est activé
 - Les [[Barre latérale|barres latérales]] à gauche et à droite (peuvent être repliées)
     - Les [[Barre latérale#Groupes d'onglets|groupes d'onglets de la barre latérale]] (peuvent être divisés verticalement)
     - Les [[Barre latérale#Onglets|onglets de la barre latérale]]
@@ -26,9 +26,9 @@ Dans l'application de bureau Obsidian, l'espace de travail comprend :
 
 Dans l'application mobile Obsidian, l'espace de travail comprend :
 
-- Les [[Onglets]] gérés depuis le compteur d'onglets dans la [[Application mobile#Barre de navigation|barre de navigation]]
+- Les [[Onglets]] gérés depuis la barre de navigation sur les téléphones ou depuis le haut de l'écran sur les tablettes
 - Le [[Menu Plus d'options#Mobile|menu Plus d'options]] pour la note active
 - Les [[Barre latérale|barres latérales]] (ouvertes par des gestes de balayage gauche et droit)
-- La [[Application mobile#Barre de navigation|barre de navigation]] en bas de l'écran
-- Le [[Ruban|menu du ruban]] dans la barre de navigation (contient des actions personnalisables)
-- La [[Application mobile|barre d'outils de l'éditeur]] au-dessus du clavier lors de l'édition
+- La [[Navigation#Barre de navigation|barre de navigation]] en bas de l'écran sur les téléphones
+- Le [[Ruban]] à gauche sur les tablettes
+- La [[Clavier#Barre d'outils de l'éditeur|barre d'outils de l'éditeur]] au-dessus du clavier lors de l'édition

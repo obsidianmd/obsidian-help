@@ -63,7 +63,7 @@ Obsidian a établi une connexion et compare le coffre local avec le coffre dista
 - Le coffre local et le coffre distant sont entièrement synchronisés.
 
 **Merging conflicted file**
-Un conflit a été détecté pendant la synchronisation, et le fichier a été fusionné plutôt qu'écrasé. Consultez [[Résoudre les problèmes d'Obsidian Sync#Résolution des conflits|résolution des conflits]] pour plus d'informations. Si la fusion n'est pas souhaitée, vous pouvez restaurer les versions précédentes via [[Historique des versions]] ou [[Récupération de fichier]].
+Un conflit a été détecté pendant la synchronisation, et le fichier a été fusionné plutôt qu'écrasé. Consultez [[Résoudre les problèmes d'Obsidian Sync#Résolution de conflits|résolution des conflits]] pour plus d'informations. Si la fusion n'est pas souhaitée, vous pouvez restaurer les versions précédentes via [[Historique des versions]] ou [[Récupération de fichier]].
 
 **Rejected server change**
 Les modifications sur le coffre distant sont plus anciennes que la version sur votre appareil local, donc la version locale est conservée et la modification distante est ignorée.

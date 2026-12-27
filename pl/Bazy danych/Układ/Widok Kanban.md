@@ -15,12 +15,12 @@ Wybierz ![[lucide-kanban-square.svg#icon]] **Kanban** z menu widoku, aby wyświe
 Widok Kanban wymaga atrybutu do grupowania wyników.
 
 1. Wybierz **Grupuj** na pasku narzędzi. Na telefonach wybierz **Wyświetlanie → Grupuj**.
-2. W sekcji **Grupuj** wybierz atrybut.
+2. W sekcji **Grupuj**, wybierz atrybut.
 
 Pliki bez wartości dla wybranego atrybutu pojawiają się w kolumnie **Brak wartości**.
 
 > [!info]
-> Jeśli grupujesz według wzoru lub atrybutu pliku innego niż `file.folder`, nie możesz przenosić kart ani kolumn, ani tworzyć notatek z kolumn. Nadal możesz [[Widoki#Zmiana kolejności, ukrywanie i dodawanie grup|zarządzać kolejnością i widocznością grup]] w menu **Grupuj**.
+> Jeśli grupujesz według formuły lub atrybutu pliku innego niż `file.folder`, nie możesz przenosić kart ani kolumn, ani tworzyć notatek z kolumn. Nadal możesz [[Widoki#Zmiana kolejności, ukrywanie i dodawanie grup|zarządzać kolejnością i widocznością grup]] w menu **Grupuj**.
 
 ## Praca z kartami i kolumnami
 

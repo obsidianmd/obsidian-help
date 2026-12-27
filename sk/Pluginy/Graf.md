@@ -6,7 +6,7 @@ description: 'Zobrazenie grafu je základný doplnok, ktorý vám umožňuje viz
 ---
 Zobrazenie grafu je [[Vstavané pluginy|vstavaný plugin]], ktorý vám umožňuje vizualizovať vzťahy medzi poznámkami vo vašom trezore.
 
-Na otvorenie zobrazenia grafu kliknite na **Otvoriť graf** v [[Panel nástrojov|paneli nástrojov]].
+Na otvorenie zobrazenia grafu otvorte [[Paleta príkazov|paletu príkazov]] a spustite príkaz **Graf: Otvoriť graf**.
 
 - Kruhy predstavujú poznámky, alebo _uzly_.
 - Čiary predstavujú [[Interné odkazy]] medzi dvoma uzlami.

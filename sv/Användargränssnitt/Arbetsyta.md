@@ -10,7 +10,7 @@ Arbetsytan är huvudbehållaren för alla komponenter som utgör Obsidians grän
 
 I Obsidians skrivbordsapp inkluderar arbetsytan:
 
-- [[Ribbon]] som löper vertikalt på appens vänstra sida
+- [[Ribbon]] som löper vertikalt på appens vänstra sida när den är aktiverad
 - [[Sidofält]] på vänster och höger sida (kan vikas in)
     - [[Sidofält#Flikgrupper|Sidofältets flikgrupper]] (kan delas vertikalt)
     - [[Sidofält#Flikar|Sidofältets flikar]]
@@ -23,9 +23,9 @@ I Obsidians skrivbordsapp inkluderar arbetsytan:
 
 I Obsidians mobilapp inkluderar arbetsytan:
 
-- [[Flikar]] som hanteras från flikräknaren i [[Mobilapp#Navigeringsfält|Navigeringsfältet]]
+- [[Flikar]] som hanteras från navigeringsfältet på telefoner eller från skärmens överkant på surfplattor
 - [[Fler alternativ-menyn#Mobil|Fler alternativ-menyn]] för den aktiva anteckningen
 - [[Sidofält]] (öppnas med svepgester åt vänster och höger)
-- [[Mobilapp#Navigeringsfält|Navigeringsfält]] längst ner på skärmen
-- [[Ribbon|Ribbon-konfiguration]] i navigeringsfältet (innehåller anpassningsbara åtgärder)
-- [[Mobilapp|Redigeringsverktygsfält]] ovanför tangentbordet vid redigering
+- [[Navigering#Navigeringsfält|Navigeringsfält]] längst ner på skärmen på telefoner
+- [[Ribbon]] till vänster på surfplattor
+- [[Tangentbord#Redigerarens verktygsfält|Redigerarens verktygsfält]] ovanför tangentbordet vid redigering

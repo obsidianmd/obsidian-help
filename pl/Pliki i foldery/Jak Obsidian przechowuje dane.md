@@ -2,7 +2,7 @@
 permalink: data-storage
 publish: true
 mobile: true
-description: 'Ta strona wyjaśnia, w jaki sposób Obsidian przechowuje dane na Twoim urządzeniu.'
+description: 'Ta strona wyjaśnia, w jaki sposób Obsidian przechowuje dane na twoim urządzeniu.'
 ---
 Obsidian przechowuje twoje notatki jako [[Podstawowa składnia formatowania|sformatowane w Markdown]] pliki zwykłego tekstu w _sejfie_. Sejf to folder w twoim lokalnym systemie plików, łącznie z podfolderami.
 

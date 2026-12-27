@@ -23,7 +23,7 @@ Określa szerokość karty.
 Karty obsługują opcjonalny obraz okładki, który jest [[Atrybuty|atrybutem]] wyświetlanym jako obraz w górnej części karty. Atrybut może przyjmować jedną z następujących wartości:
 
 - Łącze do lokalnego [[Załączniki|załącznika]] `"[[link/do/załącznika.jpg]]"`
-- Łącze zewnętrzny (URL)
+- Łącze zewnętrzne (URL)
 - Kod koloru w formacie hex (`#000000`)
 
 ### Dopasowanie obrazu

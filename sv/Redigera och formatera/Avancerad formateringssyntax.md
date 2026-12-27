@@ -21,7 +21,7 @@ Du kan skapa tabeller med hjälp av lodräta streck (`|`) för att separera kolu
 
 Även om de lodräta strecken på vardera sidan av tabellen är valfria, rekommenderas det att inkludera dem för läsbarhetens skull.
 
-> [!tip] I _live-förhandsvisning_ kan du högerklicka på en tabell för att lägga till eller radera kolumner och rader. Du kan också sortera och flytta dem via snabbmenyn.
+> [!tip] I _live-förhandsvisning_ kan du högerklicka på en tabell för att lägga till eller radera kolumner och rader. Du kan också sortera och flytta dem via snabbmenyn. För att radera hela tabellen, placera markören i en cell och kör **Tabell: Radera tabell** från [[Kommandopalett|kommandopaletten]].
 
 Du kan infoga en tabell med kommandot **Infoga tabell** från [[Kommandopalett|Kommandopaletten]] eller genom att högerklicka och välja _Infoga → Tabell_. Detta ger dig en grundläggande, redigerbar tabell:
 

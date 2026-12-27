@@ -16,6 +16,7 @@ A part de les funcions [[Funcions#Globals|Globals]], la majoria de funcions depe
 - [[Funcions#Tipus número|Número]]
 - [[Funcions#Tipus llista|Llista]]
 - [[Funcions#Tipus enllaç|Enllaç]]
+- [[Funcions#Tipus URL|URL]]
 - [[Funcions#Tipus fitxer|Fitxer]]
 - [[Funcions#Tipus objecte|Objecte]]
 - [[Funcions#Tipus expressió regular|Expressió regular]]
@@ -84,9 +85,10 @@ Les funcions globals s'utilitzen sense un tipus.
 
 ### `link()`
 
-`link(path: string | file, display?: value): Link`
+`link(path: string | file, display?: value): Link | URL`
 
 - Analitza una cadena `path` i retorna un objecte Link que es renderitza com un enllaç a la ruta donada.
+- Si `path` és un URL, retorna un objecte URL.
 - Opcionalment proporciona el paràmetre `display` per establir el text de visualització de l'enllaç.
 
 ### `list()`
@@ -95,7 +97,7 @@ Les funcions globals s'utilitzen sense un tipus.
 
 - Si l'element proporcionat és una llista, el retorna sense modificar.
 - En cas contrari, embolcalla l'`element` proporcionat en una llista, creant una llista amb un sol element.
-- Utilitza aquesta funció quan una propietat conté una barreja de cadenes o llistes a la cambra forta.
+- Utilitza aquesta funció quan una propietat conté una barreja de cadenes o llistes a tota l'arca.
 - Exemple: `list("valor")` retorna `["valor"]`.
 
 ### `max()`
@@ -121,7 +123,7 @@ Les funcions globals s'utilitzen sense un tipus.
 `number(input: any): number`
 
 - Intenta retornar el valor proporcionat com un número.
-- Retorna els objectes de data com a mil·lisegons des de l'epoch Unix.
+- Retorna els objectes de data com a mil·lisegons des de l'època Unix.
 - Retorna els booleans com a `1` o `0`.
 - Analitza les cadenes com a números i retorna un error si la cadena no és un número vàlid.
 - Exemple: `number("3.4")` retorna `3.4`.
@@ -280,7 +282,7 @@ Funcions que pots utilitzar amb una seqüència de caràcters com `"hola"`.
 - `pattern` és el valor a cercar a la cadena objectiu.
 - `replacement` és el valor amb el qual substituir els patrons trobats. Quan `pattern` és una Regexp, pots referenciar grups de captura a `replacement` utilitzant `$1`, `$2`, etc.
 - Si `pattern` és una cadena, totes les ocurrències del patró seran substituïdes.
-- Si `pattern` és una Regexp, el flag `g` determina si només la primera o totes les ocurrències són substituïdes.
+- Si `pattern` és una Regexp, l'indicador `g` determina si només la primera o totes les ocurrències són substituïdes.
 - Exemple: `"a:b:c:d".replace(/:/, "-")` retorna `"a-b:c:d"`, mentre que `"a:b:c:d".replace(/:/g, "-")` retorna `"a-b-c-d"`.
 - Exemple amb grups de captura: `"John Smith".replace(/(\w+) (\w+)/, "$2, $1")` retorna `"Smith, John"`.
 
@@ -477,7 +479,7 @@ Funcions que pots utilitzar amb una llista ordenada d'elements com `[1, 2, 3]`.
 
 `list.reverse(): list`
 
-- Inverteix la llista.
+- Inverteix la llista original.
 - Exemple: `[1,2,3].reverse()` retorna `[3,2,1]`.
 
 ### `slice()`
@@ -522,9 +524,13 @@ Funcions que pots utilitzar en un enllaç. Els enllaços es poden crear a partir
 
 - Retorna `true` si el fitxer representat per `link` té un enllaç cap a `file`.
 
+## Tipus URL
+
+Funcions que pots utilitzar amb un URL com `link("https://obsidian.md")`. Els URL poden utilitzar totes les funcions del [[Funcions#Tipus cadena de text|tipus cadena de text]], però no les del [[Funcions#Tipus enllaç|tipus enllaç]].
+
 ## Tipus fitxer
 
-Funcions que pots utilitzar amb un fitxer de la cambra forta.
+Funcions que pots utilitzar amb un fitxer de l'arca.
 
 ### Camps
 
@@ -534,7 +540,7 @@ Els camps següents estan disponibles per a fitxers:
 | ----------------- | -------- | -------------------------------------------------------------- |
 | `file.name`       | `string` | El nom d'aquest fitxer.                                        |
 | `file.basename`   | `string` | El nom d'aquest fitxer sense l'extensió.                       |
-| `file.path`       | `string` | La ruta completa a aquest fitxer, relativa a l'arrel de la cambra forta. |
+| `file.path`       | `string` | La ruta completa a aquest fitxer, relativa a l'arrel de l'arca. |
 | `file.folder`     | `string` | La ruta completa a la carpeta pare.                            |
 | `file.ext`        | `string` | L'extensió d'aquest fitxer.                                    |
 | `file.size`       | `number` | La mida d'aquest fitxer, en bytes.                             |
@@ -572,7 +578,7 @@ Els camps següents estan disponibles per a fitxers:
 
 - `values` són un o més noms d'etiqueta.
 - Retorna cert si el fitxer té alguna de les etiquetes de `values`.
-- Exemple: `file.hasTag("tag1", "tag2")` retorna `true` si el fitxer té l'etiqueta `#tag1` o `#tag2`. També inclou qualsevol [[Etiquetes#Etiquetes imbricades|etiqueta imbricada]], com `#tag1/a` o `#tag2/b`.
+- Exemple: `file.hasTag("tag1", "tag2")` retorna `true` si el fitxer té l'etiqueta `#tag1` o `#tag2`. També inclou qualsevol [[Etiquetes#Etiquetes niades|etiqueta niada]], com `#tag1/a` o `#tag2/b`.
 
 ### `inFolder()`
 

@@ -9,6 +9,8 @@ Obsidian cho phép bạn kiểm soát cách đọc và chỉnh sửa ghi chú đ
 > [!note] Ghi chú
 > Theo mặc định, Obsidian mở các thẻ mới ở chế độ chỉnh sửa. Bạn có thể thay đổi điều này tại **[[Cài đặt]] → Trình chỉnh sửa → Giao diện mặc định cho tab mới**.
 
+Các menu và cài đặt sử dụng tên ngắn hơn: **Đọc** cho Chế độ đọc, **Chỉnh sửa** cho Xem trước trực tiếp, và **Nguồn** cho Chế độ nguồn. Một số menu chỉ liệt kê **Đọc** và **Nguồn**.
+
 ## Chế độ đọc
 
 *Chế độ đọc* hiển thị ghi chú của bạn mà không có cú pháp Markdown, cung cấp định dạng sạch, dễ đọc để xem xét tập trung.
@@ -16,7 +18,8 @@ Obsidian cho phép bạn kiểm soát cách đọc và chỉnh sửa ghi chú đ
 Để chuyển sang *Chế độ đọc*:
 
 - Nhấp vào nút chuyển đổi chế độ xem ![[lucide-book-icon.svg#icon]] ở góc trên bên phải của trình chỉnh sửa.
-- Hoặc nhấp vào biểu tượng trạng thái tương tác ![[lucide-edit-3.svg#icon]] hoặc ![[lucide-code-xml.svg#icon]] trên thanh trạng thái và chọn **Chế độ đọc**.
+- Hoặc nhấp vào biểu tượng trạng thái tương tác ![[lucide-edit-3.svg#icon]] hoặc ![[lucide-code-xml.svg#icon]] trên thanh trạng thái và chọn **Đọc**.
+- Hoặc chọn **Tùy chọn khác** ![[lucide-more-horizontal.svg#icon]] rồi chọn **Đọc**.
 - Hoặc nhấn `Ctrl+E` (`Cmd+E` trên macOS).
 
 > [!note] Ghi chú
@@ -40,12 +43,9 @@ Khi ở *Chế độ chỉnh sửa*, *Chế độ chỉnh sửa* xác định c�
 Để chuyển sang *Xem trước trực tiếp*:
 
 - Nhấp vào nút chuyển đổi chế độ xem ![[lucide-edit-3.svg#icon]] ở góc trên bên phải của trình chỉnh sửa.
-- Hoặc nhấp vào biểu tượng trạng thái tương tác ![[lucide-book-icon.svg#icon]] hoặc ![[lucide-code-xml.svg#icon]] trên thanh trạng thái và chọn **Xem trước trực tiếp**.
+- Hoặc nhấp vào biểu tượng trạng thái tương tác ![[lucide-book-icon.svg#icon]] hoặc ![[lucide-code-xml.svg#icon]] trên thanh trạng thái và chọn **Chỉnh sửa**.
 - Hoặc nhấn `Ctrl+E` (`Cmd+E` trên macOS).
-- Hoặc sử dụng [[Khay lệnh|lệnh]] **Bật/tắt chế độ chỉnh sửa/xem trước**.
-
-> [!note] Ghi chú
-> Theo mặc định, chế độ chỉnh sửa được đặt thành *Xem trước trực tiếp*. Bạn có thể thay đổi điều này tại **[[Cài đặt]] → Trình chỉnh sửa → Chế độ chỉnh sửa mặc định**.
+- Hoặc sử dụng [[Khay lệnh|lệnh]] **Bật/tắt chế độ đọc**.
 
 > [!tip] Trong nhiều trường hợp, Xem trước trực tiếp có thể loại bỏ nhu cầu chuyển sang [[#Chế độ đọc]].
 
@@ -54,16 +54,13 @@ Khi ở *Chế độ chỉnh sửa*, *Chế độ chỉnh sửa* xác định c�
 *Chế độ nguồn* hiển thị tất cả cú pháp Markdown chính xác như được viết. Sử dụng nó nếu bạn thích văn bản thuần hoặc cần kiểm soát định dạng chính xác.
 
 Để chuyển sang *Chế độ nguồn*:
-- Nhấp vào biểu tượng trạng thái tương tác ![[lucide-book-icon.svg#icon]] hoặc ![[lucide-edit-3.svg#icon]]  trên thanh trạng thái và chọn **Chế độ nguồn**.
+
+- Nhấp vào biểu tượng trạng thái tương tác ![[lucide-book-icon.svg#icon]] hoặc ![[lucide-edit-3.svg#icon]] trên thanh trạng thái và chọn **Nguồn**.
+- Hoặc chọn **Tùy chọn khác** ![[lucide-more-horizontal.svg#icon]] rồi chọn **Nguồn**.
+- Hoặc sử dụng [[Khay lệnh|lệnh]] **Bật/tắt chế độ nguồn**.
 
 > [!note] Ghi chú
-> Theo mặc định, chế độ chỉnh sửa được đặt thành *Xem trước trực tiếp*. Thay đổi thành *Chế độ nguồn* tại **[[Cài đặt]] → Trình chỉnh sửa → Chế độ chỉnh sửa mặc định**.
-> 
-> Để chuyển sang *Chế độ nguồn*, bây giờ bạn có thể thêm:
-> 
-> - Nhấp vào nút chuyển đổi chế độ xem ![[lucide-edit-3.svg#icon]] ở góc trên bên phải của ghi chú.
-> - Hoặc nhấn `Ctrl+E` (`Cmd+E` trên macOS).
-> - Hoặc sử dụng [[Khay lệnh|lệnh]] **Bật/tắt chế độ chỉnh sửa/xem trước**.
+> Để mở các tab mới ở *Chế độ nguồn*, đặt **[[Cài đặt]] → Trình chỉnh sửa → Giao diện mặc định cho tab mới** thành **Nguồn**.
 
 > [!tip] Chuyển đổi *Chế độ chỉnh sửa*
-> Để chuyển đổi nhanh giữa *Xem trước trực tiếp* và *Chế độ nguồn*, bạn có thể đặt [[Phím tắt|Phím tắt]] cho [[Khay lệnh|lệnh]] **Bật/tắt chế độ xem trước/nguồn**.
+> Để chuyển đổi nhanh giữa *Xem trước trực tiếp* và *Chế độ nguồn*, hãy đặt [[Phím tắt|phím tắt]] cho [[Khay lệnh|lệnh]] **Bật/tắt chế độ nguồn**.

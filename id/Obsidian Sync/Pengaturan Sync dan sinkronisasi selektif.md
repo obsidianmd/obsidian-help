@@ -6,7 +6,7 @@ description: Halaman ini menjelaskan pengaturan Sync dan memandu Anda dalam memi
 aliases:
   - Obsidian Sync/Memilih berkas dan pengaturan untuk disinkronkan
 ---
-Ketika Anda [[Paket dan batas penyimpanan#Buat brankas jarak jauh baru|membuat brankas jarak jauh]] dan [[Menyiapkan Obsidian Sync#Menghubungkan ke brankas jarak jauh|menghubungkannya]], plugin inti Sync menjadi tempat untuk mengelola brankas jarak jauh Anda.
+Ketika Anda [[Paket dan batas penyimpanan#Buat brankas jarak jauh baru|membuat brankas jarak jauh]] dan [[Menyiapkan Obsidian Sync#Hubungkan ke brankas jarak jauh|menghubungkannya]], plugin inti Sync menjadi tempat untuk mengelola brankas jarak jauh Anda.
 
 ## Pengaturan Sync
 
@@ -35,7 +35,7 @@ Menampilkan bilah progres yang menunjukkan seberapa banyak penyimpanan sinkronis
 > Mungkin diperlukan hingga 30 menit agar penggunaan saat ini diperbarui karena pemrosesan di sisi server.
 
 **Hubungi bantuan**
-Menyediakan petunjuk tentang cara [[Bantuan dan dukungan#Menghubungi dukungan Obsidian|menghubungi dukungan Obsidian]], termasuk opsi untuk **Salin info debug** dan **Surel bantuan**.
+Menyediakan petunjuk tentang cara [[Bantuan dan dukungan#Hubungi dukungan Obsidian|menghubungi dukungan Obsidian]], termasuk opsi untuk **Salin info debug** dan **Surel bantuan**.
 
 ### Resolusi konflik
 

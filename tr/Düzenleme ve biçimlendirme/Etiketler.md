@@ -35,6 +35,8 @@ Etiket adında eğik çizgi (`/`) kullanarak iç içe etiketler oluşturun, örn
 - [[Etiket paneli]]'nde iç içe etiketler üst etiketlerine ait olarak gösterilir.
 - [[Tabanlara giriş|Tabanlar]]'da iç içe etiketler [[Fonksiyonlar#hasTag|`hasTag`]] fonksiyonu tarafından tanınır, dolayısıyla `file.hasTag("a")` hem `#a` hem de `#a/b` ile eşleşir.
 
+Bir etiketi yeniden adlandırmak veya başka bir etiketin altına taşımak için [[Etiket paneli#Bir etiketi yeniden adlandırma|Bir etiketi yeniden adlandırma]] ve [[Etiket paneli#Bir etiketi başka bir etiketin altına taşıma|Bir etiketi iç içe yapma]] bölümlerine bakın.
+
 ## Etiket biçimi
 
 Etiketlerinizde aşağıdaki karakterlerden herhangi birini kullanabilirsiniz:

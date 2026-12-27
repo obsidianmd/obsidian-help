@@ -13,13 +13,17 @@ Necessitaràs el connector oficial d'Obsidian [[Importador]], que pots [instal·
 
 1. Obre **[[Configuració]]**.
 2. Ves a **Connectors de la comunitat** i [instal·la l'Importador](obsidian://show-plugin?id=obsidian-importer).
-3. Activa el connector Importador.
-4. Obre el connector **Importador** utilitzant la paleta d'ordres o la icona de la barra d'eines.
+3. Habilita el connector Importador.
+4. Obre l'Importador a Configuració o mitjançant la [[Paleta d'ordres]].
 5. A **Format de fitxer** escull **Apple Notes**.
-6. Fes clic a **Importar**.
-7. Fes clic a **Obrir** a la finestra emergent que apareix amb el títol `Select the "group.com.apple.notes" folder to allow Obsidian to read Apple Notes data`.
-8. Espera fins que la importació s'hagi completat.
-9. Ja has acabat!
+6. Selecciona **Importar**.
+7. Selecciona **Obrir** a la finestra emergent que apareix amb el títol `Select the "group.com.apple.notes" folder to allow Obsidian to read Apple Notes data`.
+8. Revisa la plantilla generada i previsualitza exemples de les teves notes.
+9. Selecciona **Importar** i espera fins que la importació s'hagi completat.
+
+## Personalitzar les notes importades
+
+Abans que comenci la importació, l'Importador mostra una previsualització generada a partir de la teva selecció d'Apple Notes. Pots editar la plantilla generada, les propietats i el nom de la nota, o escollir una plantilla Markdown de la teva arca. Consulta [[Plantilles de l'importador]].
 
 ## Contingut compatible
 
@@ -36,11 +40,14 @@ Apple emmagatzema els escanejos en diversos formats segons com es van crear. Per
 * Els escanejos creats o visualitzats en versions més noves de macOS o iOS normalment s'exportaran com a imatges retallades.
 * Els escanejos que han estat editats utilitzant les funcionalitats introduïdes a iOS 17 normalment s'exportaran com a PDFs.
 
-## Mètodes d'exportació alternatius
+## Plantilles
 
-Apple no proporciona una opció nativa per exportar les teves notes. No obstant això, existeixen diverses eines de tercers com [Exporter](https://apps.apple.com/us/app/exporter/id1099120373) de Chintan Ghate. Tingues en compte que la majoria d'eines estan limitades en quines dades exporten d'Apple Notes i potser no proporcionen les dades de sortida més compatibles. Aquestes eines funcionen millor si les teves Apple Notes són principalment de text, i tenen pocs adjunts o funcionalitats especials com dibuixos i escanejos.
+Fes servir les [[Plantilles de l'importador|plantilles de l'importador]] per configurar completament com s'importen les teves dades d'Apple Notes.
 
-Depenent de l'eina que hagis utilitzat, l'exportació pot ser en format Markdown o format HTML. Segueix les instruccions segons el format de fitxer al qual has exportat:
+![[Plantilles de l'importador#Variables]]
 
-- [[Importar fitxers HTML]]
-- [[Importar fitxers Markdown]]
+A més, Apple Notes proporciona la variable següent.
+
+| Variable       | Descripció                 |
+| -------------- | -------------------------- |
+| `{{isPinned}}` | Si la nota està fixada.    |

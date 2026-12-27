@@ -5,7 +5,7 @@ Er zijn veel manieren om elementen te slepen en neer te zetten in Obsidian. Dit 
 
 ### Tabbladen slepen
 
-- Je kunt [[Tabbladen#Tabbladen rangschikken|tabbladen rangschikken]] en tabbladgroepen splitsen in het hoofdinhoudsgebied en in [[Zijbalk|zijbalken]].
+- Je kunt [[Tabbladen#Tabbladen schikken|tabbladen rangschikken]] en tabbladgroepen splitsen in het hoofdinhoudsgebied en in [[Zijbalk|zijbalken]].
 
 ### Sleepbronnen
 

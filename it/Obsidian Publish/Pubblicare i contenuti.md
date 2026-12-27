@@ -6,35 +6,35 @@ description: Scopri come pubblicare i tuoi contenuti utilizzando Obsidian Publis
 aliases:
   - Publish your content
 ---
-Questa pagina spiega come gestire i contenuti pubblicati. Per scoprire come personalizzare lo stile del tuo sito, consulta [[Personalizzare il sito|Personalizzare il sito]].
+Questa pagina spiega come gestire i contenuti pubblicati. Per scoprire come personalizzare lo stile del tuo sito, consulta [[Personalizzare il sito]].
 
 ## Prerequisiti
 
-- Un account Obsidian. Se non ne hai uno, [iscriviti ora](https://obsidian.md/it/auth?returnto=%2Faccount%2Fpublish#signup).
-- Un abbonamento attivo a Obsidian Publish. Se non ne hai uno, sottoscrivi un abbonamento dalla [dashboard del tuo account](https://obsidian.md/it/account/publish).
+- Un account Obsidian. Se non ne hai uno, [iscriviti ora](https://obsidian.md/auth?returnto=%2Faccount%2Fpublish#signup).
+- Un abbonamento attivo a Obsidian Publish. Se non ne hai uno, sottoscrivi un abbonamento dalla [dashboard del tuo account](https://obsidian.md/account/publish).
 - Il plugin principale **Pubblica** è [[Configurare Obsidian Publish#Abilita Obsidian Publish|abilitato]].
 - Un [[Gestione siti#Creare un nuovo sito|sito Publish]] è stato creato.
 
 ## Pubblicare le note
 
-1. Nella **barra degli strumenti**, seleziona **Pubblica modifiche** ![[lucide-send.svg#icon]].
+1. Apri il [[Riquadro comandi]] ed esegui **Pubblica: Pubblica modifiche**.
 2. Nella finestra di dialogo **Pubblica modifiche**, seleziona **NUOVO** per visualizzare tutte le note non pubblicate.
 3. Seleziona le note che desideri pubblicare.
 4. Seleziona **Pubblica**.
 
 ## Annullare la pubblicazione delle note
 
-Le note rimangono nella cassaforte locale anche dopo aver annullato la loro pubblicazione.
+Le note rimangono nel vault locale anche dopo aver annullato la loro pubblicazione.
 
-1. Nella **barra degli strumenti**, seleziona **Pubblica modifiche** ![[lucide-send.svg#icon]].
-2. Nella finestra di dialogo **Pubblica modifiche**, seleziona **PUBBLICATO** per visualizzare tutte le note pubblicate.
+1. Apri il [[Riquadro comandi]] ed esegui **Pubblica: Pubblica modifiche**.
+2. Nella finestra di dialogo **Pubblica modifiche**, seleziona **INVARIATI** per visualizzare tutte le note pubblicate.
 3. Seleziona le note di cui desideri annullare la pubblicazione.
 4. Seleziona **Pubblica**.
 
 ## Aggiornare una nota pubblicata
 
-1. Nella **barra degli strumenti**, seleziona **Pubblica modifiche** ![[lucide-send.svg#icon]].
-2. Nella finestra di dialogo **Pubblica modifiche**, seleziona **MODIFICHE** per visualizzare tutte le note modificate dall'ultima pubblicazione.
+1. Apri il [[Riquadro comandi]] ed esegui **Pubblica: Pubblica modifiche**.
+2. Nella finestra di dialogo **Pubblica modifiche**, seleziona **MODIFICATI** per visualizzare tutte le note modificate dall'ultima pubblicazione.
 3. Seleziona le note che desideri aggiornare.
 4. Seleziona **Pubblica**.
 
@@ -52,11 +52,11 @@ Prima di pubblicare, controlla la selezione aggiornata per assicurarti che non i
 
 ## Selezionare automaticamente i dati da pubblicare
 
-Imposta `publish: true` nelle [[Proprietà|Proprietà]] di una nota per includerla automaticamente nella pubblicazione come nota nuova o modificata.
+Imposta `publish: true` nelle [[Proprietà]] di una nota per includerla automaticamente nella pubblicazione come nota nuova o modificata.
 
 Puoi anche selezionare automaticamente note e immagini collegate in cartelle specifiche aggiungendole come cartelle **Incluse**:
 
-1. Nella **barra degli strumenti**, seleziona **Pubblica modifiche** ![[lucide-send.svg#icon]] oppure apri la [[Riquadro comandi|tavolozza dei comandi]] e digita **Publish: Publish changes...**.
+1. Apri il [[Riquadro comandi]] ed esegui **Pubblica: Pubblica modifiche**.
 2. Seleziona l'icona **Gestisci filtri di pubblicazione** ![[lucide-filter.svg#icon]].
 3. Nella sezione **Cartelle incluse**, seleziona **Gestisci**.
 4. Scegli le cartelle che desideri includere dal suggeritore.
@@ -65,11 +65,11 @@ Puoi anche selezionare automaticamente note e immagini collegate in cartelle spe
 
 ### Ignorare i dati
 
-Per ignorare una nota in Obsidian Publish, imposta `publish: false` nelle [[Proprietà|Proprietà]] della nota. La nota non apparirà più nell'elenco delle note da pubblicare.
+Per ignorare una nota in Obsidian Publish, imposta `publish: false` nelle [[Proprietà]] della nota. La nota non apparirà più nell'elenco delle note da pubblicare.
 
 Puoi anche ignorare automaticamente note e immagini in cartelle specifiche aggiungendole come cartelle **Escluse**:
 
-1. Nella **barra degli strumenti**, seleziona **Pubblica modifiche** ![[lucide-send.svg#icon]] oppure apri la [[Riquadro comandi|tavolozza dei comandi]] e digita **Publish: Publish changes...**.
+1. Apri il [[Riquadro comandi]] ed esegui **Pubblica: Pubblica modifiche**.
 2. Seleziona l'icona **Gestisci filtri di pubblicazione** ![[lucide-filter.svg#icon]].
 3. Nella sezione **Cartelle escluse**, seleziona **Gestisci**.
 4. Scegli le cartelle che desideri escludere dal suggeritore.

@@ -23,17 +23,17 @@ Budete potřebovat oficiální plugin Obsidian [[Importér]], který můžete [n
 1. Otevřete **[[Nastavení]]**.
 2. Přejděte na **Komunitní pluginy** a [nainstalujte Importér](obsidian://show-plugin?id=obsidian-importer).
 3. Zapněte plugin Importér.
-4. Otevřete plugin **Importér** pomocí palety příkazů nebo ikony na postranním panelu nástrojů.
-5. V části **Formát** vyberte **Evernote (.enex)**.
+4. Otevřete Importér v nastavení nebo pomocí [[Paleta příkazů|palety příkazů]].
+5. V části **Formát souboru** vyberte **Evernote (.enex)**.
 6. Vyberte umístění záložního souboru Evernote.
-7. Klikněte na **Importovat** a počkejte na dokončení importu.
-8. Hotovo!
+7. Klikněte na **Importovat**, abyste si mohli prohlédnout vygenerovanou šablonu a náhled ukázek ze svých poznámek.
+8. Klikněte znovu na **Importovat** a počkejte na dokončení importu.
 
-## Rozšířené možnosti importu
+## Možnosti importu
 
 ### Zachování hierarchie štítků
 
-Export z Evernote nezachovává hierarchii štítků. Pro zachování hierarchie štítků můžete štítky „zploštit" oddělením pomocí „/". Například za předpokladu, že máte následující strukturu štítků:
+Export z Evernote nezachovává hierarchii štítků. Pro zachování hierarchie štítků můžete štítky „zploštit“ oddělením pomocí „/“. Například za předpokladu, že máte následující strukturu štítků:
 
 ```
 ParentTag
@@ -43,7 +43,7 @@ ParentTag
 Pro zachování vztahu mezi štítky v Obsidian postupujte takto:
 
 1. Klikněte pravým tlačítkem na ChildTag.
-2. Vyberte „Přejmenovat."
+2. Vyberte „Přejmenovat“.
 3. Přejmenujte ho na `ParentTag/ChildTag`.
 
 ### Zpracování zásobníků zápisníků
@@ -54,6 +54,8 @@ Za předpokladu, že máte zápisník s názvem ```NotebookA``` v zásobníku s 
 
 Výsledkem bude, že převedené poznámky budou vygenerovány ve složce Stack1/NotebookA.
 
-### Další možnosti
+## Šablony
 
-Pro pokročilejší možnosti importu z Evernote můžete také vyzkoušet [import přes Yarle](https://github.com/akosbalasko/yarle).
+Pomocí [[Šablony importéru|šablon importéru]] můžete podrobně nastavit, jak se budou data z Evernote importovat.
+
+![[Šablony importéru#Proměnné]]

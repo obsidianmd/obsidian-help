@@ -70,7 +70,7 @@ Pentru mai multe detalii despre modul în care Obsidian gestionează Markdown, c
 
 ### Comentarii
 
-[[Sintaxă de bază pentru formatare#Comments|Comentariile Markdown]] sunt modalitatea preferată de a adăuga comentarii ascunse în notele dvs. Cu toate acestea, unele metode de conversie a notelor Markdown, precum [Pandoc](https://pandoc.org), au suport limitat pentru comentariile Markdown. În acele cazuri, puteți folosi în schimb un `<!-- HTML Comment -->`!
+[[Sintaxă de bază pentru formatare#Comentarii|Comentariile Markdown]] sunt modalitatea preferată de a adăuga comentarii ascunse în notele dvs. Cu toate acestea, unele metode de conversie a notelor Markdown, precum [Pandoc](https://pandoc.org), au suport limitat pentru comentariile Markdown. În acele cazuri, puteți folosi în schimb un `<!-- HTML Comment -->`!
 
 ### Subliniere
 

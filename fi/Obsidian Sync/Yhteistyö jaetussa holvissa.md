@@ -6,7 +6,7 @@ description: 'Tämä sivu kuvaa, miten voit tehdä yhteistyötä muiden Obsidian
 ---
 [[Johdanto Obsidian Synciin|Obsidian Syncin]] avulla voit tehdä yhteistyötä jaetussa holvissa tiimisi kanssa.
 
-Kaikilla yhteistyökumppaneilla on oltava aktiivinen Sync-tilaus jaetun holvin käyttämiseksi. Jaettuun holviin liittyminen ei vähennä [[Usein kysytyt kysymykset#Kuinka monta etäholvia minulla voi olla?|holvirajaa]].
+Kaikilla yhteistyökumppaneilla on oltava aktiivinen Sync-tilaus jaetun holvin käyttämiseksi. Jaettuun holviin liittyminen ei vähennä [[Usein kysytyt kysymykset#Kuinka monta etäholvia voin luoda?|holvirajaa]].
 
 Jos etäholvi on [[Turvallisuus ja yksityisyys|päästä päähän -salattu]], yhteistyökumppaneiden on syötettävä salaussalasana holvin käyttöönoton yhteydessä.
 
@@ -40,7 +40,7 @@ Tarkkoja käyttöoikeuksia ei tueta vielä. Kaikki yhteistyökumppanit saavat sa
 
 Jaetut holvit mahdollistavat tiimien työskentelyn yhteisten tiedostojen parissa, mutta Obsidian ei vielä tue samanaikaista reaaliaikaista muokkausta samassa tiedostossa. Et näe toisen käyttäjän kohdistinta, ja hänen muokkauksensa näkyvät vasta muutosten synkronoinnin jälkeen.
 
-Jos useat käyttäjät muokkaavat samaa tiedostoa samanaikaisesti, [[Obsidian Syncin vianmääritys#Jos ilmenee ristiriita|muutokset yhdistetään]] synkronointiprosessin aikana. Muutoksia voi tarkastella ja palauttaa [[Versiohistoria|versiohistorian]] avulla.
+Jos useat käyttäjät muokkaavat samaa tiedostoa samanaikaisesti, [[Obsidian Syncin vianmääritys#Ristiriitojen ratkaiseminen|muutokset yhdistetään]] synkronointiprosessin aikana. Muutoksia voi tarkastella ja palauttaa [[Versiohistoria|versiohistorian]] avulla.
 
 ![[version-history-collaboration.png]]^version-history-image
 

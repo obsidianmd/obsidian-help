@@ -18,16 +18,16 @@ Obsidian erbjuder två sätt att importera dina OneNote-data:
 Du behöver det officiella Obsidian-tillägget [[Importerare]], som du kan [installera här](obsidian://show-plugin?id=obsidian-importer).
 
 1. Öppna **[[Inställningar]]**.
-2. Gå till **Gemenskapstillägg** och [installera Importerare](obsidian://show-plugin?id=obsidian-importer).
+2. Gå till **Användartillägg** och [installera Importerare](obsidian://show-plugin?id=obsidian-importer).
 3. Aktivera Importerare-tillägget.
-4. Öppna **Importerare**-tillägget via kommandopaletten eller ribbon-ikonen.
+4. Öppna Importerare i Inställningar eller via [[Kommandopalett|kommandopaletten]].
 5. Under **Filformat** välj **Microsoft OneNote**.
 6. Klicka på **Logga in** för att öppna din webbläsare till Microsofts inloggningssida. Ange autentiseringsuppgifterna för ditt Microsoft-konto som innehåller dina OneNote-anteckningsböcker. Mer information om Microsofts inloggningsprocess finns nedan.
 7. Klicka på **Acceptera** för att ge Obsidian behörighet att visa dina OneNote-anteckningsböcker.
 8. Klicka på **Öppna länk** för att låta din webbläsare omdirigera dig till Obsidian-appen.
 9. I Obsidian-appen visar Importerare-dialogen nu att du är inloggad och listar dina OneNote-anteckningsböcker och sektioner. Markera de sektioner du vill importera.
-10. Klicka på **Importera** och vänta tills importen är klar.
-11. Du är klar!
+10. Välj **Importera** för att granska den genererade mallen och förhandsgranska exempel från dina sidor.
+11. Välj **Importera** igen och vänta tills importen är klar.
 
 Om dina anteckningsböcker tillhör ett arbets- eller skolkonto kan OneNote neka tillägget åtkomst till dem efter att du loggar in. När det händer visas en knapp **Använd arbets- eller skolåtkomst** bredvid **Logga ut**. Använd den för att logga in igen med den bredare behörighet som dessa konton kräver. Din organisation kan behöva godkänna den behörigheten innan den fungerar.
 
@@ -83,15 +83,15 @@ Du kan också importera sektionsfilerna som OneNote redan har på disk, utan att
 Du behöver det officiella Obsidian-tillägget [[Importerare]], som du kan [installera här](obsidian://show-plugin?id=obsidian-importer).
 
 1. Öppna **[[Inställningar]]**.
-2. Gå till **Gemenskapstillägg** och [installera Importerare](obsidian://show-plugin?id=obsidian-importer).
+2. Gå till **Användartillägg** och [installera Importerare](obsidian://show-plugin?id=obsidian-importer).
 3. Aktivera Importerare-tillägget.
-4. Öppna **Importerare**-tillägget via kommandopaletten eller ribbon-ikonen.
+4. Öppna Importerare i Inställningar eller via [[Kommandopalett|kommandopaletten]].
 5. Under **Filformat** välj **Microsoft OneNote (.one, .onepkg)**.
 6. Välj de `.onepkg`- och `.one`-filer du vill importera. Du kan välja mer än en fil åt gången, så alla dina anteckningsböcker kan importeras tillsammans.
 7. Under **Sektioner att importera** listas sektionerna som hittats i dessa filer, med allt markerat. Avmarkera det du inte vill ha.
 8. Valfritt, välj en **Utdatamapp** för importen, var bilagorna ska sparas, och vad som ska hända med **Befintliga anteckningar** om du importerar samma anteckningsbok igen.
-9. Klicka på **Importera** och vänta tills importen är klar.
-10. Du är klar!
+9. Välj **Importera** för att granska den genererade mallen och förhandsgranska exempel från dina sidor.
+10. Välj **Importera** igen och vänta tills importen är klar.
 
 Varje sektion blir en mapp, och varje sida i den blir en anteckning. En undersida sparas i en mapp som är uppkallad efter sidan ovanför, vilket bevarar strukturen som OneNote visade och förhindrar att två undersidor med samma namn kolliderar. Sidor i anteckningsbokens papperskorg importeras inte.
 
@@ -99,6 +99,12 @@ Varje sektion blir en mapp, och varje sida i den blir en anteckning. En undersid
 
 - Lösenordsskyddade sektioner lagras krypterade, och deras sidor hoppas över. Ta bort lösenordet i OneNote och exportera igen för att importera dem.
 - Rättighetsskyddade filer kan bara öppnas av ett konto som policyn tillåter, och kan inte läsas av Importerare.
+
+## Mallar
+
+Använd [[Mallar för Importer]] för att helt konfigurera hur dina OneNote-data importeras.
+
+![[Mallar för Importer#Variabler]]
 
 ## Integritet
 

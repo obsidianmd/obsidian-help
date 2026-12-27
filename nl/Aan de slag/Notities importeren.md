@@ -8,7 +8,7 @@ Apps komen en gaan, maar je gegevens zouden moeten blijven. Obsidian gebruikt ni
 ## Importeren vanuit andere apps en bestandsformaten
 
 - <span class="icon-app icon-notion"></span> [[Importeren vanuit Notion|Notion]]
-- <span class="icon-app icon-airtable"></span> [[Importeren vanuit Airtable|Airtable]]
+- <span class="icon-app icon-airtable"></span> [[Importeren uit Airtable|Airtable]]
 - <span class="icon-app icon-onenote"></span> [[Importeren vanuit Microsoft OneNote|Microsoft OneNote]]
 - <span class="icon-app icon-evernote"></span> [[Importeren vanuit Evernote|Evernote]]
 - <span class="icon-app icon-apple-notes"></span> [[Importeren vanuit Apple Notities|Apple Notes]]
@@ -17,9 +17,9 @@ Apps komen en gaan, maar je gegevens zouden moeten blijven. Obsidian gebruikt ni
 - <span class="icon-app icon-bear"></span> [[Importeren vanuit Bear|Bear]]
 - <span class="icon-app icon-craft"></span> [[Importeren vanuit Craft|Craft]]
 - <span class="icon-app icon-roam"></span> [[Importeren vanuit Roam Research|Roam Research]]
-- <span class="icon-app icon-logseq"></span> [[Importeren vanuit Logseq|Logseq]]
-- <span class="icon-app icon-md"></span> [[Importeren vanuit Samsung Notes|Samsung Notes]]
-- <span class="icon-app icon-md"></span> [[Importeren vanuit Tomboy en Gnote|Tomboy en Gnote]]
+- <span class="icon-app icon-logseq"></span> [[Importeren uit Logseq|Logseq]]
+- <span class="icon-app icon-md"></span> [[Importeren uit Samsung Notes|Samsung Notes]]
+- <span class="icon-app icon-md"></span> [[Importeren uit Tomboy en Gnote|Tomboy en Gnote]]
 - <span class="icon-app icon-html"></span> [[HTML-bestanden importeren|HTML-bestanden]]
 - <span class="icon-app icon-md"></span> [[CSV-bestanden importeren]]
 - <span class="icon-app icon-md"></span> [[Markdown-bestanden importeren|Markdown-bestanden]]

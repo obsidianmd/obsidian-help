@@ -6,9 +6,9 @@ description: La vista grafo è un plugin principale che consente di visualizzare
 aliases:
   - Graph view
 ---
-La vista grafo è un [[Plugin principali|plugin principale]] che consente di visualizzare le relazioni tra le note nella cassaforte.
+La vista grafo è un [[Plugin principali|plugin principale]] che consente di visualizzare le relazioni tra le note nel vault.
 
-Per aprire la vista grafo, fare clic su **Apri vista grafo** nella [[Barra multifunzione]].
+Per aprire la vista grafo, aprire il [[Riquadro comandi]] ed eseguire **Vista grafo: Apri vista grafo**.
 
 - I cerchi rappresentano le note, o _nodi_.
 - Le linee rappresentano i [[Collegamenti interni]] tra due nodi.
@@ -39,9 +39,9 @@ Fare clic su **Ripristina impostazioni predefinite** nell'angolo in alto a destr
 Questa sezione controlla quali nodi mostrare nel grafo.
 
 - **Cerca file** consente di filtrare le note in base a un termine di ricerca. Per informazioni su come scrivere termini di ricerca più avanzati, consultare [[Cerca]].
-- **Etichetta** attiva o disattiva la visualizzazione delle etichette nel grafo.
+- **Etichette** attiva o disattiva la visualizzazione delle etichette nel grafo.
 - **Allegati** attiva o disattiva la visualizzazione degli allegati nel grafo.
-- **Solo file esistenti** attiva o disattiva la visualizzazione delle sole note che esistono nella cassaforte. Poiché una nota non deve necessariamente esistere per poterla collegare, questa opzione può aiutare a limitare il grafo alle note effettivamente presenti nella cassaforte.
+- **Solo file esistenti** attiva o disattiva la visualizzazione delle sole note che esistono nel vault. Poiché una nota non deve necessariamente esistere per poterla collegare, questa opzione può aiutare a limitare il grafo alle note effettivamente presenti nel vault.
 - **Orfani** attiva o disattiva la visualizzazione delle note senza alcun collegamento.
 
 > [!info] File esclusi
@@ -53,13 +53,13 @@ Creare gruppi di note per distinguerle tra loro utilizzando i colori.
 
 Per creare un nuovo gruppo:
 
-1. Fare clic su **Nuovo gruppo segnalibri**.
+1. Fare clic su **Nuovo gruppo**.
 2. Nella casella di ricerca, digitare un termine di ricerca per le note da aggiungere al gruppo.
 3. Fare clic sul cerchio colorato per assegnare un colore al gruppo.
 
 Per informazioni su come scrivere termini di ricerca più avanzati, consultare [[Cerca]].
 
-### Aspetto
+### Visualizzazione
 
 Questa sezione controlla come visualizzare nodi e collegamenti nel grafo.
 
@@ -86,6 +86,6 @@ Le note e gli allegati appaiono in ordine cronologico in base alla data di creaz
 
 ## Grafo locale
 
-Per aprire una vista grafo locale, utilizzare il comando **Apri grafo locale**. Mentre la vista grafo mostra tutte le note nella cassaforte, una vista grafo locale mostra le note collegate alla nota attiva.
+Per aprire una vista grafo locale, utilizzare il comando **Apri grafo locale**. Mentre la vista grafo mostra tutte le note nel vault, una vista grafo locale mostra le note collegate alla nota attiva.
 
 La vista grafo locale può utilizzare tutte le [[#Impostazioni]] disponibili per la vista grafo globale. Inoltre, è possibile modificare la profondità del grafo locale. Ogni livello di profondità mostrerà le note collegate alle note rivelate al livello di profondità precedente. Per controllare la profondità del grafo locale, utilizzare il cursore nella parte superiore del pannello Filtri del grafo locale.

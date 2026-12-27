@@ -7,7 +7,7 @@ Válaszd a ![[lucide-list.svg#icon]]  **Lista** lehetőséget a nézet menüből
 
 ## Beállítások
 
-A lista nézet beállításai a [[Nézetek#Nézet beállítások|Nézet beállításokban]] konfigurálhatók.
+A lista nézet beállításai a [[Nézetek#Nézet beállításai|Nézet beállításokban]] konfigurálhatók.
 
 - Jelölők: felsorolásjelek, számok vagy semelyik
 - Tulajdonságok behúzása

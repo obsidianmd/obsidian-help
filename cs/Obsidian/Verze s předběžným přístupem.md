@@ -28,7 +28,7 @@ Chcete-li najít pokyny pro instalaci verzí s předběžným přístupem na va�
 
 1. Stáhněte a nainstalujte [Discord](<https://discord.com>).
 2. Připojte se k [Obsidian Discord serveru](https://discord.gg/obsidianmd).
-3. [[Catalyst licence#Získejte svůj Discord odznak|Získejte svůj Discord odznak]] pro přístup k insider kanálům.
+3. [[Catalyst licence#Získejte svůj odznak na Discordu|Získejte svůj Discord odznak]] pro přístup k insider kanálům.
 4. V kanálu `#insider-welcome` naleznete pokyny pro přístup ke stažení na základě typu vašeho zařízení.
 
 ## Hlášení problémů a další zpětná vazba

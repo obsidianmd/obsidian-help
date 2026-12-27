@@ -12,8 +12,8 @@ Per utilitzar analítiques al vostre lloc d'[[Introducció a Obsidian Publish|Ob
 
 Per habilitar Google Analytics al vostre lloc d'Obsidian Publish:
 
-1. A la cinta, a l'esquerra de la finestra de l'aplicació, feu clic a **Publica canvis** ![[lucide-send.svg#icon]].
-2. Al diàleg **Publica canvis**, feu clic a **Canvia les opcions del lloc** ![[lucide-cog.svg#icon]].
+1. Obriu la [[Paleta d'ordres]] i executeu **Publica: Publica els canvis...**.
+2. Al diàleg **Publica els canvis**, feu clic a **Canvia les opcions del lloc** ![[lucide-cog.svg#icon]].
 3. A **Codi de seguiment de Google Analytics**, introduïu el vostre codi de seguiment.
 
 Per utilitzar Google Tag Manager en lloc de Google Analytics, feu servir JavaScript personalitzat per afegir els vostres propis scripts.

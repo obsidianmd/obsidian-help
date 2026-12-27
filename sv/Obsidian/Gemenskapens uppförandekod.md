@@ -51,7 +51,7 @@ Detta är en stor och aktiv community. Var respektfull mot andras uppmärksamhet
 
 **Gemenskapstillägg och teman**: För felrapporter och funktionsförfrågningar, vänligen öppna ett GitHub-ärende istället för att pinga utvecklaren på Discord.
 
-**Säkerhetsfrågor**: Om du har ett säkerhetsproblem att rapportera angående applikationen, vänligen [[Hjälp och support#Kontakta Obsidians support|kontakta Obsidians support]].
+**Säkerhetsfrågor**: Om du har ett säkerhetsproblem att rapportera angående applikationen, vänligen [[Hjälp och support#Kontakta Obsidian-support|kontakta Obsidians support]].
 
 Instruktioner för att rapportera överträdelser av vår uppförandekod finns nedan i [[#Rapportera överträdelser]]. Vi uppskattar ditt samarbete i att följa dessa riktlinjer för att upprätthålla en positiv och respektfull miljö inom Obsidian-communityn.
 
@@ -117,7 +117,7 @@ Uppförandekoden upprätthålls av våra moderatorer, men vi kan inte övervaka 
 
 Även om du inte är direkt involverad uppmuntras du att rapportera oroväckande beteende. Vi kommer att hålla din identitet så konfidentiell som möjligt.
 
-Om din rapport rör en säkerhetsfråga med Obsidian självt, vänligen [[Hjälp och support#Kontakta Obsidians support|mejla Obsidians support]] direkt.
+Om din rapport rör en säkerhetsfråga med Obsidian självt, vänligen [[Hjälp och support#Kontakta Obsidian-support|mejla Obsidians support]] direkt.
 
 ### Rapportera på Discord
 
@@ -144,7 +144,7 @@ Om våra moderatorer bevittnar eller får en rapport om [[#övriga överträdels
 
 ## Överklaga en bannlysning
 
-Om du anser att du blev bannlyst felaktigt kan du [[Hjälp och support#Kontakta Obsidians support|kontakta Obsidians support]] med ditt Discord-, forum- eller Reddit-användarnamn, tillsammans med datumet för bannlysningen. En medlem av Obsidian-teamet kommer att granska ditt fall med modereringsteamet och ge ett beslut när granskningen är klar.
+Om du anser att du blev bannlyst felaktigt kan du [[Hjälp och support#Kontakta Obsidian-support|kontakta Obsidians support]] med ditt Discord-, forum- eller Reddit-användarnamn, tillsammans med datumet för bannlysningen. En medlem av Obsidian-teamet kommer att granska ditt fall med modereringsteamet och ge ett beslut när granskningen är klar.
 
 Observera att alla överklagandebeslut är slutgiltiga och inte kan överklagas ytterligare.
 

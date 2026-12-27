@@ -16,10 +16,10 @@ Du skal bruge det officielle Obsidian [[Importér]]-plugin, som du kan [installe
 1. Åbn **[[Indstillinger]]**.
 2. Gå til **Fællesskabsplugins** og [installér Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Aktivér Importer-pluginet.
-4. Åbn Importer i Indstillinger eller ved hjælp af [[Kommandopalet|kommandopaletten]].
+4. Åbn Importer i Indstillinger eller ved hjælp af [[Fastgjorte kommandoer|kommandopaletten]].
 5. Under **Filformat** vælg **CSV (.csv).**
 6. Vælg placeringen af din CSV-fil.
-7. Vælg **Importér** for at konfigurere, hvordan data i din CSV-fil konverteres til noter med [[Egenskaber]].
+7. Vælg **Importér** for at konfigurere, hvordan data i din CSV-fil konverteres til noter med [[Redigering og formatering/Egenskaber|Egenskaber]].
 8. Vælg **Fortsæt** for at gennemgå den genererede skabelon og forhåndsvise eksempler fra dine rækker.
 9. Vælg **Importér** og vent, til importen er fuldført.
 

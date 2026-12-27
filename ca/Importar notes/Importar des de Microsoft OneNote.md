@@ -13,21 +13,21 @@ Obsidian ofereix dues maneres d'importar les teves dades de OneNote:
 ## Importa des del teu compte de Microsoft
 
 > [!Warning]
-> Només es poden importar quaderns del teu compte. Els quaderns que altres persones han compartit amb tu no estan suportats, i un compte de treball o escolar pot necessitar que la teva organització aprovi l'accés.
+> Només es poden importar quaderns que pertanyen al teu compte. Els quaderns que altres persones han compartit amb tu no estan suportats, i un compte de treball o escolar pot necessitar que la teva organització aprovi l'accés.
 
 Necessitaràs el connector oficial d'Obsidian [[Importador]], que pots [instal·lar aquí](obsidian://show-plugin?id=obsidian-importer).
 
 1. Obre **[[Configuració]]**.
 2. Ves a **Connectors de la comunitat** i [instal·la l'Importador](obsidian://show-plugin?id=obsidian-importer).
 3. Habilita el connector Importador.
-4. Obre el connector **Importador** utilitzant la paleta d'ordres o la icona de la barra d'eines.
+4. Obre l'Importador a Configuració o amb la [[Paleta d'ordres]].
 5. Sota **Format de fitxer** tria **Microsoft OneNote**.
 6. Fes clic a **Inicia la sessió** per obrir el teu navegador web a la pàgina d'inici de sessió de Microsoft. Introdueix les credencials del teu compte de Microsoft que conté els teus quaderns de OneNote. Més informació sobre el procés d'inici de sessió de Microsoft està disponible a continuació.
 7. Fes clic a **Accepta** per concedir permís a Obsidian per veure els teus quaderns de OneNote.
 8. Fes clic a **Obre l'enllaç** per permetre que el teu navegador et redirigeixi a l'aplicació Obsidian.
 9. A l'aplicació Obsidian, el diàleg de l'Importador mostrarà ara que has iniciat sessió i llistarà els teus quaderns i seccions de OneNote. Marca les seccions que vulguis importar.
-10. Fes clic a **Importar** i espera fins que la importació s'hagi completat.
-11. Ja està!
+10. Selecciona **Importar** per revisar la plantilla generada i previsualitzar exemples de les teves pàgines.
+11. Selecciona **Importar** de nou i espera fins que la importació s'hagi completat.
 
 Si els teus quaderns pertanyen a un compte de treball o escolar, OneNote pot refusar l'accés del connector després d'iniciar sessió. Quan això passi, apareixerà un botó **Utilitza l'accés de treball o escolar** al costat de **Tanca la sessió**. Utilitza'l per iniciar sessió de nou amb el permís més ampli que necessiten aquests comptes. La teva organització pot haver d'aprovar aquest permís abans que funcioni.
 
@@ -85,13 +85,13 @@ Necessitaràs el connector oficial d'Obsidian [[Importador]], que pots [instal·
 1. Obre **[[Configuració]]**.
 2. Ves a **Connectors de la comunitat** i [instal·la l'Importador](obsidian://show-plugin?id=obsidian-importer).
 3. Habilita el connector Importador.
-4. Obre el connector **Importador** utilitzant la paleta d'ordres o la icona de la barra d'eines.
+4. Obre l'Importador a Configuració o amb la [[Paleta d'ordres]].
 5. Sota **Format de fitxer** tria **Microsoft OneNote (.one, .onepkg)**.
 6. Tria els fitxers `.onepkg` i `.one` que vols importar. Pots seleccionar més d'un fitxer alhora, de manera que tots els teus quaderns es poden importar junts.
 7. Sota **Seccions a importar** es llisten les seccions trobades en aquests fitxers, amb tot marcat. Desmarca el que no vulguis.
-8. Opcionalment, tria una **Carpeta de sortida** per a la importació, on s'han de desar els adjunts, i què ha de passar amb les **Notes existents** si importes el mateix quadern de nou.
-9. Fes clic a **Importar** i espera fins que la importació s'hagi completat.
-10. Ja està!
+8. Opcionalment, tria una **Carpeta de sortida** per a la importació, on s'han de desar els fitxers adjunts, i què ha de passar amb les **Notes existents** si importes el mateix quadern de nou.
+9. Selecciona **Importar** per revisar la plantilla generada i previsualitzar exemples de les teves pàgines.
+10. Selecciona **Importar** de nou i espera fins que la importació s'hagi completat.
 
 Cada secció es converteix en una carpeta, i cada pàgina es converteix en una nota. Una subpàgina es desa en una carpeta amb el nom de la pàgina superior, cosa que manté l'estructura que OneNote mostrava i evita que dues subpàgines amb el mateix nom col·lisionin. Les pàgines a la paperera de reciclatge del quadern no s'importen.
 
@@ -99,6 +99,12 @@ Cada secció es converteix en una carpeta, i cada pàgina es converteix en una n
 
 - Les seccions protegides amb contrasenya estan emmagatzemades xifrades i les seves pàgines s'ometen. Elimina la contrasenya a OneNote i exporta de nou per importar-les.
 - Els fitxers protegits amb drets només poden ser oberts per un compte que la política permeti, i no es poden llegir per l'Importador.
+
+## Plantilles
+
+Utilitza les [[Plantilles de l'importador|plantilles de l'importador]] per configurar completament com s'importen les teves dades de OneNote.
+
+![[Plantilles de l'importador#Variables]]
 
 ## Privacitat
 

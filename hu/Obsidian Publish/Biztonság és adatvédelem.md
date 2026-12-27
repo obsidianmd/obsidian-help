@@ -7,25 +7,25 @@ Csak az általad publikálásra kiválasztott jegyzeteket küldi el a rendszer a
 
 ## Jelszóvédelem
 
-A publish webhelyed hozzáférés-szabályozásának javítása érdekében állíts be webhely jelszót. A látogatókat jelszó megadására kéri a rendszer, amikor megpróbálnak hozzáférni. Ha később úgy döntesz, hogy eltávolítod a webhely jelszavát, az egész webhely újra nyilvánosan láthatóvá válik.
+A publikált webhelyed hozzáférés-szabályozásának javítása érdekében állíts be jelszót a webhelyhez. A látogatókat jelszó megadására kéri a rendszer, amikor megpróbálnak hozzáférni. Ha később úgy döntesz, hogy eltávolítod a webhely jelszavát, az egész webhely újra nyilvánosan láthatóvá válik.
 
 > [!warning] Az egyes publikált jegyzetek egyedi jelszóvédelme jelenleg nem támogatott.
 
-### Webhely jelszó hozzáadása
+### Webhelyjelszó hozzáadása
 
-1. A szalagon, az alkalmazásablak bal oldalán kattints a **Változások publikálása** ![[lucide-send.svg#icon]] gombra.
-2. A **Változások publikálása** párbeszédablakban kattints a **Webhely beállításainak módosítása** ![[lucide-cog.svg#icon]] gombra.
-3. Az **Egyéb webhely beállítások** alatt, a **Jelszavak** mellett kattints a **Kezelés** gombra.
+1. Nyisd meg a [[Parancspaletta|parancspalettát]], és futtasd a **Publikálás: Változtatások publikálása...** parancsot.
+2. A **Változtatások publikálása** párbeszédablakban kattints a **Webhely beállításainak módosítása** ![[lucide-cog.svg#icon]] gombra.
+3. Az **Egyéb webhelybeállítások** alatt, a **Jelszavak** mellett kattints a **Kezelés** gombra.
 4. Kattints az **Új jelszó** gombra.
 5. A **Jelszó** mezőbe írj be egy jelszót a webhelyedhez.
 6. (Opcionális) A **Becenév** mezőbe írj be egy becenevet a jelszóhoz, például annak a személynek a nevét, akinek hozzáférést szeretnél adni a webhelyhez.
 7. Kattints a **Jelszó hozzáadása** gombra.
 
-### Webhely jelszó eltávolítása
+### Webhelyjelszó eltávolítása
 
-1. A szalagon, az alkalmazásablak bal oldalán kattints a **Változások publikálása** ![[lucide-send.svg#icon]] gombra.
-2. A **Változások publikálása** párbeszédablakban kattints a **Webhely beállításainak módosítása** ![[lucide-cog.svg#icon]] gombra.
-3. Az **Egyéb webhely beállítások** alatt, a **Jelszavak** mellett kattints a **Kezelés** gombra.
+1. Nyisd meg a [[Parancspaletta|parancspalettát]], és futtasd a **Publikálás: Változtatások publikálása...** parancsot.
+2. A **Változtatások publikálása** párbeszédablakban kattints a **Webhely beállításainak módosítása** ![[lucide-cog.svg#icon]] gombra.
+3. Az **Egyéb webhelybeállítások** alatt, a **Jelszavak** mellett kattints a **Kezelés** gombra.
 5. Kattints az X ikonra a törölni kívánt jelszó mellett.
 
 ## Adatgyűjtés
@@ -43,9 +43,9 @@ Az Obsidian a [Cloudflare](https://www.cloudflare.com)-ral szerződik a Publish 
 
 Az Obsidian Publish hozzáférésének szabályozásához a hálózatodon a következő tartományokat kell kezelned:
 
-- Frontend: `publish.obsidian.md`
-- Backend: `publish-main.obsidian.md`
+- Felhasználói felület: `publish.obsidian.md`
+- Kiszolgálóoldal: `publish-main.obsidian.md`
 
-Emellett a backend szolgáltatások a következő aldomaineket használják: `publish-xx.obsidian.md`, ahol `xx` egy 1 és 100 közötti szám.
+Emellett a kiszolgálóoldali szolgáltatások a következő aldomaineket használják: `publish-xx.obsidian.md`, ahol `xx` egy `1 - 100` közötti szám.
 
 > [!tip] Ha a tűzfalrendszered támogatja, javasoljuk a `publish-*.obsidian.md` engedélyezőlistára helyezését, hogy alkalmazkodj az aldomainek folyamatos bővüléséhez.

@@ -9,6 +9,8 @@ Obsidian, Markdown ile yazılmış notları _görünümler_ ve _modlar_ kullanar
 > [!note] Not
 > Varsayılan olarak, Obsidian yeni sekmeleri düzenleme modunda açar. Bunu **[[Ayarlar]] → Düzenleyici → Yeni sekmeler için varsayılan görünüm** altından değiştirebilirsiniz.
 
+Menüler ve ayarlar daha kısa adlar kullanır: Okuma görünümü için **Okuma**, Canlı Önizleme için **Düzenleme**, Kaynak modu için **Kaynak**. Bazı menüler yalnızca **Okuma** ve **Kaynak** seçeneklerini listeler.
+
 ## Okuma görünümü
 
 *Okuma görünümü*, notunuzu Markdown söz dizimi olmadan göstererek odaklı inceleme için temiz ve okunabilir bir biçim sunar.
@@ -16,7 +18,8 @@ Obsidian, Markdown ile yazılmış notları _görünümler_ ve _modlar_ kullanar
 *Okuma görünümüne* geçmek için:
 
 - Düzenleyicinin sağ üst köşesindeki görünüm değiştirici ![[lucide-book-icon.svg#icon]] simgesine tıklayın.
-- Veya durum çubuğundaki etkileşimli durum simgesi ![[lucide-edit-3.svg#icon]] veya ![[lucide-code-xml.svg#icon]] simgesine tıklayıp **Okuma görünümü** seçeneğini belirleyin.
+- Veya durum çubuğundaki etkileşimli durum simgesi ![[lucide-edit-3.svg#icon]] veya ![[lucide-code-xml.svg#icon]] simgesine tıklayıp **Okuma** seçeneğini belirleyin.
+- Veya **Daha fazla seçenek** ![[lucide-more-horizontal.svg#icon]] simgesine tıklayıp ardından **Okuma** seçeneğini belirleyin.
 - Veya `Ctrl+E` (macOS'ta `Cmd+E`) tuşlarına basın.
 
 > [!note] Not
@@ -40,12 +43,9 @@ Obsidian, Markdown ile yazılmış notları _görünümler_ ve _modlar_ kullanar
 *Canlı Önizlemeye* geçmek için:
 
 - Düzenleyicinin sağ üst köşesindeki görünüm değiştirici ![[lucide-edit-3.svg#icon]] simgesine tıklayın.
-- Veya durum çubuğundaki etkileşimli durum simgesi ![[lucide-book-icon.svg#icon]] veya ![[lucide-code-xml.svg#icon]] simgesine tıklayıp **Canlı Önizleme** seçeneğini belirleyin.
+- Veya durum çubuğundaki etkileşimli durum simgesi ![[lucide-book-icon.svg#icon]] veya ![[lucide-code-xml.svg#icon]] simgesine tıklayıp **Düzenleme** seçeneğini belirleyin.
 - Veya `Ctrl+E` (macOS'ta `Cmd+E`) tuşlarına basın.
-- Veya [[Komut Paleti|komut]] **Düzenleme/Önizleme moduna geç** kullanın.
-
-> [!note] Not
-> Varsayılan olarak, düzenleme görünümü *Canlı Önizleme* olarak ayarlıdır. Bunu **[[Ayarlar]] → Düzenleyici → Varsayılan düzenleme modu** altından değiştirebilirsiniz.
+- Veya [[Komut Paleti|komut]] **Okuma görünümünü aç/kapat** kullanın.
 
 > [!tip] Birçok durumda, Canlı Önizleme [[#Okuma görünümü|Okuma görünümüne]] geçme ihtiyacını ortadan kaldırabilir.
 
@@ -54,16 +54,13 @@ Obsidian, Markdown ile yazılmış notları _görünümler_ ve _modlar_ kullanar
 *Kaynak modu*, tüm Markdown söz dizimini tam olarak yazıldığı gibi görüntüler. Düz metin tercih ediyorsanız veya hassas biçimlendirme kontrolüne ihtiyacınız varsa kullanın.
 
 *Kaynak moduna* geçmek için:
-- Durum çubuğundaki etkileşimli durum simgesi ![[lucide-book-icon.svg#icon]] veya ![[lucide-edit-3.svg#icon]] simgesine tıklayıp **Kaynak modu** seçeneğini belirleyin.
+
+- Durum çubuğundaki etkileşimli durum simgesi ![[lucide-book-icon.svg#icon]] veya ![[lucide-edit-3.svg#icon]] simgesine tıklayıp **Kaynak** seçeneğini belirleyin.
+- Veya **Daha fazla seçenek** ![[lucide-more-horizontal.svg#icon]] simgesine tıklayıp ardından **Kaynak** seçeneğini belirleyin.
+- Veya [[Komut Paleti|komut]] **Kaynak modunu aç/kapat** kullanın.
 
 > [!note] Not
-> Varsayılan olarak, düzenleme görünümü *Canlı Önizleme* olarak ayarlıdır. Bunu **[[Ayarlar]] → Düzenleyici → Varsayılan düzenleme modu** altından *Kaynak modu* olarak değiştirin.
-> 
-> *Kaynak moduna* geçmek için artık ek olarak şunları da yapabilirsiniz:
-> 
-> - Notunuzun sağ üst köşesindeki görünüm değiştirici ![[lucide-edit-3.svg#icon]] simgesine tıklayın.
-> - Veya `Ctrl+E` (macOS'ta `Cmd+E`) tuşlarına basın.
-> - Veya [[Komut Paleti|komut]] **Düzenleme/Önizleme moduna geç** kullanın.
+> Yeni sekmeleri *Kaynak modunda* açmak için **[[Ayarlar]] → Düzenleyici → Yeni sekmeler için varsayılan görünüm** seçeneğini **Kaynak** olarak ayarlayın.
 
 > [!tip] *Düzenleme modunu* değiştirme
-> *Canlı Önizleme* ve *Kaynak modu* arasında hızlıca geçiş yapmak için [[Kısayol tuşları|Klavye kısayolu]] olarak [[Komut Paleti|komut]] **Canlı Önizleme/Kaynak modunu değiştir** atayabilirsiniz.
+> *Canlı Önizleme* ve *Kaynak modu* arasında hızlıca geçiş yapmak için [[Komut Paleti|komut]] **Kaynak modunu aç/kapat** için bir [[Kısayol tuşları|kısayol tuşu]] atayın.

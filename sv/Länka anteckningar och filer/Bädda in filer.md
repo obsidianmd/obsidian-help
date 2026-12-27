@@ -56,6 +56,16 @@ Du kan också bädda in en externt värdbaserad bild genom att använda en Markd
 
 ![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
 
+### Invertera en bild i mörkt läge
+
+Lägg till `#invert` till länkdestinationen för att invertera en bilds färger i mörkt läge. Detta gör svart bläck på en genomskinlig bakgrund läsbart, till exempel i en teckning eller ett diagram.
+
+```md
+![[Drawing.png#invert]]
+```
+
+För att även ange bredden, lägg till den efter `#invert`. Till exempel `![[Drawing.png#invert|300]]`.
+
 ## Bädda in en ljudfil i en anteckning
 
 För att bädda in en ljudfil:

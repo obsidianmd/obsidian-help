@@ -78,8 +78,8 @@ ob sync-setup --vault <id-or-name> [--path <local-path>] [--password <password>]
 | `--vault` | Etäholvin tunnus tai nimi (pakollinen) |
 | `--path` | Paikallinen hakemisto (oletus: nykyinen hakemisto) |
 | `--password` | Päästä päähän -salaussalasana (kysytään, jos jätetään pois) |
-| `--device-name` | Laitteen nimi, joka näkyy [[Versiohistoria|synkronoinnin versiohistoriassa]] |
-| `--config-dir` | [[Asetuskansio|Asetuskansion]] nimi (oletus: `.obsidian`) |
+| `--device-name` | Laitteen nimi, joka näkyy [[Versiohistoria\|synkronoinnin versiohistoriassa]] |
+| `--config-dir` | [[Asetuskansio\|Asetuskansion]] nimi (oletus: `.obsidian`) |
 
 ### `ob sync`
 

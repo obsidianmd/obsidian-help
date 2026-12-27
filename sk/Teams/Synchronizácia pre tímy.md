@@ -17,7 +17,7 @@ S [[Úvod do Obsidian Sync|Obsidian Sync]] môžete spolupracovať na zdieľanom
 
 Všetci spolupracovníci **musia mať aktívne predplatné Sync** na prístup k zdieľanému trezoru. Pripojenie k zdieľanému trezoru sa nezapočítava do vášho [[Plány a limity úložiska#Plány|limitu vzdialených trezorov]]. Upozorňujeme, že Obsidian Sync nie je súčasťou [[Komerčná licencia|komerčnej licencie]] a musí sa zakúpiť samostatne.
 
-Ak je vzdialený trezor [[Bezpečnosť a súkromie#Šifrovanie|šifrovaný end-to-end]], spolupracovníci musia zadať šifrovacie heslo pri prvom prístupe k zdieľanému vzdialenému trezoru.
+Ak je vzdialený trezor [[Obsidian Sync/Bezpečnosť a súkromie#Šifrovanie|šifrovaný end-to-end]], spolupracovníci musia zadať šifrovacie heslo pri prvom prístupe k zdieľanému vzdialenému trezoru.
 
 
 ![[Spolupráca na zdieľanom trezore#Správa používateľov|Spolupráca]]

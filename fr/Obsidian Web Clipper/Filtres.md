@@ -191,7 +191,7 @@ Entoure le texte de marqueurs de [[Syntaxe de mise en forme de base#Commentaires
 
 ### `embed`
 
-Convertit les chaînes, tableaux ou objets en [[Intégrer des fichiers|intégrations]].
+Convertit les chaînes, tableaux ou objets en [[Incorporer des fichiers|intégrations]].
 
 - Pour les chaînes : `"diagram.png"|embed` renvoie `![[diagram.png]]`.
 - Pour les chaînes avec alias : `"Project Atlas"|embed:"Preview"` renvoie `![[Project Atlas|Preview]]`.

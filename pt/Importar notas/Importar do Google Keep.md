@@ -21,7 +21,7 @@ Vai precisar do plugin oficial [[Importador]] do Obsidian, que pode [instalar aq
 1. Abra as **[[Definições]]**.
 2. Vá a **Plugins da comunidade** e [instale o Importador](obsidian://show-plugin?id=obsidian-importer).
 3. Ative o plugin Importador.
-4. Abra o plugin **Importador** usando a paleta de comandos ou o ícone da barra de ferramentas.
+4. Abra o Importador nas Definições ou através da [[Paleta de comando|paleta de comandos]].
 5. Em **Formatação do ficheiro** escolha **Google Keep (.zip).**
 6. Selecione a localização do seu ficheiro `.zip`.
 7. Selecione **Importar** para rever o modelo gerado e pré-visualizar exemplos das suas notas.
@@ -37,7 +37,7 @@ Vai precisar do plugin oficial [[Importador]] do Obsidian, que pode [instalar aq
 
 Use [[Modelos do Importador|modelos do Importador]] para configurar completamente como os seus dados do Google Keep são importados.
 
-![[Modelos do Importador#Variables]]
+![[Modelos do Importador#Variáveis]]
 
 Adicionalmente, o Google Keep fornece variáveis para o texto original, listas, etiquetas, anexos, cores, dados de partilha, tarefas, anotações e estado da nota.
 

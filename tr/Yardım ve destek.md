@@ -87,8 +87,8 @@ Bir [[Topluluk davranış kuralları]] ihlalinin mağduru veya tanığı olmanı
 
 Olayı aşağıdaki topluluk kanallarından birinde bildirin:
 
-- [[Topluluk davranış kuralları#Discord'da bildirme|Discord'da bildirin]]
-- [[Topluluk davranış kuralları#Forumda bildirme|Forumda bildirin]]
+- [[Topluluk davranış kuralları#Discord'da bildirin|Discord'da bildirin]]
+- [[Topluluk davranış kuralları#Forumda bildirin|Forumda bildirin]]
 
 ## Obsidian'a katkıda bulunma
 

@@ -13,7 +13,7 @@ Per incrustar una pàgina web, afegiu el següent a la vostra nota i substituïu
 > Alguns llocs web no permeten que els incrusteu. En canvi, poden proporcionar URL pensats per a la seva incrustació. Si el lloc web no admet la incrustació, proveu de cercar el nom del lloc web seguit de "embed iframe". Per exemple, "youtube embed iframe".
 
 > [!tip] Consell
-> Si utilitzeu [[Canvas]], podeu incrustar una pàgina web en una targeta. Per a més informació, consulteu [[Canvas#Afegeix targetes des de pàgines web]].
+> Si utilitzeu [[Canvas]], podeu incrustar una pàgina web en una targeta. Per a més informació, consulteu [[Canvas#Afegir targetes des de pàgines web]].
 
 ## Incrustar un vídeo de YouTube
 

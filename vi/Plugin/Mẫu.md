@@ -73,18 +73,20 @@ tags:
 > [!warning]+ Chỉnh sửa mẫu ở chế độ nguồn
 > Trong [[Các chế độ xem và chế độ chỉnh sửa#Xem trước trực tiếp|Xem trước trực tiếp]], bảng **Thuộc tính trong tài liệu** có thể ghi đè các biến mẫu không có dấu ngoặc kép.
 >
-> Để tránh điều này, hãy chỉnh sửa mẫu ở [[Các chế độ xem và chế độ chỉnh sửa#Chế độ nguồn|chế độ nguồn]], hoặc đặt **[[Cài đặt]] → Trình chỉnh sửa → [[Cài đặt#Thuộc tính trong tài liệu|Thuộc tính trong tài liệu]]** thành **Nguồn**.
+> Để tránh điều này, hãy chỉnh sửa mẫu ở [[Các chế độ xem và chế độ chỉnh sửa#Chế độ nguồn|chế độ nguồn]], hoặc đặt **[[Cài đặt]] → Trình soạn thảo → [[Cài đặt#Thuộc tính trong tài liệu|Thuộc tính trong tài liệu]]** thành **Nguồn**.
 
 ## Chèn mẫu vào ghi chú đang hoạt động
 
-> [!todo] [[#Thiết lập thư mục mẫu]] trước khi chèn mẫu.
+> [!todo] [[#Thiết lập thư mục mẫu]] trước khi chèn mẫu. Lệnh **Chèn mẫu** chỉ xuất hiện khi bạn đã thiết lập thư mục mẫu và đang chỉnh sửa một ghi chú.
 
-1. Trên thanh công cụ, chọn **Chèn mẫu**.
+1. Mở [[Khay lệnh|Bảng lệnh]] và chạy lệnh **Mẫu: Chèn mẫu**.
 2. Chọn mẫu để chèn tại vị trí con trỏ trong ghi chú đang hoạt động.
 
-Để chèn mẫu bằng [[Khay lệnh]] hoặc [[Phím tắt#Thiết lập phím tắt|phím tắt tùy chỉnh]], sử dụng lệnh `Mẫu: Chèn mẫu`.
+Để chèn mẫu bằng phím tắt, hãy [[Phím tắt#Thiết lập phím tắt|thiết lập phím tắt]] cho lệnh `Mẫu: Chèn mẫu`.
 
 Nội dung của mẫu được chèn tại vị trí con trỏ hiện tại. Nếu con trỏ của bạn không ở trong phần nội dung ghi chú, nội dung sẽ được chèn tại vị trí con trỏ cuối cùng.
+
+Để mọi ghi chú mới đều bắt đầu từ cùng một mẫu, hãy thiết lập [[Cài đặt#Mẫu mặc định cho ghi chú mới|mẫu mặc định cho ghi chú mới]].
 
 ### Thuộc tính mẫu
 

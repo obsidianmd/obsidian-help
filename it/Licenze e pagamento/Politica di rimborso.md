@@ -17,7 +17,7 @@ Offriamo rimborsi completi entro 7 giorni dall'acquisto senza domande per i segu
 > - Il [[Credito Obsidian]] non è rimborsabile perché il credito può essere trasferito a un altro account.
 
 > [!tip] Parla con una persona
-> In caso di problemi con una transazione, o se è necessario un rimborso oltre i 7 giorni dall'acquisto a causa di circostanze eccezionali, [[Aiuto e supporto#Contattare il supporto di Obsidian|contatta il supporto di Obsidian]].
+> In caso di problemi con una transazione, o se è necessario un rimborso oltre i 7 giorni dall'acquisto a causa di circostanze eccezionali, [[Aiuto e supporto#Contattare il supporto Obsidian|contatta il supporto di Obsidian]].
 
 ## Richiedere un rimborso
 
@@ -35,7 +35,7 @@ Il rimborso di un abbonamento Obsidian Sync o Obsidian Publish comporta l'elimin
 No, in questi casi i dati vengono conservati per 30 giorni. Se non ci si riabbona entro tale periodo, i dati del caveau remoto o del sito Publish verranno eliminati. I dati locali rimarranno inalterati.
 
 **Se ho diritto a uno sconto ma ho pagato l'abbonamento negli ultimi 7 giorni, cosa devo fare?**
-Contatta il [[Aiuto e supporto#Contattare il supporto di Obsidian|supporto di Obsidian]] in modo da poter valutare le opzioni disponibili.
+Contatta il [[Aiuto e supporto#Contattare il supporto Obsidian|supporto di Obsidian]] in modo da poter valutare le opzioni disponibili.
 ^discount-then-refund
 
 **Ho acquistato il mio abbonamento alcune settimane fa e ora ho diritto a uno sconto. Posso ottenere un rimborso parziale?**

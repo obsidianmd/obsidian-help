@@ -44,7 +44,7 @@ Záznam kategorizuje zprávy do následujících typů:
 
 Záznam Sync můžete filtrovat podle **Vše**, **Chyby**, **Přeskočeno** a **Sloučení konfliktů**. Navíc můžete prohledávat záznam Sync pomocí vyhledávacího pole v okně Sync.
 
-> [!summary] Níže jsme zahrnuli některé z pravděpodobných zpráv, se kterými jste se mohli setkat. Seznam není vyčerpávající. Pokud máte problém a zprávu v záznamu synchronizace, které nerozumíte, [[Nápověda a podpora#Kontaktujte podporu Obsidian|kontaktujte podporu Obsidian]].
+> [!summary] Níže jsme zahrnuli některé z pravděpodobných zpráv, se kterými jste se mohli setkat. Seznam není vyčerpávající. Pokud máte problém a zprávu v záznamu synchronizace, které nerozumíte, [[Nápověda a podpora#Kontaktování podpory Obsidian|kontaktujte podporu Obsidian]].
 
 ### Obecné zprávy
 
@@ -56,7 +56,7 @@ Obsidian se pokouší připojit k [[Obsidian Sync/Zabezpečení a soukromí#Kde 
 **Connected to server. Detecting changes...**
 Obsidian navázal spojení a porovnává místní trezor se vzdáleným trezorem, aby zjistil, zda jsou potřeba změny.
 
-> [!info] Tato zpráva může také indikovat další potenciální problémy se Sync. Pokud ji vidíte opakovaně a věříte, že stále zbývají položky k synchronizaci, [[Nápověda a podpora#Kontaktujte podporu Obsidian|kontaktujte podporu Obsidian]].
+> [!info] Tato zpráva může také indikovat další potenciální problémy se Sync. Pokud ji vidíte opakovaně a věříte, že stále zbývají položky k synchronizaci, [[Nápověda a podpora#Kontaktování podpory Obsidian|kontaktujte podporu Obsidian]].
 
 **Fully synced**
 - Místní a vzdálený trezor jsou plně synchronizovány.

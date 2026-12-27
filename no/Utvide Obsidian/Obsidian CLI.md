@@ -9,7 +9,7 @@ Alt du kan gjøre i Obsidian kan du gjøre fra kommandolinjen. Obsidian CLI inkl
 ![[obsidian-cli.mp4#interface]]
 
 > [!warning] Krever Obsidian 1.12-installasjonsprogram
-> Bruk av CLI krever Obsidian 1.12-installasjonsprogrammet. Se [[Oppdater Obsidian#Oppdateringer av installasjonsprogram|veiledning for oppdatering av installasjonsversjon]].
+> Bruk av CLI krever Obsidian 1.12-installasjonsprogrammet. Se [[Oppdater Obsidian#Installasjonsprogram-oppdateringer|veiledning for oppdatering av installasjonsversjon]].
 
 ## Installer Obsidian CLI
 
@@ -30,7 +30,7 @@ Obsidian CLI støtter både enkeltkommandoer og et terminalbrukergrensesnitt (TU
 > [!info] Obsidian-appen må kjøre
 > Obsidian CLI krever at Obsidian-appen kjører. Hvis Obsidian ikke kjører, vil den første kommandoen du kjører starte Obsidian.
 >
-> Vil du synkronisere uten skrivebordsappen? Se [[Hodeløs Sync|Obsidian Headless]].
+> Vil du synkronisere uten skrivebordsappen? Se [[Obsidian Headless]].
 
 ### Kjør en kommando
 
@@ -1088,7 +1088,7 @@ task daily line=3 done               # Merk oppgave i daglig notat som ferdig
 
 ## Maler
 
-Kommandoer for [[Maler]].
+Kommandoer for [[Utvidelser/Maler|Maler]].
 
 ### `templates`
 

@@ -9,7 +9,7 @@ Obsidianin välilehdet toimivat pitkälti samoin kuin välilehdet muissa sovellu
 Voit avata niin monta välilehteä kuin haluat Obsidianissa. Voit myös järjestää välilehtiä luodaksesi mukautettuja asetteluja, jotka säilyvät sovelluksen seuraavaan avauskertaan asti.
 
 > [!note] Mobiililaitteiden välilehdet
-> Mobiililaitteella voit hallita avoimia välilehtiä välilehtilaskurin kautta [[Mobiilisovellus#Navigointipalkki|navigointipalkissa]].
+> Puhelimissa voit avata välilehtivaihtimen [[Navigointi#Navigointipalkki|navigointipalkin]] välilehtipainikkeella tai vaihtaa välilehteä [[Navigointi#Välilehtien vaihtaminen|pyyhkäisemällä navigointipalkkia]]. Tableteissa välilehdet ovat näytön yläreunassa kuten työpöydällä.
 
 ## Avaa uusi välilehti
 

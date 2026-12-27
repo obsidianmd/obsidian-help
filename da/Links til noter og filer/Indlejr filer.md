@@ -60,6 +60,16 @@ Du kan også indlejre eksterne billeder fra internettet med et Markdown-link. Du
 
 ![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
 
+### Invertér et billede i mørk tilstand
+
+Tilføj `#invert` til linkdestinationen for at invertere et billedes farver i mørk tilstand. Dette gør sort blæk på en gennemsigtig baggrund læsbart, f.eks. i en tegning eller et diagram.
+
+```md
+![[Drawing.png#invert]]
+```
+
+For også at angive bredden skal du tilføje den efter `#invert`. F.eks. `![[Drawing.png#invert|300]]`.
+
 ## Indlejr en lyd fil i en note
 
 Du indlejrer lydfiler ved at skrive:

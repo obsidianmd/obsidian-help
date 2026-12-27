@@ -10,12 +10,12 @@ Esta página explica como gerir o seu conteúdo publicado. Para saber como perso
 
 - Uma conta Obsidian. Se não tiver uma, [crie uma conta agora](https://obsidian.md/auth?returnto=%2Faccount%2Fpublish#signup).
 - Uma subscrição ativa do Obsidian Publish. Se não tiver uma, subscreva a partir do [painel da sua conta](https://obsidian.md/account/publish).
-- O plugin principal **Publish** está [[Configurar o Obsidian Publish#Ativar o Obsidian Publish|ativado]].
-- Um [[Gerir sites#Criar um novo site|site Publish]] está criado.
+- O plugin base **Publicar** está [[Configurar o Obsidian Publish#Ativar o Obsidian Publish|ativado]].
+- Um [[Gerir sites#Criar um novo site|site do Obsidian Publish]] está criado.
 
 ## Publicar notas
 
-1. Na **Barra de ferramentas**, selecione **Publicar alterações** ![[lucide-send.svg#icon]].
+1. Abra a [[Paleta de comando]] e execute **Publicar: Publicar alterações**.
 2. Na caixa de diálogo **Publicar alterações**, selecione **NOVO** para ver todas as notas não publicadas.
 3. Selecione as notas que pretende publicar.
 4. Selecione **Publicar**.
@@ -24,29 +24,29 @@ Esta página explica como gerir o seu conteúdo publicado. Para saber como perso
 
 As notas permanecem no seu cofre local mesmo após anular a sua publicação.
 
-1. Na **Barra de ferramentas**, selecione **Publicar alterações** ![[lucide-send.svg#icon]].
+1. Abra a [[Paleta de comando]] e execute **Publicar: Publicar alterações**.
 2. Na caixa de diálogo **Publicar alterações**, selecione **SEM ALTERAÇÕES** para ver todas as notas publicadas.
 3. Selecione as notas cuja publicação pretende anular.
 4. Selecione **Publicar**.
 
 ## Atualizar uma nota publicada
 
-1. Na **Barra de ferramentas**, selecione **Publicar alterações** ![[lucide-send.svg#icon]].
-2. Na caixa de diálogo **Publicar alterações**, selecione **ALTERAÇÕES** para ver todas as notas modificadas desde a última publicação.
+1. Abra a [[Paleta de comando]] e execute **Publicar: Publicar alterações**.
+2. Na caixa de diálogo **Publicar alterações**, selecione **ALTERADO** para ver todas as notas modificadas desde a última publicação.
 3. Selecione as notas que pretende atualizar.
 4. Selecione **Publicar**.
 
-> [!hint] A eliminação de notas e imagens renomeadas ou removidas do Publish acontece neste passo. Deve selecionar manualmente a caixa de seleção para eliminar estes dados, pois não são automaticamente selecionados por segurança.
+> [!hint] A eliminação de notas e imagens renomeadas ou removidas do Obsidian Publish acontece neste passo. Deve selecionar manualmente a caixa de seleção para eliminar estes dados, pois não são automaticamente selecionados por segurança.
 
 ## Publicar dados ligados
 
 Ao publicar notas que contêm ligações para outras notas ou imagens incorporadas, podem ocorrer ligações quebradas a menos que as notas ligadas também sejam publicadas. O **Obsidian Publish** ajuda a prevenir isto selecionando automaticamente os ficheiros multimédia ligados a partir das notas que já escolheu.
 
-Para incluir todas as notas ligadas, selecione **Adicionar linkado** na caixa de diálogo **Publicar alterações**.
+Para incluir todas as notas ligadas, selecione **Adicionar ficheiros ligados** na caixa de diálogo **Publicar alterações**.
 
 Antes de publicar, reveja a seleção atualizada para garantir que não inclui quaisquer dados que não esteja pronto para publicar.
 
-> [!tip] A função **Adicionar linkado** respeita quaisquer exclusões definidas em [[#Ignorar dados]].
+> [!tip] A função **Adicionar ficheiros ligados** respeita quaisquer exclusões definidas em [[#Ignorar dados]].
 
 ## Selecionar automaticamente dados para publicar
 
@@ -54,7 +54,7 @@ Defina `publish: true` nas [[Propriedades]] de uma nota para a incluir automatic
 
 Também pode selecionar automaticamente notas e imagens ligadas em pastas específicas, adicionando-as como pastas **Incluídas**:
 
-1. Na **Barra de ferramentas**, selecione **Publicar alterações** ![[lucide-send.svg#icon]] ou abra a [[Paleta de comando]] e escreva **Publish: Publicar alterações...**.
+1. Abra a [[Paleta de comando]] e execute **Publicar: Publicar alterações**.
 2. Selecione o ícone **Gerir filtros de publicação** ![[lucide-filter.svg#icon]].
 3. Na secção **Pastas incluídas**, selecione **Gerir**.
 4. Escolha as pastas que pretende incluir a partir do sugestor.
@@ -67,7 +67,7 @@ Para ignorar uma nota no Obsidian Publish, defina `publish: false` nas [[Proprie
 
 Também pode ignorar automaticamente notas e imagens em pastas específicas, adicionando-as como pastas **Excluídas**:
 
-1. Na **Barra de ferramentas**, selecione **Publicar alterações** ![[lucide-send.svg#icon]] ou abra a [[Paleta de comando]] e escreva **Publish: Publicar alterações...**.
+1. Abra a [[Paleta de comando]] e execute **Publicar: Publicar alterações**.
 2. Selecione o ícone **Gerir filtros de publicação** ![[lucide-filter.svg#icon]].
 3. Na secção **Pastas excluídas**, selecione **Gerir**.
 4. Escolha as pastas que pretende excluir a partir do sugestor.

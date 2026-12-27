@@ -56,7 +56,7 @@ Når du bokmerker et element, blir **Legg til bokmerke** til **Rediger bokmerke*
 >
 > **Søk**:
 >
-> 1. Skriv inn et [[Søk#Søkeord|søkeord]].
+> 1. Skriv inn et [[Søk#Søketermer|søkeord]].
 > 2. Under søkefeltet, velg ikonet med tre prikker ved siden av antall resultater.
 > 3. Velg **Bokmerk**.
 

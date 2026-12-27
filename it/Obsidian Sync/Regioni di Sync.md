@@ -27,7 +27,7 @@ Su ogni dispositivo che utilizza il vault remoto, apri **[[Impostazioni]] → Sy
 - **Cartelle escluse**
 - Impostazioni specifiche del dispositivo, come **Nome dispositivo** e **Risoluzione dei conflitti**
 
-Consulta [[Impostazioni di Sync e sincronizzazione selettiva]] per sapere cosa fa ogni impostazione e quali sono attive per impostazione predefinita.
+Consulta [[Impostazioni sincronizzazione e sincronizzazione selettiva|Impostazioni di Sync e sincronizzazione selettiva]] per sapere cosa fa ogni impostazione e quali sono attive per impostazione predefinita.
 
 ## Modificare la regione Sync
 

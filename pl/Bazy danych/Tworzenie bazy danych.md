@@ -21,7 +21,7 @@ permalink: bases/create-base
 
 ### Osadzanie pliku bazy danych
 
-Możesz osadzać pliki baz danych w [[Osadzanie plików|dowolnym innym pliku]] za pomocą składni `![[Plik.base]]`. Aby określić domyślny widok, użyj `![[Plik.base#Podgląd]]`.
+Możesz osadzać pliki baz danych w [[Osadzanie plików|dowolnym innym pliku]] za pomocą składni `![[Plik.base]]`. Aby określić domyślny widok, użyj `![[Plik.base#Widok]]`.
 
 ### Osadzanie bazy danych jako blok kodu
 

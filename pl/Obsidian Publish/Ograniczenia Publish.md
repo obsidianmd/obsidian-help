@@ -23,7 +23,7 @@ Obsidian Publish nie jest zoptymalizowany do strumieniowania wideo ani dużych p
 
 Aby poprawić doświadczenie odwiedzających, zalecamy korzystanie z usług hostingu wideo, takich jak YouTube lub Vimeo.
 
-Na swoją stronę Publish możesz przesyłać pliki o rozmiarze **do 50 MB**. ^publish-media-limit
+Do swojej witryny Publish możesz przesyłać pliki o rozmiarze **do 50 MB**. ^publish-media-limit
 
 ## Pliki PDF
 
@@ -41,6 +41,6 @@ Publish oferuje podstawowe wsparcie dla wyszukiwania zwykłego tekstu w opubliko
 
 Po przeszukaniu powyższych elementów wyszukiwanie obejmuje również zwykły tekst opublikowanych notatek.
 
-Aby poprawić możliwości wyszukiwania na opublikowanej stronie, zaleca się stosowanie opisowych nazw plików, dodawanie wielu aliasów oraz wybieranie nazw nagłówków, które dokładnie odzwierciedlają zawartość.
+Aby poprawić możliwości wyszukiwania w opublikowanej witrynie, zaleca się stosowanie opisowych nazw plików, dodawanie wielu aliasów oraz wybieranie nazw nagłówków, które dokładnie odzwierciedlają zawartość.
 
 Ponadto Publish nie obsługuje obecnie funkcji [[Wyszukiwarka#Osadzanie wyników wyszukiwania w notatce|osadzonych wyników wyszukiwania]] dostępnej w aplikacji.

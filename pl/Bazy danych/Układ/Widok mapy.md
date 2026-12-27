@@ -3,7 +3,7 @@ permalink: bases/views/map
 ---
 Mapa to typ [[Widoki|widoku]], którego możesz używać w [[Wprowadzenie do baz danych|bazach danych]]. Wymaga zainstalowania [wtyczki Maps](obsidian://show-plugin?id=maps).
 
-Wybierz ![[lucide-map.svg#icon]]  **Mapa** z menu widoku, aby wyświetlić pliki jako interaktywną mapę ze znacznikami dla każdego pliku oraz widokiem wyświetlającym atrybuty danego pliku.
+Wybierz ![[lucide-map.svg#icon]]  **Mapa** z menu widoku, aby wyświetlić pliki jako interaktywną mapę ze znacznikami dla każdego pliku oraz podglądem wyświetlającym atrybuty danego pliku.
 
 ![[bases-map-places.png#interface]]
 
@@ -68,19 +68,19 @@ coordinates:
   - "lng"
 ```
 
-Jeśli przechowujesz współrzędne jako oddzielne atrybuty `latitude` i `longitude`, możesz je połączyć za pomocą atrybutu [[Składnia baz danych#Wzory|wzoru]], definiując ją jako tablicę współrzędnych przy użyciu następującego wzoru: `[latitude, longitude]`.
+Jeśli przechowujesz współrzędne jako oddzielne atrybuty `latitude` i `longitude`, możesz je połączyć za pomocą atrybutu [[Składnia baz danych#Formuły|formuły]], definiując go jako tablicę współrzędnych przy użyciu następującej formuły: `[latitude, longitude]`.
 
 #### Ikony
 
-Dodaj ikony do znaczników, definiując atrybut **ikony znaczników**. Na przykład możesz dodać do swoich notatek atrybut o nazwie `icon` i nadać jej wartości takie jak `landmark` lub `utensils` z wbudowanej [biblioteki Lucide](https://lucide.dev/icons/) Obsidian.
+Dodaj ikony do znaczników, definiując atrybut **ikony znaczników**. Na przykład możesz dodać do swoich notatek atrybut o nazwie `icon` i nadać mu wartości takie jak `landmark` lub `utensils` z wbudowanej [biblioteki Lucide](https://lucide.dev/icons/) Obsidian.
 
-##### Użyj wzoru do definiowania ikon
+##### Użyj formuły do definiowania ikon
 
 Załóżmy, że chcesz, aby wszystkie restauracje miały tę samą ikonę na mapie:
 
 1. Utwórz notatkę o nazwie **Restauracje** i dodaj atrybut o nazwie `icon` z wartością `utensils`.
 2. Nadaj notatkom restauracji atrybut o nazwie `type`, który zawiera łącze do notatki `[[Restauracje]]`.
-3. Dodaj atrybut wzoru o nazwie `Type icon` do swojej bazy z następującym kodem:
+3. Dodaj atrybut formuły o nazwie `Type icon` do swojej bazy z następującym kodem:
 	```js
 	list(type)[0].asFile().properties.icon
 	```
@@ -90,7 +90,7 @@ Voilà! Teraz twoja mapa będzie wyświetlać ikony z *typu* miejsca, a nie z sa
 
 #### Kolory
 
-Ustaw kolor znaczników. Akceptuje wartości jako RGB `rgb(0,0,0)`, HEX `#000` lub zmienne CSS takie jak `var(--color-blue)`. Podobnie jak w powyższym przykładzie z ikonami, możesz użyć atrybutu wzoru do dynamicznego definiowania kolorów.
+Ustaw kolor znaczników. Akceptuje wartości jako RGB `rgb(0,0,0)`, HEX `#000` lub zmienne CSS takie jak `var(--color-blue)`. Podobnie jak w powyższym przykładzie z ikonami, możesz użyć atrybutu formuły do dynamicznego definiowania kolorów.
 
 ### Tło
 
@@ -114,7 +114,7 @@ Kafelki mapy to standardowy sposób wyświetlania map cyfrowych. Istnieje kilka 
 
 ## Wskazówki
 
-Możesz dodawać łącza do popularnych usług mapowych za pomocą [[Wzory|Wzorów]]. Na przykład twoja pinezka może wyświetlać łącze do Google Maps przy użyciu następującego wzoru:
+Możesz dodawać łącza do popularnych usług mapowych za pomocą [[Formuły|formuł]]. Na przykład twoja pinezka może wyświetlać łącze do Google Maps przy użyciu następującej formuły:
 
 ```js
 link("https://www.google.com/maps/search/" + file.name.replace(" ","+"),"Google Maps")

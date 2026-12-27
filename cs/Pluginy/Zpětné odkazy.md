@@ -63,4 +63,6 @@ Pro zobrazení zpětných odkazů v poznámce:
 1. Otevřete [[Paleta příkazů|paletu příkazů]].
 2. Vyberte **Zpětné odkazy: Přepnout zpětné odkazy v dokumentu**.
 
-Nebo zapněte **Zpětné odkazy v dokumentu** v nastavení pluginu Zpětné odkazy, aby se zpětné odkazy automaticky přepínaly při otevření nové poznámky.
+Na desktopu můžete také kliknout pravým tlačítkem na okraj poznámky a vybrat **Zpětné odkazy**.
+
+Chcete-li zobrazit zpětné odkazy ve všech poznámkách, zapněte **Zobrazit zpětné odkazy ve spodní části poznámek** v nastavení pluginu Zpětné odkazy.

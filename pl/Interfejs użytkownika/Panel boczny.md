@@ -18,8 +18,8 @@ Na komputerze i większych tabletach otwórz zwinięty panel boczny, wybierając
 
 Na urządzeniach mobilnych i mniejszych tabletach możesz otworzyć ukryte panele boczne na następujące sposoby:
 
-- Przesuń palcem w lewo lub w prawo
-- Wybierz ikonę rozwijania lewego paska ![[obsidian-icon-side-bar-left.svg#icon]] (tylko lewy panel boczny)
+- Przesuń palcem w prawo, aby otworzyć lewy panel boczny, lub w lewo, aby otworzyć prawy panel boczny
+- Wybierz ikonę rozwijania lewego ![[obsidian-icon-side-bar-left.svg#icon]] lub prawego ![[obsidian-icon-side-bar-right.svg#icon]] panelu bocznego u góry ekranu
 - Użyj polecenia **Pokaż lub ukryj lewy panel boczny** lub **Pokaż lub ukryj prawy panel boczny** z [[Paleta poleceń|palety poleceń]].
 
 ## Karty
@@ -35,8 +35,8 @@ W każdym panelu w danym momencie widoczna jest tylko jedna karta. Niektóre akc
 Istnieje kilka sposobów dodawania kart do paneli bocznych:
 
 - **Włącz wtyczkę**: Wiele wtyczek automatycznie tworzy karty w panelu bocznym po włączeniu. Przejdź do **Ustawienia → Wtyczki społeczności** (lub **Wbudowane wtyczki**) i włącz wtyczkę dla żądanej karty.
-- **Uruchom polecenie**: Użyj [[Paleta poleceń|Palety poleceń]], aby wyszukać polecenia otwierające konkretne karty. Na przykład wyszukaj „Linki zwrotne” lub „Łącza wychodzące”, aby otworzyć te karty.
-- **Przeciągnij notatkę** (tylko komputer): Na komputerze możesz przeciągnąć notatkę z [[Eksplorator plików|Eksploratora plików]] lub z karty edytora do panelu bocznego, aby ją tam otworzyć.
+- **Uruchom polecenie**: Użyj [[Paleta poleceń|palety poleceń]], aby wyszukać polecenia otwierające konkretne karty. Na przykład wyszukaj „Linki zwrotne” lub „Łącza wychodzące”, aby otworzyć te karty.
+- **Przeciągnij notatkę** (tylko komputer): Na komputerze możesz przeciągnąć notatkę z [[Eksplorator plików|eksploratora plików]] lub z karty edytora do panelu bocznego, aby ją tam otworzyć.
 
 Jeśli zamknąłeś kartę i chcesz ją odzyskać, te same metody pozwolą ją ponownie otworzyć.
 

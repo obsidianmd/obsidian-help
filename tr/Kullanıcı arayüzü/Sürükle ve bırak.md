@@ -5,7 +5,7 @@ Obsidian'da öğeleri sürükleyip bırakmanın birçok yolu vardır. Bunlar sek
 
 ### Sekmeleri sürükleme
 
-- Ana içerik alanında ve [[Kenar çubuğu|kenar çubuklarında]] [[Sekmeler#Sekmeleri düzenleme|sekmeleri düzenleyebilir]] ve sekme gruplarını bölebilirsiniz.
+- Ana içerik alanında ve [[Kenar çubuğu|kenar çubuklarında]] [[Sekmeler#Sekmeleri sıralama|sekmeleri düzenleyebilir]] ve sekme gruplarını bölebilirsiniz.
 
 ### Sürükleme kaynakları
 

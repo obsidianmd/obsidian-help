@@ -25,12 +25,12 @@ Az Obsidian támogatja a [CommonMark](https://commonmark.org/), a [GitHub Flavor
 | --------------- | ------------------------------------------------------------------------------ |
 | `[[Hivatkozás]]`      | [[Belső hivatkozások]]                                                  |
 | `![[Hivatkozás]]`     | [[Fájlok beágyazása]]                                                  |
-| `![[Hivatkozás#^id]]` | [[Belső hivatkozások#Hivatkozás egy jegyzet blokkjára\|Blokkhivatkozások]]   |
-| `^id`           | [[Belső hivatkozások#Hivatkozás egy jegyzet blokkjára\|Blokk meghatározása]] |
+| `![[Hivatkozás#^id]]` | [[Belső hivatkozások#Hivatkozás egy blokk-ra a jegyzetben\|Blokkhivatkozások]]   |
+| `^id`           | [[Belső hivatkozások#Hivatkozás egy blokk-ra a jegyzetben\|Blokk meghatározása]] |
 | `[^id]`         | [[Alapvető formázási szintaxis#Lábjegyzetek\|Lábjegyzetek]]             |
 | `%%Szöveg%%`    | [[Alapvető formázási szintaxis#Megjegyzések\|Megjegyzések]]             |
-| `~~Szöveg~~`    | [[Alapvető formázási szintaxis#Félkövér, dőlt, kiemelések\|Áthúzás]]   |
-| `==Szöveg==`    | [[Alapvető formázási szintaxis#Félkövér, dőlt, kiemelések\|Kiemelések]] |
+| `~~Szöveg~~`    | [[Alapvető formázási szintaxis#Félkövér, dőlt, kiemelés\|Áthúzás]]   |
+| `==Szöveg==`    | [[Alapvető formázási szintaxis#Félkövér, dőlt, kiemelés\|Kiemelések]] |
 | `` ``` ``       | [[Alapvető formázási szintaxis#Kódblokkok\|Kódblokkok]]                 |
 | `- [ ]`         | [[Alapvető formázási szintaxis#Teendőlisták\|Befejezetlen feladat]]     |
 | `- [x]`         | [[Alapvető formázási szintaxis#Teendőlisták\|Befejezett feladat]]       |

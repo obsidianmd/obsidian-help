@@ -13,7 +13,7 @@ Hay muchas formas de arrastrar y soltar elementos en Obsidian. Esto incluye pest
 
 - Puedes arrastrar un archivo, o múltiples archivos desde el [[Explorador de archivos|explorador de archivos]].
 - Puedes arrastrar un archivo desde un resultado de [[Búsqueda|búsqueda]].
-- Puedes arrastrar un archivo desde [[Enlaces salientes|enlaces de retorno]] o referencias no enlazadas.
+- Puedes arrastrar un archivo desde [[Enlace de retorno|enlaces de retorno]] o referencias no enlazadas.
 - Puedes arrastrar un archivo desde un enlace dentro de la nota, en modo de vista previa.
 
 ### Destinos de soltar

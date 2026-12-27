@@ -15,7 +15,7 @@ Vi erbjuder full återbetalning inom 7 dagar efter köp utan frågor för följa
 > - [[Obsidian-kredit]] är inte återbetalningsbar eftersom kredit kan överföras till ett annat konto.
 
 > [!tip] Prata med en människa
-> Om du har problem med en transaktion, eller behöver en återbetalning efter 7 dagar från köpet på grund av exceptionella omständigheter, [[Hjälp och support#Kontakta Obsidians support|kontakta Obsidians support]].
+> Om du har problem med en transaktion, eller behöver en återbetalning efter 7 dagar från köpet på grund av exceptionella omständigheter, [[Hjälp och support#Kontakta Obsidian-support|kontakta Obsidians support]].
 
 ## Begär en återbetalning
 
@@ -33,7 +33,7 @@ Vi erbjuder full återbetalning inom 7 dagar efter köp utan frågor för följa
 Nej, dina data behålls i sådana fall i 30 dagar. Om du inte förnyar prenumerationen inom den perioden kommer dina fjärrvalvs- eller publiceringswebbplatsdata att raderas. Dina lokala data kommer att förbli opåverkade.
 
 **Om jag kvalificerar för en rabatt men har betalat för min prenumeration under de senaste 7 dagarna, vad ska jag göra?**
-Kontakta [[Hjälp och support#Kontakta Obsidians support|Obsidians support]] så att vi kan bedöma dina alternativ.
+Kontakta [[Hjälp och support#Kontakta Obsidian-support|Obsidians support]] så att vi kan bedöma dina alternativ.
 ^discount-then-refund
 
 **Jag köpte min prenumeration för några veckor sedan och kvalificerar nu för en rabatt. Kan jag få en delvis återbetalning?**

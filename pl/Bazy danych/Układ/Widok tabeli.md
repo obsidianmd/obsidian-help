@@ -64,11 +64,11 @@ Poniższe podsumowania są dostępne domyślnie. Opcje mogą się różnić w za
 
 ### Niestandardowe podsumowania
 
-Możesz zdefiniować własne podsumowanie za pomocą wzoru:
+Możesz zdefiniować własne podsumowanie za pomocą formuły:
 
 1. W menu ![[lucide-calculator.svg#icon]] **Podsumuj…** wybierz ![[lucide-square-function.svg#icon]] **Dodaj podsumowanie**.
 2. Nadaj podsumowaniu nazwę.
-3. Wprowadź wzór. Wzór jest wykonywany na liście wartości w danej kolumnie (na przykład za pomocą [[Funkcje|funkcji]] takiej jak `values.reduce(...)`).
+3. Wprowadź formułę. Formuła jest wykonywana na liście wartości w danej kolumnie (na przykład za pomocą [[Funkcje|funkcji]] takiej jak `values.reduce(...)`).
 4. Zapisz podsumowanie.
 
 Niestandardowe podsumowania są przydatne, gdy potrzebujesz obliczenia, które nie jest objęte wbudowanymi opcjami.
@@ -90,7 +90,7 @@ Możesz szybko poruszać się po widoku tabeli, korzystając z poniższych skró
 | Zaznacz wszystkie komórki w danym kierunku                                                                                     | `Ctrl+Shift+Arrow`  | `Ctrl+Shift+Arrow` |
 | Zaznacz kolumnę                                                                                                                | `Ctrl+Space`        |                    |
 | Zaznacz wiersz                                                                                                                 | `Shift+Space`       |                    |
-| Aktywuj bieżącą komórkę — dla pól wyboru przełącza pole wyboru, dla wzorów otwiera edytor wzorów                              | `Enter`             |                    |
+| Aktywuj bieżącą komórkę — dla pól wyboru przełącza pole wyboru, dla formuł otwiera edytor formuł                              | `Enter`             |                    |
 | Przejdź do pierwszej kolumny                                                                                                   | `Home`              |                    |
 | Przejdź do ostatniej kolumny                                                                                                   | `End`               |                    |
 | Nawiguj w górę i w dół o wysokość strony                                                                                       | `PageUp`,`PageDown` |                    |

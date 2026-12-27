@@ -36,7 +36,7 @@ Wtyczka Obsidian Importer obsługuje praktycznie wszystkie typy zawartości Appl
 
 Apple przechowuje skany w różnych formatach w zależności od sposobu ich utworzenia. Aby zachować oryginalne dane, zostaną one wyeksportowane w różny sposób.
 
-* Skany utworzone lub wyświetlane na starszych wersjach macOS lub iOS zostaną wyeksportowane jako seria nieprzeciętych obrazów.
+* Skany utworzone lub wyświetlane na starszych wersjach macOS lub iOS zostaną wyeksportowane jako seria nieprzyciętych obrazów.
 * Skany utworzone lub wyświetlane na nowszych wersjach macOS lub iOS zwykle zostaną wyeksportowane jako przycięte obrazy.
 * Skany edytowane za pomocą funkcji wprowadzonych w iOS 17 zwykle zostaną wyeksportowane jako pliki PDF.
 

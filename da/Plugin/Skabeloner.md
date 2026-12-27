@@ -8,39 +8,39 @@ cssclasses:
 publish: true
 mobile: true
 ---
-Du kan benytte skabeloner til at indsætte foruddefineredet tekst ind i din aktive note.
+Skabeloner er et [[Kerneplugins|kerneplugin]], der lader dig indsætte foruddefinerede tekststykker i din aktive note.
 
 ## Indstil din skabelonmappe
 
-1. Vælg **indstillinger** (tandhjulsikonet) nederst i båndmenuen til venstre
-2. Under **Kerne plugins → Skabeloner → Placering af skabelonmappe** angiver du den mappe, som skal indeholde dine skabeloner
+1. Vælg **[[Indstillinger]]** ![[lucide-cog.svg#icon]] i nederste venstre hjørne.
+2. Under **Kerneplugins → Skabeloner → Placering af skabelonmappe** angiver du den mappe, der indeholder dine skabeloner.
 
-## Skabelon variabler
+## Skabelonvariabler
 
-Du kan tilføje dynamisk information til dine skabeloner ved at benytte _skabelonvarialer_. Når du indsætter en skabelon, der indeholder en skabelon variabel, vil dette plugin erstatte variablen med dens korresponderende værdi.
+Du kan tilføje dynamisk information til dine skabeloner ved at benytte _skabelonvariabler_. Når du indsætter en skabelon, der indeholder en skabelonvariabel, erstatter Skabeloner den med den tilsvarende værdi.
 
-| Variable    | Description                                     |
+| Variabel    | Beskrivelse                                     |
 |-------------|-------------------------------------------------|
-| `{{title}}` | Titlen på den aktive note.                       |
-| `{{date}}`  | Datoen i dag. **Standard format:** `YYYY-MM-DD`. |
-| `{{time}}`  | Det nuværende tidspunkt. **Standard format:** `HH:mm`.      |
+| `{{title}}` | Titlen på den aktive note.                      |
+| `{{date}}`  | Datoen i dag. **Standardformat:** `YYYY-MM-DD`.   |
+| `{{time}}`  | Det nuværende tidspunkt. **Standardformat:** `HH:mm`. |
 
-Både `{{date}}` og `{{time}}` variablerne tillader dig at kunne ændre standard formatet ved at angive en _formatteringssyntaks_.
+For både `{{date}}` og `{{time}}` kan du ændre standardformatet ved at angive en _formatstreng_.
 
-For at angive en formattering skal du tilføje et kolon efterfulgt af en tekst [formatteret i Moment.js formatet](https://momentjs.com/docs/#/displaying/format/), fx. `{{date:YYYY-MM-DD}}`.
+For at angive en formatstreng skal du tilføje et kolon (`:`) efterfulgt af en streng med [Moment.js-formatsymboler](https://momentjs.com/docs/#/displaying/format/), f.eks. `{{date:YYYY-MM-DD}}`.
 
-Du kan anvende `{{date}}` og `{{time}}` med formattering på samme måde, fx. `{{time:YYYY-MM-DD}}`.
+Du kan anvende `{{date}}` og `{{time}}` med formatstrenge på samme måde, f.eks. `{{time:YYYY-MM-DD}}`.
 
-Du kan ændre standard dato- og tidsformaterne under **[[Indstillinger]] → Kerneplugins → Skabeloner → Datoformat** og **[[Indstillinger]] → Kerneplugins → Skabeloner → Tidsformat**. ^template-settings-date-time-formatting
+Du kan ændre standardformaterne for dato og tid under **[[Indstillinger]] → Kerneplugins → Skabeloner → Datoformat** og **[[Indstillinger]] → Kerneplugins → Skabeloner → Tidsformat**. ^template-settings-date-time-formatting
 
 > [!tip]- Brug dato- og tidsvariabler i andre plugins
-> Du kan også benytte `{{date}}` og `{{time}}` skabelon variable i de to plugins [[Daglige noter]] og [[Unik note opretter]].
+> Du kan også benytte skabelonvariablerne `{{date}}` og `{{time}}` i de to plugins [[Daglige noter]] og [[Unik noteopretter]].
 
 ## Opret en skabelon
 
-I [[#Indstil din skabelonmappe|skabelonmappen]] skal du [[Administrer noter#Create a new note|oprette en note]], der indeholder den tekst, du ønsker skal vises, når du bruger skabelonen. Du kan bruge [[#Skabelon variabler|skabelonvariabler]] til dynamisk tekst som den aktuelle dato.
+I [[#Indstil din skabelonmappe|skabelonmappen]] skal du [[Administrer noter#Opret en ny note|oprette en note]], der indeholder den tekst, du ønsker skal vises, når du bruger skabelonen. Du kan bruge [[#Skabelonvariabler|skabelonvariabler]] til dynamisk tekst som den aktuelle dato.
 
-For eksempel, her er en skabelon til studienoter:
+Her er et eksempel på en skabelon til studienoter:
 
 ```markdown
 ---
@@ -73,27 +73,29 @@ tags:
 ```
 
 > [!warning]+ Rediger skabeloner i kildetilstand
-> I [[Visninger og redigeringstilstand#Live Preview|Live-forhåndsvisning]] kan panelet **Egenskaber i dokument** overskrive skabelonvariabler, der ikke har anførselstegn.
+> I [[Visninger og redigeringstilstand#Live forhåndsvisning|Live-forhåndsvisning]] kan panelet **Egenskaber i dokument** overskrive skabelonvariabler, der ikke har anførselstegn.
 >
-> For at undgå dette skal du redigere skabeloner i [[Visninger og redigeringstilstand#Source mode|kildetilstand]], eller indstille **[[Indstillinger]] → Editor → [[Indstillinger#Egenskaber i dokument|Egenskaber i dokument]]** til **Kilde**.
+> For at undgå dette skal du redigere skabeloner i [[Visninger og redigeringstilstand#Kildetilstand|kildetilstand]], eller indstille **[[Indstillinger]] → Editor → [[Indstillinger#Egenskaber i dokument|Egenskaber i dokument]]** til **Kilde**.
 
 ## Indsæt en skabelon i den aktive note
 
-> [!todo] [[#Indstil din skabelonmappe]] før du indsætter en skabelon.
+> [!todo] [[#Indstil din skabelonmappe]] før du indsætter en skabelon. Kommandoen **Indsæt skabelon** vises kun, når du har angivet skabelonmappen og er ved at redigere en note.
 
-1. I båndmenuen skal du vælge **Indsæt skabelon**
-2. Vælg den skabelon, som du vil indsætte på markørpositionen i den aktive note
+1. Åbn [[Fastgjorte kommandoer|kommandopaletten]], og kør **Skabeloner: Indsæt skabelon**.
+2. Vælg den skabelon, som du vil indsætte på markørpositionen i den aktive note.
 
-For at indsætte en skabelon ved hjælp af [[Kommandopalet|kommandopaletten]] eller [[Genvejstaster#Set a hotkey|en brugerdefineret tastaturgenvej]], brug kommandoen `Skabeloner: Indsæt skabelon`.
+For at indsætte skabeloner med en tastaturgenvej skal du [[Genvejstaster#Indstil en genvejstast|angive en genvejstast]] for `Skabeloner: Indsæt skabelon`.
 
 Skabelonens indhold indsættes ved din nuværende markørposition. Hvis din markør ikke er i noteteksten, indsættes indholdet ved din seneste markørposition.
 
-### Skabelon egenskaber
+Hvis du vil bruge den samme skabelon, hver gang du opretter en note, skal du angive en [[Indstillinger#Standardskabelon til nye noter|standardskabelon til nye noter]].
+
+### Skabelonegenskaber
 
 ![[Egenskaber#^templates-properties]]
 
 ## Indsæt aktuel dato og tid i den aktive note
 
-Brug kommandoerne `Skabeloner: Indsæt dags dato` og `Skabeloner: Indsæt nuværende tidspunkt` for at indsætte den aktuelle dato og tid ved din nuværende markørposition. Ligesom kommandoen `Indsæt skabelon` kan du også udføre disse med kommandopaletten eller en brugerdefineret tastaturgenvej.
+Brug kommandoerne `Skabeloner: Indsæt dags dato` og `Skabeloner: Indsæt aktuelt klokkeslæt` for at indsætte den aktuelle dato og tid ved din nuværende markørposition. Ligesom kommandoen `Indsæt skabelon` kan du også udføre disse med kommandopaletten eller en brugerdefineret tastaturgenvej.
 
-Den indsatte dato og tid bruger den [[#^template-settings-date-time-formatting|formattering, der er angivet i plugin-indstillingerne]].
+Den indsatte dato og tid bruger den [[#^template-settings-date-time-formatting|formatering, der er angivet i plugin-indstillingerne]].

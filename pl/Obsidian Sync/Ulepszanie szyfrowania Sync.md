@@ -6,9 +6,9 @@ publish: true
 mobile: true
 description: 'Przenieś swój sejf Sync do innego regionu, wykonaj aktualizację szyfrowania.'
 ---
-Domyślnie Obsidian Sync wykorzystuje [[Bezpieczeństwo i prywatność#Szyfrowanie|szyfrowanie end-to-end]] dla wszystkich twoich danych. Gwarantuje to, że nikt — nawet zespół Obsidian — nie może uzyskać dostępu do twoich notatek.
+Domyślnie Obsidian Sync wykorzystuje [[Obsidian Sync/Bezpieczeństwo i prywatność#Szyfrowanie|szyfrowanie end-to-end]] dla wszystkich twoich danych. Gwarantuje to, że nikt — nawet zespół Obsidian — nie może uzyskać dostępu do twoich notatek.
 
-Obsidian okresowo ulepsza szyfrowanie Sync, aby utrzymać najwyższe standardy [[Bezpieczeństwo i prywatność|bezpieczeństwa]]. Jeśli dostępna jest aktualizacja szyfrowania, zobaczysz opcję zatytułowaną **Aktualizuj szyfrowanie sejfu** w **Ustawienia Obsidian → Sync**. Ten proces pozwala również na zmianę [[Regiony Sync|regionu Sync]].
+Obsidian okresowo ulepsza szyfrowanie Sync, aby utrzymać najwyższe standardy [[Obsidian Sync/Bezpieczeństwo i prywatność|bezpieczeństwa]]. Jeśli dostępna jest aktualizacja szyfrowania, zobaczysz opcję zatytułowaną **Aktualizuj szyfrowanie sejfu** w **Ustawienia Obsidian → Synchronizacja**. Ten proces pozwala również na zmianę [[Regiony Sync|regionu Sync]].
 
 ## Wersje szyfrowania
 
@@ -33,7 +33,7 @@ Zanim przejdziesz dalej, utwórz [[Tworzenie kopii zapasowej plików Obsidian|ko
 > 2. Cała [[Historia wersji|historia wersji]] sejfu zostanie utracona.
 
 1. Otwórz **[[Ustawienia]]**.
-2. Na panelu bocznym wybierz **Sync**.
+2. Na panelu bocznym wybierz **Synchronizacja**.
 3. Kliknij **Aktualizuj sejf**. Ta opcja będzie widoczna tylko wtedy, gdy dostępna jest aktualizacja dla twojego zdalnego sejfu.
 4. Sprawdź ponownie kopie zapasowe i kliknij **Kontynuuj**.
 5. W polu **Nazwa sejfu** wprowadź nazwę zdalnego sejfu.

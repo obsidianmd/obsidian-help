@@ -20,7 +20,7 @@ Questa sezione mostra il caveau remoto attualmente connesso. Include un pulsante
 Mostra lo stato di sincronizzazione attuale del caveau remoto. Questa sezione include un pulsante **Pausa** o **Riprendi**, a seconda dello stato.
 
 **Nome dispositivo**
-Assegna un nome univoco al dispositivo attualmente in sincronizzazione. Questo aiuta a monitorare l'attività nel [[Icona di stato e messaggi#Registro di attività di Sync|registro di Sync]]. Questa impostazione è specifica per il dispositivo, proprio come la [[#Sincronizzazione selettiva]].
+Assegna un nome univoco al dispositivo attualmente in sincronizzazione. Questo aiuta a monitorare l'attività nel [[Icona di stato e messaggi#Registro attività di Sync|registro di Sync]]. Questa impostazione è specifica per il dispositivo, proprio come la [[#Sincronizzazione selettiva]].
 
 **[[#Risoluzione dei conflitti]]**
 Scegli come risolvere i conflitti quando modifichi un file su più dispositivi. Questa impostazione è specifica per il dispositivo, proprio come la [[#Sincronizzazione selettiva]].

@@ -31,7 +31,7 @@ Para establecer una cadena de formato, añade dos puntos (`:`) seguidos de una c
 
 Puedes usar `{{date}}` y `{{time}}` con cadenas de formato de la misma manera, por ejemplo `{{time:YYYY-MM-DD}}`.
 
-Puedes cambiar los formatos predeterminados de fecha y hora en **[[Configuración]] → Complementos principales → Plantillas → Formato de fecha** y **[[Configuración]] → Complementos principales → Plantillas → Formato de tiempo**. ^template-settings-date-time-formatting
+Puedes cambiar los formatos predeterminados de fecha y hora en **[[Configuración]] → Complementos principales → Plantillas → Formato de fecha** y **[[Configuración]] → Complementos principales → Plantillas → Formato de hora**. ^template-settings-date-time-formatting
 
 > [!tip]- Usar variables de fecha y hora en otros complementos
 > También puedes usar las variables de plantilla `{{date}}` y `{{time}}` en los complementos [[Notas diarias]] y [[Creador de nota única]].
@@ -75,18 +75,20 @@ tags:
 > [!warning]+ Editar plantillas en modo de código fuente
 > En [[Vistas y modo de edición#Vista previa en vivo|Vista previa en vivo]], el panel de **Propiedades en el documento** puede sobrescribir las variables de plantilla que no tengan comillas.
 >
-> Para evitar esto, edita las plantillas en [[Vistas y modo de edición#Modo de código fuente|modo de código fuente]], o configura **[[Configuración]] → Editor → [[Configuración#Propiedades en el documento|Propiedades en el documento]]** a **Fuente**.
+> Para evitar esto, edita las plantillas en [[Vistas y modo de edición#Modo de código fuente|modo de código fuente]], o configura **[[Configuración]] → Editor → [[Configuración#Propiedades en el documento|Propiedades en el documento]]** a **Código fuente**.
 
 ## Insertar una plantilla en la nota activa
 
-> [!todo] [[#Configurar tu carpeta de plantillas]] antes de insertar una plantilla.
+> [!todo] [[#Configurar tu carpeta de plantillas]] antes de insertar una plantilla. El comando **Insertar plantilla** solo aparece si ya has configurado la carpeta y estás editando una nota.
 
-1. En el menú de cinta, selecciona **Insertar plantilla**.
+1. Abre la [[Paleta de comandos]] y ejecuta **Plantillas: Insertar plantilla**.
 2. Selecciona la plantilla para insertar en la posición del cursor en la nota activa.
 
-Para insertar una plantilla usando la [[Paleta de comandos]] o [[Teclas de acceso rápido#Configurar un atajo de teclado|un atajo de teclado personalizado]], usa el comando `Plantillas: Insertar plantilla`.
+Para insertar plantillas con un atajo de teclado, [[Teclas de acceso rápido#Configurar un atajo de teclado|configura un atajo de teclado]] para `Plantillas: Insertar plantilla`.
 
 El contenido de la plantilla se inserta en la posición actual del cursor. Si tu cursor no está en el cuerpo de la nota, el contenido se inserta en la última posición del cursor.
+
+Para crear todas las notas nuevas a partir de la misma plantilla, configura una [[Configuración#Plantilla predeterminada para notas nuevas|plantilla predeterminada para notas nuevas]].
 
 ### Propiedades de plantilla
 

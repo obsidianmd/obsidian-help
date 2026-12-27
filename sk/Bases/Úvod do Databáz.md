@@ -5,13 +5,13 @@ cssclasses:
   - list-cards-mobile-full
 description: 'Vytvárajte databázové zobrazenia vašich poznámok vo formáte tabuliek alebo kariet. Upravujte, trieďte a filtrujte súbory pomocou ich vlastností.'
 ---
-Databázy sú [[Vstavané pluginy|vstavaný plugin]], ktorý vám umožňuje vytvárať databázové zobrazenia vašich poznámok. Pomocou databázy môžete zobrazovať, upravovať, zoraďovať a filtrovať súbory a ich [[Vlastnosti|vlastnosti]]. Databázy vám môžu pomôcť organizovať všetko od projektov po cestovné plány, zoznamy na čítanie a ďalšie.
+Databázy sú [[Vstavané pluginy|vstavaný plugin]], ktorý vám umožňuje vytvárať databázové zobrazenia vašich poznámok. Pomocou databázy môžete zobrazovať, upravovať, zoraďovať a filtrovať súbory a ich [[Úprava a formátovanie/Vlastnosti|vlastnosti]]. Databázy vám môžu pomôcť organizovať všetko od projektov po cestovné plány, zoznamy na čítanie a ďalšie.
 
 Každá báza môže mať niekoľko [[Zobrazenia|zobrazení]] s rôznymi rozloženiami, ako sú tabuľky a karty. Nižšie je príklad zobrazenia tabuľky, kde každý riadok je súbor a každý stĺpec je vlastnosť tohto súboru.
 
 ![Príklad databázy zobrazujúcej tabuľkové zobrazenie so zoznamom kníh](bases-noshadow.png#interface)
 
-Všetky dáta v Obsidian Databázach sú uložené vo vašich lokálnych [[Základná syntax formátovania|Markdown]] súboroch a ich [[Vlastnosti|vlastnostiach]]. Zobrazenia sú popísané [[Syntax Databáz|syntaxou Databáz]], ktorá môže byť uložená ako súbor `.base` alebo [[Vytvorenie databázy#Vloženie databázy|vložená]] v blokoch kódu vo vašich Markdown súboroch.
+Všetky dáta v Obsidian Databázach sú uložené vo vašich lokálnych [[Základná syntax formátovania|Markdown]] súboroch a ich [[Úprava a formátovanie/Vlastnosti|vlastnostiach]]. Zobrazenia sú popísané [[Syntax Databáz|syntaxou Databáz]], ktorá môže byť uložená ako súbor `.base` alebo [[Vytvorenie databázy#Vloženie databázy|vložená]] v blokoch kódu vo vašich Markdown súboroch.
 
 ## Ako používať databázy
 

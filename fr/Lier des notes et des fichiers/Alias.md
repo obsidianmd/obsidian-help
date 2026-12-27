@@ -9,7 +9,7 @@ Si vous souhaitez référencer un fichier en utilisant différents noms, envisag
 
 Utilisez les alias pour des choses comme les acronymes, les surnoms, ou pour faire référence à une note dans une autre langue.
 
-Si vous cherchez uniquement à modifier l'apparence d'un lien à un endroit précis, consultez plutôt comment [[Liens internes#Modifier le texte affiché du lien|Modifier le texte affiché du lien]].
+Si vous cherchez uniquement à modifier l'apparence d'un lien à un endroit précis, consultez plutôt comment [[Liens internes#Modifier le texte d'affichage du lien|Modifier le texte affiché du lien]].
 
 ![[Liens internes#^callout-internal-links-link-text]]
 

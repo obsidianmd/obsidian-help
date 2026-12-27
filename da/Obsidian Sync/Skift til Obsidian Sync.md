@@ -10,46 +10,65 @@ aliases:
   - Obsidian Sync/Opsætning af Obsidian Sync på en anden enhed
 ---
 
-I denne guide kan du læse om, hvordan du kan oprette en lokal boks på en anden enhed, som kan synkroniseres med din fjernboks. Så kan alle dine lokale bokse på dine enheder forblive synkroniseret.
+Læs, hvordan du skifter fra din nuværende synkroniseringsløsning til Obsidian Sync.
 
-> [!tip] Obsidian URIs
-> Hvis du vil have Obsidian URIs til at virke på tværs af enheder skal du benytte samme navn til dine lokale bokse på alle enheder.
+> [!warning] Undgå at bruge flere løsninger til at synkronisere de samme filer
+> Vi [[Ofte stillede spørgsmål#Kan jeg bruge tredjepartssynkronisering sammen med Obsidian Sync?|anbefaler ikke]] at bruge Obsidian Sync sammen med cloudlagertjenester (f.eks. iCloud, Dropbox, OneDrive og Google Drive), da det kan give konflikter. Cloudlagertjenester kan dog indgå i din strategi for [[Sikkerhedskopiér dine Obsidian-filer|sikkerhedskopiering]].
 
-## Forudsætninger
+## Flyt din boks ud af din tredjeparts synkroniseringstjeneste eller dit cloudlager
 
-Du skal have [[Opsætning af Obsidian Sync|opsat Obsidian Sync]] på mindst en enhed og oprettet en fjernboks ved hjælp af Obsidian Sync.
+Hvis din boks ligger på en af følgende placeringer, bliver den sandsynligvis synkroniseret af en tredjepartstjeneste:
 
-## Synkroniser en fjernboks på en ny installation af Obsidian
+- **Windows**: `C:\Users\Username\Desktop` eller `C:\Users\Username\Documents`
+- **macOS**: `/users/username/Desktop` eller `/users/username/Documents`
+- **iOS**: Mappen **iCloud** i appen Filer
+- **Andet**: Enhver mappe, der administreres af en synkroniseringstjeneste, f.eks. `Drive/my-vault`, `Dropbox/my-vault`, `pSync/my-vault` osv.
 
-Hvis det er første gang du åbner Obsidian på enheden, skal du benytte følgende trin:
+Selvom der typisk er færre problemer med dette på Android og Linux, er det stadig værd at tjekke, hvor din boks ligger på disse enheder.
 
-1. Åben Obsidian
-2. **Log ind** ved siden af **Forbind til Obsidian Sync** i boksskifteren
-3. Angiv din email i tekstfeltet ved siden af **Email**
-4. Angiv dit ønskede kodeord i tekstfeltet ved siden af **Kodeord**
-5. Klik på **Log ind**
-6. Klik på **Forbind** knappen ude for den boks, du vil opsætte
-7. Angiv et navn til den lokale boks, eller lad det stå tomt, så den får samme navn som fjernboksen
-8. Klik på **Gennemse** og vælg den mappe på din enhed, hvor du vil synkronisere boksen til
-9. Klik på **Start synkronisering** for at synkronisere din lokale boks med fjernboksen
+> [!tip] Hvis din nuværende lokale boks er forbundet med en ekstern boks, forsøger Obsidian at registrere, om boksen ligger i en mappe, der synkroniseres af en synkroniseringstjeneste. Hvis den gør det, vises en meddelelse øverst i indstillingerne for Obsidian Sync.
 
-## Synkroniser en eksisterene lokal boks med en fjernboks
+For at undgå konflikter med synkroniseringstjenester anbefaler vi, at du gemmer dine Obsidian-bokse på følgende placeringer:
 
-Denne sektion forklarer hvordan du opsætter synkronisering af en eksistrende boks med en fjernboks.
+- **Windows**: Anbefalede placeringer i rækkefølge:
+    1. `D:\` eller et andet drev på din enhed, som hverken er C:-drevet eller et netværksdrev
+    2. `C:\Vaults` (hvis du har tilladelse til at bruge C:\-drevet)
+    3. `C:\Users\Username\Vaults` (hvis du skal beholde din boks under C:\Users\Username, skal du sørge for, at OneDrive er indstillet til ikke at fjerne filer. OneDrive er generelt mindre tilbøjelig til at fjerne filer uden for mapperne `Desktop` og `Documents`.)
+- **macOS**: `/users/username/vaults`
+- **Linux**: Der er ingen specifik anbefaling på grund af de mange forskellige filsystemer. Sørg blot for, at Obsidian har fuld læse- og skriveadgang, og at ingen synkroniseringstjeneste administrerer mappen.
+- **iOS/iPadOS**: Gem boksen **På min iPhone** eller **På enheden**.
+- **Android**: Brug mappen `Documents/` på din enhed.
 
-![[Opsætning af Obsidian Sync#Log ind med din Obsidian konto]]
+## Flyt din boks med Obsidian på en computer
 
-![[Opsætning af Obsidian Sync#Aktiver Obsidian Sync]]
+![[Administrer bokse#Flyt en boks til en anden mappe]]
 
-### Forbind Obsidian Sync til en eksisternede fjernboks
+## Flyt din boks på en mobil enhed
 
-1. Åben **Indstillinger**
-2. Vælg **Sync** i venstre sidepanel
-3. Klik på **Forbind** ved siden af den fjernboks, som du vil forbinde til. Hvis boksen på din enhed allerede indeholder nogle nogle noter, vil de blive flettet med boksen inden synkroniseringen fortsætter
-4. I tekstfeltet **Kodeord til kryptering** angiver du det kodeord for boksen, hvis du har et
+På mobile enheder kører Obsidian i et isoleret miljø. Det betyder, at du ikke kan flytte bokse i appen, som du kan på en computer.
+
+### Android
+
+Filsystemerne på Android varierer meget fra enhed til enhed, men som regel kan du følge de samme trin, som når du flytter din boks manuelt. Sørg for, at boksen fjernes fra alle synkroniseringstjenester på din enhed.
+
+### iOS og iPadOS
+
+Følg disse trin for at flytte en eksisterende iCloud-boks til din enhed:
+
+> [!note] Hvis du allerede har dataene på en anden enhed og har konfigureret Obsidian Sync, anbefaler vi i stedet at [[Opsæt Obsidian Sync#Synkroniser en ekstern boks på en anden enhed|konfigurere en ny lokal boks fra Sync]].
+
+- [[Sikkerhedskopiér dine Obsidian-filer|Sikkerhedskopiér]] din boks.
+- Opret en ny boks på din enhed, og sørg for, at **Gem i iCloud Drive** er deaktiveret.
+- Tving Obsidian-appen til at lukke på alle enheder for at sætte Sync på pause.
+- Åbn appen **Filer** på din iOS/iPadOS-enhed.
+- Tryk og hold på boksmappen under **iCloud Drive → Obsidian**, og vælg **Flyt**.
+- Flyt boksen til **På min iPhone/På enheden → Obsidian**, og bekræft, at den nu er synlig.
+- Tryk på **Kopiér**.
+- Gå tilbage til **iCloud Drive → Obsidian**, og slet den gamle boksmappe.
+
+Når du åbner Obsidian igen, bør boksen have et boksikon i stedet for et skyikon. Det bekræfter, at den ikke længere ligger i iCloud Drive. Obsidian Sync viser heller ikke længere advarslen i indstillingerne.
 
 ## Næste trin
 
-Obsidian Sync viser et grønt afkrydsnings ikon i nederste højre hjørne, når den er færdig med at synkronisere boksene (Gælder for dekstop versionen af Obsidian med standard temaet).
-
-Hvis du ikke ønsker, at synkronisere hele boksen med din enhed, så kan du [[Vælge filer og indstillinger til Sync|udvælge de filer, som du ønsker synkroniseret]].
+- Vil du i gang med Obsidian Sync? [[Opsæt Obsidian Sync]]
+- Har du stadig brug for hjælp? Se [[Fejlfinding af Obsidian Sync]]

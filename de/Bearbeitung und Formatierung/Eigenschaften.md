@@ -14,7 +14,7 @@ Es gibt mehrere Möglichkeiten, einer Notiz eine Eigenschaft hinzuzufügen:
 
 - Verwende den [[Befehlspalette|Befehl]] **Dateieigenschaften hinzufügen**.
 - Verwende das **`Cmd/Strg+;`** [[Tastenkürzel|Tastenkürzel]].
-- Wähle **Dateieigenschaften hinzufügen** aus dem [[Weitere-Optionen-Menü]] (erreichbar über das Drei-Punkte-Symbol oder durch Rechtsklick auf den Tab).
+- Wähle **Dateieigenschaften hinzufügen** aus dem [[Weitere Optionen Menü|Weitere-Optionen-Menü]] (erreichbar über das Drei-Punkte-Symbol oder durch Rechtsklick auf den Tab).
 - Gib `---` ganz am Anfang einer Datei ein.
 
 Sobald du eine Eigenschaft hinzufügst, erscheint eine Zeile oben in der Datei mit zwei Eingabefeldern: dem _Namen_ der Eigenschaft und dem _Wert_ der Eigenschaft.
@@ -204,17 +204,9 @@ date: 2020-08-21
 ---
 ```
 
-Die Datumsauswahl folgt dem Standardformat für Datum und Uhrzeit deines Betriebssystems. Du kannst es in deinen Systemeinstellungen ändern:
+Auf dem Desktop kannst du ein Datum eingeben oder eines aus dem Kalender auswählen. Auf Mobilgeräten öffnet Obsidian die Datumsauswahl deines Geräts.
 
-> [!info]- Windows
-> **[[Einstellungen]] → Zeit & Sprache → Sprache & Region → Regionales Format → Formate ändern**
-> 
-> ![[Windows-OS-DateTime.png#interface]]
-
-> [!info]- Mac OS
-> **Systemeinstellungen → Sprache und Region → Datumsformat**
-> 
-> ![[Mac-OS-DateTime.png|450]]
+Daten werden standardmäßig im Format deines Systems angezeigt. Um es zu ändern, öffne **[[Einstellungen]] → Allgemein** und wähle ein **Datumsformat**. Dies ändert nur die Darstellung der Daten, nicht wie sie gespeichert werden. Siehe [[Einstellungen#Formate]].
 
 Wenn die Erweiterung [[Tägliche Notizen]] aktiviert ist, funktioniert die Datums-Eigenschaft zusätzlich als interner Link zur entsprechenden täglichen Notiz für dieses Datum.
 
@@ -230,7 +222,7 @@ time: 2020-08-21T10:30:00
 ---
 ```
 
-Wie bei [[#Datum|Datums-Eigenschaften]] folgt die Datums- und Zeitauswahl dem Standardformat deines Betriebssystems. Du kannst es in deinen Systemeinstellungen ändern.
+Wie bei [[#Datum|Datums-Eigenschaften]] folgen Datum und Uhrzeit standardmäßig dem Format deines Systems. Ändere es über **Datumsformat** und **24-Stunden-Format** unter **[[Einstellungen]] → Allgemein**.
 
 ### Tags
 
@@ -280,11 +272,11 @@ Die folgenden Standardeigenschaften können mit [[Einführung in Obsidian Publis
 
 | Eigenschaft   | Beschreibung                                                                                               |
 | ------------- | ---------------------------------------------------------------------------------------------------------- |
-| `publish`     | Siehe [[Inhalte veröffentlichen#Notizen automatisch zur Veröffentlichung auswählen\|Notizen automatisch zur Veröffentlichung auswählen]]. |
+| `publish`     | Siehe [[Inhalte veröffentlichen#Automatisch Daten zum Veröffentlichen auswählen\|Notizen automatisch zur Veröffentlichung auswählen]]. |
 | `permalink`   | Siehe [[Permalinks\|Permalinks]].                                                                          |
-| `description` | Siehe [[Linkvorschau für soziale Medien#Description\|Beschreibung]].                                       |
-| `image`       | Siehe [[Linkvorschau für soziale Medien#Image\|Bild]].                                                     |
-| `cover`       | Siehe [[Linkvorschau für soziale Medien#Image\|Bild]].                                                     |
+| `description` | Siehe [[Linkvorschau für soziale Medien#Beschreibung\|Beschreibung]].                                       |
+| `image`       | Siehe [[Linkvorschau für soziale Medien#Bild\|Bild]].                                                     |
+| `cover`       | Siehe [[Linkvorschau für soziale Medien#Bild\|Bild]].                                                     |
 
 ### Veraltete Eigenschaften
 

@@ -12,17 +12,17 @@ Endast webbplatsägaren behöver en aktiv prenumeration för Obsidian Publish. M
 
 ## Lägg till en medarbetare på en webbplats
 
-1. I [[Ribbon]], välj **Publicera ändringar** ![[lucide-send.svg#icon]] eller öppna [[Kommandopalett|kommandopaletten]] och skriv **Publish: Publicera ändringar...**
+1. Öppna [[Kommandopalett|kommandopaletten]] och kör **Publicera: Publicera ändringar ...**.
 2. I dialogrutan **Publicera ändringar**, klicka på **Ändra webbplatsalternativ** ![[lucide-cog.svg#icon]].
-3. Bredvid **Webbplats samarbete**, välj **Hantera**.
+3. Bredvid **Webbplatssamarbete**, välj **Hantera**.
 4. I **Bjud in användare**, ange medarbetarens e-post.
 5. Välj **Lägg till**.
 
 ## Ta bort en medarbetare från en webbplats
 
-1. I [[Ribbon]], välj **Publicera ändringar** ![[lucide-send.svg#icon]] eller öppna [[Kommandopalett|kommandopaletten]] och skriv **Publish: Publicera ändringar...**
+1. Öppna [[Kommandopalett|kommandopaletten]] och kör **Publicera: Publicera ändringar ...**.
 2. I dialogrutan **Publicera ändringar**, klicka på **Ändra webbplatsalternativ** ![[lucide-cog.svg#icon]].
-3. Bredvid **Webbplats samarbete**, välj **Hantera**.
+3. Bredvid **Webbplatssamarbete**, välj **Hantera**.
 4. Bredvid medarbetaren du vill ta bort, välj **Ta bort användare** ![[lucide-x.svg#icon]].
 
 ## Synkronisera ändringar mellan medarbetare
@@ -31,7 +31,7 @@ Obsidian Publish synkroniserar inte publicerade ändringar mellan lokala valv au
 
 För att uppdatera en lokal anteckning med ändringar från den aktiva webbplatsen:
 
-1. I [[Ribbon]], välj **Publicera ändringar** ![[lucide-send.svg#icon]] eller öppna [[Kommandopalett|kommandopaletten]] och skriv **Publish: Publicera ändringar...**
+1. Öppna [[Kommandopalett|kommandopaletten]] och kör **Publicera: Publicera ändringar ...**.
 2. Högerklicka eller tryck länge på ändringen du vill synkronisera och välj sedan **Använd liveversionen**. **Detta kommer att skriva över anteckningen i ditt lokala valv.**
 
 > [!tip] Vi rekommenderar att du använder ett annat verktyg för att synkronisera ändringar mellan valv, såsom [[Introduktion till Obsidian Sync|Obsidian Sync]] eller [git](https://git-scm.com/).

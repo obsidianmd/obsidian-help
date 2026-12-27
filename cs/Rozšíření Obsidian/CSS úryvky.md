@@ -45,7 +45,7 @@ Po zapnutí bude Obsidian automaticky detekovat změny CSS úryvků a aplikovat 
 
 Obsidian nabízí několik metod, které usnadňují a zefektivňují psaní CSS.
 
-Obsahuje řadu [CSS proměnných](https://docs.obsidian.md/Reference/CSS+variables/CSS+variables) pro snadnou úpravu částí Obsidian a vestavěný [[Vlastnosti#Typ vlastnosti|typ vlastnosti]] pro změnu vzhledu jedné nebo více poznámek.
+Obsahuje řadu [CSS proměnných](https://docs.obsidian.md/Reference/CSS+variables/CSS+variables) pro snadnou úpravu částí Obsidian a vestavěný [[Vlastnosti#Typy vlastností|typ vlastnosti]] pro změnu vzhledu jedné nebo více poznámek.
 
 > [!example] Proměnné
 > Vytvořte soubor s názvem `headers.css` s následujícím obsahem pro změnu barev šesti [[Základní syntaxe formátování#Nadpisy|úrovní nadpisů]] na duhu:

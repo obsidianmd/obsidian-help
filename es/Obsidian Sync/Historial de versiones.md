@@ -4,7 +4,7 @@ cssclasses:
   - soft-embed
 publish: true
 mobile: true
-description: Obsidian Sync mantiene un registro de todos los cambios realizados en tus notas y verifica regularmente si hay actualizaciones, creando nuevas versiones de tus notas.
+description: 'Obsidian Sync mantiene un registro de todos los cambios realizados en tus notas y verifica regularmente si hay actualizaciones, creando nuevas versiones de tus notas.'
 ---
 [[Introducción a Obsidian Sync|Obsidian Sync]] verifica regularmente si hay actualizaciones en tus [[Ajustes de Sync y sincronización selectiva|archivos sincronizados]], manteniendo un registro de cualquier cambio. Estos se almacenan como nuevas entradas en el [[#Historial de versiones]]. Esta información se puede acceder de varias formas:
 
@@ -43,10 +43,9 @@ El historial de sincronización aparecerá entonces en la [[Barra lateral|barra 
 
 **Móvil** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Abre la [[Menú de cinta]] ![[lucide-menu.svg#icon]].
-2. Abre la **Paleta de comandos**. ![[lucide-terminal.svg#icon]]
-3. Escribe "Sync".
-4. Selecciona la opción "Sync: Mostrar historial de sincronización".
+1. Desliza hacia abajo desde la parte superior de una nota para abrir la **Paleta de comandos**.
+2. Escribe "Sync".
+3. Selecciona la opción "Sync: Mostrar historial de sincronización".
 
 El historial de sincronización aparecerá entonces como una opción desplegable en la [[Barra lateral|barra lateral derecha]].
 
@@ -143,4 +142,4 @@ Obsidian Sync también lleva un registro de los cambios realizados en los ajuste
 4. Selecciona el botón **Vista** junto a **Historial de versiones de [[Configuración]]**.
 5. En la ventana emergente de **Archivo de [[Configuración]]**, elige un archivo de ajustes que desees ver.
 6. En la ventana de cambios, selecciona el botón **Restaurar**.
-7. Recarga o reinicia Obsidian para que el ajuste surta efecto. Para más detalles, consulta las instrucciones en [[Configurar Obsidian Sync#Ajustar la configuración de Obsidian Sync|Ajustar la configuración de Obsidian Sync]].
+7. Recarga o reinicia Obsidian para que el ajuste surta efecto. Para más detalles, consulta las instrucciones en [[Configurar Obsidian Sync#Ajustar los ajustes de Obsidian Sync|Ajustar la configuración de Obsidian Sync]].

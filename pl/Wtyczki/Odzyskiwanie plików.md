@@ -2,7 +2,7 @@
 permalink: plugins/file-recovery
 publish: true
 mobile: true
-description: 'Odzyskiwanie plików chroni Twoją pracę przed przypadkową utratą danych, automatycznie zapisując kopie zapasowe notatek w regularnych odstępach czasu.'
+description: 'Odzyskiwanie plików chroni twoją pracę przed przypadkową utratą danych, automatycznie zapisując kopie zapasowe notatek w regularnych odstępach czasu.'
 ---
 Odzyskiwanie plików to [[Wbudowane wtyczki|wbudowana wtyczka]], która chroni twoją pracę przed przypadkowym usunięciem, uszkodzeniem plików lub niechcianymi zmianami, automatycznie zapisując pełne kopie zapasowe notatek w regularnych odstępach czasu. Odzyskiwanie plików nie jest kompletnym rozwiązaniem do tworzenia kopii zapasowych — zalecamy również osobne [[Tworzenie kopii zapasowej plików Obsidian|tworzenie kopii zapasowych]] plików Obsidian.
 
@@ -19,7 +19,7 @@ Kopie zapasowe są przechowywane w [[Jak Obsidian przechowuje dane#Ustawienia gl
 
 1. Otwórz **[[Ustawienia]]**.
 2. Na panelu bocznym wybierz **Odzyskiwanie plików** w sekcji **Wbudowane wtyczki**.
-3. W sekcji **Kopie zapasowe** wybierz **Podgląd**.
+3. W sekcji **Kopie zapasowe** wybierz **Pokaż**.
 4. W polu nazwy pliku zacznij wpisywać nazwę pliku, który chcesz odzyskać — pojawi się lista sugestii.
 5. Wybierz plik, naciśnij Enter, a zobaczysz listę dostępnych kopii zapasowych.
 6. Wybierz kopię zapasową, którą chcesz przywrócić.
@@ -33,8 +33,8 @@ Kopie zapasowe są przechowywane w [[Jak Obsidian przechowuje dane#Ustawienia gl
 
 1. Otwórz **[[Ustawienia]]**.
 2. Na panelu bocznym wybierz **Odzyskiwanie plików** w sekcji **Wbudowane wtyczki**.
-3. W sekcji **Wyczyść historię** wybierz **Usuń**.
-4. Potwierdź, że chcesz usunąć wszystkie kopie zapasowe, klikając **Usuń**.
+3. W sekcji **Wyczyść historię** wybierz **Wyczyść**.
+4. Potwierdź, że chcesz usunąć wszystkie kopie zapasowe, klikając **Wyczyść**.
 
 ## Przechowywanie i wydajność
 

@@ -8,15 +8,15 @@ Utilisez Trouver et remplacer pour rechercher à l'intérieur de la note active.
 
 ## Ouvrir Trouver et remplacer
 
-- Pour chercher du texte dans la note active, ouvrez la [[Palette de commandes]] et sélectionnez **Rechercher dans le fichier courant**.
-- Pour chercher et remplacer du texte dans la note active, sélectionnez **Rechercher & remplacer dans le fichier courant** depuis la palette de commandes.
-- Vous pouvez aussi sélectionner **Plus d'options** ![[lucide-more-horizontal.svg#icon]] dans la note, puis sélectionner **Chercher...** ou **Remplacer...**. Voir [[Menu Plus d'options]].
+- Pour chercher du texte dans la note active, ouvrez la [[Palette de commandes]] et sélectionnez **Chercher dans la vue**.
+- Pour chercher et remplacer du texte dans la note active, sélectionnez **Chercher et remplacer dans la note** depuis la palette de commandes.
+- Vous pouvez aussi sélectionner **Plus d'options** ![[lucide-more-horizontal.svg#icon]] dans la note, puis sélectionner **Chercher dans la note**. Pour remplacer du texte depuis cette barre, sélectionnez **Chercher et remplacer** dans la barre de recherche, ou **Chercher ou remplacer** sur mobile. Voir [[Menu Plus d'options]].
 
 > [!tip]- Raccourcis clavier
 > Voici les raccourcis clavier par défaut.
 >
-> - `Ctrl+F` (Windows et Linux) ou `Command+F` (macOS) pour **Rechercher dans le fichier courant**.
-> - `Ctrl+H` (Windows et Linux) ou `Command+Option+F` (macOS) pour **Rechercher & remplacer dans le fichier courant**.
+> - `Ctrl+F` (Windows et Linux) ou `Command+F` (macOS) pour **Chercher dans la vue**.
+> - `Ctrl+H` (Windows et Linux) ou `Command+Option+F` (macOS) pour **Chercher et remplacer dans la note**.
 >
 > Vous pouvez les modifier dans [[Raccourcis clavier]].
 
@@ -26,6 +26,8 @@ Utilisez Trouver et remplacer pour rechercher à l'intérieur de la note active.
 2. Saisissez le texte que vous souhaitez rechercher.
 3. Sélectionnez **Précédent** ou **Suivant** pour naviguer entre les correspondances.
 4. Sélectionnez **Trouver tout** pour sélectionner toutes les correspondances dans la note active.
+
+La recherche ignore les accents, donc `cafe` trouve aussi `café`.
 
 ## Remplacer des correspondances
 

@@ -36,7 +36,7 @@ Afișează o bară de progres care arată cât din stocarea ta Sync este folosit
 > Poate dura până la 30 de minute pentru actualizarea utilizării curente, din cauza procesării pe partea de server.
 
 **Contactează asistența**  
-Oferă instrucțiuni despre cum să [[Ajutor și suport#Contact Obsidian support|contactezi asistența Obsidian]], inclusiv opțiuni pentru **Copiază informațiile de depanare** și **Trimite e-mail asistenței**.
+Oferă instrucțiuni despre cum să [[Ajutor și suport#Contactează asistența Obsidian|contactezi asistența Obsidian]], inclusiv opțiuni pentru **Copiază informațiile de depanare** și **Trimite e-mail asistenței**.
 
 ### Rezolvarea conflictelor
 
@@ -95,7 +95,7 @@ Pentru a elimina un director din lista de excluderi, selectează butonul ![[luci
 
 ##### Instantanee de recuperare a fișierelor
 
-Instantaneele din modulul [[Recuperare fișiere]] nu sunt sincronizate prin Obsidian Sync, deoarece instantaneele sunt păstrate în [[Cum stochează Obsidian datele#Global settings|setările globale]].
+Instantaneele din modulul [[Recuperare fișiere]] nu sunt sincronizate prin Obsidian Sync, deoarece instantaneele sunt păstrate în [[Cum stochează Obsidian datele#Setări globale|setările globale]].
 
 ##### Fișiere și directoare ascunse
 

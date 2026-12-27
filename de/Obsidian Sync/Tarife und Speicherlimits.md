@@ -50,7 +50,7 @@ Um mit einem neuen Remote-Tresor zu synchronisieren, folge diesen Schritten:
 
 1. Öffne **[[Einstellungen]] → Sync**.
 2. Wähle **Verwalten** neben **Remote-Tresor**.
-3. Wähle **Neuen Vault erstellen** und folge den Schritten zur Erstellung. Wenn du keine Vaults mehr zur Verfügung hast, musst du möglicherweise zuerst die Verbindung zum aktuellen Remote-Tresor [[Obsidian Sync einrichten#Verbindung zu einem Remote-Tresor trennen|trennen]] und diesen [[Obsidian Sync einrichten#Einen Remote-Tresor löschen|löschen]].
+3. Wähle **Neuen Vault erstellen** und folge den Schritten zur Erstellung. Wenn du keine Vaults mehr zur Verfügung hast, musst du möglicherweise zuerst die Verbindung zum aktuellen Remote-Tresor [[Obsidian Sync einrichten#Von einem Remote-Tresor trennen|trennen]] und diesen [[Obsidian Sync einrichten#Einen Remote-Tresor löschen|löschen]].
 4. Richte ausgeschlossene Dateien ein, bevor du die Synchronisierung mit dem neuen Remote-Tresor startest.
 5. Starte Obsidian neu, um deine Änderungen anzuwenden.
 6. Öffne **[[Einstellungen]] → Sync**.

@@ -245,3 +245,135 @@ translation=Cerințe
 [heading.skills/Privacy]
 original=Privacy
 translation=Confidențialitate
+
+[heading.connectors/Install]
+original=Install
+translation=Instalare
+
+[heading.connectors/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode și alți agenți
+
+[heading.connectors/Included skills]
+original=Included skills
+translation=Abilități incluse
+
+[heading.connectors/Requirements]
+original=Requirements
+translation=Cerințe
+
+[heading.connectors/Privacy]
+original=Privacy
+translation=Confidențialitate
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=Widgeturi
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=Captură vocală
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=Setări Captură vocală
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=Limbi acceptate
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=Widgeturi și plăcuțe Setări rapide
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=Destinații de captură
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=Șabloane pentru captură rapidă
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=Destinații
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=Personalizarea destinațiilor
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=Utilizarea unui șablon la partajare
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=Widgeturi pentru ecranul de blocare și Centrul de control
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=Widgeturi pentru ecranul de pornire
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=Personalizarea widgeturilor
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=Adaugă un widget
+
+[heading.keyboard/Editor toolbar]
+original=Editor toolbar
+translation=Bara de instrumente a editorului
+
+[heading.keyboard/Contextual options]
+original=Contextual options
+translation=Opțiuni contextuale
+
+[heading.keyboard/Customize the editor toolbar]
+original=Customize the editor toolbar
+translation=Personalizează bara de instrumente a editorului
+
+[heading.keyboard/Customize the command list]
+original=Customize the command list
+translation=Personalizează lista de comenzi
+
+[heading.keyboard/Switch keyboards]
+original=Switch keyboards
+translation=Comutare între tastaturi
+
+[heading.keyboard/Formatting keyboard]
+original=Formatting keyboard
+translation=Tastatura de formatare
+
+[heading.keyboard/Markdown Gamepad]
+original=Markdown Gamepad
+translation=Gamepad-ul Markdown
+
+[heading.keyboard/Select text]
+original=Select text
+translation=Selectează text
+
+[heading.keyboard/Edit tables]
+original=Edit tables
+translation=Editează tabele
+
+[heading.navigation/Header]
+original=Header
+translation=Antet
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=Bara de navigare
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=Bare laterale
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=Comutarea filelor
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=Comutatorul de file

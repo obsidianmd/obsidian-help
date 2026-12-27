@@ -15,8 +15,8 @@ original=Aliases
 translation=Àlies
 
 [file.android]
-original=Obsidian for Android
-translation=Obsidian per a Android
+original=Android
+translation=Android
 
 [file.appearance]
 original=Appearance
@@ -97,6 +97,10 @@ translation=Connectors de la comunitat
 [file.configuration-folder]
 original=Configuration folder
 translation=Carpeta de configuració
+
+[file.connectors]
+original=Connectors
+translation=Integracions
 
 [file.create-note]
 original=Create your first note
@@ -267,8 +271,12 @@ original=Download and install Obsidian
 translation=Baixa i instal·la Obsidian
 
 [file.ios]
-original=Obsidian for iOS and iPadOS
-translation=Obsidian per a iOS i iPadOS
+original=iOS and iPadOS
+translation=iOS i iPadOS
+
+[file.keyboard]
+original=Keyboard
+translation=Teclat
 
 [file.language]
 original=Language settings
@@ -301,6 +309,10 @@ translation=Menú de més opcions
 [file.multiple-cursors]
 original=Multiple cursors
 translation=Cursors múltiples
+
+[file.navigation]
+original=Navigation
+translation=Navegació
 
 [file.obsidian]
 original=About Obsidian
@@ -514,6 +526,10 @@ translation=Previsualitzacions d'enllaços a xarxes socials
 original=Troubleshoot Obsidian Publish
 translation=Resolució de problemes d'Obsidian Publish
 
+[file.quick-capture]
+original=Quick capture
+translation=Captura ràpida
+
 [file.refunds]
 original=Refund policy
 translation=Política de reemborsament
@@ -537,6 +553,10 @@ translation=Arca d'experimentació
 [file.settings]
 original=Settings
 translation=Configuració
+
+[file.share-sheet]
+original=Share sheet
+translation=Full de compartició
 
 [file.sidebar]
 original=Sidebar
@@ -722,6 +742,10 @@ translation=Resolució de problemes del Web Clipper
 original=Variables
 translation=Variables
 
+[file.widgets]
+original=Widgets
+translation=Widgets
+
 [file.workspace]
 original=Workspace
 translation=Espai de treball
@@ -773,6 +797,10 @@ translation=Llicències i pagament
 [folder.Linking notes and files]
 original=Linking notes and files
 translation=Enllaçar notes i fitxers
+
+[folder.Mobile]
+original=Mobile
+translation=Mòbil
 
 [folder.Obsidian]
 original=Obsidian

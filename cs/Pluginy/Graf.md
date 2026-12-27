@@ -4,9 +4,9 @@ publish: true
 mobile: true
 description: 'Zobrazení grafu je základní plugin, který umožňuje vizualizovat vztahy mezi poznámkami ve vašem trezoru.'
 ---
-Zobrazení grafu je [[Základní pluginy|základní plugin]], který vám umožňuje vizualizovat vztahy mezi poznámkami ve vašem trezoru.
+Zobrazení grafu je [[Základní pluginy|vestavěný plugin]], který vám umožňuje vizualizovat vztahy mezi poznámkami ve vašem trezoru.
 
-Pro otevření zobrazení grafu klikněte na **Otevřít graf** v [[Postranní panel nástrojů|postranním panelu nástrojů]].
+Pro otevření zobrazení grafu otevřete [[Paleta příkazů|paletu příkazů]] a spusťte příkaz **Graf: Otevřít graf**.
 
 - Kruhy představují poznámky, neboli _uzly_.
 - Čáry představují [[Interní odkazy]] mezi dvěma uzly.
@@ -17,7 +17,7 @@ Pro interakci s poznámkami v grafu:
 
 - Najeďte na libovolný kruh pro zvýraznění spojení dané poznámky.
 - Klikněte na poznámku v grafu pro její otevření.
-- Klikněte pravým tlačítkem na poznámku pro otevření kontextového menu s dostupnými akcemi.
+- Klikněte pravým tlačítkem na poznámku pro otevření kontextové nabídky s dostupnými akcemi.
 
 Pro navigaci v grafu:
 
@@ -37,7 +37,7 @@ Klikněte na **Obnovit výchozí nastavení** v pravém horním rohu panelu nast
 Tato sekce ovládá, které uzly se zobrazí v grafu.
 
 - **Hledat soubory** umožňuje filtrovat poznámky na základě vyhledávacího výrazu. Pro informace o pokročilejších vyhledávacích výrazech se podívejte na [[Hledat]].
-- **Tagy** přepíná zobrazení štítků v grafu.
+- **Štítky** přepíná zobrazení štítků v grafu.
 - **Přílohy** přepíná zobrazení příloh v grafu.
 - **Jenom existující soubory** přepíná zobrazení pouze poznámek, které existují ve vašem trezoru. Protože poznámka nemusí existovat, aby na ni bylo možné odkazovat, tato možnost pomáhá omezit graf na poznámky, které skutečně máte ve svém trezoru.
 - **Sirotci** přepíná zobrazení poznámek bez jakýchkoli odkazů.

@@ -23,15 +23,15 @@ Jeśli chcesz zaproponować funkcję w Obsidian, przejdź do [Feature requests](
 
 Jeśli chcesz zgłosić błąd w Obsidian, przejdź do [Bug reports](https://forum.obsidian.md/c/bug-reports/7). Zgłoszenia błędów są przenoszone do [Bug graveyard](https://forum.obsidian.md/c/bug-graveyard/12) po ich rozwiązaniu.
 
-### Zbieranie informacji debugowania
+### Zbieranie informacji diagnostycznych
 
-Gdy napotkasz błąd lub potrzebujesz pomocy od [[#Kontakt ze wsparciem Obsidian|wsparcia Obsidian]], dostarczenie informacji debugowania może być bardzo pomocne. Oto jak je uzyskać:
+Gdy napotkasz błąd lub potrzebujesz pomocy od [[#Kontakt z pomocą techniczną Obsidian|pomocy technicznej Obsidian]], dostarczenie informacji diagnostycznych może być bardzo pomocne. Oto jak je uzyskać:
 
 1. Otwórz [[Paleta poleceń|paletę poleceń]].
 2. Wpisz **Pokaż informacje diagnostyczne**.
 3. Wybierz podświetloną opcję **Pokaż informacje diagnostyczne**.
 4. Wybierz **Kopiuj do schowka**.
-5. Wklej skopiowane informacje do zgłoszenia błędu lub e-maila do wsparcia Obsidian.
+5. Wklej skopiowane informacje do zgłoszenia błędu lub e-maila do pomocy technicznej Obsidian.
 
 ### Sprawdzanie czasu uruchamiania
 
@@ -51,7 +51,7 @@ Dodatkowo możesz włączyć opcję **Powiadamiaj, gdy uruchamianie trwa dłuże
 
 ### Przechwytywanie logów konsoli
 
-Gdy musisz zgłosić błąd związany z wtyczką Obsidian lub gdy [[#Kontakt ze wsparciem Obsidian|wsparcie Obsidian]] prosi cię o dostarczenie informacji z logów, może być konieczne uzyskanie dostępu do konsoli Obsidian z poziomu aplikacji. Oto jak to zrobić w zależności od systemu operacyjnego:
+Gdy musisz zgłosić błąd związany z wtyczką Obsidian lub gdy [[#Kontakt z pomocą techniczną Obsidian|pomoc techniczna Obsidian]] prosi cię o dostarczenie informacji z logów, może być konieczne uzyskanie dostępu do konsoli Obsidian z poziomu aplikacji. Oto jak to zrobić w zależności od systemu operacyjnego:
 
 - **Windows/Linux**: `Ctrl+Shift+I`
 - **macOS**: `Command+Option+I`
@@ -66,16 +66,16 @@ Po otwarciu konsoli deweloperskiej:
 3. Wybierz jeden z czerwonych komunikatów o błędach.
 4. Wybierz opcję **Zapisz jako...** Spowoduje to zapisanie wszystkich błędów z konsoli.
 5. Zapisz plik logu na swoim urządzeniu.
-6. Dołącz plik logu do zgłoszenia błędu lub e-maila do wsparcia Obsidian.
+6. Dołącz plik logu do zgłoszenia błędu lub e-maila do pomocy technicznej Obsidian.
 
 ![[help-support-console-menu.png#interface|600]]
 
 > [!warning]+ Dostęp do konsoli na urządzeniach mobilnych
 > Urządzenia mobilne i tablety mają ograniczony dostęp do konsoli deweloperskiej. Dla tych użytkowników zalecamy korzystanie z wtyczki społeczności [Logstravaganza](https://community.obsidian.md/plugins/logstravaganza), która automatycznie generuje dane logów konsoli w notatce Markdown.
 
-### Kontakt ze wsparciem Obsidian
+### Kontakt z pomocą techniczną Obsidian
 
-Obsidian oferuje wsparcie przez e-mail wyłącznie w sprawie zapytań dotyczących [[Licencja komercyjna|licencji komercyjnych]], konta, płatności i usług dodatkowych ([[Wprowadzenie do Obsidian Sync|Obsidian Sync]] i [[Wprowadzenie do Obsidian Publish|Obsidian Publish]]). Jeśli potrzebujesz pomocy w którejkolwiek z tych kwestii, [napisz do zespołu Obsidian](mailto:support@obsidian.md).
+Obsidian oferuje pomoc techniczną przez e-mail wyłącznie w sprawie zapytań dotyczących [[Licencja komercyjna|licencji komercyjnych]], konta, płatności i usług dodatkowych ([[Wprowadzenie do Obsidian Sync|Obsidian Sync]] i [[Wprowadzenie do Obsidian Publish|Obsidian Publish]]). Jeśli potrzebujesz pomocy w którejkolwiek z tych kwestii, [napisz do zespołu Obsidian](mailto:support@obsidian.md).
 
 ## Zgłaszanie problemów z bezpieczeństwem
 

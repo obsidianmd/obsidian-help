@@ -15,7 +15,7 @@ Importer este un [[Module comunitare|modul comunitar]] oficial realizat de echip
 
 ## Instalează Importer
 
-1. Urmează instrucțiunile din [[Module comunitare#Instalează un modul comunitar]]
+1. Urmează instrucțiunile din [[Module comunitare#Instalați un modul al comunității]]
 2. Descarcă și activează [Importer](obsidian://show-plugin?id=obsidian-importer) din listă
 
 

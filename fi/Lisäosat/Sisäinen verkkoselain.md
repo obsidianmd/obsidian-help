@@ -25,4 +25,4 @@ Jos käytät kolmannen osapuolen Obsidian-lisäosia, suosittelemme käyttämää
 
 Sisäinen verkkoselain perustuu samaan [Chromium](https://developer.chrome.com/docs/apps/reference/webviewTag)-ominaisuuteen, joka mahdollistaa verkkosivujen upottamisen [[Canvas]]-tiedostoihin. Sisäinen verkkoselain on [riippumattomasti auditoitu](https://obsidian.md/blog/cure53-second-client-audit/) sen varmistamiseksi, että se on toteutettu turvallisesti.
 
-Obsidianin lisäosat [[Lisäosien turvallisuus#Lisäosien ominaisuudet|eivät ole hiekkalaatikossa]] ja niillä on laajat hallintaoikeudet sovellukseen. Tämä suunnittelu mahdollistaa tehokkaat toiminnot, mutta tuo mukanaan myös tietoturvakompromisseja. Kun Obsidian on käynnissä, kolmannen osapuolen lisäosilla on täysi pääsy sisäisen verkkoselaimen evästeisiin.
+Obsidianin lisäosat [[Lisäosien turvallisuus#Lisäosien valtuudet|eivät ole hiekkalaatikossa]] ja niillä on laajat hallintaoikeudet sovellukseen. Tämä suunnittelu mahdollistaa tehokkaat toiminnot, mutta tuo mukanaan myös tietoturvakompromisseja. Kun Obsidian on käynnissä, kolmannen osapuolen lisäosilla on täysi pääsy sisäisen verkkoselaimen evästeisiin.

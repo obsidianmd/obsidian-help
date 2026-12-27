@@ -45,10 +45,9 @@ Istoricul de sincronizare va apărea apoi în [[Bara laterală|bara laterală di
 
 **Mobil** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Deschide [[Panglică|Panglica]] ![[lucide-menu.svg#icon]].
-2. Deschide **Paleta de comenzi**. ![[lucide-terminal.svg#icon]]
-3. Tastează „Sync”.
-4. Selectează opțiunea „Sync: Show Sync history”.
+1. Glisează în jos din partea de sus a unei note pentru a deschide **Paleta de comenzi**.
+2. Tastează „Sync”.
+3. Selectează opțiunea „Sync: Show Sync history”.
 
 Istoricul de sincronizare va apărea apoi ca o opțiune derulantă în [[Bara laterală|bara laterală din dreapta]].
 

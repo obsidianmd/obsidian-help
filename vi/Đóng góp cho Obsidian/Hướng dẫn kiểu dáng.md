@@ -346,7 +346,7 @@ Bao gồm biểu tượng và hình ảnh khi chúng giúp giải thích những
 
 Biểu tượng [Lucide](https://lucide.dev/icons/) và biểu tượng tùy chỉnh của Obsidian có thể được sử dụng cùng với các phần tử chi tiết để cung cấp biểu diễn trực quan của một tính năng.
 
-**Ví dụ:** Trong [[Trình khám phá tệp]], chọn **Thư mục mới** ![[lucide-folder-plus.svg#icon]] để tạo một thư mục.
+**Ví dụ:** Trong [[Trình quản lý tệp|Trình khám phá tệp]], chọn **Thư mục mới** ![[lucide-folder-plus.svg#icon]] để tạo một thư mục.
 
 **Hướng dẫn cho biểu tượng**
 

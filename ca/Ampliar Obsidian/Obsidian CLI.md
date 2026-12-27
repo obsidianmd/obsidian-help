@@ -30,7 +30,7 @@ La CLI d'Obsidian admet tant ordres individuals com una interfície d'usuari de 
 > [!info] L'aplicació Obsidian ha d'estar en execució
 > La CLI d'Obsidian requereix que l'aplicació Obsidian estigui en execució. Si Obsidian no s'està executant, la primera ordre que executis iniciarà Obsidian.
 >
-> Vols sincronitzar sense l'aplicació d'escriptori? Consulta [[Sync sense interfície|Obsidian sense interfície]].
+> Vols sincronitzar sense l'aplicació d'escriptori? Consulta [[Obsidian Headless|Obsidian sense interfície]].
 
 ### Executar una ordre
 
@@ -534,7 +534,7 @@ inline             # afegeix sense salt de línia
 
 ### `move`
 
-Mou o canvia el nom d'un fitxer (per defecte: fitxer actiu). Això actualitzarà automàticament els [[Enllaços interns|enllaços interns]] si està activat a la [[Configuració#Sempre actualitza els enllaços interns|configuració de la cambra forta]].
+Mou o canvia el nom d'un fitxer (per defecte: fitxer actiu). Això actualitzarà automàticament els [[Enllaços interns|enllaços interns]] si està activat a la [[Configuració#Actualitza automàticament els enllaços interns|configuració de la cambra forta]].
 
 ```bash
 file=<name>        # nom del fitxer
@@ -544,7 +544,7 @@ to=<path>          # (required) carpeta o ruta de destinació
 
 ### `rename`
 
-Canvia el nom d'un fitxer (per defecte: fitxer actiu). L'extensió del fitxer es conserva automàticament si s'omet del nou nom. Utilitza [[#`move`|move]] per canviar el nom i moure un fitxer alhora. Això actualitzarà automàticament els [[Enllaços interns|enllaços interns]] si està activat a la [[Configuració#Sempre actualitza els enllaços interns|configuració de la cambra forta]].
+Canvia el nom d'un fitxer (per defecte: fitxer actiu). L'extensió del fitxer es conserva automàticament si s'omet del nou nom. Utilitza [[#`move`|move]] per canviar el nom i moure un fitxer alhora. Això actualitzarà automàticament els [[Enllaços interns|enllaços interns]] si està activat a la [[Configuració#Actualitza automàticament els enllaços interns|configuració de la cambra forta]].
 
 ```bash
 file=<name>        # nom del fitxer

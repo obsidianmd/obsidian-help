@@ -58,6 +58,16 @@ También puedes incrustar una imagen alojada externamente usando un enlace Markd
 
 ![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
 
+### Invertir una imagen en modo oscuro
+
+Añade `#invert` al destino del enlace para invertir los colores de una imagen en modo oscuro. Esto mantiene legible la tinta negra sobre un fondo transparente, como en un dibujo o diagrama.
+
+```md
+![[Drawing.png#invert]]
+```
+
+Para también establecer el ancho, añádelo después de `#invert`. Por ejemplo, `![[Drawing.png#invert|300]]`.
+
 ## Incrustar un archivo de audio en una nota
 
 Para incrustar un archivo de audio:

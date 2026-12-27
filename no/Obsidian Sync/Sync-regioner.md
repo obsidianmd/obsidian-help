@@ -25,7 +25,7 @@ På hver enhet som bruker fjernhvelvet, åpne **[[Innstillinger]] → Sync** og 
 - **Ekskluderte mapper**
 - Enhetsspesifikke innstillinger, som **Enhetsnavn** og **Konfliktløsning**
 
-Se [[Sync-innstillinger og selektiv synkronisering]] for hva hver innstilling gjør og hvilke som er aktivert som standard.
+Se [[Synkroniseringsinnstillinger og selektiv synkronisering|Sync-innstillinger og selektiv synkronisering]] for hva hver innstilling gjør og hvilke som er aktivert som standard.
 
 ## Endre Sync-region
 

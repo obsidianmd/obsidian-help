@@ -11,7 +11,7 @@ Dit team kan hente Obsidian fra vores [Hent-side](https://obsidian.md/download).
 
 > [!tip] For Windows-brugere, der har brug for et systeminstallationsprogram, inkluderer den universelle `.exe` muligheden for at installere Obsidian for alle brugere.
 
-Hvis automatiske opdateringer er aktiveret i applikationen, vil fremtidige versioner automatisk blive installeret, når brugerne genstarter Obsidian. Derudover anbefaler vi periodisk at udføre [[Opdatér Obsidian#Installationsprogramopdateringer|installationsprogramopdateringer]] for at modtage de seneste opdateringer til Electron-frameworket, herunder sikkerhedsrettelser.
+Hvis automatiske opdateringer er aktiveret i applikationen, vil fremtidige versioner automatisk blive installeret, når brugerne genstarter Obsidian. Derudover anbefaler vi periodisk at udføre [[Opdatér Obsidian#Opdatering af installationsfunktionen|installationsprogramopdateringer]] for at modtage de seneste opdateringer til Electron-frameworket, herunder sikkerhedsrettelser.
 
 Hvis du vil vide, hvordan du begrænser netværksadgang til Obsidian under denne proces, kan du gennemgå [[Sikkerhedsovervejelser for teams#Netværk og adgang|netværk og adgang]].
 
@@ -23,7 +23,7 @@ For sikkerhedsrelaterede spørgsmål vedrørende disse emner, se venligst [[Sikk
 
 ### Konfigurationsmapper
 
-[[Konfigurationsmappe|Konfigurationsmappen]] er det sted, hvor en Obsidian-[[Ordliste#Boks|boks]] gemmer sine applikationsindstillinger. Som standard hedder denne mappe `.obsidian`, men du har fleksibiliteten til at [[Konfigurationsmappe#Skift din konfigurationsmappe|ændre konfigurationsmappens]] navn efter dine præferencer.
+[[Konfigurationsmappe|Konfigurationsmappen]] er det sted, hvor en Obsidian-[[Ordliste#Boks|boks]] gemmer sine applikationsindstillinger. Som standard hedder denne mappe `.obsidian`, men du har fleksibiliteten til at [[Konfigurationsmappe#Skift konfigurationsmappe|ændre konfigurationsmappens]] navn efter dine præferencer.
 
 Vi anbefaler at oprette en standardiseret skabelon af konfigurationsmappen, der kan udrulles på tværs af dit teams enheder.
 

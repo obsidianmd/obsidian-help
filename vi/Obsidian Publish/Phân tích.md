@@ -12,7 +12,7 @@ permalink: publish/analytics
 
 Để kích hoạt Google Analytics cho trang Obsidian Publish của bạn:
 
-1. Trong thanh công cụ, ở bên trái cửa sổ ứng dụng, nhấp vào **Xuất bản thay đổi** ![[lucide-send.svg#icon]].
+1. Mở [[Khay lệnh]] và chạy lệnh **Xuất bản: Xuất bản các thay đổi...**.
 2. Trong hộp thoại **Xuất bản thay đổi**, nhấp vào **Thay đổi cài đặt trang web** ![[lucide-cog.svg#icon]].
 3. Trong **Mã theo dõi Google Analytics**, nhập mã theo dõi của bạn.
 

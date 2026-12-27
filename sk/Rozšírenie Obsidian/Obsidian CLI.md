@@ -534,7 +534,7 @@ inline             # vložiť bez nového riadku
 
 ### `move`
 
-Presunutie alebo premenovanie súboru (predvolené: aktívny súbor). Toto automaticky aktualizuje [[Interné odkazy|interné odkazy]], ak je to zapnuté vo vašich [[Nastavenia#Vždy aktualizovať interné odkazy|nastaveniach trezoru]].
+Presunutie alebo premenovanie súboru (predvolené: aktívny súbor). Toto automaticky aktualizuje [[Interné odkazy|interné odkazy]], ak je to zapnuté vo vašich [[Nastavenia#Automaticky aktualizovať interné odkazy|nastaveniach trezoru]].
 
 ```bash
 file=<name>        # názov súboru
@@ -544,7 +544,7 @@ to=<path>          # (required) cieľový priečinok alebo cesta
 
 ### `rename`
 
-Premenovanie súboru (predvolené: aktívny súbor). Prípona súboru sa zachová automaticky, ak je vynechaná z nového názvu. Použite [[#`move`|move]] na premenovanie a presunutie súboru naraz. Toto automaticky aktualizuje [[Interné odkazy|interné odkazy]], ak je to zapnuté vo vašich [[Nastavenia#Vždy aktualizovať interné odkazy|nastaveniach trezoru]].
+Premenovanie súboru (predvolené: aktívny súbor). Prípona súboru sa zachová automaticky, ak je vynechaná z nového názvu. Použite [[#`move`|move]] na premenovanie a presunutie súboru naraz. Toto automaticky aktualizuje [[Interné odkazy|interné odkazy]], ak je to zapnuté vo vašich [[Nastavenia#Automaticky aktualizovať interné odkazy|nastaveniach trezoru]].
 
 ```bash
 file=<name>        # názov súboru
@@ -723,7 +723,7 @@ id=<id>            # (required) ID pluginu
 
 ## Vlastnosti
 
-Príkazy súvisiace s [[Vlastnosti|Vlastnosťami]].
+Príkazy súvisiace s [[Úprava a formátovanie/Vlastnosti|Vlastnosťami]].
 
 ### `aliases`
 
@@ -1088,7 +1088,7 @@ task daily line=3 done            # Označiť úlohu dennej poznámky ako dokon�
 
 ## Šablóny
 
-Príkazy pre [[Šablóny]].
+Príkazy pre [[Pluginy/Šablóny|Šablóny]].
 
 ### `templates`
 

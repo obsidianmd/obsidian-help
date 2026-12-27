@@ -53,7 +53,7 @@ Para usar uno de los temas de la comunidad en tu sitio:
 
 **Notas:**
 
-- Si el estilo no se actualiza en unos minutos, intenta limpiar la caché de tu navegador.
+- Si el estilo no se actualiza en unos minutos, intenta actualizar la caché de tu navegador.
 - Puedes cambiar entre modo claro y oscuro en las [[Gestionar sitios#Ver opciones del sitio|opciones del sitio]].
 - Muchos temas de la comunidad usan **Style Settings** para estilos personalizados, pero estos ajustes no funcionan en Obsidian Publish.
 
@@ -62,7 +62,7 @@ Para usar uno de los temas de la comunidad en tu sitio:
 
 ## Habilitar características de la interfaz
 
-Puedes activar o desactivar varias características de la interfaz para tu sitio, como la vista de gráfico o una tabla de contenidos.
+Puedes activar o desactivar varias características de la interfaz para tu sitio, como la vista de grafo o una tabla de contenidos.
 
 Explora las características de interfaz disponibles en las secciones **Experiencia de lectura** y **Componentes** en las [[Gestionar sitios#Ver opciones del sitio|opciones del sitio]].
 
@@ -72,7 +72,7 @@ Dentro de Obsidian Publish, tienes la capacidad de personalizar el orden de nave
 
 #### Acceder a las opciones de personalizar navegación
 
-1. En la [[Menú de cinta]], selecciona **Publicar cambios** ![[lucide-send.svg#icon]] o abre la [[Paleta de comandos]] y escribe **Publish: Publicar cambios...**
+1. Abre la [[Paleta de comandos]] y ejecuta **Publicar: Publicar cambios...**.
 2. En el diálogo **Publicar cambios**, selecciona **Cambiar ajustes de sitio** ![[lucide-cog.svg#icon]].
 3. En **Ajustes de componentes**, junto a **Personalizar navegación**, selecciona el botón **Administrar**.
 

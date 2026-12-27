@@ -10,33 +10,33 @@ Aquesta pàgina explica com gestionar el contingut publicat. Per aprendre a pers
 
 - Un compte d'Obsidian. Si no en tens un, [registra't ara](https://obsidian.md/auth?returnto=%2Faccount%2Fpublish#signup).
 - Una subscripció activa a Obsidian Publish. Si no en tens una, subscriu-te des del [tauler del teu compte](https://obsidian.md/account/publish).
-- El connector principal **Publish** està [[Configura Obsidian Publish#Habilitar Obsidian Publish|activat]].
-- S'ha creat un [[Gestionar llocs#Crear un lloc nou|lloc Publish]].
+- El connector bàsic **Publica** està [[Configura Obsidian Publish#Activa Obsidian Publish|activat]].
+- S'ha creat un [[Gestionar llocs#Crear un nou lloc|lloc Publish]].
 
 ## Publicar notes
 
-1. A la **Cinta**, selecciona **Publica els canvis** ![[lucide-send.svg#icon]].
+1. Obre la [[Paleta d'ordres]] i executa **Publica: Publica els canvis...**.
 2. Al diàleg **Publica els canvis**, selecciona **NOU** per veure totes les notes no publicades.
 3. Selecciona les notes que vols publicar.
 4. Selecciona **Publica**.
 
 ## Despublicar notes
 
-Les notes es mantenen a la teva cambra forta local fins i tot després de despublicar-les.
+Les notes es mantenen a la teva arca local fins i tot després de despublicar-les.
 
-1. A la **Cinta**, selecciona **Publica els canvis** ![[lucide-send.svg#icon]].
+1. Obre la [[Paleta d'ordres]] i executa **Publica: Publica els canvis...**.
 2. Al diàleg **Publica els canvis**, selecciona **SENSE CANVIS** per veure totes les notes publicades.
 3. Selecciona les notes que vols despublicar.
 4. Selecciona **Publica**.
 
 ## Actualitzar una nota publicada
 
-1. A la **Cinta**, selecciona **Publica els canvis** ![[lucide-send.svg#icon]].
-2. Al diàleg **Publica els canvis**, selecciona **CANVIS** per veure totes les notes modificades des de l'última publicació.
+1. Obre la [[Paleta d'ordres]] i executa **Publica: Publica els canvis...**.
+2. Al diàleg **Publica els canvis**, selecciona **MODIFICATS** per veure totes les notes modificades des de l'última publicació.
 3. Selecciona les notes que vols actualitzar.
 4. Selecciona **Publica**.
 
-> [!hint] L'eliminació de notes renomenades o suprimides i imatges de Publish es fa en aquest pas. Has de seleccionar manualment la casella de selecció per eliminar aquestes dades, ja que no se selecciona automàticament per seguretat.
+> [!hint] En aquest pas se suprimeixen de Publish les notes i les imatges que s'han suprimit o que han canviat de nom. Has de seleccionar manualment la casella de selecció per eliminar aquestes dades, ja que no se selecciona automàticament per seguretat.
 
 ## Publicar dades enllaçades
 
@@ -54,7 +54,7 @@ Estableix `publish: true` a les [[Propietats]] d'una nota per incloure-la autom�
 
 També pots seleccionar automàticament notes i imatges enllaçades en carpetes específiques afegint-les com a carpetes **Incloses**:
 
-1. A la **Cinta**, selecciona **Publica els canvis** ![[lucide-send.svg#icon]] o obre la [[Paleta d'ordres]] i escriu **Publish: Publica els canvis...**.
+1. Obre la [[Paleta d'ordres]] i executa **Publica: Publica els canvis...**.
 2. Selecciona la icona **Gestiona els filtres de publicació** ![[lucide-filter.svg#icon]].
 3. A la secció **Carpetes incloses**, selecciona **Gestionar**.
 4. Escull les carpetes que vols incloure des del suggeridor.
@@ -67,12 +67,12 @@ Per ignorar una nota a Obsidian Publish, estableix `publish: false` a les [[Prop
 
 També pots ignorar automàticament notes i imatges en carpetes específiques afegint-les com a carpetes **Excloses**:
 
-1. A la **Cinta**, selecciona **Publica els canvis** ![[lucide-send.svg#icon]] o obre la [[Paleta d'ordres]] i escriu **Publish: Publica els canvis...**.
+1. Obre la [[Paleta d'ordres]] i executa **Publica: Publica els canvis...**.
 2. Selecciona la icona **Gestiona els filtres de publicació** ![[lucide-filter.svg#icon]].
 3. A la secció **Carpetes excloses**, selecciona **Gestionar**.
 4. Escull les carpetes que vols excloure des del suggeridor.
 5. La carpeta s'afegeix a la llista d'excloses.
 6. Selecciona **Fet** quan hagis acabat.
 
-> [!note] `publish: true` sobreescriu les carpetes excloses
+> [!note] `publish: true` té prioritat sobre les carpetes excloses
 > Si un fitxer té `publish: true`, es publicarà igualment encara que estigui en una carpeta o filtre exclòs. Això és perquè `publish: true` ofereix un control més específic.

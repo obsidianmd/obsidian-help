@@ -37,6 +37,6 @@ Voordat je verdergaat, maak een [[Back-up maken van je Obsidian-bestanden|back-u
 3. Klik op **Kluis upgraden**. Deze optie is alleen zichtbaar als er een upgrade beschikbaar is voor je externe kluis.
 4. Controleer je back-ups nogmaals en klik op **Doorgaan**.
 5. Voer bij **Kluisnaam** de naam in van de externe kluis.
-6. Kies bij **Regio** je server[[Obsidian Sync instellen#Regionale sync-servers|regio]] voor je externe kluis.
+6. Kies bij **Regio** je server[[Obsidian Sync instellen#Regionale synchronisatieservers|regio]] voor je externe kluis.
 7. Kies bij **Wachtwoord voor versleuteling** een wachtwoord voor je kluis. Dit maakt een end-to-end versleutelde kluis aan. Het kluiswachtwoord staat los van je Obsidian-account en kan voor elk van je kluizen verschillend zijn. Zie [[Beveiliging en privacy]] voor meer informatie.
 8. Nadat je je gegevens opnieuw hebt geüpload met de nieuwe versleuteling, maak je opnieuw verbinding met de nieuwe Sync-kluis op je andere apparaten.

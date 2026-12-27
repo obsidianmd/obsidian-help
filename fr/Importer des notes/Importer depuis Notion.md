@@ -24,23 +24,23 @@ Pour accéder à vos données Notion via l'API, vous avez besoin d'un jeton d'ac
 Le jeton est une longue chaîne de chiffres et de lettres commençant généralement par `ntn_...` qui vous permettra de télécharger vos données depuis Notion.
 
 1. Connectez-vous à votre tableau de bord [Notion Connections](https://app.notion.com/developers/connections).
-2. Choisissez **New connection**.
+2. Choisissez **Nouvelle connexion**.
 	1. Donnez un nom à votre connexion, par ex. « Personnel ». N'importe quel nom peut être utilisé.
-	2. Choisissez **Access token** comme méthode d'authentification.
-	3. Choisissez l'espace de travail que vous souhaitez exporter comme **Installable in**.
+	2. Choisissez **Jeton d'accès** comme méthode d'authentification.
+	3. Sélectionnez l'espace de travail que vous souhaitez exporter dans **Installable dans**.
 
 ![[notion-integration.png#interface]]
 
-3. Cliquez sur **Create connection**.
-4. Dans l'onglet **Configuration**, votre jeton API est accessible dans le champ **Access token**.
-5. Sélectionnez **Show** puis **Copy**.
+3. Cliquez sur **Créer la connexion**.
+4. Dans l'onglet **Configuration**, votre jeton API est accessible dans le champ **Jeton d'accès**.
+5. Sélectionnez **Afficher** puis **Copier**.
 6. Enregistrez le jeton dans un endroit sûr comme votre gestionnaire de mots de passe.
 
 ![[notion-token.png#interface]]
 
 Ensuite, donnez à votre connexion l'accès aux pages et bases de données Notion que vous souhaitez importer.
 
-1. Allez dans l'onglet **Content access** de la connexion que vous venez de créer.
+1. Allez dans l'onglet **Accès au contenu** de la connexion que vous venez de créer.
 2. Ajoutez les pages et bases de données que vous souhaitez importer.
 
 ![[notion-content.png#interface]]
@@ -54,13 +54,13 @@ Vous aurez besoin du module officiel Obsidian [[Importer]], que vous pouvez [ins
 1. Ouvrez les **[[Paramètres]]**.
 2. Allez dans **Modules complémentaires** et [installez Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Activez le module Importer.
-4. Ouvrez le module **Importer** via la palette de commandes ou l'icône du ruban.
-5. Sous **File format**, sélectionnez **Notion (API)**.
-6. Sous **API token**, cliquez sur **Lier...** pour ajouter un nouveau secret. Pour l'**id**, donnez-lui un nom comme `notion`, et pour le **Secret**, collez votre **Access token** depuis Notion.
-7. Cliquez sur **Load** pour choisir les bases de données et pages que vous souhaitez importer.
+4. Ouvrez Importer dans les paramètres ou depuis la [[Palette de commandes]].
+5. Sous **Format de fichier**, sélectionnez **Notion (API)**.
+6. Sous **Jeton API**, cliquez sur **Lier...** pour ajouter un nouveau secret. Pour l'**ID**, donnez-lui un nom comme `notion`, et pour le **Secret**, collez votre **Jeton d'accès** depuis Notion.
+7. Cliquez sur **Charger** pour choisir les bases de données et pages que vous souhaitez importer.
 8. Vérifiez et modifiez les options d'import.
-9. Sélectionnez **Import** pour examiner le modèle généré et prévisualiser des exemples de vos pages.
-10. Sélectionnez **Import** à nouveau et attendez que l'import soit terminé.
+9. Sélectionnez **Importer** pour examiner le modèle généré et prévisualiser des exemples de vos pages.
+10. Sélectionnez **Importer** à nouveau et attendez que l'import soit terminé.
 
 ### Limitations
 
@@ -90,13 +90,13 @@ L'import par fichier est une méthode alternative pour importer vos données Not
 
 Pour préparer vos données à l'import, vous devrez exporter l'ensemble de votre espace de travail en utilisant le format d'export HTML de Notion. Nous vous recommandons de ne pas utiliser l'export Markdown de Notion car il omet des données importantes. Vous devez avoir un accès administrateur à l'espace de travail Notion pour exporter tout le contenu de l'espace de travail.
 
-1. Allez dans **Settings** en haut de la barre latérale de Notion.
-2. Sous **Workspace**, sélectionnez **General**.
-3. Trouvez et sélectionnez **Export all workspace content**.
-4. Sous **Export format**, sélectionnez **HTML**.
-5. Choisissez **Include everything**.
-6. Activez **Create folders for subpages**.
-7. Vous recevrez un fichier `.zip` par adresse électronique ou directement dans le navigateur.
+1. Allez dans **Paramètres** en haut de la barre latérale de Notion.
+2. Sous **Espace de travail**, sélectionnez **Général**.
+3. Trouvez et sélectionnez **Exporter tout le contenu de l'espace de travail**.
+4. Sous **Format d'export**, sélectionnez **HTML**.
+5. Choisissez **Tout inclure**.
+6. Activez **Créer des dossiers pour les sous-pages**.
+7. Vous recevrez un fichier `.zip` par courrier électronique ou directement dans le navigateur.
 
 ![[notion-export.png#interface]]
 
@@ -109,13 +109,13 @@ Vous aurez besoin du module officiel Obsidian [[Importer]], que vous pouvez [ins
 1. Ouvrez les **[[Paramètres]]**.
 2. Allez dans **Modules complémentaires** et [installez Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Activez le module Importer.
-4. Ouvrez le module **Importer** via la palette de commandes ou l'icône du ruban.
-5. Sous **File format**, sélectionnez **Notion (.zip)**.
+4. Ouvrez Importer dans les paramètres ou depuis la [[Palette de commandes]].
+5. Sous **Format de fichier**, sélectionnez **Notion (.zip)**.
 6. Choisissez le fichier `.zip` contenant les fichiers Notion que vous souhaitez importer. *Il est recommandé d'importer tout votre Notion en une seule fois afin que les liens internes puissent être correctement réconciliés.*
 7. _Facultativement_, sélectionnez un dossier pour l'import. Vos pages et bases de données Notion seront imbriquées dans ce dossier.
-8. Activez **Save parent pages in subfolders** pour conserver la structure Notion. *Notez que dans Notion vous pouvez écrire du contenu dans des dossiers, ce qui n'est pas possible dans Obsidian : ces pages seront ajoutées comme sous-page dans le dossier.*
-9. Sélectionnez **Import** pour examiner le modèle généré et prévisualiser des exemples de vos pages.
-10. Sélectionnez **Import** à nouveau et attendez que l'import soit terminé.
+8. Activez **Sauvegarder les pages parentes dans des sous-dossiers** pour conserver la structure Notion. *Notez que dans Notion vous pouvez écrire du contenu dans des dossiers, ce qui n'est pas possible dans Obsidian : chacune de ces pages sera ajoutée comme sous-page dans le dossier.*
+9. Sélectionnez **Importer** pour examiner le modèle généré et prévisualiser des exemples de vos pages.
+10. Sélectionnez **Importer** à nouveau et attendez que l'import soit terminé.
 
 ### Dépannage
 

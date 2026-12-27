@@ -239,7 +239,7 @@ Baser anvender tre egenskabstyper:
 
 ### Noteegenskaber
 
-[[Egenskaber|Noteegenskaber]] er kun tilgængeligt for Markdown filer, og er gemt i starten af en note i YAML format. Disse egenskaber kan tilgås ved at anvende formatet `note.author` eller forkortet `author`.
+[[Redigering og formatering/Egenskaber|Noteegenskaber]] er kun tilgængeligt for Markdown filer, og er gemt i starten af en note i YAML format. Disse egenskaber kan tilgås ved at anvende formatet `note.author` eller forkortet `author`.
 
 ### Filegenskaber
 
@@ -354,7 +354,7 @@ Tekststrenge, tal, og boolske værdier er "primitive" værdier, som ikke kræver
 
 ### Datoer og varigheder
 
-Datoer repræsenterer en specifik dato, eller en datotid afhængig af den funktion, som er anvendt for at oprette dem, eller den type, som er blevet tildelt til [[Egenskaber|egenskaben]].
+Datoer repræsenterer en specifik dato, eller en datotid afhængig af den funktion, som er anvendt for at oprette dem, eller den type, som er blevet tildelt til [[Redigering og formatering/Egenskaber|egenskaben]].
 
 - Benyt `date` funktionen for at oprette en dato, fx. `date("2025-01-01 12:00:00")`
 - Tilføj eller fratræk en varihed for at modificere en dato, fx. `now() + "1 hour"` or `today() + "7d"`
@@ -371,7 +371,7 @@ Datoer repræsenterer en specifik dato, eller en datotid afhængig af den funkti
 
 ### Filer og links
 
-[[Link noter|Wikilinks]] i [[Egenskaber|egenskabssektionen]] af en note opfattes automatisk som linkobjekter. Links vil gengives som et klikbart link i [[Visninger|viewet]].
+[[Link noter|Wikilinks]] i [[Redigering og formatering/Egenskaber|egenskabssektionen]] af en note opfattes automatisk som linkobjekter. Links vil gengives som et klikbart link i [[Visninger|viewet]].
 
 - Anvend den globale `link` [[Funktioner|funktion]] for at oprette links, fx. `link("filnavn")`
 - Du kan oprette et link fra enhver tekststreng, fx. `link(file.ctime.date().toString())`.
@@ -387,7 +387,7 @@ Links kan også vises afkrydset i lister, fx. `forfattere.contains(this)`.
 
 ### URL'er
 
-URL'er i [[Egenskaber|egenskabssektionen]] af en note opfattes automatisk som URL-objekter. URL'er vil gengives som et klikbart link i [[Visninger|viewet]].
+URL'er i [[Redigering og formatering/Egenskaber|egenskabssektionen]] af en note opfattes automatisk som URL-objekter. URL'er vil gengives som et klikbart link i [[Visninger|viewet]].
 
 - Anvend den globale `link` [[Funktioner|funktion]] for at oprette en URL, fx. `link("https://obsidian.md")`.
 - Du kan angive en visningstekst ved at tilføje en valgfri streng som en anden parameter, fx. `link("https://obsidian.md", "Obsidian")`.

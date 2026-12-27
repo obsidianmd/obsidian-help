@@ -6,7 +6,7 @@ description: Aprenda sobre as barras laterais esquerda e direita do Obsidian e c
 ---
 O Obsidian possui duas barras laterais: uma barra lateral esquerda e uma barra lateral direita. As barras laterais contêm abas criadas por plugins, como [[Links inversos]], [[Links de saída]] e o [[Explorador de arquivos]]. No desktop, você também pode arrastar notas para a barra lateral para mantê-las visíveis ao lado do seu editor principal.
 
-No desktop e em tablets maiores, a barra lateral esquerda inclui o [[Faixa de opções|Menu lateral]]. Em dispositivos móveis e tablets menores, as barras laterais são [[#Abrir barras laterais escondidas|recolhidas por padrão]].
+No desktop e em tablets maiores, a barra lateral esquerda também pode exibir a [[Faixa de opções]]. Em dispositivos móveis e tablets menores, as barras laterais são [[#Abrir barras laterais escondidas|recolhidas por padrão]].
 
 ## Abrir barras laterais escondidas
 
@@ -18,8 +18,8 @@ No desktop e em tablets maiores, abra uma barra lateral recolhida selecionando o
 
 Em dispositivos móveis e tablets menores, você pode abrir barras laterais escondidas das seguintes maneiras:
 
-- Deslize para a esquerda ou direita
-- Selecione o ícone de expandir à esquerda ![[obsidian-icon-side-bar-left.svg#icon]] (apenas barra lateral esquerda)
+- Deslize para a direita para a barra lateral esquerda, ou para a esquerda para a barra lateral direita
+- Selecione o ícone de expandir à esquerda ![[obsidian-icon-side-bar-left.svg#icon]] ou expandir à direita ![[obsidian-icon-side-bar-right.svg#icon]] no topo da tela
 - Use as opções *Alternar para a barra lateral à esquerda* ou *Alternar para a barra lateral à direita* na [[Paleta de comandos]].
 
 ## Abas

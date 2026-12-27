@@ -18,7 +18,7 @@ Las siguientes regiones están disponibles con Obsidian Sync. Recomendamos usar 
 
 Cuando conectas un dispositivo a la nueva bóveda remota, Sync puede usar los ajustes que tengas activados en ese momento. Si mantienes ajustes diferentes en distintos dispositivos, regístralos antes de comenzar. Por ejemplo, podrías no sincronizar archivos multimedia grandes a tu teléfono.
 
-En cada dispositivo que use la bóveda remota, abre **[[Ajustes]] → Sync** y registra estos ajustes. Una captura de pantalla funciona bien.
+En cada dispositivo que use la bóveda remota, abre **[[Configuración|Ajustes]] → Sync** y registra estos ajustes. Una captura de pantalla funciona bien.
 
 - **Sincronización selectiva**
 - **Sincronizar ajustes de la bóveda**

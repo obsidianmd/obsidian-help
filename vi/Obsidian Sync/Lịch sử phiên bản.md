@@ -43,10 +43,9 @@ Lịch sử Sync sau đó sẽ xuất hiện trong [[Thanh bên|thanh bên phả
 
 **Di động** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Mở [[Thanh công cụ]] ![[lucide-menu.svg#icon]].
-2. Mở **Bảng lệnh**. ![[lucide-terminal.svg#icon]]
-3. Gõ "Sync".
-4. Chọn tùy chọn "Sync: Hiển thị lịch sử Sync".
+1. Vuốt xuống từ đầu ghi chú để mở **Bảng lệnh**.
+2. Gõ "Sync".
+3. Chọn tùy chọn "Sync: Hiển thị lịch sử Sync".
 
 Lịch sử Sync sau đó sẽ xuất hiện dưới dạng tùy chọn thả xuống trong [[Thanh bên|thanh bên phải]].
 

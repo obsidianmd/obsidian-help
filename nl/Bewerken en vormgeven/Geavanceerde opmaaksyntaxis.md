@@ -21,7 +21,7 @@ Je kunt tabellen maken met verticale strepen (`|`) om kolommen te scheiden en ko
 
 Hoewel de verticale strepen aan weerszijden van de tabel optioneel zijn, wordt het voor de leesbaarheid aanbevolen om ze op te nemen.
 
-> [!tip] In _Live voorbeeld_ kun je met de rechtermuisknop op een tabel klikken om kolommen en rijen toe te voegen of te verwijderen. Je kunt ze ook sorteren en verplaatsen via het contextmenu.
+> [!tip] In _Live voorbeeld_ kun je met de rechtermuisknop op een tabel klikken om kolommen en rijen toe te voegen of te verwijderen. Je kunt ze ook sorteren en verplaatsen via het contextmenu. Om de hele tabel te verwijderen, plaats je de cursor in een cel en voer je **Tabel: Tabel verwijderen** uit vanuit het [[Opdrachtenpaneel|opdrachtenpalet]].
 
 Je kunt een tabel invoegen met de opdracht **Tabel invoegen** vanuit het [[Opdrachtenpaneel|opdrachtenpalet]] of door met de rechtermuisknop te klikken en _Invoegen → Tabel_ te selecteren. Dit geeft je een eenvoudige, bewerkbare tabel:
 

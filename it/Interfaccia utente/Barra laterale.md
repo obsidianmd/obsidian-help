@@ -6,7 +6,7 @@ description: Scopri le barre laterali sinistra e destra di Obsidian e come gesti
 ---
 Obsidian ha due barre laterali: una barra laterale sinistra e una barra laterale destra. Le barre laterali contengono schede create dai plugin, come [[Riferimenti]], [[Collegamenti in uscita]] e l'[[Esplora file]]. Su desktop, è anche possibile trascinare le note nella barra laterale per mantenerle visibili accanto all'editor principale.
 
-Su desktop e tablet più grandi, la barra laterale sinistra include la [[Barra multifunzione]]. Su mobile e tablet più piccoli, le barre laterali sono [[#Aprire le barre laterali nascoste|compresse per impostazione predefinita]].
+Su desktop e tablet più grandi, la barra laterale sinistra può anche mostrare la [[Barra multifunzione]]. Su mobile e tablet più piccoli, le barre laterali sono [[#Aprire le barre laterali nascoste|compresse per impostazione predefinita]].
 
 ## Aprire le barre laterali nascoste
 
@@ -18,9 +18,9 @@ Su desktop e tablet più grandi, aprire una barra laterale compressa selezionand
 
 Su mobile e tablet più piccoli, è possibile aprire le barre laterali nascoste nei seguenti modi:
 
-- Scorrere a sinistra o a destra
-- Selezionare l'icona espandi sinistra ![[obsidian-icon-side-bar-left.svg#icon]] (solo barra laterale sinistra)
-- Utilizzare le opzioni *Attiva/disattiva sinistra* o *Attiva/disattiva destra* dalla [[Riquadro comandi]].
+- Scorrere verso destra per aprire la barra laterale sinistra o verso sinistra per aprire la barra laterale destra
+- Selezionare l'icona espandi sinistra ![[obsidian-icon-side-bar-left.svg#icon]] o espandi destra ![[obsidian-icon-side-bar-right.svg#icon]] nella parte superiore dello schermo
+- Utilizzare le opzioni *Attiva/disattiva sinistra* o *Attiva/disattiva destra* del [[Riquadro comandi]].
 
 ## Schede
 
@@ -35,14 +35,14 @@ In ogni pannello, è possibile visualizzare solo una scheda alla volta. Alcune a
 Esistono diversi modi per aggiungere schede alle barre laterali:
 
 - **Abilitare un plugin**: Molti plugin creano automaticamente schede nella barra laterale quando vengono abilitati. Andare su **Impostazioni → Plugin della comunità** (o **Plugin principali**) e abilitare il plugin per la scheda desiderata.
-- **Eseguire un comando**: Utilizzare la [[Riquadro comandi]] per cercare comandi che aprono schede specifiche. Ad esempio, cercare "Backlinks" o "Outgoing links" per aprire quelle schede.
+- **Eseguire un comando**: Utilizzare il [[Riquadro comandi]] per cercare comandi che aprono schede specifiche. Ad esempio, cercare "Backlink" o "Collegamenti in uscita" per aprire quelle schede.
 - **Trascinare una nota** (solo desktop): Su desktop, è possibile trascinare una nota dall'[[Esplora file]] o da una scheda dell'editor nella barra laterale per aprirla lì.
 
 Se una scheda è stata chiusa e si desidera recuperarla, gli stessi metodi la riapriranno.
 
 ### Chiudere le schede
 
-Alcune schede possono essere chiuse tramite il menu contestuale, altre no. Se non si desidera visualizzare una scheda che non può essere chiusa, considerare la disabilitazione del plugin corrispondente o comprimere la barra laterale selezionando l'icona freccia.
+Alcune schede possono essere chiuse tramite il menu che si apre con il clic destro, altre no. Se non si desidera visualizzare una scheda che non può essere chiusa, considerare la disabilitazione del plugin corrispondente o comprimere la barra laterale selezionando l'icona freccia.
 
 ### Riorganizzare le schede
 
@@ -54,11 +54,11 @@ Su desktop, è anche possibile trascinare le schede dalla barra laterale nell'ar
 
 È possibile appuntare una scheda nella barra laterale per controllare come si aggiorna quando si interagisce con altre parti dell'app.
 
-Per appuntare o sbloccare una scheda nella barra laterale, trascinare la scheda verso o dalla barra laterale.
+Per appuntare o rilasciare una scheda, trascinarla nella barra laterale o fuori da essa.
 
 Il comportamento di una scheda appuntata nella barra laterale dipende dal tipo di contenuto:
 
-- **Note e Base**: Una nota o scheda base appuntata rimane al suo posto. Le nuove note si aprono come schede separate nell'editor principale invece di sostituire la scheda appuntata.
+- **Note e Base**: Una scheda appuntata che contiene una nota o una base rimane al suo posto. Le nuove note si aprono come schede separate nell'editor principale invece di sostituire la scheda appuntata.
 - **Pannelli** (come [[Riferimenti]] o [[Collegamenti in uscita]]): Un pannello appuntato rimane focalizzato sull'ultima nota selezionata. Selezionare una nota diversa non aggiorna il pannello appuntato.
 
 Per informazioni sull'appuntare schede nell'editor principale, consultare [[Schede#Appuntare una scheda|Appuntare una scheda]].

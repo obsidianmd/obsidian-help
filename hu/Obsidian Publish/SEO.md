@@ -23,11 +23,11 @@ Fontolja meg az [[Állandó hivatkozások]] használatát állandó URL-ek megha
 
 ### Metaadatok
 
-Az oldal metaadatai testreszabhatók a [[Tulajdonságok#Tulajdonságok az Obsidian Publish számára|Tulajdonságok]] segítségével, amelyek hasznosak lehetnek a [[Közösségi média hivatkozás-előnézetek|közösségi megosztó kártyák]] számára.
+Az oldal metaadatai testreszabhatók a [[Tulajdonságok#Tulajdonságok az Obsidian Publish-hez|Tulajdonságok]] segítségével, amelyek hasznosak lehetnek a [[Közösségi média hivatkozás-előnézetek|közösségi megosztó kártyák]] számára.
 
 | Tulajdonság   | Leírás                                                                                                            |
 | ------------- | ----------------------------------------------------------------------------------------------------------------- |
-| `publish`     | Lásd: [[Tartalom publikálása#Adatok automatikus kiválasztása publikálásra\|Adatok automatikus kiválasztása publikálásra]]. |
+| `publish`     | Lásd: [[Tartalom publikálása#Adatok automatikus kijelölése publikáláshoz\|Adatok automatikus kiválasztása publikálásra]]. |
 | `permalink`   | Lásd: [[Állandó hivatkozások\|Állandó hivatkozások]].                                                             |
 | `description` | Lásd: [[Közösségi média hivatkozás-előnézetek#Leírás\|Leírás]].                                                   |
 | `image`       | Lásd: [[Közösségi média hivatkozás-előnézetek#Kép\|Kép]].                                                         |

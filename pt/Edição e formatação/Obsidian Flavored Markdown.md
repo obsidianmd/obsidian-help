@@ -25,8 +25,8 @@ O Obsidian suporta [CommonMark](https://commonmark.org/), [GitHub Flavored Markd
 | --------------- | ------------------------------------------------------------------------------ |
 | `[[Ligação]]`   | [[Ligações internas]]                                                          |
 | `![[Ligação]]`  | [[Incorporar ficheiros]]                                                       |
-| `![[Ligação#^id]]` | [[Ligações internas#Ligar a um bloco numa nota\|Referências de bloco]]     |
-| `^id`           | [[Ligações internas#Ligar a um bloco numa nota\|Definir um bloco]]             |
+| `![[Ligação#^id]]` | [[Ligações internas#Criar ligação para um bloco numa nota\|Referências de bloco]]     |
+| `^id`           | [[Ligações internas#Criar ligação para um bloco numa nota\|Definir um bloco]]             |
 | `[^id]`         | [[Sintaxe de formatação básica#Notas de rodapé\|Notas de rodapé]]              |
 | `%%Texto%%`     | [[Sintaxe de formatação básica#Comentários\|Comentários]]                      |
 | `~~Texto~~`     | [[Sintaxe de formatação básica#Negrito, itálico, realces\|Rasurado]]           |

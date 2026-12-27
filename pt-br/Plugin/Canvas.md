@@ -24,10 +24,6 @@ Para começar a usar o Canvas, primeiro você precisa criar um arquivo para arma
 - No [[Explorador de arquivos]], clique com o botão direito na pasta onde deseja criar o canvas.
 - Selecione **Novo canvas**.
 
-**Menu lateral:**
-
-- No menu lateral vertical, selecione **Criar novo canvas** ![[lucide-layout-dashboard.svg#icon]] para criar um canvas na mesma pasta do arquivo ativo.
-
 > [!note] A extensão de arquivo .canvas
 > O Obsidian armazena os dados do seu canvas como arquivos `.canvas` usando um formato de arquivo aberto chamado [JSON Canvas](https://jsoncanvas.org/).
 
@@ -67,7 +63,7 @@ Você também pode adicionar notas pelo menu de contexto do canvas:
 
 Você também pode arrastar notas do [[Explorador de arquivos]] para o canvas.
 
-Para mostrar apenas parte de uma nota em um cartão, clique com o botão direito no cartão e selecione **Restringir ao cabeçalho...** ou **Restringir ao bloco...**. Em seguida, escolha o cabeçalho ou bloco.
+Para mostrar apenas parte de uma nota em um cartão, clique com o botão direito no cartão e selecione **Restringir para o título...** ou **Restringir para o bloco...**. Em seguida, escolha o título ou bloco.
 
 ### Adicionar cartões de mídia
 
@@ -98,7 +94,7 @@ Clique com o botão direito em um cartão de página web para mais opções.
 
 - **Copiar URL** copia o endereço da página web.
 - **Alterar URL...** altera o endereço que o cartão exibe.
-- **Recarregar página** carrega a página web novamente.
+- **Recarregar a página** carrega a página web novamente.
 
 ### Adicionar cartões de bases
 
@@ -119,7 +115,7 @@ Arraste uma pasta do [[Explorador de arquivos]] para adicionar todos os arquivos
 
 Clique duas vezes em um cartão de texto ou nota para começar a editá-lo. Selecione qualquer lugar fora do cartão para parar de editá-lo. Você também pode pressionar `Escape` para parar de editar um cartão.
 
-Você também pode editar um cartão clicando com o botão direito e selecionando **Editar**. Ou selecione o cartão e então selecione **Editar** ![[lucide-square-pen.svg#icon]] nos controles de seleção.
+Você também pode editar um cartão clicando com o botão direito e selecionando **Edição**. Ou selecione o cartão e então selecione **Edição** ![[lucide-square-pen.svg#icon]] nos controles de seleção.
 
 ### Excluir um cartão
 
@@ -171,9 +167,9 @@ Para manter a proporção ao redimensionar, pressione `Shift` enquanto redimensi
 
 Para alinhar vários cartões, selecione dois ou mais cartões. Nos controles de seleção, selecione **Alinhar** e então escolha uma opção.
 
-- **Alinhar à esquerda**, **Alinhar ao centro** e **Alinhar à direita** alinham os cartões em uma linha vertical.
-- **Alinhar ao topo**, **Alinhar ao meio** e **Alinhar à base** alinham os cartões em uma linha horizontal.
-- **Organizar em linha**, **Organizar em coluna** e **Organizar em grade** movem os cartões para esse layout.
+- **Alinhar à esquerda**, **Centralizar** e **Alinhar à direita** alinham os cartões em uma linha vertical.
+- **Alinhar ao topo**, **Alinhar ao meio** e **Alinhar à parte inferior** alinham os cartões em uma linha horizontal.
+- **Organizar em uma linha**, **Organizar em uma coluna** e **Organizar em uma grade** movem os cartões para esse leiaute.
 - **Distribuir espaçamento horizontal** e **Distribuir espaçamento vertical** espaçam os cartões uniformemente.
 - **Justificar horizontalmente** e **Justificar verticalmente** redimensionam cada cartão para corresponder à largura ou altura total da seleção.
 
@@ -285,11 +281,11 @@ Para mover o canvas vertical e horizontalmente, também conhecido como _deslocam
 
 ### Ampliar o canvas
 
-Para ampliar o canvas, pressione `Space` ou `Ctrl` (ou `Cmd` no macOS) e role usando a roda do mouse. Ou selecione **Aumentar zoom** ![[lucide-plus.svg#icon]] e **Diminuir Zoom** ![[lucide-minus.svg#icon]] nos controles de zoom no canto superior direito.
+Para ampliar o canvas, pressione `Space` ou `Ctrl` (ou `Cmd` no macOS) e role usando a roda do mouse. Ou selecione **Aumentar zoom** ![[lucide-plus.svg#icon]] e **Diminuir zoom** ![[lucide-minus.svg#icon]] nos controles de zoom no canto superior direito.
 
-#### Ampliar para caber
+#### Ajustar zoom para caber
 
-Para ampliar o canvas de modo que todos os itens fiquem visíveis, selecione **Ampliar para caber** ![[lucide-maximize.svg#icon]]. Ou use o atalho de teclado `Shift+1`.
+Para ampliar o canvas de modo que todos os itens fiquem visíveis, selecione **Ajustar zoom para caber** ![[lucide-maximize.svg#icon]]. Ou use o atalho de teclado `Shift+1`.
 
 #### Ampliar na seleção
 
@@ -302,7 +298,7 @@ Para retornar o nível de zoom ao padrão, selecione **Redefinir zoom** nos cont
 
 ### Ir para um grupo
 
-Para ir diretamente a um grupo em um canvas grande, abra a paleta de comandos e selecione **Canvas: Ir para grupo**. Uma lista dos grupos no seu canvas aparece. Selecione o grupo para o qual deseja ir, e o canvas se move para centralizá-lo.
+Para ir diretamente a um grupo em um canvas grande, abra a paleta de comandos e selecione **Canvas: Pular para o grupo**. Uma lista dos grupos no seu canvas aparece. Selecione o grupo para o qual deseja ir, e o canvas se move para centralizá-lo.
 
 ## Configurações do canvas
 
@@ -319,10 +315,10 @@ Você pode exportar um canvas como uma imagem PNG no desktop. A exportação de 
 1. Abra o canvas que deseja exportar.
 2. Abra a paleta de comandos e selecione **Canvas: Exportar como imagem**.
 3. Escolha suas configurações.
-    - **Viewport** define o que exportar. Selecione **Canvas completo** para o canvas inteiro, ou **Apenas viewport** para a parte que você pode ver agora.
+    - **Janela de exibição** define o que exportar. Selecione **Canvas inteiro** para o canvas inteiro, ou **Apenas a janela de exibição** para a parte que você pode ver agora.
     - **Zoom** define a qualidade da imagem. Um zoom maior produz uma imagem maior e mais nítida. O diálogo mostra o tamanho estimado da imagem.
-    - **Mostrar logo** adiciona um logo do Obsidian no canto inferior esquerdo. Está ativado por padrão.
-    - **Modo de privacidade** oculta todo o texto no seu canvas. Está desativado por padrão.
+    - **Exibir logo** adiciona um logo do Obsidian no canto inferior esquerdo. Está ativado por padrão.
+    - **Modo privado** oculta todo o texto no seu canvas. Está desativado por padrão.
 4. Selecione **Salvar**.
 5. Escolha onde salvar o arquivo. O nome do arquivo é por padrão o nome do seu canvas, com a extensão `.png`.
 
@@ -347,7 +343,7 @@ Você pode incorporar um canvas em uma nota usando a sintaxe padrão de incorpor
 Quando você abre um canvas em um celular ou tablet, o Obsidian exibe três dicas.
 
 - **Arraste para deslocar**
-- **Pinça para ampliar**
+- **Pince para dar zoom**
 - **Toque e segure para adicionar / mover / selecionar**
 
 ### Abrir o menu do canvas
@@ -376,7 +372,7 @@ Toque em um cartão para selecioná-lo. Uma barra de ferramentas aparece acima d
 - **Remover** ![[lucide-trash-2.svg#icon]] exclui o cartão.
 - **Definir cor** ![[lucide-palette.svg#icon]] altera a cor do cartão.
 - **Ampliar na seleção** amplia o canvas para o cartão.
-- **Editar** ![[lucide-square-pen.svg#icon]] edita o cartão.
+- **Edição** ![[lucide-square-pen.svg#icon]] edita o cartão.
 
 ### Mover um cartão
 
@@ -393,7 +389,7 @@ Toque em um cartão para selecioná-lo. Uma barra de ferramentas aparece acima d
 Toque e segure um cartão. O menu possui os seguintes itens.
 
 - **Ampliar na seleção** amplia o canvas para o cartão.
-- **Editar** edita o cartão.
+- **Edição** edita o cartão.
 - **Converter para arquivo...** converte um cartão de texto em uma nota.
 - **Duplicar** faz uma cópia do cartão.
 - **Remover** exclui o cartão.
@@ -403,7 +399,7 @@ Toque e segure um cartão. O menu possui os seguintes itens.
 Para editar um cartão de texto ou de nota, use qualquer um dos métodos.
 
 - Toque no cartão para selecioná-lo e então toque duas vezes nele. O teclado abre.
-- Toque no cartão para selecioná-lo e então selecione **Editar** ![[lucide-square-pen.svg#icon]] na barra de ferramentas acima do cartão.
+- Toque no cartão para selecioná-lo e então selecione **Edição** ![[lucide-square-pen.svg#icon]] na barra de ferramentas acima do cartão.
 
 ### Rotular uma conexão
 
@@ -459,7 +455,7 @@ Os controles no lado direito do canvas alteram a visualização e suas configura
 
 - **Aumentar zoom** e **Diminuir zoom** alteram o nível de zoom.
 - **Redefinir zoom** retorna o canvas ao nível de zoom padrão.
-- **Ampliar para caber** mostra todos os cartões no canvas.
+- **Ajustar zoom para caber** mostra todos os cartões no canvas.
 - **Desfazer** e **Refazer** revertem ou repetem sua última alteração.
 - **Configurações do canvas** possui as opções **Encaixar na grade**, **Encaixar em objetos** e **Somente leitura**.
 

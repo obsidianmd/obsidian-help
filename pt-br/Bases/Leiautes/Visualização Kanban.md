@@ -32,7 +32,7 @@ Arquivos sem um valor para a propriedade selecionada aparecem na coluna **Nenhum
 
 ## Configurações
 
-As configurações da visualização Kanban podem ser configuradas em [[Visualizações#Configurações de visualização|Configurações de visualização]].
+As configurações da visualização Kanban podem ser configuradas em [[Visualizações#Configurações da visualização|Configurações de visualização]].
 
 - Largura da coluna
 - Propriedade de imagem

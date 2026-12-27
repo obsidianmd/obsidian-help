@@ -50,7 +50,7 @@ Ne, soubory se synchronizují pouze tehdy, když je Obsidian spuštěn.
 
 ### Načítá Obsidian Sync moje nastavení živě?
 
-Obsidian Sync může automaticky znovu načíst určitá nastavení, ale existují některá omezení. Další podrobnosti naleznete v [[Nastavení Sync a selektivní synchronizace#Znovunačtení nastavení|Znovunačtení nastavení]].
+Obsidian Sync může automaticky znovu načíst určitá nastavení, ale existují některá omezení. Další podrobnosti naleznete v [[Nastavení Sync a selektivní synchronizace#Znovu načtení nastavení|Znovunačtení nastavení]].
 
 ### Mohu používat synchronizaci třetí strany s Obsidian Sync?
 

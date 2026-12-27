@@ -12,7 +12,7 @@ Aprenda como criar links para notas, anexos e outros arquivos a partir das suas 
 
 O Obsidian pode atualizar automaticamente os links internos no seu cofre quando você renomeia um arquivo. Se preferir ser consultado antes, você pode desativar essa opção em:
 
-**[[Configurações]]** → **[[Configurações#Arquivos e Links|Arquivos & Links]]** → **[[Configurações#Sempre atualizar os links internos|Sempre atualizar os links internos]]**.
+**[[Configurações]]** → **[[Configurações#Arquivos & Links|Arquivos & Links]]** → **[[Configurações#Atualizar links internos automaticamente|Sempre atualizar os links internos]]**.
 
 ## Formatos suportados para links internos
 
@@ -51,6 +51,8 @@ Para criar um link enquanto estiver no Editor, use qualquer uma das seguintes fo
 - Digite `[[` no editor e então selecione o arquivo ao qual deseja criar um link.
 - Selecione um texto no editor e então digite `[[`.
 - Abra a [[Paleta de comandos]] e então selecione Adicionar link interno.
+
+Para reutilizar um link, clique com o botão direito nele e selecione **Copiar link**. O link copiado usa o formato de link do seu cofre.
 
 Embora você possa vincular a qualquer um dos [[Formatos de arquivo aceitos]], links para formatos de arquivo diferentes de Markdown precisam incluir a extensão do arquivo, como `[[Figura 1.png]]`.
 

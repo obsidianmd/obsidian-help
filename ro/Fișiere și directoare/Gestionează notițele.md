@@ -15,7 +15,7 @@ Pentru a crea un fișier nou:
 1. Apăsați `Ctrl+N` (sau `Cmd+N` pe macOS).
 2. Introduceți numele notei, apoi apăsați `Enter` pentru a începe editarea notei.
 
-Puteți crea note și folosind [[Exploratorul de fișiere#Creați o notă nouă|exploratorul de fișiere]], sau selectând **Creează notă nouă** din [[Paleta de comenzi|paleta de comenzi]].
+Puteți crea note și folosind [[Exploratorul de fișiere#Creează o notă nouă|exploratorul de fișiere]], sau selectând **Creează notă nouă** din [[Paleta de comenzi|paleta de comenzi]].
 
 > [!hint] Limitarea caracterelor la nivel de sistem
 > Obsidian va respecta limitările de nume de fișier ale sistemului de operare pe care creați nota. Dacă intenționați să [[Sincronizează-ți notițele pe toate dispozitivele|sincronizați notele între dispozitive]], asigurați-vă că numele fișierelor sunt [sigure pentru alte sisteme de operare](https://stackoverflow.com/q/1976007).
@@ -26,7 +26,7 @@ Puteți crea note și folosind [[Exploratorul de fișiere#Creați o notă nouă|
 Pe desktop, puteți deschide și edita fișiere Markdown individuale din afara seifului. Fișierele se deschid în fereastra curentă și rămân în locația lor originală.
 
 > [!note] Necesită Obsidian 1.14 și cel mai recent pachet de instalare
-> [[Actualizează Obsidian#Actualizări ale pachetului de instalare|Actualizați pachetul de instalare]] descărcând Obsidian de pe [obsidian.md/download](https://obsidian.md/download) și reinstalând aplicația.
+> [[Actualizează Obsidian#Actualizări ale instalatorului|Actualizați pachetul de instalare]] descărcând Obsidian de pe [obsidian.md/download](https://obsidian.md/download) și reinstalând aplicația.
 
 Pentru a deschide un fișier Markdown:
 
@@ -51,7 +51,7 @@ Pentru a redenumi o notă activă:
 
 Când redenumiți un fișier, Obsidian actualizează automat toate legăturile către acel fișier.
 
-Puteți redenumi o notă sau un director fără a-l deschide, folosind [[Exploratorul de fișiere#Redenumiți un fișier sau un director|exploratorul de fișiere]]
+Puteți redenumi o notă sau un director fără a-l deschide, folosind [[Exploratorul de fișiere#Redenumește un fișier sau un director|exploratorul de fișiere]]
 
 ## Ștergeți o notă
 
@@ -59,7 +59,7 @@ Pentru a șterge o notă, selectați **Mai multe opțiuni → Șterge fișierul*
 
 Sau, selectați **Șterge fișierul curent** din [[Paleta de comenzi|paleta de comenzi]].
 
-Puteți șterge de asemenea o notă sau un director folosind [[Exploratorul de fișiere#Ștergeți un fișier sau un director|exploratorul de fișiere]].
+Puteți șterge de asemenea o notă sau un director folosind [[Exploratorul de fișiere#Șterge un fișier sau un director|exploratorul de fișiere]].
 
 > [!note] Ce se întâmplă cu fișierele după ce le șterg?
 > Pentru a schimba ce se întâmplă cu fișierele șterse, selectați una din următoarele opțiuni din **[[Setări]] → Fișiere și legături**:

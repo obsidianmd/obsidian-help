@@ -24,7 +24,7 @@ Du kannst Notizen auch über den [[Dateiexplorer#Eine neue Notiz erstellen|Datei
 Auf dem Desktop kannst du einzelne Markdown-Dateien außerhalb deines Vaults öffnen und bearbeiten. Dateien werden in deinem aktuellen Fenster geöffnet und bleiben an ihrem ursprünglichen Speicherort.
 
 > [!note] Erfordert Obsidian 1.14 und das neueste Installationsprogramm
-> [[Obsidian aktualisieren#Installer-Updates|Aktualisiere dein Installationsprogramm]], indem du Obsidian von [obsidian.md/download](https://obsidian.md/download) herunterlädst und die Anwendung neu installierst.
+> [[Obsidian aktualisieren#Aktualisierungen des Installationsprogramms|Aktualisiere dein Installationsprogramm]], indem du Obsidian von [obsidian.md/download](https://obsidian.md/download) herunterlädst und die Anwendung neu installierst.
 
 Um eine Markdown-Datei zu öffnen:
 

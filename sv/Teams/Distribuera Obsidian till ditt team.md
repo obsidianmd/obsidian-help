@@ -11,7 +11,7 @@ Ditt team kan ladda ner Obsidian från vår [nedladdningssida](https://obsidian.
 
 > [!tip] För Windows-användare som behöver ett systeminstallationsprogram inkluderar den universella `.exe`-filen alternativet att installera Obsidian för alla användare.
 
-Om automatiska uppdateringar är aktiverade i appen kommer framtida versioner att installeras automatiskt när användare startar om Obsidian. Dessutom rekommenderar vi att regelbundet utföra [[Uppdatera Obsidian#Uppdateringar av installationsprogrammet|uppdateringar av installationsprogrammet]] för att ta emot de senaste uppdateringarna av Electron-ramverket, inklusive säkerhetskorrigeringar.
+Om automatiska uppdateringar är aktiverade i appen kommer framtida versioner att installeras automatiskt när användare startar om Obsidian. Dessutom rekommenderar vi att regelbundet utföra [[Uppdatera Obsidian#Installationsuppdateringar|uppdateringar av installationsprogrammet]] för att ta emot de senaste uppdateringarna av Electron-ramverket, inklusive säkerhetskorrigeringar.
 
 Om du vill veta hur du begränsar nätverksåtkomst till Obsidian under denna process, se [[Säkerhetsöverväganden för team#Nätverk och åtkomst|nätverk och åtkomst]].
 
@@ -23,7 +23,7 @@ För säkerhetsrelaterade frågor kring dessa ämnen, se [[Säkerhetsövervägan
 
 ### Konfigurationsmappar
 
-[[Konfigurationsmapp|Konfigurationsmappen]] är där ett Obsidian-[[Ordlista#Vault|valv]] lagrar sina applikationsinställningar. Som standard heter denna mapp `.obsidian`, men du har flexibiliteten att [[Konfigurationsmapp#Ändra din konfigurationsmapp|ändra konfigurationsmappens]] namn efter dina önskemål.
+[[Konfigurationsmapp|Konfigurationsmappen]] är där ett Obsidian-[[Ordlista#Valv|valv]] lagrar sina applikationsinställningar. Som standard heter denna mapp `.obsidian`, men du har flexibiliteten att [[Konfigurationsmapp#Ändra din konfigurationsmapp|ändra konfigurationsmappens]] namn efter dina önskemål.
 
 Vi rekommenderar att skapa en standardiserad mall av konfigurationsmappen som kan distribueras till ditt teams enheter.
 

@@ -50,7 +50,7 @@ Zmienne promptów używają składni `{{"podsumowanie strony"}}`. Cudzysłowy wo
 
 ### Kiedy używać zmiennych promptów
 
-Zmienne promptów mają tę zaletę, że są niezwykle elastyczne i łatwe do napisania, jednak wiążą się z kilkoma kompromisami: wolniej się wykonują i mogą wiązać się z kosztami oraz kwestiami prywatności w zależności od wybranego [[Interpreter#Modele|operatora]].
+Zmienne promptów mają tę zaletę, że są niezwykle elastyczne i łatwe do napisania, jednak wiążą się z kilkoma kompromisami: wolniej się wykonują i mogą wiązać się z kosztami oraz kwestiami prywatności w zależności od wybranego [[Interpreter#Modele|dostawcy]].
 
 W przeciwieństwie do innych typów zmiennych, zmienne promptów muszą być przetworzone przez zewnętrzny model językowy, więc są zastępowane dopiero po uruchomieniu [[Interpreter|Interpretera]].
 

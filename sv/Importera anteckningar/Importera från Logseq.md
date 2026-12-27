@@ -17,7 +17,7 @@ Du behöver det officiella Obsidian-tillägget [[Importerare|Importer]], som du 
 
 1. Öppna **[[Inställningar]] → Användartillägg** och [installera Importer](obsidian://show-plugin?id=obsidian-importer).
 2. Aktivera Importer-tillägget.
-3. Öppna **Importer** med [[Kommandopalett|kommandopaletten]] eller ribbon-ikonen.
+3. Öppna Importer i Inställningar eller via [[Kommandopalett|kommandopaletten]].
 4. Under **Filformat**, välj **Logseq**.
 5. Under **Välj mappar**, välj rotmappen för din graf. Välj mappen som innehåller `pages` och `journals`, inte någon av dessa mappar individuellt.
 6. Granska de identifierade mapparna och exkludera de du inte vill importera.
@@ -27,10 +27,10 @@ Du behöver det officiella Obsidian-tillägget [[Importerare|Importer]], som du 
 
 ## Begränsningar
 
-- Whiteboards importeras inte.
-- Förfrågningar (queries) bevaras som kodblock om du väljer att behålla dem.
-- Dynamiska Logseq-mallmakron förblir som bokstavlig text.
-- Logseqs flashcard-schemaläggning, PDF-annoteringar och annan appspecifik data migreras inte.
+- Skrivtavlor importeras inte.
+- Frågor bevaras som kodblock om du väljer att behålla dem.
+- Dynamiska Logseq-mallmakron bevaras som bokstavlig text.
+- Logseqs schemaläggning av repetitionskort, PDF-annoteringar och annan appspecifik data migreras inte.
 
 ## Inställningar
 
@@ -38,14 +38,14 @@ Importer konverterar vanliga Logseq-konventioner, inklusive:
 
 - Sidegenskaper till Obsidian-[[Egenskaper]].
 - Sidaliaser, taggar, namnrymder och länkar.
-- Arbetsflödestillstånd till kryssrutelistmarkörer, med prioriteter och datum bevarade som läsbar text.
+- Arbetsflödestillstånd till kryssrutor i listor, med prioriteter och datum bevarade som läsbar text.
 - Block-ID:n, blockreferenser och blockinbäddningar till Obsidian-länkar och inbäddningar.
 - Journalfilnamn och datumlänkar.
 - Markeringar, numrerade listor, Org-block, medieinbäddningar och länkade filer från grafens `assets`-mapp.
 
 ### Journaler
 
-Som standard är **Använd inställningar för dagliga anteckningar** aktiverat. Importerade journaler använder mappen och datumformatet som konfigurerats av kärntillägget [[Dagliga anteckningar]]. Detta kan placera journaler utanför den utdatamapp som valts i Importer.
+Som standard är **Använd inställningar för dagliga anteckningar** aktiverat. Importerade journaler använder mappen och datumformatet som konfigurerats av grundtillägget [[Dagliga anteckningar]]. Detta kan placera journaler utanför den utdatamapp som valts i Importer.
 
 Om du inaktiverar detta alternativ skrivs journaler till en `Journals`-mapp inuti den valda utdatamappen och använder namnformatet `YYYY-MM-DD` för anteckningar.
 
@@ -55,10 +55,10 @@ Logseq använder nästlade punktlistor som sidans struktur. Som standard bevarar
 
 ### Bevara inkompatibel data
 
-Logseq-förfrågningar (queries), flashcards och tidsspårningsposter har inga direkta motsvarigheter i Obsidian. Importalternativen låter dig välja om du vill behålla varje typ av innehåll. När det behålls förblir det som oformaterad text.
+Logseqs frågor, repetitionskort och tidsspårningsposter har inga direkta motsvarigheter i Obsidian. Importalternativen låter dig välja om du vill behålla varje typ av innehåll. Innehåll som du väljer att behålla bevaras som oformaterad text.
 
-- **Behåll förfrågningar** bevarar förfrågningar som avgränsade kodblock eller inline-kod.
-- **Behåll flashcards** bevarar `#card`-markörer och cloze-omslag som oformaterad text.
+- **Behåll frågor** bevarar frågor som avgränsade kodblock eller kod i löptext.
+- **Behåll repetitionskort** bevarar `#card`-markörer och syntaxen kring lucktext som oformaterad text.
 - **Behåll tidsspårning** bevarar `LOGBOOK`- och `CLOCK`-poster som oformaterad text.
 
 ## Mallar

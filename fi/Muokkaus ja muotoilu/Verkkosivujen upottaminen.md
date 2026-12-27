@@ -13,7 +13,7 @@ Upottaaksesi verkkosivun, lisää seuraava muistiinpanoosi ja korvaa paikkamerkk
 > Jotkin verkkosivustot eivät salli upottamista. Sen sijaan ne voivat tarjota erityisiä upottamiseen tarkoitettuja URL-osoitteita. Jos verkkosivusto ei tue upottamista, kokeile hakea verkkosivuston nimi ja sen perään "embed iframe". Esimerkiksi "youtube embed iframe".
 
 > [!tip] Vinkki
-> Jos käytät [[Canvas|Canvasia]], voit upottaa verkkosivun korttiin. Lisätietoja on kohdassa [[Canvas#Lisää kortteja verkkosivuilta]].
+> Jos käytät [[Canvas|Canvasia]], voit upottaa verkkosivun korttiin. Lisätietoja on kohdassa [[Canvas#Korttien lisääminen verkkosivuista]].
 
 ## YouTube-videon upottaminen
 

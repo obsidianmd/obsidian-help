@@ -2,7 +2,7 @@
 permalink: plugins/canvas
 mobile: true
 ---
-Tuval, görsel not alma için bir [[Yerleşik Eklentiler|yerleşik eklentidir]]. Notları düzenlemek ve diğer notlara, eklere ve web sayfalarına bağlamak için size sonsuz alan sunar.
+Canvas, görsel not alma için bir [[Yerleşik Eklentiler|çekirdek eklentidir]]. Notları düzenlemek ve diğer notlara, eklere ve web sayfalarına bağlamak için size sonsuz alan sunar.
 
 Notlarınızı 2D bir alanda düzenlemek, aralarındaki bağlantıları görmenize ve anlamanıza yardımcı olur. Notları çizgilerle bağlayın ve ilgili olanları bir arada gruplayın.
 
@@ -21,10 +21,6 @@ Canvas kullanmaya başlamak için önce tuvalinizi tutacak bir dosya oluşturman
 
 - [[Dosya Gezgini]]'nde, tuvali oluşturmak istediğiniz klasöre sağ tıklayın.
 - **Yeni tuval** seçeneğini seçin.
-
-**Araç çubuğu:**
-
-- Dikey araç çubuğu menüsünde, etkin dosyayla aynı klasörde bir tuval oluşturmak için **Yeni tuval oluşturun** ![[lucide-layout-dashboard.svg#icon]] seçeneğini seçin.
 
 > [!note] .canvas dosya uzantısı
 > Obsidian, tuval verilerinizi [JSON Canvas](https://jsoncanvas.org/) adlı açık bir dosya formatı kullanarak `.canvas` dosyaları olarak saklar.
@@ -48,7 +44,7 @@ Bir metin kartını dosyaya dönüştürmek için:
 1. Metin kartına sağ tıklayın ve ardından **Dosyaya dönüştür...** seçeneğini seçin.
 2. Not adını girin ve ardından **Kaydet** seçeneğini seçin.
 
-> [!note] Yalnızca metin kartları ve geri bağlantılar
+> [!note] Yalnızca metin içeren kartlar ve geri bağlantılar
 > Yalnızca metin içeren kartlar [[Geri Bağlantılar]]'da görünmez. Görünmelerini sağlamak için bunları bir dosyaya dönüştürmeniz gerekir.
 
 ### Notlardan kart ekleme
@@ -90,11 +86,11 @@ Tuvalinize bir web sayfası gömmek için:
 
 Ayrıca tarayıcınızda bir URL seçip tuvale sürükleyerek bir karta gömebilirsiniz.
 
-Web sayfasını tarayıcınızda açmak için `Ctrl` (veya macOS'ta `Cmd`) tuşuna basın ve kart etiketini seçin. Veya karta sağ tıklayın ve **Tarayıcıda aç** seçeneğini seçin.
+Web sayfasını tarayıcınızda açmak için `Ctrl` (veya macOS'ta `Cmd`) tuşuna basın ve kart etiketini seçin. Veya karta sağ tıklayın ve **Harici bağlantıyı aç** seçeneğini seçin.
 
 Daha fazla seçenek için bir web sayfası kartına sağ tıklayın.
 
-- **Linki kopyala** web sayfasının adresini kopyalar.
+- **URL'yi kopyala** web sayfasının adresini kopyalar.
 - **URL'yi değiştir...** kartın gösterdiği adresi değiştirir.
 - **Sayfayı yeniden yükle** web sayfasını tekrar yükler.
 
@@ -117,7 +113,7 @@ Varsayılan görünüme geri dönmek için tekrar **Görünümü sabitle...** se
 
 Düzenlemeye başlamak için bir metin veya not kartına çift tıklayın. Düzenlemeyi durdurmak için kartın dışında herhangi bir yere tıklayın. Ayrıca düzenlemeyi durdurmak için `Escape` tuşuna basabilirsiniz.
 
-Bir kartı sağ tıklayıp **Düzenle** seçeneğini seçerek de düzenleyebilirsiniz. Veya kartı seçin ve ardından seçim kontrollerinde **Düzenle** ![[lucide-square-pen.svg#icon]] seçeneğini seçin.
+Bir kartı sağ tıklayıp **Düzenleme** seçeneğini seçerek de düzenleyebilirsiniz. Veya kartı seçin ve ardından seçim kontrollerinde **Düzenleme** ![[lucide-square-pen.svg#icon]] seçeneğini seçin.
 
 ### Bir kartı silme
 
@@ -137,7 +133,7 @@ Bir not kartını değiştirmek için:
 
 ## Kart seçme
 
-Tek tek kartları seçin veya birden fazla kartın etrafına bir seçim sürükleyin.
+Tek tek kartları seçin veya birden fazla kartı seçmek için imleci sürükleyerek kartları bir seçim alanı içine alın.
 
 Ayrıca `Shift` tuşuna basıp seçerek mevcut bir seçime kart ekleyebilir veya çıkarabilirsiniz.
 
@@ -153,7 +149,7 @@ Seçimi çoğaltmak için `Alt` (veya macOS'ta `Option`) tuşuna basın ve sür�
 
 Yalnızca bir yönde hareket etmek için sürüklerken `Shift` tuşuna basabilirsiniz.
 
-Yakalamayı devre dışı bırakmak için bir seçimi taşırken `Space` tuşuna basın.
+Tutturmayı devre dışı bırakmak için bir seçimi taşırken `Space` tuşuna basın.
 
 Bir kartı seçmek onu öne taşır.
 
@@ -161,7 +157,7 @@ Bir kartı seçmek onu öne taşır.
 
 Yeniden boyutlandırmak için bir kartın kenarlarından herhangi birini sürükleyin.
 
-Yakalamayı devre dışı bırakmak için yeniden boyutlandırırken `Space` tuşuna basabilirsiniz.
+Tutturmayı devre dışı bırakmak için yeniden boyutlandırırken `Space` tuşuna basabilirsiniz.
 
 Yeniden boyutlandırırken en boy oranını korumak için `Shift` tuşuna basın.
 
@@ -169,8 +165,8 @@ Yeniden boyutlandırırken en boy oranını korumak için `Shift` tuşuna basın
 
 Birkaç kartı hizalamak için iki veya daha fazla kart seçin. Seçim kontrollerinde **Hizala** seçeneğini seçin ve ardından bir seçenek belirleyin.
 
-- **Sola hizala**, **Merkezi hizala** ve **Sağa hizala** kartları dikey bir çizgi üzerinde hizalar.
-- **Üst kısmı hizala**, **Ortayı hizala** ve **Alt kısmı hizala** kartları yatay bir çizgi üzerinde hizalar.
+- **Sola hizala**, **Ortala** ve **Sağa hizala** kartları dikey bir çizgi üzerinde hizalar.
+- **Üste hizala**, **Ortaya hizala** ve **Alta hizala** kartları yatay bir çizgi üzerinde hizalar.
 - **Bir satır halinde düzenle**, **Bir sütun halinde düzenle** ve **Bir ızgara şeklinde düzenle** kartları o düzene taşır.
 - **Yatayda boşlukları dağıtın** ve **Dikeyde aralıkları dağıtın** kartları eşit aralıklarla yerleştirir.
 - **Yatayda eşit yasla** ve **Dikeyde eşit yasla** her kartı seçimin tam genişliğine veya yüksekliğine uyacak şekilde yeniden boyutlandırır.
@@ -196,7 +192,7 @@ Birkaç kartı hizalamak için iki veya daha fazla kart seçin. Seçim kontrolle
 1. Çizgi üzerinde iki küçük daire görünene kadar imleci bir bağlantı çizgisinin üzerine getirin.
 2. Dairelerden birini, başka bir karta bağlamadan karttan uzağa sürükleyin.
 
-Ayrıca aralarındaki çizgiye sağ tıklayıp **Kaldır** seçeneğini seçerek de iki kartın bağlantısını kesebilirsiniz. Veya çizgiyi seçip `Backspace` (veya macOS'ta `Delete`) tuşuna basarak.
+Ayrıca aralarındaki çizgiye sağ tıklayıp **Kaldır** seçeneğini seçerek de iki kartın bağlantısını kesebilirsiniz. Veya çizgiyi seçin ve ardından `Backspace` (veya macOS'ta `Delete`) tuşuna basın.
 
 ### Bir kartı farklı bir karta bağlama
 
@@ -218,7 +214,7 @@ Bir bağlantıyı etiketlemek için:
 1. Çizgiye çift tıklayın.
 2. Etiketi girin ve ardından `Escape` tuşuna basın veya tuvalin herhangi bir yerine tıklayın.
 
-Ayrıca seçim kontrollerinden **Etiketi düzenle** seçeneğini seçerek de bir bağlantıyı etiketleyebilirsiniz.
+Ayrıca bağlantıyı seçip ardından seçim kontrollerinden **Etiketi düzenle** seçeneğini seçerek de bir bağlantıyı etiketleyebilirsiniz.
 
 Bir bağlantı etiketini düzenlemek için çizgiye çift tıklayın veya çizgiye sağ tıklayıp **Etiketi düzenle** seçeneğini seçin.
 
@@ -229,7 +225,7 @@ Bir etiketi kaldırmak için bağlantıyı seçin ve ardından seçim kontroller
 Varsayılan olarak, bir bağlantının ikinci karta işaret eden bir oku vardır. Bunu değiştirmek için:
 
 1. Bağlantıyı seçin.
-2. Seçim kontrollerinde **Satır yönü** seçeneğini seçin.
+2. Seçim kontrollerinde **Çizgi yönü** seçeneğini seçin.
 3. **Yönsüz**, **Tek yönlü** veya **Çift yönlü** seçeneklerinden birini seçin.
 
 ### Bir kartın veya bağlantının rengini değiştirme
@@ -265,7 +261,7 @@ Arka planı değiştirmek için grubu seçin ve ardından **Arka planı düzenle
 
 - **Arka planı değiştir** farklı bir görsel seçer.
 - **Arka planı kaldır** görseli kaldırır.
-- **Kapak** görselin grubu doldurmasını sağlar.
+- **Kapla** görselin grubu doldurmasını sağlar.
 - **En-boy oranını koru** görselin oranlarını korur.
 - **Tekrar** görseli grubun genelinde döşer.
 
@@ -317,7 +313,7 @@ Masaüstünde bir tuvali PNG görseli olarak dışa aktarabilirsiniz. Mobil Obsi
 1. Dışa aktarmak istediğiniz tuvali açın.
 2. Komut paletini açın ve **Canvas: Görüntü olarak dışa aktar** seçeneğini seçin.
 3. Ayarlarınızı seçin.
-    - **Görünüm alanı** neyin dışa aktarılacağını belirler. Tüm tuval için **Tam tuval** veya şu anda görebildiğiniz kısım için **Yalnızca görüntü alanı** seçeneğini seçin.
+    - **Görünüm alanı** neyin dışa aktarılacağını belirler. Tüm tuval için **Tam tuval** veya şu anda görebildiğiniz kısım için **Yalnızca görünüm alanı** seçeneğini seçin.
     - **Yakınlaştırma** görsel kalitesini belirler. Daha yüksek yakınlaştırma daha büyük ve daha keskin bir görsel üretir. İletişim kutusu tahmini görsel boyutunu gösterir.
     - **Logoyu göster** sol alt kısma bir Obsidian logosu ekler. Bu varsayılan olarak açıktır.
     - **Gizlilik modu** tuvalinizdeki tüm metni gizler. Bu varsayılan olarak kapalıdır.
@@ -334,18 +330,18 @@ Bir değişikliği yinelemek için **Yinele** seçeneğini seçin. Veya `Ctrl+Y`
 
 ## Tuval yardımı
 
-Masaüstünde, kaydırma, yakınlaştırma, seçme ve kartları taşıma kısayollarının listesini görmek için tuval kontrollerinin altındaki **Tuval yardım** ![[lucide-help-circle.svg#icon]] seçeneğini seçin.
+Masaüstünde, kaydırma, yakınlaştırma, seçme ve kartları taşıma kısayollarının listesini görmek için tuval kontrollerinin altındaki **Tuval yardımı** ![[lucide-help-circle.svg#icon]] seçeneğini seçin.
 
 ## Bir tuvali gömme
 
-Standart gömme sözdizimini kullanarak bir nota tuval gömebilirsiniz. Daha fazla bilgi için [[Dosya gömme#Embed a canvas in a note|Bir nota tuval gömme]] bölümüne bakın.
+Standart gömme sözdizimini kullanarak bir nota tuval gömebilirsiniz. Daha fazla bilgi için [[Dosya gömme#Bir nota tuval gömme|Bir nota tuval gömme]] bölümüne bakın.
 
 ## Canvas'ı mobilde kullanma
 
 Bir tuvali telefonda veya tablette açtığınızda, Obsidian üç ipucu gösterir.
 
 - **Kaydırmak için sürükleyin**
-- **Yakınlaştırmak için sıkıştırın**
+- **Yakınlaştırmak için kıstırın**
 - **Eklemek / taşımak / seçmek için dokunun ve tutun**
 
 ### Tuval menüsünü açma
@@ -374,7 +370,7 @@ Bir kartı seçmek için dokunun. Kartın üzerinde bir araç çubuğu görünü
 - **Kaldır** ![[lucide-trash-2.svg#icon]] kartı siler.
 - **Renk ayarla** ![[lucide-palette.svg#icon]] kartın rengini değiştirir.
 - **Seçime yakınlaştır** tuvali karta yakınlaştırır.
-- **Düzenle** ![[lucide-square-pen.svg#icon]] kartı düzenler.
+- **Düzenleme** ![[lucide-square-pen.svg#icon]] kartı düzenler.
 
 ### Bir kartı taşıma
 
@@ -391,7 +387,7 @@ Bir kartı seçmek için dokunun. Kartın üzerinde bir araç çubuğu görünü
 Bir karta dokunup basılı tutun. Menüde şu öğeler bulunur.
 
 - **Seçime yakınlaştır** tuvali karta yakınlaştırır.
-- **Düzenle** kartı düzenler.
+- **Düzenleme** kartı düzenler.
 - **Dosyaya dönüştür...** bir metin kartını nota dönüştürür.
 - **Çoğalt** kartın bir kopyasını oluşturur.
 - **Kaldır** kartı siler.
@@ -401,7 +397,7 @@ Bir karta dokunup basılı tutun. Menüde şu öğeler bulunur.
 Bir metin kartını veya not kartını düzenlemek için iki yöntemden birini kullanın.
 
 - Kartı seçmek için dokunun, ardından çift dokunun. Klavye açılır.
-- Kartı seçmek için dokunun, ardından kartın üzerindeki araç çubuğunda **Düzenle** ![[lucide-square-pen.svg#icon]] seçeneğini seçin.
+- Kartı seçmek için dokunun, ardından kartın üzerindeki araç çubuğunda **Düzenleme** ![[lucide-square-pen.svg#icon]] seçeneğini seçin.
 
 ### Bir bağlantıyı etiketleme
 
@@ -414,7 +410,7 @@ Bir etiketi kaldırmak için çizgiye dokunun ve ardından araç çubuğunda **E
 ### Bir bağlantının yönünü değiştirme
 
 1. Çizgiyi seçmek için dokunun.
-2. Araç çubuğunda **Satır yönü** seçeneğini seçin.
+2. Araç çubuğunda **Çizgi yönü** seçeneğini seçin.
 3. **Yönsüz**, **Tek yönlü** veya **Çift yönlü** seçeneklerinden birini seçin.
 
 ### Çizgi menüsünü açma

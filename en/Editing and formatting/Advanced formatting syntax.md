@@ -23,7 +23,7 @@ You can create tables using vertical bars (`|`) to separate columns and hyphens 
 
 While the vertical bars on either side of the table are optional, including them is recommended for readability.
 
-> [!tip] In _Live Preview_, you can right-click a table to add or delete columns and rows. You can also sort and move them using the context menu.
+> [!tip] In _Live Preview_, you can right-click a table to add or delete columns and rows. You can also sort and move them using the context menu. To delete the whole table, place your cursor in a cell and run **Table: Delete table** from the [[Command palette]].
 
 You can insert a table using the **Insert Table** command from the [[Command palette|Command Palette]] or by right-clicking and selecting _Insert → Table_. This will give you a basic, editable table:
 

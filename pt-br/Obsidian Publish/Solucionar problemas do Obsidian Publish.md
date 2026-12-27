@@ -30,4 +30,4 @@ O Publish não lê da pasta de configuração. Em vez disso, você precisará cr
 
 O CSS do Obsidian Publish não é exatamente o mesmo do aplicativo. Recomendamos [desenvolver qualquer CSS e temas](https://docs.obsidian.md/Themes/Obsidian+Publish+themes/About+Obsidian+Publish+themes) especificamente para o Publish do zero.
 
-Em _geral_, o que funciona na [[Visualizações e modo de edição#Visualização de leitura|Visualização de leitura]] tem uma grande probabilidade de funcionar no Publish.
+Em _geral_, o que funciona na [[Visualizações e modo de edição#Modo de visualização|Visualização de leitura]] tem uma grande probabilidade de funcionar no Publish.

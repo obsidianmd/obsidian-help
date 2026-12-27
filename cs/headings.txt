@@ -881,3 +881,131 @@ translation=Požadavky
 [heading.skills/Privacy]
 original=Privacy
 translation=Soukromí
+
+[heading.connectors/Install]
+original=Install
+translation=Instalace
+
+[heading.connectors/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode a další agenti
+
+[heading.connectors/Included skills]
+original=Included skills
+translation=Zahrnuté dovednosti
+
+[heading.connectors/Requirements]
+original=Requirements
+translation=Požadavky
+
+[heading.connectors/Privacy]
+original=Privacy
+translation=Soukromí
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=Umístění
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=Přizpůsobení umístění
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=Použití šablony při sdílení
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=Widgety
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=Hlasové zachycení
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=Nastavení hlasového zachycení
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=Podporované jazyky
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=Widgety a dlaždice Rychlého nastavení
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=Umístění zachycení
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=Šablony rychlého zachycení
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=Widgety pro zamykací obrazovku a Ovládací centrum
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=Widgety na domovské obrazovce
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=Přizpůsobení widgetů
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=Přidání widgetu
+
+[heading.keyboard/Editor toolbar]
+original=Editor toolbar
+translation=Panel nástrojů editoru
+
+[heading.keyboard/Contextual options]
+original=Contextual options
+translation=Kontextové možnosti
+
+[heading.keyboard/Customize the editor toolbar]
+original=Customize the editor toolbar
+translation=Přizpůsobení panelu nástrojů editoru
+
+[heading.keyboard/Customize the command list]
+original=Customize the command list
+translation=Přizpůsobení seznamu příkazů
+
+[heading.keyboard/Switch keyboards]
+original=Switch keyboards
+translation=Přepínání klávesnic
+
+[heading.keyboard/Formatting keyboard]
+original=Formatting keyboard
+translation=Klávesnice pro formátování
+
+[heading.keyboard/Select text]
+original=Select text
+translation=Výběr textu
+
+[heading.keyboard/Edit tables]
+original=Edit tables
+translation=Úprava tabulek
+
+[heading.navigation/Header]
+original=Header
+translation=Záhlaví
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=Navigační lišta
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=Postranní panely
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=Přepínání karet
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=Přepínač karet

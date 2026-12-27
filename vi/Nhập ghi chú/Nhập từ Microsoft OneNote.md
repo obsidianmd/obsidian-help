@@ -18,9 +18,9 @@ Obsidian cung cấp hai cách để nhập dữ liệu OneNote của bạn:
 Bạn sẽ cần plugin [[Trình nhập]] chính thức của Obsidian, bạn có thể [cài đặt tại đây](obsidian://show-plugin?id=obsidian-importer).
 
 1. Mở **[[Cài đặt]]**.
-2. Đi tới **Phần mở rộng từ cộng đồng** và [cài đặt Trình nhập](obsidian://show-plugin?id=obsidian-importer).
+2. Đi tới **Plugin cộng đồng** và [cài đặt Trình nhập](obsidian://show-plugin?id=obsidian-importer).
 3. Kích hoạt plugin Trình nhập.
-4. Mở plugin **Trình nhập** bằng bảng lệnh hoặc biểu tượng trên thanh công cụ.
+4. Mở Trình nhập trong Cài đặt hoặc bằng [[Khay lệnh]].
 5. Trong mục **Định dạng tệp** chọn **Microsoft OneNote**.
 6. Nhấp **Đăng nhập** để mở trình duyệt web đến trang đăng nhập Microsoft. Nhập thông tin đăng nhập cho tài khoản Microsoft chứa Sổ tay OneNote của bạn. Thông tin thêm về quy trình đăng nhập Microsoft có sẵn bên dưới.
 7. Nhấp **Chấp nhận** để cấp quyền cho Obsidian xem Sổ tay OneNote của bạn.
@@ -50,9 +50,9 @@ Vấn đề này có thể xảy ra với các sổ tay mà bạn hiếm khi s�
 3. Chọn **Xuất Sổ tay** từ menu.
 4. **Giải nén** tệp bạn vừa tải xuống vào một thư mục.
 5. Tải lên sổ tay OneNote của bạn [tại đây](https://www.onenote.com/notebooks/exportimport?toImport=true).
-6. Mở **Obsidian Trình nhập** và thử nhập lại
+6. Mở **Trình nhập của Obsidian** và thử nhập lại
 
-Nếu bạn đã làm theo các mẹo trên mà vấn đề vẫn chưa được giải quyết, có thể đang có sự cố tạm thời với máy chủ Microsoft. Trong trường hợp đó, hãy đợi vài phút và thử lại. Nếu vấn đề vẫn tiếp tục, vui lòng tạo một issue trên [kho GitHub của Obsidian Importer](https://github.com/obsidianmd/obsidian-importer/issues).
+Nếu bạn đã làm theo các mẹo trên mà vấn đề vẫn chưa được giải quyết, có thể đang có sự cố tạm thời với máy chủ Microsoft. Trong trường hợp đó, hãy đợi vài phút và thử lại. Nếu vấn đề vẫn tiếp tục, vui lòng đăng báo cáo sự cố trên [kho GitHub của Trình nhập Obsidian](https://github.com/obsidianmd/obsidian-importer/issues).
 
 ## Nhập tệp OneNote (.one, .onepkg)
 
@@ -62,16 +62,16 @@ Nhập tệp là cách thay thế để nhập dữ liệu OneNote của bạn. 
 
 Chúng tôi khuyến nghị xuất mỗi sổ tay dưới dạng **Gói OneNote** (`.onepkg`). Một gói chứa mọi phần của sổ tay, nên bạn có thể xuất và nhập một sổ tay trong một bước duy nhất, và Trình nhập sẽ liệt kê các phần để bạn chọn.
 
-Chức năng xuất chỉ có sẵn trong **OneNote cho Windows**, ứng dụng desktop đi kèm với Microsoft 365. Ứng dụng OneNote cho Mac và ứng dụng OneNote cho Windows 10 cũ hơn không thể xuất sang các định dạng này.
+Chức năng xuất chỉ có sẵn trong **OneNote cho Windows**, ứng dụng máy tính đi kèm với Microsoft 365. Ứng dụng OneNote cho Mac và ứng dụng OneNote cho Windows 10 cũ hơn không thể xuất sang các định dạng này.
 
 1. Mở sổ tay bạn muốn xuất trong OneNote cho Windows.
-2. Đi tới **File → Export**.
-3. Trong mục **Export current** chọn **Notebook**.
-4. Trong mục **Select format** chọn **OneNote Package (\*.onepkg)**.
-5. Nhấp **Export** và chọn nơi lưu tệp.
+2. Đi tới **Tệp → Xuất**.
+3. Trong mục **Xuất nội dung hiện tại** chọn **Sổ tay**.
+4. Trong mục **Chọn định dạng** chọn **Gói OneNote (\*.onepkg)**.
+5. Nhấp **Xuất** và chọn nơi lưu tệp.
 6. Lặp lại cho mỗi sổ tay bạn muốn nhập.
 
-Để xuất một phần đơn lẻ, chọn **Section** ở bước 3 và **OneNote 2010-2016 Section (\*.one)** ở bước 4.
+Để xuất một phần đơn lẻ, chọn **Phần** ở bước 3 và **Phần OneNote 2010-2016 (\*.one)** ở bước 4.
 
 Bạn cũng có thể nhập các tệp phần mà OneNote đã lưu sẵn trên ổ đĩa, mà không cần xuất gì:
 
@@ -83,9 +83,9 @@ Bạn cũng có thể nhập các tệp phần mà OneNote đã lưu sẵn trên
 Bạn sẽ cần plugin [[Trình nhập]] chính thức của Obsidian, bạn có thể [cài đặt tại đây](obsidian://show-plugin?id=obsidian-importer).
 
 1. Mở **[[Cài đặt]]**.
-2. Đi tới **Phần mở rộng từ cộng đồng** và [cài đặt Trình nhập](obsidian://show-plugin?id=obsidian-importer).
+2. Đi tới **Plugin cộng đồng** và [cài đặt Trình nhập](obsidian://show-plugin?id=obsidian-importer).
 3. Kích hoạt plugin Trình nhập.
-4. Mở plugin **Trình nhập** bằng bảng lệnh hoặc biểu tượng trên thanh công cụ.
+4. Mở Trình nhập trong Cài đặt hoặc bằng [[Khay lệnh]].
 5. Trong mục **Định dạng tệp** chọn **Microsoft OneNote (.one, .onepkg)**.
 6. Chọn các tệp `.onepkg` và `.one` bạn muốn nhập. Bạn có thể chọn nhiều tệp cùng lúc, để tất cả sổ tay có thể được nhập cùng nhau.
 7. Trong mục **Các phần để nhập**, các phần tìm thấy trong những tệp đó được liệt kê, tất cả đều được đánh dấu. Bỏ đánh dấu những phần bạn không muốn.
@@ -104,10 +104,10 @@ Mỗi phần trở thành một thư mục, và mỗi trang trong đó trở th�
 
 Sử dụng [[Mẫu trình nhập|mẫu Trình nhập]] để cấu hình hoàn toàn cách dữ liệu OneNote của bạn được nhập. 
 
-![[Mẫu trình nhập#Variables]]
+![[Mẫu trình nhập#Biến]]
 
 ## Quyền riêng tư
 
-Nếu bạn chọn nhập bằng tài khoản Microsoft, plugin Obsidian Trình nhập sử dụng [OAuth](https://learn.microsoft.com/en-us/azure/active-directory/develop/v2-oauth2-auth-code-flow) để xác thực và nhập sổ tay OneNote của bạn. Quá trình này cấp một mã truy cập ngắn hạn cho tài khoản của bạn, chỉ được sử dụng từ máy tính của bạn và không bao giờ được lưu trữ. Sau khi quá trình nhập hoàn tất, bạn có thể tùy chọn thu hồi mã từ [trang ứng dụng & dịch vụ Microsoft](https://account.live.com/consent/Manage).
+Nếu bạn chọn nhập bằng tài khoản Microsoft, plugin Trình nhập của Obsidian sử dụng [OAuth](https://learn.microsoft.com/en-us/azure/active-directory/develop/v2-oauth2-auth-code-flow) để xác thực và nhập sổ tay OneNote của bạn. Quá trình này cấp một mã truy cập ngắn hạn cho tài khoản của bạn, chỉ được sử dụng từ máy tính của bạn và không bao giờ được lưu trữ. Sau khi quá trình nhập hoàn tất, bạn có thể tùy chọn thu hồi mã từ [trang ứng dụng & dịch vụ Microsoft](https://account.live.com/consent/Manage).
 
 Nhập tệp không bao giờ kết nối đến Microsoft: các tệp bạn chọn được đọc trên máy tính của bạn, mà không cần bất kỳ kết nối mạng nào.

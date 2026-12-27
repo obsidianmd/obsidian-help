@@ -53,7 +53,7 @@ Følgende variabler er tilgængelige til brug i enhver importskabelon:
 
 ## Kildeværdier for egenskaber
 
-For importformater der understøtter [[Egenskaber]], er kildeværdierne også tilgængelige som variabler på øverste niveau for nemheds skyld.
+For importformater der understøtter [[Redigering og formatering/Egenskaber|Egenskaber]], er kildeværdierne også tilgængelige som variabler på øverste niveau for nemheds skyld.
 
 Hvis en kildeværdi har samme navn som en delt variabel, tilgås den via `{{source}}`. For eksempel, hvis din importkilde har en egenskab med navnet `content`, er den tilgængelig som `{{source.content}}`, mens `{{content}}` forbliver standard importvariablen.
 

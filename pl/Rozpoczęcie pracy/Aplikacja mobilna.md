@@ -4,87 +4,50 @@ cssclasses:
   - list-cards
 publish: true
 mobile: true
-description: 'Poznaj funkcje Obsidian przeznaczone dla urządzeń mobilnych, w tym pasek narzędzi mobilnych, szybkie akcje i pasek nawigacji.'
+description: 'Poznaj funkcje Obsidian przeznaczone dla urządzeń mobilnych, w tym interfejs natywny, pasek nawigacji, pasek narzędzi edytora i szybką czynność.'
 ---
-Aplikacje mobilne Obsidian są dostępne na [[Obsidian na iOS i iPadOS|iOS i iPadOS]] oraz [[Obsidian na Androida|Androida]]. Możesz je pobrać z [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) oraz [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
+Aplikacje mobilne Obsidian są dostępne na [[iOS i iPadOS]] oraz [[Android|Androida]]. Możesz je pobrać z [Apple App Store](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) oraz [Google Play](https://play.google.com/store/apps/details?id=md.obsidian).
 
-Obsidian działa na urządzeniach mobilnych podobnie jak na komputerze, ale posiada kilka unikalnych funkcji, takich jak widżety, pasek narzędzi i szybka czynność.
+Obsidian działa na urządzeniach mobilnych podobnie jak na komputerze, ale ma kilka dodatkowych funkcji, takich jak widżety, pasek nawigacji, pasek narzędzi edytora i szybka czynność uruchamiana przeciągnięciem w dół.
 
 ## Widżety, skróty i Siri
 
-Informacje o funkcjach specyficznych dla systemu operacyjnego znajdziesz na następujących stronach:
+Informacje o funkcjach mobilnych i specyficznych dla systemu operacyjnego znajdziesz na następujących stronach:
 
-- [[Obsidian na iOS i iPadOS|iOS i iPadOS]]
-- [[Obsidian na Androida|Android]]
+- [[iOS i iPadOS]]
+- [[Android]]
+- [[Widżety]]
+- [[Szybki zapis]]
+- [[Arkusz udostępniania]]
+- [[Nawigacja]]
+- [[Klawiatura]]
 
+## Interfejs natywny
 
-## Mobilny pasek narzędzi
+Na telefonach Obsidian może używać interfejsu systemowego. Jest domyślnie włączony na iPhone'ach z iOS 26 lub nowszym oraz na telefonach z Androidem 12 lub nowszym.
 
-Mobilny pasek narzędzi to konfigurowalny pasek narzędzi do edycji notatek.
+Na iPhonie interfejs natywny używa przycisków, menu, okien dialogowych i pól wyszukiwania systemu iOS. Twój [[Motywy|motyw]] ich nie zmienia. Na Androidzie używa pasków, menu i okien dialogowych systemu Android w kolorach motywu.
 
-Podczas edycji notatki na dole aplikacji pojawi się rząd ikon. Domyślny układ czynności zapewnia szybki dostęp do najczęściej używanych funkcji. Możesz je również dostosować.
+Aby używać własnego interfejsu Obsidian w dowolnym systemie, otwórz **[[Ustawienia]] → Interfejs** i wyłącz **Interfejs natywny**.
 
-> [!tip] Przewijanie paska narzędzi
-> Jeśli masz wiele czynności na pasku narzędzi, możesz przesuwać pasek narzędzi w lewo i w prawo, aby wyświetlić więcej czynności.
+## Nawigacja
 
-### Dostosowywanie mobilnego paska narzędzi
+Na telefonach otwieraj panele boczne przyciskami u góry ekranu i korzystaj z paska nawigacji na dole, aby przełączać karty, znajdować notatki i tworzyć nowe. Zobacz [[Nawigacja]].
 
-Na mobilnym pasku narzędzi wybierz **Pasek narzędzi na urządzeniach mobilnych** ![[lucide-wrench.svg#icon]], aby otworzyć jego ustawienia.
+## iPhone Duo
 
-Możesz również otworzyć **[[Ustawienia]] → Interfejs → Pasek narzędzi na urządzeniach mobilnych**.
+Obsidian działa na iPhonie Duo zarówno po złożeniu, jak i po rozłożeniu. Przyciski nawigacji znajdują się na pionowym pasku w ustalonej kolejności. Po rozłożeniu panel boczny lub podzielone panele mogą znajdować się obok notatki.
 
-W sekcji **Zarządzaj opcjami paska narzędzi** użyj uchwytów, aby zmienić kolejność czynności, oraz przycisków usuwania, aby je usunąć. Wybierz czynność w sekcji **Więcej opcji paska narzędzi**, aby ją dodać.
+## Pasek narzędzi edytora
 
-### Dodawanie polecenia do mobilnego paska narzędzi
-
-Oprócz czynności edycji możesz dodać globalne polecenia, takie jak **Zmień motyw**.
-
-1. Otwórz **[[Ustawienia]] → Interfejs → Pasek narzędzi na urządzeniach mobilnych**.
-2. W sekcji **Zarządzaj opcjami paska narzędzi** wybierz **Dodaj polecenie...**.
-3. Wyszukaj polecenie, które chcesz dodać.
-4. Wybierz polecenie, aby dodać je na końcu paska narzędzi.
+Pasek narzędzi edytora to rząd przycisków nad klawiaturą. Otwiera również klawiaturę formatowania i Markdown Gamepad. Zobacz [[Klawiatura]].
 
 ## Szybka czynność
 
-W aplikacji mobilnej możesz zdefiniować jedną czynność, która jest wywoływana przez pociągnięcie w dół od góry aplikacji, podobnie jak odświeżanie w aplikacjach mediów społecznościowych.
+Przesuń palcem w dół od górnej krawędzi notatki, aby uruchomić wybrane polecenie. Domyślnie otwiera się [[Paleta poleceń|paleta poleceń]].
 
-Domyślnie szybka czynność otwiera [[Paleta poleceń|paletę poleceń]].
+Aby wybrać inne polecenie:
 
-### Dostosowywanie szybkiej czynności
-
-1. Otwórz Ustawienia.
-2. Wybierz **Interfejs**.
-3. W sekcji **Szybka czynność na urządzeniach mobilnych** dotknij **Skonfiguruj**.
-4. Wpisz nazwę polecenia.
-5. Wybierz polecenie, które chcesz ustawić.
-6. Zamknij stronę ustawień.
-
-Teraz, gdy pociągniesz w dół od góry, zostanie wywołana nowa szybka czynność.
-
-## Pasek nawigacji
-
-Pasek nawigacji na urządzeniach mobilnych pomaga poruszać się po aplikacji. Pasek nawigacji pojawia się, gdy nie edytujesz w aplikacji.
-
-Za pomocą opcji paska narzędzi **Klawiatura** możesz zamknąć mobilny pasek narzędzi i przełączyć się na pasek nawigacji.
-
-### Wróć lub naprzód
-
-Na pasku nawigacji dwie pierwsze opcje pozwalają wrócić ![[lucide-chevron-left.svg#icon]] lub przejść naprzód ![[lucide-chevron-right.svg#icon]]. Jeśli jedna z opcji nie jest dostępna, ikona jest wyszarzona.
-
-### Tworzenie lub znajdowanie notatki
-
-Środkowa ikona plusa w kółku pozwala utworzyć nową notatkę lub przełączyć się na istniejącą notatkę. Jest to równoważne z otwarciem [[Okno szybkiego wyboru|okna szybkiego wyboru]].
-
-### Zarządzanie kartami
-
-Druga ikona od prawej pokazuje, ile kart jest obecnie otwartych. Ikona wygląda jak liczba w ramce i wskazuje liczbę otwartych kart.
-
-Po jej dotknięciu możesz przełączyć się na dowolną otwartą kartę. Możesz również otworzyć nową kartę.
-
-### Czynności paska bocznego
-
-Aplikacja mobilna nie ma [[Pasek boczny|paska bocznego]]. Zamiast tego czynności paska bocznego będą dostępne po dotknięciu **Otwórz menu** ![[lucide-menu.svg#icon]], ostatniej opcji na pasku nawigacji.
-
-### Panele boczne
-
-Szczegółowe informacje o działaniu paneli bocznych na urządzeniach mobilnych znajdziesz w sekcji [[Panel boczny#Otwieranie ukrytych paneli bocznych#Urządzenia mobilne i mniejsze tablety|Otwieranie paneli bocznych na urządzeniach mobilnych]].
+1. Otwórz **[[Ustawienia]] → Interfejs**.
+2. Obok **Szybka czynność** wybierz **Konfiguruj**.
+3. Wyszukaj polecenie i je wybierz.

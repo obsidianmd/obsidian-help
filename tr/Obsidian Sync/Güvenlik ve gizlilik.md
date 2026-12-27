@@ -58,7 +58,7 @@ Obsidian Sync kullanmaya devam etmek için Sync sisteminize yeni cihazlar ekleye
 
 1. Bir şeyler ters giderse diye birincil cihazınızda tam bir kasa yedeği alın. Bu, kasa klasörünün bir kopyasını oluşturmak veya kasadan bir zip dosyası oluşturmak kadar basit olabilir.
 2. Her cihazınızda uzak kasanın bağlantısını kesin. Bunu **[[Ayarlar]] → Sync → Uzak kasayı seç → Bağlantıyı kes** yolunu izleyerek yapabilirsiniz.
-3. Aynı Ayarlar sayfasından birincil cihazınızda [[Obsidian Sync kurulumu#Yeni bir uzak kasa oluşturma|yeni bir uzak kasa oluşturun]]. İsteğe bağlı olarak, zaten parolasına sahip olmadığınız önceki uzak kasayı silebilirsiniz. ([[Sıkça sorulan sorular#Kaç tane uzak kasam olabilir?|Kasa limitinde]] iseniz önceki uzak kasayı silmeniz gerekebilir)
+3. Aynı Ayarlar sayfasından birincil cihazınızda [[Obsidian Sync kurulumu#Yeni bir uzak kasa oluşturma|yeni bir uzak kasa oluşturun]]. İsteğe bağlı olarak, zaten parolasına sahip olmadığınız önceki uzak kasayı silebilirsiniz. ([[Sıkça sorulan sorular#Kaç uzak kasam olabilir?|Kasa limitinde]] iseniz önceki uzak kasayı silmeniz gerekebilir)
 4. Birincil cihazınızın senkronize olmasını bekleyin. Ekranın sağ alt köşesindeki senkronizasyon göstergesini yeşil bir onay işareti görünene kadar izleyin.
 5. Her cihazınızı aynı yeni oluşturulan uzak kasaya bağlayın. Bağlanırken kasa birleştirme hakkında bir uyarı gösterilecektir, bu beklenen bir durumdur ve devam edebilirsiniz. Bir sonrakine geçmeden önce her cihazın tamamen senkronize olmasını bekleyin. Bu, sorun olasılığını azaltır.
 6. Artık tüm cihazlarınız yeni uzak kasaya bağlı olmalıdır.

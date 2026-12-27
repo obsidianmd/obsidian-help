@@ -25,26 +25,26 @@ Seuraavissa vaiheissa käytetään CloudFlarea mukautetun verkkotunnuksen määr
 **CloudFlare:**
 
 1. Avaa Cloudflare sille verkkotunnukselle, jossa haluat isännöidä Publish-sivustoasi, esimerkiksi `mysite.com`, vaikka haluaisit aliverkkotunnuksen kuten `notes.mysite.com`.
-2. Siirry kohtaan **DNS** ja napsauta **Add Record**.
+2. Siirry kohtaan **DNS** ja napsauta **Lisää tietue**.
 3. Valitse **CNAME**.
-4. Kirjoita **name**-kenttään verkkotunnuksesi tai aliverkkotunnuksesi, esimerkiksi `notes.mysite.com`.
-5. Kirjoita **target**-kenttään `publish-main.obsidian.md`. Älä sisällytä henkilökohtaista ali-URL-osoitettasi tähän arvoon. Obsidian Publish käsittelee tämän konfiguraatiosi perusteella.
-6. Varmista, että **proxy status** on käytössä. Sen pitäisi olla oletuksena käytössä.
+4. Kirjoita **Nimi**-kenttään verkkotunnuksesi tai aliverkkotunnuksesi, esimerkiksi `notes.mysite.com`.
+5. Kirjoita **Kohde**-kenttään `publish-main.obsidian.md`. Älä sisällytä henkilökohtaista ali-URL-osoitettasi tähän arvoon. Obsidian Publish käsittelee tämän konfiguraatiosi perusteella.
+6. Varmista, että **välityspalvelin** on käytössä. Sen pitäisi olla oletuksena käytössä.
 7. Siirry kohtaan **SSL/TLS** ja aseta SSL/TLS-salaustilaksi "Full", jolloin SSL/TLS-varmenne määritetään automaattisesti.
 
 > [!note] Huomautus
-> Jos haluat ohjata sekä `mysite.com`- että `www.mysite.com`-osoitteet Obsidian Publishiin, sinun täytyy luoda [Page Rule](https://support.cloudflare.com/hc/en-us/articles/200172336-Creating-Page-Rules) seuraavilla asetuksilla:
+> Jos haluat ohjata sekä `mysite.com`- että `www.mysite.com`-osoitteet Obsidian Publishiin, sinun täytyy luoda [sivusääntö](https://support.cloudflare.com/hc/en-us/articles/200172336-Creating-Page-Rules) seuraavilla asetuksilla:
 >
-> - URL match: `www.mysite.com/*`
-> - Forward URL - 301 Permanent Redirect
-> - Redirect URL: `https://mysite.com/$1`
+> - Täsmäävä URL-osoite: `www.mysite.com/*`
+> - URL-osoitteen edelleenohjaus – 301 Pysyvä uudelleenohjaus
+> - Kohde-URL-osoite: `https://mysite.com/$1`
 >
 > Kun olet luonut sivusäännön, luo CNAME-tietue osoitteelle `www.mysite.com` samalla tavalla kuin teit osoitteelle `mysite.com`.
 
 **Obsidian:**
 
 1. Avaa Obsidian tietokoneellasi.
-2. Napsauta [[Nauha|nauhavalikossa]] vasemmalla **Julkaise muutokset** ![[lucide-send.svg#icon]].
+2. Avaa [[Komentovalikko]] ja suorita **Julkaise: Julkaise muutokset...**.
 3. Valitse kohdasta **Julkaise muutokset** **Muuta sivuston asetuksia** ![[lucide-cog.svg#icon]].
 4. Valitse **Mukautettu verkkotunnus** -kohdan vierestä **Määritä**.
 5. Kirjoita **Mukautettu verkko-osoite** -kenttään verkkotunnuksesi tai aliverkkotunnuksesi URL-osoite. Varmista, ettei mukautetun URL-osoitteen kenttään sisälly `www.`-etuliitettä.
@@ -183,4 +183,4 @@ Jos haluat ohjata vierailijat vanhasta `publish.obsidian.md`-sivustosta uuteen m
 
 ## Vianmääritys
 
-Kun olet määrittänyt mukautetun verkkotunnuksesi ja olet aiemmin vieraillut sivustollasi vanhalla `https://publish.obsidian.md/slug`-linkillä, saatat joutua tyhjentämään selaimesi välimuistin, jotta tietyt toiminnot (kuten fontit, verkkonäkymät tai salasanasuojaus) toimisivat oikein. Tämä johtuu modernien selainten asettamista verkkotunnusten välisistä tietoturvarajoituksista. Hyvä uutinen on, että sivustosi lukijoilla ei pitäisi koskaan olla tätä ongelmaa, jos annat vierailijoiden käyttää vain mukautettua verkkotunnustasi.
+Kun olet määrittänyt mukautetun verkkotunnuksesi ja olet aiemmin vieraillut sivustollasi vanhalla `https://publish.obsidian.md/slug`-linkillä, saatat joutua tyhjentämään selaimesi välimuistin, jotta tietyt toiminnot (kuten fontit, verkkonäkymät tai pääsy salasanalla) toimisivat oikein. Tämä johtuu modernien selainten asettamista verkkotunnusten välisistä tietoturvarajoituksista. Hyvä uutinen on, että sivustosi lukijoilla ei pitäisi koskaan olla tätä ongelmaa, jos annat vierailijoiden käyttää vain mukautettua verkkotunnustasi.

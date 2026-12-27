@@ -56,6 +56,16 @@ Je kunt ook een extern gehoste afbeelding insluiten met behulp van een Markdown-
 
 ![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
 
+### Een afbeelding inverteren in donkere modus
+
+Voeg `#invert` toe aan de koppelingbestemming om de kleuren van een afbeelding te inverteren in de donkere modus. Dit houdt zwarte inkt op een transparante achtergrond leesbaar, zoals bij een tekening of diagram.
+
+```md
+![[Drawing.png#invert]]
+```
+
+Om ook de breedte in te stellen, voeg je deze toe na `#invert`. Bijvoorbeeld `![[Drawing.png#invert|300]]`.
+
 ## Een audiobestand insluiten in een notitie
 
 Om een audiobestand in te sluiten:

@@ -44,7 +44,7 @@ A nézetek különböző elrendezésekkel jeleníthetők meg, többek között !
 
 | Elrendezés                        | Leírás                                                                                                                              | Alkalmazás&nbsp;verzió |
 | --------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | ---------------------- |
-| [[Táblázat nézet\|Táblázat]]     | Fájlok megjelenítése sorokként egy táblázatban. Az oszlopok a jegyzetek [[Tulajdonságok|tulajdonságaiból]] töltődnek fel.           | 1.9                    |
+| [[Táblázat nézet\|Táblázat]]     | Fájlok megjelenítése sorokként egy táblázatban. Az oszlopok a jegyzetek [[Tulajdonságok\|tulajdonságaiból]] töltődnek fel.           | 1.9                    |
 | [[Kártyák nézet\|Kártyák]]       | Fájlok megjelenítése kártyarácsként. Lehetővé teszi galériaszerű nézetek létrehozását képekkel.                                     | 1.9                    |
 | [[Lista nézet\|Lista]]           | Fájlok megjelenítése [[Alapvető formázási szintaxis#Listák\|listaként]] felsorolásjelekkel vagy számozással.                        | 1.10                   |
 | [[Kanban nézet\|Kanban]]         | Fájlok megjelenítése kártyákként oszlopokba rendezve egy csoportosított tulajdonság alapján.                                        | 1.14                   |
@@ -65,7 +65,7 @@ A szűrők alkalmazhatók a bázis összes nézetére, vagy csak egyetlen nézet
 
 A szűrők három komponensből állnak:
 
-1. **Tulajdonság** — lehetővé teszi egy [[Tulajdonságok|tulajdonság]] kiválasztását a széfedben, beleértve a [[Bázisok szintaxisa#Fájl tulajdonságok|fájl tulajdonságokat]].
+1. **Tulajdonság** — lehetővé teszi egy [[Tulajdonságok|tulajdonság]] kiválasztását a széfedben, beleértve a [[Bázisok szintaxisa#Fájl-tulajdonságok|fájl tulajdonságokat]].
 2. **Operátor** — lehetővé teszi a feltételek összehasonlítási módjának kiválasztását. Az elérhető operátorok listája a tulajdonságtípustól függ (szöveg, dátum, szám stb.).
 3. **Érték** — lehetővé teszi az összehasonlítandó érték kiválasztását. Az értékek tartalmazhatnak matematikai kifejezéseket és [[Függvények|függvényeket]].
 

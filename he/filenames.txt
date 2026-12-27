@@ -15,8 +15,8 @@ original=Aliases
 translation=כינויים
 
 [file.android]
-original=Obsidian for Android
-translation=Obsidian לאנדרואיד
+original=Android
+translation=Android
 
 [file.appearance]
 original=Appearance
@@ -97,6 +97,10 @@ translation=תוספים קהילתיים
 [file.configuration-folder]
 original=Configuration folder
 translation=תיקיית תצורה
+
+[file.connectors]
+original=Connectors
+translation=מחברים
 
 [file.create-note]
 original=Create your first note
@@ -267,8 +271,12 @@ original=Download and install Obsidian
 translation=הורדה והתקנה של Obsidian
 
 [file.ios]
-original=Obsidian for iOS and iPadOS
-translation=Obsidian ל-iOS ו-iPadOS
+original=iOS and iPadOS
+translation=iOS ו-iPadOS
+
+[file.keyboard]
+original=Keyboard
+translation=מקלדת
 
 [file.language]
 original=Language settings
@@ -301,6 +309,10 @@ translation=תפריט אפשרויות נוספות
 [file.multiple-cursors]
 original=Multiple cursors
 translation=סמנים מרובים
+
+[file.navigation]
+original=Navigation
+translation=ניווט
 
 [file.obsidian]
 original=About Obsidian
@@ -514,6 +526,10 @@ translation=תצוגות מקדימות של קישורים ברשתות חבר�
 original=Troubleshoot Obsidian Publish
 translation=פתרון בעיות ב-Obsidian Publish
 
+[file.quick-capture]
+original=Quick capture
+translation=לכידה מהירה
+
 [file.refunds]
 original=Refund policy
 translation=מדיניות החזרים
@@ -537,6 +553,10 @@ translation=כספת ארגז חול
 [file.settings]
 original=Settings
 translation=הגדרות
+
+[file.share-sheet]
+original=Share sheet
+translation=גיליון שיתוף
 
 [file.sidebar]
 original=Sidebar
@@ -722,6 +742,10 @@ translation=פתרון בעיות ב-Web Clipper
 original=Variables
 translation=משתנים
 
+[file.widgets]
+original=Widgets
+translation=ווידג'טים
+
 [file.workspace]
 original=Workspace
 translation=חלל עבודה
@@ -773,6 +797,10 @@ translation=רישיונות ותשלום
 [folder.Linking notes and files]
 original=Linking notes and files
 translation=קישור הערות וקבצים
+
+[folder.Mobile]
+original=Mobile
+translation=מובייל
 
 [folder.Obsidian]
 original=Obsidian

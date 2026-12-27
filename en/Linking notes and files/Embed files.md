@@ -61,6 +61,16 @@ You can also embed an externally hosted image by using a Markdown link. You can 
 
 ![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
 
+### Invert an image in dark mode
+
+Add `#invert` to the link destination to invert an image's colors in dark mode. This keeps black ink on a transparent background readable, such as in a drawing or diagram.
+
+```md
+![[Drawing.png#invert]]
+```
+
+To also set the width, add it after `#invert`. For example, `![[Drawing.png#invert|300]]`.
+
 ## Embed an audio file in a note
 
 To embed an audio file:

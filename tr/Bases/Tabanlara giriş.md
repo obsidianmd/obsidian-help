@@ -11,7 +11,7 @@ Her tabanın tablolar ve kartlar gibi farklı düzenlere sahip birçok [[Görün
 
 ![Kitap listesi içeren bir tablo görünümü gösteren taban örneği](bases-noshadow.png#interface)
 
-Obsidian Tabanlar'daki tüm veriler yerel [[Temel biçimlendirme söz dizimi|Markdown]] dosyalarınızda ve bunların [[Özellikler|özelliklerinde]] saklanır. Görünümler, `.base` dosyası olarak kaydedilebilen veya Markdown dosyalarınızdaki kod bloklarına [[Bir taban oluştur#Bir taban gömme|gömülebilen]] [[Tabanlar söz dizimi]] ile tanımlanır.
+Obsidian Tabanlar'daki tüm veriler yerel [[Temel biçimlendirme söz dizimi|Markdown]] dosyalarınızda ve bunların [[Özellikler|özelliklerinde]] saklanır. Görünümler, `.base` dosyası olarak kaydedilebilen veya Markdown dosyalarınızdaki kod bloklarına [[Bir taban oluştur#Bir tabanı gömme|gömülebilen]] [[Tabanlar söz dizimi]] ile tanımlanır.
 
 ## Tabanlar nasıl kullanılır
 

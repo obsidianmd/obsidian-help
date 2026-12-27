@@ -56,7 +56,7 @@ Så här inaktiverar du tidig åtkomst-versioner och återgår till din senast i
    - Mac: `~/Library/Application Support/obsidian/obsidian-VERSION.asar`
    - Linux: `~/.config/obsidian/obsidian-VERSION.asar`
 4. Starta om Obsidian.
-5. Om Obsidian inte är på den senaste publika versionen efteråt, uppdatera [[Uppdatera Obsidian#Installationsprogramuppdateringar|installationsprogramversionen]].
+5. Om Obsidian inte är på den senaste publika versionen efteråt, uppdatera [[Uppdatera Obsidian#Installationsuppdateringar|installationsprogramversionen]].
 
 ## Byt tillbaka till publika versioner på mobil
 

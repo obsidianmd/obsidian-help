@@ -11,7 +11,7 @@ Teamet ditt kan laste ned Obsidian fra vår [nedlastingsside](https://obsidian.m
 
 > [!tip] For Windows-brukere som trenger et systeminstallasjonsprogram, inkluderer den universelle `.exe`-filen muligheten til å installere Obsidian for alle brukere.
 
-Hvis automatiske oppdateringer er aktivert i appen, vil fremtidige versjoner installeres automatisk når brukerne starter Obsidian på nytt. I tillegg anbefaler vi å jevnlig utføre [[Oppdater Obsidian#Oppdateringer av installasjonsprogram|oppdateringer av installasjonsprogrammet]] for å motta de siste oppdateringene til Electron-rammeverket, inkludert sikkerhetsfikser.
+Hvis automatiske oppdateringer er aktivert i appen, vil fremtidige versjoner installeres automatisk når brukerne starter Obsidian på nytt. I tillegg anbefaler vi å jevnlig utføre [[Oppdater Obsidian#Installasjonsprogram-oppdateringer|oppdateringer av installasjonsprogrammet]] for å motta de siste oppdateringene til Electron-rammeverket, inkludert sikkerhetsfikser.
 
 Hvis du ønsker å begrense nettverkstilgang til Obsidian under denne prosessen, se [[Sikkerhetshensyn for team#Nettverk og tilgang|nettverk og tilgang]].
 

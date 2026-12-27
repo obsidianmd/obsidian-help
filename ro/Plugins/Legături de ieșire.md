@@ -14,7 +14,7 @@ Fila Legături de ieșire ![[obsidian-icon-links-going-out.svg#icon]] este dispo
 - **Mențiuni fără legături** listează orice text din nota activă care se potrivește cu numele sau [[Pseudonime|pseudonimul]] unei alte note din seiful tău. Mențiunile fără legături te ajută să descoperi legături de care nu erai încă conștient.
 
 > [!info] Fișiere excluse
-> Fișierele care corespund tiparelor tale de [[Setări#Excluded files|Fișiere excluse]] nu vor apărea în Mențiuni fără legături.
+> Fișierele care corespund tiparelor tale de [[Setări#Alegeți fișierele care să fie excluse|Fișiere excluse]] nu vor apărea în Mențiuni fără legături.
 
 Pentru a crea o legătură dintr-o mențiune fără legături, dă clic pe butonul cu numele notei.
 

@@ -23,7 +23,7 @@ Ha számlára van szüksége ehhez a tranzakcióhoz, [[Bevezetés a licencekbe �
 
 **Vásárlás megrendeléssel**
 
-Megrendeléssel (PO) történő vásárláshoz lépjen kapcsolatba az [[Súgó és támogatás#Kapcsolatfelvétel az Obsidian ügyfélszolgálatával|Obsidian ügyfélszolgálatával]].
+Megrendeléssel (PO) történő vásárláshoz lépjen kapcsolatba az [[Súgó és támogatás#Kapcsolatfelvétel az Obsidian támogatással|Obsidian ügyfélszolgálatával]].
 
 A megrendelésnek tartalmaznia kell:
 
@@ -49,7 +49,7 @@ A kereskedelmi licenc Obsidian-telepítésre való opcionális alkalmazásához 
 
 ## Támogató szervezetek
 
-Ha szervezete legalább 25 kereskedelmi licencet vásárolt, kérheti, hogy [támogató szervezetként](https://obsidian.md/enterprise/) jelenjen meg. Ha szeretné, hogy szervezete felkerüljön az oldalra vagy eltávolításra kerüljön onnan, kérjük, [[Súgó és támogatás#Kapcsolatfelvétel az Obsidian ügyfélszolgálatával|lépjen kapcsolatba az Obsidian ügyfélszolgálatával]].
+Ha szervezete legalább 25 kereskedelmi licencet vásárolt, kérheti, hogy [támogató szervezetként](https://obsidian.md/enterprise/) jelenjen meg. Ha szeretné, hogy szervezete felkerüljön az oldalra vagy eltávolításra kerüljön onnan, kérjük, [[Súgó és támogatás#Kapcsolatfelvétel az Obsidian támogatással|lépjen kapcsolatba az Obsidian ügyfélszolgálatával]].
 
 A logót SVG fájlként kell megadni, egy 32x32 pixeles négyzetet kitöltve, kizárólag fehér színnel, háttérszín nélkül.
 

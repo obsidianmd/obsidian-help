@@ -24,7 +24,7 @@ Necessitaràs el connector oficial d'Obsidian [[Importador]], que pots [instal·
 1. Obre **[[Configuració]]**.
 2. Ves a **Connectors de la comunitat** i [instal·la l'Importador](obsidian://show-plugin?id=obsidian-importer).
 3. Habilita el connector Importador.
-4. Obre el connector **Importador** utilitzant la paleta d'ordres o la icona de la barra d'eines.
+4. Obre l'Importador a Configuració o amb la [[Paleta d'ordres]].
 5. Sota **Format de fitxer**, escull **Samsung Notes (.sdocx)**.
 6. Selecciona els teus fitxers `.sdocx`, o un fitxer `.zip` que els contingui.
 7. Selecciona **Importa** per revisar la plantilla generada i previsualitzar exemples de les teves notes.
@@ -32,10 +32,10 @@ Necessitaràs el connector oficial d'Obsidian [[Importador]], que pots [instal·
 
 ## Limitacions
 
-- L'escriptura a mà i les formes dibuixades s'importen com una imatge SVG al final de la nota. Els traços conserven la seva forma i color, però no l'amplada variable d'un llapis sensible a la pressió. Les formes i línies s'importen en negre.
+- L'escriptura a mà i les formes dibuixades s'importen com una imatge SVG al final de la nota. Els traços conserven la seva forma i color, però no l'amplada variable d'un bolígraf sensible a la pressió. Les formes i línies s'importen en negre.
 - Les caixes de text, les imatges col·locades a la pàgina i els PDFs anotats encara no s'importen.
 - Els elements de llista de verificació s'importen com a no marcats.
-- Els colors del text, els tipus de lletra i les mides de la font no es conserven.
+- Els colors del text, els tipus de lletra i les mides de lletra no es conserven.
 - Desbloqueja les notes bloquejades a Samsung Notes abans d'exportar-les.
 
 ## Plantilles

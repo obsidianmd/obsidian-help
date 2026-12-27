@@ -23,7 +23,7 @@ Voor beveiligingsgerelateerde vragen over deze onderwerpen, raadpleeg [[Beveilig
 
 ### Configuratiemappen
 
-De [[Configuratiemap]] is waar een Obsidian-[[Woordenlijst#Kluis|kluis]] zijn applicatie-instellingen opslaat. Standaard heet deze map `.obsidian`, maar je hebt de flexibiliteit om de naam van de [[Configuratiemap#De configuratiemap wijzigen|configuratiemap te wijzigen]] naar je voorkeur.
+De [[Configuratiemap]] is waar een Obsidian-[[Woordenlijst#Kluis|kluis]] zijn applicatie-instellingen opslaat. Standaard heet deze map `.obsidian`, maar je hebt de flexibiliteit om de naam van de [[Configuratiemap#Je configuratiemap wijzigen|configuratiemap te wijzigen]] naar je voorkeur.
 
 We raden aan om een gestandaardiseerd sjabloon van de configuratiemap te maken dat kan worden uitgerold op de apparaten van je team.
 

@@ -29,7 +29,7 @@ Les résumés sont liés à la vue, pas à la base. Chaque vue peut afficher des
 2. Sélectionnez ![[lucide-calculator.svg#icon]] **Résumer…**.
 3. Choisissez l'une des fonctions de résumé intégrées, ou sélectionnez ![[lucide-square-function.svg#icon]] **Ajouter un résumé** pour définir le vôtre.
 
-Le résumé apparaît en bas de la colonne. Lorsque les résultats sont [[Vues#Trier et regrouper les résultats|regroupés]], le résumé de chaque groupe est affiché en haut du groupe.
+Le résumé apparaît en bas de la colonne. Lorsque les résultats sont [[Vues#Trier et grouper les résultats|regroupés]], le résumé de chaque groupe est affiché en haut du groupe.
 
 Une fois la barre de résumé ajoutée, vous pouvez ajouter d'autres résumés pour d'autres colonnes en cliquant sur la cellule de résumé. La barre de résumé est masquée si tous les résumés sont supprimés.
 

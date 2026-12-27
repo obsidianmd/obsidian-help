@@ -4,9 +4,9 @@ publish: true
 mobile: true
 description: La vista de graf és un connector principal que us permet visualitzar les relacions entre les notes del vostre magatzem.
 ---
-La vista de gràfic és un [[Connectors principals|connector principal]] que us permet visualitzar les relacions entre les notes de la vostra cambra forta.
+La vista de gràfic és un [[Connectors principals|connector bàsic]] que us permet visualitzar les relacions entre les notes de la vostra arca.
 
-Per obrir la vista de gràfic, feu clic a **Obre la vista gràfica** a la [[Cinta]].
+Per obrir la vista de gràfic, obriu la [[Paleta d'ordres]] i executeu **Vista de gràfic: Obre la vista de gràfic**.
 
 - Els cercles representen notes, o _nodes_.
 - Les línies representen [[Enllaços interns]] entre dos nodes.
@@ -39,7 +39,7 @@ Aquesta secció controla quins nodes es mostren al gràfic.
 - **Cerca fitxers** us permet filtrar notes basant-vos en un terme de cerca. Per aprendre a escriure termes de cerca més avançats, consulteu [[Cerca]].
 - **Etiquetes** commuta si es mostren les etiquetes al gràfic.
 - **Fitxers adjunts** commuta si es mostren els fitxers adjunts al gràfic.
-- **Només fitxers existents** commuta si es mostren notes que existeixen a la vostra cambra forta. Com que una nota no necessita existir per enllaçar-hi, això pot ajudar a limitar el gràfic a notes que realment teniu a la vostra cambra forta.
+- **Només fitxers existents** commuta si es mostren notes que existeixen a la vostra arca. Com que una nota no necessita existir per enllaçar-hi, això pot ajudar a limitar el gràfic a notes que realment teniu a la vostra arca.
 - **Òrfes** commuta si es mostren notes sense cap enllaç.
 
 > [!info] Fitxers exclosos
@@ -51,7 +51,7 @@ Creeu grups de notes per distingir-les les unes de les altres usant color.
 
 Per crear un nou grup:
 
-1. Feu clic a **Nou grup de marcadors**.
+1. Feu clic a **Nou grup**.
 2. Al quadre de cerca, escriviu un terme de cerca per a les notes que voleu afegir al grup.
 3. Feu clic al cercle de color per assignar un color al grup.
 
@@ -78,12 +78,12 @@ Aquesta secció controla les forces que actuen sobre cada node al gràfic.
 
 ## Inicia una animació de seqüència temporal
 
-Les notes i els fitxers adjunts apareixen en ordre cronològic segons la seva data de creació.
+Les notes i els fitxers adjunts apareixen en ordre cronològic segons el moment en què es van crear.
 
 ![[obsidian-graph-view.png#interface]]
 
 ## Gràfic local
 
-Per obrir una vista de gràfic local, useu l'ordre **Obre la vista gràfica local**. Mentre que la vista de gràfic mostra totes les notes de la vostra cambra forta, una vista de gràfic local us mostra les notes connectades a la nota activa.
+Per obrir una vista de gràfic local, useu l'ordre **Obre el gràfic local**. Mentre que la vista de gràfic mostra totes les notes de la vostra arca, una vista de gràfic local us mostra les notes connectades a la nota activa.
 
 La vista de gràfic local pot usar tota la [[#Configuració]] disponible per a la vista de gràfic global. A més, podeu canviar la profunditat del gràfic local. Cada nivell de profunditat mostrarà notes connectades a les notes revelades al nivell de profunditat anterior. Per controlar la profunditat del gràfic local, useu el control lliscant a la part superior del panell de configuració de filtres del gràfic local.

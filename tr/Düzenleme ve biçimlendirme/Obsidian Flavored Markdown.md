@@ -29,8 +29,8 @@ Obsidian, [CommonMark](https://commonmark.org/), [GitHub Flavored Markdown](http
 | `^id`           | [[Dahili bağlantılar#Bir nottaki bloğa bağlantı verme\|Blok tanımlama]] |
 | `[^id]`         | [[Temel biçimlendirme söz dizimi#Dipnotlar\|Dipnotlar]]               |
 | `%%Metin%%`     | [[Temel biçimlendirme söz dizimi#Yorumlar\|Yorumlar]]                 |
-| `~~Metin~~`     | [[Temel biçimlendirme söz dizimi#Kalın, italik, vurgulamalar\|Üstü çizili]] |
-| `==Metin==`     | [[Temel biçimlendirme söz dizimi#Kalın, italik, vurgulamalar\|Vurgulamalar]] |
+| `~~Metin~~`     | [[Temel biçimlendirme söz dizimi#Kalın, italik, vurgulama\|Üstü çizili]] |
+| `==Metin==`     | [[Temel biçimlendirme söz dizimi#Kalın, italik, vurgulama\|Vurgulamalar]] |
 | `` ``` ``       | [[Temel biçimlendirme söz dizimi#Kod blokları\|Kod blokları]]         |
 | `- [ ]`         | [[Temel biçimlendirme söz dizimi#Görev listeleri\|Tamamlanmamış görev]] |
 | `- [x]`         | [[Temel biçimlendirme söz dizimi#Görev listeleri\|Tamamlanmış görev]] |

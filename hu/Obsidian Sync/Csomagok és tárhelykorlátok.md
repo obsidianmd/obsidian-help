@@ -50,7 +50,7 @@ Egy új távoli trezorba történő szinkronizáláshoz kövesd az alábbi lép�
 
 1. Nyisd meg a **[[Beállítások]] → Szinkronizálás** menüt.
 2. Válaszd ki a **Kezelés** lehetőséget a **Távoli trezor** mellett.
-3. Válaszd az **Új széf létrehozása** lehetőséget, és kövesd a létrehozási lépéseket. Ha elfogytak a széfjeid, előfordulhat, hogy először [[Az Obsidian Sync beállítása#Kapcsolat megszakítása egy távoli trezorral|meg kell szakítanod a kapcsolatot]] a jelenlegi távoli trezorral, és [[Az Obsidian Sync beállítása#Távoli trezor törlése|törölnöd]] kell azt.
+3. Válaszd az **Új széf létrehozása** lehetőséget, és kövesd a létrehozási lépéseket. Ha elfogytak a széfjeid, előfordulhat, hogy először [[Az Obsidian Sync beállítása#Lecsatlakozás a távoli széfről|meg kell szakítanod a kapcsolatot]] a jelenlegi távoli trezorral, és [[Az Obsidian Sync beállítása#Távoli széf törlése|törölnöd]] kell azt.
 4. Állítsd be a kizárt fájlokat, mielőtt elkezdenéd a szinkronizálást az új távoli trezorba.
 5. Indítsd újra az Obsidiant a módosítások alkalmazásához.
 6. Nyisd meg a **[[Beállítások]] → Szinkronizálás** menüt.

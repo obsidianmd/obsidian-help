@@ -20,6 +20,7 @@ Le paramètre `action` est l'action que vous souhaitez effectuer. Les actions di
 - `unique` pour créer une nouvelle note unique.
 - `search` pour ouvrir une recherche.
 - `choose-vault` pour ouvrir le gestionnaire de coffres.
+- `capture` pour ouvrir la capture rapide (mobile uniquement).
 
 > [!warning] Encodage
 > Assurez-vous que vos valeurs sont correctement encodées en URI. Par exemple, les barres obliques `/` doivent être encodées en `%2F` et les espaces doivent être encodés en `%20`.
@@ -159,6 +160,29 @@ L'action `choose-vault` ouvre le [[Gérer les coffres|gestionnaire de coffres]].
 ### Exemples
 
 - `obsidian://choose-vault`
+
+## Capture rapide
+
+L'action `capture` ouvre la [[Capture rapide]] sur mobile. Nécessite iOS ou iPadOS 26 ou ultérieur, ou Android 8.0 ou ultérieur.
+
+### Exemples
+
+- `obsidian://capture`
+  Cela ouvre la capture rapide pour la capture de texte en utilisant votre dernier emplacement de capture utilisé.
+- `obsidian://capture?type=text&location=Inbox`
+  Cela ouvre la capture rapide pour la capture de texte vers l'emplacement de capture nommé `Inbox`.
+- `obsidian://capture?type=voice&location=Daily%20Notes`
+  Cela ouvre la capture rapide et démarre la capture vocale vers l'emplacement de capture nommé `Daily Notes`.
+- `obsidian://capture?type=showNewLocation`
+  Cela ouvre la capture rapide directement sur le formulaire de nouvel emplacement de capture.
+
+### Paramètres
+
+- `type` (optionnel) détermine le mode de capture.
+  - `type=text` (par défaut) ouvre la capture de texte.
+  - `type=voice` ouvre la capture vocale et démarre l'enregistrement.
+  - `type=showNewLocation` ouvre le formulaire de nouvel emplacement de capture.
+- `location` (optionnel) le nom d'un emplacement de capture enregistré. Ignoré lorsque `type=showNewLocation`.
 
 ## Intégration avec Hook
 

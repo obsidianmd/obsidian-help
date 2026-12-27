@@ -52,7 +52,7 @@ Bir **not**, bir [[#kasa]] içindeki Markdown dosyasıdır.
 Bir **eklenti**, Obsidian'ı ek özelliklerle genişletir.
 
 - [[Yerleşik Eklentiler]], Obsidian ekibi tarafından yazılmıştır ve varsayılan olarak dahil edilmiştir.
-- [[Topluluk Eklentileri]], üçüncü taraf eklenti geliştiricileri tarafından yazılmıştır ve kullanabilmeniz için [[Topluluk Eklentileri#Bir topluluk eklentisi kurma|kurulması]] gerekir.
+- [[Topluluk Eklentileri]], üçüncü taraf eklenti geliştiricileri tarafından yazılmıştır ve kullanabilmeniz için [[Topluluk Eklentileri#Topluluk eklentisi yükleme|kurulması]] gerekir.
 
 [Kendi eklentinizi oluşturabilirsiniz](https://docs.obsidian.md/Plugins/Getting+started/Build+a+plugin).
 

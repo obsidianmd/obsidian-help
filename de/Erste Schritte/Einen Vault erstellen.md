@@ -12,7 +12,8 @@ Um einen neuen leeren Vault zu erstellen:
 1. Klicke rechts neben **Neuen Vault erstellen** auf **Erstellen**.
 2. Gib unter **Vault-Name** den Namen deines Vaults ein.
 3. Klicke auf **Wählen**, um auszuwählen, wo dein neuer Vault erstellt werden soll.
-4. Klicke auf **Erstellen**.
+4. Um die Einstellungen, Erweiterungen, Themen, CSS-Bausteine und Tastenkürzel aus einem anderen Vault zu übernehmen, wähle **Einstellungen aus einem Vault** und dann den gewünschten Vault aus. Diese Option wird angezeigt, wenn du bereits einen Vault auf diesem Computer hast.
+5. Klicke auf **Vault erstellen**.
 
 ## Vorhandenen Ordner öffnen
 

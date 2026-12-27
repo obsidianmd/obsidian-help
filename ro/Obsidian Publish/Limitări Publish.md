@@ -46,5 +46,5 @@ După căutarea potrivirilor în cele de mai sus, căutarea va include apoi text
 
 Pentru a îmbunătăți capacitatea de căutare a site-ului tău publicat, se recomandă să folosești nume de fișiere descriptive, să incorporezi mai multe pseudonime și să selectezi nume de titluri care reflectă cu acuratețe conținutul.
 
-În plus, Publish nu suportă în prezent funcția aplicației de [[Caută#Embed search results in a note|rezultate de căutare încorporate]].
+În plus, Publish nu suportă în prezent funcția aplicației de [[Caută#Încorporează rezultatele căutării într-o notă|rezultate de căutare încorporate]].
 

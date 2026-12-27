@@ -30,9 +30,9 @@ Hlavná obsahová premenná je `{{content}}`, ktorá obsahuje obsah článku, al
 | `{{highlights}}`    | [[Zvýrazňovač\|Zvýraznenia]] s textom a časovými značkami                     |
 | `{{image}}`         | URL obrázka na zdieľanie na sociálnych sieťach                                 |
 | `{{language}}`      | Jazyk stránky                                                                  |
-| `{{model}}`         | Názov modelu [[Tlmočník|Interpreta]]                                          |
-| `{{modelId}}`       | ID modelu [[Tlmočník|Interpreta]]                                             |
-| `{{modelProvider}}` | Poskytovateľ modelu [[Tlmočník|Interpreta]]                                   |
+| `{{model}}`         | Názov modelu [[Tlmočník\|Interpreta]]                                          |
+| `{{modelId}}`       | ID modelu [[Tlmočník\|Interpreta]]                                             |
+| `{{modelProvider}}` | Poskytovateľ modelu [[Tlmočník\|Interpreta]]                                   |
 | `{{published}}`     | Dátum publikovania, možno formátovať pomocou filtra `date`                     |
 | `{{selection}}`     | Výber vo formáte Markdown                                                      |
 | `{{selectionHtml}}` | Výber vo formáte HTML                                                          |
@@ -101,7 +101,7 @@ Selektorové premenné je možné použiť aj priamo v [[Logika|logike šablón]
 
 ## Premenné Schema.org
 
-Premenné Schema umožňujú extrahovať údaje zo [schema.org](https://schema.org/) JSON-LD na stránke. Údaje schema.org je možné tiež použiť na automatické [[Obsidian Web Clipper/Šablóny#Párovanie Schema.org|spustenie šablóny]].
+Premenné Schema umožňujú extrahovať údaje zo [schema.org](https://schema.org/) JSON-LD na stránke. Údaje schema.org je možné tiež použiť na automatické [[Obsidian Web Clipper/Šablóny#Porovnávanie Schema.org|spustenie šablóny]].
 
 - `{{schema:@Type:key}}` vráti hodnotu kľúča zo schémy.
 - `{{schema:@Type:parent.child}}` vráti hodnotu vnorenej vlastnosti.

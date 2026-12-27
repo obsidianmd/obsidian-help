@@ -4,20 +4,21 @@ publish: true
 mobile: true
 description: 'Bu sayfa, Obsidian Bases''te filtrelerde ve formüllerde özelliklerdeki verileri işlemek için kullanılan fonksiyonları ayrıntılı olarak açıklar.'
 ---
-Fonksiyonlar, [[Tabanlara giriş|Tabanlar]]'da [[özellikler]]'den gelen verileri [[Görünümler#Filtreler|filtreler]] ve [[Formüller|formüller]] içinde işlemek için kullanılır. Fonksiyonları nasıl kullanabileceğiniz hakkında daha fazla bilgi edinmek için [[Tabanlar söz dizimi|tabanlar söz dizimi]] referansına bakın.
+Fonksiyonlar, [[Tabanlara giriş|Tabanlar]]'da [[Özellikler|özellikler]]'den gelen verileri [[Görünümler#Filtreler|filtreler]] ve [[Formüller|formüller]] içinde işlemek için kullanılır. Fonksiyonları nasıl kullanabileceğiniz hakkında daha fazla bilgi edinmek için [[Tabanlar söz dizimi|tabanlar söz dizimi]] referansına bakın.
 
 Tabanlar fonksiyonları JavaScript davranışını takip eder. Tam referans belgelendirmesi için [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference) sayfasına bakın.
 
 [[Fonksiyonlar#Global|Global]] fonksiyonlar dışında, çoğu fonksiyon değiştirmek istediğiniz değerin türüne bağlıdır:
 
-- [[Fonksiyonlar#Any türü|Any]]
-- [[Fonksiyonlar#Date türü|Date]]
-- [[Fonksiyonlar#String türü|String]]
-- [[Fonksiyonlar#Number türü|Number]]
-- [[Fonksiyonlar#List türü|List]]
-- [[Fonksiyonlar#Link türü|Link]]
-- [[Fonksiyonlar#File türü|File]]
-- [[Fonksiyonlar#Object türü|Object]]
+- [[Fonksiyonlar#Herhangi bir tür|Herhangi bir tür]]
+- [[Fonksiyonlar#Tarih türü|Tarih]]
+- [[Fonksiyonlar#Dize türü|Dize]]
+- [[Fonksiyonlar#Sayı türü|Sayı]]
+- [[Fonksiyonlar#Liste türü|Liste]]
+- [[Fonksiyonlar#Bağlantı türü|Bağlantı]]
+- [[Fonksiyonlar#URL türü|URL]]
+- [[Fonksiyonlar#Dosya türü|Dosya]]
+- [[Fonksiyonlar#Nesne türü|Nesne]]
 - [[Fonksiyonlar#Düzenli ifade türü|Düzenli ifade]]
 
 ## Global
@@ -65,7 +66,7 @@ Global fonksiyonlar tür belirtmeden kullanılır.
 - `condition` değerlendirilecek ifadedir.
 - `trueResult` `condition` doğruysa çıktıdır.
 - `falseResult` `condition` yanlışsa isteğe bağlı çıktıdır. Atlanırsa varsayılan olarak `null` olur.
-- `condition` doğruysa veya doğrumsu bir değerse `trueResult` döndürür, aksi halde `falseResult` döndürür.
+- `condition` doğruysa veya boolean'a dönüştürüldüğünde doğru kabul ediliyorsa `trueResult` döndürür, aksi halde `falseResult` döndürür.
 - Örnek: `if(isModified, "Değiştirildi", "Değiştirilmedi")`
 
 ### `image()`
@@ -84,18 +85,19 @@ Global fonksiyonlar tür belirtmeden kullanılır.
 
 ### `link()`
 
-`link(path: string | file, display?: value): Link`
+`link(path: string | file, display?: value): Link | URL`
 
 - Bir `path` dizesini ayrıştırır ve verilen yola bağlantı olarak işlenen bir Link nesnesi döndürür.
-- Bağlantı görüntüleme metnini ayarlamak için isteğe bağlı olarak `display` parametresini sağlayın.
+- `path` bir URL ise bir URL nesnesi döndürür.
+- Bağlantının görünen metnini ayarlamak için isteğe bağlı olarak `display` parametresini sağlayın.
 
 ### `list()`
 
 `list(element: any): List`
 
-- Sağlanan eleman bir listeyse, değiştirilmeden döndürür.
+- Sağlanan eleman bir listeyse, listeyi değiştirmeden döndürür.
 - Aksi halde, sağlanan `element`'i bir listeye sararak tek elemanlı bir liste oluşturur.
-- Bir özelliğin kasa genelinde dizeler veya listeler karışımı içerdiği durumlarda bu fonksiyonu kullanın.
+- Bir özellik kasa genelinde kimi yerlerde dize, kimi yerlerde liste içeriyorsa bu fonksiyonu kullanın.
 - Örnek: `list("değer")` `["değer"]` döndürür.
 
 ### `max()`
@@ -139,7 +141,7 @@ Global fonksiyonlar tür belirtmeden kullanılır.
 - 0 ile 1 arasında rastgele bir sayı döndürür.
 - Sayı üretimi, bir görünüm yüklendiğinde yenilenir. Görünümler arasında gezinmek rastgele sayıyı değiştirir.
 
-## Any türü
+## Herhangi bir tür
 
 Herhangi bir değerle kullanabileceğiniz fonksiyonlar. Buna dizeler (ör. `"merhaba"`), sayılar (ör. `42`), listeler (ör. `[1,2,3]`), nesneler ve daha fazlası dahildir.
 
@@ -147,7 +149,7 @@ Herhangi bir değerle kullanabileceğiniz fonksiyonlar. Buna dizeler (ör. `"mer
 
 `any.isTruthy(): boolean`
 
-- Değeri boolean'a zorlanmış olarak döndürür.
+- Değeri boolean'a dönüştürerek döndürür.
 - Örnek: `(1).isTruthy()` `true` döndürür.
 
 ### `isType()`
@@ -164,7 +166,7 @@ Herhangi bir değerle kullanabileceğiniz fonksiyonlar. Buna dizeler (ör. `"mer
 - Herhangi bir değerin dize temsilini döndürür.
 - Örnek: `(123).toString()` `"123"` döndürür.
 
-## Date türü
+## Tarih türü
 
 `date("2025-05-27")` gibi tarih ve saat ile kullanabileceğiniz fonksiyonlar. Tarih karşılaştırmaları [[Tabanlar söz dizimi#Tarih aritmetiği|tarih aritmetiği]] kullanılarak yapılabilir.
 
@@ -217,7 +219,7 @@ Tarihler için aşağıdaki alanlar mevcuttur:
 
 - false döndürür.
 
-## String türü
+## Dize türü
 
 `"merhaba"` gibi bir karakter dizisiyle kullanabileceğiniz fonksiyonlar.
 
@@ -279,8 +281,8 @@ Tarihler için aşağıdaki alanlar mevcuttur:
 
 - `pattern` hedef dizede aranacak değerdir.
 - `replacement` bulunan kalıpların yerine konacak değerdir. `pattern` bir Regexp olduğunda, `replacement` içinde `$1`, `$2` vb. kullanarak yakalama gruplarına başvurabilirsiniz.
-- `pattern` bir dizeyse, kalıbın tüm oluşumları değiştirilir.
-- `pattern` bir Regexp ise, `g` bayrağı yalnızca ilkinin mi yoksa tüm oluşumların mı değiştirileceğini belirler.
+- `pattern` bir dizeyse, kalıbın geçtiği her yer değiştirilir.
+- `pattern` bir Regexp ise, `g` bayrağı yalnızca ilk eşleşmenin mi yoksa tüm eşleşmelerin mi değiştirileceğini belirler.
 - Örnek: `"a:b:c:d".replace(/:/, "-")` `"a-b:c:d"` döndürürken, `"a:b:c:d".replace(/:/g, "-")` `"a-b-c-d"` döndürür.
 - Yakalama gruplu örnek: `"John Smith".replace(/(\w+) (\w+)/, "$2, $1")` `"Smith, John"` döndürür.
 
@@ -339,7 +341,7 @@ Tarihler için aşağıdaki alanlar mevcuttur:
 - Dizenin her iki ucundan boşlukları kaldırır.
 - Örnek: `"  hi  ".trim()` `"hi"` döndürür.
 
-## Number türü
+## Sayı türü
 
 `42`, `3.14` gibi sayısal değerlerle kullanabileceğiniz fonksiyonlar.
 
@@ -387,7 +389,7 @@ Tarihler için aşağıdaki alanlar mevcuttur:
 - Sayıyı sabit noktalı gösterimle bir dize olarak döndürür.
 - Örnek: `(3.14159).toFixed(2)` `"3.14"` döndürür.
 
-## List türü
+## Liste türü
 
 `[1, 2, 3]` gibi sıralı bir eleman listesiyle kullanabileceğiniz fonksiyonlar.
 
@@ -471,7 +473,7 @@ Tarihler için aşağıdaki alanlar mevcuttur:
 - `index` mevcut öğenin indeksidir.
 - `acc` şu ana kadar biriktirilmiş değerdir.
 - Örnek (toplam): `[1,2,3].reduce(acc + value, 0)` `6` döndürür.
-- Örnek (maksimum): `values.filter(value.isType("number")).reduce(if(acc == null || value > acc, value, acc), null)` en büyük sayıyı döndürür, yoksa `null`.
+- Örnek (maksimum): `values.filter(value.isType("number")).reduce(if(acc == null || value > acc, value, acc), null)` en büyük sayıyı döndürür. Hiç sayı yoksa `null` döndürür.
 
 ### `reverse()`
 
@@ -505,7 +507,7 @@ Tarihler için aşağıdaki alanlar mevcuttur:
 - Yinelenen elemanları kaldırır.
 - Örnek: `[1,2,2,3].unique()` `[1,2,3]` döndürür.
 
-## Link türü
+## Bağlantı türü
 
 Bir bağlantı üzerinde kullanabileceğiniz fonksiyonlar. Bağlantılar bir dosyadan (`file.asLink()`) veya bir yoldan (`link("yol")`) oluşturulabilir.
 
@@ -522,7 +524,11 @@ Bir bağlantı üzerinde kullanabileceğiniz fonksiyonlar. Bağlantılar bir dos
 
 - `link` tarafından temsil edilen dosyanın `file`'a bir bağlantısı varsa `true` döndürür.
 
-## File türü
+## URL türü
+
+`link("https://obsidian.md")` gibi bir URL ile kullanabileceğiniz fonksiyonlar. URL'ler [[Fonksiyonlar#Dize türü|Dize türünün]] tüm fonksiyonlarını kullanabilir, ancak [[Fonksiyonlar#Bağlantı türü|Bağlantı türünün]] fonksiyonlarını kullanamaz.
+
+## Dosya türü
 
 Kasadaki bir dosyayla kullanabileceğiniz fonksiyonlar.
 
@@ -548,7 +554,7 @@ Dosyalar için aşağıdaki alanlar mevcuttur:
 
 `file.asLink(display?: string): Link`
 
-- `display` bağlantı için isteğe bağlı görüntüleme metnidir.
+- `display` bağlantının isteğe bağlı görünen metnidir.
 - İşlevsel bir bağlantı olarak işlenen bir Link nesnesi döndürür.
 - Örnek: `file.asLink()`
 
@@ -564,7 +570,7 @@ Dosyalar için aşağıdaki alanlar mevcuttur:
 
 `file.hasProperty(name: string): boolean`
 
-- Dosyanın verilen özelliğe sahip olup olmadığını `true` olarak döndürür.
+- Dosya verilen özelliğe sahipse `true` döndürür.
 
 ### `hasTag()`
 
@@ -582,7 +588,7 @@ Dosyalar için aşağıdaki alanlar mevcuttur:
 - Dosya belirtilen klasörde veya alt klasörlerinden birindeyse true döndürür.
 - Örnek: `file.inFolder("notlar")` `true` döndürür.
 
-## Object türü
+## Nesne türü
 
 `file.properties` gibi anahtar-değer çiftleri koleksiyonu içeren nesne değerleriyle kullanabileceğiniz fonksiyonlar.
 

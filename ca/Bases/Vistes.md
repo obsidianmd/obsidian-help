@@ -44,7 +44,7 @@ Les vistes es poden mostrar amb diferents disposicions, incloent ![[lucide-table
 
 | Disposició                    | Descripció                                                                                                                           | Versió de l'aplicació |
 | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ | --------------------- |
-| [[Vista de taula\|Taula]]     | Mostra els fitxers com a files en una taula. Les columnes es poblen a partir de les [[Propietats|propietats]] de les vostres notes.  | 1.9                   |
+| [[Vista de taula\|Taula]]     | Mostra els fitxers com a files en una taula. Les columnes es poblen a partir de les [[Propietats\|propietats]] de les vostres notes.  | 1.9                   |
 | [[Vista de targetes\|Targetes]] | Mostra els fitxers com una graella de targetes. Us permet crear vistes tipus galeria amb imatges.                                   | 1.9                   |
 | [[Vista de llista\|Llista]]   | Mostra els fitxers com una [[Sintaxi de format bàsic#Llistes\|llista]] amb vinyetes o números.                                      | 1.10                  |
 | [[Vista Kanban\|Kanban]]      | Mostra els fitxers com a targetes organitzades en columnes basades en una propietat agrupada.                                        | 1.14                  |
@@ -66,7 +66,7 @@ Els filtres es poden aplicar a totes les vistes d'una base, o només a una vista
 
 Els filtres tenen tres components:
 
-1. **Propietat** — us permet escollir una [[Propietats|propietat]] de la vostra cambra forta, incloent les [[Sintaxi de Bases#Propietats del fitxer|propietats del fitxer]].
+1. **Propietat** — us permet escollir una [[Propietats|propietat]] de la vostra cambra forta, incloent les [[Sintaxi de Bases#Propietats de fitxer|propietats del fitxer]].
 2. **Operador** — us permet escollir com comparar les condicions. La llista d'operadors disponibles depèn del tipus de propietat (text, data, número, etc.)
 3. **Valor** — us permet escollir el valor amb el qual esteu comparant. Els valors poden incloure matemàtiques i [[Funcions|funcions]].
 

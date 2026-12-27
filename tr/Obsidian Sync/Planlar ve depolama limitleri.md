@@ -50,7 +50,7 @@ Yeni bir uzak kasaya senkronize etmek için şu adımları izleyin:
 
 1. **[[Ayarlar]] → Sync** bölümünü açın.
 2. **Uzak kasa** yanındaki **Yönet** seçeneğini tıklayın.
-3. **Yeni kasa oluştur** seçeneğini belirleyin ve oluşturma adımlarını takip edin. Kasa limitinize ulaştıysanız, önce mevcut uzak kasanın [[Obsidian Sync kurulumu#Uzak kasayla bağlantıyı kesme|bağlantısını kesmeniz]] ve [[Obsidian Sync kurulumu#Uzak kasayı silme|silmeniz]] gerekebilir.
+3. **Yeni kasa oluştur** seçeneğini belirleyin ve oluşturma adımlarını takip edin. Kasa limitinize ulaştıysanız, önce mevcut uzak kasanın [[Obsidian Sync kurulumu#Uzak kasadan bağlantıyı kesme|bağlantısını kesmeniz]] ve [[Obsidian Sync kurulumu#Uzak kasayı silme|silmeniz]] gerekebilir.
 4. Yeni uzak kasaya senkronizasyona başlamadan önce hariç tutulan dosyaları ayarlayın.
 5. Değişikliklerinizin uygulanması için Obsidian'ı yeniden başlatın.
 6. **[[Ayarlar]] → Sync** bölümünü açın.

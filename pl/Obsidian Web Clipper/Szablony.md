@@ -65,4 +65,4 @@ Wartości schema.org mogą być również używane do [[Zmienne#Zmienne Schema.o
 
 ### Kontekst zapytania
 
-Gdy [[Interpretowanie stron internetowych|Interpreter]] jest włączony, możesz używać [[Zmienne#Zmienne promptów|zmiennych promptów]] do wyodrębniania treści strony za pomocą języka naturalnego. Dla każdego szablonu możesz zdefiniować [[Interpretowanie stron internetowych#Kontekst|kontekst]], do którego Interpreter ma dostęp.
+Gdy [[Interpreter|Interpreter]] jest włączony, możesz używać [[Zmienne#Zmienne promptów|zmiennych promptów]] do wyodrębniania treści strony za pomocą języka naturalnego. Dla każdego szablonu możesz zdefiniować [[Interpreter#Kontekst|kontekst]], do którego Interpreter ma dostęp.

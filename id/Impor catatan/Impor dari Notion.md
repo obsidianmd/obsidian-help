@@ -12,7 +12,7 @@ Obsidian menawarkan dua cara untuk mengimpor data Notion Anda:
 
 ## Menyesuaikan halaman yang diimpor
 
-Kedua metode impor menampilkan pratinjau sebelum impor dimulai. Anda dapat mengedit templat yang dihasilkan atau memilih templat Markdown dari brankas Anda. Pengaturan seperti sampul dan nama properti database memperbarui properti yang dihasilkan yang ditampilkan dalam pratinjau. Lihat [[Template Importer]].
+Kedua metode impor menampilkan pratinjau sebelum impor dimulai. Anda dapat mengedit template yang dihasilkan atau memilih template Markdown dari vault Anda. Pengaturan seperti sampul dan nama properti database memperbarui properti yang dihasilkan yang ditampilkan dalam pratinjau. Lihat [[Template Importer]].
 
 ## Impor dari akun Notion Anda
 
@@ -23,23 +23,23 @@ Untuk mengakses data Notion Anda melalui API, Anda memerlukan token akses. Langk
 Token tersebut adalah rangkaian panjang angka dan huruf yang biasanya dimulai dengan `ntn_...` yang memungkinkan Anda mengunduh data dari Notion.
 
 1. Masuk ke dasbor [Notion Connections](https://app.notion.com/developers/connections) Anda.
-2. Pilih **New connection**.
+2. Pilih **Koneksi baru**.
 	1. Beri nama koneksi Anda, misalnya "Personal". Nama apa pun dapat digunakan.
-	2. Pilih **Access token** sebagai metode autentikasi.
-	3. Pilih ruang kerja yang ingin Anda ekspor sebagai **Installable in**.
+	2. Pilih **Token akses** sebagai metode autentikasi.
+	3. Pilih ruang kerja yang ingin Anda ekspor di **Dapat dipasang di**.
 
 ![[notion-integration.png#interface]]
 
-3. Klik **Create connection**.
-4. Di tab **Configuration**, token API Anda dapat diakses di kolom **Access token**.
-5. Pilih **Show** lalu **Copy**.
+3. Klik **Buat koneksi**.
+4. Di tab **Konfigurasi**, token API Anda dapat diakses di kolom **Token akses**.
+5. Pilih **Tampilkan** lalu **Salin**.
 6. Simpan token tersebut di tempat yang aman seperti pengelola kata sandi Anda.
 
 ![[notion-token.png#interface]]
 
 Selanjutnya, berikan koneksi Anda akses ke halaman dan database Notion yang ingin Anda impor.
 
-1. Buka tab **Content access** dari koneksi yang baru Anda buat.
+1. Buka tab **Akses konten** dari koneksi yang baru Anda buat.
 2. Tambahkan halaman dan database yang ingin Anda impor.
 
 ![[notion-content.png#interface]]
@@ -53,12 +53,12 @@ Anda memerlukan plugin resmi Obsidian [[Impor]], yang dapat Anda [pasang di sini
 1. Buka **[[Pengaturan]]**.
 2. Buka **Plugin komunitas** dan [pasang Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Aktifkan plugin Importer.
-4. Buka plugin **Importer** menggunakan palet perintah atau ikon bilah alat.
+4. Buka Importer di Pengaturan atau menggunakan [[Palet perintah]].
 5. Di bagian **Format file** pilih **Notion (API)**
-6. Di bagian **API token**, klik **Tautkan...** untuk menambahkan rahasia baru. Untuk **ID**, beri nama seperti `notion`, dan untuk **Rahasia** tempel **Access token** Anda dari Notion.
+6. Di bagian **Token API**, klik **Tautkan...** untuk menambahkan rahasia baru. Untuk **ID**, beri nama seperti `notion`, dan untuk **Rahasia** tempel **Token akses** Anda dari Notion.
 7. Klik **Muat** untuk memilih database dan halaman yang ingin Anda impor.
-8. Tinjau dan ubah opsi impor.
-9. Pilih **Impor** untuk meninjau templat yang dihasilkan dan melihat pratinjau contoh dari halaman Anda.
+8. Tinjau dan edit pengaturan impor.
+9. Pilih **Impor** untuk meninjau template yang dihasilkan dan melihat pratinjau contoh dari halaman Anda.
 10. Pilih **Impor** lagi dan tunggu hingga impor selesai.
 
 ### Batasan
@@ -70,8 +70,8 @@ Karena batas kecepatan API Notion, mengimpor ruang kerja besar mungkin memerluka
 
 Karena keterbatasan dalam API Notion, beberapa data tidak tersedia atau tidak dapat dikonversi:
 
-- Tampilan database selain board tidak diimpor, dan board tidak mempertahankan filter, pengurutan, atau sub-grupnya.
-- Pada board yang dikelompokkan berdasarkan properti multi-select, person, atau relation, kartu dengan beberapa nilai ditempatkan dalam satu kolom untuk kombinasi nilai tersebut.
+- Tampilan database selain papan tidak diimpor, dan papan tidak mempertahankan filter, pengurutan, atau sub-grupnya.
+- Pada papan yang dikelompokkan berdasarkan properti pilihan ganda, orang, atau relasi, kartu dengan beberapa nilai ditempatkan dalam satu kolom untuk kombinasi nilai tersebut.
 - [Sumber data terhubung](https://developers.notion.com/docs/working-with-databases#additional-types-of-databases) tidak diimpor: *"API Notion saat ini tidak mendukung sumber data terhubung. Saat membagikan database dengan integrasi Anda, pastikan database tersebut berisi sumber data asli!"*
 - Fungsi `People`: `name()` dan `email()`
 - Fungsi `Text`: `style()` dan `unstyle()`
@@ -79,7 +79,7 @@ Karena keterbatasan dalam API Notion, beberapa data tidak tersedia atau tidak da
 Selain itu, Importer akan melakukan perubahan berikut:
 
 - Halaman tanpa subhalaman atau database akan diimpor sebagai `[namafile].md` alih-alih `[namafile]/[namafile].md`.
-- Database selalu direpresentasikan sebagai folder bernama `[nama database]` dengan file `[nama database].base` di dalamnya. Basis tersebut memiliki tampilan tabel dengan setiap properti dan, di Obsidian 1.14 dan yang lebih baru, [[Tampilan Kanban]] untuk setiap board Notion, yang dikelompokkan berdasarkan properti yang sama.
+- Database selalu direpresentasikan sebagai folder bernama `[nama database]` dengan file `[nama database].base` di dalamnya. Basis tersebut memiliki tampilan tabel dengan setiap properti dan, di Obsidian 1.14 dan yang lebih baru, [[Tampilan Kanban]] untuk setiap papan Notion, yang dikelompokkan berdasarkan properti yang sama.
 
 ## Impor file Notion (.zip)
 
@@ -89,13 +89,13 @@ Impor file adalah cara alternatif untuk mengimpor data Notion Anda. Metode ini t
 
 Untuk mempersiapkan data Anda untuk impor, Anda perlu mengekspor seluruh ruang kerja menggunakan format ekspor HTML Notion. Kami menyarankan agar Anda tidak menggunakan ekspor Markdown Notion karena mengabaikan data penting. Anda harus memiliki akses admin ke ruang kerja Notion untuk mengekspor semua konten ruang kerja.
 
-1. Buka **Settings** di bagian atas bilah samping Notion.
-2. Di bagian **Workspace** pilih **General**.
-3. Temukan dan pilih **Export all workspace content**.
-4. Di bagian **Export format** pilih **HTML**.
-5. Pilih **Include everything**.
-6. Aktifkan **Create folders for subpages**.
-7. Anda akan menerima file `.zip` melalui email atau langsung di browser.
+1. Buka **Pengaturan** di bagian atas bilah sisi Notion.
+2. Di bagian **Ruang kerja** pilih **Umum**.
+3. Cari dan pilih **Ekspor semua konten ruang kerja**.
+4. Di bagian **Format ekspor** pilih **HTML**.
+5. Pilih **Sertakan semuanya**.
+6. Aktifkan **Buat folder untuk subhalaman**.
+7. Anda akan menerima file `.zip` melalui email atau langsung di peramban.
 
 ![[notion-export.png#interface]]
 
@@ -108,12 +108,12 @@ Anda memerlukan plugin resmi Obsidian [[Impor]], yang dapat Anda [pasang di sini
 1. Buka **[[Pengaturan]]**.
 2. Buka **Plugin komunitas** dan [pasang Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Aktifkan plugin Importer.
-4. Buka plugin **Importer** menggunakan palet perintah atau ikon bilah alat.
+4. Buka Importer di Pengaturan atau menggunakan [[Palet perintah]].
 5. Di bagian **Format file** pilih **Notion (.zip)**
-6. Pilih file `.zip` berisi file Notion yang ingin Anda impor. *Disarankan untuk mengimpor semua Notion Anda sekaligus agar tautan internal dapat direkonsiliasi dengan benar.*
+6. Pilih file `.zip` berisi file Notion yang ingin Anda impor. *Disarankan untuk mengimpor semua data Notion Anda sekaligus agar tautan internal dapat direkonsiliasi dengan benar.*
 7. _Opsional_, pilih folder untuk impor. Halaman dan database Notion Anda akan disusun di dalam folder ini.
-8. Aktifkan **Save parent pages in subfolders** untuk mempertahankan struktur Notion. *Perlu diketahui bahwa di Notion Anda dapat menulis konten di Folder, ini tidak mungkin dilakukan di Obsidian dan halaman-halaman tersebut akan ditambahkan sebagai subhalaman di bawah folder.*
-9. Pilih **Impor** untuk meninjau templat yang dihasilkan dan melihat pratinjau contoh dari halaman Anda.
+8. Aktifkan **Simpan halaman induk di subfolder** untuk mempertahankan struktur Notion. *Perlu diketahui bahwa di Notion Anda dapat menulis konten di Folder. Ini tidak mungkin dilakukan di Obsidian dan halaman-halaman tersebut akan ditambahkan sebagai subhalaman di bawah folder.*
+9. Pilih **Impor** untuk meninjau template yang dihasilkan dan melihat pratinjau contoh dari halaman Anda.
 10. Pilih **Impor** lagi dan tunggu hingga impor selesai.
 
 ### Pemecahan masalah
@@ -135,8 +135,8 @@ Import failed {id}.zip/{id}-Part-1.zip undefined.
 
 Jika Anda melihat kesalahan ini, Anda dapat mengekstrak file dari Notion, lalu mengimpor file `Export-{id}-Part-1.zip` yang bersarang.
 
-## Templat
+## Template
 
-Gunakan [[Template Importer|templat Importer]] untuk mengonfigurasi sepenuhnya cara data Notion Anda diimpor.
+Gunakan [[Template Importer|template Importer]] untuk mengonfigurasi sepenuhnya cara data Notion Anda diimpor.
 
-![[Template Importer#Variables]]
+![[Template Importer#Variabel]]

@@ -23,7 +23,7 @@ Om du behöver en faktura för denna transaktion kan du [[Introduktion till lice
 
 **Köpa med en inköpsorder**
 
-För köp med en inköpsorder (PO), kontakta [[Hjälp och support#Kontakta Obsidians support|Obsidians support]].
+För köp med en inköpsorder (PO), kontakta [[Hjälp och support#Kontakta Obsidian-support|Obsidians support]].
 
 Din PO måste innehålla:
 
@@ -49,7 +49,7 @@ För att valfritt tillämpa en kommersiell licens på din Obsidian-installation,
 
 ## Stödjande organisationer
 
-Om din organisation har köpt minst 25 kommersiella licenser kan du begära att visas som en [stödjande organisation](https://obsidian.md/enterprise/). Om du vill att din organisation ska läggas till eller tas bort från sidan, vänligen [[Hjälp och support#Kontakta Obsidians support|kontakta Obsidians support]].
+Om din organisation har köpt minst 25 kommersiella licenser kan du begära att visas som en [stödjande organisation](https://obsidian.md/enterprise/). Om du vill att din organisation ska läggas till eller tas bort från sidan, vänligen [[Hjälp och support#Kontakta Obsidian-support|kontakta Obsidians support]].
 
 Din logotyp bör tillhandahållas som en SVG-fil, fylla en 32 gånger 32 pixlar stor ruta, och använda enbart vitt utan bakgrundsfärg.
 

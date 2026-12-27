@@ -17,7 +17,7 @@ Você precisa do plugin oficial [[Importador]] do Obsidian, que pode ser [instal
 
 1. Abra **[[Configurações]] → Plugins da comunidade** e [instale o Importador](obsidian://show-plugin?id=obsidian-importer).
 2. Ative o plugin Importador.
-3. Abra o **Importador** usando a [[Paleta de comandos]] ou o ícone na faixa de opções.
+3. Abra o Importador nas Configurações ou usando a [[Paleta de comandos]].
 4. Em **Formato de arquivo**, selecione **Logseq**.
 5. Em **Escolher pastas**, selecione a pasta raiz do seu grafo. Selecione a pasta que contém `pages` e `journals`, não qualquer uma dessas pastas individualmente.
 6. Revise as pastas detectadas e exclua quaisquer que você não queira importar.
@@ -37,7 +37,7 @@ Você precisa do plugin oficial [[Importador]] do Obsidian, que pode ser [instal
 O Importador converte convenções comuns do Logseq, incluindo:
 
 - Propriedades de página em [[Propriedades]] do Obsidian.
-- Aliases de página, tags, namespaces e links.
+- Apelidos de página, etiquetas, espaços de nomes e links.
 - Estados de fluxo de trabalho em marcadores de lista com caixas de seleção, com prioridades e datas preservadas como texto legível.
 - IDs de bloco, referências de bloco e incorporações de bloco em links e incorporações do Obsidian.
 - Nomes de arquivo de diário e links de data.
@@ -45,7 +45,7 @@ O Importador converte convenções comuns do Logseq, incluindo:
 
 ### Diários
 
-Por padrão, **Usar configurações de notas diárias** está ativado. Os diários importados usam a pasta e o formato de data configurados pelo plugin nativo [[Notas diárias]]. Isso pode colocar os diários fora da pasta de saída selecionada no Importador.
+Por padrão, **Usar configurações de Notas Diárias** está ativado. Os diários importados usam a pasta e o formato da data configurados pelo plugin nativo [[Notas diárias]]. Isso pode colocar os diários fora da pasta de saída selecionada no Importador.
 
 Se você desativar esta opção, os diários são gravados em uma pasta `Journals` dentro da pasta de saída selecionada e usam o formato de nome de nota `YYYY-MM-DD`.
 
@@ -55,11 +55,11 @@ O Logseq usa marcadores aninhados como estrutura de uma página. Por padrão, o 
 
 ### Preservar dados incompatíveis
 
-Consultas, flashcards e entradas de controle de tempo do Logseq não têm equivalentes diretos no Obsidian. As opções de importação permitem escolher se cada tipo de conteúdo deve ser mantido. Quando mantido, ele permanece como texto simples.
+Consultas, flashcards e entradas de controle de tempo do Logseq não têm equivalentes diretos no Obsidian. As opções de importação permitem escolher se cada tipo de conteúdo deve ser mantido. Quando mantido, ele permanece como texto sem formatação.
 
-- **Manter consultas** preserva consultas como blocos de código cercados ou código inline.
-- **Manter flashcards** preserva marcadores `#card` e wrappers cloze como texto simples.
-- **Manter controle de tempo** preserva entradas `LOGBOOK` e `CLOCK` como texto simples.
+- **Manter consultas** preserva consultas como blocos de código delimitados ou código em linha.
+- **Manter flashcards** preserva marcadores `#card` e delimitadores de lacunas como texto sem formatação.
+- **Manter controle de tempo** preserva entradas `LOGBOOK` e `CLOCK` como texto sem formatação.
 
 ## Modelos
 

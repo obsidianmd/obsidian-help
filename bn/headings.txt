@@ -249,3 +249,131 @@ translation=প্রয়োজনীয়তা
 [heading.skills/Privacy]
 original=Privacy
 translation=গোপনীয়তা
+
+[heading.connectors/Install]
+original=Install
+translation=ইনস্টল
+
+[heading.connectors/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode, এবং অন্যান্য এজেন্ট
+
+[heading.connectors/Included skills]
+original=Included skills
+translation=অন্তর্ভুক্ত স্কিল
+
+[heading.connectors/Requirements]
+original=Requirements
+translation=প্রয়োজনীয়তা
+
+[heading.connectors/Privacy]
+original=Privacy
+translation=গোপনীয়তা
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=লক স্ক্রিন এবং কন্ট্রোল সেন্টার উইজেট
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=হোম স্ক্রিন উইজেট
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=উইজেট কাস্টমাইজ করা
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=একটি উইজেট যোগ করুন
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=উইজেট
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=ভয়েস ক্যাপচার
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=ভয়েস ক্যাপচার সেটিংস
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=সমর্থিত ভাষাসমূহ
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=উইজেট এবং Quick Settings টাইলস
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=ক্যাপচার অবস্থানসমূহ
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=দ্রুত ক্যাপচার টেমপ্লেট
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=অবস্থানসমূহ
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=অবস্থান কাস্টমাইজ করা
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=শেয়ার করার সময় টেমপ্লেট ব্যবহার
+
+[heading.keyboard/Editor toolbar]
+original=Editor toolbar
+translation=এডিটর টুলবার
+
+[heading.keyboard/Contextual options]
+original=Contextual options
+translation=প্রসঙ্গভিত্তিক বিকল্প
+
+[heading.keyboard/Customize the editor toolbar]
+original=Customize the editor toolbar
+translation=এডিটর টুলবার কাস্টমাইজ করুন
+
+[heading.keyboard/Customize the command list]
+original=Customize the command list
+translation=কমান্ড তালিকা কাস্টমাইজ করুন
+
+[heading.keyboard/Switch keyboards]
+original=Switch keyboards
+translation=কীবোর্ড পরিবর্তন করুন
+
+[heading.keyboard/Formatting keyboard]
+original=Formatting keyboard
+translation=বিন্যাসের কীবোর্ড
+
+[heading.keyboard/Select text]
+original=Select text
+translation=টেক্সট নির্বাচন
+
+[heading.keyboard/Edit tables]
+original=Edit tables
+translation=টেবিল সম্পাদনা
+
+[heading.navigation/Header]
+original=Header
+translation=হেডার
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=নেভিগেশন বার
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=সাইডবার
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=ট্যাব পরিবর্তন করুন
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=ট্যাব সুইচার

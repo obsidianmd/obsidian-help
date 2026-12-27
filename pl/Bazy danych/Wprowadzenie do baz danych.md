@@ -19,10 +19,10 @@ Wszystkie dane w bazach danych Obsidian są przechowywane w lokalnych plikach [[
 	- Dowiedz się, jak tworzyć i osadzać bazę danych.
 - [[Widoki]]
 	- Poznaj układy, filtrowanie, sortowanie i grupowanie atrybutów.
-- [[Wzory]]
+- [[Formuły]]
 	- Twórz obliczenia na podstawie danych z innych atrybutów.
 - [[Funkcje]]
-	- Funkcje, których możesz używać we wzorach i filtrach.
+	- Funkcje, których możesz używać w formułach i filtrach.
 - [[Składnia baz danych]]
 	- Jak formatowane są pliki baz danych.
 
@@ -37,6 +37,6 @@ Widok może być wyświetlany z różnymi układami. Dodatkowe układy mogą by�
 - [[Widok kart|Karty]]
 	- Wyświetlaj pliki jako siatkę. Pozwala tworzyć widoki galerii z obrazami.
 - [[Widok Kanban|Kanban]]
-	- Wyświetlaj pliki jako karty uporządkowane w kolumny na podstawie zgrupowanego atrybutu.
+	- Wyświetlaj pliki jako karty uporządkowane w kolumny na podstawie atrybutu grupowania.
 - [[Widok mapy|Mapa]]
 	- Wyświetlaj pliki jako pinezki na interaktywnej mapie.

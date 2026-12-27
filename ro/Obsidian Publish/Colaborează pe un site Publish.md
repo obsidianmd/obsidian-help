@@ -10,11 +10,11 @@ Află cum să colaborezi pe site-ul tău [[Introducere în Obsidian Publish|Obsi
 
 Doar proprietarul site-ului are nevoie de un abonament activ pentru Obsidian Publish. Colaboratorii au nevoie doar de un [cont Obsidian](https://obsidian.md/account).
 
-> [!warning] Înainte de a publica schimbări pe un site partajat, asigură-te că ai [[#Sync changes between collaborators|sincronizat schimbările între colaboratori]]. În caz contrar, riști să suprascrii schimbările altor colaboratori.
+> [!warning] Înainte de a publica schimbări pe un site partajat, asigură-te că ai [[#Sincronizează schimbările între colaboratori|sincronizat schimbările între colaboratori]]. În caz contrar, riști să suprascrii schimbările altor colaboratori.
 
 ## Adaugă un colaborator la un site
 
-1. În [[Panglică|Panglică]], selectează **Publică schimbările** ![[lucide-send.svg#icon]] sau deschide [[Paleta de comenzi|Paleta de comenzi]] și scrie **Publish: Publish changes...**
+1. Deschideți [[Paleta de comenzi]] și executați comanda **Publică: Publică schimbările**.
 2. În fereastra de dialog **Publică schimbările**, apasă pe **Schimbă opțiunile siteului** ![[lucide-cog.svg#icon]].
 3. Lângă **Colaborare pe site**, selectează **Gestionează**.
 4. La **Invită utilizator**, introdu adresa de e-mail a colaboratorului.
@@ -22,7 +22,7 @@ Doar proprietarul site-ului are nevoie de un abonament activ pentru Obsidian Pub
 
 ## Elimină un colaborator dintr-un site
 
-1. În [[Panglică|Panglică]], selectează **Publică schimbările** ![[lucide-send.svg#icon]] sau deschide [[Paleta de comenzi|Paleta de comenzi]] și scrie **Publish: Publish changes...**
+1. Deschideți [[Paleta de comenzi]] și executați comanda **Publică: Publică schimbările**.
 2. În fereastra de dialog **Publică schimbările**, apasă pe **Schimbă opțiunile siteului** ![[lucide-cog.svg#icon]].
 3. Lângă **Colaborare pe site**, selectează **Gestionează**.
 4. Lângă colaboratorul pe care vrei să-l elimini, selectează **Elimină utilizatorul** ![[lucide-x.svg#icon]].
@@ -33,14 +33,14 @@ Obsidian Publish nu sincronizează automat schimbările publicate între seifuri
 
 Pentru a actualiza o notă locală cu schimbările de pe siteul live:
 
-1. În [[Panglică|Panglică]], selectează **Publică schimbările** ![[lucide-send.svg#icon]] sau deschide [[Paleta de comenzi|Paleta de comenzi]] și scrie **Publish: Publish changes...**
+1. Deschideți [[Paleta de comenzi]] și executați comanda **Publică: Publică schimbările**.
 2. Apasă click-dreapta sau apasă lung pe schimbarea pe care vrei să o sincronizezi, apoi selectează **Folosește versiunea live**. **Acest lucru va suprascrie nota din seiful tău local.**
 
 > [!tip] Îți recomandăm să folosești un alt instrument pentru a sincroniza schimbările între seifuri, cum ar fi [[Introducere în Obsidian Sync|Obsidian Sync]] sau [git](https://git-scm.com/).
 
 ## Permisiuni
 
-Tabelul următor listează permisiunile disponibile pentru proprietari și colaboratori:
+Tabelul următor listează permisiunile site-ului disponibile pentru proprietari și colaboratori:
 
 | Acțiune                                     | Colaborator | Proprietar |
 |----------------------------------------------|:------------:|:-----:|
@@ -49,4 +49,3 @@ Tabelul următor listează permisiunile disponibile pentru proprietari și colab
 | Anulează publicarea paginilor               | ✓            | ✓     |
 | Configurează opțiunile siteului             |              | ✓     |
 | Gestionează permisiunile                    |              | ✓     |
-

@@ -80,8 +80,8 @@ ob sync-setup --vault <id-or-name> [--path <local-path>] [--password <password>]
 | `--vault` | ID hoặc tên kho từ xa (bắt buộc) |
 | `--path` | Thư mục cục bộ (mặc định: thư mục hiện tại) |
 | `--password` | Mật khẩu mã hóa đầu cuối (sẽ được nhắc nếu bỏ qua) |
-| `--device-name` | Tên thiết bị hiển thị trong [[Lịch sử phiên bản|lịch sử phiên bản đồng bộ]] |
-| `--config-dir` | Tên [[Thư mục cấu hình|thư mục cấu hình]] (mặc định: `.obsidian`) |
+| `--device-name` | Tên thiết bị hiển thị trong [[Lịch sử phiên bản\|lịch sử phiên bản đồng bộ]] |
+| `--config-dir` | Tên [[Thư mục cấu hình\|thư mục cấu hình]] (mặc định: `.obsidian`) |
 
 ### `ob sync`
 

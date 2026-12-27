@@ -68,7 +68,7 @@ Obsidian understøtter [[2-faktor-godkendelse]] (2FA) for Obsidian-konti, men un
 **Vil I acceptere sikkerhedsvurderinger fra vores virksomhed?**
 Vi kræver et minimum beløb på en indkøbsordre, før vi overvejer at gennemføre en sikkerhedsvurdering. Disse vurderinger er ofte tidskrævende og er muligvis ikke relevante for offline-applikationer som Obsidian, da de typisk er rettet mod cloud-baserede tjenester.
 
-Du kan dog frafalde dette krav om indkøbsordre ved at acceptere at betale et forudbetalingsgebyr. Kontakt venligst [[Hjælp og support#Contact Obsidian support|Obsidian support]] for at forhøre dig om denne mulighed.
+Du kan dog frafalde dette krav om indkøbsordre ved at acceptere at betale et forudbetalingsgebyr. Kontakt venligst [[Hjælp og support#Kontakt Obsidian support|Obsidian support]] for at forhøre dig om denne mulighed.
 
 **Har I nogen anerkendte certificeringer relateret til informationssikkerhed eller kvalitetsstandarder, såsom ISO27001, NIST, COBIT eller andre ISO- eller CSA-certificeringer?**
 Ikke på nuværende tidspunkt. Det er muligvis noget, vi udforsker i fremtiden, men for nu er vores fokus på vores [sikkerhedsrevisioner](https://obsidian.md/security).

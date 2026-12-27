@@ -99,7 +99,7 @@ Um eine Datei oder einen Ordner zu verschieben, kannst du Drag and Drop oder das
 
 ## Das Kontextmenü verwenden
 
-Das Kontextmenü listet die verfügbaren Aktionen für eine Datei oder einen Ordner auf. Viele der Datei-Einträge erscheinen auch im [[Menü für weitere Optionen]].
+Das Kontextmenü listet die verfügbaren Aktionen für eine Datei oder einen Ordner auf. Viele der Datei-Einträge erscheinen auch im [[Weitere Optionen Menü|Menü für weitere Optionen]].
 
 ### Desktop
 
@@ -112,10 +112,10 @@ Klicke mit der rechten Maustaste auf eine Datei oder einen Ordner im Dateiexplor
 - **Duplizieren** erstellt eine Kopie der Datei.
 - **Datei verschieben nach...** verschiebt die Datei in einen anderen Ordner. Siehe [[#Eine Datei oder einen Ordner verschieben]].
 - **Lesezeichen setzen...** fügt die Datei zu deinen Lesezeichen hinzu. Dafür wird die Lesezeichen-Erweiterung benötigt. Siehe [[Lesezeichen#Ein Lesezeichen hinzufügen]].
-- **Verbinde gesamte Notiz mit...** kombiniert die Notiz mit einer anderen. Dafür wird die Notizen-Werkbank-Erweiterung benötigt. Siehe [[Notizen-Werkbank#Notizen verbinden]].
+- **Datei zusammenführen mit …** kombiniert die Notiz mit einer anderen. Dafür wird die Notizen-Werkbank-Erweiterung benötigt. Siehe [[Notizen-Werkbank#Notizen zusammenführen]].
 - **Aktive Datei veröffentlichen** veröffentlicht die Notiz auf deiner Website. Dafür wird Obsidian Publish benötigt. Siehe [[Einführung in Obsidian Publish|Publish]].
 - **Pfad kopieren** kopiert den Speicherort der Datei als Obsidian-URL, vom Vault-Ordner oder vom Systemstamm.
-- **Versionsverlauf öffnen** zeigt frühere Versionen der Datei. Dafür wird ein aktives Obsidian Sync-Abo benötigt. Siehe [[Versionsverlauf]].
+- **Versionsverlauf öffnen** zeigt frühere Versionen der Datei. Dafür wird ein aktives Obsidian Sync-Abo benötigt. Siehe [[Versionsgeschichte|Versionsverlauf]].
 - **Mit Standard-Anwendung öffnen** öffnet die Datei in der Anwendung, die dein Computer für diesen Dateityp verwendet.
 - **Im Dateisystem anzeigen** zeigt die Datei in deinem Dateimanager. Auf macOS lautet der Eintrag **Im Finder anzeigen**. Unter Windows und Linux lautet er **Im Ordner anzeigen**.
 - **Umbenennen...** ändert den Dateinamen. Siehe [[#Eine Datei oder einen Ordner umbenennen]].
@@ -128,7 +128,7 @@ Klicke mit der rechten Maustaste auf eine Datei oder einen Ordner im Dateiexplor
 - **Neue Base** erstellt eine Base im Ordner. Siehe [[Einführung in Bases]].
 - **Duplizieren** erstellt eine Kopie des Ordners.
 - **Ordner verschieben nach...** verschiebt den Ordner in einen anderen Ordner.
-- **Im Ordner suchen** durchsucht nur die Dateien im Ordner. Siehe [[Suche]].
+- **Im Ordner suchen** durchsucht nur die Dateien im Ordner. Siehe [[Suchen|Suche]].
 - **Lesezeichen setzen...** fügt den Ordner zu deinen Lesezeichen hinzu.
 - **Pfad kopieren** kopiert den Speicherort des Ordners vom Vault-Ordner oder vom Systemstamm.
 - **Im Dateisystem anzeigen** zeigt den Ordner in deinem Dateimanager und lautet genauso wie bei Dateien.

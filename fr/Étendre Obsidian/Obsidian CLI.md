@@ -33,7 +33,7 @@ Obsidian CLI prend en charge à la fois des commandes individuelles et une inter
 > [!info] L'application Obsidian doit être en cours d'exécution
 > Obsidian CLI nécessite que l'application Obsidian soit en cours d'exécution. Si Obsidian n'est pas en cours d'exécution, la première commande que vous exécutez lancera Obsidian.
 >
-> Vous cherchez à synchroniser sans l'application de bureau ? Consultez [[Sync sans interface|Obsidian Headless]].
+> Vous cherchez à synchroniser sans l'application de bureau ? Consultez [[Obsidian Headless]].
 
 ### Exécuter une commande
 
@@ -537,7 +537,7 @@ inline             # insérer sans saut de ligne
 
 ### `move`
 
-Déplacer ou renommer un fichier (par défaut : fichier actif). Cela mettra automatiquement à jour les [[Liens internes|liens internes]] si l'option est activée dans vos [[Paramètres#Mettre automatiquement à jour les liens internes|paramètres du coffre]].
+Déplacer ou renommer un fichier (par défaut : fichier actif). Cela mettra automatiquement à jour les [[Liens internes|liens internes]] si l'option est activée dans vos [[Paramètres#Mettre à jour automatiquement les liens internes|paramètres du coffre]].
 
 ```bash
 file=<nom>         # nom du fichier
@@ -547,7 +547,7 @@ to=<chemin>        # (required) dossier ou chemin de destination
 
 ### `rename`
 
-Renommer un fichier (par défaut : fichier actif). L'extension du fichier est préservée automatiquement si elle est omise du nouveau nom. Utilisez [[#`move`|move]] pour renommer et déplacer un fichier en même temps. Cela mettra automatiquement à jour les [[Liens internes|liens internes]] si l'option est activée dans vos [[Paramètres#Mettre automatiquement à jour les liens internes|paramètres du coffre]].
+Renommer un fichier (par défaut : fichier actif). L'extension du fichier est préservée automatiquement si elle est omise du nouveau nom. Utilisez [[#`move`|move]] pour renommer et déplacer un fichier en même temps. Cela mettra automatiquement à jour les [[Liens internes|liens internes]] si l'option est activée dans vos [[Paramètres#Mettre à jour automatiquement les liens internes|paramètres du coffre]].
 
 ```bash
 file=<nom>         # nom du fichier

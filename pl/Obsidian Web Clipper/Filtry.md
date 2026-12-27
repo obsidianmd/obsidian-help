@@ -60,7 +60,7 @@ Koduje tekst do użycia w adresie URL, w tym znaki zarezerwowane, takie jak `/`,
 
 ### `indent`
 
-Dodaje wcięcie z użyciem spacji do każdej niepustego wiersza. Domyślnie dwie spacje.
+Dodaje wcięcie z użyciem spacji do każdego niepustego wiersza. Domyślnie dwie spacje.
 
 - `indent:4` dodaje wcięcie czterech spacji do każdego wiersza.
 - `indent:0` pozostawia tekst bez zmian.
@@ -167,8 +167,8 @@ Otacza tekst znacznikami pogrubienia.
 
 Tworzy [[Bloki informacyjne|blok informacyjny]] z opcjonalnymi parametrami: `{{variable|callout:("type", "title", foldState)}}`
 
-- `type` to rodzaj objaśnienia, domyślnie "info"
-- `title` to tytuł objaśnienia, domyślnie pusty
+- `type` to rodzaj bloku informacyjnego, domyślnie "info"
+- `title` to tytuł bloku informacyjnego, domyślnie pusty
 - `foldState` to wartość logiczna ustawiająca stan zwijania (true — zwinięty, false — rozwinięty, null — nie do zwijania)
 
 ### `code`
@@ -211,14 +211,14 @@ Konwertuje tablicę lub obiekt na listę przypisów Markdown.
 
 ### `fragment_link`
 
-Konwertuje ciągi i tablice na łącza [fragmentów tekstowych](https://developer.mozilla.org/en-US/docs/Web/URI/Fragment/Text_fragments). Domyślnie używa "łącze" jako tekstu łącza.
+Konwertuje ciągi i tablice na łącza [fragmentów tekstowych](https://developer.mozilla.org/en-US/docs/Web/URI/Fragment/Text_fragments). Domyślnie używa "link" jako tekstu łącza.
 
 - `highlights|fragment_link` zwraca `Highlight content [link](text-fragment-url)`
 - `highlights|fragment_link:"custom title"` zwraca `Highlight content [custom title](text-fragment-url)`
 
 ### `h1` do `h6`
 
-Zamienia każdą niepusty wiersz w nagłówek odpowiedniego poziomu.
+Zamienia każdy niepusty wiersz w nagłówek odpowiedniego poziomu.
 
 - `"Introduction"|h2` zwraca `## Introduction`.
 

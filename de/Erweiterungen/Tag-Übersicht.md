@@ -14,3 +14,17 @@ Die Erweiterung bietet folgende Optionen:
 - **Alle ausklappen** und **Alle einklappen** klappt die Hierarchie verschachtelter Tags aus bzw. ein.
 
 Du kannst jede verschachtelte Ebene einzeln aus- oder einklappen, indem du auf den Pfeil daneben klickst.
+
+## Einen Tag umbenennen
+
+Wenn du einen Tag umbenennst, wird er in allen Notizen aktualisiert. Das gilt auch für alle ihm untergeordneten Tags.
+
+1. Klicke mit der rechten Maustaste auf den Tag oder halte ihn auf Mobilgeräten gedrückt.
+2. Wähle **Umbenennen**.
+3. Gib den neuen Namen ein und drücke `Enter`.
+
+Wenn der neue Name bereits existiert, fragt Obsidian nach, bevor es die beiden Tags zusammenführt.
+
+## Einen Tag verschachteln
+
+Ziehe einen Tag auf einen anderen Tag, um ihn diesem unterzuordnen. Du kannst auch mit der rechten Maustaste auf den Tag klicken oder ihn auf Mobilgeräten gedrückt halten und dann **Verschieben nach …** wählen. Wähle den übergeordneten Tag oder **Oberste Ebene**, um die Verschachtelung aufzuheben. Mehr dazu findest du unter [[Tags#Verschachtelte Tags]].

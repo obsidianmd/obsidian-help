@@ -13,7 +13,7 @@ Pelajari cara menautkan ke catatan, lampiran, dan file lain dari catatan Anda, m
 
 Obsidian dapat secara otomatis memperbarui tautan internal di brankas Anda saat Anda mengganti nama file. Jika Anda ingin diminta konfirmasi terlebih dahulu, Anda dapat menonaktifkannya di:
 
-**[[Pengaturan]]** → **[[Pengaturan#Berkas dan Tautan|Berkas & Tautan]]** → **[[Pengaturan#Secara otomatis perbarui tautan internal|Secara otomatis perbarui tautan internal]]**.
+**[[Pengaturan]]** → **[[Pengaturan#File & Tautan|Berkas & Tautan]]** → **[[Pengaturan#Secara otomatis perbarui tautan internal|Secara otomatis perbarui tautan internal]]**.
 
 ## Format yang didukung untuk tautan internal
 
@@ -53,12 +53,14 @@ Untuk membuat tautan saat dalam tampilan Pengubah, gunakan salah satu cara berik
 - Pilih teks di editor lalu ketik `[[`.
 - Buka [[Palet perintah]] lalu pilih Tambahkan tautan internal.
 
+Untuk menggunakan kembali tautan, klik kanan pada tautan tersebut dan pilih **Salin tautan**. Tautan yang disalin menggunakan format tautan vault Anda.
+
 Meskipun Anda dapat menautkan ke semua [[Format file yang diterima]], tautan ke format file selain Markdown perlu menyertakan extension file, seperti `[[Figure 1.png]]`.
 
 > [!tip] Menambahkan awalan tanda seru (!) pada tautan internal memungkinkan Anda menyematkan konten yang ditautkan. Untuk detail lebih lanjut, lihat [[Sematkan file]].
 
 > [!info] Berkas yang dikecualikan
-> File yang cocok dengan pola [[Pengaturan#Berkas yang dikecualikan|Berkas yang dikecualikan]] Anda akan diprioritaskan lebih rendah dalam saran tautan saat membuat tautan internal.
+> File yang cocok dengan pola [[Pengaturan#File yang dikecualikan|Berkas yang dikecualikan]] Anda akan diprioritaskan lebih rendah dalam saran tautan saat membuat tautan internal.
 
 ## Menautkan ke judul dalam catatan
 

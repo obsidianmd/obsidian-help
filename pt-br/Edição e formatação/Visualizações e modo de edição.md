@@ -9,6 +9,8 @@ O Obsidian permite controlar como você lê e edita notas escritas em Markdown u
 > [!note] Nota
 > Por padrão, o Obsidian abre novas abas no modo de edição. Você pode alterar isso em **[[Configurações]] → Editor → Visualização padrão para novas abas**.
 
+Menus e configurações usam nomes mais curtos: **Leitura** para o Modo de visualização, **Editar** para a Visualização ao vivo e **Origem** para o Modo de origem. Alguns menus listam apenas **Leitura** e **Origem**.
+
 ## Modo de visualização
 
 O *Modo de visualização* exibe sua nota sem a sintaxe Markdown, oferecendo um formato limpo e legível para revisão focada.
@@ -17,6 +19,7 @@ Para alternar para o *Modo de visualização*:
 
 - Clique no alternador de visualização ![[lucide-book-icon.svg#icon]] no canto superior direito do editor.
 - Ou clique no ícone interativo de status ![[lucide-edit-3.svg#icon]] ou ![[lucide-code-xml.svg#icon]] na barra de status e selecione **Leitura**.
+- Ou selecione **Mais opções** ![[lucide-more-horizontal.svg#icon]] e depois **Leitura**.
 - Ou pressione `Ctrl+E` (`Cmd+E` no macOS).
 
 > [!note] Nota
@@ -40,12 +43,9 @@ A *Visualização ao vivo* mostra texto formatado em linha enquanto oculta a mai
 Para alternar para a *Visualização ao vivo*:
 
 - Clique no alternador de visualização ![[lucide-edit-3.svg#icon]] no canto superior direito do editor.
-- Ou clique no ícone interativo de status ![[lucide-book-icon.svg#icon]] ou ![[lucide-code-xml.svg#icon]] na barra de status e selecione **Visualização ao vivo**.
+- Ou clique no ícone interativo de status ![[lucide-book-icon.svg#icon]] ou ![[lucide-code-xml.svg#icon]] na barra de status e selecione **Editar**.
 - Ou pressione `Ctrl+E` (`Cmd+E` no macOS).
 - Ou use o [[Paleta de comandos|comando]] **Alternar modo de visualização**.
-
-> [!note] Nota
-> Por padrão, o editor está configurado para *Visualização ao vivo*. Você pode alterar isso em **[[Configurações]] → Editor → Modo de edição padrão**.
 
 > [!tip] Em muitos casos, a Visualização ao vivo pode eliminar a necessidade de alternar para o [[#Modo de visualização]].
 
@@ -54,16 +54,13 @@ Para alternar para a *Visualização ao vivo*:
 O *Modo de origem* exibe toda a sintaxe Markdown exatamente como escrita. Use-o se você preferir texto simples ou precisar de controle preciso de formatação.
 
 Para alternar para o *Modo de origem*:
-- Clique no ícone interativo de status ![[lucide-book-icon.svg#icon]] ou ![[lucide-edit-3.svg#icon]]  na barra de status e selecione **Modo de origem**.
+
+- Clique no ícone interativo de status ![[lucide-book-icon.svg#icon]] ou ![[lucide-edit-3.svg#icon]] na barra de status e selecione **Origem**.
+- Ou selecione **Mais opções** ![[lucide-more-horizontal.svg#icon]] e depois **Origem**.
+- Ou use o [[Paleta de comandos|comando]] **Alternar modo de origem**.
 
 > [!note] Nota
-> Por padrão, o editor está configurado para *Visualização ao vivo*. Altere para *Modo de origem* em **[[Configurações]] → Editor → Modo de edição padrão**.
-> 
-> Para alternar para o *Modo de origem*, agora adicionalmente você pode:
-> 
-> - Clicar no alternador de visualização ![[lucide-edit-3.svg#icon]] no canto superior direito da sua nota.
-> - Ou pressionar `Ctrl+E` (`Cmd+E` no macOS).
-> - Ou usar o [[Paleta de comandos|comando]] **Alternar modo de visualização**.
+> Para abrir novas abas no *Modo de origem*, defina **[[Configurações]] → Editor → Visualização padrão para novas abas** como **Origem**.
 
 > [!tip] Alternar *Modo de edição*
-> Para alternar rapidamente entre *Visualização ao vivo* e *Modo de origem*, você pode definir uma [[Teclas de atalho|Tecla de atalho]] para o [[Paleta de comandos|comando]] **Alternar Visualização ao vivo/Modo de origem**.
+> Para alternar rapidamente entre *Visualização ao vivo* e *Modo de origem*, defina um [[Teclas de atalho|atalho de teclado]] para o [[Paleta de comandos|comando]] **Alternar modo de origem**.

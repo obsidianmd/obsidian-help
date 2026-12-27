@@ -55,7 +55,7 @@ Vergadernotities (Conflicted copy MijnMacBook2 202411281430).md
 Het conflictbestand bevat de wijzigingen van het apparaat waarop het conflict werd gedetecteerd. Het originele bestand behoudt de externe versie. Je kunt beide bestanden vergelijken en de inhoud handmatig samenvoegen.
 
 > [!info]+ Controleer het synchronisatielogboek
-> Om te controleren wanneer conflicten hebben plaatsgevonden, open het [[Statuspictogram en berichten#Synchronisatieactiviteit|synchronisatielogboek]]. Filter op "Samenvoegingsconflicten" of zoek naar "Conflict".
+> Om te controleren wanneer conflicten hebben plaatsgevonden, open het [[Statuspictogram en berichten#Synchronisatieactiviteitenlogboek|synchronisatielogboek]]. Filter op "Samenvoegingsconflicten" of zoek naar "Conflict".
 
 ### Sync heeft een notitie verwijderd die ik net op twee apparaten heb aangemaakt
 
@@ -65,7 +65,7 @@ Als je lokaal een notitie aanmaakt op één apparaat en Sync binnen enkele minut
 
 ### Sync synchroniseert mijn plug-ins en instellingenupdates niet
 
-Obsidian [[Veelgestelde vragen#Does Obsidian Sync live-reload my settings?|herlaadt niet alle instellingen live]]. Nadat je instellingen of plug-ins hebt bijgewerkt, moet je Obsidian op andere apparaten opnieuw opstarten om de wijzigingen te zien. Op mobiele apparaten moet je de app mogelijk geforceerd afsluiten.
+Obsidian [[Veelgestelde vragen#Herlaadt Obsidian Sync mijn instellingen live?|herlaadt niet alle instellingen live]]. Nadat je instellingen of plug-ins hebt bijgewerkt, moet je Obsidian op andere apparaten opnieuw opstarten om de wijzigingen te zien. Op mobiele apparaten moet je de app mogelijk geforceerd afsluiten.
 
 > [!example]- Een thema wijzigen
 > - Op je primaire apparaat (meestal een computer) wijzig je je thema terug naar het standaardthema vanuit een aangepast thema.

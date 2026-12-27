@@ -17,7 +17,7 @@ Sejf testowy można otworzyć na kilka sposobów. We wszystkich przypadkach otwi
 
 **Paleta poleceń**
 
-1. Włącz wtyczkę podstawową **paleta poleceń**.
+1. Włącz wbudowaną wtyczkę **Paleta poleceń**.
 2. Otwórz **paletę poleceń**.
 3. Wyszukaj **Otwórz sejf testowy**.
 4. Naciśnij `Enter` lub wybierz element, aby otworzyć sejf testowy.

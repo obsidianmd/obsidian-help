@@ -10,7 +10,7 @@ Naučte se, jak odkazovat na poznámky, přílohy a další soubory z vašich po
 
 Obsidian může automaticky aktualizovat interní odkazy ve vašem trezoru při přejmenování souboru. Pokud chcete být místo toho vyzváni, můžete tuto funkci vypnout v:
 
-**[[Nastavení]]** → **[[Nastavení#Soubory a odkazy|Soubory a odkazy]]** → **[[Nastavení#Vždy aktualizovat interní odkazy|Vždy aktualizovat interní odkazy]]**.
+**[[Nastavení]]** → **[[Nastavení#Soubory a odkazy|Soubory a odkazy]]** → **[[Nastavení#Automaticky aktualizovat interní odkazy|Vždy aktualizovat interní odkazy]]**.
 
 ## Podporované formáty interních odkazů
 
@@ -49,6 +49,8 @@ Pro vytvoření odkazu v režimu úprav použijte jeden z následujících způs
 - Zadejte `[[` v editoru a poté vyberte soubor, na který chcete vytvořit odkaz.
 - Vyberte text v editoru a poté zadejte `[[`.
 - Otevřete [[Paleta příkazů|paletu příkazů]] a vyberte Přidat interní odkaz.
+
+Pro opětovné použití odkazu na něj klikněte pravým tlačítkem a vyberte **Kopírovat odkaz**. Zkopírovaný odkaz použije formát odkazů vašeho trezoru.
 
 I když můžete odkazovat na jakýkoli z [[Podporované formáty souborů|podporovaných formátů souborů]], odkazy na jiné formáty než Markdown musí obsahovat příponu souboru, například `[[Figure 1.png]]`.
 

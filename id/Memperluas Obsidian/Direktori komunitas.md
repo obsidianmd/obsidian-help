@@ -2,7 +2,7 @@
 permalink: community-directory
 description: Apa yang ditampilkan oleh halaman listing publik plugin atau tema di direktori Komunitas Obsidian.
 ---
-Setiap plugin dan tema memiliki halaman daftar publik di [direktori Komunitas Obsidian](https://community.obsidian.md). Pilih plugin dari [[Plugin komunitas#Telusuri plugin komunitas|Telusuri]], atau tema dari [[Tema#Telusuri tema|Telusuri]], di Obsidian, atau telusuri [community.obsidian.md](https://community.obsidian.md) secara langsung, untuk membuka halaman daftarnya.
+Setiap plugin dan tema memiliki halaman daftar publik di [direktori Komunitas Obsidian](https://community.obsidian.md). Pilih plugin dari [[Plugin komunitas#Menelusuri plugin komunitas|Telusuri]], atau tema dari [[Tema#Telusuri tema|Telusuri]], di Obsidian, atau telusuri [community.obsidian.md](https://community.obsidian.md) secara langsung, untuk membuka halaman daftarnya.
 
 Halaman ini akan membantu Anda memahami fungsi setiap bagian, dari sudut pandang pengguna Obsidian.
 

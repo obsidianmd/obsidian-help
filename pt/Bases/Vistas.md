@@ -44,7 +44,7 @@ As vistas podem ser exibidas com diferentes esquemas, incluindo ![[lucide-table.
 
 | Esquema                        | Descrição                                                                                                            | Versão&nbsp;da&nbsp;app |
 | ------------------------------ | -------------------------------------------------------------------------------------------------------------------- | ----------------------- |
-| [[Vista de Tabela\|Tabela]]    | Exibe ficheiros como linhas numa tabela. As colunas são preenchidas a partir das [[Propriedades|propriedades]] das suas notas. | 1.9                     |
+| [[Vista de Tabela\|Tabela]]    | Exibe ficheiros como linhas numa tabela. As colunas são preenchidas a partir das [[Propriedades\|propriedades]] das suas notas. | 1.9                     |
 | [[Vista de Cartões\|Cartões]]  | Exibe ficheiros como uma grelha de cartões. Permite criar vistas tipo galeria com imagens.                           | 1.9                     |
 | [[Vista de Lista\|Lista]]      | Exibe ficheiros como uma [[Sintaxe de formatação básica#Listas\|lista]] com marcadores ou numerada.                  | 1.10                    |
 | [[Vista Kanban\|Kanban]]       | Exibe ficheiros como cartões organizados em colunas com base numa propriedade agrupada.                              | 1.14                    |
@@ -66,7 +66,7 @@ Os filtros podem ser aplicados a todas as vistas numa base, ou apenas a uma úni
 
 Os filtros têm três componentes:
 
-1. **Propriedade** — permite escolher uma [[Propriedades|propriedade]] no seu cofre, incluindo [[Sintaxe de Bases#Propriedades do ficheiro|propriedades do ficheiro]].
+1. **Propriedade** — permite escolher uma [[Propriedades|propriedade]] no seu cofre, incluindo [[Sintaxe de Bases#Propriedades de ficheiro|propriedades do ficheiro]].
 2. **Operador** — permite escolher como comparar as condições. A lista de operadores disponíveis depende do tipo de propriedade (texto, data, número, etc.)
 3. **Valor** — permite escolher o valor com o qual está a comparar. Os valores podem incluir matemática e [[Funções|funções]].
 

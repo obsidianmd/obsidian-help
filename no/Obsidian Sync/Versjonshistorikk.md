@@ -43,10 +43,9 @@ Sync-historikk vil da vises i [[Sidefelt|høyre sidefelt]].
 
 **Mobil** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Åpne [[Verktøylinje|verktøylinjen]] ![[lucide-menu.svg#icon]].
-2. Åpne **kommandopaletten**. ![[lucide-terminal.svg#icon]]
-3. Skriv «Sync».
-4. Velg alternativet «Sync: Vis Sync-historikk».
+1. Sveip ned fra toppen av et notat for å åpne **kommandovelgeren**.
+2. Skriv «Sync».
+3. Velg alternativet «Sync: Vis Sync-historikk».
 
 Sync-historikk vil da vises som et nedtrekksvalg i [[Sidefelt|høyre sidefelt]].
 

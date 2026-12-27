@@ -5,7 +5,7 @@ aliases:
 cssclasses:
   - soft-embed
 ---
-使用[[迁移助手|Importer 插件]]，你可以轻松将 Microsoft OneNote 中的笔记迁移到 Obsidian。这会把你 OneNote 中的笔记转换成 Markdown 文件，从而让这些数据能被 Obsidian 等一系列软件读取和应用。
+使用[[迁移助手|迁移助手插件]]，你可以轻松将 Microsoft OneNote 中的笔记迁移到 Obsidian。这会将你的 OneNote 数据转换为可长期使用的 Markdown 文件，你可以在 Obsidian 和许多其他应用中使用这些文件。
 
 Obsidian 提供两种导入 OneNote 数据的方式：
 
@@ -20,24 +20,24 @@ Obsidian 提供两种导入 OneNote 数据的方式：
 你需要安装 Obsidian 官方的 [[迁移助手]] 插件，你可以在[这里安装](obsidian://show-plugin?id=obsidian-importer)。
 
 1. 打开 **[[设置]]**。
-2. 进入 **社区插件市场** 并[安装 Importer](obsidian://show-plugin?id=obsidian-importer)。
-3. 启用 Importer 插件。
-4. 使用命令面板或功能区按钮打开 **Importer** 插件。
+2. 进入 **社区插件市场** 并[安装迁移助手](obsidian://show-plugin?id=obsidian-importer)。
+3. 启用迁移助手插件。
+4. 在设置中或使用[[命令面板]]打开迁移助手。
 5. 在 **文件格式** 下选择 **Microsoft OneNote**。
 6. 点击 **登录**，此时浏览器将跳转到 Microsoft 登录页面。输入 OneNote 笔记本对应的 Microsoft 账户信息。（关于 Microsoft 登录过程的更多信息请参考下面的说明。）
 7. 点击 **接受**，授权 Obsidian 查看你的 OneNote 笔记本。
 8. 点击 **打开链接**，允许浏览器重定向到 Obsidian 应用程序。
-9. 在 Obsidian 应用中，Importer 对话框将显示你已登录，并列出你的 OneNote 笔记本和章节。勾选你想要导入的章节。
+9. 在 Obsidian 应用中，迁移助手对话框将显示你已登录，并列出你的 OneNote 笔记本和章节。勾选你想要导入的章节。
 10. 选择 **导入**，查看生成的模板并预览页面示例。
 11. 再次选择 **导入**，等待导入完成。
 
-如果你的笔记本属于工作或学校账户，OneNote 可能会在你登录后拒绝插件访问这些笔记本。此时 **登出** 按钮旁边会出现一个 **使用工作或学校账户访问** 按钮。使用该按钮以更高权限重新登录。你的组织可能需要先批准该权限才能正常使用。
+如果你的笔记本属于工作或学校账户，OneNote 可能会在你登录后拒绝插件访问这些笔记本。此时 **登出** 按钮旁边会出现一个 **使用工作或学校账户访问** 按钮。使用该按钮，以这类账户所需的更高权限重新登录。你的组织可能需要先批准该权限才能正常使用。
 
 ### 故障排除
 
 #### 没有显示任何章节或笔记本
 
-确保你尝试导入的笔记本已同步到 OneDrive 并在 OneNote Web 中可见。这些笔记本必须属于你（他人的共享笔记本目前不支持导入）。
+确保你尝试导入的笔记本已同步到 OneDrive 并在 OneNote Web 中可见。这些笔记本必须属于你（他人创建并共享的笔记本不受支持）。
 
 如果某些章节丢失，首先请确认它是否为被锁定的章节，这些章节在解除锁定前是不可见的。
 
@@ -52,9 +52,9 @@ Obsidian 提供两种导入 OneNote 数据的方式：
 3. 在菜单中选择 **导出笔记本**。
 4. **解压缩**下载的文件到一个文件夹中。
 5. 将你的 OneNote 笔记本上传到[这里](https://www.onenote.com/notebooks/exportimport?toImport=true)。
-6. 打开 **Obsidian Importer**，再次尝试导入
+6. 打开 **Obsidian 迁移助手**，再次尝试导入
 
-如果你尝试了这些步骤但仍未解决问题，可能是 Microsoft 服务器出现了临时问题。请等待几分钟后再重试。如果问题仍然存在，请在[Obsidian Importer GitHub 仓库](https://github.com/obsidianmd/obsidian-importer/issues)上说明问题。
+如果你尝试了这些步骤但仍未解决问题，可能是 Microsoft 服务器出现了临时问题。请等待几分钟后再重试。如果问题仍然存在，请在[Obsidian 迁移助手的 GitHub 仓库](https://github.com/obsidianmd/obsidian-importer/issues)中提交问题。
 
 ## 导入 OneNote 文件（.one、.onepkg）
 
@@ -62,7 +62,7 @@ Obsidian 提供两种导入 OneNote 数据的方式：
 
 ### 从 OneNote 导出笔记本
 
-我们建议将每个笔记本导出为 **OneNote 包**（`.onepkg`）。一个包包含笔记本的所有章节，因此你可以一步完成导出和导入，Importer 会列出其中的章节供你选择。
+我们建议将每个笔记本导出为 **OneNote 包**（`.onepkg`）。一个包包含笔记本的所有章节，因此导出和导入时各只需一次操作，迁移助手会列出其中的章节供你选择。
 
 导出功能仅在 **OneNote for Windows**（Microsoft 365 附带的桌面应用）中可用。Mac 版 OneNote 和旧版 OneNote for Windows 10 应用无法导出为这些格式。
 
@@ -85,9 +85,9 @@ Obsidian 提供两种导入 OneNote 数据的方式：
 你需要安装 Obsidian 官方的 [[迁移助手]] 插件，你可以在[这里安装](obsidian://show-plugin?id=obsidian-importer)。
 
 1. 打开 **[[设置]]**。
-2. 进入 **社区插件市场** 并[安装 Importer](obsidian://show-plugin?id=obsidian-importer)。
-3. 启用 Importer 插件。
-4. 使用命令面板或功能区按钮打开 **Importer** 插件。
+2. 进入 **社区插件市场** 并[安装迁移助手](obsidian://show-plugin?id=obsidian-importer)。
+3. 启用迁移助手插件。
+4. 在设置中或使用[[命令面板]]打开迁移助手。
 5. 在 **文件格式** 下选择 **Microsoft OneNote (.one, .onepkg)**。
 6. 选择你要导入的 `.onepkg` 和 `.one` 文件。你可以一次选择多个文件，从而同时导入所有笔记本。
 7. 在 **要导入的章节** 下，文件中发现的章节会被列出，默认全部勾选。取消勾选不需要的章节。
@@ -100,16 +100,16 @@ Obsidian 提供两种导入 OneNote 数据的方式：
 ### 限制
 
 - 受密码保护的章节以加密形式存储，其页面会被跳过。请在 OneNote 中移除密码并重新导出后再导入。
-- 受权限保护的文件只能由策略允许的账户打开，Importer 无法读取。
+- 受权限保护的文件只能由策略允许的账户打开，迁移助手无法读取。
 
 ## 模板
 
-使用 [[导入器模板|Importer 模板]] 可以完全自定义 OneNote 数据的导入方式。
+使用 [[导入器模板|导入器模板]] 可以完全自定义 OneNote 数据的导入方式。
 
-![[导入器模板#Variables]]
+![[导入器模板#变量]]
 
 ## 隐私
 
-如果你选择使用 Microsoft 账户导入，Obsidian Importer 插件使用[OAuth](https://learn.microsoft.com/en-us/azure/active-directory/develop/v2-oauth2-auth-code-flow)来验证并导入你的 OneNote 笔记本。这将为你的账户授予一个短期访问令牌，并仅在你的计算机上使用，相关信息绝不会被存储。导入完成后，你可以选择从[Microsoft 应用和服务页面](https://account.live.com/consent/Manage)中撤销该令牌。
+如果你选择使用 Microsoft 账户导入，Obsidian 迁移助手插件会使用 [OAuth](https://learn.microsoft.com/en-us/azure/active-directory/develop/v2-oauth2-auth-code-flow) 进行身份验证并导入你的 OneNote 笔记本。这将为你的账户授予一个短期访问令牌，该令牌仅在你的计算机上使用，且绝不会被存储。导入完成后，你可以选择从[Microsoft 应用和服务页面](https://account.live.com/consent/Manage)中撤销该令牌。
 
 文件导入不会连接 Microsoft：你选择的文件在本地计算机上读取，无需任何网络连接。

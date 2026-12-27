@@ -1,7 +1,6 @@
 ---
 permalink: advanced-syntax
 localized: '2026-03-18'
-
 ---
 Apprenez comment ajouter une syntaxe de mise en forme avancée à vos notes.
 
@@ -23,7 +22,7 @@ Vous pouvez créer des tableaux en utilisant des barres verticales (`|`) pour s�
 
 Bien que les barres verticales de chaque côté du tableau soient optionnelles, il est recommandé de les inclure pour améliorer la lisibilité.
 
-> [!tip] En _aperçu en direct_, vous pouvez faire un clic droit sur un tableau pour ajouter ou supprimer des colonnes et des lignes. Vous pouvez également les trier et les déplacer à l'aide du menu contextuel.
+> [!tip] En _aperçu en direct_, vous pouvez faire un clic droit sur un tableau pour ajouter ou supprimer des colonnes et des lignes. Vous pouvez également les trier et les déplacer à l'aide du menu contextuel. Pour supprimer le tableau entier, placez votre curseur dans une cellule et exécutez **Tableau : Supprimer le tableau** depuis la [[Palette de commandes]].
 
 Vous pouvez insérer un tableau en utilisant la commande **Insérer un tableau** depuis la [[Palette de commandes]] ou en faisant un clic droit et en sélectionnant _Insérer → Tableau_. Cela vous donnera un tableau basique et modifiable :
 

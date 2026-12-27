@@ -47,7 +47,7 @@ As visualizações podem ser exibidas com diferentes leiautes, incluindo ![[luci
 | [[Visualização de tabela\|Tabela]]       | Exibe arquivos como linhas em uma tabela. As colunas são preenchidas a partir das [[Propriedades]] nas suas notas.      | 1.9                     |
 | [[Visualização de cartões\|Cartões]]     | Exibe arquivos como uma grade de cartões. Permite criar visualizações tipo galeria com imagens.                         | 1.9                     |
 | [[Visualização de lista\|Lista]]         | Exibe arquivos como uma [[Sintaxe de formatação básica#Listas\|lista]] com marcadores ou numeração.                    | 1.10                    |
-| [[Visualização de Kanban\|Kanban]]       | Exibe arquivos como cartões organizados em colunas com base em uma propriedade agrupada.                               | 1.14                    |
+| [[Visualização Kanban\|Kanban]]       | Exibe arquivos como cartões organizados em colunas com base em uma propriedade agrupada.                               | 1.14                    |
 | [[Visualização de mapa\|Mapa]]           | Exibe arquivos como pinos em um mapa interativo. Requer o plugin Maps.                                                 | 1.10                    |
 
 
@@ -55,7 +55,7 @@ As visualizações podem ser exibidas com diferentes leiautes, incluindo ![[luci
 
 Abra o menu ![[lucide-list-filter.svg#icon]] **Filtro** no topo de uma base para adicionar filtros.
 
-Uma base sem filtros mostra todos os arquivos no seu cofre. Os filtros restringem os resultados para mostrar apenas arquivos que atendem a critérios específicos. Por exemplo, você pode usar filtros para exibir apenas arquivos com uma [[Visão de tags|etiqueta]] específica ou dentro de uma pasta específica. Muitos tipos de filtros estão disponíveis.
+Uma base sem filtros mostra todos os arquivos no seu cofre. Os filtros restringem os resultados para mostrar apenas arquivos que atendem a critérios específicos. Por exemplo, você pode usar filtros para exibir apenas arquivos com uma [[Etiquetas|etiqueta]] específica ou dentro de uma pasta específica. Muitos tipos de filtros estão disponíveis.
 
 Os filtros podem ser aplicados a todas as visualizações em uma base, ou apenas a uma única visualização, escolhendo entre as duas seções no menu ![[lucide-list-filter.svg#icon]] **Filtro**.
 
@@ -66,7 +66,7 @@ Os filtros podem ser aplicados a todas as visualizações em uma base, ou apenas
 
 Os filtros possuem três componentes:
 
-1. **Propriedade** — permite escolher uma [[Propriedades|propriedade]] no seu cofre, incluindo [[Sintaxe de Bases#Propriedades dos arquivos|propriedades dos arquivos]].
+1. **Propriedade** — permite escolher uma [[Propriedades|propriedade]] no seu cofre, incluindo [[Sintaxe de Bases#Propriedades do arquivo|propriedades dos arquivos]].
 2. **Operador** — permite escolher como comparar as condições. A lista de operadores disponíveis depende do tipo de propriedade (texto, data, número, etc).
 3. **Valor** — permite escolher o valor com o qual está comparando. Os valores podem incluir matemática e [[Funções|funções]].
 

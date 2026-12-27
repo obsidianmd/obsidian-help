@@ -25,7 +25,7 @@ På hver enhed, der bruger fjernboksen, skal du åbne **[[Indstillinger]] → Sy
 - **Ekskluderede mapper**
 - Enhedsspecifikke indstillinger, såsom **Enhedsnavn** og **Konfliktløsning**
 
-Se [[Sync-indstillinger og selektiv synkronisering]] for, hvad hver indstilling gør, og hvilke der er slået til som standard.
+Se [[Sync indstillinger og selektiv synkronisering|Sync-indstillinger og selektiv synkronisering]] for, hvad hver indstilling gør, og hvilke der er slået til som standard.
 
 ## Skift Sync region
 
@@ -42,7 +42,7 @@ For at skifte din fjernboks' region skal du genoprette din boks på en anden Syn
 
 ![[Opsæt Obsidian Sync#Afbryd forbindelsen til en fjernboks]]
 
-Hvis du er på [[Abonnementer og lagergrænser|Standardabonnementet]], skal du også [[Opsæt Obsidian Sync#Slet en fjernboks|slette din fjernboks]], før du fortsætter.
+Hvis du er på [[Abonnementer og lagergrænser|Standardabonnementet]], skal du også [[Opsæt Obsidian Sync#Slet en ekstern boks|slette din fjernboks]], før du fortsætter.
 
 ![[Opsæt Obsidian Sync#Opret en ny fjernboks]]
 
@@ -50,10 +50,10 @@ Hvis du er på [[Abonnementer og lagergrænser|Standardabonnementet]], skal du o
 
 Når den nye fjernboks er færdig med at synkronisere på din første enhed, skal du skifte alle andre enheder, der brugte den gamle fjernboks. Arbejd med én enhed ad gangen.
 
-1. På enheden skal du [[Opsæt Obsidian Sync#Afbryd forbindelsen til en fjernboks|afbryde forbindelsen til den gamle fjernboks]].
-2. [[Opsæt Obsidian Sync#Synkroniser en fjernboks på en anden enhed|Forbind til den nye fjernboks]]. Vælg ikke **Start synkronisering** endnu.
+1. På enheden skal du [[Opsæt Obsidian Sync#Afbryd forbindelsen til en ekstern boks|afbryde forbindelsen til den gamle fjernboks]].
+2. [[Opsæt Obsidian Sync#Synkroniser en ekstern boks på en anden enhed|Forbind til den nye fjernboks]]. Vælg ikke **Start synkronisering** endnu.
 3. Indstil **Selektiv synkronisering**, **Synkronisering af bokskonfiguration** og **Ekskluderede mapper**, så de matcher de indstillinger, du noterede for denne enhed.
 4. Genstart Obsidian. På mobil eller tablet skal du muligvis tvangslukke appen.
 5. Vælg **Start synkronisering** eller **Fortsæt**, og vent, til Sync er færdig, før du går videre til den næste enhed.
 
-Derudover kan du [[Opsæt Obsidian Sync#Slet en fjernboks|slette din gamle fjernboks]], når du har bekræftet overgangen til din nye fjernboks og dens region.
+Derudover kan du [[Opsæt Obsidian Sync#Slet en ekstern boks|slette din gamle fjernboks]], når du har bekræftet overgangen til din nye fjernboks og dens region.

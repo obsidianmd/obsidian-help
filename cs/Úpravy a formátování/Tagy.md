@@ -19,7 +19,7 @@ tags:
 
 ## Vyhledávání poznámek pomocí štítků
 
-Pro vyhledávání poznámek pomocí pluginu [[Hledat]] použijte ve vyhledávacím výrazu [[Hledat#Vyhledávací operátory|vyhledávací operátor]] `tag`, například `tag:#meeting`.
+Pro vyhledávání poznámek pomocí pluginu [[Hledat]] použijte ve vyhledávacím výrazu [[Hledat#Operátory hledání|vyhledávací operátor]] `tag`, například `tag:#meeting`.
 
 Štítky můžete také vyhledávat kliknutím na ně přímo v poznámkách.
 
@@ -34,6 +34,8 @@ Vnořené štítky vytvoříte použitím lomítek (`/`) v názvu štítku, nap�
 - Při [[Hledat|hledání]] bude `tag:inbox` odpovídat jak `#inbox`, tak všem vnořeným štítkům, jako je `#inbox/to-read`.
 - V [[Panel tagů|Panelu tagů]] jsou vnořené štítky zobrazeny jako podřízené svému nadřazenému štítku.
 - V [[Úvod do Základen|Základnách]] jsou vnořené štítky rozpoznávány funkcí [[Funkce#hasTag|`hasTag`]], takže `file.hasTag("a")` bude odpovídat jak `#a`, tak `#a/b`.
+
+Pro přejmenování štítku nebo jeho přesunutí pod jiný štítek viz [[Panel tagů#Přejmenování štítku|Přejmenování štítku]] a [[Panel tagů#Vnoření štítku|Vnoření štítku]].
 
 ## Formát štítků
 

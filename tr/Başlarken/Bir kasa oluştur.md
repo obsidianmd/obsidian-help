@@ -12,7 +12,8 @@ Yeni boş bir kasa oluşturmak için:
 1. **Yeni kasa oluştur.** seçeneğinin sağında **Oluştur**'a tıklayın.
 2. **Kasa adı** alanına kasanızın adını girin.
 3. Yeni kasanızın nerede oluşturulacağını seçmek için **Tara**'ya tıklayın.
-4. **Oluştur**'a tıklayın.
+4. Başka bir kasanın ayarlarını, eklentilerini, temalarını, kod parçacıklarını ve kısayol tuşlarını yeniden kullanmak için **Başka bir kasanın ayarları** seçeneğini seçin ve ardından kasayı belirleyin. Bu seçenek, bu bilgisayarda zaten bir kasanız varsa görünür.
+5. **Kasa oluştur**'a tıklayın.
 
 ## Mevcut klasörü açma
 

@@ -6,7 +6,7 @@ description: Ta strona stanowi wprowadzenie do składni baz danych w Obsidian.
 ---
 Kiedy [[Tworzenie bazy danych|tworzysz bazę danych]] w Obsidian, jest ona zapisywana jako plik `.base`. Bazy danych są zwykle edytowane za pomocą interfejsu aplikacji, ale ich składnię można również edytować ręcznie i osadzać w bloku kodu.
 
-Składnia [[Wprowadzenie do baz danych|baz danych]] definiuje [[Widoki|widoki]], filtry i [[Wzory|wzory]]. Bazy danych muszą być poprawnym YAML-em zgodnym ze schematem zdefiniowanym poniżej.
+Składnia [[Wprowadzenie do baz danych|baz danych]] definiuje [[Widoki|widoki]], filtry i [[Formuły|formuły]]. Bazy danych muszą być poprawnym YAML-em zgodnym ze schematem zdefiniowanym poniżej.
 
 ## Przykład
 
@@ -91,11 +91,11 @@ Sekcja `filters` zawiera pojedynczą instrukcję filtrowania jako ciąg znaków 
 - Proste porównanie z użyciem standardowych operatorów arytmetycznych.
 - Funkcja. Dostępnych jest wiele wbudowanych [[Funkcje|funkcji]], a wtyczki mogą dodawać kolejne.
 
-Składnia i dostępne funkcje dla filtrów i wzorów są takie same.
+Składnia i dostępne funkcje dla filtrów i formuł są takie same.
 
-### Wzory
+### Formuły
 
-Sekcja `formulas` definiuje [[Wzory|atrybuty wzorów]], które mogą być wyświetlane we wszystkich widokach w pliku bazy danych.
+Sekcja `formulas` definiuje [[Formuły|atrybuty formuł]], które mogą być wyświetlane we wszystkich widokach w pliku bazy danych.
 
 ```yaml
 formulas:
@@ -103,7 +103,7 @@ formulas:
   ppu: "(price / age).toFixed(2)"
 ```
 
-Atrybuty wzorów obsługują podstawowe operatory arytmetyczne i różnorodne wbudowane [[Funkcje|funkcje]]. W przyszłości wtyczki będą mogły dodawać funkcje do użycia we wzorach.
+Atrybuty formuł obsługują podstawowe operatory arytmetyczne i różnorodne wbudowane [[Funkcje|funkcje]]. W przyszłości wtyczki będą mogły dodawać funkcje do użycia w formułach.
 
 Możesz odwoływać się do atrybutów na różne sposoby w zależności od ich typu:
 
@@ -111,12 +111,12 @@ Możesz odwoływać się do atrybutów na różne sposoby w zależności od ich 
   Jeśli nie podano prefiksu, przyjmuje się, że atrybut jest typu `note`.
 - **Atrybuty pliku** opisują sam plik.
   Na przykład `file.size` lub `file.ext`. Można również bezpośrednio odwoływać się do obiektu pliku, np. `file.hasLink()`.
-- **Atrybuty wzorów** to inne wzory w bazie danych.
+- **Atrybuty formuł** to inne formuły w bazie danych.
   Przykład: `formula.formatted_price`.
 
-Wzór może używać wartości z innych atrybutów wzorów, pod warunkiem, że nie ma odwołań cyklicznych.
+Formuła może używać wartości z innych atrybutów formuł, pod warunkiem, że nie ma odwołań cyklicznych.
 
-Atrybuty wzorów są zawsze przechowywane jako ciągi znaków w YAML, ale ich faktyczny **typ danych wyjściowych** jest określany przez typ danych bazowych i wartość zwracaną przez użyte funkcje.
+Atrybuty formuł są zawsze przechowywane jako ciągi znaków w YAML, ale ich faktyczny **typ danych wyjściowych** jest określany przez typ danych bazowych i wartość zwracaną przez użyte funkcje.
 
 Zwróć uwagę, że zagnieżdżone cudzysłowy są konieczne, aby uwzględnić literały tekstowe w polu YAML. Literały tekstowe muszą być ujęte w pojedyncze lub podwójne cudzysłowy.
 
@@ -134,22 +134,22 @@ properties:
     displayName: Extension
 ```
 
-Wyświetlane nazwy nie są używane w filtrach ani wzorach.
+Wyświetlane nazwy nie są używane w filtrach ani formułach.
 
 ### Podsumowania
 
-Sekcja `summaries` może być używana do definiowania niestandardowych wzorów podsumowań. Oprócz definiowania wzorów podsumowań tutaj, dostępnych jest kilka domyślnych wzorów podsumowań.
+Sekcja `summaries` może być używana do definiowania niestandardowych formuł podsumowań. Oprócz definiowania formuł podsumowań tutaj, dostępnych jest kilka domyślnych formuł podsumowań.
 
 ```yaml
 summaries:
   customAverage: 'values.mean().round(3)'
 ```
 
-W tym przykładzie wzór `customAverage` jest taki sam jak domyślny `Average`, z tą różnicą, że wartość jest zaokrąglana do innej liczby miejsc. We wzorach podsumowań słowo kluczowe `values` to lista zawierająca wszystkie wartości danego atrybutu ze wszystkich notatek w zbiorze wyników. Wzór podsumowania powinien zwrócić pojedynczą wartość `Value`.
+W tym przykładzie formuła `customAverage` jest taka sama jak domyślna `Average`, z tą różnicą, że wartość jest zaokrąglana do innej liczby miejsc. W formułach podsumowań słowo kluczowe `values` to lista zawierająca wszystkie wartości danego atrybutu ze wszystkich notatek w zbiorze wyników. Formuła podsumowania powinna zwrócić pojedynczą wartość `Value`.
 
-Zwróć uwagę, że ta sekcja `summaries` różni się od sekcji `summaries` w konfiguracji widoku (opisanej poniżej), gdzie wzory podsumowań są przypisywane do konkretnych atrybutów.
+Zwróć uwagę, że ta sekcja `summaries` różni się od sekcji `summaries` w konfiguracji widoku (opisanej poniżej), gdzie formuły podsumowań są przypisywane do konkretnych atrybutów.
 
-#### Domyślne wzory podsumowań
+#### Domyślne formuły podsumowań
 
 | Nazwa     | Typ wejściowy | Opis                                                          |
 | --------- | ------------- | ------------------------------------------------------------- |
@@ -221,7 +221,7 @@ views:
 
 Użyj `null` w `groupOrder`, aby uwzględnić pliki, które nie mają wartości dla atrybutu grupowania.
 
-[[Widoki]] mogą dodawać dodatkowe dane do przechowywania wszelkich informacji potrzebnych do zachowania stanu lub prawidłowego renderowania, jednak autorzy wtyczek powinni unikać używania kluczy już wykorzystywanych przez wbudowaną wtyczkę baz danych. Przykładowo widok tabeli może używać tego do ograniczenia liczby wierszy lub wyboru kolumny sortowania i jej kierunku. Inny typ widoku, taki jak mapa, mógłby używać tego do mapowania, który atrybut notatki odpowiada szerokości i długości geograficznej, a która powinna być wyświetlana jako tytuł pinezki.
+[[Widoki]] mogą dodawać dodatkowe dane do przechowywania wszelkich informacji potrzebnych do zachowania stanu lub prawidłowego renderowania, jednak autorzy wtyczek powinni unikać używania kluczy już wykorzystywanych przez wbudowaną wtyczkę baz danych. Przykładowo widok tabeli może używać tego do ograniczenia liczby wierszy lub wyboru kolumny sortowania i jej kierunku. Inny typ widoku, taki jak mapa, mógłby używać tego do mapowania, który atrybut notatki odpowiada szerokości i długości geograficznej, a który powinien być wyświetlany jako tytuł pinezki.
 
 W przyszłości API pozwoli widokom odczytywać i zapisywać te wartości, umożliwiając widokowi budowanie własnego interfejsu konfiguracji.
 
@@ -231,7 +231,7 @@ W bazach danych używane są trzy rodzaje atrybutów:
 
 1. **Atrybuty notatki**, przechowywane w metadanych początkowych plików Markdown.
 2. **Atrybuty pliku**, dostępne dla wszystkich typów plików.
-3. **Atrybuty wzorów**, zdefiniowane w samym pliku `.base` (patrz wyżej).
+3. **Atrybuty formuł**, zdefiniowane w samym pliku `.base` (patrz wyżej).
 
 ### Atrybuty notatki
 
@@ -334,11 +334,11 @@ Operatory logiczne mogą być używane do łączenia lub odwracania wartości lo
 
 ## Funkcje
 
-Zobacz [[Funkcje|listę funkcji]], które mogą być używane we wzorach i [[Widoki|filtrach]].
+Zobacz [[Funkcje|listę funkcji]], które mogą być używane w formułach i [[Widoki|filtrach]].
 
 ## Typy
 
-Bazy danych mają system typów, który jest używany przez wzory i filtry do stosowania funkcji na atrybutach.
+Bazy danych mają system typów, który jest używany przez formuły i filtry do stosowania funkcji na atrybutach.
 
 ### Ciągi znaków, liczby i wartości logiczne
 

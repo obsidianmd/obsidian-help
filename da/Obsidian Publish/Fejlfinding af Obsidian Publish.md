@@ -18,7 +18,7 @@ Bruger du et [[Fællesskabsplugins|fællesskabsplugin]], der redigerer filens æ
 
 **Jeg får en mærkelig netværksfejl, og jeg har et meget stort Publish-websted.**
 
-Det er sandsynligt, at vi skal undersøge din database. [[Hjælp og support#Contact Obsidian support|Kontakt venligst Obsidian support]] for assistance.
+Det er sandsynligt, at vi skal undersøge din database. [[Hjælp og support#Kontakt Obsidian support|Kontakt venligst Obsidian support]] for assistance.
 
 ## CSS og temaer
 
@@ -30,4 +30,4 @@ Publish læser ikke fra konfigurationsmappen. I stedet skal du oprette en `publi
 
 Obsidian Publishes CSS er ikke helt den samme som i applikationen. Vi anbefaler at [udvikle al CSS og temaer](https://docs.obsidian.md/Themes/Obsidian+Publish+themes/About+Obsidian+Publish+themes) specifikt til Publish fra bunden.
 
-Generelt har det, der virker i [[Visninger og redigeringstilstand#Læsevisning|læsevisning]], stor sandsynlighed for at virke på Publish.
+Generelt har det, der virker i [[Visninger og redigeringstilstand#Læsning|læsevisning]], stor sandsynlighed for at virke på Publish.

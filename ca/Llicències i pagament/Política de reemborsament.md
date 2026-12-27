@@ -15,7 +15,7 @@ Oferim reemborsaments complets dins dels 7 dies posteriors a la compra sense fer
 > - El [[Crèdit Obsidian]] no és reemborsable perquè el crèdit es pot transferir a un altre compte.
 
 > [!tip] Parla amb una persona
-> Si tens algun problema amb una transacció, o necessites un reemborsament passat 7 dies després de la compra a causa de circumstàncies excepcionals, [[Ajuda i suport#Contacta amb el suport d'Obsidian|contacta amb el suport d'Obsidian]].
+> Si tens algun problema amb una transacció, o necessites un reemborsament passat 7 dies després de la compra a causa de circumstàncies excepcionals, [[Ajuda i suport#Contactar amb el suport d'Obsidian|contacta amb el suport d'Obsidian]].
 
 ## Sol·licitar un reemborsament
 
@@ -33,7 +33,7 @@ Reemborsar una subscripció d'Obsidian Sync o Obsidian Publish comporta l'elimin
 No, les teves dades es conserven en aquests casos durant 30 dies. Si no et tornes a subscriure dins d'aquest període, les dades de la teva cambra remota o lloc de publicació seran eliminades. Les teves dades locals no es veuran afectades.
 
 **Si tinc dret a un descompte però he pagat la meva subscripció en els últims 7 dies, què hauria de fer?**
-Si us plau, contacta amb el [[Ajuda i suport#Contacta amb el suport d'Obsidian|suport d'Obsidian]] perquè puguem avaluar les teves opcions.
+Si us plau, contacta amb el [[Ajuda i suport#Contactar amb el suport d'Obsidian|suport d'Obsidian]] perquè puguem avaluar les teves opcions.
 ^discount-then-refund
 
 **Vaig comprar la meva subscripció fa unes setmanes i ara tinc dret a un descompte. Puc obtenir un reemborsament parcial?**

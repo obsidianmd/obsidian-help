@@ -24,10 +24,10 @@ Je hebt de officiële Obsidian [[Importeren|Importeur]]-plug-in nodig, die je [h
 1. Open **[[Instellingen]]**.
 2. Ga naar **Communityplug-ins** en [installeer Importeur](obsidian://show-plugin?id=obsidian-importer).
 3. Activeer de Importeur-plug-in.
-4. Open de **Importeur**-plug-in via het opdrachtenpalet of het werkbalkpictogram.
+4. Open Importeur in Instellingen of via het [[Opdrachtenpaneel]].
 5. Kies onder **Bestandsformaat** de optie **Samsung Notes (.sdocx)**.
 6. Selecteer je `.sdocx`-bestanden of een `.zip`-bestand dat ze bevat.
-7. Selecteer **Importeren** om het gegenereerde sjabloon te bekijken en voorbeelden van je notities te voorbeschouwen.
+7. Selecteer **Importeren** om het gegenereerde sjabloon te bekijken en een voorbeeldweergave van je notities te zien.
 8. Selecteer nogmaals **Importeren** en wacht tot de import is voltooid.
 
 ## Beperkingen

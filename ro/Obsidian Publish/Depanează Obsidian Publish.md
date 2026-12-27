@@ -20,7 +20,7 @@ Folosești un [[Module comunitare|modul comunitar]] care editează ora de modifi
 
 **Primesc o eroare ciudată de rețea, iar site-ul meu Publish este foarte mare.**
 
-Este posibil să fie nevoie să examinăm baza ta de date. Te rugăm să [[Ajutor și suport#Contact Obsidian support|contactezi asistența Obsidian]] pentru ajutor.
+Este posibil să fie nevoie să examinăm baza ta de date. Te rugăm să [[Ajutor și suport#Contactează asistența Obsidian|contactezi asistența Obsidian]] pentru ajutor.
 
 ## CSS și teme
 
@@ -32,5 +32,5 @@ Publish nu citește din directorul de configurare. În schimb, trebuie să creez
 
 CSS-ul Obsidian Publish nu este exact identic cu cel din aplicație. Îți recomandăm să [dezvolți orice CSS și teme](https://docs.obsidian.md/Themes/Obsidian+Publish+themes/About+Obsidian+Publish+themes) special pentru Publish, de la zero.
 
-În _general_, ceea ce funcționează pentru [[Moduri de vizualizare și editare#Reading view|modul de citire]] are șanse mari să funcționeze și pe Publish.
+În _general_, ceea ce funcționează pentru [[Moduri de vizualizare și editare#Modul de citire|modul de citire]] are șanse mari să funcționeze și pe Publish.
 

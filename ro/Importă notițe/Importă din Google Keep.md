@@ -5,14 +5,14 @@ aliases:
 cssclasses:
   - soft-embed
 ---
-Obsidian îți permite să îți migrezi cu ușurință notele din Google Keep folosind [[Importator|modulul Importer]]. Acest lucru îți convertește datele din Google Keep în fișiere Markdown durabile, pe care le poți folosi cu Obsidian și cu multe alte aplicații.
+Obsidian îți permite să îți migrezi cu ușurință notele din Google Keep folosind [[Importator|modulul Importator]]. Acest lucru îți convertește datele din Google Keep în fișiere Markdown durabile, pe care le poți folosi cu Obsidian și cu multe alte aplicații.
 
 ## Exportă-ți datele din Google Keep
 
 1. Mergi la [Google Takeout](https://takeout.google.com/settings/takeout) și conectează-te la contul tău Google.
 2. Apasă **Deselectează tot** în colțul din dreapta sus.
 3. Derulează în jos și selectează **Keep** din listă. 
-4. Derulează până la finalul paginii și apasă **Pasul următor**.
+4. Derulează până la finalul paginii și apasă **Înainte**.
 5. Pe ecranul următor, apasă butonul **Creează export**.
 6. Descarcă fișierul `.zip` odată ce este disponibil.
 
@@ -20,10 +20,10 @@ Obsidian îți permite să îți migrezi cu ușurință notele din Google Keep f
 
 Vei avea nevoie de modulul oficial Obsidian [[Importator]], pe care îl poți [instala aici](obsidian://show-plugin?id=obsidian-importer).
 
-1. Deschide **[[Setări]]**.
-2. Mergi la **Module comunitare** și [instalează Importer](obsidian://show-plugin?id=obsidian-importer).
-3. Activează modulul Importer.
-4. Deschide modulul **Importer** folosind paleta de comenzi sau iconița din panglică.
+1. Deschideți **[[Setări]]**.
+2. Mergi la **Module comunitare** și [instalează Importator](obsidian://show-plugin?id=obsidian-importer).
+3. Activează modulul Importator.
+4. Deschide Importator din Setări sau folosind [[Paleta de comenzi]].
 5. La **Format fișier** alege **Google Keep (.zip).**
 6. Selectează locația fișierului tău `.zip`.
 7. Selectează **Importă** pentru a revizui șablonul generat și a previzualiza exemple din notele tale.
@@ -37,9 +37,9 @@ Vei avea nevoie de modulul oficial Obsidian [[Importator]], pe care îl poți [i
 
 ## Șabloane
 
-Folosește [[Șabloane pentru importator|șabloanele Importer]] pentru a configura complet modul în care sunt importate datele tale din Google Keep.
+Folosește [[Șabloane pentru importator|șabloanele pentru importator]] pentru a configura complet modul în care sunt importate datele tale din Google Keep.
 
-![[Șabloane pentru importator#Variables]]
+![[Șabloane pentru importator#Variabile]]
 
 În plus, Google Keep oferă variabile pentru textul original, liste, etichete, atașamente, culori, date de partajare, sarcini, adnotări și starea notei.
 

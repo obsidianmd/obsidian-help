@@ -90,7 +90,7 @@ Mobilon a PDF-ben kijelölt szöveg az eszköz szabványos szöveg menüjét jel
 
 ## PDF beágyazása
 
-Ha PDF-et szeretne megjeleníteni egy jegyzetben, tekintse meg a [[Fájlok beágyazása#PDF beágyazása jegyzetbe|PDF beágyazása jegyzetbe]] részt. A beágyazott PDF ugyanazzal az eszköztárral rendelkezik, mint a megjelenítő. Válassza a **Blokk szerkesztése** lehetőséget a beágyazási hivatkozás módosításához.
+Ha PDF-et szeretne megjeleníteni egy jegyzetben, tekintse meg a [[Fájlok beágyazása#PDF beágyazása egy jegyzetbe|PDF beágyazása jegyzetbe]] részt. A beágyazott PDF ugyanazzal az eszköztárral rendelkezik, mint a megjelenítő. Válassza a **Blokk szerkesztése** lehetőséget a beágyazási hivatkozás módosításához.
 
 ## Jegyzet exportálása PDF-be
 

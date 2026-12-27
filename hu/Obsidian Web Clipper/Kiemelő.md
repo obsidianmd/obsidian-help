@@ -11,13 +11,13 @@ A kiemelések a bővítmény segítségével menthetők az Obsidianbe. A kiemel�
 
 ## A kiemelő használata
 
-A kiemelő élő weboldalakon vagy az [[Olvasó|Olvasó]] nézetben használható. Az Olvasó nézetben a szöveg kijelölése lehetőséget ad annak kiemelésére.
+A kiemelő élő weboldalakon vagy az [[Olvasó]] nézetben használható. Az Olvasó nézetben a szöveg kijelölése lehetőséget ad annak kiemelésére.
 
 A kijelöléseket automatikusan is hozzáadhatja a kiemelésekhez a kiemelő aktiválásával:
 
-- A kiemelő ikon a bővítmény paneljén vagy az Olvasó eszköztárán.
-- Gyorsbillentyűk, a bővítmény beállításaiban testreszabható.
-- Helyi menü, a meglátogatott weboldal jobb kattintásával.
+- ![[lucide-highlighter.svg#icon]] **A kiemelő ikon** a bővítmény paneljén vagy az Olvasó eszköztárán.
+- **Gyorsbillentyű**, a bővítmény beállításaiban testreszabható.
+- **Helyi menü**, amelyet a meglátogatott weboldalon jobb kattintással nyithat meg.
 
 A kiemelő bekapcsolása után minden kijelölt szöveg, kép és elem hozzáadódik a kiemelésekhez. A fenti módszerek mindegyike lehetővé teszi a kiemelőből való kilépést is.
 

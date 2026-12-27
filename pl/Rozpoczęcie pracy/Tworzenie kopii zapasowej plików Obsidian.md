@@ -18,7 +18,7 @@ Aby prawidłowo utworzyć kopię zapasową sejfu, użyj dedykowanego narzędzia 
 
 Jeśli korzystasz z wielu urządzeń z synchronizacją, wybierz **jedno urządzenie** jako urządzenie do tworzenia kopii zapasowych. Zazwyczaj jest to twoje główne urządzenie, czyli to, którego używasz najczęściej. Pamiętaj, że większość usług synchronizacji nie rozpoznaje żadnego urządzenia jako „głównego”; jest to jedynie koncepcja ułatwiająca zarządzanie kopiami zapasowymi.
 
-> [!Example] Używasz Obsidian Sync na laptopie, tablecie, telefonie i komputerze stacjonarnym w pracy. Najczęściej korzystasz ze sejfu na komputerze w pracy, czasem na laptopie, a rzadko na tablecie lub telefonie. W tym przypadku komputer w pracy byłby twoim „głównym urządzeniem” do tworzenia kopii zapasowych.
+> [!Example] Używasz Obsidian Sync na laptopie, tablecie, telefonie i komputerze stacjonarnym w pracy. Najczęściej korzystasz z sejfu na komputerze w pracy, czasem na laptopie, a rzadko na tablecie lub telefonie. W tym przypadku komputer w pracy byłby twoim „głównym urządzeniem” do tworzenia kopii zapasowych.
 
 ## Korzystanie z wtyczek społeczności
 

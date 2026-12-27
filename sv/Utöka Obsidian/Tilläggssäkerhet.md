@@ -38,5 +38,5 @@ Alla gemenskapstillägg måste följa [Obsidians utvecklarpolicyer](https://docs
 
 Manuella granskningar fortsätter för populära, utvalda och flaggade tillägg.
 
-- Om du upptäcker en säkerhetsbrist i ett gemenskapstillägg, se tilläggsförfattarens `security.md` eller `readme.md` för hur du rapporterar den. För kritiska brister, rapportera även problemet till [[Hjälp och support#Kontakta Obsidians support|Obsidians support]].
-- Om du misstänker att ett gemenskapstillägg är skadligt kan du flagga det direkt från dess sida i tilläggskatalogen, rapportera det till [[Hjälp och support#Kontakta Obsidians support|Obsidians support]], eller skicka ett direktmeddelande till våra moderatorer.
+- Om du upptäcker en säkerhetsbrist i ett gemenskapstillägg, se tilläggsförfattarens `security.md` eller `readme.md` för hur du rapporterar den. För kritiska brister, rapportera även problemet till [[Hjälp och support#Kontakta Obsidian-support|Obsidians support]].
+- Om du misstänker att ett gemenskapstillägg är skadligt kan du flagga det direkt från dess sida i tilläggskatalogen, rapportera det till [[Hjälp och support#Kontakta Obsidian-support|Obsidians support]], eller skicka ett direktmeddelande till våra moderatorer.

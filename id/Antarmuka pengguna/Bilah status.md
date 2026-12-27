@@ -11,4 +11,4 @@ Item status ditambahkan baik oleh [[Plugin inti|plugin inti]] maupun [[Plugin ko
 
 Sebagai contoh, plugin [[Penghitung kata|penghitung kata]] menambahkan jumlah kata dan karakter yang tidak dapat diklik, dan [[Pengantar Obsidian Sync|plugin Sync]] menambahkan ikon yang menampilkan status sinkronisasi sekaligus menampilkan log sinkronisasi saat diklik.
 
-Versi desktop bilah status yang digambarkan di atas menampilkan informasi tentang [[Backlink|backlink]] yang ada, [[Tampilan dan mode penyuntingan#Pengubah|tampilan editor]] saat ini, dan jumlah kata serta karakter saat ini dari plugin penghitung kata.
+Versi desktop bilah status yang digambarkan di atas menampilkan informasi tentang [[Backlink|backlink]] yang ada, [[Tampilan dan mode penyuntingan#Tampilan pengeditan|tampilan editor]] saat ini, dan jumlah kata serta karakter saat ini dari plugin penghitung kata.

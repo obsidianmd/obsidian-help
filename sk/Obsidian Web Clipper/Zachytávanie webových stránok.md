@@ -41,7 +41,7 @@ Web Clipper obsahuje klávesové skratky, ktoré môžete použiť na zrýchleni
 Rozhranie Web Clipper je rozdelené do štyroch sekcií:
 
 1. **Hlavička**, kde môžete prepínať šablóny, zapnúť [[Zvýrazňovač|zvýrazňovanie]], [[Čítačka|režim čítania]] a pristúpiť k nastaveniam.
-2. **Vlastnosti** zobrazujú [[Vlastnosti|metadáta]] extrahované zo stránky, ktoré sa uložia ako [[Vlastnosti]] v Obsidian.
+2. **Vlastnosti** zobrazujú [[Úprava a formátovanie/Vlastnosti|metadáta]] extrahované zo stránky, ktoré sa uložia ako [[Úprava a formátovanie/Vlastnosti|Vlastnosti]] v Obsidian.
 3. **Obsah poznámky**, ktorý sa uloží do Obsidian.
 4. **Päta** umožňuje vybrať trezor a priečinok a pridať do Obsidian.
 

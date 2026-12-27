@@ -2,7 +2,7 @@
 permalink: plugins/outgoing-links
 publish: true
 mobile: false
-description: 'Linki wychodzące to podstawowa wtyczka, która pokazuje w skrócie linki prowadzące z aktywnej notatki, a także potencjalne linki, które można utworzyć.'
+description: 'Łącza wychodzące to wbudowana wtyczka, która pokazuje w skrócie łącza prowadzące z aktywnej notatki, a także potencjalne łącza, które można utworzyć.'
 ---
 Łącza wychodzące to [[Wbudowane wtyczki|wbudowana wtyczka]], która pozwala na szybki podgląd łączy wychodzących z aktywnej notatki, a także potencjalnych łączy, które można utworzyć. Jest podobna do wtyczki [[Linki zwrotne]], która zamiast tego pokazuje łącza _przychodzące_ do aktywnej notatki.
 

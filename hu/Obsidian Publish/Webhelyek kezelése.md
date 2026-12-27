@@ -9,7 +9,7 @@ A webhely az Obsidian Publish által tárolt és online elérhető jegyzetek gy�
 
 > [!note] Az egyidejűleg fenntartható webhelyek számát az Obsidian Publish előfizetésed határozza meg. Új webhely létrehozása előtt győződj meg róla, hogy az előfizetésed lehetővé teszi azt.
 
-1. A szalagon, az alkalmazásablak bal oldalán kattints a **Változások publikálása** ![[lucide-send.svg#icon]] gombra.
+1. Nyisd meg a [[Parancspaletta|parancspalettát]], és futtasd a **Publikálás: Változtatások publikálása...** parancsot.
 2. Ha már van meglévő webhelyed, kattints a **Webhely váltása** ![[lucide-repeat.svg#icon]] gombra.
 3. A **Webhelyazonosító** mezőben add meg a kívánt útvonalat a webhelyedhez. Például egy `my-amazing-site` azonosítójú webhely a publish.obsidian.md/my-amazing-site címen érhető el.
 4. Kattints a **Létrehozás** gombra.
@@ -18,20 +18,20 @@ A webhely az Obsidian Publish által tárolt és online elérhető jegyzetek gy�
 
 > [!note] A jegyzetek a széfedben maradnak a webhely törlése után is.
 
-1. A szalagon, az alkalmazásablak bal oldalán kattints a **Változások publikálása** ![[lucide-send.svg#icon]] gombra.
+1. Nyisd meg a [[Parancspaletta|parancspalettát]], és futtasd a **Publikálás: Változtatások publikálása...** parancsot.
 2. Kattints a **Webhely váltása** ![[lucide-repeat.svg#icon]] gombra.
 3. Kattints a **Webhely törlése** ![[lucide-x.svg#icon]] gombra a törölni kívánt webhely mellett jobbra.
 4. Kattints a **Törlés** gombra a megerősítéshez.
 
 ## Váltás webhelyek között
 
-1. A szalagon, az alkalmazásablak bal oldalán kattints a **Változások publikálása** ![[lucide-send.svg#icon]] gombra.
+1. Nyisd meg a [[Parancspaletta|parancspalettát]], és futtasd a **Publikálás: Változtatások publikálása...** parancsot.
 2. Kattints a **Webhely váltása** ![[lucide-repeat.svg#icon]] gombra.
 3. Kattints a **Kiválasztás** gombra a kívánt webhely mellett jobbra.
 
 ## Webhelyazonosító módosítása
 
-1. A szalagon, az alkalmazásablak bal oldalán kattints a **Változások publikálása** ![[lucide-send.svg#icon]] gombra.
+1. Nyisd meg a [[Parancspaletta|parancspalettát]], és futtasd a **Publikálás: Változtatások publikálása...** parancsot.
 2. Kattints a **Webhely váltása** ![[lucide-repeat.svg#icon]] gombra.
 3. Kattints a **Webhelyazonosító szerkesztése** ![[lucide-edit-3.svg#icon]] gombra a szerkeszteni kívánt webhely mellett jobbra.
 4. A **Webhelyazonosító** mezőben add meg a webhely új azonosítóját.
@@ -39,10 +39,10 @@ A webhely az Obsidian Publish által tárolt és online elérhető jegyzetek gy�
 
 ## Webhely beállításainak megtekintése
 
-1. A szalagon, az alkalmazásablak bal oldalán kattints a **Változások publikálása** ![[lucide-send.svg#icon]] gombra.
-2. A **Változások publikálása** párbeszédablakban kattints a **Webhely beállításainak módosítása** ![[lucide-cog.svg#icon]] gombra.
+1. Nyisd meg a [[Parancspaletta|parancspalettát]], és futtasd a **Publikálás: Változtatások publikálása...** parancsot.
+2. A **Változtatások publikálása** párbeszédablakban kattints a **Webhely beállításainak módosítása** ![[lucide-cog.svg#icon]] gombra.
 
-## Webhely beállítások
+## Webhelybeállítások
 
 ### Általános
 
@@ -70,22 +70,22 @@ A webhely az Obsidian Publish által tárolt és online elérhető jegyzetek gy�
 | Oldalcím elrejtése           | Kapcsoló | A publikált jegyzet beágyazott címének megjelenítésének engedélyezése vagy letiltása.                       |
 | Olvasható sorhossz           | Kapcsoló | Olvasható sorhossz engedélyezése vagy letiltása a webhelyeden.                                              |
 | Szigorú sortörés             | Kapcsoló | Egyszeres sortörések megjelenítésének engedélyezése vagy letiltása a webhelyeden.                           |
-| Csúsztatható ablakok használata | Kapcsoló | [[Lapok#Lapcsoportok egymásra helyezése\|Egymásra helyezett lapok]] engedélyezése vagy letiltása a webhelyeden. |
+| Oldalak egymásra helyezése | Kapcsoló | [[Lapok#Lapcsoportok csoportosítása\|Egymásra helyezett lapok]] engedélyezése vagy letiltása a webhelyeden. |
 
 ### Komponensek
 
 | Beállítás                          | Típus    | Leírás                                                                                                                                                         |
 |------------------------------------|----------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Navigáció megjelenítése            | Kapcsoló | A [[Fájlkezelő]] nézet engedélyezése vagy letiltása a publish webhelyeden.                                                                                     |
+| Navigáció megjelenítése            | Kapcsoló | A [[Fájlkezelő]] nézet engedélyezése vagy letiltása az Obsidian Publish webhelyeden. |
 | Navigáció testreszabása            | Gomb     | A fájlok sorrendjének [[Webhely testreszabása#Navigáció testreszabása\|testreszabása]], ha a **Navigáció megjelenítése** be van kapcsolva.                      |
 | Keresőmező megjelenítése           | Kapcsoló | Keresőmező engedélyezése vagy letiltása a webhelyeden.                                                                                                          |
 | Gráf nézet megjelenítése           | Kapcsoló | A gráf nézet engedélyezése vagy letiltása a webhely jobb oldali oldalsávjában.                                                                                  |
 | Tartalomjegyzék megjelenítése      | Kapcsoló | A [[Vázlat\|Tartalomjegyzék]] nézet engedélyezése vagy letiltása a webhelyeden.                                                                                |
 | Visszahivatkozások megjelenítése   | Kapcsoló | [[Visszahivatkozások]] engedélyezése vagy letiltása a webhelyeden.                                                                                              |
 
-### Egyéb webhely beállítások
+### Egyéb webhelybeállítások
 
 | Beállítás                            | Típus  | Leírás                                                                                                              |
 | ------------------------------------ | ------ | ------------------------------------------------------------------------------------------------------------------- |
-| Jelszavak                            | Gomb   | [[Obsidian Publish/Biztonság és adatvédelem#Add a site password\|Jelszó beállítása]] a teljes webhelyhez való hozzáférés korlátozásához. |
+| Jelszavak                            | Gomb   | [[Biztonság és adatvédelem#Add a site password\|Jelszó beállítása]] a teljes webhelyhez való hozzáférés korlátozásához. |
 | Google Analytics követőkód           | Bevitel | **Csak egyedi tartomány URL esetén**. Ide helyezd el a Google Analytics webhelykövetési kódodat.                     |

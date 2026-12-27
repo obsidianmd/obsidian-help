@@ -55,7 +55,7 @@ Toplantı notları (Conflicted copy MyMacBook2 202411281430).md
 Çakışma dosyası, çakışmanın tespit edildiği cihazdaki değişiklikleri içerir. Orijinal dosya uzak sürümü korur. Her iki dosyayı karşılaştırabilir ve içeriği manuel olarak birleştirebilirsiniz.
 
 > [!info]+ Senkronizasyon günlüğünü kontrol edin
-> Çakışmaların ne zaman gerçekleştiğini kontrol etmek için [[Durum simgesi ve mesajlar#Senkronizasyon etkinliği|Senkronizasyon günlüğü]]'nü açın. "Çakışmaları birleştir" için filtreleyin veya "Çakışma" arayın.
+> Çakışmaların ne zaman gerçekleştiğini kontrol etmek için [[Durum simgesi ve mesajlar#Sync etkinlik günlüğü|Senkronizasyon günlüğü]]'nü açın. "Çakışmaları birleştir" için filtreleyin veya "Çakışma" arayın.
 
 ### Sync, iki cihazda yeni oluşturduğum bir notu sildi
 

@@ -2,14 +2,14 @@
 permalink: tabs
 publish: true
 mobile: true
-description: Erfahre, wie du Tabs in Obsidian öffnest, organisierst und verwaltest, einschließlich Anheften, Stapeln und verlinkter Ansichten.
+description: 'Erfahre, wie du Tabs in Obsidian öffnest, organisierst und verwaltest, einschließlich Anheften, Stapeln und verlinkter Ansichten.'
 ---
 Tabs in Obsidian funktionieren ähnlich wie Tabs in anderen Apps, z. B. in Webbrowsern.
 
 Du kannst in Obsidian so viele Tabs öffnen, wie du möchtest. Du kannst Tabs auch anordnen, um benutzerdefinierte Layouts zu erstellen, die bis zum nächsten Öffnen der App bestehen bleiben.
 
 > [!note] Mobile Tabs
-> Auf Mobilgeräten kannst du geöffnete Tabs über den Tab-Zähler in der [[Mobile App#Navigationsleiste|Navigationsleiste]] verwalten.
+> Auf Smartphones öffnest du die Tab-Schnellauswahl über die Tab-Schaltfläche in der [[Navigation#Navigationsleiste|Navigationsleiste]]. Du kannst auch [[Navigation#Tabs wechseln|über die Navigationsleiste wischen]], um zwischen Tabs zu wechseln. Auf Tablets befinden sich die Tabs wie auf dem Desktop am oberen Bildschirmrand.
 
 ## Einen neuen Tab öffnen
 

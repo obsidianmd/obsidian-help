@@ -11,7 +11,7 @@ Obsidian Sync oferă mai multe elemente pentru a indica starea sincronizării, �
 
 ## Pictograma de stare Sync
 
-Pictograma de stare Sync se află în [[Bara de status|bara de stare]] pe versiunea desktop și în [[Bara laterală#Open hidden sidebars|bara laterală din dreapta]] pe mobil și tabletă. Pictograma reflectă diverse stări de sincronizare:
+Pictograma de stare Sync se află în [[Bara de status|bara de stare]] pe versiunea desktop și în [[Bara laterală#Deschiderea barelor laterale ascunse|bara laterală din dreapta]] pe mobil și tabletă. Pictograma reflectă diverse stări de sincronizare:
 
 - ![[obsidian-icon-sync-synced.svg#icon]] **Sincronizat**: Obsidian Sync ți-a sincronizat complet fișierele. Această pictogramă este de obicei verde.
 - ![[obsidian-icon-sync-syncing.svg#icon]] **Se sincronizează**: Obsidian actualizează în prezent seiful la distanță. Această pictogramă este de obicei violet.
@@ -47,7 +47,7 @@ Jurnalul clasifică mesajele în următoarele tipuri:
 
 Poți filtra jurnalul Sync după **Toate**, **Erori**, **Omise** și **Conflicte de îmbinare**. În plus, poți căuta în jurnalul Sync folosind caseta de căutare din fereastra Sync.
 
-> [!summary] Am inclus mai jos câteva dintre mesajele posibile pe care le-ai putea întâlni. Lista nu este exhaustivă. Dacă întâmpini o problemă și ai un mesaj din jurnalul Sync de care nu ești sigur, [[Ajutor și suport#Contact Obsidian support|contactează asistența Obsidian]].
+> [!summary] Am inclus mai jos câteva dintre mesajele posibile pe care le-ai putea întâlni. Lista nu este exhaustivă. Dacă întâmpini o problemă și ai un mesaj din jurnalul Sync de care nu ești sigur, [[Ajutor și suport#Contactează asistența Obsidian|contactează asistența Obsidian]].
 
 ### Mesaje generale
 
@@ -59,7 +59,7 @@ Obsidian încearcă să se conecteze la [[Obsidian Sync/Securitate și confiden�
 **Conectat la server. Se detectează modificările...**  
 Obsidian a stabilit o conexiune și compară seiful local cu seiful la distanță pentru a determina dacă sunt necesare modificări.
 
-> [!info] Acest mesaj poate indica, de asemenea, alte probleme Sync potențiale. Dacă îl vezi în mod repetat și crezi că mai sunt elemente de sincronizat, [[Ajutor și suport#Contact Obsidian support|contactează asistența Obsidian]].
+> [!info] Acest mesaj poate indica, de asemenea, alte probleme Sync potențiale. Dacă îl vezi în mod repetat și crezi că mai sunt elemente de sincronizat, [[Ajutor și suport#Contactează asistența Obsidian|contactează asistența Obsidian]].
 
 **Sincronizat complet**  
 - Seifurile local și la distanță sunt complet sincronizate.
@@ -126,7 +126,7 @@ Pentru a continua să folosești Obsidian Sync, va trebui să te reabonezi din [
 
 Obsidian Sync a detectat că nu ești autentificat în prezent. Va trebui să te autentifici din nou în aplicație, în secțiunea [[Setări#General#Account|Cont]] din **[[Setări]]**.
 
-În unele cazuri, un modul comunitar poate, de asemenea, împiedica Obsidian Sync să poată confirma starea de autentificare a contului tău. Te rugăm să activezi **[[Securitatea modulelor#Restricted mode|Modul restricționat]]** și să încerci din nou.
+În unele cazuri, un modul comunitar poate, de asemenea, împiedica Obsidian Sync să poată confirma starea de autentificare a contului tău. Te rugăm să activezi **[[Securitatea modulelor#Modul restricționat|Modul restricționat]]** și să încerci din nou.
 
 ### Mesaje de rețea
 

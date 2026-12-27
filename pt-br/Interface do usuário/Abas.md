@@ -2,14 +2,14 @@
 permalink: tabs
 publish: true
 mobile: true
-description: Aprenda como abrir, organizar e gerenciar abas no Obsidian, incluindo fixar, empilhar e visualizações vinculadas.
+description: 'Aprenda como abrir, organizar e gerenciar abas no Obsidian, incluindo fixar, empilhar e visualizações vinculadas.'
 ---
 As abas no Obsidian funcionam de forma semelhante às abas em outros aplicativos, como navegadores web.
 
 Você pode abrir quantas abas quiser no Obsidian. Também é possível organizar as abas para criar leiautes personalizados que persistem até a próxima vez que você abrir o aplicativo.
 
 > [!note] Abas no celular
-> No celular, você pode gerenciar as abas abertas a partir do contador de abas na [[Aplicativo móvel#Barra de navegação|Barra de navegação]].
+> No celular, abra o alternador de abas a partir do botão de abas na [[Navegação#Barra de navegação|barra de navegação]], ou [[Navegação#Alternar abas|deslize a barra de navegação]] para alternar entre abas. Em tablets, as abas ficam no topo da tela, como no desktop.
 
 ## Abrir uma nova aba
 

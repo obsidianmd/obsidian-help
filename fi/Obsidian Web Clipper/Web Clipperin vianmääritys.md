@@ -21,7 +21,7 @@ Ohittaaksesi Defuddlen Web Clipperissä käytä seuraavia menetelmiä:
 
 Jos et näe mitään sisältöä Obsidianissa, kun napsautat **Lisää Obsidianiin**:
 
-- Tarkista virheet Obsidianin [[Apua ja tuki#Capture console logs|kehittäjäkonsolista]].
+- Tarkista virheet Obsidianin [[Apua ja tuki#Tallenna konsolilokitiedot|kehittäjäkonsolista]].
 - Tarkista, että holvin nimi Web Clipperin asetuksissa vastaa täsmälleen *holvin nimeä* Obsidianissa, *ei holvin polkua*.
 - Tarkista, että kansion nimi on oikein muotoiltu.
 
@@ -29,7 +29,7 @@ Jos et näe mitään sisältöä Obsidianissa, kun napsautat **Lisää Obsidiani
 
 #### Obsidian ei avaudu
 
-- Varmista, että [[Obsidian URI]] -protokolla [[Obsidian URI#Register Obsidian URI|on rekisteröity]].
+- Varmista, että [[Obsidian URI]] -protokolla [[Obsidian URI#Rekisteröi Obsidian URI|on rekisteröity]].
 - Jos käytät Firefoxia, saatat joutua [rekisteröimään sen selaimen asetuksissa](https://kb.mozillazine.org/Register_protocol).
 - Jos käytät Flatpakia, saatat joutua päivittämään `x-scheme-handler/obsidian`-arvon tiedostossa `.config/mimeapps.list` arvosta `obsidian.desktop` arvoon `md.obsidian.Obsidian.desktop`.
 

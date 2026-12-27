@@ -15,8 +15,8 @@ original=Aliases
 translation=エイリアス
 
 [file.android]
-original=Obsidian for Android
-translation=Android版Obsidian
+original=Android
+translation=Android
 
 [file.appearance]
 original=Appearance
@@ -97,6 +97,10 @@ translation=コミュニティプラグイン
 [file.configuration-folder]
 original=Configuration folder
 translation=設定フォルダ
+
+[file.connectors]
+original=Connectors
+translation=コネクタ
 
 [file.create-note]
 original=Create your first note
@@ -267,8 +271,12 @@ original=Download and install Obsidian
 translation=Obsidianのダウンロードとインストール
 
 [file.ios]
-original=Obsidian for iOS and iPadOS
-translation=Obsidian for iOSおよびiPadOS
+original=iOS and iPadOS
+translation=iOSかつiPadOS
+
+[file.keyboard]
+original=Keyboard
+translation=キーボード
 
 [file.language]
 original=Language settings
@@ -301,6 +309,10 @@ translation=オプションメニュー
 [file.multiple-cursors]
 original=Multiple cursors
 translation=マルチカーソル
+
+[file.navigation]
+original=Navigation
+translation=ナビゲーション
 
 [file.obsidian]
 original=About Obsidian
@@ -514,6 +526,10 @@ translation=ソーシャルメディアリンクプレビュー
 original=Troubleshoot Obsidian Publish
 translation=Obsidian Publishのトラブルシューティング
 
+[file.quick-capture]
+original=Quick capture
+translation=クイックキャプチャ
+
 [file.refunds]
 original=Refund policy
 translation=返金ポリシー
@@ -537,6 +553,10 @@ translation=サンドボックス保管庫
 [file.settings]
 original=Settings
 translation=設定
+
+[file.share-sheet]
+original=Share sheet
+translation=共有シート
 
 [file.sidebar]
 original=Sidebar
@@ -722,6 +742,10 @@ translation=Web Clipperのトラブルシューティング
 original=Variables
 translation=変数
 
+[file.widgets]
+original=Widgets
+translation=ウィジェット
+
 [file.workspace]
 original=Workspace
 translation=ワークスペース
@@ -773,6 +797,10 @@ translation=ライセンスと支払い
 [folder.Linking notes and files]
 original=Linking notes and files
 translation=ノートとファイルのリンク
+
+[folder.Mobile]
+original=Mobile
+translation=モバイル
 
 [folder.Obsidian]
 original=Obsidian

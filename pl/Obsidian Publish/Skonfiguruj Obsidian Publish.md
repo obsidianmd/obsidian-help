@@ -1,9 +1,9 @@
 ---
 permalink: publish/setup
 mobile: true
-description: 'W tym przewodniku włączysz Obsidian Publish dla swojego sejfu, utworzysz stronę i opublikujesz na niej swoje notatki.'
+description: 'W tym przewodniku włączysz Obsidian Publish dla swojego sejfu, utworzysz witrynę i opublikujesz w niej swoje notatki.'
 ---
-W tym przewodniku włączysz [[Wprowadzenie do Obsidian Publish|Obsidian Publish]] dla swojego sejfu, utworzysz stronę i opublikujesz na niej swoje notatki.
+W tym przewodniku włączysz [[Wprowadzenie do Obsidian Publish|Obsidian Publish]] dla swojego sejfu, utworzysz witrynę i opublikujesz w niej swoje notatki.
 
 ## Wymagania wstępne
 
@@ -14,8 +14,8 @@ W tym przewodniku włączysz [[Wprowadzenie do Obsidian Publish|Obsidian Publish
 
 1. Otwórz **[[Ustawienia]]**.
 2. Na panelu bocznym wybierz **Ogólne**.
-3. W sekcji **Konto → twoje konto** wybierz **Zaloguj się**.
-4. W polu **E-mail** wprowadź swój adres e-mail.
+3. W sekcji **Konto → Twoje konto** wybierz **Zaloguj się**.
+4. W polu **Adres e-mail** wprowadź swój adres e-mail.
 5. W polu **Hasło** wprowadź swoje hasło.
 6. Kliknij **Zaloguj się**.
 
@@ -27,7 +27,7 @@ W tym przewodniku włączysz [[Wprowadzenie do Obsidian Publish|Obsidian Publish
 
 ### Otwórz Publish
 
-Publish możesz otworzyć z palety poleceń lub za pomocą skrótu klawiszowego. Na urządzeniach mobilnych możesz też użyć menu paska bocznego.
+Możesz otworzyć funkcję publikowania z palety poleceń lub za pomocą skrótu klawiszowego.
 
 #### Otwieranie przez paletę poleceń
 
@@ -35,7 +35,7 @@ Publish możesz otworzyć z palety poleceń lub za pomocą skrótu klawiszowego.
 
 **Komputer/Tablet** ![[lucide-monitor-check.svg#icon]]
 
-1. Otwórz **Paletę poleceń** ![[lucide-terminal.svg#icon]].
+1. Otwórz **paletę poleceń** ![[lucide-terminal.svg#icon]].
 2. Wpisz „Opublikuj”.
 3. Wybierz **Publikowanie: Opublikuj zmiany...**.
 
@@ -43,10 +43,9 @@ Okno **Opublikuj zmiany** pojawi się w nowym oknie wyskakującym.
 
 **Mobilny** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Otwórz [[Pasek boczny|pasek boczny]] ![[lucide-menu.svg#icon]].
-2. Otwórz **Paletę poleceń** ![[lucide-terminal.svg#icon]].
-3. Wpisz „Opublikuj”.
-4. Wybierz **Publikowanie: Opublikuj zmiany...**.
+1. Przesuń palcem w dół od górnej krawędzi notatki, aby otworzyć **paletę poleceń**.
+2. Wpisz „Opublikuj”.
+3. Wybierz opcję **Publikowanie: Opublikuj zmiany...**.
 
 Menu **Opublikuj zmiany** wysunie się od dołu ekranu.
 
@@ -59,26 +58,19 @@ Menu **Opublikuj zmiany** wysunie się od dołu ekranu.
 5. Zamknij **[[Ustawienia]]**.
 6. Użyj skrótu, aby otworzyć **Opublikuj zmiany**.
 
-#### Otwieranie przez menu paska bocznego na urządzeniach mobilnych
-
-1. Otwórz [[Pasek boczny|pasek boczny]] ![[lucide-menu.svg#icon]].
-2. Wybierz ikonę **Opublikuj zmiany** ![[lucide-send.svg#icon]].
-
-Menu **Opublikuj zmiany** wysunie się od dołu ekranu.
-
-## Utwórz nową stronę
+## Utwórz nową witrynę
 
 1. [[#Otwórz Publish]]
-2. W polu **ID strony** wprowadź ścieżkę, jakiej chcesz użyć dla swojej strony. Na przykład strona o ID `my-amazing-site` jest dostępna pod adresem `publish.obsidian.md/my-amazing-site`.
+2. W polu **ID witryny** wprowadź ścieżkę, jakiej chcesz użyć dla swojej witryny. Na przykład witryna o ID `my-amazing-site` jest dostępna pod adresem `publish.obsidian.md/my-amazing-site`.
 3. Wybierz **Utwórz**.
-### Ustaw nazwę strony
+### Ustaw nazwę witryny
 
 1. [[#Otwórz Publish]]
-2. Wybierz **Zmień ustawienia strony** ![[lucide-cog.svg#icon]].
-3. W polu **Nazwa strony**, w sekcji **Ogólne**, wprowadź nazwę swojej strony.
-4. Wybierz **Zapisz ustawienia strony**.
+2. Wybierz **Zmień ustawienia witryny** ![[lucide-cog.svg#icon]].
+3. W polu **Nazwa witryny**, w sekcji **Ogólne**, wprowadź nazwę swojej witryny.
+4. Wybierz **Zapisz ustawienia witryny**.
 
-> [!abstract] **Więcej informacji**: [[Zarządzaj stronami]], [[Dostosuj swoją stronę]]
+> [!abstract] **Więcej informacji**: [[Zarządzaj witrynami]], [[Dostosuj swoją witrynę]]
  
 ## Wybierz notatki do publikacji
 
@@ -89,11 +81,11 @@ Menu **Opublikuj zmiany** wysunie się od dołu ekranu.
 
 > [!abstract] **Więcej informacji**: [[Opublikuj swoją zawartość]], [[Bezpieczeństwo i prywatność|Bezpieczeństwo i prywatność]], [[Ograniczenia Publish|Ograniczenia Publish]]
 
-Skonfigurowałeś stronę Obsidian Publish i opublikowałeś swoje pierwsze notatki. Przejdź pod adres strony, który skonfigurowałeś wcześniej w tym przewodniku, i zacznij udostępniać go swoim czytelnikom.
+Skonfigurowałeś witrynę Obsidian Publish i opublikowałeś swoje pierwsze notatki. Przejdź pod adres witryny, który skonfigurowałeś wcześniej w tym przewodniku, i zacznij udostępniać go swoim czytelnikom.
 
 ## Następne kroki
 
 Teraz, gdy opublikowałeś swoje pierwsze notatki, możesz chcieć:
-- Skonfigurować niestandardową domenę dla swojej strony: [[Niestandardowe domeny]]
-- Poznać zaawansowane opcje dostosowywania strony: [[Dostosuj swoją stronę]]
+- Skonfigurować niestandardową domenę dla swojej witryny: [[Niestandardowe domeny]]
+- Poznać zaawansowane opcje dostosowywania witryny: [[Dostosuj swoją witrynę]]
 - Dowiedzieć się, jak dodać karty mediów społecznościowych: [[Podglądy łączy w mediach społecznościowych]]

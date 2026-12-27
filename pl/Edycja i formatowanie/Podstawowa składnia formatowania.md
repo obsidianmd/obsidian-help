@@ -23,7 +23,7 @@ To jest kolejny akapit.
 Pusty wiersz między wierszami tekstu tworzy oddzielne akapity. Jest to domyślne zachowanie w Markdown.
 
 > [!tip]- Wiele pustych spacji
-> Wiele sąsiadujących pustych spacji wewnątrz i między akapitami jest zwijanych do pojedynczej spacji podczas wyświetlania w [[Tryby edycji i odczytu#Widok czytania|widoku czytania]] lub na stronach [[Wprowadzenie do Obsidian Publish|Obsidian Publish]].
+> Wiele sąsiadujących pustych spacji wewnątrz i między akapitami jest zwijanych do pojedynczej spacji podczas wyświetlania w [[Tryby edycji i odczytu#Tryb odczytu|trybie odczytu]] lub w witrynach [[Wprowadzenie do Obsidian Publish|Obsidian Publish]].
 > 
 > ```md
 > Wiele          sąsiadujących          spacji
@@ -48,7 +48,7 @@ Domyślnie w Obsidian naciśnięcie `Enter` raz tworzy nowy wiersz w notatce, al
 - Dodać **dwie spacje** na końcu wiersza przed naciśnięciem `Enter`, lub
 - Użyć skrótu `Shift+Enter`, aby bezpośrednio wstawić łamanie wiersza.
 
-> [!question]- Dlaczego wielokrotne naciśnięcie `Enter` nie tworzy więcej łamań wiersza w widoku czytania?
+> [!question]- Dlaczego wielokrotne naciśnięcie `Enter` nie tworzy więcej łamań wiersza w trybie odczytu?
 > W Markdown pojedynczy `Enter` jest ignorowany, a wielokrotne kolejne naciśnięcia `Enter` skutkują tylko jednym nowym akapitem. To zachowanie jest zgodne z regułą miękkiego zawijania w Markdown, gdzie dodatkowe puste wiersze nie generują dodatkowych łamań wiersza ani akapitów — są one zwijane do pojedynczego podziału akapitu. Tak Markdown domyślnie obsługuje tekst, zapewniając naturalny przepływ akapitów bez nieoczekiwanych podziałów.
 
 Obsidian zawiera ustawienie **[[Ustawienia#Ścisłe łamanie wierszy|Ścisłe łamanie wierszy]]**, które sprawia, że Obsidian stosuje standardową specyfikację Markdown dla łamania wierszy.
@@ -72,7 +72,7 @@ Renderuje się jako:
 
 linia pierwsza linia druga
 
-**Pojedynczy Enter z dwoma lub więcej końcowymi spacjami**: Jeśli dodasz dwie lub więcej spacji na końcu pierwszego wiersza przed naciśnięciem `Enter`, dwie wiersze pozostają częścią tego samego akapitu, ale są rozdzielone łamaniem wiersza (element HTML `<br>`). W tym przykładzie użyjemy dwóch podkreślników zamiast spacji.
+**Pojedynczy Enter z dwoma lub więcej końcowymi spacjami**: Jeśli dodasz dwie lub więcej spacji na końcu pierwszego wiersza przed naciśnięciem `Enter`, dwa wiersze pozostają częścią tego samego akapitu, ale są rozdzielone łamaniem wiersza (element HTML `<br>`). W tym przykładzie użyjemy dwóch podkreślników zamiast spacji.
 
 ```md
 linia trzecia__  
@@ -302,7 +302,7 @@ Aby utworzyć listę zadań, rozpocznij każdy element listy od myślnika i spac
 - [x] To jest ukończone zadanie.
 - [ ] To jest nieukończone zadanie.
 
-Możesz przełączać zadanie w widoku czytania, zaznaczając pole wyboru.
+W trybie odczytu możesz oznaczyć zadanie jako ukończone lub nieukończone, klikając jego pole wyboru.
 
 > [!tip]- Wskazówka
 > Możesz użyć dowolnego znaku wewnątrz nawiasów, aby oznaczyć zadanie jako ukończone.
@@ -484,7 +484,7 @@ Możesz również używać przypisów inline. ^[To jest przypis inline.]
 ```
 
 > [!note] Uwaga
-> Przypisy inline działają tylko w widoku czytania, nie w podglądzie na żywo.
+> Przypisy inline działają tylko w trybie odczytu, nie w podglądzie na żywo.
 
 Użyj [[Panel przypisów]], aby zobaczyć wszystkie przypisy w notatce.
 
@@ -514,7 +514,7 @@ Tekst po zamykającym `%%` pozostaje widoczny, a Obsidian renderuje jego Markdow
 > Jeśli rozpoczniesz komentarz blokowy i nigdy go nie zamkniesz, tryb odczytu ukryje resztę notatki.
 
 > [!info]+ Używaj prostych znaczników komentarzy
-> Oba znaczniki komentarza inline umieszczaj w jednego wiersza, a komentarz blokowy rozpoczynaj na początku wiersza.
+> Oba znaczniki komentarza inline umieszczaj w jednym wierszu, a komentarz blokowy rozpoczynaj na początku wiersza.
 
 Aby wyświetlić `%%` jako tekst, umieść go w bloku kodu inline lub dodaj ukośnik odwrotny przed każdym znacznikiem.
 

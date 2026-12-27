@@ -51,7 +51,7 @@ To jest duża i aktywna społeczność. Prosimy o szanowanie uwagi i czasu innyc
 
 **Wtyczki społeczności i motywy**: W przypadku zgłoszeń błędów i próśb o nowe funkcje, proszę otwórz issue na GitHubie zamiast pingować dewelopera na Discordzie.
 
-**Kwestie bezpieczeństwa**: Jeśli masz problem z bezpieczeństwem aplikacji do zgłoszenia, proszę [[Pomoc i wsparcie#Kontakt ze wsparciem Obsidian|skontaktuj się z pomocą Obsidian]].
+**Kwestie bezpieczeństwa**: Jeśli masz problem z bezpieczeństwem aplikacji do zgłoszenia, [[Pomoc i wsparcie#Kontakt z pomocą techniczną Obsidian|skontaktuj się z pomocą techniczną Obsidian]].
 
 Instrukcje dotyczące zgłaszania naruszeń naszego kodeksu postępowania można znaleźć poniżej w [[#Zgłaszanie naruszeń]]. Doceniamy twoją współpracę w przestrzeganiu tych wytycznych w celu utrzymania pozytywnego i pełnego szacunku środowiska w społeczności Obsidian.
 
@@ -117,7 +117,7 @@ Kodeks postępowania jest egzekwowany przez naszych moderatorów, ale nie jeste�
 
 Nawet jeśli nie jesteś bezpośrednio zaangażowany, zachęcamy do zgłaszania wszelkich niepokojących zachowań. Zachowamy twoją tożsamość w jak największej poufności.
 
-Jeśli twoje zgłoszenie dotyczy kwestii bezpieczeństwa samego Obsidian, proszę [[Pomoc i wsparcie#Kontakt ze wsparciem Obsidian|napisz bezpośrednio do pomocy Obsidian]].
+Jeśli twoje zgłoszenie dotyczy kwestii bezpieczeństwa samego Obsidian, [[Pomoc i wsparcie#Kontakt z pomocą techniczną Obsidian|napisz bezpośrednio do pomocy technicznej Obsidian]].
 
 ### Zgłaszanie na Discordzie
 
@@ -144,7 +144,7 @@ Jeśli nasi moderatorzy są świadkami lub otrzymają zgłoszenie dotyczące [[#
 
 ## Odwołanie od bana
 
-Jeśli uważasz, że zostałeś zbanowany przez pomyłkę, możesz [[Pomoc i wsparcie#Kontakt ze wsparciem Obsidian|skontaktować się z pomocą Obsidian]], podając swoją nazwę użytkownika na Discordzie, Forum lub Reddicie, wraz z datą bana. Członek zespołu Obsidian przeanalizuje twój przypadek z zespołem moderatorów i przekaże decyzję po zakończeniu przeglądu.
+Jeśli uważasz, że zostałeś zbanowany przez pomyłkę, możesz [[Pomoc i wsparcie#Kontakt z pomocą techniczną Obsidian|skontaktować się z pomocą techniczną Obsidian]], podając swoją nazwę użytkownika na Discordzie, Forum lub Reddicie, wraz z datą bana. Członek zespołu Obsidian przeanalizuje twój przypadek z zespołem moderatorów i przekaże decyzję po zakończeniu przeglądu.
 
 Proszę pamiętaj, że wszystkie decyzje dotyczące odwołań są ostateczne i nie podlegają dalszemu odwołaniu.
 

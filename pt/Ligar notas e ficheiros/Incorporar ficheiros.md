@@ -18,7 +18,7 @@ Para incorporar uma nota:
 ![[Ligações internas]]
 ```
 
-Também pode incorporar [[Ligações internas#Ligar a um cabeçalho numa nota|cabeçalhos]] e [[Ligações internas#Ligar a um bloco numa nota|blocos]] específicos.
+Também pode incorporar [[Ligações internas#Criar ligação para um cabeçalho numa nota|cabeçalhos]] e [[Ligações internas#Criar ligação para um bloco numa nota|blocos]] específicos.
 
 ```md
 ![[Ligações internas#^b15695]]
@@ -55,6 +55,16 @@ Também pode incorporar uma imagem alojada externamente utilizando uma ligação
 ```
 
 ![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
+
+### Inverter uma imagem no modo escuro
+
+Adicione `#invert` ao destino da ligação para inverter as cores de uma imagem no modo escuro. Isto mantém legível a tinta preta num fundo transparente, como num desenho ou diagrama.
+
+```md
+![[Drawing.png#invert]]
+```
+
+Para também definir a largura, adicione-a após `#invert`. Por exemplo, `![[Drawing.png#invert|300]]`.
 
 ## Incorporar um ficheiro de áudio numa nota
 
@@ -107,7 +117,7 @@ Para incorporar um [[Canvas|canvas]]:
 
 ## Incorporar uma lista numa nota
 
-Para incorporar uma lista de uma nota diferente, primeiro adicione um [[Ligações internas#Ligar a um bloco numa nota|identificador de bloco]] à sua lista:
+Para incorporar uma lista de uma nota diferente, primeiro adicione um [[Ligações internas#Criar ligação para um bloco numa nota|identificador de bloco]] à sua lista:
 
 ```md
 

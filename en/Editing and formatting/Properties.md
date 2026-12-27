@@ -211,17 +211,9 @@ date: 2020-08-21
 ---
 ```
 
-The date picker follows your operating system's default date and time format. You can change it in your system preferences: 
+On desktop, type a date or choose one from the calendar. On mobile, Obsidian opens your device's date picker.
 
-> [!info]- Windows
-> **[[Settings]] → Time & Language → Language & Region → Regional Format → Change Formats**
-> 
-> ![[Windows-OS-DateTime.png#interface]]
-
-> [!info]- Mac OS
-> **System Preferences → Language and Region → Date format**
-> 
-> ![[Mac-OS-DateTime.png|450]]
+Dates are displayed in your system's format by default. To change it, open **[[Settings]] → General** and choose a **Date format**. This only changes how dates look, not how they're stored. See [[Settings#Formats]].
 
 With the [[Daily notes]] plugin enabled, the date property will additionally function as an internal link to the corresponding daily note for that date.
 
@@ -237,7 +229,7 @@ time: 2020-08-21T10:30:00
 ---
 ```
 
-Like [[#Date|date properties]], the date and time picker follows your operating system's default format. You can change it in your system preferences.
+Like [[#Date|date properties]], dates and times follow your system's format by default. Change it with **Date format** and **24-hour time** under **[[Settings]] → General**.
 
 ### Tags
 

@@ -1,7 +1,7 @@
 ---
 permalink: publish/social-share
 ---
-Mnohé sociálne siete zobrazujú bohatý náhľad vašej webovej stránky, keď používateľ zdieľa odkaz na ňu. Pomocou [[Vlastnosti|Vlastností]] môžete prispôsobiť, ako sa vaše poznámky zobrazia v náhľade.
+Mnohé sociálne siete zobrazujú bohatý náhľad vašej webovej stránky, keď používateľ zdieľa odkaz na ňu. Pomocou [[Úprava a formátovanie/Vlastnosti|Vlastností]] môžete prispôsobiť, ako sa vaše poznámky zobrazia v náhľade.
 
 > [!warning] Varovanie
 > Značky prepísané v tejto sekcii sú viditeľné **iba** pre webové prehľadávače (crawlery). Bežným webovým prehliadačom sa zobrazuje neupravená stránka kvôli výkonu.

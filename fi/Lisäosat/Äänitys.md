@@ -9,8 +9,8 @@ permalink: plugins/audio-recorder
 ## Äänitä ääntä muistiinpanoon
 
 1. Luo uusi muistiinpano tai avaa olemassa oleva muistiinpano.
-2. Napsauta nauhavalikossa **Aloita/lopeta äänitys** ![[lucide-mic.svg#icon]] aloittaaksesi äänittämisen. Äänitys alkaa heti, kun kuvake vaihtaa väriä.
-3. Napsauta kuvaketta uudelleen lopettaaksesi äänittämisen ja lisätäksesi sen muistiinpanoosi.
+2. Avaa [[Komentovalikko]] ja suorita komento **Äänitys: Aloita äänitys**.
+3. Lopeta äänitys ja lisää se muistiinpanoosi suorittamalla komento **Äänitys: Lopeta äänitys**.
 
 Obsidian tallentaa äänitetyn äänitiedoston holviisi ja [[Upota tiedostoja|upottaa]] sen aktiivisen muistiinpanon loppuun.
 

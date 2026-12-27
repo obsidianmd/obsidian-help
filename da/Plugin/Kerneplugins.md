@@ -37,7 +37,7 @@ Obsidian teamet vedligeholder også udviklingen af visse [[#Andre plugins|open s
 	- Gennemse filer og mapper i din boks
 - [[Filgenoprettelse]]
 	-  Gendanner dit arbejde ved hjælp af regelmæssige snapshots af boksens indhold
-- [[Fodnotervisning]]
+- [[Fodnotevisning|Fodnotervisning]]
 	- Viser en liste over fodnoter fra den aktive note
 - [[Grafvisning]]
 	- Visualiserer relationer mellem noterne i din boks

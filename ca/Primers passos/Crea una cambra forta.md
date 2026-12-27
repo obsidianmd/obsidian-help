@@ -12,7 +12,8 @@ Per crear una nova cambra forta buida:
 1. A la dreta de **Crea una arca nova**, feu clic a **Crear**.
 2. A **Nom de l'arca**, introduïu el nom de la vostra cambra forta.
 3. Feu clic a **Navegar** per seleccionar on es crearà la vostra nova cambra forta.
-4. Feu clic a **Crear**.
+4. Per reutilitzar la configuració, els connectors, els temes, els fragments i les dreceres de teclat d'una altra arca, seleccioneu **Configuració d'una arca** i trieu l'arca. Aquesta opció apareix si ja teniu una arca en aquest ordinador.
+5. Feu clic a **Crea una arca**.
 
 ## Obrir una carpeta existent
 

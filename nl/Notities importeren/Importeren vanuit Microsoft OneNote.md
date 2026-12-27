@@ -19,15 +19,15 @@ Je hebt de officiële Obsidian [[Importeren]]-plug-in nodig, die je [hier kunt i
 
 1. Open **[[Instellingen]]**.
 2. Ga naar **Communityplug-ins** en [installeer Importer](obsidian://show-plugin?id=obsidian-importer).
-3. Schakel de Importer-plug-in in.
-4. Open de **Importer**-plug-in via het opdrachtenpalet of het werkbalkpictogram.
+3. Activeer de Importer-plug-in.
+4. Open Importer via Instellingen of via het [[Opdrachtenpaneel]].
 5. Kies onder **Bestandsformaat** de optie **Microsoft OneNote**.
 6. Klik op **Inloggen** om je webbrowser te openen naar de Microsoft-aanmeldpagina. Voer de inloggegevens in van je Microsoft-account dat je OneNote-notitieboeken bevat. Meer informatie over het Microsoft-aanmeldproces is hieronder beschikbaar.
 7. Klik op **Accepteren** om Obsidian toestemming te geven om je OneNote-notitieboeken te bekijken.
-8. Klik op **Koppeling openen** om je browser door te laten verwijzen naar de Obsidian-app.
+8. Klik op **Link openen** om je browser door te laten verwijzen naar de Obsidian-app.
 9. In de Obsidian-app toont het Importer-dialoogvenster nu dat je bent ingelogd en geeft het je OneNote-notitieboeken en secties weer. Vink de secties aan die je wilt importeren.
-10. Klik op **Importeren** en wacht tot het importeren is voltooid.
-11. Je bent klaar!
+10. Selecteer **Importeren** om het gegenereerde sjabloon te bekijken en voorbeelden van je pagina's te zien.
+11. Selecteer opnieuw **Importeren** en wacht tot het importeren is voltooid.
 
 Als je notitieboeken bij een werk- of schoolaccount horen, kan OneNote de plug-in de toegang weigeren nadat je bent ingelogd. Wanneer dat gebeurt verschijnt er een knop **Werk- of schooltoegang gebruiken** naast **Uitloggen**. Gebruik deze om opnieuw in te loggen met de bredere machtiging die die accounts nodig hebben. Je organisatie moet die machtiging mogelijk goedkeuren voordat het werkt.
 
@@ -75,7 +75,7 @@ Om een enkele sectie te exporteren, kies je **Sectie** in stap 3 en **OneNote 20
 
 Je kunt ook de sectiebestanden importeren die OneNote al op schijf bewaart, zonder iets te exporteren:
 
-- Notitieboeken die op je computer staan bevinden zich in `Documenten\OneNote Notebooks`, één `.one`-bestand per sectie.
+- Notitieboeken die op je computer staan bevinden zich in `Documents\OneNote Notebooks`, één `.one`-bestand per sectie.
 - Back-ups van gesynchroniseerde notitieboeken staan in `%LOCALAPPDATA%\Microsoft\OneNote\16.0\Backup`.
 
 ### Je OneNote-bestanden importeren
@@ -84,14 +84,14 @@ Je hebt de officiële Obsidian [[Importeren]]-plug-in nodig, die je [hier kunt i
 
 1. Open **[[Instellingen]]**.
 2. Ga naar **Communityplug-ins** en [installeer Importer](obsidian://show-plugin?id=obsidian-importer).
-3. Schakel de Importer-plug-in in.
-4. Open de **Importer**-plug-in via het opdrachtenpalet of het werkbalkpictogram.
+3. Activeer de Importer-plug-in.
+4. Open Importer via Instellingen of via het [[Opdrachtenpaneel]].
 5. Kies onder **Bestandsformaat** de optie **Microsoft OneNote (.one, .onepkg)**.
 6. Kies de `.onepkg`- en `.one`-bestanden die je wilt importeren. Je kunt meer dan één bestand tegelijk selecteren, zodat al je notitieboeken samen geïmporteerd kunnen worden.
 7. Onder **Te importeren secties** worden de secties weergegeven die in die bestanden zijn gevonden, met alles aangevinkt. Vink alles uit wat je niet wilt.
 8. Kies optioneel een **Uitvoermap** voor de import, waar de bijlagen moeten worden opgeslagen, en wat er moet gebeuren met **Bestaande notities** als je hetzelfde notitieboek opnieuw importeert.
-9. Klik op **Importeren** en wacht tot het importeren is voltooid.
-10. Je bent klaar!
+9. Selecteer **Importeren** om het gegenereerde sjabloon te bekijken en voorbeelden van je pagina's te zien.
+10. Selecteer opnieuw **Importeren** en wacht tot het importeren is voltooid.
 
 Elke sectie wordt een map en elke pagina erin wordt een notitie. Een subpagina wordt opgeslagen in een map die is vernoemd naar de pagina erboven, wat de structuur behoudt die OneNote toonde en voorkomt dat twee subpagina's met dezelfde naam botsen. Pagina's in de prullenbak van het notitieboek worden niet geïmporteerd.
 
@@ -99,6 +99,12 @@ Elke sectie wordt een map en elke pagina erin wordt een notitie. Een subpagina w
 
 - Met een wachtwoord beveiligde secties zijn versleuteld opgeslagen en hun pagina's worden overgeslagen. Verwijder het wachtwoord in OneNote en exporteer opnieuw om ze te importeren.
 - Met rechten beveiligde bestanden kunnen alleen worden geopend door een account dat het beleid toestaat, en kunnen niet worden gelezen door Importer.
+
+## Sjablonen
+
+Gebruik [[Importeur-sjablonen]] om volledig te configureren hoe je OneNote-gegevens worden geïmporteerd.
+
+![[Importeur-sjablonen#Variabelen]]
 
 ## Privacy
 

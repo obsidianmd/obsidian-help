@@ -242,6 +242,6 @@ Ehdollisia rakenteita ja silmukoita voidaan yhdistää:
 Mallinelogiikka käsitellään seuraavassa järjestyksessä:
 
 1. **Mallinelogiikka** — `{% if %}`, `{% for %}`, `{% set %}` ja `{{muuttujat}}` arvioidaan ensin
-2. **Kehotemuuttujat** — [[Muuttujat#Kehotemuuttujat|Kehotemuuttujat]] kuten `{{"tiivistä tämä"|prompt}}` lähetetään tulkille mallinelogiikan valmistuttua
+2. **Kehotemuuttujat** — [[Muuttujat#Kehoitemuuttujat|Kehotemuuttujat]] kuten `{{"tiivistä tämä"|prompt}}` lähetetään tulkille mallinelogiikan valmistuttua
 
 Tämä tarkoittaa, että voit käyttää mallinelogiikkaa kehotteen rakentamiseen dynaamisesti, mutta kehotteen tulokset eivät ole käytettävissä ehdollisissa rakenteissa tai silmukoissa.

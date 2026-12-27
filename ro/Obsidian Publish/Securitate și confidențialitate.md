@@ -15,7 +15,7 @@ Pentru un control de acces îmbunătățit pe site-ul tău Publish, aplică o pa
 
 ### Adaugă o parolă pentru site
 
-1. În panglică, în partea stângă a ferestrei aplicației, apasă pe **Publică schimbările** ![[lucide-send.svg#icon]].
+1. Deschideți [[Paleta de comenzi]] și executați comanda **Publică: Publică schimbările**.
 2. În fereastra de dialog **Publică schimbările**, apasă pe **Schimbă opțiunile siteului** ![[lucide-cog.svg#icon]].
 3. Sub **Alte setări ale site-ului**, lângă **Parole**, apasă pe **Gestionează**.
 4. Apasă pe **Parolă nouă**.
@@ -25,7 +25,7 @@ Pentru un control de acces îmbunătățit pe site-ul tău Publish, aplică o pa
 
 ### Elimină o parolă de pe site
 
-1. În panglică, în partea stângă a ferestrei aplicației, apasă pe **Publică schimbările** ![[lucide-send.svg#icon]].
+1. Deschideți [[Paleta de comenzi]] și executați comanda **Publică: Publică schimbările**.
 2. În fereastra de dialog **Publică schimbările**, apasă pe **Schimbă opțiunile siteului** ![[lucide-cog.svg#icon]].
 3. Sub **Alte setări ale site-ului**, lângă **Parole**, apasă pe **Gestionează**.
 5. Apasă pe pictograma X de lângă parola pe care vrei să o ștergi.
@@ -33,7 +33,7 @@ Pentru un control de acces îmbunătățit pe site-ul tău Publish, aplică o pa
 ## Colectarea datelor
 ### Datele vizitatorilor
 
-Implicit, Obsidian Publish **nu** colectează date despre vizitatori, nu stochează cookie-uri și nu procesează informații personale. Totuși, poți implementa analitice sau înregistra alte date ale utilizatorilor prin [[Personalizează-ți site-ul|personalizarea site-ului tău]].
+Implicit, Obsidian Publish **nu** colectează date despre vizitatori, nu stochează cookie-uri și nu procesează informații personale. Totuși, poți implementa instrumente de analiză sau înregistra alte date ale utilizatorilor prin [[Personalizează-ți site-ul|personalizarea site-ului tău]].
 
 Ca proprietar al site-ului, ești responsabil pentru respectarea GDPR și a reglementărilor de confidențialitate din regiunea ta. Aceasta include crearea propriului tău banner de notificare, care poate fi implementat folosind publish.js, precum și adăugarea unei pagini de politică de confidențialitate pe site-ul tău.
 

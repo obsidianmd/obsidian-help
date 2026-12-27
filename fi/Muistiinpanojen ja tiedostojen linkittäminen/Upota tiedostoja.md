@@ -18,7 +18,7 @@ Muistiinpanon upottaminen:
 ![[Sisäiset linkit]]
 ```
 
-Voit myös upottaa tiettyjä [[Sisäiset linkit#Linkki muistiinpanon otsikkoon|otsikoita]] ja [[Sisäiset linkit#Linkki muistiinpanon lohkoon|lohkoja]].
+Voit myös upottaa tiettyjä [[Sisäiset linkit#Linkitä muistiinpanon otsikkoon|otsikoita]] ja [[Sisäiset linkit#Linkitä muistiinpanon lohkoon|lohkoja]].
 
 ```md
 ![[Sisäiset linkit#^b15695]]
@@ -55,6 +55,16 @@ Voit myös upottaa ulkoisesti isännöidyn kuvan käyttämällä Markdown-linkki
 ```
 
 ![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
+
+### Kuvan värien kääntäminen tummassa tilassa
+
+Lisää `#invert` linkin kohteeseen, jos haluat kääntää kuvan värit tummassa tilassa. Näin esimerkiksi piirroksen tai kaavion mustat viivat erottuvat läpinäkyvältä taustalta.
+
+```md
+![[Drawing.png#invert]]
+```
+
+Jos haluat määrittää myös leveyden, lisää se `#invert`-merkinnän perään. Esimerkiksi `![[Drawing.png#invert|300]]`.
 
 ## Äänitiedoston upottaminen muistiinpanoon
 
@@ -107,7 +117,7 @@ Lisätietoja PDF-tiedostojen katselusta ja hausta on sivulla [[PDF-tiedostot]].
 
 ## Luettelon upottaminen muistiinpanoon
 
-Upottaaksesi luettelon toisesta muistiinpanosta, lisää ensin [[Sisäiset linkit#Linkki muistiinpanon lohkoon|lohkotunniste]] luetteloosi:
+Upottaaksesi luettelon toisesta muistiinpanosta, lisää ensin [[Sisäiset linkit#Linkitä muistiinpanon lohkoon|lohkotunniste]] luetteloosi:
 
 ```md
 

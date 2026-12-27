@@ -3,7 +3,7 @@ permalink: import/logseq
 cssclasses:
   - soft-embed
 ---
-Obsidian umożliwia migrację notatek z grafów Logseq opartych na plikach (obecnie nazywanych "Logseq OG") za pomocą oficjalnej [[Szablony importera|wtyczki Importer]]. Importer odczytuje pliki Markdown Logseq bezpośrednio i konwertuje formatowanie specyficzne dla Logseq na trwałe pliki, które możesz używać offline z Obsidian i innymi aplikacjami.
+Obsidian umożliwia migrację notatek z grafów Logseq opartych na plikach (obecnie nazywanych „Logseq OG”) za pomocą oficjalnej [[Importer|wtyczki Importer]]. Importer odczytuje pliki Markdown Logseq bezpośrednio i konwertuje formatowanie specyficzne dla Logseq na trwałe pliki, których możesz używać offline z Obsidian i innymi aplikacjami.
 
 ## Zanim zaczniesz
 
@@ -13,7 +13,7 @@ Obsidian umożliwia migrację notatek z grafów Logseq opartych na plikach (obec
 
 ## Importuj swój graf Logseq
 
-Potrzebujesz oficjalnej wtyczki Obsidian [[Szablony importera|Importer]], którą możesz [zainstalować tutaj](obsidian://show-plugin?id=obsidian-importer).
+Potrzebujesz oficjalnej wtyczki Obsidian [[Importer]], którą możesz [zainstalować tutaj](obsidian://show-plugin?id=obsidian-importer).
 
 1. Otwórz **[[Ustawienia]] → Wtyczki społeczności** i [zainstaluj Importer](obsidian://show-plugin?id=obsidian-importer).
 2. Włącz wtyczkę Importer.
@@ -45,20 +45,20 @@ Importer konwertuje typowe konwencje Logseq, w tym:
 
 ### Dzienniki
 
-Domyślnie opcja **Użyj ustawień codziennych notatek** jest włączona. Importowane dzienniki używają folderu i formatu daty skonfigurowanych przez wtyczkę podstawową [[Dziennik|Dziennik]]. Może to spowodować umieszczenie dzienników poza folderem docelowym wybranym w Importerze.
+Domyślnie opcja **Użyj ustawień Dziennika** jest włączona. Importowane dzienniki używają folderu i formatu daty skonfigurowanych przez wbudowaną wtyczkę [[Dziennik]]. Może to spowodować umieszczenie dzienników poza folderem docelowym wybranym w Importerze.
 
 Jeśli wyłączysz tę opcję, dzienniki są zapisywane w folderze `Journals` wewnątrz wybranego folderu docelowego i używają formatu nazwy notatki `YYYY-MM-DD`.
 
 ### Spłaszczanie konspektów
 
-Logseq używa zagnieżdżonych punktów wypunktowania jako struktury strony. Domyślnie Importer zachowuje tę strukturę konspektu. Włącz opcję **Spłaszcz konspekty**, aby przekonwertować bloki konspektu na kombinację akapitów, nagłówków i zwykłych list. Zadania i grupy elementów przypominających listy pozostają elementami list, ale konwersja jest heurystyczna. Przejrzyj kilka przykładów w podglądzie przed zaimportowaniem dużego grafu.
+Struktura strony w Logseq składa się z zagnieżdżonych elementów listy punktowanej. Domyślnie Importer zachowuje tę strukturę konspektu. Włącz opcję **Spłaszcz konspekty**, aby przekonwertować bloki konspektu na kombinację akapitów, nagłówków i zwykłych list. Zadania i grupy elementów przypominających listy pozostają elementami list, ale konwersja jest heurystyczna. Przejrzyj kilka przykładów w podglądzie przed zaimportowaniem dużego grafu.
 
 ### Zachowywanie niekompatybilnych danych
 
 Zapytania Logseq, fiszki i wpisy śledzenia czasu nie mają bezpośrednich odpowiedników w Obsidian. Opcje importu pozwalają wybrać, czy zachować każdy rodzaj treści. Zachowane treści pozostają jako zwykły tekst.
 
 - **Zachowaj zapytania** — zachowuje zapytania jako ogrodzone bloki kodu lub kod wbudowany.
-- **Zachowaj fiszki** — zachowuje znaczniki `#card` i wrappery cloze jako zwykły tekst.
+- **Zachowaj fiszki** — zachowuje znaczniki `#card` i znaczniki otaczające tekst do uzupełnienia jako zwykły tekst.
 - **Zachowaj śledzenie czasu** — zachowuje wpisy `LOGBOOK` i `CLOCK` jako zwykły tekst.
 
 ## Szablony

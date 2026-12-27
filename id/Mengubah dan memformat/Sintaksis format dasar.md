@@ -224,7 +224,7 @@ Jika Anda hanya menentukan lebar, gambar akan diskalakan sesuai rasio aspek asli
 ```
 
 > [!tip]- Tip
-> Jika Anda ingin menambahkan gambar dari dalam brankas Anda, Anda juga dapat [[Sematkan file#Sematkan gambar di catatan|menyematkan gambar di catatan]].
+> Jika Anda ingin menambahkan gambar dari dalam brankas Anda, Anda juga dapat [[Sematkan file#Menyematkan gambar di catatan|menyematkan gambar di catatan]].
 
 ## Kutipan
 

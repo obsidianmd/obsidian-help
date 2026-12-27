@@ -14,7 +14,7 @@ Tab Tautan Keluar ![[obsidian-icon-links-going-out.svg#icon]] tersedia di bilah 
 - **Sebutan yang belum tertaut** mencantumkan teks apa pun dalam catatan aktif yang cocok dengan nama atau [[Alias|alias]] dari catatan lain di brankas Anda. Sebutan yang belum tertaut membantu Anda menemukan tautan yang belum Anda sadari.
 
 > [!info] Berkas yang dikecualikan
-> File yang cocok dengan pola [[Pengaturan#Berkas yang dikecualikan|Berkas yang dikecualikan]] Anda tidak akan muncul di Sebutan yang belum tertaut.
+> File yang cocok dengan pola [[Pengaturan#File yang dikecualikan|Berkas yang dikecualikan]] Anda tidak akan muncul di Sebutan yang belum tertaut.
 
 Untuk membuat tautan dari sebutan yang belum tertaut, klik tombol dengan nama catatan tersebut.
 

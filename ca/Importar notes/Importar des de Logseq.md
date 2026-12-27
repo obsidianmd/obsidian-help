@@ -7,7 +7,7 @@ Obsidian et permet migrar notes d'un graf de Logseq basat en fitxers (ara anomen
 
 ## Abans de començar
 
-- Fes una còpia de seguretat del teu graf de Logseq i de la teva cambra forta d'Obsidian.
+- Fes una còpia de seguretat del teu graf de Logseq i de la teva arca d'Obsidian.
 - Localitza la carpeta arrel del teu graf de Logseq. Normalment conté carpetes anomenades `pages`, `journals`, `assets` i `logseq`.
 - Assegura't que estàs utilitzant un graf de Logseq basat en fitxers. Els grafs de base de dades de Logseq encara no estan suportats.
 
@@ -17,9 +17,9 @@ Necessites el connector oficial d'Obsidian [[Importador]], que pots [instal·lar
 
 1. Obre **[[Configuració]] → Connectors de la comunitat** i [instal·la l'Importador](obsidian://show-plugin?id=obsidian-importer).
 2. Habilita el connector Importador.
-3. Obre l'**Importador** utilitzant la [[Paleta d'ordres]] o la icona de la barra d'eines.
+3. Obre l'Importador a Configuració o utilitzant la [[Paleta d'ordres]].
 4. A **Format de fitxer**, selecciona **Logseq**.
-5. A **Tria una carpeta**, selecciona la carpeta arrel del teu graf. Selecciona la carpeta que conté `pages` i `journals`, no cap d'aquestes carpetes individualment.
+5. A **Escull carpetes**, selecciona la carpeta arrel del teu graf. Selecciona la carpeta que conté `pages` i `journals`, no cap d'aquestes carpetes individualment.
 6. Revisa les carpetes detectades i exclou les que no vulguis importar.
 7. Tria una carpeta de sortida i on s'han d'emmagatzemar els fitxers adjunts importats.
 8. Revisa les opcions d'importació i previsualitza exemples de les notes convertides.
@@ -45,7 +45,7 @@ L'Importador converteix les convencions comunes de Logseq, incloent:
 
 ### Diaris
 
-Per defecte, **Utilitza la configuració de notes diàries** està activat. Els diaris importats utilitzen la carpeta i el format de data configurats pel connector principal [[Notes diàries]]. Això pot col·locar els diaris fora de la carpeta de sortida seleccionada a l'Importador.
+Per defecte, **Utilitza la configuració de notes diàries** està activat. Els diaris importats utilitzen la carpeta i el format de data configurats pel connector bàsic [[Notes diàries]]. Això pot col·locar els diaris fora de la carpeta de sortida seleccionada a l'Importador.
 
 Si desactives aquesta opció, els diaris s'escriuen en una carpeta `Journals` dins de la carpeta de sortida seleccionada i utilitzen el format de nom de nota `YYYY-MM-DD`.
 
@@ -57,9 +57,9 @@ Logseq utilitza vinyetes imbricades com a estructura d'una pàgina. Per defecte,
 
 Les consultes, targetes de memòria i entrades de seguiment de temps de Logseq no tenen equivalents directes a Obsidian. Les opcions d'importació et permeten triar si mantenir cada tipus de contingut. Quan es mantenen, romanen com a text sense format.
 
-- **Mantenir consultes** preserva les consultes com a blocs de codi delimitit o codi en línia.
-- **Mantenir targetes de memòria** preserva els marcadors `#card` i els embolcalls cloze com a text sense format.
-- **Mantenir seguiment de temps** preserva les entrades `LOGBOOK` i `CLOCK` com a text sense format.
+- **Conserva les consultes** preserva les consultes com a blocs de codi delimitats o codi en línia.
+- **Conserva les targetes de memòria** preserva els marcadors `#card` i els delimitadors de text ocult com a text sense format.
+- **Conserva el seguiment de temps** preserva les entrades `LOGBOOK` i `CLOCK` com a text sense format.
 
 ## Plantilles
 

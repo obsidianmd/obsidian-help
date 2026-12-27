@@ -21,7 +21,7 @@ Para criar uma nova nota no local padrão para novas notas:
 2. Escreva o nome da nota e pressione `Enter`.
 
 > [!tip]- Mudar o local predefinido
-> Pode mudar o local predefinido para novas notas em **[[Definições]] → [[Definições#Ficheiros & Links|Ficheiros & Links]] → [[Definições#Local padrão para novas notas|Local padrão para novas notas]]**.
+> Pode mudar o local predefinido para novas notas em **[[Definições]] → [[Definições#Ficheiros e links|Ficheiros & Links]] → [[Definições#Localização predefinida para novas notas|Local padrão para novas notas]]**.
 
 Para criar uma nova nota numa pasta específica:
 
@@ -108,11 +108,11 @@ Clique com o botão direito num ficheiro ou pasta no explorador de ficheiros.
 **Ficheiros**
 
 - **Abrir numa nova aba** e **Abrir à direita** abrem o ficheiro num novo separador ou num painel à direita.
-- **Abrir numa nova janela** abre o ficheiro na sua própria janela. Consulte [[Janelas pop-out]].
+- **Abrir numa nova janela** abre o ficheiro na sua própria janela. Consulte [[Janelas flutuantes|Janelas pop-out]].
 - **Duplicar** cria uma cópia do ficheiro.
 - **Mover ficheiro para...** move o ficheiro para outra pasta. Consulte [[#Mover um ficheiro ou pasta]].
 - **Marcar...** adiciona o ficheiro aos seus marcadores. Requer o plugin Marcadores. Consulte [[Marcadores#Adicionar um marcador]].
-- **Fundir ficheiro inteiro com...** combina a nota com outra. Requer o plugin Compositor de notas. Consulte [[Compositor de notas#Mesclar notas]].
+- **Fundir ficheiro com...** combina a nota com outra. Requer o plugin Compositor de notas. Consulte [[Compositor de notas#Mesclar notas]].
 - **Publicar ficheiro atual** publica a nota no seu site. Requer o Obsidian Publish. Consulte [[Introdução ao Obsidian Publish|Publish]].
 - **Copiar caminho** copia a localização do ficheiro como URL do Obsidian, a partir da pasta do cofre ou a partir da raiz do sistema.
 - **Abrir histórico de versões** mostra versões anteriores do ficheiro. Requer uma subscrição ativa do Obsidian Sync. Consulte [[História de versionamento]].

@@ -6,13 +6,13 @@ permalink: publish/analytics
 Jotta voit käyttää analytiikkaa [[Johdanto Obsidian Publishiin|Obsidian Publish]] -sivustollasi, tarvitset [[Mukautetut verkkotunnukset|mukautetun verkkotunnuksen]].
 
 > [!important] Tärkeää
-> Ennen kuin otat analytiikan käyttöön, varmista, että paikalliset lakisi ja säädöksesi sallivat kävijöiden seurannan. Käyttämistäsi työkaluista riippuen saatat joutua lisäämään suostumuspalkkin sivustollesi.
+> Ennen kuin otat analytiikan käyttöön, varmista, että paikalliset lakisi ja säädöksesi sallivat kävijöiden seurannan. Käyttämistäsi työkaluista riippuen saatat joutua lisäämään suostumuspalkin sivustollesi.
 
 ## Google Analytics
 
 Google Analyticsin ottaminen käyttöön Obsidian Publish -sivustollasi:
 
-1. Napsauta nauhavalikossa sovellusikkunan vasemmalla puolella **Julkaise muutokset** ![[lucide-send.svg#icon]].
+1. Avaa [[Komentovalikko]] ja suorita komento **Julkaise: Julkaise muutokset...**.
 2. Napsauta **Julkaise muutokset** -valintaikkunassa **Muuta sivuston asetuksia** ![[lucide-cog.svg#icon]].
 3. Kirjoita seurantakoodisi kenttään **Google Analytics -seurantakoodi**.
 

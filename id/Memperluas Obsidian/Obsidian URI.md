@@ -21,6 +21,7 @@ Parameter `action` adalah tindakan yang ingin Anda lakukan. Tindakan yang tersed
 - `unique` untuk membuat catatan unik baru.
 - `search` untuk membuka pencarian.
 - `choose-vault` untuk membuka pengelola brankas.
+- `capture` untuk membuka Tangkap Cepat (Seluler saja).
 
 > [!warning] Encoding
 > Pastikan nilai Anda di-encode URI dengan benar. Misalnya, karakter garis miring `/` harus di-encode sebagai `%2F` dan karakter spasi harus di-encode sebagai `%20`.
@@ -54,7 +55,7 @@ Anda dapat menyalin URL Obsidian dengan cara berikut.
 
 - Di [[Palet perintah]], pilih **Salin tautan Obsidian**.
 - Di catatan, pilih **Opsi lain** ![[lucide-more-horizontal.svg#icon]], lalu pilih **Salin path → sebagai URL Obsidian**. Lihat [[Menu opsi lain]].
-- Di desktop, klik kanan file di [[Penjelajah file]], lalu pilih **Salin path → sebagai URL Obsidian**.
+- Di desktop, klik kanan file di [[Penjelajah berkas|Penjelajah file]], lalu pilih **Salin path → sebagai URL Obsidian**.
 
 ### Parameter
 
@@ -160,6 +161,29 @@ Tindakan `choose-vault` membuka [[Kelola brankas|pengelola brankas]].
 ### Contoh
 
 - `obsidian://choose-vault`
+
+## Tangkap cepat
+
+Tindakan `capture` membuka [[Tangkap cepat]] di seluler. Memerlukan iOS atau iPadOS 26 atau lebih baru, atau Android 8.0 atau lebih baru.
+
+### Contoh
+
+- `obsidian://capture`
+  Ini membuka Tangkap cepat untuk tangkapan teks menggunakan lokasi tangkapan terakhir yang digunakan.
+- `obsidian://capture?type=text&location=Inbox`
+  Ini membuka Tangkap cepat untuk tangkapan teks ke lokasi tangkapan bernama `Inbox`.
+- `obsidian://capture?type=voice&location=Daily%20Notes`
+  Ini membuka Tangkap cepat dan memulai tangkapan suara ke lokasi tangkapan bernama `Daily Notes`.
+- `obsidian://capture?type=showNewLocation`
+  Ini membuka Tangkap cepat langsung ke formulir lokasi tangkapan baru.
+
+### Parameter
+
+- `type` (opsional) menentukan mode tangkapan.
+  - `type=text` (bawaan) membuka tangkapan teks.
+  - `type=voice` membuka tangkapan suara dan mulai merekam.
+  - `type=showNewLocation` membuka formulir lokasi tangkapan baru.
+- `location` (opsional) nama lokasi tangkapan yang tersimpan. Diabaikan ketika `type=showNewLocation`.
 
 ## Integrasi dengan Hook
 

@@ -21,7 +21,7 @@ Tabulky můžete vytvářet pomocí svislých čar (`|`) k oddělení sloupců a
 
 Ačkoli svislé čáry na obou stranách tabulky jsou volitelné, pro lepší čitelnost se doporučuje je uvádět.
 
-> [!tip] V _živém náhledu_ můžete kliknutím pravým tlačítkem na tabulku přidávat nebo mazat sloupce a řádky. Pomocí kontextového menu je můžete také řadit a přesouvat.
+> [!tip] V _živém náhledu_ můžete kliknutím pravým tlačítkem na tabulku přidávat nebo mazat sloupce a řádky. Pomocí kontextového menu je můžete také řadit a přesouvat. Pro smazání celé tabulky umístěte kurzor do buňky a spusťte příkaz **Tabulka: Smazat tabulku** z [[Paleta příkazů|Palety příkazů]].
 
 Tabulku můžete vložit příkazem **Vložit tabulku** z [[Paleta příkazů|Palety příkazů]] nebo kliknutím pravým tlačítkem a výběrem _Vložit → Tabulka_. Tím získáte základní upravitelnou tabulku:
 

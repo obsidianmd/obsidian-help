@@ -23,17 +23,17 @@ Budete potrebovať oficiálny plugin Obsidian [[Importér]], ktorý môžete [na
 1. Otvorte **[[Nastavenia]]**.
 2. Prejdite na **Komunitné pluginy** a [nainštalujte Importér](obsidian://show-plugin?id=obsidian-importer).
 3. Zapnite plugin Importér.
-4. Otvorte plugin **Importér** pomocou palety príkazov alebo ikony na paneli nástrojov.
+4. Otvorte Importér v Nastaveniach alebo pomocou [[Paleta príkazov|palety príkazov]].
 5. V časti **Formát súboru** vyberte **Evernote (.enex)**.
 6. Vyberte umiestnenie vášho záložného súboru Evernote.
-7. Kliknite na **Importovať** a počkajte, kým sa import nedokončí.
-8. Hotovo!
+7. Vyberte **Importovať**, aby ste skontrolovali vygenerovanú šablónu a zobrazili náhľad príkladov z vašich poznámok.
+8. Znova vyberte **Importovať** a počkajte, kým sa import nedokončí.
 
-## Rozšírené možnosti importu
+## Možnosti importu
 
 ### Zachovanie hierarchie značiek
 
-Export z Evernote nezachováva hierarchiu značiek. Ak chcete zachovať hierarchiu značiek, môžete ich „sploštiť" oddelením pomocou „/". Napríklad, predpokladajme, že máte nasledujúcu štruktúru značiek:
+Export z Evernote nezachováva hierarchiu značiek. Ak chcete zachovať hierarchiu značiek, môžete ich „sploštiť“ oddelením pomocou „/“. Napríklad predpokladajme, že máte nasledujúcu štruktúru značiek:
 
 ```
 ParentTag
@@ -43,7 +43,7 @@ ParentTag
 Aby ste zachovali vzťahy medzi značkami v Obsidian, musíte:
 
 1. Kliknúť pravým tlačidlom myši na ChildTag.
-2. Vybrať „Premenovať."
+2. Vybrať „Premenovať“.
 3. Premenovať ju na `ParentTag/ChildTag`.
 
 ### Spracovanie zásobníkov zápisníkov
@@ -54,6 +54,8 @@ Predpokladajme, že máte zápisník s názvom ```NotebookA``` v zásobníku s n
 
 Výsledkom bude, že skonvertované poznámky sa vygenerujú v priečinku Stack1/NotebookA.
 
-### Ďalšie možnosti
+## Šablóny
 
-Pre pokročilejšie možnosti importu z Evernote môžete tiež skúsiť [import cez Yarle](https://github.com/akosbalasko/yarle).
+Pomocou [[Šablóny importéra|šablón importéra]] môžete podrobne nakonfigurovať spôsob importu dát z Evernote.
+
+![[Šablóny importéra#Premenné]]

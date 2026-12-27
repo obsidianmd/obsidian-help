@@ -19,6 +19,7 @@ Tham số `action` là hành động bạn muốn thực hiện. Các hành đ�
 - `unique` để tạo một ghi chú duy nhất mới.
 - `search` để mở tìm kiếm.
 - `choose-vault` để mở trình quản lý kho.
+- `capture` để mở Ghi lại nhanh (chỉ di động).
 
 > [!warning] Mã hóa
 > Đảm bảo rằng các giá trị của bạn được mã hóa URI đúng cách. Ví dụ, ký tự gạch chéo `/` phải được mã hóa thành `%2F` và ký tự khoảng trắng phải được mã hóa thành `%20`.
@@ -50,9 +51,9 @@ Obsidian có thể tạo URI `open` cho ghi chú đang hoạt động, vì vậy
 
 Bạn có thể sao chép URL Obsidian bằng bất kỳ cách nào sau đây.
 
-- Trong [[Bảng lệnh]], chọn **Sao chép URL Obsidian cho tệp hiện tại**.
+- Trong [[Khay lệnh|Bảng lệnh]], chọn **Sao chép URL Obsidian cho tệp hiện tại**.
 - Trong ghi chú, chọn **Tùy chọn khác** ![[lucide-more-horizontal.svg#icon]], và sau đó chọn **Sao chép đường dẫn → dưới dạng URL Obsidian**. Xem [[Menu tùy chọn khác]].
-- Trên desktop, nhấp chuột phải vào một tệp trong [[Trình khám phá tệp]], và sau đó chọn **Sao chép đường dẫn → dưới dạng URL Obsidian**.
+- Trên desktop, nhấp chuột phải vào một tệp trong [[Trình quản lý tệp|Trình khám phá tệp]], và sau đó chọn **Sao chép đường dẫn → dưới dạng URL Obsidian**.
 
 ### Tham số
 
@@ -158,6 +159,29 @@ Hành động `choose-vault` mở [[Quản lý kho|trình quản lý kho]].
 ### Ví dụ
 
 - `obsidian://choose-vault`
+
+## Ghi lại nhanh
+
+Hành động `capture` mở [[Ghi lại nhanh]] trên di động. Yêu cầu iOS hoặc iPadOS 26 trở lên, hoặc Android 8.0 trở lên.
+
+### Ví dụ
+
+- `obsidian://capture`
+  Lệnh này mở Ghi lại nhanh để ghi lại văn bản bằng vị trí ghi lại được sử dụng gần nhất.
+- `obsidian://capture?type=text&location=Inbox`
+  Lệnh này mở Ghi lại nhanh để ghi lại văn bản vào vị trí ghi lại có tên `Inbox`.
+- `obsidian://capture?type=voice&location=Daily%20Notes`
+  Lệnh này mở Ghi lại nhanh và bắt đầu ghi lại giọng nói vào vị trí ghi lại có tên `Daily Notes`.
+- `obsidian://capture?type=showNewLocation`
+  Lệnh này mở Ghi lại nhanh trực tiếp đến biểu mẫu tạo vị trí ghi lại mới.
+
+### Tham số
+
+- `type` (tùy chọn) xác định chế độ ghi lại.
+  - `type=text` (mặc định) mở ghi lại văn bản.
+  - `type=voice` mở ghi lại giọng nói và bắt đầu ghi âm.
+  - `type=showNewLocation` mở biểu mẫu tạo vị trí ghi lại mới.
+- `location` (tùy chọn) tên của vị trí ghi lại đã lưu. Bị bỏ qua khi `type=showNewLocation`.
 
 ## Tích hợp với Hook
 

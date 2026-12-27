@@ -6,7 +6,7 @@ description: Seznamte se s levým a pravým postranním panelem Obsidianu a nau�
 ---
 Obsidian má dva postranní panely: levý postranní panel a pravý postranní panel. Postranní panely obsahují karty vytvořené pluginy, jako jsou [[Zpětné odkazy]], [[Odchozí odkazy]] a [[Průzkumník souborů]]. Na desktopu můžete také přetáhnout poznámky do postranního panelu, aby zůstaly viditelné vedle hlavního editoru.
 
-Na desktopu a větších tabletech levý postranní panel zahrnuje [[Postranní panel nástrojů]]. Na mobilních zařízeních a menších tabletech jsou postranní panely [[#Otevření skrytých postranních panelů|ve výchozím nastavení sbalené]].
+Na desktopu a větších tabletech může levý postranní panel také zobrazovat [[Postranní panel nástrojů]]. Na mobilních zařízeních a menších tabletech jsou postranní panely [[#Otevření skrytých postranních panelů|ve výchozím nastavení sbalené]].
 
 ## Otevření skrytých postranních panelů
 
@@ -18,9 +18,9 @@ Na desktopu a větších tabletech otevřete sbalený postranní panel výběrem
 
 Na mobilních zařízeních a menších tabletech můžete otevřít skryté postranní panely následujícími způsoby:
 
-- Přejetím doleva nebo doprava
-- Výběrem ikony rozbalení vlevo ![[obsidian-icon-side-bar-left.svg#icon]] (pouze levý postranní panel)
-- Použitím možností *Toggle left* nebo *Toggle right* v [[Paleta příkazů|paletě příkazů]].
+- Přejetím doprava otevřete levý postranní panel, přejetím doleva pravý postranní panel
+- Výběrem ikony rozbalení vlevo ![[obsidian-icon-side-bar-left.svg#icon]] nebo rozbalení vpravo ![[obsidian-icon-side-bar-right.svg#icon]] v horní části obrazovky
+- Použitím možností *Přepnout levý postranní panel* nebo *Přepnout pravý postranní panel* v [[Paleta příkazů|paletě příkazů]].
 
 ## Karty
 
@@ -34,8 +34,8 @@ V každém panelu můžete v daný okamžik vidět pouze jednu kartu. Některé 
 
 Existuje několik způsobů, jak přidat karty do postranních panelů:
 
-- **Zapnutí pluginu**: Mnoho pluginů automaticky vytvoří karty v postranním panelu po zapnutí. Přejděte do **Nastavení → Komunitní pluginy** (nebo **Základní pluginy**) a zapněte plugin pro požadovanou kartu.
-- **Spuštění příkazu**: Použijte [[Paleta příkazů|paletu příkazů]] k vyhledání příkazů, které otevírají konkrétní karty. Například vyhledejte „Zpětné odkazy" nebo „Odchozí odkazy" pro otevření těchto karet.
+- **Zapnutí pluginu**: Mnoho pluginů automaticky vytvoří karty v postranním panelu po zapnutí. Přejděte do **Nastavení → Komunitní pluginy** (nebo **Vestavěné pluginy**) a zapněte plugin pro požadovanou kartu.
+- **Spuštění příkazu**: Použijte [[Paleta příkazů|paletu příkazů]] k vyhledání příkazů, které otevírají konkrétní karty. Například vyhledejte „Zpětné odkazy“ nebo „Odchozí odkazy“ pro otevření těchto karet.
 - **Přetažení poznámky** (pouze desktop): Na desktopu můžete přetáhnout poznámku z [[Průzkumník souborů|průzkumníka souborů]] nebo z karty editoru do postranního panelu a otevřít ji tam.
 
 Pokud jste kartu zavřeli a chcete ji získat zpět, stejné metody ji znovu otevřou.
@@ -58,7 +58,7 @@ Pro připnutí nebo odepnutí karty v postranním panelu přetáhněte kartu do 
 
 Chování připnuté karty v postranním panelu závisí na typu jejího obsahu:
 
-- **Poznámky a základny**: Připnutá karta s poznámkou nebo základnou zůstane na místě. Nové poznámky se otevírají jako samostatné karty v hlavním editoru místo nahrazení připnuté karty.
+- **Poznámky a databáze**: Připnutá karta s poznámkou nebo databází zůstane na místě. Nové poznámky se otevírají jako samostatné karty v hlavním editoru místo nahrazení připnuté karty.
 - **Panely** (jako [[Zpětné odkazy]] nebo [[Odchozí odkazy]]): Připnutý panel zůstává zaměřený na naposledy vybranou poznámku. Výběr jiné poznámky neaktualizuje připnutý panel.
 
 Informace o připínání karet v hlavním editoru naleznete v části [[Karty#Připnutí karty|Připnutí karty]].

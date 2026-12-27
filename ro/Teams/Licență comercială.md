@@ -21,11 +21,11 @@ Obsidian oferă două metode de [achiziție](https://obsidian.md/pricing) a unei
 4. Finalizați procesul de plată.
 5. Cheia dumneavoastră de licență va fi afișată și poate fi activată urmând pașii de mai jos.
 
-Dacă aveți nevoie de o factură pentru această tranzacție, puteți [[Introducere în licențe și plăți#Generate an invoice|genera o factură]].
+Dacă aveți nevoie de o factură pentru această tranzacție, puteți [[Introducere în licențe și plăți#Generează o factură|genera o factură]].
 
 **Achiziție folosind o comandă de achiziție**
 
-Pentru achiziții realizate printr-o comandă de achiziție (PO), contactați [[Ajutor și suport#Contact Obsidian support|asistența Obsidian]].
+Pentru achiziții realizate printr-o comandă de achiziție (PO), contactați [[Ajutor și suport#Contactează asistența Obsidian|asistența Obsidian]].
 
 Comanda dumneavoastră de achiziție trebuie să includă:
 
@@ -51,7 +51,7 @@ Pentru a aplica opțional o licență comercială instalării dumneavoastră Obs
 
 ## Organizații susținătoare
 
-Dacă organizația dumneavoastră a achiziționat cel puțin 25 de licențe comerciale, puteți solicita să fiți prezentați ca [organizație susținătoare](https://obsidian.md/enterprise/). Dacă doriți ca organizația dumneavoastră să fie adăugată sau eliminată de pe pagină, vă rugăm să [[Ajutor și suport#Contact Obsidian support|contactați asistența Obsidian]].
+Dacă organizația dumneavoastră a achiziționat cel puțin 25 de licențe comerciale, puteți solicita să fiți prezentați ca [organizație susținătoare](https://obsidian.md/enterprise/). Dacă doriți ca organizația dumneavoastră să fie adăugată sau eliminată de pe pagină, vă rugăm să [[Ajutor și suport#Contactează asistența Obsidian|contactați asistența Obsidian]].
 
 Logo-ul dumneavoastră trebuie furnizat ca fișier SVG, care umple un pătrat de 32 pe 32 de pixeli, folosind exclusiv culoarea albă, fără culoare de fundal.
 

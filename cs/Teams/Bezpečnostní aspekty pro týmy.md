@@ -68,7 +68,7 @@ Obsidian podporuje [[Dvoufaktorové ověření|dvoufaktorové ověření]] (2FA)
 **Přijmete bezpečnostní posouzení od naší společnosti?**
 Před zvážením provedení bezpečnostního posouzení vyžadujeme minimální částku objednávky. Tato posouzení jsou často časově náročná a nemusí být aplikovatelná na offline aplikace jako Obsidian, protože jsou obvykle zaměřena na cloudové služby.
 
-Tuto požadovanou částku objednávky však můžete obejít souhlasem s platbou zálohy. Pro dotazy ohledně této možnosti kontaktujte [[Nápověda a podpora#Contact Obsidian support|podporu Obsidian]].
+Tuto požadovanou částku objednávky však můžete obejít souhlasem s platbou zálohy. Pro dotazy ohledně této možnosti kontaktujte [[Nápověda a podpora#Kontaktování podpory Obsidian|podporu Obsidian]].
 
 **Máte nějaké uznávané certifikace související s informační bezpečností nebo standardy kvality, jako jsou ISO27001, NIST, COBIT nebo jiné certifikace ISO či CSA?**
 V současné době ne. Je to něco, co možná prozkoumáme v budoucnu, ale prozatím se zaměřujeme na naše [bezpečnostní audity](https://obsidian.md/security).

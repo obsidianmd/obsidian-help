@@ -7,10 +7,10 @@ Obsidian vám umožňuje jednoducho migrovať vaše poznámky z Roam Research po
 
 ## Export vašich dát z Roam Research
 
-1. V Roam Research kliknite na **Ďalšie akcie** ( `•••` ) v pravom hornom rohu a potom vyberte **Export All**.
+1. V Roam Research kliknite na **Ďalšie akcie** ( `•••` ) v pravom hornom rohu a potom vyberte **Exportovať všetko**.
    
    ![[Roam-exporting.png#interface]]
-2. V **Export Format** vyberte "JSON" a potom kliknite na **Export All** na stiahnutie archívu s vašimi poznámkami.
+2. V časti **Formát exportu** vyberte "JSON" a potom vyberte **Exportovať všetko** na stiahnutie archívu s vašimi poznámkami.
 
 ## Import vašich dát z Roam Research do Obsidian
 
@@ -19,12 +19,18 @@ Budete potrebovať oficiálny plugin Obsidian [[Importér]], ktorý môžete [na
 1. Otvorte **[[Nastavenia]]**.
 2. Prejdite na **Komunitné pluginy** a [nainštalujte Importér](obsidian://show-plugin?id=obsidian-importer).
 3. Zapnite plugin Importér.
-4. Otvorte plugin **Importér** pomocou palety príkazov alebo ikony na paneli nástrojov.
+4. Otvorte Importér v nastaveniach alebo pomocou [[Paleta príkazov|palety príkazov]].
 5. V časti **Formát súboru** vyberte **Roam Research (.json).**
 6. Vyberte umiestnenie vášho `.json` súboru.
 7. V časti **Výstupný priečinok** vyberte, kam sa majú vaše súbory importovať.
 8. Ak chcete importovať aj prílohy, zapnite **Stiahnuť všetky prílohy**.
-9. Kliknite na **Importovať** a počkajte, kým sa import dokončí.
-10. Hotovo!
+9. Vyberte **Importovať**, aby ste si mohli skontrolovať vygenerovanú šablónu a pozrieť si ukážky z vašich stránok.
+10. Znova vyberte **Importovať** a počkajte, kým sa import dokončí.
 
 ![[Roam-Importer-importing.png]]
+
+## Šablóny
+
+Pomocou [[Šablóny importéra|šablón importéra]] môžete úplne prispôsobiť spôsob importu vašich dát z Roam Research.
+
+![[Šablóny importéra#Premenné]]

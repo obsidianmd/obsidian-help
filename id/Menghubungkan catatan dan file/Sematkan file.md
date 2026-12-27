@@ -20,7 +20,7 @@ Untuk menyematkan catatan:
 ![[Tautan internal]]
 ```
 
-Anda juga dapat menyematkan [[Tautan internal#Tautan ke judul dalam catatan|judul]] dan [[Tautan internal#Tautan ke blok dalam catatan|blok]] tertentu.
+Anda juga dapat menyematkan [[Tautan internal#Menautkan ke judul dalam catatan|judul]] dan [[Tautan internal#Menautkan ke blok dalam catatan|blok]] tertentu.
 
 ```md
 ![[Tautan internal#^b15695]]
@@ -57,6 +57,16 @@ Anda juga dapat menyematkan gambar yang dihosting secara eksternal menggunakan t
 ```
 
 ![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
+
+### Membalikkan warna gambar dalam mode gelap
+
+Tambahkan `#invert` ke tujuan tautan untuk membalikkan warna gambar dalam mode gelap. Ini menjaga tinta hitam pada latar belakang transparan tetap terbaca, seperti pada gambar atau diagram.
+
+```md
+![[Drawing.png#invert]]
+```
+
+Untuk juga mengatur lebar, tambahkan setelah `#invert`. Misalnya, `![[Drawing.png#invert|300]]`.
 
 ## Menyematkan file audio di catatan
 
@@ -109,7 +119,7 @@ Untuk menyematkan [[Canvas|kanvas]]:
 
 ## Menyematkan daftar di catatan
 
-Untuk menyematkan daftar dari catatan lain, pertama tambahkan [[Tautan internal#Tautan ke blok dalam catatan|identifikasi blok]] ke daftar Anda:
+Untuk menyematkan daftar dari catatan lain, pertama tambahkan [[Tautan internal#Menautkan ke blok dalam catatan|identifikasi blok]] ke daftar Anda:
 
 ```md
 

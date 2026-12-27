@@ -19,9 +19,7 @@ Työpöytäversiossa voit myös napsauttaa muistiinpanon välilehteä hiiren oik
 
 ### Näkymä ja asettelu
 
-- **Tiedoston paluulinkit** näyttää muistiinpanon paluulinkit suoraan muistiinpanon sisällä. Vaatii Paluulinkit-lisäosan. Katso [[Paluulinkit#Näytä paluulinkit muistiinpanossa|Näytä paluulinkit muistiinpanossa]].
-- **Lukunäkymä** ja **Lähdekoodi** muuttavat muistiinpanon ulkoasua ja muokkaustapaa. Katso [[Näkymät ja muokkaustila]].
-- **Jaa näkymä oikealle** ja **Jaa näkymä alas** avaavat muistiinpanon uuteen ruutuun. Katso [[Välilehdet]].
+- **Luku** ja **Lähdekoodi** muuttavat muistiinpanon ulkoasua ja muokkaustapaa. Katso [[Näkymät ja muokkaustila]].
 - **Avaa uudessa ikkunassa** avaa muistiinpanon omaan ikkunaansa. Katso [[Irtoikkunat]].
 
 ### Muistiinpanon hallinta
@@ -29,16 +27,16 @@ Työpöytäversiossa voit myös napsauttaa muistiinpanon välilehteä hiiren oik
 - **Muuta nimeä...** muuttaa muistiinpanon nimen. Katso [[Muistiinpanojen hallinta#Muuta muistiinpanon nimeä|Muuta muistiinpanon nimeä]].
 - **Siirrä tiedosto...** siirtää muistiinpanon toiseen kansioon. Katso [[Tiedostoselain]].
 - **Kirjanmerkki...** lisää muistiinpanon kirjanmerkkeihin. Vaatii Kirjanmerkit-lisäosan. Katso [[Kirjanmerkit#Lisää kirjanmerkki|Lisää kirjanmerkki]].
-- **Yhdistä tiedostoon...** yhdistää muistiinpanon toiseen muistiinpanoon. Vaatii Muistiinpanojen koostin -lisäosan. Katso [[Muistiinpanojen koostin#Yhdistä muistiinpanoja|Yhdistä muistiinpanoja]].
+- **Yhdistä tiedostoon...** yhdistää muistiinpanon toiseen muistiinpanoon. Vaatii Muistiinpanojen koostin -lisäosan. Katso [[Muistiinpanojen koostin#Muistiinpanojen yhdistäminen|Yhdistä muistiinpanoja]].
 - **Julkaise nykyinen tiedosto** julkaisee muistiinpanon sivustollesi. Vaatii Obsidian Publishin.
 - **Kopioi Publish-osoite** kopioi julkaistun muistiinpanon osoitteen. Vaatii Obsidian Publishin.
 - **Lisää tiedostolle määre** lisää määreen muistiinpanoon. Katso [[Määreet]].
-- **Vie PDF...** tallentaa muistiinpanon PDF-tiedostona. Katso [[PDF-tiedostot#Vie muistiinpano PDF-tiedostoksi|Vie muistiinpano PDF-tiedostoksi]].
+- **Vie PDF...** tallentaa muistiinpanon PDF-tiedostona. Katso [[PDF-tiedostot#Muistiinpanon vieminen PDF-muotoon|Vie muistiinpano PDF-tiedostoksi]].
 - **Poista tiedosto** poistaa muistiinpanon. Katso [[Muistiinpanojen hallinta#Poista muistiinpano|Poista muistiinpano]].
 
 ### Etsi
 
-- **Etsi...** ja **Korvaa...** hakevat muistiinpanosta tekstiä ja korvaavat sen. Katso [[Etsi ja korvaa]].
+- **Etsi muistiinpanosta** hakee muistiinpanosta tekstiä ja voi korvata sen. Katso [[Etsi ja korvaa]].
 
 ### Polut, historia ja linkkinäkymät
 
@@ -57,9 +55,17 @@ Työpöytäversiossa voit myös napsauttaa muistiinpanon välilehteä hiiren oik
 Napsauta välilehteä hiiren oikealla painikkeella nähdäksesi kaikki yllä olevat kohdat sekä nämä lisäkohdat.
 
 - **Sulje** sulkee välilehden.
+- **Jaa näkymä oikealle** ja **Jaa näkymä alas** avaavat muistiinpanon uuteen ruutuun. Katso [[Välilehdet#Jaa välilehtiryhmä|Jaa välilehtiryhmä]].
 - **Kiinnitä** kiinnittää välilehden. Katso [[Välilehdet#Kiinnitä välilehti|Kiinnitä välilehti]].
 - **Kytke vieritys välilehteen...** linkittää välilehden näkymään, kuten lähiverkkoon tai sisällysluetteloon, jolloin kyseinen näkymä seuraa tätä välilehteä.
 - **Siirrä uuteen ikkunaan** siirtää välilehden omaan ikkunaansa.
+
+### Marginaalivalikko
+
+Napsauta muistiinpanon vieressä olevaa tyhjää marginaalia hiiren oikealla painikkeella muuttaaksesi muistiinpanon näyttötapaa.
+
+- **Luettava rivin pituus** ja **Rivinumerot** muuttavat asetuksen jokaiselle muistiinpanolle. **Rivinumerot** näkyy vain muokatessa.
+- **Otsikko asiakirjassa**, **Määreet** ja **Paluulinkit** näyttävät tai piilottavat kyseisen osan muistiinpanosta nykyisessä välilehdessä muuttamatta asetuksiasi. **Määreet** ei näy lähdekooditilassa, ja **Paluulinkit** vaatii Paluulinkit-lisäosan. Katso [[Paluulinkit#Paluulinkkien näyttäminen muistiinpanossa|Näytä paluulinkit muistiinpanossa]].
 
 ## Mobiili
 
@@ -67,12 +73,12 @@ Mobiilissa valitse muistiinpanossa **Lisää vaihtoehtoja**. Valikko yhdistää 
 
 Nämä kohdat toimivat samoin kuin työpöydällä.
 
-- **Lukunäkymä** ja **Lähdekoodi**
+- **Luku** ja **Lähdekoodi**
 - **Muuta nimeä...**
 - **Siirrä tiedosto...**
 - **Yhdistä tiedostoon...**
 - **Lisää tiedostolle määre**
-- **Etsi...** ja **Korvaa...**
+- **Etsi muistiinpanosta**
 - **Kopioi polku** vaihtoehtoineen **Kopioi Obsidian-osoite** ja **holvikansiosta**
 - **Avaa versiohistoria**
 - **Avaa linkkinäkymä**
@@ -81,6 +87,7 @@ Nämä kohdat toimivat samoin kuin työpöydällä.
 
 Mobiilivalikossa on myös nämä kohdat.
 
-- **Sulje** sulkee muistiinpanon.
-- **Kiinnitä** kiinnittää välilehden.
-- **Jaa** jakaa muistiinpanon. iOS:ssä tämä avaa jakovalikon.
+- **Kopioi Markdown-muodossa** kopioi koko muistiinpanon, mukaan lukien sen määreet.
+- **Jaa** jakaa muistiinpanon laitteesi jakovalikon kautta.
+
+Voit sulkea tai kiinnittää välilehden puhelimessa välilehdenvaihdin-näkymässä. Katso [[Navigointi#Navigointipalkki|Navigointipalkki]].

@@ -4,7 +4,7 @@ publish: true
 mobile: true
 description: Táto stránka vysvetľuje nastavenia synchronizácie a pomôže vám pri výbere súborov na synchronizáciu.
 ---
-Keď [[Plány a limity úložiska#Vytvorenie nového vzdialeného trezora|vytvoríte vzdialený trezor]] a [[Nastavenie Obsidian Sync#Pripojenie k vzdialenému trezoru|pripojíte sa k nemu]], základný plugin Sync sa stane miestom na správu vášho vzdialeného trezora.
+Keď [[Plány a limity úložiska#Vytvorenie nového vzdialeného trezoru|vytvoríte vzdialený trezor]] a [[Nastavenie Obsidian Sync#Pripojenie k vzdialenému trezoru|pripojíte sa k nemu]], základný plugin Sync sa stane miestom na správu vášho vzdialeného trezora.
 
 ## Nastavenia Sync
 
@@ -33,7 +33,7 @@ Zobrazuje ukazovateľ priebehu, koľko úložného priestoru synchronizácie sa 
 > Aktualizácia aktuálneho využitia môže trvať až 30 minút kvôli spracovaniu na strane servera.
 
 **Kontaktovať podporu**
-Poskytuje pokyny, ako [[Nápoveda a podpora#Kontaktovanie podpory Obsidian|kontaktovať podporu Obsidian]], vrátane možností **Kopírovať ladiace informácie** a **Emailová podpora**.
+Poskytuje pokyny, ako [[Nápoveda a podpora#Kontaktovať podporu Obsidian|kontaktovať podporu Obsidian]], vrátane možností **Kopírovať ladiace informácie** a **Emailová podpora**.
 
 ### Riešenie konfliktov
 

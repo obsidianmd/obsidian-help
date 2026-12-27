@@ -15,8 +15,8 @@ original=Aliases
 translation=Pseudonime
 
 [file.android]
-original=Obsidian for Android
-translation=Obsidian pentru Android
+original=Android
+translation=Android
 
 [file.appearance]
 original=Appearance
@@ -97,6 +97,10 @@ translation=Module comunitare
 [file.configuration-folder]
 original=Configuration folder
 translation=Directorul de configurare
+
+[file.connectors]
+original=Connectors
+translation=Conectori
 
 [file.create-note]
 original=Create your first note
@@ -267,8 +271,12 @@ original=Download and install Obsidian
 translation=Descarcă și instalează Obsidian
 
 [file.ios]
-original=Obsidian for iOS and iPadOS
-translation=Obsidian pentru iOS și iPadOS
+original=iOS and iPadOS
+translation=iOS și iPadOS
+
+[file.keyboard]
+original=Keyboard
+translation=Tastatură
 
 [file.language]
 original=Language settings
@@ -301,6 +309,10 @@ translation=Meniul Mai multe opțiuni
 [file.multiple-cursors]
 original=Multiple cursors
 translation=Cursoare multiple
+
+[file.navigation]
+original=Navigation
+translation=Navigare
 
 [file.obsidian]
 original=About Obsidian
@@ -514,6 +526,10 @@ translation=Previzualizări pentru rețele sociale
 original=Troubleshoot Obsidian Publish
 translation=Depanează Obsidian Publish
 
+[file.quick-capture]
+original=Quick capture
+translation=Captură rapidă
+
 [file.refunds]
 original=Refund policy
 translation=Politica de rambursare
@@ -537,6 +553,10 @@ translation=Seif sandbox
 [file.settings]
 original=Settings
 translation=Setări
+
+[file.share-sheet]
+original=Share sheet
+translation=Foaie de partajare
 
 [file.sidebar]
 original=Sidebar
@@ -722,6 +742,10 @@ translation=Depanează Web Clipper
 original=Variables
 translation=Variabile
 
+[file.widgets]
+original=Widgets
+translation=Widgeturi
+
 [file.workspace]
 original=Workspace
 translation=Spațiu de lucru
@@ -777,6 +801,10 @@ translation=Licențe și plăți
 [folder.Linking notes and files]
 original=Linking notes and files
 translation=Legarea notițelor și fișierelor
+
+[folder.Mobile]
+original=Mobile
+translation=Mobil
 
 [folder.Obsidian]
 original=Obsidian

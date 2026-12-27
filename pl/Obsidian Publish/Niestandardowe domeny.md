@@ -1,9 +1,9 @@
 ---
 permalink: publish/domains
 mobile: true
-description: Możesz skonfigurować własną domenę lub subdomenę dla swojej strony Obsidian Publish.
+description: Możesz skonfigurować własną domenę lub subdomenę dla swojej witryny Obsidian Publish.
 ---
-Możesz skonfigurować niestandardową domenę lub subdomenę dla swojej strony [[Wprowadzenie do Obsidian Publish|Obsidian Publish]].
+Możesz skonfigurować niestandardową domenę lub subdomenę dla swojej witryny [[Wprowadzenie do Obsidian Publish|Obsidian Publish]].
 
 > [!warning] Ostrzeżenie
 > W tej chwili obsługujemy konfigurację niestandardowych domen wyłącznie za pomocą następujących metod:
@@ -17,14 +17,14 @@ Możesz skonfigurować niestandardową domenę lub subdomenę dla swojej strony 
 
 Najłatwiejszym sposobem skonfigurowania niestandardowej domeny lub subdomeny jest utworzenie konta [CloudFlare](https://cloudflare.com) i pozwolenie CloudFlare na zarządzanie DNS twojej domeny.
 
-Poniższe kroki opisują użycie CloudFlare do konfiguracji niestandardowej domeny dla twojej strony Obsidian Publish, zarówno z użyciem domeny głównej (`mysite.com`), jak i subdomeny (`notes.mysite.com`).
+Poniższe kroki opisują użycie CloudFlare do konfiguracji niestandardowej domeny dla twojej witryny Obsidian Publish, zarówno z użyciem domeny głównej (`mysite.com`), jak i subdomeny (`notes.mysite.com`).
 
 > [!important] Ważne
 > CloudFlare jest **jedynym oficjalnie obsługiwanym operatorem** do konfiguracji niestandardowych domen. Zastosowanie poniższych instrukcji z innymi operatorami prawdopodobnie nie zadziała.
 
 **CloudFlare:**
 
-1. Otwórz Cloudflare dla domeny, na której chcesz hostować swoją stronę Publish, np. `mysite.com`, nawet jeśli chcesz użyć subdomeny takiej jak `notes.mysite.com`.
+1. Otwórz Cloudflare dla domeny, na której chcesz hostować swoją witrynę Publish, np. `mysite.com`, nawet jeśli chcesz użyć subdomeny takiej jak `notes.mysite.com`.
 2. Przejdź do **DNS** i kliknij **Add Record**.
 3. Wybierz **CNAME**.
 4. W polu **name** wpisz swoją domenę lub subdomenę, na przykład `notes.mysite.com`.
@@ -45,9 +45,9 @@ Poniższe kroki opisują użycie CloudFlare do konfiguracji niestandardowej dome
 
 1. Otwórz Obsidian na swoim komputerze.
 2. Otwórz [[Paleta poleceń|paletę poleceń]] i uruchom **Publikowanie: Opublikuj zmiany...**.
-3. W sekcji **Opublikuj zmiany** wybierz **Zmień ustawienia strony** ![[lucide-cog.svg#icon]].
+3. W sekcji **Opublikuj zmiany** wybierz **Zmień ustawienia witryny** ![[lucide-cog.svg#icon]].
 4. Obok **Własna domena** wybierz **Skonfiguruj**.
-5. W polu **Własny URL** wpisz adres URL swojej domeny lub subdomeny. Upewnij się, że nie wpisujesz `www.` w polu niestandardowego URL.
+5. W polu **Własny URL** wpisz adres URL swojej domeny lub subdomeny. Upewnij się, że nie wpisujesz `www.` w polu **Własny URL**.
 
 > [!note] Uwaga
 > Jeśli konfiguracja niestandardowej domeny kończy się pętlą przekierowań, prawdopodobnie tryb szyfrowania w CloudFlare został ustawiony na "Flexible" zamiast "Full".
@@ -56,11 +56,11 @@ Poniższe kroki opisują użycie CloudFlare do konfiguracji niestandardowej dome
 
 Możesz również skonfigurować SSL/TLS dla swojej niestandardowej domeny, używając własnego serwera WWW.
 
-Jeśli już hostujesz stronę internetową pod swoją domeną lub subdomeną, możesz również użyć tej opcji i skonfigurować swoją stronę tak, aby wczytywała stronę Obsidian Publish pod określoną ścieżką URL, zamiast hostować pełną stronę.
+Jeśli już hostujesz stronę internetową pod swoją domeną lub subdomeną, możesz również użyć tej opcji i skonfigurować swoją witrynę tak, aby wczytywała witrynę Obsidian Publish pod określoną ścieżką URL, zamiast hostować pełną witrynę.
 
-Przekieruj (proxy) wszystkie żądania pod tą ścieżką URL do `https://publish.obsidian.md/serve?url=mysite.com/my-notes/...` i skonfiguruj opcje strony w Obsidian na tę samą ścieżkę URL, ustawiając **Własny URL** na `mysite.com/my-notes`.
+Przekieruj (proxy) wszystkie żądania pod tą ścieżką URL do `https://publish.obsidian.md/serve?url=mysite.com/my-notes/...` i skonfiguruj opcje witryny w Obsidian na tę samą ścieżkę URL, ustawiając **Własny URL** na `mysite.com/my-notes`.
 
-Możesz również skonfigurować Obsidian Publish jako sub-URL strony, którą posiadasz. Na przykład `https://mysite.com/my-notes/`. Aby to osiągnąć, musisz hostować własny serwer i przekierować (proxy) wszystkie żądania do naszego serwera pod adresem `https://publish.obsidian.md/`.
+Możesz również skonfigurować Obsidian Publish jako sub-URL witryny, którą posiadasz. Na przykład `https://mysite.com/my-notes/`. Aby to osiągnąć, musisz hostować własny serwer i przekierować (proxy) wszystkie żądania do naszego serwera pod adresem `https://publish.obsidian.md/`.
 
 Poniższe przykłady konfiguracji proxy nie są wyczerpujące, ale przedstawiają popularne metody tej implementacji.
 
@@ -175,12 +175,12 @@ http:
 
 ### Obsługiwane nagłówki HTTP X-Headers
 
-Jeśli twoja usługa proxy nie pozwala na ścieżki zapytań, możesz użyć `https://publish.obsidian.md/` z niestandardowym nagłówkiem `x-obsidian-custom-domain` ustawionym na adres URL twojej strony `mysite.com/my-subpath`.
+Jeśli twoja usługa proxy nie pozwala na ścieżki zapytań, możesz użyć `https://publish.obsidian.md/` z niestandardowym nagłówkiem `x-obsidian-custom-domain` ustawionym na adres URL twojej witryny `mysite.com/my-subpath`.
 
-## Przekierowanie starej strony na niestandardową domenę
+## Przekierowanie starej witryny na niestandardową domenę
 
-Jeśli chcesz przekierować odwiedzających ze starej strony `publish.obsidian.md` na nową niestandardową domenę, włącz opcję **Przekierowuj na własną domenę** podczas konfigurowania niestandardowej domeny.
+Jeśli chcesz przekierować odwiedzających ze starej witryny `publish.obsidian.md` na nową niestandardową domenę, włącz opcję **Przekierowuj na własną domenę** podczas konfigurowania niestandardowej domeny.
 
 ## Rozwiązywanie problemów
 
-Po skonfigurowaniu niestandardowej domeny, jeśli wcześniej odwiedzałeś swoją stronę za pomocą łącza `https://publish.obsidian.md/slug`, może być konieczne wyczyszczenie pamięci podręcznej przeglądarki, aby niektóre elementy (takie jak czcionki, grafy lub dostęp chroniony hasłem) działały poprawnie. Jest to spowodowane ograniczeniami bezpieczeństwa między domenami narzucanymi przez nowoczesne przeglądarki. Dobra wiadomość jest taka, że czytelnicy twojej strony nie powinni nigdy napotkać tego problemu, jeśli pozwolisz odwiedzającym korzystać wyłącznie z twojej niestandardowej domeny.
+Po skonfigurowaniu niestandardowej domeny, jeśli wcześniej odwiedzałeś swoją witrynę za pomocą łącza `https://publish.obsidian.md/slug`, może być konieczne wyczyszczenie pamięci podręcznej przeglądarki, aby niektóre elementy (takie jak czcionki, grafy lub dostęp chroniony hasłem) działały poprawnie. Jest to spowodowane ograniczeniami bezpieczeństwa między domenami narzucanymi przez nowoczesne przeglądarki. Dobra wiadomość jest taka, że czytelnicy twojej witryny nie powinni nigdy napotkać tego problemu, jeśli pozwolisz odwiedzającym korzystać wyłącznie z twojej niestandardowej domeny.

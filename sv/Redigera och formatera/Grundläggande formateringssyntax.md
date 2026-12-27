@@ -51,7 +51,7 @@ Som standard i Obsidian skapar ett tryck på `Enter` en ny rad i din anteckning,
 > [!question]- Varför skapar inte flera `Enter`-tryckningar fler radbrytningar i läsvy?
 > I Markdown ignoreras ett enskilt `Enter`, och flera på varandra följande `Enter`-tryckningar resulterar i bara ett nytt stycke. Detta beteende följer Markdowns regel för mjuk radbrytning, där extra tomma rader inte genererar ytterligare radbrytningar eller stycken — de fälls ihop till en enda styckebrytning. Så här hanterar Markdown text som standard, vilket säkerställer att stycken flödar naturligt utan oväntade brytningar.
 
-Obsidian inkluderar en inställning för **[[Inställningar#Stränga radbyten|Stränga radbyten]]**, som gör att Obsidian följer Markdowns standardspecifikation för radbrytningar.
+Obsidian inkluderar en inställning för **[[Inställningar#Strikta radbyten|Stränga radbyten]]**, som gör att Obsidian följer Markdowns standardspecifikation för radbrytningar.
 
 För att aktivera den här funktionen:
 

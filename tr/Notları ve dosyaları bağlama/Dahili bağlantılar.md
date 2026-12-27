@@ -10,7 +10,7 @@ _Dahili bağlantılar_ kullanarak notlarınızdan notlara, eklere ve diğer dosy
 
 Obsidian, bir dosyayı yeniden adlandırdığınızda kasanızdaki dahili bağlantıları otomatik olarak güncelleyebilir. Bunun yerine onay istenmesini tercih ediyorsanız, aşağıdaki ayarı devre dışı bırakabilirsiniz:
 
-**[[Ayarlar]]** → **[[Ayarlar#Dosyalar & Linkler|Dosyalar & Linkler]]** → **[[Ayarlar#Bağlantıları hep güncelle|Bağlantıları hep güncelle]]**.
+**[[Ayarlar]]** → **[[Ayarlar#Dosyalar ve bağlantılar|Dosyalar & Linkler]]** → **[[Ayarlar#Dahili bağlantıları otomatik olarak güncelle|Bağlantıları hep güncelle]]**.
 
 ## Dahili bağlantılar için desteklenen biçimler
 
@@ -49,6 +49,8 @@ Düzenleyici görünümündeyken bir bağlantı oluşturmak için aşağıdaki y
 - Düzenleyicide `[[` yazın ve ardından bağlantı oluşturmak istediğiniz dosyayı seçin.
 - Düzenleyicide bir metin seçin ve ardından `[[` yazın.
 - [[Komut Paleti]]'ni açın ve ardından Dahili link ekle'yi seçin.
+
+Bir bağlantıyı yeniden kullanmak için bağlantıya sağ tıklayın ve **Bağlantıyı kopyala** seçeneğini seçin. Kopyalanan bağlantı, kasanızın bağlantı biçimini kullanır.
 
 [[Kabul edilen dosya biçimleri|Kabul edilen dosya biçimlerinden]] herhangi birine bağlantı verebilirsiniz, ancak Markdown dışındaki dosya biçimlerine bağlantılar `[[Şekil 1.png]]` gibi bir dosya uzantısı içermelidir.
 

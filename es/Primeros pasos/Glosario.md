@@ -21,7 +21,7 @@ Un **comando** es una acción que puede realizarse seleccionándola desde la [[P
 
 ## Metadatos iniciales
 
-Los metadatos iniciales son una forma de definir [[#propiedad|propiedades]] añadiendo [YAML](https://yaml.org/) o [JSON](https://www.json.org/) al inicio de la nota. Consulta también [[Propiedades#Formato de propiedad|Formato de propiedad]].
+Los metadatos iniciales son una forma de definir [[#propiedad|propiedades]] añadiendo [YAML](https://yaml.org/) o [JSON](https://www.json.org/) al inicio de la nota. Consulta también [[Propiedades#Formato de propiedades|Formato de propiedad]].
 
 ## Grafo
 

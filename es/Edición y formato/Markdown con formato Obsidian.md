@@ -31,8 +31,8 @@ Obsidian es compatible con [CommonMark](https://commonmark.org/), [GitHub Flavor
 | `^id`           | [[Enlaces internos#Enlazar a un bloque en una nota\|Definir un bloque]]          |
 | `[^id]`         | [[Sintaxis de formato básico#Notas al pie\|Notas al pie]]                        |
 | `%%Texto%%`     | [[Sintaxis de formato básico#Comentarios\|Comentarios]]                          |
-| `~~Texto~~`     | [[Sintaxis de formato básico#Negrita, cursiva, resaltados\|Tachado]]             |
-| `==Texto==`     | [[Sintaxis de formato básico#Negrita, cursiva, resaltados\|Resaltados]]          |
+| `~~Texto~~`     | [[Sintaxis de formato básico#Negrita, cursiva, resaltado\|Tachado]]             |
+| `==Texto==`     | [[Sintaxis de formato básico#Negrita, cursiva, resaltado\|Resaltados]]          |
 | `` ``` ``       | [[Sintaxis de formato básico#Bloques de código\|Bloques de código]]              |
 | `- [ ]`         | [[Sintaxis de formato básico#Listas de tareas\|Tarea incompleta]]                |
 | `- [x]`         | [[Sintaxis de formato básico#Listas de tareas\|Tarea completada]]                |

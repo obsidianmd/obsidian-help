@@ -5,27 +5,27 @@ aliases:
 cssclasses:
   - soft-embed
 ---
-使用 [[迁移助手|Importer 插件]]，你可以轻松将 Evernote 中的笔记迁移至 Obsidian。这将把你 Evernote 中的笔记转换成 Markdown 文件，从而让这些数据能被 Obsidian 等一系列软件读取和应用。
+使用 [[迁移助手|迁移助手插件]]，你可以轻松将 Evernote 中的笔记迁移至 Obsidian。这会将你的 Evernote 数据转换成可长期使用的 Markdown 文件，你可以在 Obsidian 和许多其他应用中使用这些文件。
 
 ## 从 Evernote 导出数据
 
-这需要使用 Evernote 的 `.enex` 导出文件。
+Obsidian 使用 Evernote 导出格式的 `.enex` 文件。
 
 你可以在 [Evernote 官网](https://help.evernote.com/hc/en-us/articles/209005557-Export-notes-and-notebooks-as-ENEX-or-HTML)找到关于 Evernote 导出数据的说明。这种方法允许你在桌面客户端中导出整个笔记本。
 
 1. 进入笔记本界面。
 2. 点击**更多操作**（ `•••` ），选择**导出笔记本...**。
 3. 选择**ENEX**作为文件格式。
-4. 选择`.enex`导出文件的位置。
+3. 选择`.enex`导出文件的位置。
 
 ## 将 Evernote 数据导入 Obsidian
 
-你需要使用 Obsidian 官方的 [[迁移助手|Importer 插件]]，你可以[在这里安装它](obsidian://show-plugin?id=obsidian-importer)。
+你需要使用 Obsidian 官方的 [[迁移助手]]插件，你可以[在这里安装它](obsidian://show-plugin?id=obsidian-importer)。
 
 1. 打开**[[设置]]**。
-2. 进入**社区插件市场**，[安装 Importer](obsidian://show-plugin?id=obsidian-importer)。
-3. 启用 Importer 插件。
-4. 使用命令面板或功能区按钮打开 **Importer** 插件。
+2. 进入**社区插件市场**，[安装迁移助手](obsidian://show-plugin?id=obsidian-importer)。
+3. 启用迁移助手插件。
+4. 在设置中或通过[[命令面板]]打开迁移助手。
 5. 在**文件格式**下选择**Evernote (.enex)**。
 6. 选择你的 Evernote 备份文件位置。
 7. 点击**导入**，查看生成的模板并预览笔记示例。
@@ -35,7 +35,7 @@ cssclasses:
 
 ### 保留标签层次结构
 
-Evernote 导出文件时不会保留标签的层次结构。为了保留标签层次结构，你可以在标签中使用 "/" 分隔符。例如，假设你有以下标签结构：
+Evernote 导出文件时不会保留标签的层次结构。为了保留标签层次结构，你可以用 "/" 将各级标签拼接成一个扁平的标签名称。例如，假设你有以下标签结构：
 
 ```
 父标签
@@ -50,14 +50,14 @@ Evernote 导出文件时不会保留标签的层次结构。为了保留标签�
 
 ### 处理笔记本组
 
-由于导出仅限于单个笔记本，导出文件缺乏有关笔记本层级的信息。不过，Importer 可以识别 enex 文件名中的规则，以根据笔记本层级重新创建文件夹。
+由于导出仅限于单个笔记本，默认的导出文件缺乏有关笔记本组的信息。不过，迁移助手可以识别 enex 文件名中的规则，将笔记本组重新创建为文件夹。
 
-假设你有一个名为```笔记本A```的笔记本，它位于名为```笔记本组1```的层级中，你可以通过将 enex 文件重命名为```笔记本组1@@@笔记本A```来重新创建笔记本组。
+假设你有一个名为```笔记本A```的笔记本，它位于名为```笔记本组1```的笔记本组中，你可以通过将 enex 文件重命名为```笔记本组1@@@笔记本A```来重新创建笔记本组。
 
 这样转换后的笔记会生成在 笔记本组1/笔记本A 文件夹内。
 
 ## 模板
 
-使用 [[导入器模板|Importer 模板]]来完全配置 Evernote 数据的导入方式。
+使用 [[导入器模板]]来完全配置 Evernote 数据的导入方式。
 
-![[导入器模板#Variables]]
+![[导入器模板#变量]]

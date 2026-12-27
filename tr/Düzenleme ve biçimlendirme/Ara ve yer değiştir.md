@@ -8,15 +8,15 @@ Etkin not içinde arama yapmak için bul ve değiştir özelliğini kullanın. K
 
 ## Bul ve değiştir'i açma
 
-- Etkin notta metin bulmak için [[Komut Paleti]]'ni açın ve **Geçerli dosyada ara** seçeneğini belirleyin.
-- Etkin notta metin bulup değiştirmek için komut paletinden **Geçerli dosyada ara ve değiştir** seçeneğini belirleyin.
-- Ayrıca notta **Daha fazla seçenek** ![[lucide-more-horizontal.svg#icon]] simgesini ve ardından **Bul...** veya **Değiştir...** seçeneğini belirleyebilirsiniz. Bkz. [[Daha fazla seçenek menüsü]].
+- Etkin notta metin bulmak için [[Komut Paleti]]'ni açın ve **Görünümde bul** seçeneğini belirleyin.
+- Etkin notta metin bulup değiştirmek için komut paletinden **Notta bul ve değiştir** seçeneğini belirleyin.
+- Ayrıca notta **Daha fazla seçenek** ![[lucide-more-horizontal.svg#icon]] simgesini ve ardından **Notta bul** seçeneğini belirleyebilirsiniz. Oradan metin değiştirmek için bul çubuğundaki **Bul ve değiştir** seçeneğini veya mobilde **Bul veya değiştir** seçeneğini belirleyin. Bkz. [[Daha fazla seçenek menüsü]].
 
 > [!tip]- Klavye kısayolları
 > Bunlar varsayılan klavye kısayollarıdır.
 >
-> - **Geçerli dosyada ara** için `Ctrl+F` (Windows ve Linux) veya `Command+F` (macOS).
-> - **Geçerli dosyada ara ve değiştir** için `Ctrl+H` (Windows ve Linux) veya `Command+Option+F` (macOS).
+> - **Görünümde bul** için `Ctrl+F` (Windows ve Linux) veya `Command+F` (macOS).
+> - **Notta bul ve değiştir** için `Ctrl+H` (Windows ve Linux) veya `Command+Option+F` (macOS).
 >
 > Bunları [[Kısayol tuşları]] bölümünden değiştirebilirsiniz.
 
@@ -26,6 +26,8 @@ Etkin not içinde arama yapmak için bul ve değiştir özelliğini kullanın. K
 2. Aramak istediğiniz metni girin.
 3. Eşleşmeler arasında gezinmek için **Önceki** veya **Sonraki** seçeneğini belirleyin.
 4. Etkin nottaki tüm eşleşmeleri seçmek için **Hepsini bul** seçeneğini belirleyin.
+
+Bul özelliği aksanları yok sayar, bu nedenle `cafe` araması `café` sonucunu da bulur.
 
 ## Eşleşmeleri değiştirme
 

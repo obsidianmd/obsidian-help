@@ -56,6 +56,16 @@ Du kan også bygge inn et eksternt bilde ved å bruke en Markdown-lenke. Du kan 
 
 ![250](https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Attachments/Engelbart.jpg)
 
+### Inverter et bilde i mørk modus
+
+Legg til `#invert` i lenkedestinasjonen for å invertere fargene i et bilde i mørk modus. Dette holder svart blekk på gjennomsiktig bakgrunn lesbart, for eksempel i en tegning eller et diagram.
+
+```md
+![[Drawing.png#invert]]
+```
+
+For å også angi bredden, legg den til etter `#invert`. For eksempel `![[Drawing.png#invert|300]]`.
+
 ## Bygg inn en lydfil i et notat
 
 For å bygge inn en lydfil:

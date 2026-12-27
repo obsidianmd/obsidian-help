@@ -9,7 +9,7 @@ Flikar i Obsidian fungerar ungefär som flikar i andra appar, såsom webbläsare
 Du kan öppna så många flikar du vill i Obsidian. Du kan också ordna flikar för att skapa anpassade layouter som kvarstår till nästa gång du öppnar appen.
 
 > [!note] Mobila flikar
-> På mobil kan du hantera öppna flikar från flikräknaren i [[Mobilapp#Navigeringsfält|Navigeringsfältet]].
+> På telefoner öppnar du flikväxlaren med flikknappen i [[Navigering#Navigeringsfält|navigeringsfältet]] eller [[Navigering#Växla flikar|sveper över navigeringsfältet]] för att växla flik. På surfplattor finns flikarna längst upp på skärmen, precis som på datorn.
 
 ## Öppna en ny flik
 

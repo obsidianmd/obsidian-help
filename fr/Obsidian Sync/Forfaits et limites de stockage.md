@@ -52,7 +52,7 @@ Pour synchroniser vers un nouveau coffre distant, suivez ces étapes :
 
 1. Ouvrez **[[Paramètres]] → Sync**.
 2. Sélectionnez **Manage** à côté de **Remote vault**.
-3. Choisissez **Create new vault** et suivez les étapes pour le créer. Si vous n'avez plus de coffres disponibles, vous devrez peut-être d'abord [[Configurer Obsidian Sync#Déconnecter un coffre distant|déconnecter]] le coffre distant actuel et le [[Configurer Obsidian Sync#Supprimer un coffre distant|supprimer]].
+3. Choisissez **Create new vault** et suivez les étapes pour le créer. Si vous n'avez plus de coffres disponibles, vous devrez peut-être d'abord [[Configurer Obsidian Sync#Se déconnecter d'un coffre distant|déconnecter]] le coffre distant actuel et le [[Configurer Obsidian Sync#Supprimer un coffre distant|supprimer]].
 4. Configurez les fichiers exclus avant de commencer la synchronisation vers le nouveau coffre distant.
 5. Redémarrez Obsidian pour appliquer vos modifications.
 6. Ouvrez **[[Paramètres]] → Sync**.

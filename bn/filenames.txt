@@ -15,8 +15,8 @@ original=Aliases
 translation=উপনাম
 
 [file.android]
-original=Obsidian for Android
-translation=Android-এর জন্য Obsidian
+original=Android
+translation=Android
 
 [file.appearance]
 original=Appearance
@@ -97,6 +97,10 @@ translation=কমিউনিটি প্লাগইন
 [file.configuration-folder]
 original=Configuration folder
 translation=কনফিগারেশন ফোল্ডার
+
+[file.connectors]
+original=Connectors
+translation=সংযোগকারী
 
 [file.create-note]
 original=Create your first note
@@ -267,8 +271,12 @@ original=Download and install Obsidian
 translation=Obsidian ডাউনলোড ও ইনস্টল করুন
 
 [file.ios]
-original=Obsidian for iOS and iPadOS
-translation=iOS ও iPadOS-এর জন্য Obsidian
+original=iOS and iPadOS
+translation=iOS এবং iPadOS
+
+[file.keyboard]
+original=Keyboard
+translation=কীবোর্ড
 
 [file.language]
 original=Language settings
@@ -301,6 +309,10 @@ translation=আরও অপশন মেনু
 [file.multiple-cursors]
 original=Multiple cursors
 translation=একাধিক কার্সার
+
+[file.navigation]
+original=Navigation
+translation=নেভিগেশন
 
 [file.obsidian]
 original=About Obsidian
@@ -514,6 +526,10 @@ translation=সোশ্যাল মিডিয়া লিঙ্ক প্�
 original=Troubleshoot Obsidian Publish
 translation=Obsidian Publish সমস্যা সমাধান
 
+[file.quick-capture]
+original=Quick capture
+translation=দ্রুত ক্যাপচার
+
 [file.refunds]
 original=Refund policy
 translation=রিফান্ড নীতি
@@ -537,6 +553,10 @@ translation=স্যান্ডবক্স ভল্ট
 [file.settings]
 original=Settings
 translation=সেটিংস
+
+[file.share-sheet]
+original=Share sheet
+translation=শেয়ার শীট
 
 [file.sidebar]
 original=Sidebar
@@ -722,6 +742,10 @@ translation=Web Clipper সমস্যা সমাধান
 original=Variables
 translation=ভেরিয়েবল
 
+[file.widgets]
+original=Widgets
+translation=উইজেট
+
 [file.workspace]
 original=Workspace
 translation=ওয়ার্কস্পেস
@@ -777,6 +801,10 @@ translation=লাইসেন্স ও পেমেন্ট
 [folder.Linking notes and files]
 original=Linking notes and files
 translation=নোট ও ফাইল লিঙ্ক করা
+
+[folder.Mobile]
+original=Mobile
+translation=মোবাইল
 
 [folder.Obsidian]
 original=Obsidian

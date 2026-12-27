@@ -3,7 +3,7 @@ permalink: import/samsung-notes
 cssclasses:
   - soft-embed
 ---
-Obsidian mahdollistaa muistiinpanojen siirtämisen Samsung Notesista [[Tuontityökalu|Tuontityökalun]] avulla. Tämä muuntaa muistiinpanosi kestävään Markdown-muotoon, jota voit käyttää Obsidianin ja monien muiden sovellusten kanssa.
+Obsidian mahdollistaa muistiinpanojen siirtämisen Samsung Notesista [[Tuontityökalu|Tuontityökalu-lisäosan]] avulla. Tämä muuntaa muistiinpanosi kestäviksi Markdown-tiedostoiksi, joita voit käyttää Obsidianin ja monien muiden sovellusten kanssa.
 
 ## Vie muistiinpanosi Samsung Notesista
 
@@ -19,21 +19,21 @@ Jos sinulla on paljon tiedostoja, voit pakata ne `.zip`-tiedostoon ja tuoda sen 
 
 ## Tuo Samsung Notes -tiedot Obsidianiin
 
-Tarvitset virallisen Obsidianin [[Tuontityökalu|Tuontityökalu]]-lisäosan, jonka voit [asentaa täältä](obsidian://show-plugin?id=obsidian-importer).
+Tarvitset virallisen Obsidianin [[Tuontityökalu]]-lisäosan, jonka voit [asentaa täältä](obsidian://show-plugin?id=obsidian-importer).
 
 1. Avaa **[[Asetukset]]**.
 2. Siirry kohtaan **Yhteisön lisäosat** ja [asenna tuontityökalu](obsidian://show-plugin?id=obsidian-importer).
-3. Ota tuontityökalu käyttöön.
-4. Avaa **Tuontityökalu** komentovalikon tai nauhavalikkon kuvakkeen kautta.
+3. Ota Tuontityökalu-lisäosa käyttöön.
+4. Avaa Tuontityökalu asetuksista tai [[Komentovalikko|komentovalikosta]].
 5. Valitse **Tiedostomuoto**-kohdasta **Samsung Notes (.sdocx)**.
 6. Valitse `.sdocx`-tiedostosi tai `.zip`-tiedosto, joka sisältää ne.
-7. Valitse **Tuo** tarkastellaksesi luotua pohjaa ja esikatsellaksesi esimerkkejä muistiinpanoistasi.
+7. Valitse **Tuo** tarkastellaksesi luotua mallinetta ja esikatsellaksesi esimerkkejä muistiinpanoistasi.
 8. Valitse **Tuo** uudelleen ja odota tuonnin valmistumista.
 
 ## Rajoitukset
 
 - Käsinkirjoitus ja piirretyt muodot tuodaan SVG-kuvana muistiinpanon loppuun. Vedot säilyttävät muotonsa ja värinsä, mutta eivät paineherkän kynän vaihtelevia viivan leveyksiä. Muodot ja viivat tuodaan mustina.
-- Tekstikehyksiä, sivulle sijoitettuja kuvia ja merkintöjä sisältäviä PDF-tiedostoja ei tuoda vielä.
+- Tekstiruutuja, sivulle sijoitettuja kuvia ja merkintöjä sisältäviä PDF-tiedostoja ei tuoda vielä.
 - Tehtäväluettelon kohteet tuodaan valitsemattomina.
 - Tekstin värejä, kirjasimia ja kirjasinkokoja ei säilytetä.
 - Avaa lukitut muistiinpanot Samsung Notesissa ennen niiden vientiä.

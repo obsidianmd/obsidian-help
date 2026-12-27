@@ -73,7 +73,7 @@ Poți face referire la diferite tipuri de proprietăți în formulele tale:
 - `price > 0 && quantity > 0` — și
 - `urgent || important` — sau
 
-Află mai multe în [[Sintaxă Baze#Operators|Sintaxa Bases]].
+Află mai multe în [[Sintaxă Baze#Operatori|Sintaxa Bases]].
 
 ### Folosește funcții
 

@@ -27,27 +27,27 @@ Pașii următori folosesc CloudFlare pentru a configura un domeniu personalizat 
 
 **CloudFlare:**
 
-1. Deschide Cloudflare la domeniul unde vrei să găzduiești site-ul tău Publish, cum ar fi `mysite.com`, chiar dacă vrei un subdomeniu precum `notes.mysite.com`.
-2. Mergi la **DNS** și apasă pe **Add Record**.
+1. Deschideți în Cloudflare domeniul unde vrei să găzduiești site-ul tău Publish, cum ar fi `mysite.com`, chiar dacă vrei un subdomeniu precum `notes.mysite.com`.
+2. Mergi la **DNS** și apasă pe **Adăugați o înregistrare**.
 3. Selectează **CNAME**.
-4. La **name**, introdu domeniul sau subdomeniul tău, de exemplu `notes.mysite.com`.
-5. La **target**, introdu `publish-main.obsidian.md`. Nu include în această valoare sub-URL-ul tău personal. Obsidian Publish se ocupă de acest lucru pe baza configurației tale.
-6. Asigură-te că **proxy status** este activat. Ar trebui să fie activat implicit.
+4. La **Nume**, introdu domeniul sau subdomeniul tău, de exemplu `notes.mysite.com`.
+5. La **Destinație**, introdu `publish-main.obsidian.md`. Nu include în această valoare sub-URL-ul tău personal. Obsidian Publish se ocupă de acest lucru pe baza configurației tale.
+6. Asigură-te că **Starea proxy** este activată. Ar trebui să fie activată implicit.
 7. Mergi la **SSL/TLS** și setează modul de criptare SSL/TLS la „Full” pentru a configura automat certificatul SSL/TLS.
 
 > [!note] Notă
 > Pentru a redirecționa atât `mysite.com`, cât și `www.mysite.com` către Obsidian Publish, trebuie să creezi o [regulă de pagină (Page Rule)](https://support.cloudflare.com/hc/en-us/articles/200172336-Creating-Page-Rules) cu următoarele setări:
 >
 > - Potrivire URL: `www.mysite.com/*`
-> - Forward URL - 301 Permanent Redirect
+> - Redirecționare URL - 301 Redirecționare permanentă
 > - URL de redirecționare: `https://mysite.com/$1`
 >
 > După ce ai creat regula de pagină, creează o înregistrare CNAME pentru `www.mysite.com`, la fel cum ai făcut pentru `mysite.com`.
 
 **Obsidian:**
 
-1. Deschide Obsidian pe computerul tău.
-2. În [[Panglică|Panglică]], în stânga, apasă pe **Publică schimbările** ![[lucide-send.svg#icon]].
+1. Deschideți Obsidian pe computerul tău.
+2. Deschideți [[Paleta de comenzi]] și rulează comanda **Publică: Publică schimbările**.
 3. Sub **Publică schimbările**, selectează **Schimbă opțiunile siteului** ![[lucide-cog.svg#icon]].
 4. Lângă **Domeniu personalizat**, selectează **Configurează**.
 5. La **URL personalizat**, introdu URL-ul domeniului sau subdomeniului tău. Ai grijă să nu pui `www.` în câmpul URL-ului personalizat.
@@ -61,9 +61,9 @@ Poți configura de asemenea SSL/TLS pentru domeniul tău personalizat folosind p
 
 Dacă găzduiești deja un site web sub domeniul sau subdomeniul tău, poți folosi și această opțiune și configura site-ul tău să încarce site-ul tău Obsidian Publish sub o cale URL specifică, în loc să găzduiești întregul site.
 
-Direcționează toate cererile de sub acea cale URL către `https://publish.obsidian.md/serve?url=mysite.com/my-notes/...` și configurează opțiunile siteului din Obsidian cu aceeași cale URL, setând **URL personalizat** la `mysite.com/my-notes`.
+Transmite prin proxy toate cererile de sub acea cale URL către `https://publish.obsidian.md/serve?url=mysite.com/my-notes/...` și configurează opțiunile siteului din Obsidian cu aceeași cale URL, setând **URL personalizat** la `mysite.com/my-notes`.
 
-Poți configura de asemenea Obsidian Publish ca sub-URL al unui site pe care îl deții. De exemplu, `https://mysite.com/my-notes/`. Pentru a realiza acest lucru, trebuie să găzduiești propriul server și să direcționezi toate cererile către serverul nostru la `https://publish.obsidian.md/`.
+Poți configura de asemenea Obsidian Publish ca sub-URL al unui site pe care îl deții. De exemplu, `https://mysite.com/my-notes/`. Pentru a realiza acest lucru, trebuie să găzduiești propriul server și să transmiți prin proxy toate cererile către serverul nostru la `https://publish.obsidian.md/`.
 
 Exemplele de configurare proxy următoare nu sunt exhaustive, dar oferă metode comune pentru această implementare.
 
@@ -80,7 +80,7 @@ location /my-notes {
 ```
 
 
-Unii utilizatori au raportat că adăugarea `$request_uri` la proxy pass poate fi necesară:
+Unii utilizatori au raportat că poate fi necesar să adaugi `$request_uri` la directiva `proxy_pass`:
 
 ```nginx
 location /my-notes {
@@ -100,7 +100,7 @@ RewriteRule    "^my-notes/(.*)$"  "https://publish.obsidian.md/serve?url=mysite.
 ```
 
 > [!note] Notă
-> `mod_rewrite` trebuie să fie activat, iar tu ar putea fi nevoie să configurezi și [SSLProxyEngine](https://stackoverflow.com/questions/40938148/reverse-proxy-for-external-url-apache)
+> `mod_rewrite` trebuie să fie activat și s-ar putea să fie nevoie să configurezi și [SSLProxyEngine](https://stackoverflow.com/questions/40938148/reverse-proxy-for-external-url-apache)
 
 ### Netlify
 
@@ -176,14 +176,14 @@ http:
           x-obsidian-custom-domain: "mysite.com"
 ```
 
-### X-Headers HTTP acceptate
+### Antete HTTP X- acceptate
 
 Dacă serviciul tău de proxy nu permite căi de interogare, poți folosi `https://publish.obsidian.md/` cu un antet personalizat `x-obsidian-custom-domain` setat la URL-ul siteului tău `mysite.com/my-subpath`.
 
 ## Redirecționează siteul vechi către domeniul personalizat
 
-Dacă vrei să redirecționezi vizitatorii de pe vechiul site `publish.obsidian.md` către noul tău domeniu personalizat, activează opțiunea **Redirecționează către domeniul tău personalizat** când configurezi domeniul personalizat.
+Dacă vrei să redirecționezi vizitatorii de pe vechiul site `publish.obsidian.md` către noul tău domeniu personalizat, activează opțiunea **Redirecționează către domeniul dvs. personalizat** când configurezi domeniul personalizat.
 
 ## Depanare
 
-După ce configurezi domeniul personalizat, dacă ai vizitat siteul tău de la vechiul link `https://publish.obsidian.md/slug`, s-ar putea să fie nevoie să ștergi memoria cache a browserului pentru ca anumite lucruri (precum fonturile, graficele sau accesul cu parolă) să funcționeze corect. Acest lucru se datorează restricțiilor de securitate cross-domain impuse de browserele moderne. Vestea bună este că cititorii siteului tău nu ar trebui să întâmpine niciodată această problemă dacă permiți vizitatorilor să folosească doar domeniul tău personalizat.
+După ce configurezi domeniul personalizat, dacă ai vizitat siteul tău folosind vechea legătură `https://publish.obsidian.md/slug`, s-ar putea să fie nevoie să ștergi memoria cache a browserului pentru ca anumite lucruri (precum fonturile, graficele sau accesul cu parolă) să funcționeze corect. Acest lucru se datorează restricțiilor de securitate privind accesul între domenii, impuse de browserele moderne. Vestea bună este că cititorii siteului tău nu ar trebui să întâmpine niciodată această problemă dacă permiți vizitatorilor să folosească doar domeniul tău personalizat.

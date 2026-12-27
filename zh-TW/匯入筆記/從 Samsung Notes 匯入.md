@@ -3,7 +3,7 @@ permalink: import/samsung-notes
 cssclasses:
   - soft-embed
 ---
-Obsidian 可以讓你透過[[匯入工具|匯入工具外掛]]從 Samsung Notes 匯入筆記。這會將你的筆記轉換為耐久的 Markdown 檔案，可在 Obsidian 及許多其他應用程式中使用。
+Obsidian 可以讓你透過[[匯入工具|匯入工具外掛程式]]從 Samsung Notes 遷移筆記。這會將你的筆記轉換為耐久的 Markdown 檔案，可在 Obsidian 及許多其他應用程式中使用。
 
 ## 從 Samsung Notes 匯出筆記
 
@@ -19,12 +19,12 @@ Samsung Notes 會將每則筆記儲存為 Samsung Notes 檔案（`.sdocx`）。
 
 ## 將 Samsung Notes 資料匯入 Obsidian
 
-你需要官方的 Obsidian [[匯入工具]]外掛，可以[在此安裝](obsidian://show-plugin?id=obsidian-importer)。
+你需要官方的 Obsidian [[匯入工具]]外掛程式，可以[在此安裝](obsidian://show-plugin?id=obsidian-importer)。
 
 1. 開啟**[[設定]]**。
 2. 前往**社群外掛程式**並[安裝匯入工具](obsidian://show-plugin?id=obsidian-importer)。
-3. 啟用匯入工具外掛。
-4. 透過命令面板或功能區圖示開啟**匯入工具**外掛。
+3. 啟用匯入工具外掛程式。
+4. 在設定中或透過[[命令面板]]開啟匯入工具。
 5. 在**檔案格式**下，選擇 **Samsung Notes (.sdocx)**。
 6. 選取你的 `.sdocx` 檔案，或包含這些檔案的 `.zip` 檔案。
 7. 選取**匯入**以檢閱產生的範本並預覽筆記的範例。
@@ -38,8 +38,8 @@ Samsung Notes 會將每則筆記儲存為 Samsung Notes 檔案（`.sdocx`）。
 - 文字顏色、字型和字型大小不會保留。
 - 匯出前請先在 Samsung Notes 中解鎖已鎖定的筆記。
 
-## 模板
+## 範本
 
-使用[[匯入器模板]]完整設定 Samsung Notes 資料的匯入方式。
+使用[[匯入器模板|匯入工具範本]]完整設定 Samsung Notes 資料的匯入方式。
 
 ![[匯入器模板#變數]]

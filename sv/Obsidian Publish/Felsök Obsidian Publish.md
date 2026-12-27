@@ -18,7 +18,7 @@ Använder du ett [[Gemenskapstillägg|gemenskapstillägg]] som ändrar filens ä
 
 **Jag får ett konstigt nätverksfel, och jag har en mycket stor Publish-webbplats.**
 
-Det är troligt att vi behöver undersöka din databas. Vänligen [[Hjälp och support#Kontakta Obsidians support|kontakta Obsidians support]] för hjälp.
+Det är troligt att vi behöver undersöka din databas. Vänligen [[Hjälp och support#Kontakta Obsidian-support|kontakta Obsidians support]] för hjälp.
 
 ## CSS och teman
 

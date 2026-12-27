@@ -16,6 +16,7 @@ A [[Függvények#Globális|Globális]] függvényeken kívül a legtöbb függv�
 - [[Függvények#Szám típus|Szám]]
 - [[Függvények#Lista típus|Lista]]
 - [[Függvények#Hivatkozás típus|Hivatkozás]]
+- [[Függvények#URL típus|URL]]
 - [[Függvények#Fájl típus|Fájl]]
 - [[Függvények#Objektum típus|Objektum]]
 - [[Függvények#Reguláris kifejezés típus|Reguláris kifejezés]]
@@ -28,7 +29,7 @@ A globális függvények típus nélkül használhatók.
 
 `escapeHTML(html: string): string`
 
-- A speciális karaktereket escapeli egy szövegben, hogy biztonságossá tegye HTML-be való beillesztésre.
+- A szöveg speciális karaktereit HTML-entitásokra cseréli, hogy a szöveg biztonságosan beilleszthető legyen a HTML-be.
 
 ### `date()`
 
@@ -41,7 +42,7 @@ A globális függvények típus nélkül használhatók.
 
 `duration(value: string): duration`
 
-- Egy szöveget időtartamként értelmez. Lásd a [[Bázisok szintaxisa#Dátumaritmetika|dátumaritmetika szekciót]] a `value` szöveg formátumához.
+- Egy szöveget időtartamként értelmez. Lásd a [[Bázisok szintaxisa#Dátum-aritmetika|dátumaritmetika szekciót]] a `value` szöveg formátumához.
 - A kifejezett feldolgozás nem szükséges dátumaritmetika végrehajtásakor (például `now() + '1d'`), de szükséges, amikor időtartamokon végzünk aritmetikát (például `now() + (duration('1d') * 2)`).
 - Amikor időtartamokon skalárokkal végzünk aritmetikát, az időtartamnak kell bal oldalon lennie. Például `duration('5h') * 2`, a `2 * duration('5h')` helyett.
 
@@ -84,9 +85,10 @@ A globális függvények típus nélkül használhatók.
 
 ### `link()`
 
-`link(path: string | file, display?: value): Link`
+`link(path: string | file, display?: value): Link | URL`
 
 - Feldolgozza a `path` szöveget és visszaad egy Link objektumot, amely a megadott útvonalra mutató hivatkozásként jelenik meg.
+- Ha a `path` egy URL, helyette URL objektumot ad vissza.
 - Opcionálisan add meg a `display` paramétert a hivatkozás megjelenített szövegének beállításához.
 
 ### `list()`
@@ -166,7 +168,7 @@ Bármely értékkel használható függvények. Ide tartoznak a szövegek (pl. `
 
 ## Dátum típus
 
-Dátummal és idővel használható függvények, mint például `date("2025-05-27")`. A dátum-összehasonlítások [[Bázisok szintaxisa#Dátumaritmetika|dátumaritmetikával]] végezhetők.
+Dátummal és idővel használható függvények, mint például `date("2025-05-27")`. A dátum-összehasonlítások [[Bázisok szintaxisa#Dátum-aritmetika|dátumaritmetikával]] végezhetők.
 
 ### Mezők
 
@@ -278,11 +280,11 @@ Karaktersorozatokkal használható függvények, mint például `"hello"`.
 `string.replace(pattern: string | Regexp, replacement: string): string`
 
 - `pattern` a keresendő érték a célszövegben.
-- `replacement` az az érték, amelyre a talált mintákat cseréljük. Ha a `pattern` reguláris kifejezés, a `replacement` szövegben hivatkozhatsz a csoportokra `$1`, `$2` stb. használatával.
+- `replacement` az az érték, amelyre a talált mintákat cseréljük. Ha a `pattern` reguláris kifejezés, a `replacement` szövegben hivatkozhatsz a rögzítőcsoportokra `$1`, `$2` stb. használatával.
 - Ha a `pattern` szöveg, a minta összes előfordulása cserélésre kerül.
 - Ha a `pattern` reguláris kifejezés, a `g` jelző határozza meg, hogy csak az első vagy az összes előfordulás kerül cserélésre.
 - Példa: `"a:b:c:d".replace(/:/, "-")` visszaadja: `"a-b:c:d"`, míg `"a:b:c:d".replace(/:/g, "-")` visszaadja: `"a-b-c-d"`.
-- Példa csoportokkal: `"John Smith".replace(/(\w+) (\w+)/, "$2, $1")` visszaadja: `"Smith, John"`.
+- Példa rögzítőcsoportokkal: `"John Smith".replace(/(\w+) (\w+)/, "$2, $1")` visszaadja: `"Smith, John"`.
 
 ### `repeat()`
 
@@ -336,7 +338,7 @@ Karaktersorozatokkal használható függvények, mint például `"hello"`.
 
 `string.trim(): string`
 
-- Eltávolítja a szóközöket a szöveg mindkét végéről.
+- Eltávolítja a szóközjellegű karaktereket a szöveg mindkét végéről.
 - Példa: `"  hi  ".trim()` visszaadja: `"hi"`.
 
 ## Szám típus
@@ -521,6 +523,10 @@ Hivatkozásokon használható függvények. Hivatkozások létrehozhatók fájlb
 `link.linksTo(file): boolean`
 
 - `true` értéket ad vissza, ha a `link` által képviselt fájl tartalmaz hivatkozást a `file` fájlra.
+
+## URL típus
+
+URL-ekkel használható függvények, például `link("https://obsidian.md")`. Az URL-ekkel a [[Függvények#Szöveg típus|Szöveg típus]] összes függvénye használható, a [[Függvények#Hivatkozás típus|Hivatkozás típus]] függvényei viszont nem.
 
 ## Fájl típus
 

@@ -15,9 +15,9 @@ Obsidian cho phép bạn di chuyển ghi chú từ đồ thị Logseq dựa trê
 
 Bạn cần plugin [[Trình nhập]] chính thức của Obsidian, bạn có thể [cài đặt tại đây](obsidian://show-plugin?id=obsidian-importer).
 
-1. Mở **[[Cài đặt]] → Phần mở rộng từ cộng đồng** và [cài đặt Trình nhập](obsidian://show-plugin?id=obsidian-importer).
+1. Mở **[[Cài đặt]] → Plugin cộng đồng** và [cài đặt Trình nhập](obsidian://show-plugin?id=obsidian-importer).
 2. Kích hoạt plugin Trình nhập.
-3. Mở **Trình nhập** bằng [[Khay lệnh]] hoặc biểu tượng trên thanh công cụ.
+3. Mở Trình nhập trong Cài đặt hoặc bằng [[Khay lệnh]].
 4. Trong **Định dạng tệp**, chọn **Logseq**.
 5. Trong **Chọn thư mục**, chọn thư mục gốc của đồ thị. Chọn thư mục chứa `pages` và `journals`, không phải từng thư mục riêng lẻ.
 6. Xem lại các thư mục được phát hiện và loại trừ những thư mục bạn không muốn nhập.
@@ -29,7 +29,7 @@ Bạn cần plugin [[Trình nhập]] chính thức của Obsidian, bạn có th�
 
 - Bảng trắng không được nhập.
 - Truy vấn được giữ nguyên dưới dạng khối mã nếu bạn chọn giữ chúng.
-- Các macro mẫu động của Logseq vẫn giữ nguyên dưới dạng văn bản thuần.
+- Các macro mẫu động của Logseq vẫn được giữ nguyên dưới dạng văn bản nguyên văn.
 - Lịch trình flashcard, chú thích PDF và các dữ liệu đặc thù khác của Logseq không được di chuyển.
 
 ## Cài đặt
@@ -45,21 +45,21 @@ Trình nhập chuyển đổi các quy ước phổ biến của Logseq, bao g�
 
 ### Nhật ký
 
-Theo mặc định, **Sử dụng cài đặt ghi chú hằng ngày** được bật. Nhật ký được nhập sẽ sử dụng thư mục và định dạng ngày được cấu hình bởi plugin cốt lõi [[Ghi chú hàng ngày]]. Điều này có thể đặt nhật ký bên ngoài thư mục đầu ra đã chọn trong Trình nhập.
+Theo mặc định, **Sử dụng cài đặt ghi chú hàng ngày** được bật. Nhật ký được nhập sẽ sử dụng thư mục và định dạng ngày được cấu hình bởi plugin cốt lõi [[Ghi chú hàng ngày]]. Điều này có thể đặt nhật ký bên ngoài thư mục đầu ra đã chọn trong Trình nhập.
 
 Nếu bạn tắt tùy chọn này, nhật ký sẽ được ghi vào thư mục `Journals` bên trong thư mục đầu ra đã chọn và sử dụng định dạng tên ghi chú `YYYY-MM-DD`.
 
-### Làm phẳng dàn ý
+### Làm phẳng đề cương
 
-Logseq sử dụng dấu đầu dòng lồng nhau làm cấu trúc của một trang. Theo mặc định, Trình nhập giữ nguyên cấu trúc dàn ý này. Bật **Làm phẳng dàn ý** để chuyển đổi các khối dàn ý thành sự kết hợp của đoạn văn, tiêu đề và danh sách thông thường. Các tác vụ và nhóm mục giống danh sách vẫn là mục danh sách, nhưng quá trình chuyển đổi mang tính chất heuristic. Xem lại nhiều ví dụ trong bản xem trước trước khi nhập một đồ thị lớn.
+Logseq sử dụng dấu đầu dòng lồng nhau làm cấu trúc của một trang. Theo mặc định, Trình nhập giữ nguyên cấu trúc đề cương này. Bật **Làm phẳng đề cương** để chuyển đổi các khối đề cương thành sự kết hợp của đoạn văn, tiêu đề và danh sách thông thường. Các tác vụ và nhóm mục có dạng danh sách vẫn là mục danh sách, nhưng quá trình chuyển đổi dựa trên các quy tắc suy đoán. Xem lại nhiều ví dụ trong bản xem trước trước khi nhập một đồ thị lớn.
 
 ### Giữ nguyên dữ liệu không tương thích
 
 Truy vấn, flashcard và mục theo dõi thời gian của Logseq không có tương đương trực tiếp trong Obsidian. Các tùy chọn nhập cho phép bạn chọn có giữ từng loại nội dung hay không. Khi được giữ, nội dung vẫn ở dạng văn bản thuần.
 
-- **Giữ truy vấn** giữ nguyên truy vấn dưới dạng khối mã có rào hoặc mã nội dòng.
-- **Giữ flashcard** giữ nguyên dấu đánh dấu `#card` và trình bao bọc cloze dưới dạng văn bản thuần.
-- **Giữ theo dõi thời gian** giữ nguyên các mục `LOGBOOK` và `CLOCK` dưới dạng văn bản thuần.
+- **Giữ lại truy vấn** giữ nguyên truy vấn dưới dạng khối mã có dấu phân cách hoặc mã nội dòng.
+- **Giữ lại flashcard** giữ nguyên dấu đánh dấu `#card` và cú pháp bao quanh phần điền khuyết dưới dạng văn bản thuần.
+- **Giữ lại dữ liệu theo dõi thời gian** giữ nguyên các mục `LOGBOOK` và `CLOCK` dưới dạng văn bản thuần.
 
 ## Mẫu
 

@@ -25,7 +25,7 @@ Acesta este un alt paragraf.
 Un rând gol între rândurile de text creează paragrafe separate. Acesta este comportamentul implicit în Markdown.
 
 > [!tip]- Spații goale multiple
-> Mai multe spații goale adiacente, în cadrul paragrafelor sau între ele, se restrâng la un singur spațiu atunci când sunt afișate în [[Moduri de vizualizare și editare#Reading view|Modul de citire]] sau pe site-urile [[Introducere în Obsidian Publish|Obsidian Publish]].
+> Mai multe spații goale adiacente, în cadrul paragrafelor sau între ele, se restrâng la un singur spațiu atunci când sunt afișate în [[Moduri de vizualizare și editare#Modul de citire|Modul de citire]] sau pe site-urile [[Introducere în Obsidian Publish|Obsidian Publish]].
 > 
 > ```md
 > Multiple          adjacent          spaces
@@ -53,7 +53,7 @@ Implicit în Obsidian, apăsarea tastei `Enter` o singură dată va crea un rân
 > [!question]- De ce apăsările multiple ale tastei `Enter` nu creează mai multe întreruperi de rând în modul de citire?
 > În Markdown, o singură apăsare a tastei `Enter` este ignorată, iar apăsările consecutive multiple ale tastei `Enter` au ca rezultat doar un singur paragraf nou. Acest comportament este în concordanță cu regula de încadrare flexibilă (soft wrap) a Markdown, prin care rândurile goale suplimentare nu generează întreruperi de rând sau paragrafe suplimentare — ele se restrâng într-o singură separare de paragraf. Acesta este modul implicit în care Markdown gestionează textul, asigurându-se că paragrafele curg în mod natural, fără întreruperi neașteptate.
 
-Obsidian include o setare **[[Setări#Strict line breaks|Afișați spațiile de un singur rând]]**, care face ca Obsidian să respecte specificația Markdown standard pentru întreruperile de rând.
+Obsidian include o setare **[[Setări#Întreruperi de rând stricte|Afișați spațiile de un singur rând]]**, care face ca Obsidian să respecte specificația Markdown standard pentru întreruperile de rând.
 
 Pentru a activa această funcție:
 
@@ -203,7 +203,7 @@ Puteți exclude URL-ul și încadrându-l cu paranteze unghiulare (`< >`).
 
 ## Imagini externe
 
-Puteți adăuga imagini cu URL-uri externe, adăugând un simbol `!` înaintea unei [[#External links|legături externe]].
+Puteți adăuga imagini cu URL-uri externe, adăugând un simbol `!` înaintea unei [[#Legături externe|legături externe]].
 
 ```md
 ![Engelbart](https://history-computer.com/ModernComputer/Basis/images/Engelbart.jpg)
@@ -224,7 +224,7 @@ Dacă specificați doar lățimea, imaginea se scalează în funcție de raportu
 ```
 
 > [!tip]- Sfat
-> Dacă doriți să adăugați o imagine din interiorul seifului dvs., puteți și [[Încorporează fișiere#Embed an image in a note|încorpora o imagine într-o notă]].
+> Dacă doriți să adăugați o imagine din interiorul seifului dvs., puteți și [[Încorporează fișiere#Încorporează o imagine într-o însemnare|încorpora o imagine într-o notă]].
 
 ## Citate
 
@@ -279,7 +279,7 @@ Pentru a crea o listă ordonată, începeți fiecare rând cu un număr urmat de
 2) Al doilea element din listă
 3) Al treilea element din listă
 
-Puteți folosi `Shift+Enter` pentru a insera o [[#Line breaks|întrerupere de rând]] într-o listă ordonată, fără a modifica numerotarea.
+Puteți folosi `Shift+Enter` pentru a insera o [[#Întreruperi de rând|întrerupere de rând]] într-o listă ordonată, fără a modifica numerotarea.
 
 ```md
 1. First list item
@@ -432,7 +432,7 @@ function fancyAlert(arg) {
 Obsidian folosește Prism pentru evidențierea sintaxei. Pentru mai multe informații, consultați [Limbaje acceptate](https://prismjs.com/#supported-languages).
 
 > [!info]+ PrismJS și modurile de editare
-> [[Moduri de vizualizare și editare#Source mode|Modul sursă]] și [[Moduri de vizualizare și editare#Live Preview|Live Preview]] nu acceptă PrismJS și pot afișa evidențierea sintaxei diferit.
+> [[Moduri de vizualizare și editare#Modul sursă|Modul sursă]] și [[Moduri de vizualizare și editare#Live Preview|Live Preview]] nu acceptă PrismJS și pot afișa evidențierea sintaxei diferit.
 
 #### Imbricarea blocurilor de cod
 

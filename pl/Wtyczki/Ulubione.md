@@ -102,7 +102,7 @@ Możesz również usunąć element z okna dialogowego **Edytuj ulubione**.
 
 - Wybierz **Nowa grupa ulubionych** ![[lucide-folder-plus.svg#icon]] u góry karty Ulubione.
 
-Aby przenieść element do innej grupy, zaznacz ją i przeciągnij do grupy, do której chcesz ją przenieść.
+Aby przenieść element do innej grupy, zaznacz go i przeciągnij do grupy, do której chcesz go przenieść.
 
 ## Usuwanie grupy ulubionych
 

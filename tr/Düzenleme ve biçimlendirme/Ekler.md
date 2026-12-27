@@ -16,11 +16,31 @@ Kasanıza birden fazla yolla ek ekleyebilirsiniz. Yalnızca [[Kabul edilen dosya
  > [!todo]- Ekleri kasa klasörüne indirme
  > Bir eki doğrudan kasanıza indirebilirsiniz; örneğin [[Notları içe aktar#Daha fazla biçim|tarayıcınızdan içe aktarıyorsanız]] veya dosyaları doğrudan dosya sisteminize kaydeden diğer uygulamalardan.
 
+## Mobilde ek ekleme
+
+Bir notu düzenlerken, [[Klavye#Düzenleyici araç çubuğu|düzenleyici araç çubuğundaki]] **Ek dosya ekle** ![[lucide-paperclip.svg#icon]] seçeneğini belirleyin ve ardından ne eklemek istediğinizi seçin:
+
+- **Dosyalar** — Cihazınızdan dosya seçin.
+- **Çizim** — Kalem, işaretleyici ve silgiyle çizim yapın. Android'de sürüm 7 veya üzeri gerektirir.
+- **Tara** — Kameranızla kağıt belgeleri tarayın. Android'de Google Play hizmetleri gerektirir.
+- **Kamera** — Fotoğraf çekin.
+- **Fotoğraflar** — Kitaplığınızdan bir veya daha fazla fotoğraf seçin.
+
+Obsidian dosyayı varsayılan ek konumunuza kaydeder ve nota gömer.
+
+### Çizim
+
+Çizimler görsel olarak kaydedilir. Obsidian, koyu modda siyah mürekkebin okunabilir kalması için gömmeye `#invert` ekler. Bkz. [[Dosya gömme#Koyu modda bir görseli ters çevirme|Koyu modda bir görseli ters çevirme]].
+
+### Belge tarama
+
+Sayfaları taradıktan sonra, tek bir dosyada tutmak için **PDF olarak kaydet** seçeneğini veya her sayfayı ayrı ayrı kaydetmek için **Görseller olarak kaydet** seçeneğini belirleyin.
+
 ## Varsayılan ek konumunu değiştirme
 
 Varsayılan olarak ekler kasanızın kök dizinine eklenir.
 
-Varsayılan ek konumunu **[[Ayarlar]] → Dosyalar ve Bağlantılar → Yeni eklentiler için varsayılan klasör** bölümünden değiştirebilirsiniz.
+Varsayılan ek konumunu **[[Ayarlar]] → Dosyalar ve bağlantılar → Yeni ekler için varsayılan konum** bölümünden değiştirebilirsiniz.
 
 - **Kasa temeli** eki kasanızın kök dizinine ekler.
 - **Aşağıda belirtilen klasöre** eki belirli bir klasöre ekler.

@@ -13,7 +13,7 @@ Om een webpagina in te sluiten, voeg je het volgende toe aan je notitie en verva
 > Sommige websites staan niet toe dat je ze insluit. In plaats daarvan bieden ze mogelijk URL's aan die bedoeld zijn om ze in te sluiten. Als de website insluiten niet ondersteunt, probeer dan te zoeken op de naam van de website gevolgd door "embed iframe". Bijvoorbeeld "youtube embed iframe".
 
 > [!tip] Tip
-> Als je [[Doek|Canvas]] gebruikt, kun je een webpagina insluiten in een kaart. Raadpleeg voor meer informatie [[Doek#Kaarten toevoegen vanaf webpagina's]].
+> Als je [[Doek|Canvas]] gebruikt, kun je een webpagina insluiten in een kaart. Raadpleeg voor meer informatie [[Doek#Kaarten toevoegen vanuit webpagina's]].
 
 ## Een YouTube-video insluiten
 

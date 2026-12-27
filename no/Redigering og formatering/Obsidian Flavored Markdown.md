@@ -29,8 +29,8 @@ Obsidian støtter [CommonMark](https://commonmark.org/), [GitHub Flavored Markdo
 | `^id`           | [[Interne lenker#Lenke til en blokk i et notat\|Definere en blokk]]              |
 | `[^id]`         | [[Grunnleggende formateringssyntaks#Fotnoter\|Fotnoter]]                          |
 | `%%Tekst%%`     | [[Grunnleggende formateringssyntaks#Kommentarer\|Kommentarer]]                    |
-| `~~Tekst~~`     | [[Grunnleggende formateringssyntaks#Fet, kursiv, uthevinger\|Gjennomstrekinger]]  |
-| `==Tekst==`     | [[Grunnleggende formateringssyntaks#Fet, kursiv, uthevinger\|Uthevinger]]         |
+| `~~Tekst~~`     | [[Grunnleggende formateringssyntaks#Fet, kursiv, utheving\|Gjennomstrekinger]]  |
+| `==Tekst==`     | [[Grunnleggende formateringssyntaks#Fet, kursiv, utheving\|Uthevinger]]         |
 | `` ``` ``       | [[Grunnleggende formateringssyntaks#Kodeblokker\|Kodeblokker]]                    |
 | `- [ ]`         | [[Grunnleggende formateringssyntaks#Oppgavelister\|Ufullstendig oppgave]]         |
 | `- [x]`         | [[Grunnleggende formateringssyntaks#Oppgavelister\|Fullført oppgave]]             |

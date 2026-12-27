@@ -19,11 +19,11 @@ Obsidian ponúka dva spôsoby [zakúpenia](https://obsidian.md/pricing) komerčn
 4. Dokončite platobný proces.
 5. Váš licenčný kľúč sa zobrazí a môžete ho aktivovať podľa krokov uvedených nižšie.
 
-Ak potrebujete faktúru za túto transakciu, môžete si [[Úvod do licencií a platieb#Vygenerovanie faktúry|vygenerovať faktúru]].
+Ak potrebujete faktúru za túto transakciu, môžete si [[Úvod do licencií a platieb#Generovanie faktúry|vygenerovať faktúru]].
 
 **Zakúpenie pomocou objednávky**
 
-Pre nákupy pomocou objednávky (PO) kontaktujte [[Nápoveda a podpora#Kontaktovanie podpory Obsidian|podporu Obsidian]].
+Pre nákupy pomocou objednávky (PO) kontaktujte [[Nápoveda a podpora#Kontaktovať podporu Obsidian|podporu Obsidian]].
 
 Vaša objednávka musí obsahovať:
 
@@ -49,7 +49,7 @@ Ak chcete voliteľne aplikovať komerčnú licenciu na vašu inštaláciu Obsidi
 
 ## Podporujúce organizácie
 
-Ak vaša organizácia zakúpila aspoň 25 komerčných licencií, môžete požiadať o zaradenie medzi [podporujúce organizácie](https://obsidian.md/enterprise/). Ak chcete, aby bola vaša organizácia pridaná alebo odstránená zo stránky, [[Nápoveda a podpora#Kontaktovanie podpory Obsidian|kontaktujte podporu Obsidian]].
+Ak vaša organizácia zakúpila aspoň 25 komerčných licencií, môžete požiadať o zaradenie medzi [podporujúce organizácie](https://obsidian.md/enterprise/). Ak chcete, aby bola vaša organizácia pridaná alebo odstránená zo stránky, [[Nápoveda a podpora#Kontaktovať podporu Obsidian|kontaktujte podporu Obsidian]].
 
 Vaše logo by malo byť poskytnuté ako SVG súbor, vyplňujúce štvorec 32 × 32 pixelov, používajúce iba bielu farbu bez farby pozadia.
 

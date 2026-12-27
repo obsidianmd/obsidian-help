@@ -13,7 +13,7 @@ Tuontityökalu on Obsidian-tiimin tekemä virallinen [[Yhteisön lisäosat|yhtei
 
 ## Asenna tuontityökalu
 
-1. Noudata ohjeita kohdasta [[Yhteisön lisäosat#Yhteisön lisäosan asentaminen]]
+1. Noudata ohjeita kohdasta [[Yhteisön lisäosat#Asenna yhteisön lisäosa]]
 2. Lataa ja ota käyttöön [Tuontityökalu](obsidian://show-plugin?id=obsidian-importer) luettelosta
 
 ![[Tuo muistiinpanoja#Tuonti muista sovelluksista ja tiedostomuodoista]]

@@ -12,7 +12,8 @@ Amikor először nyitod meg az Obsidian-t, a rendszer megkéri, hogy adj hozzá 
 1. Az **Új széf létrehozása** mellett kattints a **Létrehozás** gombra.
 2. A **Tárhely neve** mezőbe írd be a széfed nevét.
 3. Kattints a **Tallózás** gombra, hogy kiválaszd, hová hozza létre az új széfet.
-4. Kattints a **Létrehozás** gombra.
+4. Ha szeretnéd egy másik széf beállításait, bővítményeit, témáit, kódrészleteit és gyorsbillentyűit újrafelhasználni, válaszd a **Beállítások átvétele egy széfből** lehetőséget, majd válaszd ki a széfet. Ez az opció akkor jelenik meg, ha már van széfed ezen a számítógépen.
+5. Kattints a **Széf létrehozása** gombra.
 
 ## Meglévő mappa megnyitása
 

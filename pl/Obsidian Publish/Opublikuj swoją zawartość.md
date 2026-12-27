@@ -4,14 +4,14 @@ publish: true
 mobile: true
 description: 'Dowiedz się, jak publikować swoje treści za pomocą Obsidian Publish.'
 ---
-Ta strona wyjaśnia, jak zarządzać opublikowaną zawartością. Aby dowiedzieć się, jak dostosować styl swojej strony, zobacz [[Dostosuj swoją stronę]].
+Ta strona wyjaśnia, jak zarządzać opublikowaną zawartością. Aby dowiedzieć się, jak dostosować styl swojej witryny, zobacz [[Dostosuj swoją witrynę]].
 
 ## Wymagania wstępne
 
 - Konto Obsidian. Jeśli go nie masz, [zarejestruj się teraz](https://obsidian.md/auth?returnto=%2Faccount%2Fpublish#signup).
 - Aktywna subskrypcja Obsidian Publish. Jeśli jej nie masz, wykup ją w [panelu swojego konta](https://obsidian.md/account/publish).
-- Wtyczka podstawowa **Publish** jest [[Skonfiguruj Obsidian Publish#Włącz Obsidian Publish|włączona]].
-- [[Zarządzaj stronami#Tworzenie nowej strony|Strona Publish]] została utworzona.
+- Wbudowana wtyczka **Publikowanie** jest [[Skonfiguruj Obsidian Publish#Włącz Obsidian Publish|włączona]].
+- [[Zarządzaj witrynami#Tworzenie nowej witryny|Witryna Publish]] została utworzona.
 
 ## Publikowanie notatek
 
@@ -52,13 +52,13 @@ Przed publikacją przejrzyj zaktualizowany wybór, aby upewnić się, że nie za
 
 Ustaw `publish: true` w [[Atrybuty|atrybutach]] notatki, aby automatycznie uwzględnić ją do publikacji jako nową lub zmienioną notatkę.
 
-Możesz również automatycznie zaznaczać notatki i powiązane obrazy w określonych folderach, dodając je jako foldery **Wybrane**:
+Możesz również automatycznie zaznaczać notatki i powiązane obrazy w określonych folderach, dodając je jako foldery **Uwzględnione**:
 
 1. Otwórz [[Paleta poleceń|paletę poleceń]] i uruchom **Publikowanie: Opublikuj zmiany...**.
 2. Wybierz ikonę **Ustaw filtry publikacji** ![[lucide-filter.svg#icon]].
 3. W sekcji **Uwzględnione foldery** wybierz **Zarządzaj**.
 4. Wybierz foldery, które chcesz uwzględnić, z podpowiedzi.
-5. Folder zostanie dodany do listy wybranych.
+5. Folder zostanie dodany do listy uwzględnionych.
 6. Wybierz **Gotowe**, gdy skończysz.
 
 ### Ignorowanie danych

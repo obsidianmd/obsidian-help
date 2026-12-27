@@ -16,5 +16,5 @@ Vista proprietà è un [[Plugin principali|plugin principale]] che aggiunge due 
 Con la vista "Tutte le proprietà" puoi:
 
 - Ordinare le proprietà per nome o per frequenza (numero totale di utilizzi nella tua cassaforte).
-- Fare clic su una proprietà per aprire la vista [[Cerca]] con la sintassi di [[Cerca#Cerca proprietà|ricerca proprietà]] precompilata.
+- Fare clic su una proprietà per aprire la vista [[Cerca]] con la sintassi di [[Cerca#Ricerca nelle proprietà|ricerca proprietà]] precompilata.
 - Fare clic con il tasto destro su una proprietà per rinominarla globalmente.

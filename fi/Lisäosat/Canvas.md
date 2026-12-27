@@ -22,10 +22,6 @@ Canvas-lisäosan käyttäminen edellyttää tiedoston luomista valkotaulua varte
 - Napsauta [[Tiedostoselain|tiedostoselaimessa]] hiiren kakkospainikkeella kansiota, johon haluat luoda valkotaulun.
 - Valitse **Uusi valkotaulu**.
 
-**Nauha:**
-
-- Valitse pystysuuntaisessa nauhavalikossa **Luo uusi valkotaulu** ![[lucide-layout-dashboard.svg#icon]] luodaksesi valkotaulun samaan kansioon kuin aktiivinen tiedosto.
-
 > [!note] .canvas-tiedostopääte
 > Obsidian tallentaa valkotaulun tiedot `.canvas`-tiedostoina käyttäen avointa tiedostomuotoa nimeltä [JSON Canvas](https://jsoncanvas.org/).
 
@@ -90,7 +86,7 @@ Verkkosivun upottaminen valkotaululle:
 
 Voit myös valita URL-osoitteen selaimessasi ja raahata sen valkotaululle upottaaksesi sen korttiin.
 
-Avataksesi verkkosivun selaimessa, paina `Ctrl` (tai `Cmd` macOS:ssä) ja napsauta kortin leimaa. Tai napsauta korttia hiiren kakkospainikkeella ja valitse **Avaa selaimessa**.
+Avataksesi verkkosivun selaimessa, paina `Ctrl` (tai `Cmd` macOS:ssä) ja napsauta kortin selitettä. Tai napsauta korttia hiiren kakkospainikkeella ja valitse **Avaa ulkoinen linkki**.
 
 Napsauta verkkosivu-korttia hiiren kakkospainikkeella saadaksesi lisää vaihtoehtoja.
 
@@ -117,7 +113,7 @@ Raahaa kansio [[Tiedostoselain|tiedostoselaimesta]] lisätäksesi kaikki kansion
 
 Kaksoisnapsauta teksti- tai muistiinpanokorttia aloittaaksesi sen muokkaamisen. Napsauta mitä tahansa kortin ulkopuolella lopettaaksesi muokkaamisen. Voit myös lopettaa muokkaamisen painamalla `Escape`.
 
-Voit myös muokata korttia napsauttamalla sitä hiiren kakkospainikkeella ja valitsemalla **Muokkaa**. Tai valitse kortti ja valitse sitten **Muokkaa** ![[lucide-square-pen.svg#icon]] valinnan hallintatoiminnoista.
+Voit myös muokata korttia napsauttamalla sitä hiiren kakkospainikkeella ja valitsemalla **Muokkaus**. Tai valitse kortti ja valitse sitten **Muokkaus** ![[lucide-square-pen.svg#icon]] valinnan hallintatoiminnoista.
 
 ### Kortin poistaminen
 
@@ -169,7 +165,7 @@ Säilyttääksesi kuvasuhteen koon muutoksen aikana, pidä `Shift` painettuna.
 
 Voit kohdistaa useita kortteja valitsemalla kaksi tai useampia kortteja. Valitse hallintatoiminnoista **Asettele** ja valitse sitten vaihtoehto.
 
-- **Aseta vasemmalle**, **Aseta keskelle** ja **Aseta oikealle** kohdistaa kortit pystysuoralle linjalle.
+- **Tasaa vasemmalle**, **Tasaa keskelle** ja **Tasaa oikealle** kohdistavat kortit pystysuoralle linjalle.
 - **Aseta ylös**, **Aseta puoliväliin** ja **Aseta alas** kohdistaa kortit vaakasuoralle linjalle.
 - **Järjestä riviin**, **Järjestä sarakkeeseen** ja **Järjestä ruudukkoon** siirtävät kortit kyseiseen asetteluun.
 - **Hajauta vaakasuoraan** ja **Hajauta pystysuoraan** jakavat korttien välit tasaisesti.
@@ -177,7 +173,7 @@ Voit kohdistaa useita kortteja valitsemalla kaksi tai useampia kortteja. Valitse
 
 ## Korttien yhdistäminen
 
-Piirrä viivoja korttien välille yhteyksien näyttämiseksi. Lisää värejä ja leimoja kuvaamaan, miten ne liittyvät toisiinsa.
+Piirrä viivoja korttien välille yhteyksien näyttämiseksi. Lisää värejä ja selitteitä kuvaamaan, miten ne liittyvät toisiinsa.
 
 ### Kahden kortin yhdistäminen
 
@@ -209,24 +205,24 @@ Yhteysviivan toisen pään siirtäminen:
 
 Jos kaksi yhdistettyä korttia ovat kaukana toisistaan, voit siirtyä yhteyden toisessa päässä olevaan korttiin. Napsauta viivaa hiiren kakkospainikkeella lähellä toista päätä ja valitse **Seuraa yhteyttä**. Valkotaulu siirtyy vastakkaisen pään korttiin.
 
-### Leiman lisääminen yhteyteen
+### Selitteen lisääminen yhteyteen
 
-Voit lisätä leiman viivaan kuvataksesi kahden kortin välistä yhteyttä.
+Voit lisätä selitteen viivaan kuvataksesi kahden kortin välistä yhteyttä.
 
-Yhteyden nimeäminen:
+Selitteen lisääminen yhteyteen:
 
 1. Kaksoisnapsauta viivaa.
-2. Kirjoita leima ja paina `Escape` tai napsauta mitä tahansa kohtaa valkotaululla.
+2. Kirjoita selite ja paina `Escape` tai napsauta mitä tahansa kohtaa valkotaululla.
 
-Voit myös nimetä yhteyden valitsemalla sen ja valitsemalla **Muokkaa leimaa** valinnan hallintatoiminnoista.
+Voit myös lisätä yhteyteen selitteen valitsemalla yhteyden ja valitsemalla **Muokkaa selitettä** valinnan hallintatoiminnoista.
 
-Muokataksesi yhteyden leimaa kaksoisnapsauta viivaa tai napsauta viivaa hiiren kakkospainikkeella ja valitse **Muokkaa leimaa**.
+Muokataksesi yhteyden selitettä kaksoisnapsauta viivaa tai napsauta viivaa hiiren kakkospainikkeella ja valitse **Muokkaa selitettä**.
 
-Poistaaksesi leiman valitse yhteys ja valitse sitten **Poista leima** valinnan hallintatoiminnoista.
+Poistaaksesi selitteen valitse yhteys ja valitse sitten **Poista selite** valinnan hallintatoiminnoista.
 
 ### Yhteyden suunnan muuttaminen
 
-Oletuksena yhteydessä on nuoli, joka osoittaa toiseen korttiin. Voit muuttaa tätä:
+Oletuksena yhteysviivan päässä on nuoli, joka osoittaa toiseen korttiin. Voit muuttaa tätä:
 
 1. Valitse yhteys.
 2. Valitse hallintatoiminnoista **Viivan suunta**.
@@ -265,7 +261,7 @@ Voit muuttaa taustaa valitsemalla ryhmän ja valitsemalla **Muokkaa taustaa**.
 
 - **Korvaa tausta** valitsee toisen kuvan.
 - **Poista tausta** poistaa kuvan.
-- **Peitä** tekee kuvasta ryhmän kokoisen.
+- **Peitä koko alue** tekee kuvasta ryhmän kokoisen.
 - **Pidä kuvasuhde** säilyttää kuvan mittasuhteet.
 - **Toista** toistaa kuvan ruudukkona ryhmän alueella.
 
@@ -297,6 +293,7 @@ Suurentaaksesi valkotaulun niin, että kaikki valitut elementit ovat näkyvissä
 
 Palauttaaksesi suurennustason oletusarvoon, valitse **Palauta mittakaava** oikean yläkulman suurennussäätimistä.
 
+
 ### Siirry ryhmään
 
 Siirtyäksesi suoraan ryhmään suurella valkotaululla, avaa komentovalikko ja valitse **Canvas: Siirry ryhmään**. Näkyviin tulee luettelo valkotaulun ryhmistä. Valitse ryhmä, johon haluat siirtyä, ja valkotaulu keskittyy siihen.
@@ -305,8 +302,8 @@ Siirtyäksesi suoraan ryhmään suurella valkotaululla, avaa komentovalikko ja v
 
 Valitse **Valkotaulun asetukset** ![[lucide-settings.svg#icon]] valkotaulun säätimien yläpuolelta muuttaaksesi valkotaulun toimintaa.
 
-- **Kiinnitä ruudukkoon** kiinnittää kortit taustan ruudukkoon, kun siirrät tai muutat niiden kokoa.
-- **Kiinnitä muihin esineisiin** kiinnittää kortit lähellä oleviin kortteihin, kun siirrät tai muutat niiden kokoa.
+- **Kiinnitä ruudukkoon** kiinnittää kortit taustan ruudukkoon, kun siirrät niitä tai muutat niiden kokoa.
+- **Kiinnitä muihin objekteihin** kiinnittää kortit lähellä oleviin kortteihin, kun siirrät niitä tai muutat niiden kokoa.
 - **Lukutila** estää muutosten tekemisen valkotaululle.
 
 ## Valkotaulun vieminen kuvana
@@ -317,7 +314,7 @@ Voit viedä valkotaulun PNG-kuvana työpöytäsovelluksessa. Kuvan vieminen ei o
 2. Avaa komentovalikko ja valitse **Canvas: Vie kuvana**.
 3. Valitse asetukset.
     - **Kuvassa näkyvä osa** määrittää vietävän alueen. Valitse **Koko taulu** koko valkotaululle tai **Vain näkyvä osa** parhaillaan näkyvissä olevalle osalle.
-    - **Suurenna/pienennä** määrittää kuvan laadun. Suurempi arvo tuottaa isomman ja tarkemman kuvan. Ikkunassa näkyy arvio kuvan koosta.
+    - **Suurenna** määrittää kuvan laadun. Suurempi arvo tuottaa isomman ja tarkemman kuvan. Ikkunassa näkyy arvio kuvan koosta.
     - **Näytä logo** lisää Obsidian-logon vasempaan alakulmaan. Tämä on oletuksena päällä.
     - **Yksityinen tila** piilottaa kaiken tekstin valkotaulultasi. Tämä on oletuksena pois päältä.
 4. Valitse **Tallenna**.
@@ -337,7 +334,7 @@ Työpöytäversiossa valitse **Valkotaulun ohje** ![[lucide-help-circle.svg#icon
 
 ## Valkotaulun upottaminen
 
-Voit upottaa valkotaulun muistiinpanoon tavallisella upotussyntaksilla. Lisätietoja on kohdassa [[Upota tiedostoja#Embed a canvas in a note|Valkotaulun upottaminen muistiinpanoon]].
+Voit upottaa valkotaulun muistiinpanoon tavallisella upotussyntaksilla. Lisätietoja on kohdassa [[Upota tiedostoja#Valkotaulun upottaminen muistiinpanoon|Valkotaulun upottaminen muistiinpanoon]].
 
 ## Valkotaulun käyttö mobiilissa
 
@@ -356,7 +353,7 @@ Paina ja pidä tyhjää aluetta valkotaululla. Valikossa on seuraavat vaihtoehdo
 - **Lisää mediaa holvista** lisää mediaa holvistasi.
 - **Lisää verkkosivu** upottaa verkkosivun.
 - **Luo ryhmä** luo tyhjän ryhmän.
-- **Kiinnitä ruudukkoon**, **Kiinnitä muihin esineisiin** ja **Lukutila** ovat samat asetukset kuin **Valkotaulun asetuksissa**.
+- **Kiinnitä ruudukkoon**, **Kiinnitä muihin objekteihin** ja **Lukutila** ovat samat asetukset kuin **Valkotaulun asetuksissa**.
 
 ### Korttien lisääminen
 
@@ -364,7 +361,7 @@ Voit lisätä kortteja valkotauluvalikosta. Voit myös valita kuvakkeen valkotau
 
 - Tyhjän tiedoston kuvake lisää tekstikortin.
 - Asiakirjakuvake lisää muistiinpanon holvistasi.
-- Kuvakuvake lisää mediaa holvistasi.
+- Kuvan kuvake lisää mediaa holvistasi.
 
 ### Valitun kortin käsittely
 
@@ -373,7 +370,7 @@ Napauta korttia valitaksesi sen. Kortin yläpuolelle ilmestyy työkalupalkki.
 - **Poista** ![[lucide-trash-2.svg#icon]] poistaa kortin.
 - **Aseta väri** ![[lucide-palette.svg#icon]] muuttaa kortin väriä.
 - **Lähennä valintaan** lähentää valkotaulun korttiin.
-- **Muokkaa** ![[lucide-square-pen.svg#icon]] muokkaa korttia.
+- **Muokkaus** ![[lucide-square-pen.svg#icon]] muokkaa korttia.
 
 ### Kortin siirtäminen
 
@@ -390,9 +387,9 @@ Napauta korttia valitaksesi sen. Kortin yläpuolelle ilmestyy työkalupalkki.
 Paina ja pidä korttia. Valikossa on seuraavat vaihtoehdot.
 
 - **Lähennä valintaan** lähentää valkotaulun korttiin.
-- **Muokkaa** muokkaa korttia.
+- **Muokkaus** muokkaa korttia.
 - **Muunna tiedostoksi...** muuntaa tekstikortin muistiinpanoksi.
-- **Tee kopio** tekee kopion kortista.
+- **Kahdenna** tekee kopion kortista.
 - **Poista** poistaa kortin.
 
 ### Kortin muokkaaminen
@@ -400,15 +397,15 @@ Paina ja pidä korttia. Valikossa on seuraavat vaihtoehdot.
 Teksti- tai muistiinpanokortin muokkaamiseen voit käyttää kumpaa tahansa tapaa.
 
 - Napauta korttia valitaksesi sen ja kaksoisnapauta sitä. Näppäimistö avautuu.
-- Napauta korttia valitaksesi sen ja valitse sitten **Muokkaa** ![[lucide-square-pen.svg#icon]] kortin yläpuolella olevasta työkalupalkista.
+- Napauta korttia valitaksesi sen ja valitse sitten **Muokkaus** ![[lucide-square-pen.svg#icon]] kortin yläpuolella olevasta työkalupalkista.
 
-### Yhteyden nimeäminen
+### Selitteen lisääminen yhteyteen
 
 1. Napauta viivaa valitaksesi sen.
-2. Valitse työkalupalkista **Muokkaa leimaa** ![[lucide-square-pen.svg#icon]]. Näppäimistö avautuu.
-3. Kirjoita leima.
+2. Valitse työkalupalkista **Muokkaa selitettä** ![[lucide-square-pen.svg#icon]]. Näppäimistö avautuu.
+3. Kirjoita selite.
 
-Poistaaksesi leiman napauta viivaa ja valitse sitten **Poista leima** työkalupalkista.
+Poistaaksesi selitteen napauta viivaa ja valitse sitten **Poista selite** työkalupalkista.
 
 ### Yhteyden suunnan muuttaminen
 
@@ -420,7 +417,7 @@ Poistaaksesi leiman napauta viivaa ja valitse sitten **Poista leima** työkalupa
 
 Paina ja pidä kahden kortin välistä viivaa. Valikossa on seuraavat vaihtoehdot.
 
-- **Muokkaa leimaa** lisää tai muuttaa viivan leimaa.
+- **Muokkaa selitettä** lisää viivalle selitteen tai muuttaa sitä.
 - **Seuraa yhteyttä** siirtää valkotaulun viivan toisessa päässä olevaan korttiin.
 - **Poista** poistaa yhteyden.
 
@@ -458,7 +455,7 @@ Valkotaulun oikealla puolella olevat säätimet muuttavat näkymää ja asetuksi
 - **Palauta mittakaava** palauttaa valkotaulun oletusmittakaavaan.
 - **Loitonna koko taulu näkymään** näyttää kaikki valkotaulun kortit.
 - **Kumoa** ja **Tee uudelleen** kumoavat tai toistavat viimeisimmän muutoksen.
-- **Valkotaulun asetuksissa** on vaihtoehdot **Kiinnitä ruudukkoon**, **Kiinnitä muihin esineisiin** ja **Lukutila**.
+- **Valkotaulun asetuksissa** on vaihtoehdot **Kiinnitä ruudukkoon**, **Kiinnitä muihin objekteihin** ja **Lukutila**.
 
 ## Edistyneet vinkit
 

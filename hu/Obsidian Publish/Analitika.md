@@ -12,8 +12,8 @@ Az analitika használatához az [[Bevezetés az Obsidian Publish-be|Obsidian Pub
 
 A Google Analytics engedélyezése az Obsidian Publish webhelyeden:
 
-1. A szalagon, az alkalmazásablak bal oldalán kattints a **Változások publikálása** ![[lucide-send.svg#icon]] gombra.
-2. A **Változások publikálása** párbeszédablakban kattints a **Webhely beállításainak módosítása** ![[lucide-cog.svg#icon]] gombra.
+1. Nyisd meg a [[Parancspaletta|parancspalettát]], és futtasd a **Publikálás: Változtatások publikálása...** parancsot.
+2. A **Változtatások publikálása** párbeszédablakban kattints a **Webhely beállításainak módosítása** ![[lucide-cog.svg#icon]] gombra.
 3. A **Google Analytics követőkód** mezőbe írd be a követőkódodat.
 
 Ha a Google Analytics helyett a Google Tag Managert szeretnéd használni, egyéni JavaScript segítségével adhatsz hozzá saját szkripteket.
@@ -32,7 +32,7 @@ analyticsScript.src = 'https://plausible.io/js/plausible.js';
 document.head.appendChild(analyticsScript);
 ```
 
-Ugyanez a megközelítés használható a [Fathom Analytics](https://usefathom.com/) esetében is. Figyelj a `data-domain` és `data-site` közötti eltérésre — a különböző analitikai szolgáltatók eltérő formátumot használhatnak a szkript beszúrásához.
+Ugyanez a megközelítés használható a [Fathom Analytics](https://usefathom.com/) esetében is. Figyelj arra, hogy a `data-domain` helyett `data-site` szerepel. A különböző analitikai szolgáltatók eltérő formátumot használhatnak a szkript beszúrásához.
 
 ```javascript
 var fathom = analyticsScript.createElement('script');
@@ -44,4 +44,4 @@ document.head.appendChild(analyticsScript);
 
 ## Hibaelhárítás
 
-Annak ellenőrzéséhez, hogy a webhelyed használja-e az analitikai szolgáltatást, tiltsd le a hirdetésblokkoló böngészőbővítményeket, például a uBlock Origint, amelyek megakadályozhatják a követőszkript futtatását.
+Annak ellenőrzéséhez, hogy a webhelyed használja-e az analitikai szolgáltatást, tiltsd le a hirdetésblokkoló böngészőbővítményeket, például az uBlock Origint, amelyek megakadályozhatják a követőszkript futtatását.

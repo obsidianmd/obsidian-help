@@ -19,7 +19,7 @@ Obsidian tarjoaa kaksi tapaa [ostaa](https://obsidian.md/pricing) kaupallinen li
 4. Suorita maksu loppuun.
 5. Lisenssiavaimesi näytetään, ja sen voi aktivoida alla olevien ohjeiden mukaisesti.
 
-Jos tarvitset laskun tästä tapahtumasta, voit [[Johdanto lisensseihin ja maksamiseen#Luo lasku|luoda laskun]].
+Jos tarvitset laskun tästä tapahtumasta, voit [[Johdanto lisensseihin ja maksamiseen#Laskun luominen|luoda laskun]].
 
 **Ostaminen ostotilauksella**
 

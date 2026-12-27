@@ -14,7 +14,8 @@ Untuk membuat brankas kosong baru:
 1. Di sebelah kanan **Buat vault baru**, klik **Buat**.
 2. Di **Nama vault**, masukkan nama brankas Anda.
 3. Klik **Telusuri** untuk memilih lokasi brankas baru Anda akan dibuat.
-4. Klik **Buat**.
+4. Untuk menggunakan kembali pengaturan, plugin, tema, cuplikan, dan pintasan dari vault lain, pilih **Pengaturan dari vault**, lalu pilih vault tersebut. Opsi ini muncul jika Anda sudah memiliki vault di komputer ini.
+5. Klik **Buat vault**.
 
 ## Buka folder yang sudah ada
 

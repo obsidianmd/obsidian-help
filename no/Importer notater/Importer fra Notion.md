@@ -3,7 +3,7 @@ permalink: import/notion
 cssclasses:
   - soft-embed
 ---
-Obsidian lar deg enkelt migrere notatene dine fra Notion ved hjelp av [[Importer|Importer-tillegget]]. Dette vil konvertere Notion-dataene dine til holdbare Markdown-filer som du kan bruke frakoblet med Obsidian og mange andre apper.
+Obsidian lar deg enkelt migrere dataene dine fra Notion ved hjelp av [[Importer|Importer-tillegget]]. Dette konverterer Notion-arbeidsområdet ditt til holdbare Markdown-filer som du kan bruke frakoblet med Obsidian og mange andre apper.
 
 Obsidian tilbyr to måter å importere Notion-dataene dine på:
 
@@ -12,7 +12,7 @@ Obsidian tilbyr to måter å importere Notion-dataene dine på:
 
 ## Tilpass importerte sider
 
-Begge importmetodene viser en forhåndsvisning før importen begynner. Du kan redigere den genererte malen eller velge en Markdown-mal fra hvelvet ditt. Innstillinger som forsidebilde og databaseegenskapsnavn oppdaterer de genererte egenskapene som vises i forhåndsvisningen. Se [[Importer-maler]].
+Begge importmetodene viser en forhåndsvisning før importen begynner. Du kan redigere den genererte malen eller velge en Markdown-mal fra hvelvet ditt. Innstillinger som Fyll og databaseegenskapsnavn oppdaterer de genererte egenskapene som vises i forhåndsvisningen. Se [[Importer-maler]].
 
 ## Importer fra Notion-kontoen din
 
@@ -20,26 +20,26 @@ Begge importmetodene viser en forhåndsvisning før importen begynner. Du kan re
 
 For å få tilgang til Notion-dataene dine via API-et trenger du et tilgangstoken. Dette trinnet tar omtrent to minutter å fullføre.
 
-Tokenet er en lang streng med tall og bokstaver som vanligvis starter med `ntn_...` som lar deg laste ned dataene dine fra Notion.
+Tokenet er en lang streng med tall og bokstaver som vanligvis starter med `ntn_...`. Det lar deg laste ned dataene dine fra Notion.
 
-1. Logg inn på [Notion Connections](https://app.notion.com/developers/connections)-dashbordet.
-2. Velg **New connection**.
-	1. Gi tilkoblingen din et navn, f.eks. «Personal». Hvilket som helst navn kan brukes.
-	2. Velg **Access token** som autentiseringsmetode.
-	3. Velg arbeidsområdet du vil eksportere som **Installable in**.
+1. Logg inn på dashbordet for [Notion-tilkoblinger](https://app.notion.com/developers/connections).
+2. Velg **Ny tilkobling**.
+	1. Gi tilkoblingen din et navn, f.eks. «Personlig». Hvilket som helst navn kan brukes.
+	2. Velg **Tilgangstoken** som autentiseringsmetode.
+	3. Under **Kan installeres i** velger du arbeidsområdet du vil eksportere.
 
 ![[notion-integration.png#interface]]
 
-3. Klikk **Create connection**.
-4. I fanen **Configuration** er API-tokenet ditt tilgjengelig i feltet **Access token**.
-5. Velg **Show** og deretter **Copy**.
+3. Klikk **Opprett tilkobling**.
+4. I fanen **Konfigurasjon** er API-tokenet ditt tilgjengelig i feltet **Tilgangstoken**.
+5. Velg **Vis** og deretter **Kopier**.
 6. Lagre tokenet på et trygt sted, som passordbehandleren din.
 
 ![[notion-token.png#interface]]
 
 Gi deretter tilkoblingen din tilgang til Notion-sidene og databasene du vil importere.
 
-1. Gå til fanen **Content access** for tilkoblingen du nettopp opprettet.
+1. Gå til fanen **Innholdstilgang** for tilkoblingen du nettopp opprettet.
 2. Legg til sidene og databasene du vil importere.
 
 ![[notion-content.png#interface]]
@@ -51,11 +51,11 @@ Du kan nå konvertere dataene dine med Obsidian Importer.
 Du trenger det offisielle Obsidian [[Importer]]-tillegget, som du kan [installere her](obsidian://show-plugin?id=obsidian-importer).
 
 1. Åpne **[[Innstillinger]]**.
-2. Gå til **Community-utvidelser** og [installer Importer](obsidian://show-plugin?id=obsidian-importer).
+2. Gå til **Brukertillegg** og [installer Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Aktiver Importer-tillegget.
-4. Åpne **Importer**-tillegget via kommandopaletten eller verktøylinje-ikonet.
-5. Under **File format** velg **Notion (API)**
-6. Under **API token**, klikk **Koble...** for å legge til en ny hemmelighet. For **ID** gir du den et navn som `notion`, og for **Hemmelighet** limer du inn ditt **Access token** fra Notion.
+4. Åpne Importer i Innstillinger eller via [[Kommandovelger|kommandovelgeren]].
+5. Under **Filformat** velger du **Notion (API)**
+6. Under **API-token** klikker du **Koble...** for å legge til en ny hemmelighet. For **ID** gir du den et navn som `notion`, og for **Hemmelighet** limer du inn ditt **Tilgangstoken** fra Notion.
 7. Klikk **Last inn** for å velge databasene og sidene du vil importere.
 8. Gjennomgå og rediger importalternativene.
 9. Velg **Importer** for å gjennomgå den genererte malen og forhåndsvise eksempler fra sidene dine.
@@ -72,7 +72,7 @@ På grunn av begrensninger i Notion API-et er noen data ikke tilgjengelige eller
 
 - Databasevisninger annet enn tavler importeres ikke, og tavler beholder ikke filtrene, sorteringene eller undergruppene sine.
 - På en tavle gruppert etter en flervalgs-, person- eller relasjonsegenskap, plasseres et kort med flere verdier i én enkelt kolonne for den kombinasjonen av verdier.
-- [Koblede datakilder](https://developers.notion.com/docs/working-with-databases#additional-types-of-databases) importeres ikke: *"Notion's API does not currently support linked data sources. When sharing a database with your integration, make sure it contains the original data source!"*
+- [Koblede datakilder](https://developers.notion.com/docs/working-with-databases#additional-types-of-databases) importeres ikke: *«Notions API støtter foreløpig ikke koblede datakilder. Når du deler en database med integrasjonen din, må du sørge for at databasen inneholder den opprinnelige datakilden!»*
 - `People`-funksjoner: `name()` og `email()`
 - `Text`-funksjoner: `style()` og `unstyle()`
 
@@ -90,11 +90,11 @@ Filimport er en alternativ måte å importere Notion-dataene dine på. Denne met
 For å klargjøre dataene dine for import, må du eksportere hele arbeidsområdet ditt ved å bruke Notions HTML-eksportformat. Vi anbefaler at du ikke bruker Notions Markdown-eksport da den utelater viktige data. Du må ha administratortilgang til Notion-arbeidsområdet for å eksportere alt innhold i arbeidsområdet.
 
 1. Gå til **Innstillinger** øverst i Notion-sidefeltet.
-2. Under **Workspace** velg **General**.
-3. Finn og velg **Export all workspace content**.
-4. Under **Export format** velg **HTML**.
-5. Velg **Include everything**.
-6. Aktiver **Create folders for subpages**.
+2. Under **Arbeidsområde** velger du **Generelt**.
+3. Finn og velg **Eksporter alt innhold i arbeidsområdet**.
+4. Under **Eksportformat** velger du **HTML**.
+5. Velg **Inkluder alt**.
+6. Aktiver **Opprett mapper for undersider**.
 7. Du vil motta en `.zip`-fil via e-post eller direkte i nettleseren.
 
 ![[notion-export.png#interface]]
@@ -106,13 +106,13 @@ For å klargjøre dataene dine for import, må du eksportere hele arbeidsområde
 Du trenger det offisielle Obsidian [[Importer]]-tillegget, som du kan [installere her](obsidian://show-plugin?id=obsidian-importer).
 
 1. Åpne **[[Innstillinger]]**.
-2. Gå til **Community-utvidelser** og [installer Importer](obsidian://show-plugin?id=obsidian-importer).
+2. Gå til **Brukertillegg** og [installer Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Aktiver Importer-tillegget.
-4. Åpne **Importer**-tillegget via kommandopaletten eller verktøylinje-ikonet.
-5. Under **File format** velg **Notion (.zip)**
+4. Åpne Importer i Innstillinger eller via [[Kommandovelger|kommandovelgeren]].
+5. Under **Filformat** velger du **Notion (.zip)**
 6. Velg `.zip`-filen med Notion-filer du vil importere. *Det anbefales å importere alt fra Notion på én gang slik at interne lenker kan sammenkobles riktig.*
 7. _Valgfritt_, velg en mappe for importen. Notion-sidene og databasene dine vil bli nestet inne i denne mappen.
-8. Aktiver **Save parent pages in subfolders** for å beholde Notion-strukturen. *Merk at i Notion kan du skrive innhold i mapper, dette er ikke mulig i Obsidian og disse sidene vil bli lagt til som en underside under mappen.*
+8. Aktiver **Lagre overordnede sider i undermapper** for å beholde Notion-strukturen. *Merk at du kan skrive innhold i mapper i Notion. Dette er ikke mulig i Obsidian, så hver av disse sidene legges til som en underside i mappen.*
 9. Velg **Importer** for å gjennomgå den genererte malen og forhåndsvise eksempler fra sidene dine.
 10. Velg **Importer** igjen og vent til importen er fullført.
 
@@ -121,7 +121,7 @@ Du trenger det offisielle Obsidian [[Importer]]-tillegget, som du kan [installer
 Hvis du støter på problemer under import fra Notion:
 
 - Sørg for at du bruker **HTML** som eksportformat i Notion, **ikke Markdown**.
-- Hvis Obsidian ser ut til å fryse under import, deaktiver community-utvidelser og prøv igjen.
+- Hvis Obsidian ser ut til å fryse under import, deaktiver brukertillegg og prøv igjen.
 
 Støter du på noe annet? Søk i [Importer-repositoriet](https://github.com/obsidianmd/obsidian-importer/issues) for å se om andre har opplevd det samme.
 
@@ -139,4 +139,4 @@ Hvis du ser denne feilen, kan du pakke ut filen fra Notion, og deretter importer
 
 Bruk [[Importer-maler|Importer-maler]] for å konfigurere nøyaktig hvordan Notion-dataene dine importeres.
 
-![[Importer-maler#Variables]]
+![[Importer-maler#Variabler]]

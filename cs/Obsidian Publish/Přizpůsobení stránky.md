@@ -18,7 +18,7 @@ Svou stránku můžete přizpůsobit [[Publikování obsahu#Publikování pozná
 - [CSS proměnné pro Publish](https://docs.obsidian.md/Reference/CSS+variables/Publish/Publish) naleznete na naší dokumentační stránce.
 - Protože Obsidian nepodporuje CSS ani JavaScript soubory, k jejich vytvoření a úpravě musíte použít jinou aplikaci.
 - Soubory `publish.css` i `publish.js` musí být umístěny v kořenovém adresáři (`/`) vašeho trezoru.
-- Ve výchozím nastavení se `publish.css` a `publish.js` nezobrazují v průzkumníku souborů, ale stále je můžete publikovat z dialogu **Publish changes**.
+- Ve výchozím nastavení se `publish.css` a `publish.js` nezobrazují v průzkumníku souborů, ale stále je můžete publikovat z dialogu **Publikovat změny**.
 - Pro použití vlastního JavaScriptu pomocí `publish.js` potřebujete [[Vlastní domény|vlastní doménu]].
 
 Pro favicony podporuje Obsidian Publish následující konvence pojmenování, kde `32` představuje rozměry ikony v pixelech:
@@ -54,29 +54,29 @@ Pro použití jednoho z komunitních motivů na vaší stránce:
 **Poznámky:**
 
 - Pokud se styl neaktualizuje během několika minut, zkuste vymazat mezipaměť prohlížeče.
-- Mezi světlým a tmavým režimem můžete přepínat v [[Správa stránek#Zobrazení nastavení stránky|nastavení stránky]].
+- Mezi světlým a tmavým režimem můžete přepínat v [[Správa stránek#Zobrazení nastavení webu|nastavení webu]].
 - Mnoho komunitních motivů používá **Style Settings** pro vlastní stylování, ale tato nastavení nefungují na Obsidian Publish.
 
 > [!tip] Vývoj motivů
-> Nemůžete najít motiv, který by vám vyhovoval? Naučte se, jak sami [vytvořit Publish motiv](https://docs.obsidian.md/Themes/Obsidian+Publish+themes/Build+a+Publish+theme).
+> Nemůžete najít motiv, který by vám vyhovoval? Naučte se, jak sami [vytvořit motiv pro Obsidian Publish](https://docs.obsidian.md/Themes/Obsidian+Publish+themes/Build+a+Publish+theme).
 
 ## Zapnutí funkcí uživatelského rozhraní
 
 Na své stránce můžete přepínat několik funkcí uživatelského rozhraní, jako je zobrazení grafu nebo obsah.
 
-Dostupné funkce uživatelského rozhraní procházejte v sekcích **Zážitek ze čtení** a **Komponenty** v [[Správa stránek#Zobrazení nastavení stránky|nastavení stránky]].
+Dostupné funkce uživatelského rozhraní procházejte v sekcích **Zážitek ze čtení** a **Komponenty** v [[Správa stránek#Zobrazení nastavení webu|nastavení webu]]
 
 ### Přizpůsobení navigace
 
-V rámci Obsidian Publish máte možnost přizpůsobit pořadí navigace a zobrazení souborů a složek v [[Průzkumník souborů|průzkumníku souborů]] Publish. Navigační položky jsou ve výchozím nastavení řazeny v pořadí publikování. Nepublikované poznámky se v tomto panelu nezobrazí.
+V rámci Obsidian Publish máte možnost přizpůsobit pořadí navigace a zobrazení souborů a složek v [[Průzkumník souborů|průzkumníku souborů]] Obsidian Publish. Navigační položky jsou ve výchozím nastavení řazeny v pořadí publikování. Nepublikované poznámky se v tomto panelu nezobrazí.
 
 #### Přístup k možnostem přizpůsobení navigace
 
-1. V [[Postranní panel nástrojů|postranním panelu nástrojů]] vyberte **Publish changes** ![[lucide-send.svg#icon]] nebo otevřete [[Paleta příkazů|paletu příkazů]] a napište **Publish: Publish changes...**
-2. V dialogu **Publish changes** vyberte **Změna nastavení stránky** ![[lucide-cog.svg#icon]].
+1. Otevřete [[Paleta příkazů|paletu příkazů]] a spusťte příkaz **Publikovat: Publikovat změny...**.
+2. V dialogu **Publikovat změny** vyberte **Změna nastavení webu** ![[lucide-cog.svg#icon]].
 3. V části **Nastavení komponent** vedle **Přizpůsobit navigaci** vyberte tlačítko **Spravovat**.
 
-Nad oknem **Změna nastavení stránky** se zobrazí nové vyskakovací okno s názvem **Navigace**.
+Nad oknem **Změna nastavení webu** se zobrazí nové vyskakovací okno s názvem **Navigace**.
 
 #### Úprava navigačních položek
 
@@ -86,7 +86,7 @@ V sekci označené **Náhled navigace** můžete upravit pořadí zobrazení va�
 2. Přetáhněte poznámku nebo složku nahoru nebo dolů na požadované místo.
 3. V pravém dolním rohu okna **Navigace** vyberte **Hotovo**.
 
-Publish odešle změny navigace na vaši stránku.
+Obsidian Publish odešle změny navigace na vaši stránku.
 
 #### Skrytí a zobrazení navigačních položek
 
@@ -96,9 +96,9 @@ Pokud máte publikované poznámky nebo složky, které nechcete zobrazovat v na
 2. Klikněte pravým tlačítkem a vyberte **Skrýt v navigaci**. Položka by nyní měla zmizet z **Náhledu navigace**.
 3. V pravém dolním rohu okna **Navigace** vyberte **Hotovo**.
 
-Publish odešle změny navigace na vaši stránku.
+Obsidian Publish odešle změny navigace na vaši stránku.
 
-> [!tip] Skryté soubory můžete **zobrazit** zaškrtnutím políčka napravo od nadpisu **Náhled navigace**.
+> [!tip] Skryté soubory můžete zobrazit zaškrtnutím políčka **Zobrazit skryté** napravo od nadpisu **Náhled navigace**
 
 ## Časté dotazy
 

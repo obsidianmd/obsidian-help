@@ -14,7 +14,7 @@ Na górze bazy znajduje się pasek narzędzi, który umożliwia interakcję z wi
 - ![[lucide-arrow-up-down.svg#icon]] **Sortuj** — sortowanie plików.
 - ![[lucide-stretch-horizontal.svg#icon]] **Grupuj** — grupowanie plików oraz zarządzanie kolejnością i widocznością grup.
 - ![[lucide-list-filter.svg#icon]] **Filtr** — filtrowanie plików.
-- ![[lucide-list.svg#icon]] **Atrybuty** — wybór atrybutów do wyświetlania i tworzenie [[Wzory|wzorów]].
+- ![[lucide-list.svg#icon]] **Atrybuty** — wybór atrybutów do wyświetlania i tworzenie [[Formuły|formuł]].
 - ![[lucide-search.svg#icon]] **Szukaj** — wyszukiwanie elementów na podstawie wyświetlanych atrybutów.
 - ![[lucide-plus.svg#icon]] **Nowe** — tworzenie nowego pliku w bieżącym widoku.
 
@@ -44,10 +44,10 @@ Widoki mogą być wyświetlane z różnymi układami, w tym jako ![[lucide-table
 
 | Układ                           | Opis                                                                                                                       | Wersja&nbsp;aplikacji |
 | ------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | --------------------- |
-| [[Widok tabeli\|Tabela]]     | Wyświetla pliki jako wiersze w tabeli. Kolumny są wypełniane z [[Atrybuty|atrybutów]] w notatkach.                         | 1.9                   |
+| [[Widok tabeli\|Tabela]]     | Wyświetla pliki jako wiersze w tabeli. Kolumny są wypełniane z [[Atrybuty\|atrybutów]] w notatkach.                         | 1.9                   |
 | [[Widok kart\|Karty]]       | Wyświetla pliki jako siatkę kart. Pozwala tworzyć widoki typu galeria z obrazami.                                       | 1.9                   |
 | [[Widok listy\|Lista]]       | Wyświetla pliki jako [[Podstawowa składnia formatowania#Listy\|listę]] z wypunktowanymi lub numerowanymi znacznikami.       | 1.10                  |
-| [[Widok Kanban\|Kanban]]     | Wyświetla pliki jako karty zorganizowane w kolumny na podstawie zgrupowanego atrybutu.                                     | 1.14                  |
+| [[Widok Kanban\|Kanban]]     | Wyświetla pliki jako karty zorganizowane w kolumny na podstawie atrybutu grupowania.                                     | 1.14                  |
 | [[Widok mapy\|Mapa]]         | Wyświetla pliki jako pinezki na interaktywnej mapie. Wymaga wtyczki Mapy.                                                  | 1.10                  |
 
 
@@ -88,7 +88,7 @@ Kliknij przycisk kodu ![[lucide-code-xml.svg#icon]], aby użyć edytora **filtro
 
 Użyj menu ![[lucide-arrow-up-down.svg#icon]] **Sortuj**, aby ułożyć wyniki, oraz menu ![[lucide-stretch-horizontal.svg#icon]] **Grupuj**, aby organizować podobne elementy w sekcje.
 
-Możesz ułożyć wyniki według jednego lub więcej atrybutów w kolejności rosnącej lub malejącej. Ułatwia to wyświetlanie notatek według nazwy, czasu ostatniej edycji lub dowolnego innego atrybutu — w tym wzorów.
+Możesz ułożyć wyniki według jednego lub więcej atrybutów w kolejności rosnącej lub malejącej. Ułatwia to wyświetlanie notatek według nazwy, czasu ostatniej edycji lub dowolnego innego atrybutu — w tym formuł.
 
 Każdy widok może mieć kilka sortowań, ale grupować wyniki można tylko według jednego atrybutu.
 
@@ -149,4 +149,4 @@ Ta akcja zapisuje plik CSV bieżącego widoku.
 
 Możesz osadzać pliki baz danych w [[Osadzanie plików|dowolnym innym pliku]] za pomocą składni `![[Plik.base]]`. Użyty zostanie pierwszy widok na liście. Możesz zmienić kolejność, przeciągając widoki w menu widoków.
 
-Aby określić domyślny widok dla osadzenia, użyj `![[Plik.base#Podgląd]]`.
+Aby określić domyślny widok dla osadzenia, użyj `![[Plik.base#Widok]]`.

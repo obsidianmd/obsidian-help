@@ -32,7 +32,7 @@ Dateien ohne Wert für die ausgewählte Eigenschaft erscheinen in der Spalte **K
 
 ## Einstellungen
 
-Kanban-Sicht-Einstellungen können in den [[Ansichten#Sicht-Einstellungen|Sicht-Einstellungen]] konfiguriert werden.
+Kanban-Sicht-Einstellungen können in den [[Ansichten#Ansichtseinstellungen|Sicht-Einstellungen]] konfiguriert werden.
 
 - Spaltenbreite
 - Bild-Eigenschaft

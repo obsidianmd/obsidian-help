@@ -17,9 +17,9 @@ Obsidian permette di migrare le note da un grafo Logseq basato su file (ora chia
 
 1. Apri **[[Impostazioni]] → Plugin della comunità** e [installa l'Importatore](obsidian://show-plugin?id=obsidian-importer).
 2. Abilita il plugin Importatore.
-3. Apri l'**Importatore** utilizzando il [[Riquadro comandi]] o l'icona nella barra multifunzione.
-4. In **Formattazione file**, seleziona **Logseq**.
-5. In **Scegli cartella**, seleziona la cartella radice del grafo. Seleziona la cartella che contiene `pages` e `journals`, non una di queste cartelle singolarmente.
+3. Apri l'Importatore nelle Impostazioni o utilizzando il [[Riquadro comandi]].
+4. In **Formato file**, seleziona **Logseq**.
+5. In **Scegli cartelle**, seleziona la cartella radice del grafo. Seleziona la cartella che contiene `pages` e `journals`, non una di queste cartelle singolarmente.
 6. Rivedi le cartelle rilevate ed escludi quelle che non desideri importare.
 7. Scegli una cartella di destinazione e dove archiviare gli allegati importati.
 8. Rivedi le opzioni di importazione e visualizza in anteprima gli esempi delle note convertite.
@@ -29,7 +29,7 @@ Obsidian permette di migrare le note da un grafo Logseq basato su file (ora chia
 
 - Le lavagne non vengono importate.
 - Le query vengono preservate come blocchi di codice se si sceglie di mantenerle.
-- Le macro dei modelli dinamici di Logseq rimangono come testo letterale.
+- Le macro dinamiche dei modelli di Logseq rimangono come testo letterale.
 - La pianificazione delle flashcard di Logseq, le annotazioni PDF e altri dati specifici dell'app non vengono migrati.
 
 ## Impostazioni
@@ -51,7 +51,7 @@ Se disabiliti questa opzione, i diari vengono scritti in una cartella `Journals`
 
 ### Appiattisci le strutture
 
-Logseq utilizza punti elenco annidati come struttura di una pagina. Per impostazione predefinita, l'Importatore preserva questa struttura a schema. Abilita **Appiattisci le strutture** per convertire i blocchi dello schema in una combinazione di paragrafi, intestazioni ed elenchi convenzionali. Le attività e i gruppi di elementi simili a elenchi rimangono elementi di elenco, ma la conversione è euristica. Rivedi diversi esempi nell'anteprima prima di importare un grafo di grandi dimensioni.
+Logseq utilizza punti elenco annidati come struttura di una pagina. Per impostazione predefinita, l'Importatore preserva questa struttura. Abilita **Appiattisci le strutture** per convertire i blocchi della struttura in una combinazione di paragrafi, intestazioni ed elenchi convenzionali. Le attività e i gruppi di elementi simili a elenchi rimangono elementi di elenco, ma la conversione è euristica. Rivedi diversi esempi nell'anteprima prima di importare un grafo di grandi dimensioni.
 
 ### Preserva i dati incompatibili
 

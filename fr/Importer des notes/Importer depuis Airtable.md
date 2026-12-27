@@ -74,7 +74,7 @@ Airtable/
 	- **Grid** devient un [[Tableau]].
 	- **Gallery** devient une [[Galerie]].
 	- **List** devient une [[Liste]].
-	- **Kanban** devient une [[Vue Kanban]] dans Obsidian 1.14 et versions ultérieures. Airtable n'indique pas par quel champ un kanban est regroupé, il faut donc [[Vue Kanban#Regrouper les cartes en colonnes|choisir une propriété de regroupement]] après l'importation. Une nouvelle importation conserve votre choix.
+	- **Kanban** devient une [[Vue Kanban]] dans Obsidian 1.14 et versions ultérieures. Airtable n'indique pas par quel champ un kanban est regroupé, il faut donc [[Vue Kanban#Grouper les cartes en colonnes|choisir une propriété de regroupement]] après l'importation. Une nouvelle importation conserve votre choix.
 - Les types de champs Airtable sont associés aux types de propriétés Obsidian, sans écraser les types que vous avez déjà définis.
 - Les enregistrements liés deviennent des liens vers les notes correspondantes.
 - Les pièces jointes sont téléchargées dans votre coffre en utilisant les paramètres de votre coffre.

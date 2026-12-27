@@ -12,7 +12,8 @@ Lần đầu tiên bạn mở Obsidian, bạn sẽ được yêu cầu thêm m�
 1. Ở bên phải **Tạo hòm lưu trữ mới**, nhấp **Tạo mới**.
 2. Trong **Tên hòm lưu trữ**, nhập tên kho lưu trữ của bạn.
 3. Nhấp **Duyệt** để chọn nơi kho lưu trữ mới sẽ được tạo.
-4. Nhấp **Tạo mới**.
+4. Để sử dụng lại cài đặt, plugin, chủ đề, đoạn mã CSS và phím tắt từ một kho khác, chọn **Cài đặt từ một kho khác**, sau đó chọn kho đó. Tùy chọn này xuất hiện nếu bạn đã có một kho trên máy tính này.
+5. Nhấp **Tạo kho**.
 
 ## Mở thư mục đã có sẵn
 

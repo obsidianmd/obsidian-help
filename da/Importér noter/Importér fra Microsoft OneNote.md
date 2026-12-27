@@ -23,14 +23,14 @@ Du skal bruge det officielle Obsidian [[Importér]]-plugin, som du kan [installe
 1. Åbn **[[Indstillinger]]**.
 2. Gå til **Fællesskabsplugins** og [installér Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Aktivér Importer-plugin'et.
-4. Åbn **Importer**-plugin'et ved hjælp af kommandopaletten eller ikonet på værktøjslinjen.
+4. Åbn Importer i Indstillinger eller via [[Fastgjorte kommandoer|kommandopaletten]].
 5. Under **Filformat** vælg **Microsoft OneNote**.
 6. Klik på **Log ind** for at åbne din webbrowser på Microsofts login-side. Indtast legitimationsoplysningerne for din Microsoft-konto, som indeholder dine OneNote-notesbøger. Mere information om Microsofts login-proces er tilgængelig nedenfor.
 7. Klik på **Acceptér** for at give Obsidian tilladelse til at se dine OneNote-notesbøger.
 8. Klik på **Åbn link** for at tillade din browser at omdirigere dig til Obsidian-applikationen.
 9. I Obsidian-applikationen vil Importer-dialogen nu vise, at du er logget ind, og liste dine OneNote-notesbøger og sektioner. Markér de sektioner, du ønsker at importere.
-10. Klik på **Importér** og vent, indtil importen er fuldført.
-11. Du er færdig!
+10. Vælg **Importér** for at gennemgå den genererede skabelon og få vist eksempler fra dine sider.
+11. Vælg **Importér** igen, og vent, indtil importen er fuldført.
 
 Hvis dine notesbøger tilhører en arbejds- eller skolekonto, kan OneNote nægte plugin'et adgang til dem, efter du logger ind. Når det sker, vises en **Brug arbejds- eller skoleadgang**-knap ved siden af **Log ud**. Brug den til at logge ind igen med den bredere tilladelse, disse konti kræver. Din organisation skal muligvis godkende tilladelsen, før den virker.
 
@@ -88,13 +88,13 @@ Du skal bruge det officielle Obsidian [[Importér]]-plugin, som du kan [installe
 1. Åbn **[[Indstillinger]]**.
 2. Gå til **Fællesskabsplugins** og [installér Importer](obsidian://show-plugin?id=obsidian-importer).
 3. Aktivér Importer-plugin'et.
-4. Åbn **Importer**-plugin'et ved hjælp af kommandopaletten eller ikonet på værktøjslinjen.
+4. Åbn Importer i Indstillinger eller via [[Fastgjorte kommandoer|kommandopaletten]].
 5. Under **Filformat** vælg **Microsoft OneNote (.one, .onepkg)**.
 6. Vælg de `.onepkg`- og `.one`-filer, du vil importere. Du kan vælge mere end én fil ad gangen, så alle dine notesbøger kan importeres samlet.
 7. Under **Sektioner til import** vises de sektioner, der er fundet i filerne, med alt markeret. Fjern markeringen af det, du ikke ønsker.
 8. Valgfrit kan du vælge en **Outputmappe** til importen, hvor vedhæftninger skal gemmes, og hvad der skal ske med **Eksisterende noter**, hvis du importerer den samme notesbog igen.
-9. Klik på **Importér** og vent, indtil importen er fuldført.
-10. Du er færdig!
+9. Vælg **Importér** for at gennemgå den genererede skabelon og få vist eksempler fra dine sider.
+10. Vælg **Importér** igen, og vent, indtil importen er fuldført.
 
 Hver sektion bliver til en mappe, og hver side i den bliver til en note. En underside gemmes i en mappe opkaldt efter siden over den, hvilket bevarer den struktur, OneNote viste, og forhindrer to undersider med samme navn i at kollidere. Sider i notesbøgens papirkurv importeres ikke.
 
@@ -102,6 +102,12 @@ Hver sektion bliver til en mappe, og hver side i den bliver til en note. En unde
 
 - Adgangskodebeskyttede sektioner er gemt krypteret, og deres sider springes over. Fjern adgangskoden i OneNote og eksportér igen for at importere dem.
 - Rettighedsbeskyttede filer kan kun åbnes af en konto, som politikken tillader, og kan ikke læses af Importer.
+
+## Skabeloner
+
+Brug [[Importér skabeloner|Importers skabeloner]] til fuldt ud at konfigurere, hvordan dine OneNote-data importeres.
+
+![[Importér skabeloner#Variabler]]
 
 ## Privatliv
 

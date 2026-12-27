@@ -35,6 +35,8 @@ Twórz zagnieżdżone tagi, używając ukośników (`/`) w nazwie tagu, na przyk
 - W [[Panel tagów|Panelu tagów]] zagnieżdżone tagi są wyświetlane jako należące do tagu nadrzędnego.
 - W [[Wprowadzenie do baz danych|bazach danych]] zagnieżdżone tagi są rozpoznawane przez funkcję [[Funkcje#hasTag|`hasTag`]], więc `file.hasTag("a")` dopasuje zarówno `#a`, jak i `#a/b`.
 
+Aby zmienić nazwę tagu lub przenieść go pod inny tag, zobacz [[Panel tagów#Zmiana nazwy tagu|Zmiana nazwy tagu]] i [[Panel tagów#Zagnieżdżanie tagu|Zagnieżdżanie tagu]].
+
 ## Format tagów
 
 W tagach możesz używać dowolnych z poniższych znaków:

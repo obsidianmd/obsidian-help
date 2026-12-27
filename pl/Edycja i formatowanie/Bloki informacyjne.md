@@ -2,7 +2,7 @@
 permalink: callouts
 publish: true
 mobile: true
-description: 'Ta strona opisuje, jak używać objaśnień, aby dołączać dodatkową treść bez zakłócania przepływu notatek.'
+description: 'Ta strona opisuje, jak używać bloków informacyjnych, aby dołączać dodatkową treść bez zakłócania przepływu notatek.'
 ---
 Używaj bloków informacyjnych, aby dołączyć dodatkową treść bez przerywania toku notatek.
 
@@ -20,9 +20,9 @@ Aby utworzyć blok informacyjny, dodaj `[!info]` do pierwszego wiersza cytatu bl
 > Obsługuje **Markdown**, [[Łącza wewnętrzne|odnośniki wiki]] i [[Osadzanie plików|osadzanie]]!
 > ![[Engelbart.jpg]]
 
-Możesz wstawić domyślny blok informacyjny `[!note]` za pomocą [[Paleta poleceń|polecenia]] `Objaśnienie`. Kursor automatycznie ustawi się w polu nazwy bloku informacyjnego, umożliwiając usunięcie domyślnej nazwy i wpisanie nowej przed edycją treści.
+Możesz wstawić domyślny blok informacyjny `[!note]` za pomocą [[Paleta poleceń|polecenia]] `Blok informacyjny`. Kursor automatycznie ustawi się w polu nazwy bloku informacyjnego, umożliwiając usunięcie domyślnej nazwy i wpisanie nowej przed edycją treści.
 
-Aby otoczyć istniejącą treść blokiem informacyjnym, zaznacz tekst (w tym listy, bloki kodu itp.) i uruchom polecenie `Objaśnienie`. Zaznaczona treść zostanie automatycznie umieszczona w bloku informacyjnym.
+Aby otoczyć istniejącą treść blokiem informacyjnym, zaznacz tekst (w tym listy, bloki kodu itp.) i uruchom polecenie `Blok informacyjny`. Zaznaczona treść zostanie automatycznie umieszczona w bloku informacyjnym.
 
 W [[Tryby edycji i odczytu#Podgląd na żywo|podglądzie na żywo]] możesz również kliknąć prawym przyciskiem myszy nazwę bloku informacyjnego, aby zmienić jego typ.
 

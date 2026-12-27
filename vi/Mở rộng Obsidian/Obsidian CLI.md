@@ -233,7 +233,7 @@ format=json|csv|tsv|md|paths   # định dạng đầu ra (mặc định: json)
 
 ## Đánh dấu
 
-Lệnh cho [[Đánh dấu]].
+Lệnh cho [[Plugin/Đánh dấu|Đánh dấu]].
 
 ### `bookmarks`
 
@@ -534,7 +534,7 @@ inline             # thêm mà không xuống dòng
 
 ### `move`
 
-Di chuyển hoặc đổi tên tệp (mặc định: tệp đang hoạt động). Lệnh này sẽ tự động cập nhật [[Liên kết nội bộ]] nếu được bật trong [[Cài đặt#Luôn cập nhật liên kết nội bộ|cài đặt kho]].
+Di chuyển hoặc đổi tên tệp (mặc định: tệp đang hoạt động). Lệnh này sẽ tự động cập nhật [[Liên kết nội bộ]] nếu được bật trong [[Cài đặt#Tự động cập nhật liên kết nội bộ|cài đặt kho]].
 
 ```bash
 file=<name>        # tên tệp
@@ -544,7 +544,7 @@ to=<path>          # (bắt buộc) thư mục hoặc đường dẫn đích
 
 ### `rename`
 
-Đổi tên tệp (mặc định: tệp đang hoạt động). Phần mở rộng tệp được giữ nguyên tự động nếu bỏ qua trong tên mới. Sử dụng [[#`move`|move]] để đổi tên và di chuyển tệp cùng lúc. Lệnh này sẽ tự động cập nhật [[Liên kết nội bộ]] nếu được bật trong [[Cài đặt#Luôn cập nhật liên kết nội bộ|cài đặt kho]].
+Đổi tên tệp (mặc định: tệp đang hoạt động). Phần mở rộng tệp được giữ nguyên tự động nếu bỏ qua trong tên mới. Sử dụng [[#`move`|move]] để đổi tên và di chuyển tệp cùng lúc. Lệnh này sẽ tự động cập nhật [[Liên kết nội bộ]] nếu được bật trong [[Cài đặt#Tự động cập nhật liên kết nội bộ|cài đặt kho]].
 
 ```bash
 file=<name>        # tên tệp
@@ -1088,7 +1088,7 @@ task daily line=3 done            # Đánh dấu tác vụ ghi chú hàng ngày 
 
 ## Mẫu
 
-Lệnh cho [[Mẫu]].
+Lệnh cho [[Plugin/Mẫu|Mẫu]].
 
 ### `templates`
 

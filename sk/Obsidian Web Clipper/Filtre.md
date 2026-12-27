@@ -190,7 +190,7 @@ Obalí text značkami [[Základná syntax formátovania#Komentáre|komentára]].
 
 ### `embed`
 
-Konvertuje reťazce, polia alebo objekty na [[Vloženie súborov|vložené súbory]].
+Konvertuje reťazce, polia alebo objekty na [[Vkladanie súborov|vložené súbory]].
 
 - Pre reťazce: `"diagram.png"|embed` vráti `![[diagram.png]]`.
 - Pre reťazce s aliasom: `"Project Atlas"|embed:"Preview"` vráti `![[Project Atlas|Preview]]`.

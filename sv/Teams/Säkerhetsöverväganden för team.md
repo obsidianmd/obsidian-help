@@ -68,7 +68,7 @@ Obsidian stödjer [[Tvåfaktorsautentisering]] (2FA) för Obsidian-konton, men s
 **Accepterar ni säkerhetsbedömningar från vårt företag?**
 Vi kräver ett minimum beställningsbelopp innan vi överväger att genomföra en säkerhetsbedömning. Dessa bedömningar är ofta tidskrävande och kanske inte är tillämpliga på offlineapplikationer som Obsidian, eftersom de vanligtvis är inriktade på molnbaserade tjänster.
 
-Du kan dock avstå från detta beställningsbelopp genom att gå med på att betala en förskottsavgift. Vänligen kontakta [[Hjälp och support#Kontakta Obsidians support|Obsidians support]] för att fråga om detta alternativ.
+Du kan dock avstå från detta beställningsbelopp genom att gå med på att betala en förskottsavgift. Vänligen kontakta [[Hjälp och support#Kontakta Obsidian-support|Obsidians support]] för att fråga om detta alternativ.
 
 **Har ni några erkända certifieringar relaterade till informationssäkerhet eller kvalitetsstandarder, såsom ISO27001, NIST, COBIT, eller andra ISO- eller CSA-certifieringar?**
 Inte för tillfället. Det kan vara något vi utforskar i framtiden, men för närvarande ligger vårt fokus på våra [säkerhetsgranskningar](https://obsidian.md/security).

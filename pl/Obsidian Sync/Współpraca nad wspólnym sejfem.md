@@ -17,7 +17,7 @@ Jeśli zdalny sejf jest [[Bezpieczeństwo i prywatność|szyfrowany end-to-end]]
 Aby zaprosić użytkownika do wspólnego zdalnego sejfu:
 
 1. Otwórz **[[Ustawienia]]**.
-2. W menu bocznym wybierz **Sync**.
+2. W menu bocznym wybierz **Synchronizacja**.
 3. Obok **Zdalny sejf** wybierz **Zarządzaj**.
 4. Obok zdalnego sejfu, który chcesz udostępnić, wybierz **Zarządzaj udostępnianiem** ![[lucide-users.svg#icon]].
 5. W polu **Zaproś użytkownika** wprowadź e-mail użytkownika, którego chcesz zaprosić.
@@ -26,7 +26,7 @@ Aby zaprosić użytkownika do wspólnego zdalnego sejfu:
 ### Usuwanie użytkowników
 
 1. Otwórz **[[Ustawienia]]**.
-2. W menu bocznym wybierz **Sync**.
+2. W menu bocznym wybierz **Synchronizacja**.
 3. Obok **Zdalny sejf** wybierz **Zarządzaj**.
 4. Obok użytkownika, któremu chcesz odebrać dostęp, wybierz **Usuń użytkownika** ![[lucide-x.svg#icon]].
 

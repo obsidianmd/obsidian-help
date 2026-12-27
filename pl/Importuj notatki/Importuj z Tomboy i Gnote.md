@@ -3,7 +3,7 @@ permalink: import/tomboy
 cssclasses:
   - soft-embed
 ---
-Obsidian umożliwia migrację notatek z Tomboy i Gnote za pomocą oficjalnej [[Szablony importera|wtyczki Importer]]. Importer odczytuje pliki `.note` tych aplikacji bezpośrednio i konwertuje ich zawartość XML do Markdown.
+Obsidian umożliwia migrację notatek z Tomboy i Gnote za pomocą oficjalnej [[Importer|wtyczki Importer]]. Importer odczytuje pliki `.note` tych aplikacji bezpośrednio i konwertuje ich zawartość XML do Markdown.
 
 ## Zlokalizuj pliki notatek
 

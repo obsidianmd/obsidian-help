@@ -23,7 +23,7 @@ Puoi creare tabelle utilizzando le barre verticali (`|`) per separare le colonne
 
 Sebbene le barre verticali ai lati della tabella siano opzionali, è consigliabile includerle per una migliore leggibilità.
 
-> [!tip] Nell'_anteprima dal vivo_, puoi fare clic destro su una tabella per aggiungere o eliminare colonne e righe. Puoi anche ordinarle e spostarle utilizzando il menu contestuale.
+> [!tip] Nell'_anteprima dinamica_, puoi fare clic destro su una tabella per aggiungere o eliminare colonne e righe. Puoi anche ordinarle e spostarle utilizzando il menu contestuale. Per eliminare l'intera tabella, posiziona il cursore in una cella ed esegui **Tabella: Elimina tabella** dal [[Riquadro comandi|riquadro comandi]].
 
 Puoi inserire una tabella utilizzando il comando **Inserisci tabella** dalla [[Riquadro comandi|Tavolozza dei comandi]] o facendo clic destro e selezionando _Inserisci → Tabella_. Questo ti fornirà una tabella base e modificabile:
 
@@ -65,7 +65,7 @@ Puoi utilizzare la [[Sintassi di formattazione di base|sintassi di formattazione
 > -- | --
 > [[Basic formatting syntax\|Sintassi Markdown]] | ![[Engelbart.jpg\|200]]
 
-Allinea il testo nelle colonne aggiungendo i due punti (`:`) alla riga di intestazione. Puoi anche allineare il contenuto nell'_anteprima dal vivo_ tramite il menu contestuale.
+Allinea il testo nelle colonne aggiungendo i due punti (`:`) alla riga di intestazione. Puoi anche allineare il contenuto nell'_anteprima dinamica_ tramite il menu contestuale.
 
 ```md
 Testo allineato a sinistra | Testo allineato al centro | Testo allineato a destra

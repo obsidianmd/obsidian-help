@@ -44,7 +44,7 @@ Tampilan dapat ditampilkan dengan tata letak berbeda termasuk ![[lucide-table.sv
 
 | Tata letak                     | Deskripsi                                                                                                                   | Versi&nbsp;aplikasi |
 | ------------------------------- | --------------------------------------------------------------------------------------------------------------------------- | ------------------- |
-| [[Tampilan tabel\|Tabel]]      | Menampilkan file sebagai baris dalam tabel. Kolom diisi dari [[Properti|properti]] dalam catatan Anda.                      | 1.9                 |
+| [[Tampilan tabel\|Tabel]]      | Menampilkan file sebagai baris dalam tabel. Kolom diisi dari [[Properti\|properti]] dalam catatan Anda.                      | 1.9                 |
 | [[Tampilan kartu\|Kartu]]      | Menampilkan file sebagai kotak kartu. Memungkinkan Anda membuat tampilan seperti galeri dengan gambar.                       | 1.9                 |
 | [[Tampilan daftar\|Daftar]]    | Menampilkan file sebagai [[Sintaksis format dasar#Daftar\|daftar]] dengan penanda berpoin atau bernomor.                    | 1.10                |
 | [[Tampilan Kanban\|Kanban]]    | Menampilkan file sebagai kartu yang diorganisir ke dalam kolom berdasarkan properti yang dikelompokkan.                      | 1.14                |
@@ -66,7 +66,7 @@ Filter dapat diterapkan ke semua tampilan dalam basis, atau hanya tampilan tungg
 
 Filter memiliki tiga komponen:
 
-1. **Properti** — memungkinkan Anda memilih [[Properti|properti]] di brankas Anda, termasuk [[Sintaksis Basis#Properti berkas|properti berkas]].
+1. **Properti** — memungkinkan Anda memilih [[Properti|properti]] di brankas Anda, termasuk [[Sintaksis Basis#Properti file|properti berkas]].
 2. **Operator** — memungkinkan Anda memilih cara membandingkan kondisi. Daftar operator yang tersedia bergantung pada tipe properti (teks, tanggal, angka, dll.)
 3. **Nilai** — memungkinkan Anda memilih nilai yang dibandingkan. Nilai dapat mencakup matematika dan [[Fungsi|fungsi]].
 

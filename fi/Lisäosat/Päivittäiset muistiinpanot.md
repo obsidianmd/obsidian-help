@@ -5,11 +5,10 @@ Päivittäiset muistiinpanot on [[Sisäänrakennetut lisäosat|sisäänrakennett
 
 Avaa tämän päivän muistiinpano jollain seuraavista tavoista:
 
-- Napsauta **Avaa tämän päivän muistiinpanot** ![[lucide-calendar.svg#icon]] [[Nauha|nauhavalikosta]].
 - Suorita **Avaa tämän päivän muistiinpanot** [[Komentovalikko|komentovalikosta]].
-- [[Pikanäppäimet#Aseta pikanäppäin|Käytä pikanäppäintä]] komennolle **Avaa tämän päivän muistiinpanot**.
+- [[Pikanäppäimet#Pikanäppäimen asettaminen|Käytä pikanäppäintä]] komennolle **Avaa tämän päivän muistiinpanot**.
 
-Oletuksena Obsidian luo uuden tyhjän muistiinpanon, joka on nimetty tämän päivän päivämäärän mukaan VVVV-KK-PP-muodossa.
+Oletuksena Obsidian luo uuden tyhjän muistiinpanon, joka on nimetty tämän päivän päivämäärän mukaan YYYY-MM-DD-muodossa.
 
 > [!tip] Jos haluat pitää päivittäiset muistiinpanosi erillisessä kansiossa, voit määrittää <u>Uuden tiedoston sijainnin</u> lisäosan asetuksissa muuttaaksesi paikkaa, johon Obsidian luo uudet päivittäiset muistiinpanot.
 
@@ -20,11 +19,11 @@ Oletuksena Obsidian luo uuden tyhjän muistiinpanon, joka on nimetty tämän pä
 > 
 > Voit tutustua muotoiluvaihtoehtoihin tarkemmin [momentJS](https://momentjs.com/docs/#/displaying/format/)-dokumentaatiossa.
 
-## Luo päivittäinen muistiinpano pohjatiedostosta
+## Luo päivittäinen muistiinpano mallineesta
 
-Jos päivittäisillä muistiinpanoillasi on sama rakenne, voit käyttää [[Mallineet|pohjatiedostoa]] lisätäksesi ennalta määriteltyä sisältöä päivittäisiin muistiinpanoihisi, kun luot niitä.
+Jos päivittäisillä muistiinpanoillasi on sama rakenne, voit käyttää [[Mallineet|mallinetta]] lisätäksesi ennalta määriteltyä sisältöä päivittäisiin muistiinpanoihisi, kun luot niitä.
 
-1. Luo uusi muistiinpano nimeltä "Päivittäinen pohja" seuraavalla tekstillä (tai millä tahansa, mikä sopii sinulle!):
+1. Luo uusi muistiinpano nimeltä "Päivittäinen malline" seuraavalla tekstillä (tai millä tahansa, mikä sopii sinulle!):
 
    ```md
    # {{date:YYYY-MM-DD}}
@@ -36,9 +35,9 @@ Jos päivittäisillä muistiinpanoillasi on sama rakenne, voit käyttää [[Mall
 
 2. Avaa **[[Asetukset]]**.
 3. Napsauta sivupalkissa **Päivittäiset muistiinpanot** kohdassa **Lisäosan asetukset**.
-4. Valitse tekstikentässä **Pohjatiedoston sijainti** vieressä "Päivittäinen pohja" -muistiinpano.
+4. Valitse "Päivittäinen malline" -muistiinpano **Mallinetiedoston sijainti** -asetuksen vieressä olevasta tekstikentästä.
 
-Obsidian käyttää pohjatiedostoa seuraavan kerran, kun luot uuden päivittäisen muistiinpanon.
+Obsidian käyttää mallinetta seuraavan kerran, kun luot uuden päivittäisen muistiinpanon.
 
 ## Päivittäiset muistiinpanot ja määreet
 

@@ -19,7 +19,7 @@ A localização exata pode diferir se moveu a pasta de dados ou utiliza uma vers
 
 1. Abra **[[Definições]] → Plugins da comunidade** e [instale o Importador](obsidian://show-plugin?id=obsidian-importer).
 2. Ative o plugin Importador.
-3. Abra o **Importador** utilizando a [[Paleta de comando]] ou o ícone da barra de ferramentas.
+3. Abra o Importador nas Definições ou utilizando a [[Paleta de comando]].
 4. Em **Formatação do ficheiro**, selecione **Tomboy/Gnote (.note)**.
 5. Escolha ficheiros `.note` individuais ou a pasta que os contém.
 6. Reveja as opções de importação, o modelo gerado e os exemplos de visualização.

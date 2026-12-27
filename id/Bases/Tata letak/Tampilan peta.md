@@ -1,7 +1,7 @@
 ---
 permalink: bases/views/map
 ---
-Peta adalah jenis [[Tampilan|tampilan]] yang dapat Anda gunakan di [[Pengenalan Basis|Basis]]. Ini memerlukan pemasangan [plugin Maps](obsidian://show-plugin?id=maps).
+Peta adalah jenis [[Bases/Tampilan|tampilan]] yang dapat Anda gunakan di [[Pengenalan Basis|Basis]]. Ini memerlukan pemasangan [plugin Maps](obsidian://show-plugin?id=maps).
 
 Pilih ![[lucide-map.svg#icon]]  **Map** dari menu tampilan untuk menampilkan file sebagai peta interaktif dengan penanda untuk setiap file, dan pratinjau yang menampilkan properti file tersebut.
 
@@ -44,7 +44,7 @@ Anda juga dapat membuka [file contoh](https://github.com/obsidianmd/obsidian-map
 
 ## Pengaturan
 
-Pengaturan tampilan peta dapat dikonfigurasi di [[Tampilan#Pengaturan tampilan|Pengaturan tampilan]].
+Pengaturan tampilan peta dapat dikonfigurasi di [[Bases/Tampilan#Pengaturan tampilan|Pengaturan tampilan]].
 
 - Tinggi tersemat
 - Koordinat pusat
@@ -56,7 +56,7 @@ Pengaturan tampilan peta dapat dikonfigurasi di [[Tampilan#Pengaturan tampilan|P
 
 #### Koordinat
 
-Untuk menampilkan pin di peta, buka [[Tampilan#Pengaturan tampilan|pengaturan tampilan]] dan pilih properti **marker coordinates**. Properti tersebut harus berisi koordinat latitude dan longitude. Format berikut diterima:
+Untuk menampilkan pin di peta, buka [[Bases/Tampilan#Pengaturan tampilan|pengaturan tampilan]] dan pilih properti **marker coordinates**. Properti tersebut harus berisi koordinat latitude dan longitude. Format berikut diterima:
 
 ```yaml
 # Properti teks

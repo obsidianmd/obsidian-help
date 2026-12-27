@@ -1,5 +1,6 @@
 {
-  "model": "claude-opus-4-6",
+  "provider": "openai",
+  "model": "gpt-6.2-sol",
   "termsPath": "../../obsidian-translations/terms.txt",
   "delayMs": 1000
 }

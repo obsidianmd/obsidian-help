@@ -29,7 +29,7 @@ Gdy osiągniesz limit przechowywania konta, wtyczka Sync przestanie synchronizow
 
 ### Identyfikowanie i usuwanie dużych plików
 
-Aby zidentyfikować i usunąć duże pliki ze sejfu:
+Aby zidentyfikować i usunąć duże pliki z sejfu:
 
 1. Otwórz **[[Ustawienia]] → Synchronizacja**.
 2. Wybierz **Pokaż największe pliki** obok **Rozmiar sejfu przekracza limit**.

@@ -28,7 +28,7 @@ A korai hozzáférésű verziók mobileszközre történő telepítéséhez köv
 
 1. Töltse le és telepítse a [Discord](https://discord.com) alkalmazást.
 2. Csatlakozzon az [Obsidian Discord szerverhez](https://discord.gg/obsidianmd).
-3. [[Catalyst licenc#Discord jelvény megszerzése|Szerezze meg Discord jelvényét]] az insider csatornák eléréséhez.
+3. [[Catalyst licenc#Discord jelvény beszerzése|Szerezze meg Discord jelvényét]] az insider csatornák eléréséhez.
 4. Az `#insider-welcome` csatornában megtalálja a letöltéshez szükséges utasításokat az eszköztípusának megfelelően.
 
 ## Problémák jelentése és egyéb visszajelzés

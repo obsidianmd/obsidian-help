@@ -13,7 +13,7 @@ Nhóm của bạn có thể tải Obsidian từ [trang Tải xuống](https://ob
 
 Nếu tự động cập nhật được bật trong ứng dụng, các phiên bản tương lai sẽ được cài đặt tự động khi người dùng khởi động lại Obsidian. Ngoài ra, chúng tôi khuyến nghị định kỳ thực hiện [[Cập nhật Obsidian#Cập nhật trình cài đặt|cập nhật trình cài đặt]] để nhận các bản cập nhật mới nhất cho framework Electron, bao gồm các bản vá bảo mật.
 
-Nếu bạn muốn tìm hiểu cách giới hạn truy cập mạng cho Obsidian trong quá trình này, hãy xem [[Cân nhắc bảo mật cho nhóm#Mạng và truy cập|mạng và truy cập]].
+Nếu bạn muốn tìm hiểu cách giới hạn truy cập mạng cho Obsidian trong quá trình này, hãy xem [[Cân nhắc bảo mật cho nhóm#Mạng và quyền truy cập|mạng và truy cập]].
 
 ## Tùy chỉnh Obsidian
 
@@ -23,7 +23,7 @@ Obsidian dễ dàng điều chỉnh để phù hợp với nhu cầu của nhóm
 
 ### Thư mục cấu hình
 
-[[Thư mục cấu hình]] là nơi một [[Thuật ngữ#Kho|kho]] Obsidian lưu trữ các cài đặt ứng dụng. Theo mặc định, thư mục này có tên `.obsidian`, nhưng bạn có thể linh hoạt [[Thư mục cấu hình#Thay đổi thư mục cấu hình|thay đổi thư mục cấu hình]] theo sở thích.
+[[Thư mục cấu hình]] là nơi một [[Thuật ngữ#Kho|kho]] Obsidian lưu trữ các cài đặt ứng dụng. Theo mặc định, thư mục này có tên `.obsidian`, nhưng bạn có thể linh hoạt [[Thư mục cấu hình#Thay đổi thư mục cấu hình của bạn|thay đổi thư mục cấu hình]] theo sở thích.
 
 Chúng tôi khuyến nghị tạo một mẫu chuẩn hóa của thư mục cấu hình để triển khai trên các thiết bị của nhóm.
 

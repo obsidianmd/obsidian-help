@@ -2,7 +2,7 @@
 permalink: community-directory
 description: Cosa mostra la pagina pubblica di un plugin o tema nella directory della Community di Obsidian.
 ---
-Ogni plugin e tema ha una pagina pubblica nella [directory della comunità di Obsidian](https://community.obsidian.md). Seleziona un plugin da [[Plugin della comunità#Sfogliare i plugin della comunità|Sfoglia]], o un tema da [[Temi#Sfogliare i temi|Sfoglia]], in Obsidian, oppure sfoglia direttamente [community.obsidian.md](https://community.obsidian.md), per aprire la relativa pagina.
+Ogni plugin e tema ha una pagina pubblica nella [directory della comunità di Obsidian](https://community.obsidian.md). Seleziona un plugin da [[Plugin della comunità#Sfoglia i plugin della community|Sfoglia]], o un tema da [[Temi#Sfoglia i temi|Sfoglia]], in Obsidian, oppure sfoglia direttamente [community.obsidian.md](https://community.obsidian.md), per aprire la relativa pagina.
 
 Questa pagina ti aiuterà a comprendere cosa fa ogni sezione, dal punto di vista dell'utente di Obsidian.
 

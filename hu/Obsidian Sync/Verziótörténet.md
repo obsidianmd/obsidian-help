@@ -43,10 +43,9 @@ A szinkronizálási előzmények ezután megjelennek a [[Oldalsáv|jobb oldali o
 
 **Mobil** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Nyisd meg a [[Szalag]]ot ![[lucide-menu.svg#icon]].
-2. Nyisd meg a **Parancspalettát**. ![[lucide-terminal.svg#icon]]
-3. Írd be: „Sync".
-4. Válaszd a „Sync: Show Sync history" opciót.
+1. Húzd lefelé az ujjad a jegyzet tetejétől a **Parancspaletta** megnyitásához.
+2. Írd be: „Sync".
+3. Válaszd a „Sync: Show Sync history" opciót.
 
 A szinkronizálási előzmények ezután legördülő opcióként jelennek meg a [[Oldalsáv|jobb oldali oldalsáv]]ban.
 

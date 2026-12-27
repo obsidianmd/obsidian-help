@@ -22,19 +22,19 @@ La variabile principale per il contenuto è `{{content}}`, che contiene il conte
 | Variabile            | Descrizione                                                                    |
 | ------------------- | ------------------------------------------------------------------------------ |
 | `{{author}}`        | Autore della pagina                                                             |
-| `{{content}}`       | Contenuto dell'articolo, [[Evidenziatore|evidenziazioni]] o selezione, in formato Markdown |
-| `{{contentHtml}}`   | Contenuto dell'articolo, [[Evidenziatore|evidenziazioni]] o selezione, in formato HTML     |
+| `{{content}}`       | Contenuto dell'articolo, [[Evidenziatore\|evidenziazioni]] o selezione, in formato Markdown |
+| `{{contentHtml}}`   | Contenuto dell'articolo, [[Evidenziatore\|evidenziazioni]] o selezione, in formato HTML     |
 | `{{date}}`          | Data corrente, può essere formattata utilizzando il filtro `date`                         |
 | `{{description}}`   | Descrizione o estratto                                                         |
 | `{{domain}}`        | Dominio                                                                         |
 | `{{favicon}}`       | URL della favicon                                                                    |
 | `{{fullHtml}}`      | HTML non elaborato per il contenuto completo della pagina                                     |
-| `{{highlights}}`    | [[Evidenziatore|Evidenziazioni]] con testo e marcature temporali                           |
+| `{{highlights}}`    | [[Evidenziatore\|Evidenziazioni]] con testo e marcature temporali                           |
 | `{{image}}`         | URL dell'immagine di condivisione social                                                                 |
 | `{{language}}`      | Lingua della pagina                                                                  |
-| `{{model}}`         | Nome del modello dell'[[Interprete|Interprete]]                                                     |
-| `{{modelId}}`       | ID del modello dell'[[Interprete|Interprete]]                                                       |
-| `{{modelProvider}}` | Fornitore del modello dell'[[Interprete|Interprete]]                                                 |
+| `{{model}}`         | Nome del modello dell'[[Interprete\|Interprete]]                                                     |
+| `{{modelId}}`       | ID del modello dell'[[Interprete\|Interprete]]                                                       |
+| `{{modelProvider}}` | Fornitore del modello dell'[[Interprete\|Interprete]]                                                 |
 | `{{published}}`     | Data di pubblicazione, può essere formattata utilizzando il filtro `date`                       |
 | `{{selection}}`     | Selezione in formato Markdown                                                           |
 | `{{selectionHtml}}` | Selezione in formato HTML                                                               |
@@ -103,7 +103,7 @@ Le variabili selettore possono anche essere utilizzate direttamente nella [[Logi
 
 ## Variabili Schema.org
 
-Le variabili schema permettono di estrarre dati da [schema.org](https://schema.org/) JSON-LD nella pagina. I dati schema.org possono anche essere utilizzati per [[Modelli#Schema.org matching|attivare automaticamente un modello]].
+Le variabili schema permettono di estrarre dati da [schema.org](https://schema.org/) JSON-LD nella pagina. I dati schema.org possono anche essere utilizzati per [[Modelli#Corrispondenza schema.org|attivare automaticamente un modello]].
 
 - `{{schema:@Tipo:chiave}}` restituisce il valore della chiave dallo schema.
 - `{{schema:@Tipo:genitore.figlio}}` restituisce il valore di una proprietà annidata.

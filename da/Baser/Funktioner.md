@@ -8,18 +8,19 @@ mobile: true
 permalink: bases/functions
 publish: true
 ---
-Funktioner anvendes i [[Introduktion til Baser|baser]] til at manipulere data fra [[Egenskaber|egenskaber]] med [[Visninger#Filtre|filtre]] og [[Formler|formler]]. Læs reference guiden: [[Basesyntaks]], for at lære mere om, hvordan du kan benytte funktioner.
+Funktioner anvendes i [[Introduktion til Baser|baser]] til at manipulere data fra [[Redigering og formatering/Egenskaber|egenskaber]] i [[Visninger#Filtre|filtre]] og [[Formler|formler]]. Læs referenceguiden til [[Baser-syntaks|Baser-syntaks]] for at lære mere om, hvordan du kan benytte funktioner.
 
-Bases funktioner følger JavaScript adfærd. For komplet referencedokumentation, se [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference).
+Funktioner i Baser følger JavaScripts adfærd. For komplet referencedokumentation, se [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference).
 
-Udover [[Funktioner#Globale|globale]] funktioner, afhænger de fleste funktioner på de værdityper, som du vil modificere:
+Udover de [[Funktioner#Globale|globale]] funktioner afhænger de fleste funktioner af typen af den værdi, som du vil modificere:
 
 - [[Funktioner#Alle typer|Alle]]
-- [[Funktioner#Dato type|Date]]
+- [[Funktioner#Dato type|Dato]]
 - [[Funktioner#Streng type|Tekststrenge]]
 - [[Funktioner#Tal type|Tal]]
 - [[Funktioner#Liste type|Lister]]
 - [[Funktioner#Link type|Links]]
+- [[Funktioner#URL type|URL]]
 - [[Funktioner#Fil type|Filer]]
 - [[Funktioner#Objekt type|Objekter]]
 - [[Funktioner#Regulært udtryk type|Regulære udtryk]]
@@ -38,16 +39,16 @@ Globale funktioner anvendes uden en type.
 
 `date(dato: streng): dato`
 
-- `date(streng): dato` parser den angivne tekststreng og returnerer et dato objekt
-- `dato` tekststrengen skal være i formatet `YYYY-MM-DD HH:mm:ss`
+- `date(streng): dato` parser den angivne tekststreng og returnerer et datoobjekt
+- Tekststrengen `dato` skal være i formatet `YYYY-MM-DD HH:mm:ss`
 
 ### `duration()`
 
 `duration(værdi: streng): periode`
 
-- Parser en tekststreng som en periode. Se the [[Basesyntaks#Dato aritmetik|dato aritmetik sektionen]] for hvordan `værdi` strengformatet skal angives
+- Parser en tekststreng som en periode. Se [[Baser-syntaks#Dato aritmetik|afsnittet om datoaritmetik]] for formatet på tekststrengen `værdi`
 - Eksplicit parsing er ikke nødvendig for dato aritmetik (fx. `now() + '1d'`), men er nødvendig, når der udføres aritmetik på perioder (fx. `now() + (duration('1d') * 2)`)
-- Når der udføres aritmetik på perioder med tal skal duration stå til venstre. Fx. `duration('5h') * 2`, i stedet for `2 * duration('5h')`
+- Når der udføres aritmetik på perioder med tal, skal perioden stå til venstre. Fx. `duration('5h') * 2` i stedet for `2 * duration('5h')`
 
 ### `file()`
 
@@ -76,26 +77,27 @@ Globale funktioner anvendes uden en type.
 
 `image(sti: streng | fil | url): billede`
 
-- Returnerer et billedobjekt, som gengiver billedet i viewet
+- Returnerer et billedobjekt, som gengiver billedet i visningen
 - Eksempel: `image(image-property)` eller `image("https://obsidian.md/images/obsidian-logo-gradient.svg")`.
 
 ### `icon()`
 
 `icon(navn: streng): ikon`
 
-- Returnere en værdi, som vil blive gengivet som et ikon i viewet. Navnet på ikonet skal matche et supporteret Lucide ikon
+- Returnerer en værdi, som vil blive gengivet som et ikon i en visning. Navnet på ikonet skal matche et understøttet Lucide-ikon
 - Eksempel: `icon("arrow-right")`.
 
 ### `link()`
 
-`link(sti: streng | fil, vis?: værdi): Link`
+`link(sti: streng | fil, vis?: værdi): Link | URL`
 
-- Parser `sti` som streng og returnerer et Link objekt, som gengives som et link til den angivne sti
+- Parser `sti` som streng og returnerer et Link-objekt, som gengives som et link til den angivne sti
+- Hvis `sti` er en URL, returneres et URL-objekt i stedet
 - `vis` er en valgfri parameter, som angiver linkets visningstekst
 
 ### `list()`
 
-`list(element: alle): List`
+`list(element: alle): Liste`
 
 - Hvis `element` er en liste, returneres listen umodificeret
 - Ellers omdannes det angivne `element` til en liste med et enkelt element, nemlig `element`
@@ -141,7 +143,7 @@ Globale funktioner anvendes uden en type.
 `random(): tal`
 
 - Returnerer et tilfældigt tal mellem 0 og 1
-- Talgenereringen opdateres, når et view indlæses. Navigation mellem views ændrer det tilfældige tal
+- Talgenereringen opdateres, når en visning indlæses. Navigation mellem visninger ændrer det tilfældige tal
 
 ## Alle typer
 
@@ -170,11 +172,11 @@ Funktioner, som du kan anvende med alle værdier. Det inkluderer tekststrenge (f
 
 ## Dato type
 
-Funktioner, som du kan anvende med en dato og tid, såsom `date("2026-05-03")`. Datosammenligninger kan udføres ved brug af [[Basesyntaks#Dato aritmetik|dato aritmetik]].
+Funktioner, som du kan anvende med en dato og tid, såsom `date("2025-05-27")`. Datosammenligninger kan udføres ved brug af [[Baser-syntaks#Dato aritmetik|datoaritmetik]].
 
 ### Felter
 
-De følgende felter kan anvendes som datoer:
+De følgende felter er tilgængelige for datoer:
 
 | Felt              | Type     | Beskrivelse                  |
 | ------------------ | -------- | ---------------------------- |
@@ -191,7 +193,7 @@ De følgende felter kan anvendes som datoer:
 `dato.date(): dato`
 
 - Returnerer et datoobjekt, hvor tidspunktet er fjernet
-- Eksempel: `now().date().format("YYYY-MM-DD HH:mm:ss")` returnerer en streng såsom "2026-05-03 00:00:00".
+- Eksempel: `now().date().format("YYYY-MM-DD HH:mm:ss")` returnerer en streng såsom "2025-12-31 00:00:00".
 
 ### `format()`
 
@@ -199,11 +201,11 @@ De følgende felter kan anvendes som datoer:
 
 - `format` er en formatstreng (Fx., `"YYYY-MM-DD"`)
 - Returnerer datoen formateret som specificeret af en Moment.js format streng
-- Eksempel: `date.format("YYYY-MM-DD")` returnerer `"2026-05-03"`.
+- Eksempel: `date.format("YYYY-MM-DD")` returnerer `"2025-05-27"`.
 
 ### `time()`
 
-`dato.time(): string`
+`dato.time(): streng`
 
 - Returnerer tidsdelen som en streng
 - Eksempel: `now().time()` returnerer en streng såsom "23:59:59".
@@ -235,7 +237,7 @@ Funktioner du kan anvende med en sekvens af tegn såsom `"hej"`.
 
 `streng.contains(værdi: streng): boolsk`
 
-- `værdi` er den delstren, der søges efter
+- `værdi` er den delstreng, der søges efter
 - Returnerer sandt, hvis strengen indeholder `værdi`
 - Eksempel: `"hej".contains("ej")` returnerer `true`
 
@@ -245,7 +247,7 @@ Funktioner du kan anvende med en sekvens af tegn såsom `"hej"`.
 
 - `værdier` er en eller flere delstrenge, der søges efter
 - Returnerer sandt, hvis strengen indeholder alle  `værdier`
-- Eksempel: `"hej".containsAll("h", "e")` returns `true`
+- Eksempel: `"hej".containsAll("h", "e")` returnerer `true`
 
 ### `containsAny()`
 
@@ -259,8 +261,8 @@ Funktioner du kan anvende med en sekvens af tegn såsom `"hej"`.
 
 `streng.endsWith(forespørgsel: streng): boolsk`
 
-- `forespørgsel` er den strengs, som skal tjekkes om den er i enden
-- Returnere sandt, hvis strengen enden med `forespørgsel`
+- `forespørgsel` er strengen, der søges efter i slutningen
+- Returnerer sandt, hvis strengen ender med `forespørgsel`
 - Eksempel: `"hej".endsWith("ej")` returnerer `true`
 
 ### `isEmpty()`
@@ -281,7 +283,7 @@ Funktioner du kan anvende med en sekvens af tegn såsom `"hej"`.
 
 `streng.replace(mønster: streng | regulært-udtryk, erstatning: streng): streng`
 
-- `mønster` er den værdi, som der skal søges efter
+- `mønster` er den værdi, som der skal søges efter i strengen
 - `erstatning` er den værdi, som skal erstatte `mønster` værdien. Når `mønster` er et regulært udtryk, kan du referere til indfangningsgrupper i `erstatning` ved hjælp af `$1`, `$2` osv.
 - Hvis `mønster` er en streng, vil alle forekomster af mønsteret blive erstattet
 - Hvis `mønster` er et regulært udtryk, vil flaget `g` bestemme om det kun er den første eller alle forekomster, som skal erstattes
@@ -306,18 +308,18 @@ Funktioner du kan anvende med en sekvens af tegn såsom `"hej"`.
 
 `streng.slice(start: tal, slut?: tal): streng`
 
-- `start` er startindekset inklusiv det 'tal' tegn
-- `slut` er et valgfrit slutindeks
+- `start` er det inklusive startindeks
+- `slut` er det valgfrie eksklusive slutindeks
 - Returnerer en delstreng fra `start` (inklusivt) til `slut` (eksklusivt)
-- Eksempel: `"Obsidian".slice(1, 4)` returnerer `"bsi"`. Bemærk at indekser begynder nul
+- Eksempel: `"hej".slice(1, 4)` returnerer `"ej"`
 - Hvis `slut` ikke angives returneres til slutningen af strengen
 
 ### `split()`
 
 `streng.split(separator: streng | regulært-udtryk, n?: tal): liste`
 
-- `separator` er tegnet, hvor en streng skal splittes i mindre delstrenge
-- `n` er et valgtfrit antal. Hvis det anvendes, vil resultatlisten indholde de første `n` elementer.
+- `separator` er skilletegnet eller mønsteret, der deler strengen op
+- `n` er et valgfrit tal. Hvis det angives, vil resultatlisten indeholde de første `n` elementer.
 - Returnerer en liste af delstrenge
 - Eksempel: `"a,b,c,d".split(",", 3)` eller `"a,b,c,d".split(/,/, 3)` returnerer `["a", "b", "c"]`.
 
@@ -333,25 +335,25 @@ Funktioner du kan anvende med en sekvens af tegn såsom `"hej"`.
 
 `streng.title(): streng`
 
-- Konverterer strengen, så hvert ord i sætningen bliver skrevet med stort bogstav
+- Konverterer strengen, så det første bogstav i hvert ord skrives med stort
 - Eksempel: `"hej verden".title()` returnerer `"Hej Verden"`
 
 ### `trim()`
 
 `streng.trim(): streng`
 
-- Fjerner mellemrum fra begge ender af strengen
+- Fjerner blanktegn fra begge ender af strengen
 - Eksempel: `"  hej  ".trim()` returnerer `"hej"`
 
 ## Tal type
 
-Funktioner du kan anvende med numeriske tal sådom `42`, `3.14`.
+Funktioner du kan anvende med numeriske værdier såsom `42`, `3.14`.
 
 ### `abs()`
 
 `tal.abs(): tal`
 
-- Returnerer det positive tal af tallet
+- Returnerer tallets absolutte værdi
 - Eksempel: `(-5).abs()` returnerer `5`
 
 ### `ceil()`
@@ -387,7 +389,7 @@ Funktioner du kan anvende med numeriske tal sådom `42`, `3.14`.
 
 `tal.toFixed(præcision: tal): streng`
 
-- `præcision` er antallet af decimaltal
+- `præcision` er antallet af decimaler
 - Returnerer en streng med tallet i fast kommanotation
 - Eksempel: `(3.14159).toFixed(2)` returnerer `"3.14"`
 
@@ -399,7 +401,7 @@ Funktioner, som du kan anvende med en ordnet liste af elementer, såsom `[1, 2, 
 
 | Felt         | Type     | Beskrivelse                        |
 | ------------- | -------- | ---------------------------------- |
-| `liste.length` | `tal` | Antallet af elementer i listen |
+| `list.length` | `tal` | Antallet af elementer i listen |
 
 ### `contains()`
 
@@ -413,26 +415,26 @@ Funktioner, som du kan anvende med en ordnet liste af elementer, såsom `[1, 2, 
 
 `liste.containsAll(...værdier: alle): boolsk`
 
-- `værdier` er en eller flere elementer, som der skal søges efter
+- `værdier` er et eller flere elementer, som der skal søges efter
 - Returnerer sandt, hvis listen indeholder alle `værdier`
 - Eksempel: `[1,2,3].containsAll(2,3)` returnerer `true`
 
 ### `containsAny()`
 
-`liste.containsAny(...værdier: alle): boolean`
+`liste.containsAny(...værdier: alle): boolsk`
 
-- `værdier` er en eller flere lementer, der skal søges efter
+- `værdier` er et eller flere elementer, der skal søges efter
 - Returnerer sandt, hvis listen indeholder mindst én af de angivne `værdier`
 - Eksempel: `[1,2,3].containsAny(3,4)` returnerer `true`
 
 ### `filter()`
 
-`liste.filter(værdi: Boolsk): liste`
+`liste.filter(value: Boolsk): liste`
 
 - Filtrerer listen og beholder kun elementer, hvor udtrykket er sandt
-- `værdi` er værdien af et element i listen
-- `indeks` er indekset af den nuværende værdi
-- Eksempel: `[1,2,3,4].filter(værdi > 2)` returnerer `[3,4]`
+- `value` er værdien af et element i listen
+- `index` er indekset af den nuværende værdi
+- Eksempel: `[1,2,3,4].filter(value > 2)` returnerer `[3,4]`
 
 ### `flat()`
 
@@ -458,39 +460,39 @@ Funktioner, som du kan anvende med en ordnet liste af elementer, såsom `[1, 2, 
 
 ### `map()`
 
-`liste.map(værdi: Alle): liste`
+`liste.map(value: Alle): liste`
 
 - Transformerer hvert element i listen ved hjælp af et udtryk
-- `værdi` er værdien af et element i listen
-- `indeks` er indekset af den nuværende værdi
-- Eksempel: `[1,2,3,4].map(værdi + 1)` returnerer `[2,3,4,5]`
+- `value` er værdien af et element i listen
+- `index` er indekset af den nuværende værdi
+- Eksempel: `[1,2,3,4].map(value + 1)` returnerer `[2,3,4,5]`
 
 ### `reduce()`
 
-`liste.reduce(udtryk: Alle, akk: Alle): Alle`
+`liste.reduce(udtryk: Alle, acc: Alle): Alle`
 
-- Reducerer listen til en enkelt værdi ved at anvende et udtryk for hvert element. Udtrykket skal returnere den næste værdi af `akk`. Brug `value` for det nuværende element, `index` for dets position, og `acc` for det akkumulerede resultat indtil videre
-- `udtryk` evalueres for hvert udtryk i listen
-- `værdi` er værdien af det nuværende element i listen
-- `indeks` er det nuværende elements indeks
-- `akk` er den akkumulerede værdi indtil videre
-- Eksempel (sum): `[1,2,3].reduce(akk + værdi, 0)` returnerer `6`.
-- Eksempel (maksimum): `værdier.filter(værdier.isType("number")).reduce(if(akk == null || værdi > akk, værdi, akk), null)` returnerer det største tal eller `null`, hvis der ikke er nogen
+- Reducerer listen til en enkelt værdi ved at anvende et udtryk for hvert element. Udtrykket skal returnere den næste værdi af `acc`. Brug `value` for det nuværende element, `index` for dets position, og `acc` for det akkumulerede resultat indtil videre
+- `udtryk` evalueres for hvert element i listen
+- `value` er værdien af det nuværende element i listen
+- `index` er det nuværende elements indeks
+- `acc` er den akkumulerede værdi indtil videre
+- Eksempel (sum): `[1,2,3].reduce(acc + value, 0)` returnerer `6`.
+- Eksempel (maksimum): `værdier.filter(value.isType("number")).reduce(if(acc == null || value > acc, value, acc), null)` returnerer det største tal eller `null`, hvis der ikke er nogen
 
 ### `reverse()`
 
 `liste.reverse(): liste`
 
-- Vender listens rækkefølge
+- Vender rækkefølgen i selve listen
 - Eksempel: `[1,2,3].reverse()` returnerer `[3,2,1]`
 
 ### `slice()`
 
 `liste.slice(start: tal, slut?: tal): liste`
 
-- `start` er startindekset inklusiv
-- `slut` er den valgfri eksklusive indeks
-- Returnerer en kopi af den portion af listen, som går fra `start` (inklusiv) til `slut` (eksklusiv)
+- `start` er det inklusive startindeks
+- `slut` er det valgfrie eksklusive slutindeks
+- Returnerer en overfladisk kopi af den del af listen, som går fra `start` (inklusiv) til `slut` (eksklusiv)
 - Eksempel: `[1,2,3,4].slice(1,3)` returnerer `[2,3]`
 - Hvis `slut` ikke angives, så returneres til slutningen af listen
 
@@ -506,7 +508,7 @@ Funktioner, som du kan anvende med en ordnet liste af elementer, såsom `[1, 2, 
 
 `liste.unique(): liste`
 
-- Fjernes dubletter i listen
+- Fjerner dubletter i listen
 - Eksempel: `[1,2,2,3].unique()` returnerer `[1,2,3]`
 
 ## Link type
@@ -517,8 +519,8 @@ Funktioner du kan anvende på links. Links kan oprettes fra en fil (`file.asLink
 
 `link.asFile(): fil`
 
-- Returnerer et fil objekt, hvilket linket refererer til en gyldig lokal fil
-- Eksempel: `link("[[filenavn]]").asFile()`.
+- Returnerer et filobjekt, hvis linket refererer til en gyldig lokal fil
+- Eksempel: `link("[[filnavn]]").asFile()`.
 
 ### `linksTo()`
 
@@ -526,35 +528,39 @@ Funktioner du kan anvende på links. Links kan oprettes fra en fil (`file.asLink
 
 - Returnerer `true`, hvis filen repræsenteret af `link` har et link til `fil`
 
+## URL type
+
+Funktioner, som du kan anvende med en URL såsom `link("https://obsidian.md")`. URL'er kan bruge alle funktionerne for [[Funktioner#Streng type|strengtypen]], men ingen af funktionerne for [[Funktioner#Link type|linktypen]].
+
 ## Fil type
 
 Funktioner som du kan anvende med filer i boksen.
 
 ### Felter
 
-De følgende fleter er tilgængelige for filer:
+De følgende felter er tilgængelige for filer:
 
 | Felt             | Type     | Beskrivelse                                             |
 | ----------------- | -------- | ------------------------------------------------------- |
-| `fil.name`       | `streng` | Filens navn.                                  |
-| `fil.basename`   | `streng` | Filens navn uden filtypenavn.       |
-| `fil.path`       | `streng` | Den fulde sti til denne fil relativt til boksens rod. |
-| `fil.folder`     | `streng` | Den fulde sti til den overordnede mappe.                     |
-| `fil.ext`        | `streng` | Filtypen for denne fil.                       |
-| `fil.size`       | `tal` | Størrelsen på denen fil i bytes.                        |
-| `fil.properties` | `object` | Filens note egenskaber.                      |
-| `fil.tags`       | `liste`   | Filens tags inklusiv indlejrede tags.           |
-| `fil.links`      | `liste`   | Filens interne links.                    |
-| `fil.ctime`      | `dato`   | Filens oprettelsestidspunk.                |
-| `fil.mtime`      | `dato`   | Tidspunktet hvor filen sidst blev modificeret.          |
+| `file.name`       | `streng` | Filens navn.                                  |
+| `file.basename`   | `streng` | Filens navn uden filtypenavn.       |
+| `file.path`       | `streng` | Den fulde sti til denne fil relativt til boksens rod. |
+| `file.folder`     | `streng` | Den fulde sti til den overordnede mappe.                     |
+| `file.ext`        | `streng` | Filtypen for denne fil.                       |
+| `file.size`       | `tal` | Størrelsen på denne fil i bytes.                        |
+| `file.properties` | `objekt` | Filens noteegenskaber.                      |
+| `file.tags`       | `liste`   | Filens tags, inklusive tags i brødteksten.           |
+| `file.links`      | `liste`   | Filens interne links.                    |
+| `file.ctime`      | `dato`   | Filens oprettelsestidspunkt.                |
+| `file.mtime`      | `dato`   | Tidspunktet hvor filen sidst blev modificeret.          |
 
 ### `asLink()`
 
 `fil.asLink(vis?: streng): Link`
 
-- `vis` er valgfri tekst, som kan vises i stedet for linket
-- Returnerer et Link object som gengives som et fungerende link
-- Eksempel: `fil.asLink()`
+- `vis` er valgfri visningstekst for linket
+- Returnerer et Link-objekt, som gengives som et fungerende link
+- Eksempel: `file.asLink()`
 
 ### `hasLink()`
 
@@ -562,7 +568,7 @@ De følgende fleter er tilgængelige for filer:
 
 - `andenFil` er et andet filobjekt eller en streng (der angiver stien), som skal tjekkes
 - Returnerer sandt, hvis `fil` linker til `andenFil`
-- Eksempel: `fil.hasLink(andenFil)` returnerer `true`, hvis der er et link fra `fil` til `andenFil`
+- Eksempel: `file.hasLink(andenFil)` returnerer `true`, hvis der er et link fra `file` til `andenFil`
 
 ### `hasProperty()`
 
@@ -574,9 +580,9 @@ De følgende fleter er tilgængelige for filer:
 
 `fil.hasTag(...værdier: streng): boolsk`
 
-- `værdier` er en eller flere tagnavne
-- Returnerer sandt, hvis filen har mindst én af taggene angivet af `værdier`
-- Eksempel: `fil.hasTag("tag1", "tag2")` returnerer `true` hvis filen har tag `#tag1` eller `#tag2`. Det inkluderer også alle [[Tags#Indlejrede tags|indlejrede tags]], såsom `#tag1/a` eller `#tag2/b`
+- `værdier` er et eller flere tagnavne
+- Returnerer sandt, hvis filen har mindst ét af de tags, der er angivet i `værdier`
+- Eksempel: `file.hasTag("tag1", "tag2")` returnerer `true` hvis filen har tag `#tag1` eller `#tag2`. Det inkluderer også alle [[Tags#Indlejrede tags|indlejrede tags]], såsom `#tag1/a` eller `#tag2/b`
 
 ### `inFolder()`
 
@@ -584,7 +590,7 @@ De følgende fleter er tilgængelige for filer:
 
 - `mappe` er navnet på den mappe, som skal tjekkes
 - Returnerer sandt, hvis filen er i den specificerede mappe eller en af dens undermapper
-- Eksempel: `fil.inFolder("noter")` returnerer `true`
+- Eksempel: `file.inFolder("noter")` returnerer `true`
 
 ## Objekt type
 
@@ -615,7 +621,7 @@ Funktioner, som du kan anvende med regulære udtryk, såsom `/abc/`.
 
 ### `matches()`
 
-`regulærtudtrk.matches(værdi: streng): boolsk`
+`regexp.matches(værdi: streng): boolsk`
 
 - `værdi` er strengen, som skal testes
 - Returnerer sandt, hvis det regulære udtryk matcher `værdi`

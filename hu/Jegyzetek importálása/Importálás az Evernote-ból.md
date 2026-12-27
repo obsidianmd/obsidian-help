@@ -12,7 +12,7 @@ Az Obsidian az Evernote `.enex` exportformátumát használja.
 Az Evernote adatok exportálásáról szóló útmutatót [az Evernote weboldalán](https://help.evernote.com/hc/en-us/articles/209005557-Export-notes-and-notebooks-as-ENEX-or-HTML) találod. Ez a módszer lehetővé teszi teljes jegyzetfüzetek exportálását az asztali kliensben.
 
 1. Navigálj a Jegyzetfüzetek képernyőre.
-2. Kattints a **További műveletek** ( `•••` ) gombra, és válaszd az **Export Notebook...** lehetőséget.
+2. Kattints a **További műveletek** ( `•••` ) gombra, és válaszd a **Jegyzetfüzet exportálása...** lehetőséget.
 3. Válaszd az **ENEX** fájlformátumot.
 3. Válaszd ki az exportált `.enex` fájl helyét.
 
@@ -23,28 +23,28 @@ Szükséged lesz a hivatalos Obsidian [[Importáló]] bővítményre, amelyet [i
 1. Nyisd meg a **[[Beállítások]]** menüt.
 2. Lépj a **Közösségi bővítmények** menüpontra, és [telepítsd az Importálót](obsidian://show-plugin?id=obsidian-importer).
 3. Engedélyezd az Importáló bővítményt.
-4. Nyisd meg az **Importáló** bővítményt a parancspaletta vagy a szalag ikon segítségével.
+4. Nyisd meg az Importálót a Beállításokban vagy a [[Parancspaletta]] segítségével.
 5. A **Fájlformátum** alatt válaszd az **Evernote (.enex)** lehetőséget.
 6. Válaszd ki az Evernote biztonsági mentés fájljának helyét.
-7. Kattints az **Importálás** gombra, és várd meg, amíg az importálás befejeződik.
-8. Kész is!
+7. Kattints az **Importálás** gombra a létrehozott sablon ellenőrzéséhez és a jegyzeteidből vett példák előnézetének megtekintéséhez.
+8. Kattints újra az **Importálás** gombra, és várd meg, amíg az importálás befejeződik.
 
-## Haladó importálási lehetőségek
+## Importálási lehetőségek
 
 ### Címkehierarchia megőrzése
 
-Az Evernote exportálás nem tartja meg a címkehierarchiát. A címkehierarchia megőrzéséhez „laposíthatod" a címkéket „/" elválasztóval. Például tételezzük fel, hogy a következő címkestruktúrád van:
+Az Evernote exportálás nem tartja meg a címkehierarchiát. A címkehierarchia megőrzéséhez „kilapíthatod” a címkéket úgy, hogy „/” jellel választod el őket. Például tételezzük fel, hogy a következő címkestruktúrád van:
 
 ```
-SzülőCímke
-    GyerekCímke
+ParentTag
+    ChildTag
 ```
 
 A címkék kapcsolatának megőrzéséhez az Obsidianben a következőt kell tenned:
 
-1. Kattints jobb gombbal a GyerekCímkére.
-2. Válaszd az „Átnevezés" lehetőséget.
-3. Nevezd át a következőre: `SzülőCímke/GyerekCímke`.
+1. Kattints jobb gombbal a ChildTag címkére.
+2. Válaszd az „Átnevezés” lehetőséget.
+3. Nevezd át a következőre: `ParentTag/ChildTag`.
 
 ### Jegyzetfüzet-kötegek kezelése
 
@@ -54,6 +54,8 @@ Feltételezve, hogy van egy ```JegyzetfüzetA``` nevű jegyzetfüzeted egy ```K�
 
 Ennek eredményeként a konvertált jegyzetek a Köteg1/JegyzetfüzetA mappában jönnek létre.
 
-### További lehetőségek
+## Sablonok
 
-Az Evernote-ból történő haladóbb importálási lehetőségekhez kipróbálhatod a [Yarle-n keresztüli importálást](https://github.com/akosbalasko/yarle) is.
+Az [[Importáló sablonok|Importáló sablonok]] segítségével teljes körűen beállíthatod, hogyan történjen az Evernote-adataid importálása.
+
+![[Importáló sablonok#Változók]]

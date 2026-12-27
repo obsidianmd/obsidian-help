@@ -6,9 +6,9 @@ description: Graph view là plugin cốt lõi cho phép bạn trực quan hóa c
 aliases:
   - Plugin/Graph view
 ---
-Chế độ xem đồ thị là một [[Plugin cốt lõi|plugin cốt lõi]] cho phép bạn trực quan hóa các mối quan hệ giữa các ghi chú trong kho của bạn.
+Chế độ xem biểu đồ là một [[Plugin cốt lõi|plugin cốt lõi]] cho phép bạn trực quan hóa các mối quan hệ giữa các ghi chú trong kho của bạn.
 
-Để mở Chế độ xem đồ thị, nhấp vào **Mở xem biểu đồ** trong [[Thanh công cụ]].
+Để mở Chế độ xem biểu đồ, mở [[Khay lệnh]] và chạy lệnh **Chế độ xem biểu đồ: Mở chế độ xem biểu đồ**.
 
 - Các vòng tròn đại diện cho các ghi chú, hay _nút_.
 - Các đường đại diện cho [[Liên kết nội bộ]] giữa hai nút.
@@ -30,7 +30,7 @@ Bạn có thể giữ Shift trong khi sử dụng bàn phím để tăng tốc �
 
 ## Cài đặt
 
-Để mở cài đặt đồ thị, nhấp vào biểu tượng bánh răng ở góc trên bên phải của chế độ xem đồ thị.
+Để mở cài đặt đồ thị, nhấp vào biểu tượng bánh răng ở góc trên bên phải của chế độ xem biểu đồ.
 
 Nhấp vào **Khôi phục cài đặt mặc định** ở góc trên bên phải của hộp cài đặt để đặt lại bất kỳ thay đổi nào bạn đã thực hiện.
 
@@ -45,7 +45,7 @@ Phần này kiểm soát những nút nào được hiển thị trong đồ th�
 - **Tệp mô côi** bật/tắt hiển thị các ghi chú không có bất kỳ liên kết nào.
 
 > [!info] Tệp bị loại trừ
-> Các tệp khớp với mẫu [[Cài đặt#Tệp bị loại trừ|Tệp bị loại trừ]] của bạn sẽ không xuất hiện trong Chế độ xem đồ thị.
+> Các tệp khớp với mẫu [[Cài đặt#Tệp bị loại trừ|Tệp bị loại trừ]] của bạn sẽ không xuất hiện trong Chế độ xem biểu đồ.
 
 ### Nhóm
 
@@ -53,7 +53,7 @@ Tạo các nhóm ghi chú để phân biệt chúng với nhau bằng màu sắc
 
 Để tạo một nhóm mới:
 
-1. Nhấp vào **Nhóm đánh dấu mới**.
+1. Nhấp vào **Nhóm mới**.
 2. Trong hộp tìm kiếm, nhập cụm từ tìm kiếm cho các ghi chú bạn muốn thêm vào nhóm.
 3. Nhấp vào vòng tròn màu để chọn màu cho nhóm.
 
@@ -84,8 +84,8 @@ Các ghi chú và tệp đính kèm xuất hiện theo thứ tự thời gian d�
 
 ![[obsidian-graph-view.png#interface]]
 
-## Đồ thị cục bộ
+## Biểu đồ cục bộ
 
-Để mở Chế độ xem đồ thị cục bộ, sử dụng lệnh **Mở biểu đồ cục bộ**. Trong khi Chế độ xem đồ thị hiển thị tất cả các ghi chú trong kho của bạn, Chế độ xem đồ thị cục bộ hiển thị các ghi chú được kết nối với ghi chú đang hoạt động.
+Để mở chế độ xem biểu đồ cục bộ, sử dụng lệnh **Mở biểu đồ cục bộ**. Trong khi Chế độ xem biểu đồ hiển thị tất cả các ghi chú trong kho của bạn, chế độ xem biểu đồ cục bộ hiển thị các ghi chú được kết nối với ghi chú đang hoạt động.
 
-Chế độ xem đồ thị cục bộ có thể sử dụng tất cả các [[#Cài đặt]] có sẵn cho Chế độ xem đồ thị toàn cục. Ngoài ra, bạn có thể thay đổi độ sâu của đồ thị cục bộ. Mỗi cấp độ sâu sẽ hiển thị các ghi chú được kết nối với các ghi chú đã được hiển thị ở cấp độ sâu trước đó. Để kiểm soát độ sâu của đồ thị cục bộ, sử dụng thanh trượt ở đầu bảng Cài đặt Bộ lọc của đồ thị cục bộ.
+Chế độ xem biểu đồ cục bộ có thể sử dụng tất cả các [[#Cài đặt]] có sẵn cho chế độ xem biểu đồ toàn cục. Ngoài ra, bạn có thể thay đổi độ sâu của biểu đồ cục bộ. Mỗi cấp độ sâu sẽ hiển thị các ghi chú được kết nối với các ghi chú đã được hiển thị ở cấp độ sâu trước đó. Để kiểm soát độ sâu của biểu đồ cục bộ, sử dụng thanh trượt ở đầu bảng Cài đặt Bộ lọc của biểu đồ cục bộ.

@@ -90,7 +90,7 @@ Di seluler, memilih teks di PDF menampilkan menu teks standar perangkat Anda. **
 
 ## Menyematkan PDF
 
-Untuk menampilkan PDF di dalam catatan, lihat cara [[Sematkan file#Sematkan PDF dalam catatan|menyematkan PDF dalam catatan]]. PDF yang disematkan memiliki bilah alat yang sama seperti penampil. Pilih **Edit blok ini** untuk mengubah tautan sematan.
+Untuk menampilkan PDF di dalam catatan, lihat cara [[Sematkan file#Menyematkan PDF di catatan|menyematkan PDF dalam catatan]]. PDF yang disematkan memiliki bilah alat yang sama seperti penampil. Pilih **Edit blok ini** untuk mengubah tautan sematan.
 
 ## Mengekspor catatan ke PDF
 

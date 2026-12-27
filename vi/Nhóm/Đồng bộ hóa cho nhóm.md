@@ -15,7 +15,7 @@ Vì Obsidian lưu trữ dữ liệu của bạn dưới dạng tệp văn bản 
 
 Với [[Giới thiệu về Obsidian Sync|Obsidian Sync]], bạn có thể cộng tác trên một kho được chia sẻ với nhóm của mình.
 
-Tất cả cộng tác viên **phải có đăng ký Sync đang hoạt động** để truy cập kho được chia sẻ. Tham gia một kho được chia sẻ không tính vào [[Gói và giới hạn lưu trữ#Gói|giới hạn kho từ xa]] của bạn. Lưu ý rằng Obsidian Sync không được bao gồm trong [[Bản quyền thương mại]] và phải được mua riêng.
+Tất cả cộng tác viên **phải có đăng ký Sync đang hoạt động** để truy cập kho được chia sẻ. Tham gia một kho được chia sẻ không tính vào [[Gói và giới hạn lưu trữ#Các gói|giới hạn kho từ xa]] của bạn. Lưu ý rằng Obsidian Sync không được bao gồm trong [[Bản quyền thương mại]] và phải được mua riêng.
 
 Nếu kho từ xa được [[Obsidian Sync/Bảo mật và quyền riêng tư#Mã hóa|mã hóa đầu cuối]], cộng tác viên phải nhập mật khẩu mã hóa khi họ truy cập kho từ xa được chia sẻ lần đầu tiên.
 

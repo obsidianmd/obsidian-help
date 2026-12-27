@@ -6,7 +6,7 @@ description: Die Graph-Ansicht ist eine integrierte Erweiterung, mit der du die 
 ---
 Die Graph-Ansicht ist eine [[Obsidian-Erweiterungen|integrierte Erweiterung]], mit der du die Beziehungen zwischen den Notizen in deinem Vault visualisieren kannst.
 
-Um die Graph-Ansicht zu öffnen, klicke auf **Graph-Ansicht öffnen** in der [[Menüband|Werkzeugleiste]].
+Um die Graph-Ansicht zu öffnen, öffne die [[Befehlspalette]] und führe den Befehl **Graph-Ansicht: Graph-Ansicht öffnen** aus.
 
 - Kreise repräsentieren Notizen, oder _Knoten_.
 - Linien repräsentieren [[Interne Links]] zwischen zwei Knoten.
@@ -51,7 +51,7 @@ Erstelle Gruppen von Notizen, um sie mithilfe von Farben voneinander zu untersch
 
 Um eine neue Gruppe zu erstellen:
 
-1. Klicke auf **Neue Gruppe von Lesezeichen**.
+1. Klicke auf **Neue Gruppe**.
 2. Gib im Suchfeld einen Suchbegriff für die Notizen ein, die du zur Gruppe hinzufügen möchtest.
 3. Klicke auf den farbigen Kreis, um der Gruppe eine Farbe zuzuweisen.
 

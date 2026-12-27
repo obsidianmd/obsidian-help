@@ -19,9 +19,7 @@ Asztali gépen a jegyzet lapjára jobb egérgombbal is kattinthatsz. Ez a menü 
 
 ### Nézet és elrendezés
 
-- **Visszahivatkozások a dokumentumban** megjeleníti a jegyzet visszahivatkozásait a jegyzeten belül. Szükséges hozzá a Visszahivatkozások bővítmény. Lásd: [[Visszahivatkozások#Visszahivatkozások megjelenítése egy jegyzetben|Visszahivatkozások megjelenítése egy jegyzetben]].
-- **Olvasási nézet** és **Forrás mód** megváltoztatja a jegyzet megjelenését és szerkesztési módját. Lásd: [[Nézetek és szerkesztési mód]].
-- **Felosztás jobbra** és **Felosztás lefelé** megnyitja a jegyzetet egy új panelen. Lásd: [[Lapok]].
+- **Olvasás** és **Forrás** megváltoztatja a jegyzet megjelenését és szerkesztési módját. Lásd: [[Nézetek és szerkesztési mód]].
 - **Megnyitás új ablakban** megnyitja a jegyzetet saját ablakban. Lásd: [[Kiugró ablakok]].
 
 ### A jegyzet kezelése
@@ -29,7 +27,7 @@ Asztali gépen a jegyzet lapjára jobb egérgombbal is kattinthatsz. Ez a menü 
 - **Átnevezés** megváltoztatja a jegyzet nevét. Lásd: [[Jegyzetek kezelése#Jegyzet átnevezése|Jegyzet átnevezése]].
 - **Fájl áthelyezése ide...** áthelyezi a jegyzetet egy másik mappába. Lásd: [[Fájlkezelő]].
 - **Könyvjelző...** hozzáadja a jegyzetet a könyvjelzőkhöz. Szükséges hozzá a Könyvjelzők bővítmény. Lásd: [[Könyvjelzők#Könyvjelző hozzáadása|Könyvjelző hozzáadása]].
-- **Teljes fájl egyesítése...** kombinálja a jegyzetet egy másikkal. Szükséges hozzá a Jegyzet-szerkesztő bővítmény. Lásd: [[Jegyzet-szerkesztő#Jegyzetek összevonása|Jegyzetek összevonása]].
+- **Fájl összevonása ezzel...** kombinálja a jegyzetet egy másikkal. Szükséges hozzá a Jegyzet-szerkesztő bővítmény. Lásd: [[Jegyzet-szerkesztő#Jegyzetek összevonása|Jegyzetek összevonása]].
 - **Aktuális fájl publikálása** publikálja a jegyzetet a webhelyedre. Szükséges hozzá az Obsidian Publish.
 - **Publish URL másolása** másolja a publikált jegyzet címét. Szükséges hozzá az Obsidian Publish.
 - **Fájltulajdonság hozzáadása** tulajdonságot ad a jegyzethez. Lásd: [[Tulajdonságok]].
@@ -38,7 +36,7 @@ Asztali gépen a jegyzet lapjára jobb egérgombbal is kattinthatsz. Ez a menü 
 
 ### Keresés
 
-- **Keresés...** és **Csere...** szöveget keres a jegyzetben és lecseréli azt. Lásd: [[Keresés és Csere]].
+- **Keresés a jegyzetben** szöveget keres a jegyzetben, és le is cserélheti azt. Lásd: [[Keresés és Csere]].
 
 ### Útvonalak, előzmények és kapcsolt nézetek
 
@@ -57,9 +55,17 @@ Asztali gépen a jegyzet lapjára jobb egérgombbal is kattinthatsz. Ez a menü 
 Kattints jobb egérgombbal egy lapra, hogy a fenti elemek mellett ezeket is lásd.
 
 - **Bezárás** bezárja a lapot.
+- **Felosztás jobbra** és **Felosztás lefelé** megnyitja a jegyzetet egy új panelen. Lásd: [[Lapok#Lapcsoport felosztása|Lapcsoport felosztása]].
 - **Rögzítés** rögzíti a lapot. Lásd: [[Lapok#Lap rögzítése|Lap rögzítése]].
 - **Kapcsolódás lapokkal...** összekapcsolja a lapot egy nézettel, például a helyi gráffal vagy vázlattal, így az a nézet követi ezt a lapot.
 - **Áthelyezés új ablakba** áthelyezi a lapot saját ablakba.
+
+### Margó menü
+
+Kattints jobb egérgombbal a jegyzet melletti üres margóra a jegyzet megjelenítésének módosításához.
+
+- **Olvasható sorhossz** és **Sorszámok** minden jegyzetre vonatkozóan módosítja a beállítást. A **Sorszámok** csak szerkesztés közben jelenik meg.
+- **Beágyazott cím**, **Tulajdonságok** és **Visszahivatkozások** megjeleníti vagy elrejti a jegyzet adott részét az aktuális lapon, a beállítások módosítása nélkül. A **Tulajdonságok** nem jelenik meg forrás módban, a **Visszahivatkozások** pedig a Visszahivatkozások bővítményt igényli. Lásd: [[Visszahivatkozások#Visszahivatkozások megjelenítése egy jegyzetben|Visszahivatkozások megjelenítése egy jegyzetben]].
 
 ## Mobil
 
@@ -67,12 +73,12 @@ Mobilon válaszd a **További lehetőségek** lehetőséget a jegyzetben. A men�
 
 Ezek az elemek ugyanúgy működnek, mint asztali gépen.
 
-- **Olvasási nézet** és **Forrás mód**
+- **Olvasás** és **Forrás**
 - **Átnevezés**
 - **Fájl áthelyezése ide...**
-- **Teljes fájl egyesítése...**
+- **Fájl összevonása ezzel...**
 - **Fájltulajdonság hozzáadása**
-- **Keresés...** és **Csere...**
+- **Keresés a jegyzetben**
 - **Útvonal másolása**, az **Obsidian URL-ként** és **a széf mappájából** választási lehetőségekkel
 - **Verziótörténet megnyitása**
 - **Kapcsolt nézet megnyitása**
@@ -81,6 +87,7 @@ Ezek az elemek ugyanúgy működnek, mint asztali gépen.
 
 A mobil menü ezeket az elemeket is tartalmazza.
 
-- **Bezárás** bezárja a jegyzetet.
-- **Rögzítés** rögzíti a lapot.
-- **Megosztás** megosztja a jegyzetet. iOS-en ez megnyitja a megosztási lapot.
+- **Másolás Markdownként** másolja a teljes jegyzetet, beleértve a tulajdonságait is.
+- **Megosztás** megosztja a jegyzetet az eszközöd megosztási lapján keresztül.
+
+Lap bezárásához vagy rögzítéséhez telefonon használd a lapváltót. Lásd: [[Navigáció#Navigációs sáv|Navigációs sáv]].

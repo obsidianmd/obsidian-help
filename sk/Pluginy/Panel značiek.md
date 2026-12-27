@@ -14,3 +14,17 @@ Plugin poskytuje nasledujúce možnosti:
 - **Rozbaliť všetko** a **Zbaliť všetko** rozbalí a zbalí hierarchiu vnorených značiek.
 
 Môžete si vybrať rozbalenie alebo zbalenie každej vnorenej úrovne samostatne kliknutím na šípku vedľa nej.
+
+## Premenovanie značky
+
+Premenovaním značky sa vo všetkých poznámkach aktualizuje jej názov aj názvy značiek, ktoré sú pod ňou vnorené.
+
+1. Kliknite na značku pravým tlačidlom myši alebo ju na mobile stlačte a podržte.
+2. Vyberte **Premenovať**.
+3. Zadajte nový názov a potom stlačte `Enter`.
+
+Ak už nový názov existuje, Obsidian si pred zlúčením oboch značiek vyžiada potvrdenie.
+
+## Vnorenie značky
+
+Ak chcete značku vnoriť pod inú značku, presuňte ju na ňu. Môžete tiež kliknúť na značku pravým tlačidlom myši alebo ju na mobile stlačiť a podržať a potom vybrať **Presunúť do...**. Zvoľte nadradenú značku alebo vyberte **Najvyššia úroveň**, ak chcete vnorenie zrušiť. Viac o vnorených značkách nájdete v časti [[Značky#Vnorené značky]].

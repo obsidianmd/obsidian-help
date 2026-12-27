@@ -14,12 +14,16 @@ Szükséged lesz a hivatalos Obsidian [[Importáló]] bővítményre, amelyet [i
 1. Nyisd meg a **[[Beállítások]]** menüt.
 2. Lépj a **Közösségi bővítmények** menüpontra, és [telepítsd az Importálót](obsidian://show-plugin?id=obsidian-importer).
 3. Engedélyezd az Importáló bővítményt.
-4. Nyisd meg az **Importáló** bővítményt a parancspaletta vagy a szalag ikon segítségével.
+4. Nyisd meg az Importálót a Beállításokban vagy a [[Parancspaletta]] segítségével.
 5. A **Fájlformátum** alatt válaszd az **Apple Notes** lehetőséget.
 6. Kattints az **Importálás** gombra.
 7. Kattints a **Megnyitás** gombra a felugró ablakban, amelynek címe: `Select the "group.com.apple.notes" folder to allow Obsidian to read Apple Notes data`.
-8. Várd meg, amíg az importálás befejeződik.
-9. Kész is!
+8. Nézd át a létrehozott sablont és a jegyzeteidből készült előnézeti példákat.
+9. Kattints az **Importálás** gombra, és várd meg, amíg az importálás befejeződik.
+
+## Az importált jegyzetek testreszabása
+
+Az importálás megkezdése előtt az Importáló előnézetet jelenít meg az Apple Jegyzetekben kijelölt jegyzetek alapján. Szerkesztheted a létrehozott sablont, a tulajdonságokat és a jegyzet nevét, vagy kiválaszthatsz egy Markdown-sablont a széfedből. Lásd: [[Importáló sablonok]].
 
 ## Támogatott tartalmak
 
@@ -36,11 +40,14 @@ Az Apple a szkenneléseket különböző formátumokban tárolja attól függőe
 * A macOS vagy iOS újabb verzióin létrehozott vagy megtekintett szkennelések általában vágott képekként lesznek exportálva.
 * Az iOS 17-ben bevezetett funkciókkal szerkesztett szkennelések általában PDF-ként lesznek exportálva.
 
-## Alternatív exportálási módszerek
+## Sablonok
 
-Az Apple nem biztosít natív lehetőséget a jegyzetek exportálására. Azonban számos harmadik féltől származó eszköz létezik, például az [Exporter](https://apps.apple.com/us/app/exporter/id1099120373) Chintan Ghate-től. Kérjük, vedd figyelembe, hogy a legtöbb eszköz korlátozott abban, milyen adatokat exportál az Apple Jegyzetekből, és nem feltétlenül biztosítja a legkompatibilisebb kimeneti adatokat. Ezek az eszközök akkor működnek a legjobban, ha az Apple Jegyzeteid főként szöveges tartalmúak, és kevés melléklettel vagy speciális funkcióval, például rajzokkal és szkennelésekkel rendelkeznek.
+Az [[Importáló sablonok]] segítségével teljes körűen beállíthatod, hogyan importálja az Importáló az Apple Notes adatait.
 
-Az általad használt eszköztől függően az exportálás Markdown vagy HTML formátumú lehet. Kövesd az utasításokat az exportált fájlformátum alapján:
+![[Importáló sablonok#Változók]]
 
-- [[HTML fájlok importálása]]
-- [[Markdown fájlok importálása]]
+Az Apple Notes ezenkívül a következő változót biztosítja.
+
+| Változó        | Leírás                     |
+| -------------- | -------------------------- |
+| `{{isPinned}}` | Rögzítve van-e a jegyzet. |

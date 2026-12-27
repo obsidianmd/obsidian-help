@@ -2,7 +2,7 @@
 permalink: community-directory
 description: Amit egy bővítmény vagy téma nyilvános listázási oldala mutat az Obsidian közösségi könyvtárban.
 ---
-Minden bővítménynek és témának van egy nyilvános listaoldala az [Obsidian közösségi könyvtárban](https://community.obsidian.md). Válassz egy bővítményt a [[Közösségi bővítmények#Közösségi bővítmények böngészése|Tallózás]] menüből, vagy egy témát a [[Témák#Témák böngészése|Tallózás]] menüből az Obsidianban, esetleg böngéssz közvetlenül a [community.obsidian.md](https://community.obsidian.md) oldalon a listaoldal megnyitásához.
+Minden bővítménynek és témának van egy nyilvános listaoldala az [Obsidian közösségi könyvtárban](https://community.obsidian.md). Válassz egy bővítményt a [[Közösségi bővítmények#Közösségi bővítmények tallózása|Tallózás]] menüből, vagy egy témát a [[Témák#Témák tallózása|Tallózás]] menüből az Obsidianban, esetleg böngéssz közvetlenül a [community.obsidian.md](https://community.obsidian.md) oldalon a listaoldal megnyitásához.
 
 Ez az oldal segít megérteni, mit jelent az egyes szakaszok, egy Obsidian-felhasználó szemszögéből.
 

@@ -3,11 +3,11 @@ permalink: import/evernote
 cssclasses:
   - soft-embed
 ---
-Obsidian mahdollistaa muistiinpanojesi helpon siirtämisen Evernotesta [[Tuontityökalu|Tuontityökalu-lisäosan]] avulla. Tämä muuntaa Evernote-tietosi kestävään Markdown-muotoon, jota voit käyttää Obsidianin ja monien muiden sovellusten kanssa.
+Obsidian mahdollistaa muistiinpanojesi helpon siirtämisen Evernotesta [[Tuontityökalu|Tuontityökalu-lisäosan]] avulla. Tämä muuntaa Evernote-tietosi kestäviksi Markdown-tiedostoiksi, joita voit käyttää Obsidianin ja monien muiden sovellusten kanssa.
 
 ## Vie tietosi Evernotesta
 
-Obsidian käyttää Evernoten vientimuotoa `.enex`-tiedostoja.
+Obsidian käyttää Evernoten vientimuodon `.enex`-tiedostoja.
 
 Evernoten ohjeet tietojen viemiseen löytyvät [Evernoten verkkosivustolta](https://help.evernote.com/hc/en-us/articles/209005557-Export-notes-and-notebooks-as-ENEX-or-HTML). Tällä menetelmällä voit viedä kokonaisia muistikirjoja työpöytäsovelluksessa.
 
@@ -23,13 +23,13 @@ Tarvitset virallisen Obsidianin [[Tuontityökalu]]-lisäosan, jonka voit [asenta
 1. Avaa **[[Asetukset]]**.
 2. Siirry kohtaan **Yhteisön lisäosat** ja [asenna Tuontityökalu](obsidian://show-plugin?id=obsidian-importer).
 3. Ota Tuontityökalu-lisäosa käyttöön.
-4. Avaa **Tuontityökalu**-lisäosa komentovalikon tai nauhavalikkon kuvakkeen kautta.
-5. Valitse kohdassa **Muotoilu** vaihtoehto **Evernote (.enex)**.
+4. Avaa Tuontityökalu asetuksista tai [[Komentovalikko|komentovalikosta]].
+5. Valitse kohdassa **Tiedostomuoto** vaihtoehto **Evernote (.enex)**.
 6. Valitse Evernote-varmuuskopiotiedoston sijainti.
-7. Napsauta **Tuo** ja odota, kunnes tuonti on valmis.
-8. Valmis!
+7. Valitse **Tuo**, niin voit tarkistaa luodun mallineen ja esikatsella esimerkkejä muistiinpanoistasi.
+8. Valitse uudelleen **Tuo** ja odota, kunnes tuonti on valmis.
 
-## Tuonnin lisäasetukset
+## Tuonnin asetukset
 
 ### Tunnistehierarkian säilyttäminen
 
@@ -43,7 +43,7 @@ YlätasonTunniste
 Tunnistesuhteiden säilyttämiseksi Obsidianissa sinun täytyy:
 
 1. Napsauta AlatasonTunnistetta hiiren oikealla painikkeella.
-2. Valitse "Nimeä uudelleen."
+2. Valitse "Muuta nimeä".
 3. Nimeä se muotoon `YlätasonTunniste/AlatasonTunniste`.
 
 ### Muistikirjapinojen käsittely
@@ -54,6 +54,8 @@ Oletetaan, että sinulla on muistikirja nimeltä ```MuistikirjaA``` pinossa nime
 
 Tämän tuloksena muunnetut muistiinpanot luodaan Pino1/MuistikirjaA-kansioon.
 
-### Lisää vaihtoehtoja
+## Mallineet
 
-Edistyneempiä tuontivaihtoehtoja varten Evernotesta voit myös kokeilla [tuontia Yarlen kautta](https://github.com/akosbalasko/yarle).
+[[Tuontimallineet|Tuontimallineilla]] voit määrittää tarkasti, miten Evernote-tietosi tuodaan.
+
+![[Tuontimallineet#Muuttujat]]

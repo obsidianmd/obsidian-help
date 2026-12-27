@@ -9,7 +9,7 @@ Selectează ![[lucide-layout-grid.svg#icon]]  **Carduri** din meniul de vizualiz
 
 ## Setări
 
-Setările vizualizării de tip carduri pot fi configurate în [[Afișaje#View settings|Setările vizualizării]].
+Setările vizualizării de tip carduri pot fi configurate în [[Afișaje#Setările vizualizării|Setările vizualizării]].
 
 - Dimensiunea cardului
 - Proprietatea de imagine

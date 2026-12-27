@@ -19,10 +19,10 @@ De exacte locatie kan afwijken als je de gegevensmap hebt verplaatst of een ande
 
 1. Open **[[Instellingen]] → Communityplug-ins** en [installeer Importeur](obsidian://show-plugin?id=obsidian-importer).
 2. Activeer de Importeur-plug-in.
-3. Open **Importeur** via het [[Opdrachtenpaneel|opdrachtenpalet]] of het werkbalkpictogram.
-4. Selecteer onder **Bestandsformaat** de optie **Tomboy/Gnote (.note)**.
+3. Open Importeur in Instellingen of via het [[Opdrachtenpaneel]].
+4. Selecteer onder **Bestandsopmaak** de optie **Tomboy/Gnote (.note)**.
 5. Kies individuele `.note`-bestanden of de map die ze bevat.
-6. Bekijk de importopties, het gegenereerde sjabloon en voorbeelden.
+6. Controleer de importopties, het gegenereerde sjabloon en de voorbeelden in de voorvertoning.
 7. Selecteer **Importeren** en wacht tot het importeren is voltooid.
 
 ## Sjablonen

@@ -1,19 +1,21 @@
 ---
 permalink: hotkeys
 ---
+Teclas de atalho são atalhos de teclado personalizáveis para comandos do Obsidian. Você pode atribuir qualquer combinação de teclas para acionar comandos como abrir arquivos, inserir modelos ou ativar e desativar plugins.
+
 Teclas de atalho são diferentes dos [[Atalhos de edição|atalhos de teclado do sistema]] (como `Ctrl+C` para copiar), que são fornecidos pelo seu sistema operacional e não podem ser personalizados no Obsidian.
 
 ## Visualizar teclas de atalho
 
 A maneira mais rápida de ver a tecla de atalho definida para um comando é encontrar o comando na [[Paleta de comandos]]. Se houver uma tecla de atalho listada para esse comando, ela está definida.
 
-Você também pode visualizar e administrar todas as teclas de atalho em **[[Configurações]] → Teclas de atalho**.
+Você também pode visualizar e administrar todas as teclas de atalho em **[[Configurações]] → Atalhos de teclado**.
 
 ## Definir uma tecla de atalho
 
 Para adicionar ou modificar uma tecla de atalho:
 
-1. Abra **[[Configurações]] → Teclas de atalho**.
+1. Abra **[[Configurações]] → Atalhos de teclado**.
 2. Encontre o comando na lista ou use o filtro de pesquisa.
 3. Selecione o ícone de mais (+) ao lado do comando.
 4. Pressione a combinação de teclas que deseja usar.
@@ -25,13 +27,13 @@ Você pode atribuir múltiplas combinações de teclas de atalho a um único com
 
 Para remover uma tecla de atalho:
 
-1. Abra **[[Configurações]] → Teclas de atalho**.
+1. Abra **[[Configurações]] → Atalhos de teclado**.
 2. Encontre o comando com a tecla de atalho que deseja remover.
 3. Selecione o ícone X ao lado da combinação de teclas.
 
 ## Filtrar teclas de atalho
 
-Para mostrar apenas os comandos que possuem teclas de atalho atribuídas, selecione o ícone de filtro em **[[Configurações]] → Teclas de atalho**.
+Para mostrar apenas os comandos que possuem teclas de atalho atribuídas, selecione o ícone de filtro em **[[Configurações]] → Atalhos de teclado**.
 
 ## Layouts de teclado não americanos
 

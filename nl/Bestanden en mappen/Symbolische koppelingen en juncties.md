@@ -1,7 +1,7 @@
 ---
 permalink: symlinks
 ---
-Je kunt [symbolische koppelingen](https://en.wikipedia.org/wiki/Symbolic_link) (symlinks) en [juncties](https://learn.microsoft.com/en-us/windows/win32/fileio/hard-links-and-junctions#junctions) in je kluis gebruiken om bestanden buiten de kluis en de [[Hoe Obsidian gegevens opslaat#Globale instellingen|systeemmap]] op te slaan.
+Je kunt [symbolische koppelingen](https://en.wikipedia.org/wiki/Symbolic_link) (symlinks) en [juncties](https://learn.microsoft.com/en-us/windows/win32/fileio/hard-links-and-junctions#junctions) in je kluis gebruiken om bestanden buiten de kluis en de [[Hoe Obsidian gegevens opslaat#Algemene instellingen|systeemmap]] op te slaan.
 
 > [!danger] Gebruik op eigen risico
 > We raden het gebruik van symbolische koppelingen sterk af. Door symbolische koppelingen en juncties in je kluis te gebruiken, loop je het risico gegevens te verliezen of te beschadigen, of Obsidian te laten crashen. Zorg ervoor dat je regelmatig back-ups maakt van je kluis en instellingen.

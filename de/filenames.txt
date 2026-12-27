@@ -15,8 +15,8 @@ original=Aliases
 translation=Aliasse
 
 [file.android]
-original=Obsidian for Android
-translation=Obsidian für Android
+original=Android
+translation=Android
 
 [file.appearance]
 original=Appearance
@@ -97,6 +97,10 @@ translation=Community-Erweiterungen
 [file.configuration-folder]
 original=Configuration folder
 translation=Konfigurationsordner
+
+[file.connectors]
+original=Connectors
+translation=Connectors
 
 [file.create-note]
 original=Create your first note
@@ -267,8 +271,12 @@ original=Download and install Obsidian
 translation=Obsidian herunterladen und installieren
 
 [file.ios]
-original=Obsidian for iOS and iPadOS
-translation=Obsidian für iOS und iPadOS
+original=iOS and iPadOS
+translation=iOS und iPadOS
+
+[file.keyboard]
+original=Keyboard
+translation=Tastatur
 
 [file.language]
 original=Language settings
@@ -301,6 +309,10 @@ translation=Weitere Optionen Menü
 [file.multiple-cursors]
 original=Multiple cursors
 translation=Mehrere Cursor
+
+[file.navigation]
+original=Navigation
+translation=Navigation
 
 [file.obsidian]
 original=About Obsidian
@@ -514,6 +526,10 @@ translation=Linkvorschau für soziale Medien
 original=Troubleshoot Obsidian Publish
 translation=Obsidian Publish – Fehlerbehebung
 
+[file.quick-capture]
+original=Quick capture
+translation=Schnellerfassung
+
 [file.refunds]
 original=Refund policy
 translation=Erstattungsrichtlinie
@@ -537,6 +553,10 @@ translation=Sandbox-Vault
 [file.settings]
 original=Settings
 translation=Einstellungen
+
+[file.share-sheet]
+original=Share sheet
+translation=Teilen-Menü
 
 [file.sidebar]
 original=Sidebar
@@ -722,6 +742,10 @@ translation=Web Clipper Fehlerbehebung
 original=Variables
 translation=Variablen
 
+[file.widgets]
+original=Widgets
+translation=Widgets
+
 [file.workspace]
 original=Workspace
 translation=Arbeitsbereich
@@ -773,6 +797,10 @@ translation=Lizenzen und Zahlung
 [folder.Linking notes and files]
 original=Linking notes and files
 translation=Notizen und Dateien verknüpfen
+
+[folder.Mobile]
+original=Mobile
+translation=Mobil
 
 [folder.Obsidian]
 original=Obsidian

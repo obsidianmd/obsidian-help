@@ -16,6 +16,26 @@ Du kannst Anhänge auf verschiedene Weisen zu deinem Vault hinzufügen. Nur [[Ak
  > [!todo]- Anhänge in den Vault-Ordner herunterladen
  > Du kannst einen Anhang direkt in deinen Vault herunterladen, zum Beispiel wenn du [[Notizen importieren#Weitere Formate|aus deinem Browser importierst]] oder aus anderen Apps, die Dateien direkt in dein Dateisystem speichern.
 
+## Einen Anhang auf Mobilgeräten hinzufügen
+
+Wähle beim Bearbeiten einer Notiz **Anhang hinzufügen** ![[lucide-paperclip.svg#icon]] in der [[Tastatur#Editor-Symbolleiste|Editor-Symbolleiste]] und wähle dann, was du hinzufügen möchtest:
+
+- **Dateien** — Wähle Dateien von deinem Gerät.
+- **Zeichnung** — Skizziere mit Stift, Marker und Radierer. Auf Android wird Version 7 oder höher benötigt.
+- **Scannen** — Scanne Papierdokumente mit deiner Kamera. Auf Android werden Google Play-Dienste benötigt.
+- **Kamera** — Nimm ein Foto auf.
+- **Fotos** — Wähle ein oder mehrere Fotos aus deiner Bibliothek.
+
+Obsidian speichert die Datei an deinem Standard-Speicherort für Anhänge und bettet sie in die Notiz ein.
+
+### Zeichnen
+
+Zeichnungen werden als Bilder gespeichert. Obsidian fügt `#invert` zur Einbettung hinzu, damit schwarze Tinte im dunklen Modus lesbar bleibt. Siehe [[Dateien einbetten#Ein Bild im Dunkelmodus invertieren|Ein Bild im dunklen Modus invertieren]].
+
+### Ein Dokument scannen
+
+Nachdem du die Seiten gescannt hast, wähle **Als PDF speichern**, um sie in einer Datei zu behalten, oder **Als Bilder speichern**, um jede Seite einzeln zu speichern.
+
 ## Standard-Speicherort für Anhänge ändern
 
 Standardmäßig werden Anhänge im Stammverzeichnis deines Vaults abgelegt.

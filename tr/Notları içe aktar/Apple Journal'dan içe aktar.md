@@ -24,17 +24,17 @@ Obsidian, [[İçe aktarıcı|İçe aktarıcı eklentisi]]ni kullanarak Apple Jou
 
 ## Apple Journal verilerini Obsidian'a içe aktarın
 
-Resmi Obsidian [[İçe aktarıcı]] eklentisine ihtiyacınız olacak, [buradan indirebilirsiniz](obsidian://show-plugin?id=obsidian-importer).
+Resmi Obsidian [[İçe aktarıcı]] eklentisine ihtiyacınız olacak, [buradan yükleyebilirsiniz](obsidian://show-plugin?id=obsidian-importer).
 
 1. **[[Ayarlar]]**'ı açın.
-2. **Topluluk Eklentileri**'ne gidin ve [İçe aktarıcı'yı indirin](obsidian://show-plugin?id=obsidian-importer).
+2. **Topluluk Eklentileri**'ne gidin ve [İçe aktarıcı'yı yükleyin](obsidian://show-plugin?id=obsidian-importer).
 3. İçe aktarıcı eklentisini etkinleştirin.
-4. Komut paleti veya araç çubuğu simgesini kullanarak **İçe aktarıcı** eklentisini açın.
+4. İçe aktarıcı'yı Ayarlar'dan veya [[Komut Paleti]]'ni kullanarak açın.
 5. **Dosya biçimi** altında **Apple Journal (HTML Dışa Aktarma)** seçin.
 6. **İçe aktarılacak dosyalar** bölümünde, dışa aktarılan verilerin bulunduğu klasörü (genellikle _AppleJournalEntries_) veya _Entries_ içindeki bireysel dosyaları seçin.
 7. Diğer içe aktarma seçeneklerini gözden geçirin ve düzenleyin.
 8. Oluşturulan şablonu gözden geçirmek ve girişlerinizden önizleme örneklerini görmek için **İçe Aktar**'ı seçin.
-9. İçe aktarmanın tamamlanmasını beklemek için tekrar **İçe Aktar**'ı seçin.
+9. Tekrar **İçe Aktar**'ı seçin ve içe aktarmanın tamamlanmasını bekleyin.
 
 ## Şablonlar
 

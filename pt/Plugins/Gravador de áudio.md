@@ -1,7 +1,7 @@
 ---
 permalink: plugins/audio-recorder
 ---
-O Gravador de áudio é um [[Plugins Base|plugin principal]] que permite gravar e guardar áudio numa nota do Obsidian. Com o plugin Gravador de áudio, pode gravar detalhes de uma aula, reunião ou outras situações importantes em que não consegue escrever com rapidez suficiente.
+O Gravador de áudio é um [[Plugins Base|plugin base]] que permite gravar e guardar áudio numa nota do Obsidian. Com o plugin Gravador de áudio, pode gravar detalhes de uma aula, reunião ou outras situações importantes em que não consegue escrever com rapidez suficiente.
 
 > [!note] Nota
 > Antes de começar, certifique-se de que o seu computador tem um microfone configurado e pronto a usar.
@@ -9,8 +9,8 @@ O Gravador de áudio é um [[Plugins Base|plugin principal]] que permite gravar 
 ## Gravar áudio numa nota
 
 1. Crie uma nova nota ou abra uma nota existente.
-2. Na barra de ferramentas, clique em **Começar/parar gravação** ![[lucide-mic.svg#icon]] para iniciar a gravação. A gravação começa assim que o ícone muda de cor.
-3. Clique novamente no ícone para parar a gravação e adicioná-la à sua nota.
+2. Abra a [[Paleta de comando|Paleta de comandos]] e execute **Gravador de áudio: Começar a gravar áudio**.
+3. Para parar a gravação e adicioná-la à sua nota, execute **Gravador de áudio: Parar de gravar áudio**.
 
 O Obsidian guarda o ficheiro de áudio gravado no seu cofre e [[Incorporar ficheiros|incorpora-o]] no final da nota ativa.
 

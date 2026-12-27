@@ -18,7 +18,7 @@ Esta sección muestra tu bóveda remota actualmente conectada. Incluye un botón
 Muestra el estado de sincronización actual de la bóveda remota. Esta sección incluye un botón **Pausar** o **Continuar**, dependiendo del estado.
 
 **Nombre del dispositivo**
-Asigna un nombre único al dispositivo que está sincronizando actualmente. Esto ayuda a rastrear la actividad en el [[Icono de estado y mensajes#Registro de actividad de sincronización|registro de sincronización]]. Este ajuste es específico del dispositivo, al igual que la [[#Sincronización selectiva]].
+Asigna un nombre único al dispositivo que está sincronizando actualmente. Esto ayuda a rastrear la actividad en el [[Icono de estado y mensajes#Registro de actividad de Sync|registro de sincronización]]. Este ajuste es específico del dispositivo, al igual que la [[#Sincronización selectiva]].
 
 **[[#Resolución de conflictos]]**
 Elige cómo resolver conflictos cuando modificas un archivo en múltiples dispositivos. Este ajuste es específico del dispositivo, al igual que la [[#Sincronización selectiva]].

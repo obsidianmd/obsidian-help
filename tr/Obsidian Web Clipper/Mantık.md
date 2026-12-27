@@ -243,6 +243,6 @@ Koşullar ve döngüler birleştirilebilir:
 Şablon mantığı aşağıdaki sırayla işlenir:
 
 1. **Şablon mantığı** — `{% if %}`, `{% for %}`, `{% set %}` ve `{{variables}}` önce değerlendirilir
-2. **Prompt değişkenleri** — `{{"summarize this"|prompt}}` gibi [[Değişkenler#Prompt değişkenleri|Prompt değişkenleri]], şablon mantığı tamamlandıktan sonra Yorumlayıcıya gönderilir
+2. **Prompt değişkenleri** — `{{"summarize this"|prompt}}` gibi [[Değişkenler#İstem değişkenleri|Prompt değişkenleri]], şablon mantığı tamamlandıktan sonra Yorumlayıcıya gönderilir
 
 Bu, promptları dinamik olarak oluşturmak için şablon mantığını kullanabileceğiniz, ancak prompt sonuçlarının koşullarda veya döngülerde kullanılamayacağı anlamına gelir.

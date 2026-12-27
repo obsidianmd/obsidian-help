@@ -12,8 +12,8 @@ Pro použití analytiky na vaší stránce [[Úvod do Obsidian Publish|Obsidian 
 
 Zapnutí Google Analytics pro vaši stránku Obsidian Publish:
 
-1. V postranním panelu nástrojů nalevo od okna aplikace klikněte na **Publikovat změny** ![[lucide-send.svg#icon]].
-2. V dialogu **Publikovat změny** klikněte na **Změna nastavení stránky** ![[lucide-cog.svg#icon]].
+1. Otevřete [[Paleta příkazů|paletu příkazů]] a spusťte příkaz **Publikovat: Publikovat změny...**.
+2. V dialogu **Publikovat změny** klikněte na **Změna nastavení webu** ![[lucide-cog.svg#icon]].
 3. Do pole **Sledovací kód Google Analytics** zadejte svůj sledovací kód.
 
 Chcete-li místo Google Analytics použít Google Tag Manager, použijte vlastní JavaScript pro přidání vlastních skriptů.

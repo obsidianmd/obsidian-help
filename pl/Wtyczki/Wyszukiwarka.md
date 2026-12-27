@@ -2,7 +2,7 @@
 permalink: plugins/search
 publish: true
 mobile: true
-description: 'Wyszukiwanie to podstawowa wtyczka, która pomaga znajdować dane w Twoim sejfie Obsidian za pomocą wyszukiwanych fraz i operatorów w celu zawężenia wyników.'
+description: 'Wyszukiwarka to wbudowana wtyczka, która pomaga znajdować dane w twoim sejfie Obsidian za pomocą wyszukiwanych fraz i operatorów w celu zawężenia wyników.'
 ---
 Wyszukiwarka to [[Wbudowane wtyczki|wbudowana wtyczka]], która pomaga odnajdywać dane w sejfie Obsidian za pomocą wyszukiwanych fraz i operatorów zawężających wyniki.
 
@@ -23,7 +23,7 @@ Fraza wyszukiwania to słowo lub wyrażenie, które wpisujesz w pole wyszukiwani
 > [!tip]- Wyszukiwanie ścieżek i nazw plików
 > Domyślnie możesz wyszukiwać tylko ścieżki i nazwy plików notatek oraz tablic Canvas. Aby wyszukać ścieżkę lub nazwę dowolnego pliku w sejfie, użyj operatora `path` lub `file`.
 
-Każde słowo we frazie wyszukiwania jest dopasowywane niezależnie w każdym pliku. Aby wyszukać dokładną frazę, otocz ją cudzysłowami, na przykład `"star wars"`. Aby wyszukać tekst w cudzysłowach wewnątrz dokładnej frazy, możesz _wyeskejpować_ cudzysłowy, dodając przed nimi ukośnik wsteczny (`\`), na przykład `"they said \"hello\" to each other"`.
+Każde słowo we frazie wyszukiwania jest dopasowywane niezależnie w każdym pliku. Aby wyszukać dokładną frazę, otocz ją cudzysłowami, na przykład `"star wars"`. Aby wyszukać tekst w cudzysłowach wewnątrz dokładnej frazy, możesz _poprzedzić_ każdy wewnętrzny cudzysłów ukośnikiem wstecznym (`\`), na przykład `"they said \"hello\" to each other"`.
 
 Możesz kontrolować, czy mają być zwracane pliki zawierające _wszystkie_ słowa z frazy wyszukiwania, czy _dowolne_ z nich:
 
@@ -55,8 +55,8 @@ Aby filtrować wyniki za pomocą operatorów mniejszy niż (`<`) i większy niż
 - `meeting [duration:<5]` zwraca pliki, w których występuje meeting, a duration jest mniejsze niż 5.
 - `meeting [duration:>5]` zwraca pliki, w których występuje meeting, a duration jest większe niż 5.
 
-> [!tip]- Wyjaśnij frazę wyszukiwania
-> Jeśli musisz debugować złożoną frazę wyszukiwania, możesz kliknąć **Wyjaśnij frazę wyszukiwania** w Wyszukiwarce, aby uzyskać wyjaśnienie frazy.
+> [!tip]- Wyjaśnij zapytanie
+> Jeśli masz problem ze złożonym zapytaniem, wybierz **Więcej opcji** ![[lucide-more-horizontal.svg#icon]] obok pola wyszukiwania, a następnie wybierz **Wyjaśnij zapytanie**. W aplikacji mobilnej menu znajduje się obok przełącznika widoków w panelu bocznym.
 
 ## Operatory wyszukiwania
 
@@ -73,7 +73,7 @@ Niektóre operatory pozwalają nawet dodać zagnieżdżoną frazę wyszukiwania 
 | `ignore-case:`        | Dopasowanie bez rozróżniania wielkości liter.<p/>Przykład: `ignore-case:ikea`.                                                                                                                                                                                                                                         |
 | `tag:`                | Wyszukuje tag w pliku.<p/>Przykład: `tag:#work`.<p/>Pamiętaj, że wyszukiwanie `tag:#work` nie zwróci wyników dla `#myjob/work`.<br /><br />**Uwaga**: Ponieważ `tag:` ignoruje dopasowania w blokach kodu i w zawartości innej niż Markdown, jest często szybsze i dokładniejsze niż zwykłe wyszukiwanie pełnotekstowe `#work`. |
 | `line:`               | Wyszukuje pliki zawierające co najmniej jeden wiersz pasującą do `x`.<p/>Przykład: `line:(mix flour)`.<p/><br>**Uwaga:** Użycie `-line` neguje wyszukiwanie, co oznacza, że znajdzie pliki, w których żaden wiersz nie pasuje do `x`.                                                                                     |
-| `block:`              | Wyszukuje dopasowania w tym samym bloku.<p/>Przykład: `block:(dog cat)`.<p/>**Uwaga**: Ponieważ `block:` wymaga od Wyszukiwarki parsowania zawartości Markdown w każdym pliku, fraza wyszukiwania może potrzebować więcej czasu na zakończenie.                                                                                |
+| `block:`              | Wyszukuje dopasowania w tym samym bloku.<p/>Przykład: `block:(dog cat)`.<p/>**Uwaga**: Ponieważ operator `block:` wymaga przeanalizowania zawartości Markdown w każdym pliku, wyszukiwanie może potrwać dłużej. |
 | `section:`            | Wyszukuje dopasowania w tej samej sekcji (tekst między dwoma nagłówkami).<p/>Przykład: `section:(dog cat)`.                                                                                                                                                                                                             |
 | `task:`               | Wyszukuje dopasowania w [[Podstawowa składnia formatowania#Listy zadań\|zadaniu]] na zasadzie blok po bloku.<p/>Przykład: `task:call`.                                                                                                                                                                                  |
 | `task-todo:`          | Wyszukuje dopasowania w *nieukończonym* [[Podstawowa składnia formatowania#Listy zadań\|zadaniu]] na zasadzie blok po bloku.<p/>Przykład: `task-todo:call`.                                                                                                                                                             |
@@ -104,7 +104,7 @@ Zarówno atrybut, jak i wartość pozwalają na podzapytania, takie jak nawiasy 
 
 ## Zmiana rozróżniania wielkości liter
 
-Domyślnie frazy wyszukiwania nie rozróżniają wielkości liter. Jeśli chcesz wyszukiwać z dokładnym rozróżnianiem wielkości liter, wybierz **Rozróżniaj wielkość liter** ![[obsidian-icon-upper-lowercase.svg#icon]] wewnątrz paska wyszukiwania.
+Domyślnie frazy wyszukiwania nie rozróżniają wielkości liter. Jeśli chcesz wyszukiwać z dokładnym rozróżnianiem wielkości liter, wybierz **Rozróżniaj wielkość liter** ![[obsidian-icon-upper-lowercase.svg#icon]] w polu wyszukiwania. Tę opcję znajdziesz również w menu **Więcej opcji** ![[lucide-more-horizontal.svg#icon]].
 
 To ustawienie można przełączać. Jeśli ikona **Rozróżniaj wielkość liter** jest podświetlona, oznacza to, że aktualnie wyszukujesz z rozróżnianiem wielkości liter.
 
@@ -112,16 +112,17 @@ To ustawienie można przełączać. Jeśli ikona **Rozróżniaj wielkość liter
 
 1. Wpisz [[#Frazy wyszukiwania|frazę wyszukiwania]].
 2. Pod polem wyszukiwania wybierz listę rozwijaną po prawej stronie.
-3. Wybierz żądaną kolejność sortowania. Domyślna to „wg nazwy (od A do Z)”.
+3. Wybierz żądaną kolejność sortowania. Domyślna to „Trafność”.
 
 Dostępne są następujące opcje:
 
-- wg nazwy (od A do Z)
-- wg nazwy (od Z do A)
-- wg daty edycji (od najnowszych)
-- wg daty edycji (od najstarszych)
-- wg daty utworzenia (od najnowszych)
-- wg daty utworzenia (od najstarszych)
+- Trafność
+- Nazwa (od A do Z)
+- Nazwa (od Z do A)
+- Data modyfikacji (od najnowszych)
+- Data modyfikacji (od najstarszych)
+- Data utworzenia (od najnowszych)
+- Data utworzenia (od najstarszych)
 
 ## Kopiowanie wyników wyszukiwania
 
@@ -146,13 +147,15 @@ Aby uzyskać więcej informacji o pisaniu wyrażeń regularnych, zapoznaj się z
 
 ## Konfiguracja ustawień wyszukiwania
 
-Aby skonfigurować Wyszukiwarkę, wybierz **Ustawienia wyszukiwania** ![[lucide-sliders-horizontal.svg#icon]] po prawej stronie paska wyszukiwania, aby zobaczyć przełączniki.
+Aby skonfigurować Wyszukiwarkę, wybierz **Więcej opcji** ![[lucide-more-horizontal.svg#icon]] obok pola wyszukiwania. W aplikacji mobilnej menu znajduje się obok przełącznika widoków w panelu bocznym.
 
-| Ustawienie                       | Opis                                                                           |
-|----------------------------------|--------------------------------------------------------------------------------|
-| **Wyjaśnij frazę wyszukiwania** | Rozkłada frazę wyszukiwania i wyjaśnia ją zwykłym tekstem.                     |
-| **Zwiń wyniki wyszukiwania**     | Przełącza, czy wyświetlać kontekst wyszukiwania.                               |
-| **Pokaż więcej kontekstu**     | Rozwija wynik wyszukiwania, aby pokazać więcej tekstu wokół dopasowania.        |
+| Ustawienie                      | Opis                                                                                |
+|---------------------------------|-------------------------------------------------------------------------------------|
+| **Rozróżniaj wielkość liter**   | Wyszukuje tylko tekst o tej samej wielkości liter co w zapytaniu.                     |
+| **Zwiń wyniki**                 | Ukrywa dopasowany tekst pod nazwą każdego pliku.                                     |
+| **Pokaż więcej kontekstu**      | Pokazuje więcej tekstu wokół każdego dopasowania.                                   |
+| **Wyjaśnij zapytanie**          | Wyjaśnia zapytanie zwykłym tekstem.                                                  |
+| **Sortuj**                      | Zmienia [[#Zmiana kolejności sortowania wyników\|kolejność wyników]].                |
 
 ## Osadzanie wyników wyszukiwania w notatce
 

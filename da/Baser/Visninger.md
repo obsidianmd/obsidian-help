@@ -48,10 +48,10 @@ Views kan vises med forskellige layouts, såsom en ![[lucide-table.svg#icon]] **
 
 | Layout                | Beskrivelse                                                                                   | App&nbsp;version |
 | --------------------- | --------------------------------------------------------------------------------------------- | ---------------- |
-| [[Tabel view\|Tabel]] | Viser filer som rækker i en tabel. Kolonner udfyldes ud fra dine noters [[Egenskaber\|egenskaber]].    | 1.9              |
+| [[Tabel view\|Tabel]] | Viser filer som rækker i en tabel. Kolonner udfyldes ud fra dine noters [[Redigering og formatering/Egenskaber\|egenskaber]].    | 1.9              |
 | [[Galleri]]         | Viser filer som et gitter af kort. Lader dig oprette gallerilignende views med billeder.             | 1.9              |
 | [[Liste view\|Liste]]   | Viser filer som [[Grundlæggende formaterings syntaks#Lister\|lister]] med punkttegn eller nummereret. | 1.10             |
-| [[Kanban view\|Kanban]] | Viser filer som kort organiseret i kolonner baseret på en grupperet egenskab.                   | 1.14             |
+| [[Kanban-visning\|Kanban]] | Viser filer som kort organiseret i kolonner baseret på en grupperet egenskab.                   | 1.14             |
 | [[Landkort]]        | Viser filer som nåle på et interaktivt kort. Kræver "Maps" pluginet.                        | 1.10             |
 
 
@@ -70,7 +70,7 @@ Filtre kan anvendes på alle views i en base, eller på et specifikt view ved at
 
 Filtre kan have tre komponenter:
 
-1. **Egenskab** — lader dig vælge en [[Egenskaber\|egenskaber]] i din boks, inklusiv [[Basesyntaks#Filegenskaber|filegenskaber]]
+1. **Egenskab** — lader dig vælge en [[Redigering og formatering/Egenskaber\|egenskaber]] i din boks, inklusiv [[Basesyntaks#Filegenskaber|filegenskaber]]
 2. **Operator** — lader dig vælge, hvordan betingelser skal sammenlignes. Listen af operatorer afhænger at egenskabstypen (tekst, dato, tal osv.)
 3. **Værdi** — lader dig vælge den værdi, som du sammenligner med. Værdier kan indholde matematik og [[Funktioner|funkrioner]]
 

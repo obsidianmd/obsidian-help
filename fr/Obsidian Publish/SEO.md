@@ -28,7 +28,7 @@ Les métadonnées des pages peuvent être personnalisées à l'aide des [[Propri
 
 | Propriété     | Description                                                                                                       |
 | ------------- | ----------------------------------------------------------------------------------------------------------------- |
-| `publish`     | Voir [[Publier votre contenu#Sélectionner automatiquement les notes à publier\|Sélectionner automatiquement les notes à publier]]. |
+| `publish`     | Voir [[Publier votre contenu#Sélectionner automatiquement les données à publier\|Sélectionner automatiquement les notes à publier]]. |
 | `permalink`   | Voir [[Permaliens\|Permaliens]].                                                                                  |
 | `description` | Voir [[Aperçus de liens sur les réseaux sociaux#Description\|Description]].                                       |
 | `image`       | Voir [[Aperçus de liens sur les réseaux sociaux#Image\|Image]].                                                   |

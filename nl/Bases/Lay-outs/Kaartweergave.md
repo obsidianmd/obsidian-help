@@ -11,7 +11,7 @@ Selecteer ![[lucide-map.svg#icon]]  **Kaart** uit het weergavemenu om bestanden 
 
 Kaartweergaven vereisen Obsidian 1.10. De [Maps-plug-in](obsidian://show-plugin?id=maps) is een officiële [[Communityplug-ins|community-plugin]] die je apart kunt downloaden.
 
-1. Volg de instructies in [[Communityplug-ins#Een community-plugin installeren]]
+1. Volg de instructies in [[Communityplug-ins#Een communityplug-in installeren]]
 2. Download en activeer [Maps](obsidian://show-plugin?id=maps) uit de lijst
 
 ## Voorbeeld

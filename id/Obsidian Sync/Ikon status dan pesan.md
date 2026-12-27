@@ -8,7 +8,7 @@ Obsidian Sync menyediakan beberapa elemen untuk menunjukkan status sinkronisasi,
 
 ## Ikon status Sync
 
-Ikon status Sync terletak di [[Bilah status]] pada versi desktop dan di [[Bilah samping#Membuka bilah samping tersembunyi|bilah samping kanan]] pada seluler dan tablet. Ikon ini mencerminkan berbagai status sinkronisasi:
+Ikon status Sync terletak di [[Bilah status]] pada versi desktop dan di [[Bilah samping#Buka bilah samping tersembunyi|bilah samping kanan]] pada seluler dan tablet. Ikon ini mencerminkan berbagai status sinkronisasi:
 
 - ![[obsidian-icon-sync-synced.svg#icon]] **Disinkronkan**: Obsidian Sync telah sepenuhnya menyinkronkan file Anda. Ikon ini biasanya berwarna hijau.
 - ![[obsidian-icon-sync-syncing.svg#icon]] **Menyinkronkan**: Obsidian sedang memperbarui brankas jarak jauh. Ikon ini biasanya berwarna ungu.
@@ -19,7 +19,7 @@ Mengklik atau mengetuk ikon akan membuka menu konteks dengan opsi berikut:
 - ![[obsidian-icon-sync-paused.svg#icon]] Jeda (atau ![[lucide-circle-play.svg#icon]] Lanjutkan jika dijeda)
 - ![[lucide-history.svg#icon]] [[Riwayat versi]] (Tidak aktif jika tidak sedang melihat catatan)
 - ![[lucide-align-left.svg#icon]] Buka [[#Log aktivitas Sync|Log sinkronisasi]]
-- ![[lucide-trash-2.svg#icon]] [[Riwayat versi#Memulihkan file yang dihapus|Berkas terhapus]]
+- ![[lucide-trash-2.svg#icon]] [[Riwayat versi#Pulihkan file yang dihapus|Berkas terhapus]]
 - ![[lucide-cog.svg#icon]] [[Pengaturan Sync dan sinkronisasi selektif|Pengaturan Sync]]
 
 ## Log aktivitas Sync
@@ -44,19 +44,19 @@ Log mengategorikan pesan ke dalam jenis berikut:
 
 Anda dapat memfilter log Sync berdasarkan **Semua**, **Kesalahan**, **Dilewati**, dan **Konflik Penggabungan**. Selain itu, Anda dapat mencari di log Sync menggunakan kotak pencarian di jendela Sync.
 
-> [!summary] Kami telah menyertakan beberapa pesan yang mungkin Anda temui di bawah ini. Daftar ini tidak lengkap. Jika Anda mengalami masalah dan memiliki pesan log sinkronisasi yang tidak Anda pahami, [[Bantuan dan dukungan#Menghubungi dukungan Obsidian|hubungi dukungan Obsidian]].
+> [!summary] Kami telah menyertakan beberapa pesan yang mungkin Anda temui di bawah ini. Daftar ini tidak lengkap. Jika Anda mengalami masalah dan memiliki pesan log sinkronisasi yang tidak Anda pahami, [[Bantuan dan dukungan#Hubungi dukungan Obsidian|hubungi dukungan Obsidian]].
 
 ### Pesan umum
 
 Ini adalah pesan umum sehari-hari yang mungkin Anda temui.
 
 **Connecting to server**
-Obsidian sedang mencoba terhubung ke [[Obsidian Sync/Keamanan dan privasi#Di mana saya bisa menemukan server Sync saya saat ini dan di mana server tersebut dihosting?|server Sync]] brankas jarak jauh Anda.
+Obsidian sedang mencoba terhubung ke [[Obsidian Sync/Keamanan dan privasi#Di mana saya dapat menemukan server Sync saya saat ini dan di mana server tersebut dihosting?|server Sync]] brankas jarak jauh Anda.
 
 **Connected to server. Detecting changes...**
 Obsidian telah membuat koneksi dan sedang membandingkan vault lokal dengan brankas jarak jauh untuk menentukan apakah diperlukan perubahan.
 
-> [!info] Pesan ini juga dapat mengindikasikan masalah Sync potensial lainnya. Jika Anda melihatnya berulang kali dan yakin masih ada item yang perlu disinkronkan, [[Bantuan dan dukungan#Menghubungi dukungan Obsidian|hubungi dukungan Obsidian]].
+> [!info] Pesan ini juga dapat mengindikasikan masalah Sync potensial lainnya. Jika Anda melihatnya berulang kali dan yakin masih ada item yang perlu disinkronkan, [[Bantuan dan dukungan#Hubungi dukungan Obsidian|hubungi dukungan Obsidian]].
 
 **Fully synced**
 - Vault lokal dan brankas jarak jauh telah sepenuhnya disinkronkan.
@@ -112,7 +112,7 @@ Kesalahan ini dapat terjadi dalam kasus berikut:
 2. Langganan sinkronisasi tidak aktif selama lebih dari 30 hari, menyebabkan brankas jarak jauh dihapus.
 3. Langganan dibatalkan atau dikembalikan dananya, mengakibatkan penghapusan brankas jarak jauh.
 
-Dalam kasus ini, Anda perlu [[Menyiapkan Obsidian Sync#Memutuskan koneksi dari brankas jarak jauh|memutuskan koneksi dari brankas jarak jauh]] dan [[Menyiapkan Obsidian Sync#Membuat brankas jarak jauh baru|membuat brankas jarak jauh baru]], pastikan data lokal Anda tetap terjaga.
+Dalam kasus ini, Anda perlu [[Menyiapkan Obsidian Sync#Putuskan koneksi dari brankas jarak jauh|memutuskan koneksi dari brankas jarak jauh]] dan [[Menyiapkan Obsidian Sync#Buat brankas jarak jauh baru|membuat brankas jarak jauh baru]], pastikan data lokal Anda tetap terjaga.
 
 **Failed to authenticate: Your subscription to Obsidian Sync has expired**
 Akun Anda sekarang dalam status kedaluwarsa penuh karena kami tidak dapat memproses pembayaran yang tercatat.

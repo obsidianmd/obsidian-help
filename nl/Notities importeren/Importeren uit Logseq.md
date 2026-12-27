@@ -13,13 +13,13 @@ Met Obsidian kun je notities migreren vanuit een bestandsgebaseerde Logseq-grafi
 
 ## Je Logseq-grafiek importeren
 
-Je hebt de officiële Obsidian [[Importeren|Importeur]]-plug-in nodig, die je [hier kunt installeren](obsidian://show-plugin?id=obsidian-importer).
+Je hebt de officiële Obsidian [[Importeren]]-plug-in nodig, die je [hier kunt installeren](obsidian://show-plugin?id=obsidian-importer).
 
 1. Open **[[Instellingen]] → Communityplug-ins** en [installeer Importeur](obsidian://show-plugin?id=obsidian-importer).
 2. Activeer de Importeur-plug-in.
-3. Open **Importeur** via het [[Opdrachtenpaneel|opdrachtenpalet]] of het werkbalkpictogram.
+3. Open Importeur in Instellingen of via het [[Opdrachtenpaneel]].
 4. Selecteer onder **Bestandsindeling** de optie **Logseq**.
-5. Selecteer onder **Map kiezen** de hoofdmap van je grafiek. Selecteer de map die `pages` en `journals` bevat, niet een van die mappen afzonderlijk.
+5. Selecteer onder **Mappen kiezen** de hoofdmap van je grafiek. Selecteer de map die `pages` en `journals` bevat, niet een van die mappen afzonderlijk.
 6. Bekijk de gedetecteerde mappen en sluit mappen uit die je niet wilt importeren.
 7. Kies een uitvoermap en waar geïmporteerde bijlagen moeten worden opgeslagen.
 8. Bekijk de importopties en bekijk voorbeelden van de geconverteerde notities.
@@ -38,8 +38,8 @@ De Importeur converteert gangbare Logseq-conventies, waaronder:
 
 - Pagina-eigenschappen naar Obsidian-[[Eigenschappen]].
 - Pagina-aliassen, labels, namespaces en koppelingen.
-- Workflowstatussen naar selectievakjes in lijstmarkeringen, met prioriteiten en datums bewaard als leesbare tekst.
-- Blok-ID's, blokreferenties en blokinsluiting naar Obsidian-koppelingen en -insluitingen.
+- Workflowstatussen naar selectievakjes als lijstmarkeringen, met prioriteiten en datums bewaard als leesbare tekst.
+- Blok-ID's, blokreferenties en blokinsluitingen naar Obsidian-koppelingen en -insluitingen.
 - Dagboekbestandsnamen en datumkoppelingen.
 - Markeringen, genummerde lijsten, Org-blokken, media-insluitingen en gekoppelde bestanden uit de `assets`-map van de grafiek.
 
@@ -55,7 +55,7 @@ Logseq gebruikt geneste opsommingstekens als de structuur van een pagina. Standa
 
 ### Incompatibele gegevens behouden
 
-Logseq-query's, flashcards en tijdregistratie-items hebben geen directe equivalenten in Obsidian. Met de importopties kun je kiezen of je elk type inhoud wilt behouden. Wanneer behouden, blijft het als platte tekst.
+Logseq-query's, flashcards en tijdregistratie-items hebben geen directe equivalenten in Obsidian. Met de importopties kun je kiezen of je elk type inhoud wilt behouden. Als je de inhoud behoudt, blijft die als platte tekst staan.
 
 - **Query's behouden** bewaart query's als afgeschermde codeblokken of inline code.
 - **Flashcards behouden** bewaart `#card`-markeringen en cloze-wrappers als platte tekst.

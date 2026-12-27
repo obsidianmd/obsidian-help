@@ -3,7 +3,7 @@ permalink: publish/security
 ---
 Je kunt kiezen welke notities je wilt publiceren naar [[Inleiding tot Obsidian Publish|Obsidian Publish]]. De rest van je notities blijft veilig in je kluis.
 
-Alleen de notities die je kiest om te publiceren worden naar de servers van Obsidian gestuurd, en notities die je ongedaan maakt worden verwijderd.
+Alleen de notities die je kiest om te publiceren worden naar de servers van Obsidian gestuurd, en notities waarvan je de publicatie ongedaan maakt worden verwijderd.
 
 ## Wachtwoordbeveiliging
 
@@ -13,8 +13,8 @@ Voor verbeterde toegangscontrole op je Publish-site kun je een sitewachtwoord in
 
 ### Een sitewachtwoord toevoegen
 
-1. Klik in de werkbalk, links van het toepassingsvenster, op **Wijzigingen publiceren** ![[lucide-send.svg#icon]].
-2. Klik in het dialoogvenster **Wijzigingen publiceren** op **Verander site-opties** ![[lucide-cog.svg#icon]].
+1. Open het [[Opdrachtenpaneel]] en voer **Publiceren: Publiceer veranderingen** uit.
+2. Klik in het dialoogvenster **Publiceer veranderingen** op **Verander site-opties** ![[lucide-cog.svg#icon]].
 3. Klik onder **Andere site-instellingen**, naast **Wachtwoorden**, op **Beheren**.
 4. Klik op **Nieuw wachtwoord**.
 5. Voer bij **Wachtwoord** een wachtwoord in voor je site.
@@ -23,8 +23,8 @@ Voor verbeterde toegangscontrole op je Publish-site kun je een sitewachtwoord in
 
 ### Een sitewachtwoord verwijderen
 
-1. Klik in de werkbalk, links van het toepassingsvenster, op **Wijzigingen publiceren** ![[lucide-send.svg#icon]].
-2. Klik in het dialoogvenster **Wijzigingen publiceren** op **Verander site-opties** ![[lucide-cog.svg#icon]].
+1. Open het [[Opdrachtenpaneel]] en voer **Publiceren: Publiceer veranderingen** uit.
+2. Klik in het dialoogvenster **Publiceer veranderingen** op **Verander site-opties** ![[lucide-cog.svg#icon]].
 3. Klik onder **Andere site-instellingen**, naast **Wachtwoorden**, op **Beheren**.
 5. Klik op het kruispictogram naast het wachtwoord dat je wilt verwijderen.
 
@@ -46,6 +46,6 @@ Om de toegang tot Obsidian Publish op je netwerk te reguleren, moet je de volgen
 - Frontend: `publish.obsidian.md`
 - Backend: `publish-main.obsidian.md`
 
-Daarnaast maken de backendservices gebruik van de volgende subdomeinen: `publish-xx.obsidian.md`, waarbij `xx` een nummer is van `1 - 100`.
+Daarnaast maken de backendservices gebruik van de volgende subdomeinen: `publish-xx.obsidian.md`, waarbij `xx` een getal is in het bereik `1 - 100`.
 
 > [!tip] Als je firewallsysteem dit ondersteunt, raden we aan om `publish-*.obsidian.md` op de whitelist te zetten om onze voortdurende uitbreiding van subdomeinen op te vangen.

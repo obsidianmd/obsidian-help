@@ -6,7 +6,7 @@ description: Obsidian Syncは、デスクトップアプリを使用せずに保
 ---
 [[Obsidian Syncの紹介|Obsidian Sync]]は、デスクトップアプリを使用せずに保管庫を同期するためのヘッドレスクライアントを提供します。CIパイプライン、エージェント、自動化ワークフローに便利です。最新の変更を同期したり、ファイルを継続的に最新の状態に保つことができます。
 
-[[ヘッドレスSync|Obsidian Headless]] **（オープンベータ）** をインストールすると、Obsidianデスクトップアプリなしでコマンドラインから[[Obsidian Syncの紹介|Obsidian Sync]]を操作できます。ヘッドレスSyncは、エンドツーエンド暗号化を含む、デスクトップアプリと同じ[[セキュリティとプライバシー|暗号化とプライバシー保護]]を使用します。
+[[Obsidian Headless]] **（オープンベータ）** をインストールすると、Obsidianデスクトップアプリなしでコマンドラインから[[Obsidian Syncの紹介|Obsidian Sync]]を操作できます。ヘッドレスSyncは、エンドツーエンド暗号化を含む、デスクトップアプリと同じ[[セキュリティとプライバシー|暗号化とプライバシー保護]]を使用します。
 
 ## クイックスタート
 
@@ -14,7 +14,7 @@ description: Obsidian Syncは、デスクトップアプリを使用せずに保
 > 1. 予期しない事態に備えて、開始前に必ずデータをバックアップしてください。
 > 2. 同じデバイスでデスクトップアプリのSyncとヘッドレスSyncの*両方*を使用しないでください。データの競合が発生する可能性があります。デバイスごとに1つの同期方法のみを使用してください。
 
-[[ヘッドレスSync|Obsidian Headless]] **（オープンベータ）** をインストール：
+[[Obsidian Headless]] **（オープンベータ）** をインストール：
 
 ```shell
 npm install -g obsidian-headless
@@ -63,7 +63,7 @@ ob sync-create-remote --name "Vault Name" [--encryption <standard|e2ee>] [--pass
 | `--name` | 保管庫の名称（必須） |
 | `--encryption` | `standard`はマネージド暗号化、`e2ee`はエンドツーエンド暗号化 |
 | `--password` | エンドツーエンド暗号化のパスワード（省略時はプロンプトで入力） |
-| `--region` | サーバーの[[Syncリージョン|リージョン]]（省略時は自動） |
+| `--region` | サーバーの[[Syncリージョン\|リージョン]]（省略時は自動） |
 
 ### `ob sync-setup`
 
@@ -78,8 +78,8 @@ ob sync-setup --vault <id-or-name> [--path <local-path>] [--password <password>]
 | `--vault` | リモート保管庫のIDまたは名前（必須） |
 | `--path` | ローカルディレクトリ（デフォルト：カレントディレクトリ） |
 | `--password` | E2E暗号化のパスワード（省略時はプロンプトで入力） |
-| `--device-name` | [[バージョン履歴|同期バージョン履歴]]に表示されるデバイス名 |
-| `--config-dir` | [[設定フォルダ|設定ディレクトリ]]名（デフォルト：`.obsidian`） |
+| `--device-name` | [[バージョン履歴\|同期バージョン履歴]]に表示されるデバイス名 |
+| `--config-dir` | [[設定フォルダ\|設定ディレクトリ]]名（デフォルト：`.obsidian`） |
 
 ### `ob sync`
 

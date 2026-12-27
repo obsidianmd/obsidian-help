@@ -63,4 +63,6 @@ Per mostrar els retroenllaços dins una nota:
 1. Obre la [[Paleta d'ordres]].
 2. Selecciona **Retroenllaços: Alterna els retroenllaços al document**.
 
-O bé, activa **Retroenllaços al document** dins les opcions del connector de Retroenllaços per alternar automàticament els retroenllaços quan obris una nota nova.
+A l'escriptori, també pots fer clic dret al marge de la nota i seleccionar **Retroenllaços**.
+
+Per mostrar els retroenllaços a totes les notes, activa **Mostra els retroenllaços al final de les notes** dins les opcions del connector de Retroenllaços.

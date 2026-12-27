@@ -39,7 +39,7 @@ Fournit des instructions sur la façon de [[Aide et support#Contacter l'assistan
 
 ### Résolution des conflits
 
-Choisissez comment résoudre les conflits lorsque vous modifiez un fichier sur plusieurs appareils avant la synchronisation. Vous pouvez fusionner automatiquement les modifications ou créer des fichiers de conflit séparés pour une révision manuelle. Consultez [[Résoudre les problèmes d'Obsidian Sync#Résolution des conflits|Résolution des conflits]] pour des détails sur le fonctionnement des conflits et la configuration de ce paramètre.
+Choisissez comment résoudre les conflits lorsque vous modifiez un fichier sur plusieurs appareils avant la synchronisation. Vous pouvez fusionner automatiquement les modifications ou créer des fichiers de conflit séparés pour une révision manuelle. Consultez [[Résoudre les problèmes d'Obsidian Sync#Résolution de conflits|Résolution des conflits]] pour des détails sur le fonctionnement des conflits et la configuration de ce paramètre.
 
 > [!warning]+ Configurer sur chaque appareil
 > Ce paramètre doit être configuré séparément sur chaque appareil.

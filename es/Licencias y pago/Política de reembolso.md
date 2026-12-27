@@ -17,7 +17,7 @@ Ofrecemos reembolsos completos dentro de los 7 días posteriores a la compra, si
 > - El [[Crédito Obsidian]] no es reembolsable porque el crédito puede transferirse a otra cuenta.
 
 > [!tip] Habla con una persona
-> Si tienes algún problema con una transacción, o necesitas un reembolso después de 7 días de la compra debido a circunstancias excepcionales, [[Ayuda y soporte#Contactar con el soporte de Obsidian|contacta con el soporte de Obsidian]].
+> Si tienes algún problema con una transacción, o necesitas un reembolso después de 7 días de la compra debido a circunstancias excepcionales, [[Ayuda y soporte#Contactar al soporte de Obsidian|contacta con el soporte de Obsidian]].
 
 ## Solicitar un reembolso
 
@@ -35,7 +35,7 @@ Reembolsar una suscripción de Obsidian Sync u Obsidian Publish resulta en la el
 No, tus datos se conservan en estos casos durante 30 días. Si no te vuelves a suscribir dentro de ese período, los datos de tu bóveda remota o sitio de publicación serán eliminados. Tus datos locales no se verán afectados.
 
 **Si califico para un descuento pero he pagado mi suscripción en los últimos 7 días, ¿qué debo hacer?**
-Por favor, contacta con el [[Ayuda y soporte#Contactar con el soporte de Obsidian|soporte de Obsidian]] para que podamos evaluar tus opciones.
+Por favor, contacta con el [[Ayuda y soporte#Contactar al soporte de Obsidian|soporte de Obsidian]] para que podamos evaluar tus opciones.
 ^discount-then-refund
 
 **Compré mi suscripción hace unas semanas y ahora califico para un descuento. ¿Puedo obtener un reembolso parcial?**

@@ -2,7 +2,7 @@
 permalink: tabs
 publish: true
 mobile: true
-description: Aprende a abrir, organizar y gestionar pestañas en Obsidian, incluyendo fijar, apilar y vistas enlazadas.
+description: 'Aprende a abrir, organizar y gestionar pestañas en Obsidian, incluyendo fijar, apilar y vistas enlazadas.'
 aliases:
   - How to/Trabajar con varias notas
 ---
@@ -11,7 +11,7 @@ Las pestañas en Obsidian funcionan de manera similar a las pestañas de otras a
 Puedes abrir tantas pestañas como desees en Obsidian. También puedes organizar las pestañas para crear disposiciones personalizadas que se mantienen hasta la próxima vez que abras la aplicación.
 
 > [!note] Pestañas en móvil
-> En dispositivos móviles, puedes gestionar las pestañas abiertas desde el contador de pestañas en la [[Aplicación móvil#Barra de navegación|Barra de navegación]].
+> En teléfonos, abre el selector de pestañas con el botón de pestañas de la [[Navegación#Barra de navegación|barra de navegación]] o [[Navegación#Cambiar pestañas|desliza el dedo sobre la barra de navegación]] para cambiar de pestaña. En tabletas, las pestañas están en la parte superior de la pantalla, como en escritorio.
 
 ## Abrir una nueva pestaña
 

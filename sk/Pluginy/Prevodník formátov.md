@@ -4,7 +4,7 @@ publish: true
 mobile: true
 description: 'Konvertor formátu je základný doplnok, ktorý umožňuje konvertovať Markdown z iných aplikácií do formátu Obsidian.'
 ---
-Prevodník formátov migruje [[Vlastnosti#Zastarané vlastnosti|zastarané formáty vlastností]] na aktuálny formát používaný aplikáciou Obsidian.
+Prevodník formátov migruje [[Úprava a formátovanie/Vlastnosti#Zastarané vlastnosti|zastarané formáty vlastností]] na aktuálny formát používaný aplikáciou Obsidian.
 
 > [!warning] Zálohujte si trezor
 > Konverzia sa aplikuje na celý váš trezor. [[Zálohovanie súborov Obsidian|Zálohujte si súbory Obsidian]] predtým, než začnete.

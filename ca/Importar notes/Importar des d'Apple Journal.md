@@ -3,8 +3,7 @@ permalink: import/apple-journal
 cssclasses:
   - soft-embed
 ---
-Obsidian et permet migrar fàcilment les teves entrades de diari des d'Apple Journal utilitzant el [[Importador|connector Importador]].
-Això convertirà els teus diaris a fitxers Markdown durables, que pots utilitzar amb Obsidian i moltes altres aplicacions.
+Obsidian et permet migrar fàcilment les teves entrades de diari des d'Apple Journal utilitzant el [[Importador|connector Importador]]. Això converteix els teus diaris a fitxers Markdown durables, que pots utilitzar amb Obsidian i moltes altres aplicacions.
 
 ## Exporta les teves dades d'Apple Journal
 
@@ -30,17 +29,19 @@ Necessitaràs el connector oficial d'Obsidian [[Importador]], que pots [instal·
 1. Obre la **[[Configuració]]**.
 2. Ves a **Connectors de la comunitat** i [instal·la l'Importador](obsidian://show-plugin?id=obsidian-importer).
 3. Habilita el connector Importador.
-4. Obre el connector **Importador** utilitzant la paleta d'ordres o la icona de la barra d'eines.
+4. Obre l'Importador a la Configuració o amb la [[Paleta d'ordres]].
 5. A **Format de fitxer**, escull **Apple Journal (HTML Export)**.
 6. A **Fitxers a importar**, selecciona la carpeta amb les dades exportades, normalment _AppleJournalEntries_, o fitxers individuals de _Entries_.
 7. Revisa i edita les altres opcions d'importació.
-8. Selecciona Importar i espera fins que la importació es completi.
-9. Ja has acabat!
+8. Selecciona **Importar** per revisar la plantilla generada i previsualitzar exemples de les teves entrades.
+9. Selecciona **Importar** de nou i espera que acabi la importació.
 
+## Plantilles
 
-## Contingut compatible
+Utilitza les [[Plantilles de l'importador|plantilles de l'importador]] per configurar completament com s'importen les teves dades d'Apple Journal.
 
-El connector pot importar metadades de Journal com a metadades inicials, com ara _state-of-mind_, _contacts_, _location_ i _workout-route_.
+![[Plantilles de l'importador#Variables]]
 
-> [!note] Nota
-> El connector no importa recursos. Els adjunts com fotos, vídeos i enregistraments d'àudio s'ignoren.
+Quan l'opció **Afegir metadades com a metadades inicials** està activada, les metadades d'Apple Journal es converteixen en [[Propietats|propietats]]. Segons l'entrada, poden incloure `state-of-mind`, `contact`, `location`, `motion-activity`, `third-party-media` i `workout-route`.
+
+Utilitza la variable `properties` per accedir a aquestes metadades. Per exemple, utilitza `{{properties.location}}` per a una ubicació o `{{properties["state-of-mind"]}}` per a un estat d'ànim.

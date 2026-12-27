@@ -50,6 +50,8 @@ Luodaksesi linkin muokkausnäkymässä voit käyttää jompaakumpaa seuraavista 
 - Valitse tekstiä muokkaimessa ja kirjoita sitten `[[`.
 - Avaa [[Komentovalikko]] ja valitse sitten Lisää sisäinen linkki.
 
+Jos haluat käyttää linkkiä uudelleen, napsauta sitä hiiren kakkospainikkeella ja valitse **Kopioi linkki**. Kopioitu linkki on holvisi linkkimuodossa.
+
 Vaikka voit linkittää mihin tahansa [[Hyväksytyt tiedostomuodot|hyväksyttyyn tiedostomuotoon]], muihin kuin Markdown-tiedostoihin linkittäminen vaatii tiedostopäätteen, kuten `[[Kuva 1.png]]`.
 
 > [!tip] Sisäisen linkin eteen lisätty huutomerkki (!) mahdollistaa linkitetyn sisällön upottamisen. Lisätietoja löydät kohdasta [[Upota tiedostoja]].

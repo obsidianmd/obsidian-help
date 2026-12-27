@@ -55,7 +55,7 @@ Meeting notes (Conflicted copy MyMacBook2 202411281430).md
 El archivo de conflicto contiene los cambios del dispositivo donde se detectó el conflicto. El archivo original mantiene la versión remota. Puedes comparar ambos archivos y fusionar el contenido manualmente.
 
 > [!info]+ Revisa el registro de sincronización
-> Para verificar cuándo ocurrieron conflictos, abre el [[Icono de estado y mensajes#Actividad de sincronización|registro de sincronización]]. Filtra por "Combinar conflictos" o busca "Conflict".
+> Para verificar cuándo ocurrieron conflictos, abre el [[Icono de estado y mensajes#Registro de actividad de Sync|registro de sincronización]]. Filtra por "Combinar conflictos" o busca "Conflict".
 
 ### Sync eliminó una nota que acababa de crear en dos dispositivos
 
@@ -84,7 +84,7 @@ Otra causa común es la sincronización doble. Esto ocurre cuando Obsidian Sync 
 
 ---
 
-Finalmente, esto puede ocurrir cuando restauras un archivo en un dispositivo, pero luego se elimina de un dispositivo secundario. Esto sucede cuando el nombre del archivo tiene [[Icono de estado y mensajes#Mensajes omitidos|caracteres ilegales]].
+Finalmente, esto puede ocurrir cuando restauras un archivo en un dispositivo, pero luego se elimina de un dispositivo secundario. Esto sucede cuando el nombre del archivo tiene [[Icono de estado y mensajes#Mensajes de omisión|caracteres ilegales]].
 
 ## Android
 

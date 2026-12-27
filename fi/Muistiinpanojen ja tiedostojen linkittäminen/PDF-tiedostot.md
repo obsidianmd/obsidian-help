@@ -90,7 +90,7 @@ Mobiilissa tekstin valitseminen PDF-tiedostosta näyttää laitteesi tavallisen 
 
 ## PDF-tiedoston upottaminen
 
-Jos haluat näyttää PDF-tiedoston muistiinpanon sisällä, katso kuinka [[Upota tiedostoja#Upota PDF muistiinpanoon|upottaa PDF muistiinpanoon]]. Upotetulla PDF-tiedostolla on sama työkalurivi kuin katseluohjelmassa. Valitse **Muokkaa lohkoa** muuttaaksesi upotuslinkkiä.
+Jos haluat näyttää PDF-tiedoston muistiinpanon sisällä, katso kuinka [[Upota tiedostoja#PDF:n upottaminen muistiinpanoon|upottaa PDF muistiinpanoon]]. Upotetulla PDF-tiedostolla on sama työkalurivi kuin katseluohjelmassa. Valitse **Muokkaa lohkoa** muuttaaksesi upotuslinkkiä.
 
 ## Muistiinpanon vieminen PDF-muotoon
 

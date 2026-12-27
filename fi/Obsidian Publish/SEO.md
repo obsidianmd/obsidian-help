@@ -27,7 +27,7 @@ Sivun metatietoja voidaan muokata [[Määreet#Obsidian Publishin määreet|mää
 
 | Määre         | Kuvaus                                                                                                            |
 | ------------- | ----------------------------------------------------------------------------------------------------------------- |
-| `publish`     | Katso [[Julkaise sisältösi#Julkaistavan sisällön automaattinen valinta\|Julkaistavan sisällön automaattinen valinta]]. |
+| `publish`     | Katso [[Julkaise sisältösi#Julkaistavien tietojen automaattinen valinta\|Julkaistavan sisällön automaattinen valinta]]. |
 | `permalink`   | Katso [[Pysyvät linkit\|Pysyvät linkit]].                                                                         |
 | `description` | Katso [[Sosiaalisen median linkkien esikatselut#Kuvaus\|Kuvaus]].                                                 |
 | `image`       | Katso [[Sosiaalisen median linkkien esikatselut#Kuva\|Kuva]].                                                     |

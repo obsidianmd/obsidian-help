@@ -30,7 +30,7 @@ Strona Ogólne zawiera informacje o wersji, ustawienia aktualizacji, preferencje
 
 ### Wersja i aktualizacje
 
-Na górze strony wyświetlana jest aktualna wersja Obsidian i wersja instalatora. Wybierz **Sprawdź aktualizacje**, aby ręcznie sprawdzić dostępność nowych wersji, lub wybierz **[Przeczytaj dziennik zmian](<https://obsidian.md/changelog/>)**, aby zobaczyć informacje o wersji.
+Na górze strony wyświetlana jest aktualna wersja Obsidian i wersja instalatora. Wybierz **Sprawdź aktualizacje**, aby ręcznie sprawdzić dostępność nowych wersji, lub wybierz **[Przeczytaj historię zmian](<https://obsidian.md/changelog/>)**, aby zobaczyć informacje o wersji.
 
 **Aktualizacje automatyczne**
 
@@ -67,6 +67,15 @@ Wyświetl status swojej licencji Catalyst. Jeśli posiadasz aktywną [[Licencja 
 
 Jeśli wspierasz [Obsidian w pracy](<https://obsidian.md/blog/free-for-work/>), wybierz **Aktywuj**, aby wprowadzić klucz licencji komercyjnej, lub wybierz **[Kup](https://obsidian.md/account/commercial)**, aby kupić licencję. Wybierz **[[Licencja komercyjna|Dowiedz się więcej]]**, aby uzyskać informacje o licencjach komercyjnych.
 
+### Formaty
+
+Wybierz sposób wyświetlania dat i godzin w całej aplikacji, np. w [[Atrybuty|atrybutach]] typu data.
+
+- **Format daty** — Sposób wyświetlania dat. Domyślnie daty odpowiadają regionowi systemowemu.
+- **Pierwszy dzień tygodnia** — Dzień, od którego zaczyna się tydzień w kalendarzach. Tylko na komputerze, ponieważ urządzenia mobilne korzystają z systemowego selektora daty.
+- **Format 24-godzinny** — Wyświetla godziny jako `14:00` zamiast `2:00 PM`.
+- **Cyfry** — Cyfry używane w nazwach dzienników, szablonach i innych sformatowanych datach. To ustawienie pojawia się, gdy twój język, np. arabski lub bengalski, ma własne cyfry.
+
 ### Zaawansowane
 
 #### Powiadamiaj, gdy uruchamianie trwa dłużej niż zwykle
@@ -87,11 +96,11 @@ Gdy otworzysz łącze w nowej karcie, przejdź do niej natychmiast.
 
 ### Domyślny tryb nowych kart
 
-Domyślny podgląd, w którym otwierana jest nowa karta z plikiem Markdown. Wybierz między [[Tryby edycji i odczytu#Widok czytania|widokiem czytania]] a [[Tryby edycji i odczytu#Tryb edycji|trybem edycji]].
+Domyślny tryb, w którym otwierana jest nowa karta z plikiem Markdown. Dostępne opcje:
 
-### Domyślny tryb edycji
-
-Domyślny tryb edycji, w którym otworzy się nowa karta. Wybierz między [[Tryby edycji i odczytu#Podgląd na żywo|podglądem na żywo]] a [[Tryby edycji i odczytu#Tryb źródłowy|trybem źródłowym]].
+- **Odczyt** — Wyświetla notatkę bez składni Markdown. Zobacz [[Tryby edycji i odczytu#Tryb odczytu|Tryb odczytu]].
+- **Edycja** — Formatuje Markdown podczas pisania. Zobacz [[Tryby edycji i odczytu#Podgląd na żywo|Podgląd na żywo]].
+- **Źródło** — Wyświetla całą składnię Markdown. Zobacz [[Tryby edycji i odczytu#Tryb źródłowy|Tryb źródłowy]].
 
 ### Pokaż tryb edycji na pasku stanu
 
@@ -109,11 +118,11 @@ Ogranicza maksymalną długość wiersza. Mieści mniej treści na ekranie, ale 
 
 #### Ścisłe łamanie wierszy
 
-Specyfikacja Markdown ignoruje pojedyncze [[Podstawowa składnia formatowania#Łamanie wiersza|łamania wierszy]] w widoku czytania. Wyłącz tę opcję, aby pojedyncze łamania wierszy były widoczne.
+Specyfikacja Markdown ignoruje pojedyncze [[Podstawowa składnia formatowania#Łamanie wiersza|łamania wierszy]] w trybie odczytu. Wyłącz tę opcję, aby pojedyncze łamania wierszy były widoczne.
 
 #### Atrybuty w notatce
 
-Wybierz sposób wyświetlania [[Atrybuty|atrybutów]] na górze notatek. Wybierz **Kod**, aby wyświetlać atrybuty jako surowy YAML.
+Wybierz sposób wyświetlania [[Atrybuty|atrybutów]] na górze notatek. Wybierz **Źródło**, aby wyświetlać atrybuty jako surowy YAML.
 
 #### Zwijanie nagłówków
 
@@ -137,7 +146,7 @@ Ustawia kierunek wyświetlania tekstu notatek od prawej do lewej.
 
 #### Automatyczne zamykanie nawiasów
 
-Automatycznie zamyka znaczniki nawiasów i cudzysłowów.
+Automatycznie zamyka nawiasy i cudzysłowy.
 
 #### Automatyczne zamykanie składni Markdown
 
@@ -191,17 +200,21 @@ Strona Pliki i łącza zawiera ustawienia zarządzania plikami, łączami oraz z
 
 Gdzie umieszczać nowo utworzone notatki. Opcje obejmują:
 
-- **W folderze głównym** — Notatki są tworzone w katalogu głównym sejfu.
+- **Główny folder sejfu** — Notatki są tworzone w katalogu głównym sejfu.
 - **Folder aktywnego pliku** — Notatki są tworzone w tym samym folderze co aktywna notatka.
 - **Folder określony poniżej** — Notatki są tworzone w wybranym folderze.
 
 To ustawienie nie dotyczy sytuacji, gdy [[Łącza wewnętrzne|łącze wewnętrzne]] zawiera ścieżkę folderu. Na przykład utworzenie `[[Projekty/Trzy prawa ruchu]]` tworzy notatkę w folderze `Projekty` względem katalogu głównego sejfu.
 
+### Domyślny szablon nowych notatek
+
+Wybierz notatkę, której zawartość będzie dodawana do każdej nowo tworzonej pustej notatki, np. za pomocą polecenia **Nowa notatka**, eksploratora plików, tablicy lub łącza do notatki, która jeszcze nie istnieje. [[Dziennik|Dzienniki]] i [[Kreator niepowtarzalnych notatek|niepowtarzalne notatki]] używają własnych szablonów.
+
 ### Domyślna lokalizacja nowych załączników
 
 Gdzie umieszczane są nowo dodane [[Załączniki|załączniki]]. Opcje obejmują:
 
-- **W folderze głównym** — Załączniki są umieszczane w katalogu głównym sejfu.
+- **Główny folder sejfu** — Załączniki są umieszczane w katalogu głównym sejfu.
 - **Folder określony poniżej** — Załączniki są umieszczane w wybranym folderze.
 - **Folder aktywnego pliku** — Załączniki są umieszczane w tym samym folderze co aktywna notatka.
 - **Podfolder w folderze aktywnego pliku** — Załączniki są umieszczane w podfolderze folderu aktywnej notatki.
@@ -268,7 +281,7 @@ Strona Wygląd zawiera ustawienia dostosowywania wyglądu Obsidian.
 
 Wybierz domyślny schemat kolorów Obsidian. Opcje obejmują:
 
-- **Dostosuj do systemu** — Dopasowuje się do jasnego lub ciemnego trybu systemu operacyjnego.
+- **Dopasuj do systemu** — Dopasowuje się do jasnego lub ciemnego trybu systemu operacyjnego.
 - **Jasny** — Używa trybu jasnego.
 - **Ciemny** — Używa trybu ciemnego.
 
@@ -300,7 +313,7 @@ Wybierz czcionkę elementów takich jak bloki kodu i frontmatter. Wybierz **Zarz
 
 #### Rozmiar czcionki
 
-Rozmiar czcionki w pikselach, który wpływa na edytor i podgląd. Dostosuj za pomocą suwaka.
+Rozmiar czcionki w pikselach, który wpływa na tryb edycji i tryb odczytu. Wybierz **−** lub **+**, aby go zmienić.
 
 Rozmiar czcionki jest zapisywany osobno na każdym urządzeniu i nie jest synchronizowany przez [[Wprowadzenie do Obsidian Sync|Obsidian Sync]]. Na urządzeniach mobilnych tekst i elementy interfejsu skalują się również zgodnie z preferowanym rozmiarem tekstu w systemie, w tym rozmiarami ułatwień dostępu.
 
@@ -339,12 +352,13 @@ Pokazuje pasek boczny przy krawędzi okna. W nowych sejfach pasek boczny jest uk
 
 ### Pasek boczny
 
-Wybierz polecenia widoczne na pasku bocznym. To ustawienie pojawia się, gdy pasek boczny jest widoczny, a na urządzeniach mobilnych zawsze.
+Wybierz polecenia wyświetlane na pasku bocznym. To ustawienie jest dostępne na tabletach oraz na komputerach, gdy opcja **Pokaż pasek boczny** jest włączona. Zobacz [[Pasek boczny#Dostosowywanie paska bocznego|Dostosowywanie paska bocznego]].
 
-> [!info]+ Konfiguracja paska bocznego na urządzeniach mobilnych
-> Na urządzeniach mobilnych dostosowywanie paska bocznego działa inaczej. Zobacz [[Pasek boczny#Mobilny|Dostosowywanie paska bocznego na urządzeniach mobilnych]], aby uzyskać szczegóły.
+### Urządzenia mobilne
 
-### Mobilny
+#### Interfejs natywny
+
+Używa systemowych przycisków, menu i okien dialogowych. Domyślnie włączony na telefonach z iOS 26 lub nowszym albo z Androidem 12 lub nowszym. Dowiedz się więcej o [[Aplikacja mobilna#Interfejs natywny|interfejsie natywnym]].
 
 #### Pełny ekran
 
@@ -352,15 +366,23 @@ Automatycznie ukrywa elementy interfejsu podczas czytania. Tylko na telefonach.
 
 #### Pływająca nawigacja
 
-Przyciski nawigacji unoszą się nad treścią zamiast być przypięte do krawędzi.
+Przyciski nawigacji unoszą się nad treścią, zamiast być przypięte. W interfejsie natywnym zawsze się unoszą, więc to ustawienie jest ukryte.
 
-#### Szybka czynność na urządzeniach mobilnych
+#### Nawigacja
 
-Wybierz polecenie, które uruchamia się, gdy przeciągniesz palcem w dół od górnej krawędzi ekranu. Dowiedz się więcej o [[Aplikacja mobilna#Szybka czynność|szybkiej czynności]].
+Wybierz przyciski wyświetlane u dołu ekranu. Dostępne na telefonach z włączoną opcją **Interfejs natywny**, z wyjątkiem iPhone'a Duo. Dowiedz się, jak [[Nawigacja#Pasek nawigacji|dostosować pasek nawigacji]].
 
-#### Pasek narzędzi na urządzeniach mobilnych
+#### Pasek narzędzi edytora
 
-Zarządzaj poleceniami na pasku narzędzi nad klawiaturą. Dowiedz się więcej o [[Aplikacja mobilna#Mobilny pasek narzędzi|pasku narzędzi na urządzeniach mobilnych]].
+Wybierz przyciski wyświetlane nad klawiaturą. Dowiedz się, jak [[Klawiatura#Dostosowywanie paska narzędzi edytora|dostosować pasek narzędzi edytora]].
+
+#### Polecenia edytora
+
+Wybierz polecenia wyświetlane na początku listy, którą otwiera przycisk **Polecenia** na pasku narzędzi edytora. Dowiedz się, jak [[Klawiatura#Dostosowywanie listy poleceń|dostosować listę poleceń]].
+
+#### Szybka czynność
+
+Wybierz polecenie uruchamiane po przeciągnięciu w dół od góry ekranu. Dowiedz się więcej o [[Aplikacja mobilna#Szybka czynność|szybkiej czynności]].
 
 ### Zaawansowane
 
@@ -410,6 +432,6 @@ Użyj paska wyszukiwania, aby filtrować wtyczki po nazwie.
 
 Wyświetla liczbę zainstalowanych wtyczek społeczności. Wybierz **Sprawdź aktualizacje**, aby sprawdzić dostępność aktualizacji wtyczek.
 
-### Zainstalowane wtyczki społeczności
+### Zainstalowane wtyczki
 
 Wyświetl i zarządzaj zainstalowanymi wtyczkami społeczności. Użyj paska wyszukiwania, aby filtrować wtyczki po nazwie. Każda wtyczka posiada ikony ustawień, skrótów klawiszowych, wsparcia finansowego, odinstalowania oraz przełącznik do włączania i wyłączania.

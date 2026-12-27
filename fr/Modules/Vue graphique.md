@@ -7,7 +7,7 @@ localized: 2026-03-18
 ---
 La vue graphique est un [[Modules principaux|module principal]] qui vous permet de visualiser les relations entre les notes de votre coffre.
 
-Pour ouvrir la vue graphique, cliquez sur **Ouvrir la vue graphique** dans le [[Ruban]].
+Pour ouvrir la vue graphique, ouvrez la [[Palette de commandes]] et exécutez **Vue graphique: Ouvrir la vue graphique**.
 
 - Les cercles représentent les notes, ou _nœuds_.
 - Les lignes représentent les [[Liens internes]] entre deux nœuds.
@@ -63,7 +63,7 @@ Pour savoir comment rédiger des termes de recherche plus avancés, consultez [[
 Cette section contrôle comment visualiser les nœuds et les liens dans le graphique.
 
 - **Flèches** active ou désactive l'affichage de la direction de chaque lien.
-- **Seuil d'effacement du texte** contrôle la transparence du texte pour le nom de chaque note.
+- **Seuil de fondu du texte** contrôle la transparence du texte pour le nom de chaque note.
 - **Taille des nœuds** contrôle la taille du cercle représentant chaque note.
 - **Épaisseur des liens** contrôle la largeur de la ligne pour chaque lien.
 - **Animer** démarre une [[#Démarrer une animation en accéléré|animation en accéléré]].
@@ -75,7 +75,7 @@ Cette section contrôle les forces qui agissent sur chaque nœud dans le graphiq
 - **Force centrale** contrôle la compacité du graphique. Une valeur plus élevée crée un graphique plus circulaire.
 - **Force de répulsion** contrôle à quel point un nœud repousse les autres nœuds.
 - **Force de liaison** contrôle la traction sur chaque lien. Si le lien était un élastique, la force de liaison contrôle à quel point l'élastique est tendu ou lâche.
-- **Distance de liaison** contrôle la longueur des lignes entre chaque note.
+- **Distance des liens** contrôle la longueur des lignes entre chaque note.
 
 ## Démarrer une animation en accéléré
 
@@ -85,6 +85,6 @@ Les notes et les pièces jointes apparaissent dans l'ordre chronologique en fonc
 
 ## Graphique local
 
-Pour ouvrir une vue graphique locale, utilisez la commande **Ouvrir le graphique local**. Alors que la vue graphique affiche toutes les notes de votre coffre, une vue graphique locale vous montre les notes connectées à la note active.
+Pour ouvrir une vue graphique locale, utilisez la commande **Ouvrir la vue graphique autour du fichier courant**. Alors que la vue graphique affiche toutes les notes de votre coffre, une vue graphique locale vous montre les notes connectées à la note active.
 
 La vue graphique locale peut utiliser tous les [[#Paramètres]] disponibles pour la vue graphique globale. De plus, vous pouvez modifier la profondeur du graphique local. Chaque niveau de profondeur affichera les notes connectées aux notes révélées au niveau de profondeur précédent. Pour contrôler la profondeur du graphique local, utilisez le curseur en haut du panneau des paramètres de filtre du graphique local.

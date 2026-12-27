@@ -13,7 +13,7 @@ Bộ chuyển đổi định dạng Markdown di chuyển [[Thuộc tính#Thuộc
 
 Để chuyển đổi các thuộc tính trong ghi chú của bạn:
 
-1. Mở [[Bảng lệnh]].
+1. Mở [[Khay lệnh|Bảng lệnh]].
 2. Chọn **Bộ chuyển đổi định dạng Markdown: Di chuyển siêu dữ liệu đầu tệp**.
 3. Chọn **Bắt đầu Chuyển đổi**.
 

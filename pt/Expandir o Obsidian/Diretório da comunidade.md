@@ -2,7 +2,7 @@
 permalink: community-directory
 description: O que a página de listagem pública de um plugin ou tema no diretório da Comunidade Obsidian mostra.
 ---
-Cada plugin e tema tem uma página de listagem pública no [diretório da comunidade Obsidian](https://community.obsidian.md). Selecione um plugin em [[Plugins da comunidade#Explorar plugins da comunidade|Selecionar]], ou um tema em [[Temas#Explorar temas|Selecionar]], no Obsidian, ou navegue diretamente em [community.obsidian.md](https://community.obsidian.md), para abrir a sua página de listagem.
+Cada plugin e tema tem uma página de listagem pública no [diretório da comunidade Obsidian](https://community.obsidian.md). Selecione um plugin em [[Plugins da comunidade#Explorar plugins da comunidade|Selecionar]], ou um tema em [[Temas#Selecionar temas|Selecionar]], no Obsidian, ou navegue diretamente em [community.obsidian.md](https://community.obsidian.md), para abrir a sua página de listagem.
 
 Esta página irá ajudá-lo a compreender o que cada secção faz, do ponto de vista de um utilizador do Obsidian.
 
