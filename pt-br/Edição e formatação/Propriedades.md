@@ -61,7 +61,7 @@ Você pode alterar como as propriedades são exibidas na sua nota indo em **[[Co
 
 - **Visíveis** (padrão) – exibe propriedades no topo da nota, se houver alguma.
 - **Escondidas** – oculta propriedades, que ainda podem ser exibidas na barra lateral via [[Visão de propriedades]].
-- **Original** – exibe propriedades em formato YAML de texto simples.
+- **Código-fonte** – exibe propriedades em formato YAML de texto simples.
 
 ### Trechos CSS
 
