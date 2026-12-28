@@ -97,6 +97,7 @@ See also the full list of [translation contributors](https://github.com/obsidian
 - Olivier Anthonioz (French) 
 - Ryooo，睿悠ryooo (Chinese Simplified)
 - Sakvipubp Suy (Khmer)
+- Sankalpa Fernando (Sinhala)
 - smilorent, Silviu Lorenț (Romanian)
 - Solyta Teng (Khmer)
 - taksas, 中山 拓海 (Japanese)
