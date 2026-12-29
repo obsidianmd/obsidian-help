@@ -266,7 +266,7 @@ For example, a filter `file.ext == "md"` will be true for all Markdown files and
 
 Use the `this` object to access file properties. What `this` refers to, will depend on where the base is displayed. 
 
-When the base is opened in main content area, `this` points to properties of the base file itself. For example, using `this.file.folder` returns the folder path where the base is located.
+When the base is opened in the main content area, `this` points to properties of the active file. While the base's tab is active, that's the base file itself. For example, using `this.file.folder` returns the folder path where the base is located. When you switch to another file, such as a note open next to the base, `this` points to that file instead. If you [[Tabs#Pin a tab|pin]] the base's tab or [[Tabs#Linked views|link]] it to another tab, `this` keeps pointing to the file it pointed to at that moment.
 
 When the base is embedded in another file, `this` points to properties of the _embedding_ file (the note or Canvas that contains the base). For example, using `this.file.name` returns the name of the embedding file, not the base.
 
