@@ -57,7 +57,7 @@ Open [Obsidian for Grok Bot](https://x.ai/bot/plugin/88871845) and select **Add 
 
 Ask Muse to install the skills from https://github.com/obsidianmd/obsidian-skills.
 
-Muse runs in Meta's cloud, so the `obsidian-cli` skill doesn't work there. If you use Obsidian Headless in Muse, you sign in and sync your vault in Meta's cloud.
+Muse runs in Meta's cloud, so the `obsidian-cli` skill doesn't work there. Don't sign in to [[Obsidian Headless]] by typing your account or vault encryption password into a Muse chat. `ob login` prompts for those credentials, so only run it in a terminal you control.
 
 ### Cursor
 
