@@ -40,7 +40,7 @@ Alternativamente, você pode
 - [[Sincronizar suas notas entre dispositivos|Sincronizar]] quaisquer alterações com seu serviço de sincronização.
 - Usar um plugin da comunidade para criar um fragmento de dentro do Obsidian.
 
-Uma vez ativado, o Obsidian detectará automaticamente alterações nos fragmentos CSS e as aplicará quando você salvar o arquivo.
+Depois que você ativa um fragmento CSS, o Obsidian aplica automaticamente as alterações sempre que você salva o arquivo.
 
 > [!tip] Você não precisa reiniciar o Obsidian para que as alterações entrem em vigor. No entanto, pode ser necessário usar o comando da [[Paleta de comandos]] para Recarregar o Obsidian sem salvar para ver alterações no tema ou nota atual.
 
