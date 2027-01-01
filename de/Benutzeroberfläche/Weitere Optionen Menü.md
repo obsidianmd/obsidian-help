@@ -42,7 +42,7 @@ Auf dem Desktop kannst du auch mit der rechten Maustaste auf den Tab der Notiz k
 
 - **Pfad kopieren** kopiert den Speicherort der Notiz als Obsidian-URL, aus dem Vault-Ordner oder vom Systemstammverzeichnis.
 - **Versionsverlauf öffnen** zeigt frühere Versionen der Notiz an. Dafür wird ein aktives Obsidian Sync-Abonnement benötigt. Siehe [[Versionsgeschichte]].
-- **Verlinkte Ansicht öffnen** öffnet eine Ansicht, die der Notiz folgt, z. B. das lokale Diagramm. Siehe [[Tabs#Verlinkte Ansichten|Verlinkte Ansichten]].
+- **Verlinkte Ansicht öffnen** öffnet eine Ansicht, die der Notiz folgt, z. B. dem lokalen Graphen. Siehe [[Tabs#Verlinkte Ansichten|Verlinkte Ansichten]].
 
 ### Dein Computer
 
@@ -57,7 +57,7 @@ Klicke mit der rechten Maustaste auf einen Tab, um alles oben Genannte plus dies
 - **Schließen** schließt den Tab.
 - **Rechts teilen** und **Unten teilen** öffnen die Notiz in einem neuen Bereich. Siehe [[Tabs#Eine Tab-Gruppe teilen|Eine Tab-Gruppe teilen]].
 - **Anheften** heftet den Tab an. Siehe [[Tabs#Einen Tab anheften|Einen Tab anheften]].
-- **Mit Tab verlinken...** verlinkt den Tab mit einer Ansicht wie dem lokalen Diagramm oder der Gliederung, sodass diese Ansicht diesem Tab folgt.
+- **Mit Tab verlinken...** verlinkt den Tab mit einer Ansicht wie dem lokalen Graphen oder der Gliederung, sodass diese Ansicht diesem Tab folgt.
 - **In neues Fenster verschieben** verschiebt den Tab in ein eigenes Fenster.
 
 ### Rand-Menü
