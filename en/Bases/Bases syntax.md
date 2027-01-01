@@ -205,7 +205,9 @@ views:
 - `filters` are exactly the same as described above, but apply only to the view.
 - `groupBy` specifies a property and sort direction. The value of the specified property for each row is used to place the row into groups.
 - `groupOrder` specifies the order and visibility of groups. If present, only groups whose values are listed are shown, in that order. An empty list hides all groups. Remove `groupOrder` to show all groups in the order defined by `groupBy`.
-- `summaries` maps property names to a named summary. Summaries perform an aggregation on the property across all rows. Table views can also store the following settings:
+- `summaries` maps property names to a named summary. Summaries perform an aggregation on the property across all rows.
+-
+- Table views can also store the following settings:
 
 - `rowHeight` sets the [[Table view#Row height|row height]]. Use `medium`, `tall`, or `extra` for **extra tall**. Remove `rowHeight` to use the **short** row height. You can edit this value directly in the `.base` file.
 - `columnSize` maps property names to column widths. Only columns with a custom width are listed.
