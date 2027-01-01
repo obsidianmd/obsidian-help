@@ -18,7 +18,7 @@ Du kannst das Symbol der Obsidian-Desktop-App ändern. Probiere den Symbol-Edito
 Um das Obsidian-App-Symbol zu ändern, folge diesen Schritten:
 
 1. Öffne die **[[Einstellungen]]**.
-2. Wähle links **Erscheinungsbild** aus.
+2. Wähle links **Darstellung** aus.
 3. Scrolle nach unten zum Abschnitt **Erweitert**.
 4. Klicke unter **Benutzerdefiniertes App-Symbol** auf **Auswählen**.
 5. Wähle dein gewünschtes Symbol aus deinem Dateisystem. Akzeptierte Dateiformate sind `.icns`, `.ico`, `.png` und `.svg`.
@@ -40,7 +40,7 @@ Um das Obsidian-App-Symbol zu ändern, folge diesen Schritten:
 
 ### Transparenz
 
-Unter macOS kannst du das Obsidian-Fenster durchscheinend machen, indem du diese Option im Einstellungs-Tab **Erscheinungsbild** aktivierst.
+Unter macOS kannst du das Obsidian-Fenster durchscheinend machen, indem du diese Option im Einstellungs-Tab **Darstellung** aktivierst.
 
 > [!info]- Windows und Transparenz
 > Das Obsidian-Team hat die Transparenz unter Windows für Version 1.15.11 entfernt, da Electron diese Funktion eingestellt hat.
