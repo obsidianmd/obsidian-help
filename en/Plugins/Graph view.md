@@ -83,8 +83,6 @@ Notes and attachments appear in chronological order based on their creation time
 
 ![[obsidian-graph-view.png#interface]]
 
-## Local Graph
-
 ## Bookmark a graph
 
 [[Bookmarks|Bookmark]] the graph to save its current [[#Settings|settings]], such as filters, groups, and node size. You can then return to the same graph later.
@@ -94,6 +92,8 @@ Notes and attachments appear in chronological order based on their creation time
 3. To restore the saved settings, select the bookmark in the Bookmarks tab.
 
 You can't bookmark local graphs.
+
+## Local Graph
 
 To open a local Graph view, use the **Open local graph** command. While the Graph view shows all notes in your vault, a local Graph view shows you notes connected to the active note.
 
