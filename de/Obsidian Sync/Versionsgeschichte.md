@@ -87,7 +87,7 @@ Der Vorgang zur Wiederherstellung von Notizen und Anhängen ist identisch.
 #### Versionsverlauf einer gelöschten oder umbenannten Datei anzeigen
 
 1. Öffne die **[[Einstellungen]]**.
-2. Wähle in der Seitenleiste unter **Obsidian-Erweiterungen*** den Punkt **Sync**.
+2. Wähle in der Seitenleiste unter **Integrierte Erweiterungen** den Punkt **Sync**.
 3. Wähle neben **Gelöschte Dateien** die Option **Anzeigen**.
 4. Wähle die Notiz aus, deren Versionsverlauf du anzeigen möchtest.
 5. Wähle im Pop-up des Versionsverlaufs links die Version der Notiz aus, die du anzeigen möchtest.
@@ -113,7 +113,7 @@ Der Vorgang zur Wiederherstellung von Notizen und Anhängen ist identisch.
 #### Eine gelöschte Datei wiederherstellen
 
 1. Öffne die **[[Einstellungen]]**.
-2. Wähle in der Seitenleiste unter **Obsidian-Erweiterungen*** den Punkt **Sync**.
+2. Wähle in der Seitenleiste unter **Integrierte Erweiterungen** den Punkt **Sync**.
 3. Wähle neben **Gelöschte Dateien** die Option **Anzeigen**.
 4. Wähle die Notiz aus, die du wiederherstellen möchtest.
 5. Wähle in der Versionsliste links die Version aus, die du wiederherstellen möchtest.
@@ -129,7 +129,7 @@ Obsidian Sync verfolgt auch die Änderungen an deinen Vault-Konfigurationseinste
 #### Versionsverlauf einer Einstellung anzeigen
 
 1. Öffne die **[[Einstellungen]]**.
-2. Wähle in der Seitenleiste unter **Obsidian-Erweiterungen*** den Punkt **Sync**.
+2. Wähle in der Seitenleiste unter **Integrierte Erweiterungen** den Punkt **Sync**.
 3. Navigiere nach unten zu **Vault-Konfiguration synchronisieren**.
 4. Wähle die Schaltfläche **Anzeigen** neben **[[Einstellungen]]-Versionsverlauf**.
 5. Wähle im Pop-up **[[Einstellungen]]-Datei** eine Einstellungsdatei aus, die du anzeigen möchtest.
@@ -137,7 +137,7 @@ Obsidian Sync verfolgt auch die Änderungen an deinen Vault-Konfigurationseinste
 #### Eine frühere Version einer Einstellung wiederherstellen
 
 1. Öffne die **[[Einstellungen]]**.
-2. Wähle in der Seitenleiste unter **Obsidian-Erweiterungen** den Punkt **Sync**.
+2. Wähle in der Seitenleiste unter **Integrierte Erweiterungen** den Punkt **Sync**.
 3. Navigiere nach unten zu **Vault-Konfiguration synchronisieren**.
 4. Wähle die Schaltfläche **Anzeigen** neben **[[Einstellungen]]-Versionsverlauf**.
 5. Wähle im Pop-up **[[Einstellungen]]-Datei** eine Einstellungsdatei aus, die du anzeigen möchtest.

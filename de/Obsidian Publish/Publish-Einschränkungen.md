@@ -13,7 +13,7 @@ Dagegen funktionieren Erweiterungen, die einen Plugin-Codeblock zum Rendern ben�
 
 ## Graph
 
-Publish bietet grundlegende Farbanpassung für seine Diagrammansicht mittels CSS. Du kannst die Knotenfarben in deiner `publish.css`-Datei ändern, indem du die [Graph View CSS-Variablen](https://docs.obsidian.md/Reference/CSS+variables/Plugins/Graph) verwendest.
+Publish bietet grundlegende Farbanpassung für seine Graph-Ansicht mittels CSS. Du kannst die Knotenfarben in deiner `publish.css`-Datei ändern, indem du die [Graph View CSS-Variablen](https://docs.obsidian.md/Reference/CSS+variables/Plugins/Graph) verwendest.
 
 Beachte, dass der veröffentlichte Graph nicht die umfassenden Sortier- und Ansichtsoptionen unterstützt, die in der [[Graph-Ansicht]] der Anwendung verfügbar sind.
 

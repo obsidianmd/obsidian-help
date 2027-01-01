@@ -7,7 +7,7 @@ Du kannst Lesezeichen für folgende Elemente hinzufügen:
 
 - Dateien
 - Ordner
-- Diagramme
+- Graphen
 - Suchen
 - Überschriften
 - Blöcke
@@ -34,7 +34,7 @@ Wenn du ein Element als Lesezeichen gesetzt hast, wird **Lesezeichen hinzufügen
 >
 > **Lesezeichen**:
 >
-> - Wähle **Aktiven Tab als Lesezeichen setzen** ![[lucide-bookmark-plus.svg#icon]] oben im Lesezeichen-Tab.
+> - Wähle **Lesezeichen für aktiven Tab setzen** ![[lucide-bookmark-plus.svg#icon]] oben im Lesezeichen-Tab.
 >
 > **Dateiexplorer**:
 >
@@ -60,25 +60,25 @@ Wenn du ein Element als Lesezeichen gesetzt hast, wird **Lesezeichen hinzufügen
 > 2. Wähle unter dem Suchfeld das Drei-Punkte-Symbol neben der Anzahl der Ergebnisse.
 > 3. Wähle **Lesezeichen**.
 
-> [!todo]- Ein Diagramm als Lesezeichen setzen
-> Um ein Diagramm als Lesezeichen zu setzen, klicke mit der rechten Maustaste auf den Tab mit der Diagrammansicht und wähle **Lesezeichen**.
+> [!todo]- Einen Graphen als Lesezeichen setzen
+> Um einen Graphen als Lesezeichen zu setzen, klicke mit der rechten Maustaste auf den Tab mit der Graph-Ansicht und wähle **Lesezeichen**.
 >
-> Lokale Diagramme können nicht als Lesezeichen gesetzt werden.
+> Lokale Graphen können nicht als Lesezeichen gesetzt werden.
 
 > [!todo]- Eine Überschrift als Lesezeichen setzen
-> Um eine Überschrift als Lesezeichen zu setzen, klicke mit der rechten Maustaste auf die Überschrift und wähle **Diese Überschrift als Lesezeichen setzen**.
+> Um eine Überschrift als Lesezeichen zu setzen, klicke mit der rechten Maustaste auf die Überschrift und wähle **Lesezeichen für diese Überschrift setzen**.
 >
 > **Befehlspalette**:
 >
 > 1. Drücke `Strg+P` (oder `Cmd+P` unter macOS), um die [[Befehlspalette]] zu öffnen.
-> 2. Wähle den Befehl **Überschrift unter dem Cursor als Lesezeichen setzen**.
+> 2. Wähle den Befehl **Lesezeichen für Überschrift unter Cursor**.
 
 > [!todo]- Einen Block als Lesezeichen setzen
 >
 > **Befehlspalette**:
 >
 > 1. Drücke `Strg+P` (oder `Cmd+P` unter macOS), um die [[Befehlspalette]] zu öffnen.
-> 2. Wähle den Befehl **Block unter dem Cursor als Lesezeichen setzen**.
+> 2. Wähle den Befehl **Lesezeichen für Block unter dem Cursor**.
 
 > [!todo]- Einen Link als Lesezeichen setzen
 >

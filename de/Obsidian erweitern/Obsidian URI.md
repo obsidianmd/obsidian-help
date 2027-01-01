@@ -51,7 +51,7 @@ Obsidian kann eine `open`-URI für die aktive Notiz erstellen, sodass du sie nic
 
 Du kannst die Obsidian-URL auf folgende Weisen kopieren:
 
-- Wähle in der [[Befehlspalette]] den Befehl **Obsidian URL kopieren**.
+- Wähle in der [[Befehlspalette]] den Befehl **Obsidian-URL für aktuelle Datei kopieren**.
 - Wähle in der Notiz **Weitere Optionen** ![[lucide-more-horizontal.svg#icon]] und dann **Pfad kopieren → als Obsidian-URL**. Siehe [[Weitere Optionen Menü]].
 - Klicke auf dem Desktop mit der rechten Maustaste auf eine Datei im [[Dateiexplorer]] und wähle dann **Pfad kopieren → als Obsidian-URL**.
 
