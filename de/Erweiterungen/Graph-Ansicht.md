@@ -36,7 +36,7 @@ Klicke auf **Voreinstellungen wiederherstellen** in der oberen rechten Ecke des 
 
 Dieser Abschnitt steuert, welche Knoten im Graphen angezeigt werden.
 
-- **Dateien suchen** ermöglicht dir, Notizen anhand eines Suchbegriffs zu filtern. Um zu erfahren, wie du fortgeschrittenere Suchbegriffe schreiben kannst, siehe [[Suchen]].
+- **Suche Dateien** ermöglicht dir, Notizen anhand eines Suchbegriffs zu filtern. Um zu erfahren, wie du fortgeschrittenere Suchbegriffe schreiben kannst, siehe [[Suchen]].
 - **Tags** schaltet um, ob Tags im Graphen angezeigt werden.
 - **Anhänge** schaltet um, ob Anhänge im Graphen angezeigt werden.
 - **Nur existierende Dateien zeigen** schaltet um, ob nur Notizen angezeigt werden, die in deinem Vault existieren. Da eine Notiz nicht existieren muss, um auf sie zu verlinken, kann dies helfen, deinen Graphen auf Notizen zu beschränken, die du tatsächlich in deinem Vault hast.

@@ -19,14 +19,14 @@ So führst du die aktive Notiz mit einer anderen Notiz in deinem Vault zusammen:
 1. Klicke im Dateiexplorer mit der rechten Maustaste auf die Notiz, die du zusammenführen möchtest.
 2. Klicke auf **Datei zusammenführen mit …**.
 3. Wähle die Notiz aus, mit der du zusammenführen möchtest.
-4. Klicke zur Bestätigung auf **Mergen**.
+4. Klicke zur Bestätigung auf **Zusammenführen**.
 
 **Befehlspalette**
 
 1. Öffne die [[Befehlspalette]].
 2. Wähle **Notizen-Werkbank: Verbinde aktive Notiz mit einer anderen Notiz...**.
 3. Wähle die Notiz aus, mit der du zusammenführen möchtest.
-4. Klicke zur Bestätigung auf **Mergen**.
+4. Klicke zur Bestätigung auf **Zusammenführen**.
 
 Vor dem Zusammenführen bittet dich die Notizen-Werkbank um Bestätigung und zeigt dir an, was mit der Quellnotiz geschieht. Wenn du beide Notizen behalten und ihre Inhalte in einer separaten Notiz zusammenführen möchtest, wähle **In neue Notiz** statt **Zusammenführen**.
 
