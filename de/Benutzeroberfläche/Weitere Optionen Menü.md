@@ -42,7 +42,7 @@ Auf dem Desktop kannst du auch mit der rechten Maustaste auf den Tab der Notiz k
 
 - **Pfad kopieren** kopiert den Speicherort der Notiz als Obsidian-URL, aus dem Vault-Ordner oder vom Systemstammverzeichnis.
 - **Versionsverlauf öffnen** zeigt frühere Versionen der Notiz an. Dafür wird ein aktives Obsidian Sync-Abonnement benötigt. Siehe [[Versionsgeschichte]].
-- **Verlinkte Ansicht öffnen** öffnet eine Ansicht, die der Notiz folgt, z. B. dem lokalen Graphen. Siehe [[Tabs#Verlinkte Ansichten|Verlinkte Ansichten]].
+- **Verlinkte Ansicht öffnen** öffnet eine Ansicht, die der Notiz folgt, z. B. den lokalen Graphen. Siehe [[Tabs#Verlinkte Ansichten|Verlinkte Ansichten]].
 
 ### Dein Computer
 
