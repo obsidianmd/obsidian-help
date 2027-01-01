@@ -63,7 +63,9 @@ When you bookmark an item, **Add bookmark** becomes **Edit bookmark** and instea
 > 3. Select **Bookmark**.
 
 > [!todo]- Bookmark a graph
-> To bookmark a graph, right-click the tab with the graph view and select **Bookmark**.
+> > To bookmark a graph, right-click the tab with the graph view and select **Bookmark**.
+>
+> The bookmark saves the current graph settings, such as filters, groups, and node size. Select the bookmark to restore them.
 >
 > You can't bookmark local graphs.
 
