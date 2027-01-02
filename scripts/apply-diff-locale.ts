@@ -50,14 +50,14 @@ if (!fs.existsSync(localeDir)) {
 // ─── LLM ─────────────────────────────────────────────────────────────────────
 
 const LANGUAGE_NAMES: Record<string, string> = {
-  fr: "French", de: "German", es: "Spanish", it: "Italian", ja: "Japanese",
+  fr: "French", de: "German", "de-CH": "Swiss Standard German", es: "Spanish", it: "Italian", ja: "Japanese",
   ko: "Korean", "pt-br": "Brazilian Portuguese", ru: "Russian", zh: "Chinese",
   ar: "Arabic", da: "Danish", vi: "Vietnamese", km: "Khmer", id: "Indonesian",
 };
 
 // ─── Glossary ─────────────────────────────────────────────────────────────────
 
-const CLIPPER_LOCALE_MAP: Record<string, string> = { zh: "zh_CN", "pt-br": "pt_BR" };
+const CLIPPER_LOCALE_MAP: Record<string, string> = { zh: "zh_CN", "pt-br": "pt_BR", "de-CH": "de" };
 
 const glossaryCache = new Map<string, Array<{ display: string; match: string; value: string }>>();
 

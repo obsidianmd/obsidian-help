@@ -38,7 +38,7 @@ if (!locale || !enRelPath) {
 // ─── Language data ────────────────────────────────────────────────────────────
 
 const LANGUAGE_NAMES: Record<string, string> = {
-  fr: "French", de: "German", es: "Spanish", it: "Italian", ja: "Japanese",
+  fr: "French", de: "German", "de-CH": "Swiss Standard German", es: "Spanish", it: "Italian", ja: "Japanese",
   ko: "Korean", "pt-br": "Brazilian Portuguese", ru: "Russian", zh: "Chinese",
   ar: "Arabic", da: "Danish", vi: "Vietnamese", km: "Khmer", id: "Indonesian",
   fa: "Persian",
@@ -46,6 +46,7 @@ const LANGUAGE_NAMES: Record<string, string> = {
 
 const LANGUAGE_NOTES: Record<string, string> = {
   de: "Use informal 'du' (not formal 'Sie') throughout.",
+  "de-CH": "Use Swiss Standard German (ss instead of ß, «…») and informal 'du' (not formal 'Sie') throughout.",
   ko: "Use 해요체 (endings: -아요/어요/해요/이에요/예요). Do NOT use 합니다체.",
 };
 

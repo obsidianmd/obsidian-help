@@ -1,0 +1,34 @@
+---
+permalink: publish/seo
+---
+[[Einführung in Obsidian Publish|Obsidian Publish]]-Websites werden automatisch für Suchmaschinen und [[Linkvorschau für soziale Medien|Social-Sharing-Karten]] optimiert. Du kannst Seitenmetadaten auch mit Beschreibungen, Permalinks und Bildern anpassen.
+
+Beachte, dass du die Indizierung durch Suchmaschinen in deinen [[Websites verwalten#Website-Einstellungen|Website-Einstellungen]] verbieten kannst.
+
+### Google Search Console
+
+Um SEO mit Google zu verfolgen, registriere deine Website bei der [Google Search Console](https://search.google.com/search-console). Du kannst auch unseren empfohlenen Schritten folgen, um [[Analytik|Google Analytics einzurichten]].
+
+### Sitemap
+
+Die Sitemap für deine Publish-Website ist unter `/sitemap.xml` verfügbar, zum Beispiel:
+https://help.obsidian.md/sitemap.xml
+
+Die Sitemap ist auch als RSS-Feed unter `/rss.xml` verfügbar:
+https://help.obsidian.md/rss.xml
+
+### Permalinks
+
+Erwäge die Verwendung von [[Permalinks]], um permanente URLs auf deiner Website zu definieren.
+
+### Metadaten
+
+Seitenmetadaten können mithilfe von [[Eigenschaften#Eigenschaften für Obsidian Publish|Eigenschaften]] angepasst werden, was für [[Linkvorschau für soziale Medien|Social-Sharing-Karten]] nützlich sein kann.
+
+| Eigenschaft   | Beschreibung                                                                                                      |
+| ------------- | ----------------------------------------------------------------------------------------------------------------- |
+| `publish`     | Siehe [[Inhalte veröffentlichen#Automatisch Daten zum Veröffentlichen auswählen\|Notizen automatisch zum Veröffentlichen auswählen]]. |
+| `permalink`   | Siehe [[Permalinks\|Permalinks]].                                                                                 |
+| `description` | Siehe [[Linkvorschau für soziale Medien#Beschreibung\|Beschreibung]].                                             |
+| `image`       | Siehe [[Linkvorschau für soziale Medien#Bild\|Bild]].                                                             |
+| `cover`       | Siehe [[Linkvorschau für soziale Medien#Bild\|Bild]].                                                             |

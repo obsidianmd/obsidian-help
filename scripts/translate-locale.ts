@@ -164,7 +164,7 @@ function loadGlossary(termsPath: string, langCode: string): Glossary {
 
   // --- Supplementary: obsidian-clipper _locales/{langCode}/messages.json ---
   // Maps lowercased English message text to the locale translation.
-  const CLIPPER_LOCALE_MAP: Record<string, string> = { zh: "zh_CN", "pt-br": "pt_BR" };
+  const CLIPPER_LOCALE_MAP: Record<string, string> = { zh: "zh_CN", "pt-br": "pt_BR", "de-CH": "de" };
   const clipperLangCode = CLIPPER_LOCALE_MAP[langCode] ?? langCode;
   const clipperFile = path.resolve(path.dirname(termsPath), `../obsidian-clipper/src/_locales/${clipperLangCode}/messages.json`);
   const clipperEnFile = path.resolve(path.dirname(termsPath), `../obsidian-clipper/src/_locales/en/messages.json`);
@@ -337,13 +337,14 @@ function fixFilenameLinks(content: string, enToLocale: Map<string, string>): str
 // ─── LLM ─────────────────────────────────────────────────────────────────────
 
 const LANGUAGE_NAMES: Record<string, string> = {
-  fr: "French", de: "German", es: "Spanish", it: "Italian", ja: "Japanese",
+  fr: "French", de: "German", "de-CH": "Swiss Standard German", es: "Spanish", it: "Italian", ja: "Japanese",
   ko: "Korean", "pt-br": "Brazilian Portuguese", ru: "Russian", zh: "Chinese",
   ar: "Arabic", da: "Danish", vi: "Vietnamese", km: "Khmer", id: "Indonesian",
 };
 
 const LANGUAGE_NOTES: Record<string, string> = {
   de: "Use informal 'du' (not formal 'Sie') throughout. This matches the voice used on the Obsidian main website. Use 'du/dir/dein/deine' for second-person address, and informal verb conjugations (e.g. 'kannst du', 'klicke', 'wähle', 'öffne'). Never use 'Sie/Ihnen/Ihr/Ihre'. Target register: calm, practical documentation voice — direct and clear, not chatty or formal.",
+  "de-CH": "Use Swiss Standard German (ss instead of ß, «…») and informal 'du' (not formal 'Sie') throughout. This matches the voice used on the Obsidian main website. Use 'du/dir/dein/deine' for second-person address, and informal verb conjugations (e.g. 'kannst du', 'klicke', 'wähle', 'öffne'). Never use 'Sie/Ihnen/Ihr/Ihre'. Target register: calm, practical documentation voice — direct and clear, not chatty or formal.",
   ko: "Use 해요체 (endings: -아요/어요/해요/이에요/예요). This is modern Korean product documentation — polite, practical, and low-emotion. Do NOT use 합니다체 (-습니다/-ㅂ니다). Do NOT use chatty, blog-style, or marketing-style Korean either. Target register: calm docs voice, like a well-written product manual in 해요체.",
 };
 
@@ -582,7 +583,7 @@ async function main() {
     : path.resolve(ROOT, "../obsidian-translations/terms.txt");
 
   const glossary = loadGlossary(termsPath, locale);
-  const CLIPPER_DISPLAY_MAP: Record<string, string> = { zh: "zh_CN", "pt-br": "pt_BR" };
+  const CLIPPER_DISPLAY_MAP: Record<string, string> = { zh: "zh_CN", "pt-br": "pt_BR", "de-CH": "de" };
   const clipperDisplayCode = CLIPPER_DISPLAY_MAP[locale] ?? locale;
   const clipperFile = path.resolve(path.dirname(termsPath), `../obsidian-clipper/src/_locales/${clipperDisplayCode}/messages.json`);
   const clipperNote = fs.existsSync(clipperFile) ? ` + clipper` : "";
