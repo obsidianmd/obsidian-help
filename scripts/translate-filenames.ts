@@ -147,7 +147,7 @@ function collectEn(): { files: EnFile[]; folders: string[] } {
 // ─── LLM ─────────────────────────────────────────────────────────────────────
 
 const LANGUAGE_NAMES: Record<string, string> = {
-  fr: "French", de: "German", es: "Spanish", it: "Italian", ja: "Japanese",
+  fr: "French", de: "German", "de-CH": "Swiss Standard German", es: "Spanish", it: "Italian", ja: "Japanese",
   ko: "Korean", "pt-br": "Brazilian Portuguese", ru: "Russian", zh: "Chinese",
   ar: "Arabic", da: "Danish", vi: "Vietnamese", km: "Khmer", id: "Indonesian",
 };
@@ -189,7 +189,7 @@ function loadFullGlossary(localeCode: string): Map<string, string> {
   }
 
   // Also load from obsidian-clipper _locales/<lang>/messages.json
-  const CLIPPER_LOCALE_MAP: Record<string, string> = { zh: "zh_CN", "pt-br": "pt_BR" };
+  const CLIPPER_LOCALE_MAP: Record<string, string> = { zh: "zh_CN", "pt-br": "pt_BR", "de-CH": "de" };
   const clipperCode = CLIPPER_LOCALE_MAP[localeCode] ?? localeCode;
   const clipperFile = path.resolve(ROOT, `../obsidian-clipper/src/_locales/${clipperCode}/messages.json`);
   const clipperEnFile = path.resolve(ROOT, `../obsidian-clipper/src/_locales/en/messages.json`);

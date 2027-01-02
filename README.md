@@ -15,6 +15,7 @@ The docs for each language are stand-alone vaults with a corresponding [Obsidian
 | `cs`     | https://obsidian.md/cs/help/    |
 | `da`     | https://obsidian.md/da/help/    |
 | `de`     | https://obsidian.md/de/help/    |
+| `de-CH`  | https://obsidian.md/de-CH/help/ |
 | `el`     | https://obsidian.md/el/help/    |
 | `es`     | https://obsidian.md/es/help/    |
 | `fa`     | https://obsidian.md/fa/help/    |
