@@ -1,70 +1,91 @@
-Mostra una rappresentazione grafica dei [[collegamenti interni]] tra le note.
+---
+permalink: plugins/graph
+publish: true
+mobile: true
+description: La vista grafo è un plugin principale che consente di visualizzare le relazioni tra le note nella cassaforte.
+aliases:
+  - Graph view
+---
+La vista grafo è un [[Plugin principali|plugin principale]] che consente di visualizzare le relazioni tra le note nel vault.
 
-Le note coi maggiori riferimenti appaiono come nodi più grandi all'interno del grafo.
+Per aprire la vista grafo, aprire il [[Riquadro comandi]] ed eseguire **Vista grafo: Apri vista grafo**.
 
-![[Pasted image 10.png]]
+- I cerchi rappresentano le note, o _nodi_.
+- Le linee rappresentano i [[Collegamenti interni]] tra due nodi.
 
-### Suggerimenti per la visualizzazione
+Più nodi fanno riferimento a un determinato nodo, più grande diventa.
 
-- Passare con il mouse su un nodo per evidenziare le sue connessioni, tutto il resto apparirà in dissolvenza.
-- Trascinare i nodi per riordinare il grafo. Utile quando i nodi si sovrappongono ad altri.
+Per interagire con le note nel grafo:
 
-### Suggerimenti per l'esplorazione
+- Passare il mouse su ogni cerchio per evidenziare le connessioni di quella nota.
+- Fare clic su una nota nel grafo per aprirla.
+- Fare clic con il pulsante destro su una nota per aprire un menu contestuale con le azioni disponibili per quella nota.
 
-- Per ingrandire la visuale, usare la rotellina del mouse o `+` e `-` sulla tastiera.
-- Per fare una panoramica, trascinare lo sfondo o usare i tasti freccia sulla tastiera.
-- Per accelerare i movimenti, tenere premuto `Shift` durante l'esplorazione .
+Per navigare nel grafo:
 
-### [[CSS personalizzati]]
+- Ingrandire e ridurre lo zoom utilizzando la rotellina del mouse o i tasti `+` e `-`.
+- Spostare il grafo trascinandolo con il cursore del mouse o utilizzando i tasti freccia.
 
-Poiché il grafo viene mostrato usando `<canvas>` e WebGL, non è possibile manipolare l'aspetto di noti e collegamenti usando i CSS. Per personalizzare il grafo, abbiamo creato un modo per convertire i colori CSS in comandi WebGL.
+È possibile tenere premuto Maiusc durante l'uso della tastiera per velocizzare i movimenti.
 
-#### Sono supportate le seguenti classi CSS:
+## Impostazioni
 
-```
-.graph-view.color-fill
-.graph-view.color-fill-tag (dipendente dal tema)
-.graph-view.color-fill-attachment (dipendente dal tema)
-.graph-view.color-arrow
-.graph-view.color-circle
-.graph-view.color-line
-.graph-view.color-text
-.graph-view.color-fill-highlight
-.graph-view.color-line-highlight
-.graph-view.color-fill-unresolved
-```
+Per aprire le impostazioni del grafo, fare clic sull'icona dell'ingranaggio nell'angolo in alto a destra della vista grafo.
 
-\* "dipendente dal tema" significa che potrebbe essere necessario aggiungere `.theme-dark` o `.theme-light` a seconda del tema. Vedere [[Vista grafo#CSS personalizzati#Predefiniti]].
+Fare clic su **Ripristina impostazioni predefinite** nell'angolo in alto a destra del riquadro delle impostazioni per annullare eventuali modifiche apportate.
 
-#### Sono supportate le seguenti regole CSS:
+### Filtri
 
-```css
- .graph-view.color-class {
-	/* Supporta tutti i formati dei colori CSS, come #HEX, rgb e rgba */
-	color:   #FFF;
-	color:   #FFFFFF;
-	color:   rgb(0, 0, 0);
-	color:   rgba(0, 0, 0, 1);
-	/* Opacity (similmente a rgba) rende il colore trasparente */
-	opacity: 0.5;
-}
-```
+Questa sezione controlla quali nodi mostrare nel grafo.
 
-#### Predefiniti:
+- **Cerca file** consente di filtrare le note in base a un termine di ricerca. Per informazioni su come scrivere termini di ricerca più avanzati, consultare [[Cerca]].
+- **Etichette** attiva o disattiva la visualizzazione delle etichette nel grafo.
+- **Allegati** attiva o disattiva la visualizzazione degli allegati nel grafo.
+- **Solo file esistenti** attiva o disattiva la visualizzazione delle sole note che esistono nel vault. Poiché una nota non deve necessariamente esistere per poterla collegare, questa opzione può aiutare a limitare il grafo alle note effettivamente presenti nel vault.
+- **Orfani** attiva o disattiva la visualizzazione delle note senza alcun collegamento.
 
-Ecco l'elenco di regole CSS predefinite utilizzate da Obsidian. Possono essere sovrascritte usando una regola identica o [più specifica](https://developer.mozilla.org/en-US/docs/Web/CSS/Specificity). Ciò vale specialmente per `.color-fill-tag` e `.color-fill-attachment`. Come ultima risorsa, aggiungere `!important` alla fine della regola.
+> [!info] File esclusi
+> I file corrispondenti ai pattern dei [[Impostazioni#File esclusi|File esclusi]] non appariranno nella vista grafo.
 
-```css
-.graph-view.color-fill,
-.theme-dark .graph-view.color-fill-tag,
-.theme-light .graph-view.color-fill-tag,
-.theme-dark .graph-view.color-fill-attachment,
-.theme-light .graph-view.color-fill-attachment,
-.graph-view.color-arrow,
-.graph-view.color-circle,
-.graph-view.color-line,
-.graph-view.color-text,
-.graph-view.color-fill-highlight,
-.graph-view.color-line-highlight,
-.graph-view.color-fill-unresolved {}
-```
+### Gruppi
+
+Creare gruppi di note per distinguerle tra loro utilizzando i colori.
+
+Per creare un nuovo gruppo:
+
+1. Fare clic su **Nuovo gruppo**.
+2. Nella casella di ricerca, digitare un termine di ricerca per le note da aggiungere al gruppo.
+3. Fare clic sul cerchio colorato per assegnare un colore al gruppo.
+
+Per informazioni su come scrivere termini di ricerca più avanzati, consultare [[Cerca]].
+
+### Visualizzazione
+
+Questa sezione controlla come visualizzare nodi e collegamenti nel grafo.
+
+- **Frecce** attiva o disattiva la visualizzazione della direzione di ogni collegamento.
+- **Soglia dissolvenza testo** controlla la trasparenza del testo per il nome di ogni nota.
+- **Dimensione nodo** controlla la dimensione del cerchio che rappresenta ogni nota.
+- **Spessore linea** controlla la larghezza della linea per ogni collegamento.
+- **Animazione** avvia un'[[#Avviare un'animazione time-lapse|animazione time-lapse]].
+
+### Forze
+
+Questa sezione controlla le forze che agiscono su ogni nodo nel grafo.
+
+- **Forza di centratura** controlla la compattezza del grafo. Un valore più alto crea un grafo più circolare.
+- **Forza di repulsione** controlla quanto un nodo spinge gli altri nodi lontano da sé.
+- **Forza collegamenti** controlla la trazione su ogni collegamento. Se il collegamento fosse un elastico, la forza collegamenti controlla quanto l'elastico è teso o allentato.
+- **Distanza collegamenti** controlla la lunghezza delle linee tra ogni nota.
+
+## Avviare un'animazione time-lapse
+
+Le note e gli allegati appaiono in ordine cronologico in base alla data di creazione.
+
+![[obsidian-graph-view.png#interface]]
+
+## Grafo locale
+
+Per aprire una vista grafo locale, utilizzare il comando **Apri grafo locale**. Mentre la vista grafo mostra tutte le note nel vault, una vista grafo locale mostra le note collegate alla nota attiva.
+
+La vista grafo locale può utilizzare tutte le [[#Impostazioni]] disponibili per la vista grafo globale. Inoltre, è possibile modificare la profondità del grafo locale. Ogni livello di profondità mostrerà le note collegate alle note rivelate al livello di profondità precedente. Per controllare la profondità del grafo locale, utilizzare il cursore nella parte superiore del pannello Filtri del grafo locale.

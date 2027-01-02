@@ -1,37 +1,101 @@
-Plugin Template memberikan pada Anda cuplikan cepat dari teks menuju ke catatan terkini Anda.
+---
+permalink: plugins/templates
+cssclasses:
+  - soft-embed
+publish: true
+mobile: true
+description: Templat adalah plugin inti yang memungkinkan Anda menyisipkan cuplikan teks yang telah ditentukan sebelumnya ke dalam catatan aktif Anda.
+aliases:
+  - Plugin/Template
+---
+Template adalah [[Plugin inti|plugin inti]] yang memungkinkan Anda menyisipkan cuplikan teks yang telah ditentukan sebelumnya ke dalam catatan aktif Anda.
 
-### Mengatur folder template
+## Mengatur folder template
 
-Setiap cuplikan template hanyalah catatan Markdown biasa, seperti halnya yang lain pada Obsidian.
+1. Di pojok kiri bawah, pilih **[[Pengaturan]]** ![[lucide-cog.svg#icon]].
+2. Di bawah **Plugin inti → Template → Lokasi folder template**, masukkan folder yang berisi template Anda.
 
-Untuk mengatur berkas template, buat sebuah folder, dan pilih folder tersebut di Pengaturan => Template => "Lokasi folder template" setelah mengaktifkan plugin.
+## Variabel template
 
-### Memasukkan template
+Anda dapat menambahkan informasi dinamis ke template Anda, menggunakan _variabel template_. Saat Anda menyisipkan template yang berisi variabel template, Template menggantikannya dengan nilai yang sesuai.
 
-Setelah mengatur lokasi folder, gunakan ikon ribbon utnuk memasukkan template. Seperti biasa, Anda dapat pula menggunakan pintasan untuk opsi ini, atau menggunakan palet perintah untuk mengaksesnya.
+| Variabel    | Deskripsi                                              |
+|-------------|--------------------------------------------------------|
+| `{{title}}` | Judul dari catatan aktif.                              |
+| `{{date}}`  | Tanggal hari ini. **Format bawaan:** `YYYY-MM-DD`.    |
+| `{{time}}`  | Waktu saat ini. **Format bawaan:** `HH:mm`.           |
 
-Cuplikan template akan dimasukkan pada posisi caret terkini, dengan teks khusus digantikan oleh nilai sebenarnya pada saat memasukannya (lihat di bawah).
+Baik `{{date}}` maupun `{{time}}` memungkinkan Anda mengubah format bawaan menggunakan _string format_.
 
-### Memasukkan judul
+Untuk mengatur string format, tambahkan titik dua (`:`) diikuti dengan rangkaian [token format Moment.js](https://momentjs.com/docs/#/displaying/format/), misalnya `{{date:YYYY-MM-DD}}`.
 
-Jika Anda ingin memasukkan judul dari catatan, Anda dapat mengaturnya di template dengan `{{title}}`.
+Anda dapat menggunakan `{{date}}` dan `{{time}}` dengan string format dengan cara yang sama, misalnya `{{time:YYYY-MM-DD}}`.
 
-### Memasukkan waktu dan tanggal
+Anda dapat mengubah format tanggal dan waktu bawaan di bawah **[[Pengaturan]] → Plugin inti → Template → Format tanggal** dan **[[Pengaturan]] → Plugin inti → Template → Format waktu**. ^template-settings-date-time-formatting
 
-Pada pengaturan Template, Anda dapat pula mengatur format waktu dan format tanggal.
+> [!tip]- Gunakan variabel tanggal dan waktu di plugin lain
+> Anda juga dapat menggunakan variabel template `{{date}}` dan `{{time}}` di plugin [[Catatan harian]] dan [[Pembuat catatan unik]].
 
-Setelah mengatur format tersebut, `{{date}}` dan `{{time}}` pada berkas template akan digantikan dengan waktu terkini yang diformat.
+## Membuat template
 
-Untuk dokumentasi sintaks pemformatan, [harap lihat di sini](https://momentjs.com/docs/#/displaying/format/).
+Di [[#Mengatur folder template|folder template]], [[Kelola catatan#Buat catatan baru|buat catatan]] yang berisi teks yang ingin Anda tampilkan saat menggunakan template. Anda dapat menggunakan [[#Variabel template|variabel template]] untuk teks dinamis seperti tanggal saat ini.
 
-_Saran: jika Anda ingin memiliki dua format waktu atau dua format tanggal, Anda tapat menggunakan `{{time}}` lain sebagai `{{date}}` kedua, atau `{{date}}` sebagai `{{time}}` kedua._
+Misalnya, berikut adalah template untuk catatan belajar:
 
-### Format tanggal sekali pakai
+```markdown
+---
+topic: 
+date: "{{date}}"
+course: 
+tags:
+  - studies
+---
 
-Sebagai tambahan untuk `{{date}}` dan `{{time}}`, yang mana bekerja pada sebuah berkas template, Anda dapat pula menuliskan `{{date:YYYY-MM-DD}}` untuk memasukkan tanggal dengan format tertentu hanya sekali. Ini akan menimpa format `{{date}}`. Apa pun setelah `:` akan dianggap sebagai bagian dari format tanggal.
+# {{title}}
 
-`{{time:HH:mm}}` juga bekerja dengan serupa.
+## Konsep Utama
 
-### Menggunakan format tanggal kustom di mana pun
 
-Saat ini, penanggalan seperti `{{date:YYYY-MM-DD}}` dan `{{time:HH:mm}}` juga bekerja pada berkas template dari plugin [[Catatan harian]] dan [[Awalan Zettelkasten]]. Namun, `{{date}}` dan `{{time}}` tidak bekerja.
+## Detail Penting
+
+
+## Contoh
+
+
+## Pertanyaan
+- 
+
+## Ringkasan
+
+
+## Topik Terkait
+- [[]]
+```
+
+> [!warning]+ Edit template dalam mode sumber
+> Dalam [[Tampilan dan mode penyuntingan#Pratinjau Langsung|Pratinjau Langsung]], panel **Properti di dokumen** dapat menimpa variabel template yang tidak memiliki tanda kutip.
+>
+> Untuk menghindari ini, edit template dalam [[Tampilan dan mode penyuntingan#Mode Sumber|Mode sumber]], atau atur **[[Pengaturan]] → Editor → [[Pengaturan#Properti di dokumen|Properti di dokumen]]** ke **Sumber**.
+
+## Menyisipkan template ke dalam catatan aktif
+
+> [!todo] [[#Mengatur folder template]] sebelum menyisipkan template. Perintah **Masukkan template** hanya muncul setelah folder template ditetapkan dan Anda sedang mengedit catatan.
+
+1. Buka [[Palet perintah]] dan jalankan **Template: Masukkan template**.
+2. Pilih template untuk disisipkan pada posisi kursor di catatan aktif.
+
+Untuk menyisipkan template dengan pintasan keyboard, [[Pintasan#Menetapkan pintasan keyboard|tetapkan pintasan]] untuk `Template: Masukkan template`.
+
+Konten template disisipkan pada posisi kursor Anda saat ini. Jika kursor Anda tidak berada di badan catatan, konten akan disisipkan pada posisi kursor terakhir Anda.
+
+Untuk memulai setiap catatan baru dengan template yang sama, atur [[Pengaturan#Template bawaan untuk catatan baru|template bawaan untuk catatan baru]].
+
+### Properti template
+
+![[Properti#^templates-properties]]
+
+## Menyisipkan tanggal dan waktu saat ini ke dalam catatan aktif
+
+Gunakan perintah `Template: Masukkan tanggal sekarang` dan `Template: Masukkan waktu sekarang` untuk menyisipkan tanggal dan waktu saat ini pada posisi kursor Anda saat ini. Seperti perintah `Masukkan template`, Anda juga dapat melakukannya dengan Palet perintah atau pintasan keyboard kustom.
+
+Tanggal dan waktu yang disisipkan menggunakan [[#^template-settings-date-time-formatting|format yang diatur dalam pengaturan plugin]].

@@ -9,5 +9,10 @@ Thumbs.db
 
 .obsidian
 
+.env
+node_modules
+scripts/package-lock.json
+scripts/llm-config.json
+
 .idea/
 .css.map

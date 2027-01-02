@@ -15,40 +15,44 @@ Use the `...` icon in the [[Introduction to Obsidian Web Clipper|Web Clipper]] e
 
 Preset variables are automatically generated based on the page content. These typically work for most websites.
 
-The main content variable is `{{content}}`, which contains the article content, or the [[Highlight web pages|highlights]], or the selection if there is any selected text on the page. Note that `{{content}}` attempts to extract the main content of the page, which may not always be what you want. In that case, you can use other preset variables or selector variables to extract the content you need.
+The main content variable is `{{content}}`, which contains the article content, or the [[Highlighter|highlights]], or the selection if there is any selected text on the page. Note that `{{content}}` attempts to extract the main content of the page, which may not always be what you want. In that case, you can use other preset variables or selector variables to extract the content you need.
 
-| Variable            | Description                                                                            |
-| ------------------- | -------------------------------------------------------------------------------------- |
-| `{{author}}`        | Author of the page                                                                     |
-| `{{content}}`       | Article content, [[Highlight web pages\|highlights]], or selection, in Markdown format |
-| `{{contentHtml}}`   | Article content, [[Highlight web pages\|highlights]], or selection, in HTML format     |
-| `{{date}}`          | Current date, can be formatted using the `date` filter                                 |
-| `{{description}}`   | Description or excerpt                                                                 |
-| `{{domain}}`        | Domain                                                                                 |
-| `{{favicon}}`       | Favicon URL                                                                            |
-| `{{fullHtml}}`      | Unprocessed HTML for the full page content                                             |
-| `{{highlights}}`    | [[Highlight web pages\|Highlights]] with text and timestamps                           |
-| `{{image}}`         | Social share image URL                                                                 |
-| `{{published}}`     | Published date, can be formatted using the `date` filter                               |
-| `{{selection}}`     | Selection in Markdown format                                                           |
-| `{{selectionHtml}}` | Selection in HTML format                                                               |
-| `{{site}}`          | Site name or publisher                                                                 |
-| `{{title}}`         | Title of the page                                                                      |
-| `{{time}}`          | Current date and time                                                                  |
-| `{{url}}`           | Current URL                                                                            |
-| `{{words}}`         | Word count                                                                             |
+| Variable            | Description                                                                    |
+| ------------------- | ------------------------------------------------------------------------------ |
+| `{{author}}`        | Author of the page                                                             |
+| `{{content}}`       | Article content, [[Highlighter\|highlights]], or selection, in Markdown format |
+| `{{contentHtml}}`   | Article content, [[Highlighter\|highlights]], or selection, in HTML format     |
+| `{{date}}`          | Current date, can be formatted using the `date` filter                         |
+| `{{description}}`   | Description or excerpt                                                         |
+| `{{domain}}`        | Domain                                                                         |
+| `{{favicon}}`       | Favicon URL                                                                    |
+| `{{fullHtml}}`      | Unprocessed HTML for the full page content                                     |
+| `{{highlights}}`    | [[Highlighter\|Highlights]] with text and timestamps                           |
+| `{{image}}`         | Social share image URL                                                         |
+| `{{language}}`      | Page language                                                                  |
+| `{{model}}`         | [[Interpreter]] model name                                                     |
+| `{{modelId}}`       | [[Interpreter]] model ID                                                       |
+| `{{modelProvider}}` | [[Interpreter]] model provider                                                 |
+| `{{published}}`     | Published date, can be formatted using the `date` filter                       |
+| `{{selection}}`     | Selection in Markdown format                                                   |
+| `{{selectionHtml}}` | Selection in HTML format                                                       |
+| `{{site}}`          | Site name or publisher                                                         |
+| `{{title}}`         | Title of the page                                                              |
+| `{{time}}`          | Current date and time                                                          |
+| `{{url}}`           | Current URL                                                                    |
+| `{{words}}`         | Word count                                                                     |
 
 ## Prompt variables
 
-Prompt variables leverage language models to extract and modify data using natural language. Prompt variables require [[Interpret web pages|Interpreter]] to be enabled and configured.
+Prompt variables leverage language models to extract and modify data using natural language. Prompt variables require [[Interpreter|Interpreter]] to be enabled and configured.
 
 Prompt variables use the syntax `{{"a summary of the page"}}`. The double quotes around the prompt are important and distinguish prompts from preset variables. Prompt responses can be post-processed with [[filters]], e.g. `{{"a summary of the page"|blockquote}}`.
 
 ### When to use prompt variables
 
-Prompt variables have the benefit of being extremely flexible and easy to write, however they come with several tradeoffs: they are slower to run, and may have cost and privacy considerations depending on the [[Interpret web pages#Models|provider]] you choose.
+Prompt variables have the benefit of being extremely flexible and easy to write, however they come with several tradeoffs: they are slower to run, and may have cost and privacy considerations depending on the [[Interpreter#Models|provider]] you choose.
 
-Unlike other variable types, prompt variables need to be processed by an external language model, so they are replaced only once [[Interpret web pages|Interpreter]] has run.
+Unlike other variable types, prompt variables need to be processed by an external language model, so they are replaced only once [[Interpreter|Interpreter]] has run.
 
 It is best to *not* use prompt variables if the data you want to extract is in a consistent format that could be extracted with other variable types. 
 
@@ -89,13 +93,19 @@ The syntax is `{{selector:cssSelector?attribute}}`, where `?attribute` is option
 - Nested CSS selectors and combinators are supported if you need more specificity.
 - If multiple elements match the selector, an array is returned, which you can process with [[Filters#Arrays and objects|array and object filters]] like `join` or `map`.
 
+Selector variables can also be used directly in [[Logic|template logic]]:
+
+- In loops: `{% for comment in selector:.comment %}...{% endfor %}`
+- In conditionals: `{% if selector:.premium-badge %}...{% endif %}`
+- In variable assignment: `{% set items = selector:.list-item %}`
+
 ## Schema.org variables
 
 Schema variables allow you to extract data from [schema.org](https://schema.org/) JSON-LD on the page. Schema.org data can also be used to automatically [[Obsidian Web Clipper/Templates#Schema.org matching|trigger a template]].
 
 - `{{schema:@Type:key}}` returns the value of the key from the schema.
 - `{{schema:@Type:parent.child}}` returns the value of a nested property.
-- `{{schema:@Type:arrayKey}}` returns the first item in an array.
+- `{{schema:@Type:arrayKey}}` returns the whole array. Use `{{schema:@Type:arrayKey[0]}}` to return its first item.
 - `{{schema:@Type:arrayKey[index].property}}` returns the item at the specified index in an array.
 - `{{schema:@Type:arrayKey[*].property}}` returns a specific property from all items in an array.
 

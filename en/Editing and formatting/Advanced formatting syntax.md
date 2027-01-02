@@ -23,7 +23,7 @@ You can create tables using vertical bars (`|`) to separate columns and hyphens 
 
 While the vertical bars on either side of the table are optional, including them is recommended for readability.
 
-> [!tip] In _Live Preview_, you can right-click a table to add or delete columns and rows. You can also sort and move them using the context menu.
+> [!tip] In _Live Preview_, you can right-click a table to add or delete columns and rows. You can also sort and move them using the context menu. To delete the whole table, place your cursor in a cell and run **Table: Delete table** from the [[Command palette]].
 
 You can insert a table using the **Insert Table** command from the [[Command palette|Command Palette]] or by right-clicking and selecting _Insert → Table_. This will give you a basic, editable table:
 
@@ -81,7 +81,7 @@ Content | Content | Content
 
 You can add diagrams and charts to your notes, using [Mermaid](https://mermaid-js.github.io/). Mermaid supports a range of diagrams, such as [flow charts](https://mermaid.js.org/syntax/flowchart.html), [sequence diagrams](https://mermaid.js.org/syntax/sequenceDiagram.html), and [timelines](https://mermaid.js.org/syntax/timeline.html).
 
-> [!tip]
+> [!tip] Tip
 > You can also try Mermaid's [Live Editor](https://mermaid-js.github.io/mermaid-live-editor) to help you build diagrams before you include them in your notes.
 
 To add a Mermaid diagram, create a `mermaid` [[Basic formatting syntax#Code blocks|code block]].
@@ -140,7 +140,7 @@ Biology --> Chemistry
 class Biology,Chemistry internal-link;
 ```
 
-> [!note]
+> [!note] Note
 > Internal links from diagrams don't show up in the [[Graph view]].
 
 If you have many nodes in your diagrams, you can use the following snippet.
@@ -160,7 +160,7 @@ class A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z internal-link;
 
 This way, each letter node becomes an internal link, with the [node text](https://mermaid.js.org/syntax/flowchart.html#a-node-with-text) as the link text.
 
-> [!note]
+> [!note] Note
 > If you use special characters in your note names, you need to put the note name in double quotes.
 >
 > ```

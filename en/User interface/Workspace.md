@@ -13,20 +13,22 @@ The workspace is the main container for all the components that make up the Obsi
 
 In the Obsidian desktop app the workspace includes:
 
-- [[Ribbon]] running vertically on the left side of the app
+- [[Ribbon]] running vertically on the left side of the app, when turned on
 - [[Sidebar|Sidebars]] on the left and right side (can be collapsed)
     - [[Sidebar#Tab groups|Sidebar tab groups]] (can be split vertically)
     - [[Sidebar#Tabs|Sidebar tabs]]
 - [[Tabs#Organize your tabs and windows|Tab groups]] in the central content area (can be split vertically or horizontally)
     - [[Tabs]]
+    - [[More options menu]] in the upper-right corner of each note
 - [[Status bar]] in the bottom right corner
 
 ## Mobile
 
 In the Obsidian mobile app the workspace includes:
 
-- [[Tabs]] managed from the tab counter in the [[Mobile app#Navigation bar|Navigation bar]]
+- [[Tabs]] managed from the navigation bar on phones, or the top of the screen on tablets
+- [[More options menu#Mobile|More options menu]] for the active note
 - [[Sidebar|Sidebars]] (opened using left and right swipe gestures)
-- [[Mobile app#Navigation bar|Navigation bar]] at the bottom of the screen
-- [[Ribbon|Ribbon menu]] in the Navigation bar (contains customizable actions)
-- [[Mobile app|Editor toolbar]] above the keyboard when editing
+- [[Navigation#Navigation bar|Navigation bar]] at the bottom of the screen, on phones
+- [[Ribbon]] on the left, on tablets
+- [[Keyboard#Editor toolbar|Editor toolbar]] above the keyboard when editing

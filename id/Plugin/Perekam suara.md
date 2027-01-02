@@ -1,13 +1,20 @@
-Rekam dan simpan rekaman suara langsung melalui catatan Obsidian. Dengan plugin perekam suara, Anda dapat merekam rincian dari perkuliahan, pertemuan, atau situasi penting lainnya yang mana Anda tidak dapat mengetik dengan cepat.
+---
+permalink: plugins/audio-recorder
+aliases:
+  - Plugin/Perekam suara
+---
+Perekam suara adalah [[Plugin inti|plugin inti]] yang memungkinkan Anda merekam dan menyimpan audio di catatan Obsidian. Dengan plugin Perekam suara, Anda dapat merekam detail dari kuliah, rapat, atau situasi penting lainnya di mana Anda tidak bisa mengetik cukup cepat.
 
-> **Catatan:** Sebelum Anda memulai, pastikan komputer Anda memiliki mikrofon yang telah diatur dan siap untuk digunakan.
+> [!note] Catatan
+> Sebelum Anda memulai, pastikan komputer Anda memiliki mikrofon yang telah dikonfigurasi dan siap digunakan.
 
-## Merekam suara pada catatan
+## Merekam audio di catatan
 
-1. Buat catatan baru atau buka catatan yang telah ada.
-1. Pada ribbon, klik **Mulai/hentikan perekaman** (ikon mikrofon) untuk mulai merekam. Perekaman akan dimulai pada saat ikon berubah warna.
-1. Klik kembali pada ikon untuk menghentikan perekaman dan menambahkannya pada catatan Anda.
+1. Buat catatan baru atau buka catatan yang sudah ada.
+2. Buka [[Palet perintah]] dan jalankan **Perekam suara: Mulai merekam suara**.
+3. Untuk menghentikan perekaman dan menambahkannya ke catatan Anda, jalankan **Perekam suara: Hentikan merekam suara**.
 
-Obsidian menyimpan berkas perekaman suara ke vault Anda dan [[Menyematkan berkas|menyematkannya]] pada ujung dari catatan yang sedang aktif.
+Obsidian menyimpan file audio yang direkam ke vault Anda dan [[Sematkan file|menyematkannya]] di akhir catatan yang aktif.
 
-> **Catatan:** Rekaman suara tetap ada pada vault Anda bahkan saat Anda menghapusnya dari catatan Anda. Jika Anda ingin menghapus rekaman dari komputer Anda, Anda dapat menggunakan [[Penjelajah berkas]] untuk menghapus berkas.
+> [!note] Catatan
+> Rekaman audio tetap ada di vault Anda bahkan setelah Anda menghapusnya dari catatan. Jika Anda ingin menghapus rekaman dari komputer Anda, Anda dapat menggunakan [[Penjelajah berkas]] untuk menghapus file tersebut.

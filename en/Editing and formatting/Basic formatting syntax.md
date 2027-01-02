@@ -149,6 +149,23 @@ Formatting can be forced to display in plain text by adding a backslash `\` in f
 \**This line will be italic and show the asterisks*\*
 ```
 
+### Highlight colors
+
+Highlights support six colors. Add a color emoji immediately after the opening `==`:
+
+| Color  | Example               |
+| ------ | --------------------- |
+| Red    | `==🔴Important==`     |
+| Orange | `==🟠Follow up==`     |
+| Yellow | `==🟡Remember this==` |
+| Green  | `==🟢Completed==`     |
+| Blue   | `==🔵Reference==`     |
+| Purple | `==🟣Idea==`          |
+
+Without a color emoji, the highlight uses your theme's default highlight color.
+
+You can also choose a color from the formatting menu. Typing `==` in the editor suggests highlight colors. In [[Views and editing mode#Live Preview|Live Preview]], placing the cursor inside a highlight shows a color swatch. Select the swatch to change the color.
+
 ## Internal links
 
 Obsidian supports two formats for [[internal links]] between notes:
@@ -208,7 +225,7 @@ If you only specify the width, the image scales according to its original aspect
 ![Engelbart|100](https://history-computer.com/ModernComputer/Basis/images/Engelbart.jpg)
 ```
 
-> [!tip]-
+> [!tip]- Tip
 > If you want to add an image from inside your vault, you can also [[Embed files#Embed an image in a note|embed an image in a note]].
 
 ## Quotes
@@ -225,7 +242,7 @@ You can quote text by adding a `>` symbols before the text.
 
 \- Doug Engelbart, 1961
 
-> [!tip]-
+> [!tip]- Tip
 > You can turn your quote into a [[Callouts|callout]] by adding `[!info]` as the first line in a quote.
 
 ## Lists
@@ -291,7 +308,7 @@ To create a task list, start each list item with a hyphen and space followed by 
 
 You can toggle a task in Reading view by selecting the checkbox.
 
-> [!tip]-
+> [!tip]- Tip
 > You can use any character inside the brackets to mark it as complete.
 >
 > ```md
@@ -374,7 +391,7 @@ If you want to put backticks in an inline code block, surround it with double ba
 
 ### Code blocks
 
-To format code as a block, enclose it with three backticks or three tildes.
+To format code as a block, enclose it with three or more backticks or three or more tildes.
 
 ~~~
 `````
@@ -470,12 +487,16 @@ You can also inline footnotes in a sentence. Note that the caret goes outside th
 You can also use inline footnotes. ^[This is an inline footnote.]
 ```
 
-> [!note]
+> [!note] Note
 > Inline footnotes only work in reading view, not in Live Preview.
+
+Use the [[Footnotes view]] to see all footnotes in a note.
 
 ## Comments
 
 You can add comments by wrapping text with `%%`. Comments are only visible in Editing view.
+
+The `%%` syntax is specific to Obsidian. To hide text in other apps, use an HTML comment, `<!-- -->`. See [[Obsidian Flavored Markdown]] for how Obsidian syntax differs from standard Markdown.
 
 ```md
 This is an %%inline%% comment.
@@ -486,6 +507,20 @@ This is a block comment.
 Block comments can span multiple lines.
 %%
 ```
+
+An inline comment can appear anywhere in a line, including in a heading, a list item, or bold text.
+
+A block comment starts when a line begins with `%%`, and ends at the next `%%`. A block comment can include blank lines and Markdown, such as headings and lists. Obsidian hides all of it in Reading view.
+
+Text after the closing `%%` stays visible, and Obsidian renders its Markdown. For example, `%%comment%% _italic_` leaves only the word _italic_, in italics.
+
+> [!warning]+ Close every block comment
+> If you start a block comment and never close it, Reading view hides the rest of the note.
+
+> [!info]+ Keep comment markers simple
+> Keep both markers of an inline comment on one line, and start a block comment at the beginning of a line.
+
+To show `%%` as text, put it in a code span, or add a backslash before each marker.
 
 ## Escaping Markdown Syntax
 

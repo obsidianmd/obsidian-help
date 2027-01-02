@@ -4,6 +4,7 @@ aliases:
   - Advanced topics/Using obsidian URI
   - Concepts/Obsidian URI
   - Extending Obsidian/Obsidian URI
+description: Use Obsidian URI to open notes, create notes, and trigger other actions in Obsidian from other apps and scripts.
 permalink: uri
 ---
 Obsidian URI is a custom URI protocol supported by Obsidian that lets you trigger various actions, such as opening a note or creating a note. Obsidian URI enables automation and cross-app workflows.
@@ -21,8 +22,10 @@ The `action` parameter is the action that you would like to perform. Available a
 - `open` to open a note.
 - `new` to create or add to an existing note.
 - `daily` to create or open your daily note.
+- `unique` to create a new unique note.
 - `search` to open a search.
 - `choose-vault` to open the vault manager.
+- `capture` to open Quick capture (Mobile only).
 
 > [!warning] Encoding
 > Ensure that your values are properly URI encoded. For example, forward slash characters `/` must be encoded as `%2F` and space characters must be encoded as `%20`.
@@ -48,6 +51,16 @@ The `open` action opens an Obsidian vault, or opens a file within that vault.
 > [!tip] Open a heading or block
 > With proper URI encoding, you can navigate to a heading or block within a note. `Note%23Heading` would navigate to the heading called "Heading", whereas `Note%23%5EBlock` would navigate to the block called "Block".
 
+### Copy an Obsidian URL
+
+Obsidian can build an `open` URI for the active note, so you don't have to write it yourself. The app calls this an Obsidian URL. It includes the vault name and the path to the note.
+
+You can copy the Obsidian URL in any of these ways.
+
+- In the [[Command palette]], select **Copy Obsidian URL for current file**.
+- In the note, select **More options** ![[lucide-more-horizontal.svg#icon]], and then select **Copy path → as Obsidian URL**. See [[More options menu]].
+- On desktop, right-click a file in the [[File explorer]], and then select **Copy path → as Obsidian URL**.
+
 ### Parameters
 
 - `vault` can be either the vault name or the vault ID[^1].
@@ -56,8 +69,6 @@ The `open` action opens an Obsidian vault, or opens a file within that vault.
   - Using this parameter will override both `vault` and `file`.
   - This will cause the app to search for the most specific vault which contains the specified file path.
   - Then the rest of the path replaces the `file` parameter.
-- `prepend` will add to the top of the file and attempt to merge properties.
-- `append` will add to the end of the file and also attempt to merge properties.
 - `paneType` (optional) determines where the note will be opened in the UI.
   - if not present, the last active tab is replaced.
   - `paneType=tab` open in a new tab.
@@ -74,6 +85,8 @@ The `new` action, creates a new note in the vault, optionally with some content.
   This opens the vault `my vault`, and creates a new note called `my note`.
 - `obsidian://new?vault=my%20vault&file=path%2Fto%2Fmy%20note`
   This opens the vault `my vault`, and creates a new note at `path/to/my note`.
+- `obsidian://new?vault=my%20vault&file=my%20note&append=true&heading=Tasks&content=Buy%20milk`
+  This opens the vault `my vault`, and adds `Buy milk` to the end of the `Tasks` section in `my note`.
 
 ### Parameters
 
@@ -85,8 +98,14 @@ The `new` action, creates a new note in the vault, optionally with some content.
 - `content` (optional) the contents of the note.
 - `clipboard` (optional) use of the contents of the clipboard instead of specifying `content`.
 - `silent` (optional) include this parameter if you don't want to open the new note.
-- `append` (optional) include this parameter to append to an existing file if one exists.
-- `overwrite` (optional) overwrite an existing file if one exists, but only if `append` isn't set.
+- `append` (optional) include this parameter to append to an existing file if one exists, merging any properties.
+- `prepend` (optional) include this parameter to prepend to an existing file if one exists, merging any properties.
+- `heading` (optional) add the content to the section under this heading instead of the whole file. Requires `append` or `prepend`.
+- `spacing` (optional) how the content is separated from the existing content. Requires `append` or `prepend`.
+  - `spacing=auto` (default) leaves a blank line between them.
+  - `spacing=newline` starts the content on a new line.
+  - `spacing=inline` adds the content without a line break.
+- `overwrite` (optional) overwrite an existing file if one exists, but only if neither `append` nor `prepend` is set.
 - `x-success` (optional) see [[#Use x-callback-url parameters]].
 
 ## Create or open daily note
@@ -97,10 +116,31 @@ The `daily` action creates or opens your daily note. The [[Daily notes]] plugin 
 
 - `obsidian://daily?vault=my%20vault`
   This opens the vault `my vault`, and creates or opens the daily note.
+- `obsidian://daily?vault=my%20vault&append=true&heading=Log&content=Called%20Sam`
+  This opens the vault `my vault`, and adds `Called Sam` to the end of the `Log` section in the daily note.
 
 ### Parameters
 
 The `daily` action accepts the same parameters as the `new` action.
+
+## Unique Note
+
+The `unique` action creates a new unique note in the vault. The [[Plugins/Unique note creator|Unique note creator]] plugin must be enabled.
+
+### Examples
+
+- `obsidian://unique?vault=my%20vault`
+  This opens the vault `my vault`, and creates a new unique note.
+- - `obsidian://unique?vault=my%20vault&content=Hello%20World`
+  This opens the vault `my vault`, and creates a new unique note with the content `Hello World`.
+
+### Parameters
+
+- `vault` can be either the vault name, or the vault ID[^1]. Same as action `open`.
+- `paneType` (optional) determines where the note will be opened in the UI. Same as action `open`.
+- `content` (optional) the contents of the note.
+- `clipboard` (optional) use of the contents of the clipboard instead of specifying `content`.
+- `x-success` (optional) see [[#Use x-callback-url parameters]].
 
 ## Open search
 
@@ -125,6 +165,29 @@ The `choose-vault` action opens the [[Manage vaults|vault manager]].
 ### Examples
 
 - `obsidian://choose-vault`
+
+## Quick capture
+
+The `capture` action opens [[Quick capture]] on mobile. Requires iOS or iPadOS 26 or later, or Android 8.0 or later.
+
+### Examples
+
+- `obsidian://capture`
+  This opens Quick capture for text capture using your last-used capture location.
+- `obsidian://capture?type=text&location=Inbox`
+  This opens Quick capture for text capture to the capture location named `Inbox`.
+- `obsidian://capture?type=voice&location=Daily%20Notes`
+  This opens Quick capture and starts voice capture to the capture location named `Daily Notes`.
+- `obsidian://capture?type=showNewLocation`
+  This opens Quick capture directly to the new capture location form.
+
+### Parameters
+
+- `type` (optional) determines the capture mode.
+  - `type=text` (default) opens text capture.
+  - `type=voice` opens voice capture and starts recording.
+  - `type=showNewLocation` opens the new capture location form.
+- `location` (optional) the name of a saved capture location. Ignored when `type=showNewLocation`.
 
 ## Integrate with Hook
 

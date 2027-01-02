@@ -1,33 +1,101 @@
-Il plugin Modelli consente di inserire rapidamente frammenti di testo nella nota corrente.
+---
+permalink: plugins/templates
+cssclasses:
+  - soft-embed
+publish: true
+mobile: true
+description: Modelli è un plugin principale che consente di inserire frammenti di testo predefiniti nella nota attiva.
+aliases:
+  - Templates
+---
+Modelli è un [[Plugin principali|plugin principale]] che consente di inserire frammenti di testo predefiniti nella nota attiva.
 
-### Impostare la cartella dei modelli
+## Impostare la cartella dei modelli
 
-I modelli sono semplicemente note in formato Markdown, come tutto il resto in Obsidian.
+1. Nell'angolo in basso a sinistra, selezionare **[[Impostazioni]]** ![[lucide-cog.svg#icon]].
+2. In **Plugin principali → Modelli → Posizione cartella dei modelli**, inserire la cartella contenente i modelli.
 
-Per definire file come modelli, inserirli in una cartella e impostare quella cartella in Impostazioni → Modelli → "Posizione cartella dei modelli" dopo aver abilitato il plugin.
+## Variabili dei modelli
 
-### Inserire modelli
+È possibile aggiungere informazioni dinamiche ai modelli utilizzando le _variabili dei modelli_. Quando si inserisce un modello contenente una variabile, Modelli la sostituisce con il valore corrispondente.
 
-Dopo aver impostato la posizione della cartella, utilizzare l'apposita icona della barra degli strumenti per inserire un modello. Come sempre, è possibile impostare un tasto di scelta rapida per questa opzione o utilizzare il Riquadro comandi per accedervi.
+| Variabile   | Descrizione                                                   |
+|-------------|---------------------------------------------------------------|
+| `{{title}}` | Titolo della nota attiva.                                     |
+| `{{date}}`  | La data odierna. **Formato predefinito:** `YYYY-MM-DD`.       |
+| `{{time}}`  | L'ora corrente. **Formato predefinito:** `HH:mm`.             |
 
-Il frammento di modello verrà inserito nella posizione corrente del cursore, il testo speciale verrà sostituito dai valori correnti al momento dell'inserimento (vedi sotto).
+Sia `{{date}}` che `{{time}}` consentono di modificare il formato predefinito utilizzando una _stringa di formato_.
 
-### Inserire data e ora
+Per impostare una stringa di formato, aggiungere i due punti (`:`) seguiti da una stringa di [token di formato Moment.js](https://momentjs.com/docs/#/displaying/format/), ad esempio `{{date:YYYY-MM-DD}}`.
 
-Dalle impostazioni del plugin Modelli, è possibile impostare i formati per data e ora.
+È possibile usare `{{date}}` e `{{time}}` con le stringhe di formato allo stesso modo, ad esempio `{{time:YYYY-MM-DD}}`.
 
-Dopo aver impostato questi formati, le stringhe `{{date}}` e `{{time}}` nei modelli, verranno sostituite da data e ora correnti al momento dell'inserimento.
+È possibile modificare i formati predefiniti di data e ora in **[[Impostazioni]] → Plugin principali → Modelli → Formato data** e **[[Impostazioni]] → Plugin principali → Modelli → Formato ora**. ^template-settings-date-time-formatting
 
-Per la documentazione sul formato della sintassi, [vedere qui](https://momentjs.com/docs/#/displaying/format/).
+> [!tip]- Usare le variabili di data e ora in altri plugin
+> È possibile utilizzare le variabili dei modelli `{{date}}` e `{{time}}` anche nei plugin [[Note del giorno]] e [[Note univoche]].
 
-_Suggerimento: per avere due formati di date o due formati di ore, si può usare `{{time}}` come un secondo `{{date}}`, o `{{date}}` come un secondo `{{time}}`._
+## Creare un modello
 
-### Formati una tantum
+Nella [[#Impostare la cartella dei modelli|cartella dei modelli]], [[Gestisci le note#Creare una nuova nota|creare una nota]] contenente il testo che si desidera far apparire quando si utilizza il modello. È possibile usare le [[#Variabili dei modelli|variabili dei modelli]] per il testo dinamico come la data corrente.
 
-Oltre a `{{date}}` e `{{time}}`, i quali funzioneranno in ogni modello, è possibile scrivere `{{date:YYYY-MM-DD}}` per inserire una data con un certo formato solo una volta. Il formato `{{date}}` verrà sovrascritto. Ciò che si trova dopo i `:` sarà considerato parte del formato.
+Ad esempio, ecco un modello per appunti di studio:
 
-`{{time:HH:mm}}` funziona in modo simile.
+```markdown
+---
+topic: 
+date: "{{date}}"
+course: 
+tags:
+  - studies
+---
 
-### Utilizzare formati di data personalizzati altrove
+# {{title}}
 
-Attualmente, i formati delle date come `{{date:YYYY-MM-DD}}` e `{{time:HH:mm}}` funzionano anche nei modelli dei plugin [[Note del giorno]] e [[Prefissi Zettelkasten]]. Mentre i formati `{{date}}` e `{{time}}` non sono ancora disponibili.
+## Concetti chiave
+
+
+## Dettagli importanti
+
+
+## Esempi
+
+
+## Domande
+- 
+
+## Riepilogo
+
+
+## Argomenti correlati
+- [[]]
+```
+
+> [!warning]+ Modificare i modelli in modalità sorgente
+> In [[Viste e modalità di modifica#Anteprima dal vivo|Anteprima dinamica]], il pannello **Proprietà nel documento** può sovrascrivere le variabili dei modelli che non hanno virgolette.
+>
+> Per evitare questo problema, modificare i modelli in [[Viste e modalità di modifica#Modalità sorgente|modalità sorgente]], oppure impostare **[[Impostazioni]] → Editor → [[Impostazioni#Proprietà nel documento|Proprietà nel documento]]** su **Codice sorgente**.
+
+## Inserire un modello nella nota attiva
+
+> [!todo] [[#Impostare la cartella dei modelli]] prima di inserire un modello. Il comando **Inserisci modello** compare solo se la cartella è stata impostata e si sta modificando una nota.
+
+1. Aprire il [[Riquadro comandi]] ed eseguire **Modelli: Inserisci modello**.
+2. Selezionare il modello da inserire nella posizione del cursore nella nota attiva.
+
+Per inserire i modelli con una scorciatoia da tastiera, [[Tasti di scelta rapida#Impostare una scorciatoia da tastiera|impostare una scorciatoia da tastiera]] per `Modelli: Inserisci modello`.
+
+Il contenuto del modello viene inserito nella posizione corrente del cursore. Se il cursore non si trova nel corpo della nota, il contenuto viene inserito nell'ultima posizione del cursore.
+
+Per creare ogni nuova nota a partire dallo stesso modello, impostare un [[Impostazioni#Modello predefinito per le nuove note|modello predefinito per le nuove note]].
+
+### Proprietà dei modelli
+
+![[Proprietà#^templates-properties]]
+
+## Inserire la data e l'ora correnti nella nota attiva
+
+Usare i comandi `Modelli: Inserisci data attuale` e `Modelli: Inserisci ora attuale` per inserire la data e l'ora correnti nella posizione attuale del cursore. Come il comando `Inserisci modello`, è possibile eseguirli anche con il riquadro comandi o una scorciatoia da tastiera personalizzata.
+
+La data e l'ora inserite utilizzano la [[#^template-settings-date-time-formatting|formattazione impostata nelle impostazioni del plugin]].

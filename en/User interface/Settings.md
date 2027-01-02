@@ -13,17 +13,17 @@ Settings allow you to customize your Obsidian experience. Configure general opti
 
 ### Desktop
 
-In the [[Sidebar#Open hidden sidebars|left sidebar]], select **[[Settings]]** ( ![[lucide-cog.svg#icon]] ). You can also open Settings with the [[Command palette]].
+In the [[Sidebar#Open hidden sidebars|sidebar]], select **[[Settings]]** ![[lucide-cog.svg#icon]]. You can also open Settings with the [[Command palette]].
 
 ### Mobile
 
-In the left sidebar, select **[[Settings]]** ( ![[lucide-cog.svg#icon]] ).
+In the sidebar, select **[[Settings]]** ![[lucide-cog.svg#icon]]. Settings open in a sheet over the app. 
 
 ## Settings organization
 
 Settings are organized into the following categories:
 
-- **Options** — Core application settings including [[#General]], [[#Editor]], [[#Files and links]], [[#Appearance]], and [[#Hotkeys]].
+- **Options** — Core application settings including [[#General]], [[#Editor]], [[#Files and links]], [[#Appearance]], [[#Interface]], and [[#Hotkeys]].
 - **[[Core plugins]]** — Built-in plugins that come with Obsidian.
 - **[[Community plugins]]** — Third-party plugins installed from the community.
 
@@ -70,11 +70,24 @@ View your Catalyst license status. If you have an active [[Catalyst license]], y
 
 If you support [Obsidian for work](<https://obsidian.md/blog/free-for-work/>), select **Activate** to enter a commercial license key, or select **[Purchase](https://obsidian.md/account/commercial)** to buy a license. Select **[[Commercial license|Learn more]]** for information about Commercial licenses.
 
+### Formats
+
+Choose how dates and times appear throughout the app, such as in date [[Properties|properties]].
+
+- **Date format** — How dates are displayed. By default, dates follow your system's region.
+- **First day of week** — The day weeks start on in calendars. Desktop only, because mobile uses the system's date picker.
+- **24-hour time** — Show times as `14:00` instead of `2:00 PM`.
+- **Digits** — The digits used in daily note names, templates, and other formatted dates. This setting appears when your language has its own digits, such as Arabic or Bengali.
+
 ### Advanced
 
 #### Notify if startup takes longer than expected
 
-When enabled, Obsidian displays a notification if startup is unusually slow. The notification includes diagnostic information about what's causing the delay. Select the timer icon ( ![[lucide-timer.svg#icon]] ) next to this setting to [[Help and support#Check startup time|check your startup time]].
+When enabled, Obsidian displays a notification if startup is unusually slow. The notification includes diagnostic information about what's causing the delay. Select the timer icon ![[lucide-timer.svg#icon]] next to this setting to [[Help and support#Check startup time|check your startup time]].
+
+#### Hardware acceleration
+
+Turns on Hardware Acceleration, which uses your GPU to make Obsidian smoother. If you turn this off, app performance can be severely degraded but may solve some rare issues.
 
 ## Editor
 
@@ -86,17 +99,21 @@ When you open a link in a new tab, switch to it immediately.
 
 ### Default view for new tabs
 
-The default view that a new Markdown file tab gets opened in. Choose between [[Views and editing mode#Reading view|Reading view]] or [[Views and editing mode#Editing view|Editing view]].
+The default view that a new Markdown file tab gets opened in. Options include:
 
-### Default editing mode
-
-The default editing mode a new tab will start with. Choose between [[Views and editing mode#Live Preview|Live preview]] or [[Views and editing mode#Source mode|Source mode]].
+- **Read** — Shows the note without Markdown syntax. See [[Views and editing mode#Reading view|Reading view]].
+- **Edit** — Formats Markdown as you type. See [[Views and editing mode#Live Preview|Live Preview]].
+- **Source** — Shows all Markdown syntax. See [[Views and editing mode#Source mode|Source mode]].
 
 ### Show editing mode in status bar
 
 Show the editing mode toggle in the [[Status bar|status bar]].
 
 ### Display
+
+#### Inline title
+
+Displays the filename as an editable title inline with the file contents. The inline title acts as a heading within Obsidian but does not add a heading to your note.
 
 #### Readable line length
 
@@ -190,6 +207,12 @@ Where newly created notes are placed. Options include:
 - **Same folder as current file** — Notes are created in the same folder as the currently active note.
 - **In the folder specified below** — Notes are created in a specific folder you choose.
 
+This setting doesn't apply when an [[Internal links|internal link]] includes a folder path. For example, creating `[[Projects/Three laws of motion]]` creates the note in the `Projects` folder relative to the vault root.
+
+### Default template for new notes
+
+Choose a note whose contents are added to every blank note you create, such as from **New note**, the File explorer, Canvas, or a link to a note that doesn't exist yet. [[Daily notes]] and [[Unique note creator|unique notes]] use their own templates.
+
 ### Default location for new attachments
 
 Where newly added [[Attachments|attachments]] are placed. Options include:
@@ -271,7 +294,7 @@ Choose the accent color used throughout the app. Select the color picker or rese
 
 ### Themes
 
-Manage installed [[Themes|themes]] and browse community themes. Select **Manage** to view and install themes. The dropdown shows your currently active theme. The folder icon ( ![[lucide-folder-open.svg#icon]] ) opens the themes folder in your [[Configuration folder|configuration folder]].
+Manage installed [[Themes|themes]] and browse community themes. Select **Manage** to view and install themes. The dropdown shows your currently active theme. The folder icon ![[lucide-folder-open.svg#icon]] opens the themes folder in your [[Configuration folder|configuration folder]].
 
 ### Current community themes
 
@@ -293,32 +316,76 @@ Set font for places like code blocks and frontmatter. Select **Manage** to choos
 
 #### Font size
 
-Font size in pixels that affects editing and reading views. Adjust using the slider.
+Font size in pixels that affects editing and reading views. Select **−** or **+** to change it.
+
+Font size is saved separately on each device and does not sync through [[Introduction to Obsidian Sync|Obsidian Sync]]. On mobile, text and interface elements also scale with your system's preferred text size, including accessibility sizes.
 
 #### Quick font size adjustment
 
-Adjust the font size using `Ctrl+Scroll` (Windows/Linux) or `Cmd+Scroll` (macOS), or using the trackpad pinch-zoom gesture.
+Adjust the font size using `Ctrl+Scroll` (Windows/Linux) or `Cmd+Scroll` (macOS), or using the trackpad pinch-zoom gesture. You can also use **Increase font size** and **Decrease font size** in the [[Command palette]], or assign them [[Hotkeys|keyboard shortcuts]].
 
-### Interface
+### Advanced
 
-#### Show inline title
+#### Custom app icon
 
-Displays the filename as an editable title inline with the file contents. The inline title acts as a heading within Obsidian but does not add a heading to your note.
+Set a custom icon for the app. Select **Choose** to pick an icon file (`.icns`, `.ico`, `.png`, or `.svg`). Learn more about [[Appearance#Custom app icon|custom app icons]].
 
-#### Show tab title bar
+#### Translucent window
+
+Turn on translucency effect to enhance a sense of depth. Best used with dark mode. Not supported on Linux.
+
+> [!info]+ macOS only
+> This feature is primarily designed for macOS. Learn more about [[Appearance#Translucency|translucency]].
+
+### CSS snippets
+
+Manage and view [[CSS snippets|CSS snippets]] stored in your vault. CSS Snippets are stored in `/vault/.obsidian/snippets/`. Select the refresh icon to reload snippets, or the folder icon ![[lucide-folder-open.svg#icon]] to open the snippets folder.
+
+## Interface
+
+The Interface page contains settings for the parts of the app around your notes.
+
+### Show tab title bar
 
 Display the header at the top of every tab.
 
-#### Show ribbon
+### Show ribbon
 
-Display vertical toolbar on the side of the window. Learn more about the [[Ribbon|ribbon]].
+Display vertical toolbar on the side of the window. New vaults hide the ribbon. Learn more about the [[Ribbon|ribbon]].
 
-#### Ribbon menu configuration
+### Ribbon menu configuration
 
-Configure what commands appear in the ribbon menu. Select **Manage** to customize.
+Configure the commands that appear in the ribbon menu. This setting appears on tablets, and on desktop when **Show ribbon** is on. See [[Ribbon#Customize the ribbon|Customize the ribbon]].
 
-> [!info]+ Mobile ribbon configuration
-> On mobile, ribbon customization works differently. See [[Ribbon#Mobile|Ribbon customization on mobile]] for details.
+### Mobile
+
+#### Native interface
+
+Use your system's own buttons, menus, and dialogs. On by default on phones with iOS 26 or Android 12 and later. Learn more about the [[Mobile app#Native interface|native interface]].
+
+#### Full screen
+
+Automatically hide interface elements while reading. Phones only.
+
+#### Floating navigation
+
+Navigation buttons float over the content instead of being anchored. With the native interface, they always float, so this setting is hidden.
+
+#### Navigation
+
+Choose the buttons along the bottom of the screen. Available on phones with **Native interface** on, except iPhone Duo. Learn how to [[Navigation#Navigation bar|customize the navigation bar]].
+
+#### Editor toolbar
+
+Choose the buttons above the keyboard. Learn how to [[Keyboard#Customize the editor toolbar|customize the editor toolbar]].
+
+#### Editor commands
+
+Choose the commands listed first under **Commands** in the editor toolbar. Learn how to [[Keyboard#Customize the command list|customize the command list]].
+
+#### Pull-down command
+
+Choose the command that runs when you pull down from the top of the screen. Learn more about the [[Mobile app#Pull-down command|pull-down command]].
 
 ### Advanced
 
@@ -338,24 +405,9 @@ Determines the styling of the title bar of Obsidian windows. Requires a full res
 - **Native frame** — Uses your operating system's default window frame.
 - **Hidden frame** — Hides the title bar completely.
 
-#### Custom app icon
+#### Open settings in new window
 
-Set a custom icon for the app. Select **Choose** to pick an icon file (`.icns`, `.ico`, `.png`, or `.svg`). Learn more about [[Appearance#Custom app icon|custom app icons]].
-
-#### Translucent window
-
-Turn on translucency effect to enhance a sense of depth. Best used with dark mode. Not supported on Linux.
-
-> [!info]+ macOS only
-> This feature is primarily designed for macOS. Learn more about [[Appearance#Translucency|translucency]].
-
-#### Hardware acceleration
-
-Turns on Hardware Acceleration, which uses your GPU to make Obsidian smoother. If you turn this off, app performance can be severely degraded but may solve some rare issues. 
-
-### CSS snippets
-
-Manage and view [[CSS snippets|CSS snippets]] stored in your vault. CSS Snippets are stored in `/vault/.obsidian/snippets/`. Select the refresh icon to reload snippets, or the folder icon ( ![[lucide-folder-open.svg#icon]] ) to open the snippets folder.
+Open settings in its own window instead of embedded in the app.
 
 ## Hotkeys
 
@@ -367,7 +419,7 @@ Use the search bar to filter commands, and select the filter icon to show only c
 
 [[Core plugins]] are built-in plugins that come with Obsidian. Each plugin adds specific functionality to the app.
 
-To enable or disable a core plugin, select the toggle next to the plugin name. Select the plus ( ![[lucide-plus-circle.svg#icon]] ) icon to view the [[Hotkeys]] for the plugin. Select the settings ( ![[lucide-settings.svg#icon]] ) icon to open the plugin's settings page.
+To enable or disable a core plugin, select the toggle next to the plugin name. Select the plus ![[lucide-plus-circle.svg#icon]] icon to view the [[Hotkeys]] for the plugin. Select the settings ![[lucide-settings.svg#icon]] icon to open the plugin's settings page.
 
 Use the search bar to filter plugins by name.
 

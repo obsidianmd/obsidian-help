@@ -1,0 +1,379 @@
+[heading.import/Create an Airtable personal access token]
+original=Create an Airtable personal access token
+translation=Creează un token de acces personal Airtable
+
+[heading.import/Import your Airtable data]
+original=Import your Airtable data
+translation=Importă datele tale Airtable
+
+[heading.import/Import options]
+original=Import options
+translation=Opțiuni de import
+
+[heading.import/Configure how Airtable fields are imported]
+original=Configure how Airtable fields are imported
+translation=Configurează cum sunt importate câmpurile Airtable
+
+[heading.import/What gets imported]
+original=What gets imported
+translation=Ce se importă
+
+[heading.import/Limitations]
+original=Limitations
+translation=Limitări
+
+[heading.import/Before you start]
+original=Before you start
+translation=Înainte de a începe
+
+[heading.import/Import your Logseq graph]
+original=Import your Logseq graph
+translation=Importă graful tău Logseq
+
+[heading.import/Settings]
+original=Settings
+translation=Setări
+
+[heading.import/Journals]
+original=Journals
+translation=Jurnale
+
+[heading.import/Flatten outlines]
+original=Flatten outlines
+translation=Aplatizează structurile ierarhice
+
+[heading.import/Preserve incompatible data]
+original=Preserve incompatible data
+translation=Păstrează datele incompatibile
+
+[heading.import/Templates]
+original=Templates
+translation=Șabloane
+
+[heading.import/Troubleshooting]
+original=Troubleshooting
+translation=Depanare
+
+[heading.import/Locate your note files]
+original=Locate your note files
+translation=Localizează fișierele cu notițe
+
+[heading.import/Import your Tomboy or Gnote notes]
+original=Import your Tomboy or Gnote notes
+translation=Importă notițele din Tomboy sau Gnote
+
+[heading.import/Edit the import template]
+original=Edit the import template
+translation=Editează șablonul de import
+
+[heading.import/Preview results]
+original=Preview results
+translation=Previzualizează rezultatele
+
+[heading.import/Template syntax]
+original=Template syntax
+translation=Sintaxa șabloanelor
+
+[heading.import/Variables]
+original=Variables
+translation=Variabile
+
+[heading.import/Source values for properties]
+original=Source values for properties
+translation=Valorile sursei pentru proprietăți
+
+[heading.import/Example template]
+original=Example template
+translation=Exemplu de șablon
+
+[heading.import/Export your notes from Samsung Notes]
+original=Export your notes from Samsung Notes
+translation=Exportă notițele din Samsung Notes
+
+[heading.import/Import your Samsung Notes data into Obsidian]
+original=Import your Samsung Notes data into Obsidian
+translation=Importă datele din Samsung Notes în Obsidian
+
+[heading.community-directory/Header]
+original=Header
+translation=Antet
+
+[heading.community-directory/Overview]
+original=Overview
+translation=Prezentare generală
+
+[heading.community-directory/Scorecard]
+original=Scorecard
+translation=Fișă de evaluare
+
+[heading.community-directory/Updates]
+original=Updates
+translation=Actualizări
+
+[heading.community-directory/Sidebar]
+original=Sidebar
+translation=Bara laterală
+
+[heading.community-directory/Frequently asked questions]
+original=Frequently asked questions
+translation=Întrebări frecvente
+
+[heading.bases/Group cards into columns]
+original=Group cards into columns
+translation=Grupează cardurile în coloane
+
+[heading.bases/Work with cards and columns]
+original=Work with cards and columns
+translation=Lucrează cu carduri și coloane
+
+[heading.bases/Settings]
+original=Settings
+translation=Setări
+
+[heading.bases/Hide empty columns]
+original=Hide empty columns
+translation=Ascunde coloanele goale
+
+[heading.bases/Column width]
+original=Column width
+translation=Lățimea coloanei
+
+[heading.bases/Image property]
+original=Image property
+translation=Proprietate imagine
+
+[heading.bases/Image fit]
+original=Image fit
+translation=Încadrare imagine
+
+[heading.bases/Image aspect ratio]
+original=Image aspect ratio
+translation=Raport de aspect imagine
+
+[heading.more-options-menu/Open the menu]
+original=Open the menu
+translation=Deschide meniul
+
+[heading.more-options-menu/View and layout]
+original=View and layout
+translation=Vizualizare și aspect
+
+[heading.more-options-menu/Manage the note]
+original=Manage the note
+translation=Gestionează notița
+
+[heading.more-options-menu/Find]
+original=Find
+translation=Căutare
+
+[heading.more-options-menu/Paths, history, and linked views]
+original=Paths, history, and linked views
+translation=Căi, istoric și vizualizări legate
+
+[heading.more-options-menu/Your computer]
+original=Your computer
+translation=Computerul tău
+
+[heading.more-options-menu/Tab menu]
+original=Tab menu
+translation=Meniul filei
+
+[heading.more-options-menu/Mobile]
+original=Mobile
+translation=Mobil
+
+[heading.find-and-replace/Open find and replace]
+original=Open find and replace
+translation=Deschide căutare și înlocuire
+
+[heading.find-and-replace/Find matches]
+original=Find matches
+translation=Găsește potriviri
+
+[heading.find-and-replace/Replace matches]
+original=Replace matches
+translation=Înlocuiește potriviri
+
+[heading.pdf/Open a PDF]
+original=Open a PDF
+translation=Deschide un PDF
+
+[heading.pdf/Navigate a PDF]
+original=Navigate a PDF
+translation=Navighează într-un PDF
+
+[heading.pdf/Change how a PDF looks]
+original=Change how a PDF looks
+translation=Schimbă aspectul unui PDF
+
+[heading.pdf/Search a PDF]
+original=Search a PDF
+translation=Caută într-un PDF
+
+[heading.pdf/Copy text from a PDF]
+original=Copy text from a PDF
+translation=Copiază text dintr-un PDF
+
+[heading.pdf/Embed a PDF]
+original=Embed a PDF
+translation=Încorporează un PDF
+
+[heading.pdf/Export a note to PDF]
+original=Export a note to PDF
+translation=Exportă o notiță ca PDF
+
+[heading.skills/Install]
+original=Install
+translation=Instalare
+
+[heading.skills/ChatGPT and Codex]
+original=ChatGPT and Codex
+translation=ChatGPT și Codex
+
+[heading.skills/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode și alți agenți
+
+[heading.skills/Included skills]
+original=Included skills
+translation=Abilități incluse
+
+[heading.skills/Requirements]
+original=Requirements
+translation=Cerințe
+
+[heading.skills/Privacy]
+original=Privacy
+translation=Confidențialitate
+
+[heading.connectors/Install]
+original=Install
+translation=Instalare
+
+[heading.connectors/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode și alți agenți
+
+[heading.connectors/Included skills]
+original=Included skills
+translation=Abilități incluse
+
+[heading.connectors/Requirements]
+original=Requirements
+translation=Cerințe
+
+[heading.connectors/Privacy]
+original=Privacy
+translation=Confidențialitate
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=Widgeturi
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=Captură vocală
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=Setări Captură vocală
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=Limbi acceptate
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=Widgeturi și plăcuțe Setări rapide
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=Destinații de captură
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=Șabloane pentru captură rapidă
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=Destinații
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=Personalizarea destinațiilor
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=Utilizarea unui șablon la partajare
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=Widgeturi pentru ecranul de blocare și Centrul de control
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=Widgeturi pentru ecranul de pornire
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=Personalizarea widgeturilor
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=Adaugă un widget
+
+[heading.keyboard/Editor toolbar]
+original=Editor toolbar
+translation=Bara de instrumente a editorului
+
+[heading.keyboard/Contextual options]
+original=Contextual options
+translation=Opțiuni contextuale
+
+[heading.keyboard/Customize the editor toolbar]
+original=Customize the editor toolbar
+translation=Personalizează bara de instrumente a editorului
+
+[heading.keyboard/Customize the command list]
+original=Customize the command list
+translation=Personalizează lista de comenzi
+
+[heading.keyboard/Switch keyboards]
+original=Switch keyboards
+translation=Comutare între tastaturi
+
+[heading.keyboard/Formatting keyboard]
+original=Formatting keyboard
+translation=Tastatura de formatare
+
+[heading.keyboard/Markdown Gamepad]
+original=Markdown Gamepad
+translation=Gamepad-ul Markdown
+
+[heading.keyboard/Select text]
+original=Select text
+translation=Selectează text
+
+[heading.keyboard/Edit tables]
+original=Edit tables
+translation=Editează tabele
+
+[heading.navigation/Header]
+original=Header
+translation=Antet
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=Bara de navigare
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=Bare laterale
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=Comutarea filelor
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=Comutatorul de file

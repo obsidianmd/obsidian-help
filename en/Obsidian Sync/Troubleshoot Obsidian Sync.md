@@ -45,13 +45,13 @@ Starting in Obsidian 1.9.7, you can choose how to handle conflicts. To configure
 When you use the "Create conflict file" option, Obsidian creates a new file with this naming pattern:
 
 ```
-original-note-name.sync-conflict-YYYYMMDD-HHMMSS.md
+original-note-name (Conflicted copy device-name YYYYMMDDHHMM).md
 ```
 
 For example, if a conflict happens in a note called `Meeting notes.md`, the conflict file might be named:
 
 ```
-Meeting notes.sync-conflict-20241128-143022.md
+Meeting notes (Conflicted copy MyMacBook2 202411281430).md
 ```
 
 The conflict file contains the changes from the device where the conflict was detected. The original file keeps the remote version. You can compare both files and manually merge the content.
@@ -95,4 +95,4 @@ Finally, this can happen when you restore a file on one device, but then it is r
 This issue is likely due to Google or Android Photos managing your attachments. To prevent the system from changing files received via Sync, add a `.nomedia` [file to your vault](https://support.google.com/android/thread/60342076/what-are-these-nomedia-files?hl=en) on your Android device.
 
 > [!tip]- Use a plugin
-> The community plugin [Android Nomedia](https://obsidian.md/plugins?id=android-nomedia) makes this easier. Install it on your Android phone. Note that `.nomedia` files are not synced across devices through Obsidian Sync.
+> The community plugin [Android Nomedia](https://community.obsidian.md/plugins/android-nomedia) makes this easier. Install it on your Android phone. Note that `.nomedia` files are not synced across devices through Obsidian Sync.

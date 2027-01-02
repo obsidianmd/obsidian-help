@@ -1,67 +1,247 @@
-Los nombres no se enumeran por cantidad de contribución, sino alfabéticamente (¡o al menos lo intentamos!).
+---
+permalink: credits
+---
+Los nombres no están listados por cantidad de contribución, sino alfabéticamente (¡o al menos lo intentamos!).
 
-### Equipo de desarrollo
+## Equipo principal
 
-- Licat (Shida Li)<span class='flair mod-pop'>Obsidian office cat</span>
-- Silver (Erica Xu)<span class='flair mod-pop'>Team Little Silvers</span>
+El equipo principal que construye y mantiene Obsidian.
 
-### Moderadores
+- codedmart (Brandon Martin)
+- dharam (Dharam Kapila)
+- kepano ([Steph Ango](https://stephanango.com/))
+- Licat (Shida Li)
+- liam ([Liam Cain](https://liamca.in/)) <span class='flair'>Maker of Calendar</span> <span class='flair'>Plugin API Master</span> <span class='flair'>Volcano Veteran</span>
+- Silver ([Erica Xu](https://ericaxu.com))<span class='flair'>Team Little Silvers</span>
+- Sigrunixia ([Rebbecca Bishop](https://tenebrousdragon.com/home))<span class='flair'>Sorcerous Support Dragon</span> <span class='flair'>TTRPG Enthusiast</span>
+- tgrosinger ([Tony Grosinger](https://grosinger.net))
 
-- anthonyg ([Anthony Gold](https://www.anthonypgold.com/))<span class='flair mod-pop' style='background-color:#F1C40F;color:#000;'>Team Gold</span> <span class='flair mod-pop'>Think Tank</span>
-- argentum<span class='flair mod-pop'>Team Little Silvers</span> <span class='flair mod-pop'>Linux master</span> <span class='flair mod-pop'>Zotero master</span>
-- cotemaxime ([Maxime Côté](https://www.maximecote.me/))<span class='flair mod-pop'>Linux master</span>
-- death_au ([website](https://about.me/death.au))<span class='flair mod-pop'>the Magician</span> <span class='flair mod-pop' style='background-color:#F1C40F;color:#000;'>Team Gold</span>
-- Eleanor ([Eleanor Konik](https://eleanorkonik.com))<span class='flair mod-pop'>Halp Obsidian turned me into a dev</span>
-- koala<span class='flair mod-pop'>Extreme Bug Finder</span>
-- liam ([Liam Cain](https://liamca.in/)) <span class='flair mod-pop'>Maker of Calendar</span> <span class='flair mod-pop'>Plugin API Master</span> <span class='flair mod-pop'>Volcano Veteran</span>
-- mediapathic ([Steen Comer](http://mediapathic.net/))<span class='flair mod-pop'>Bad Cop</span>
-- nickmilo ([Nick Milo](https://publish.obsidian.md/lyt-kit/_START+HERE))<span class='flair mod-pop'>Mappy McMapster</span>
-- Reggie<span class='flair mod-pop' style='background-color:#0a8c28'>Go green or go home</span>
-- rigmarole ([Chris Lesage](http://rigmarolestudio.com))<span class='flair mod-pop'>Forum master</span>
-- ryanjamurphy ([Ryan](https://fulcra.design/) [J. A. Murphy](https://axle.design/))<span class='flair mod-pop'>That funny guy</span> <span class='flair mod-pop'>Apple Fanboy</span> <span class='flair mod-pop'>Forum master</span>
-- Sam Baron ([website](https://sambaron.coach/))<span class='flair mod-pop'>Think Tank</span> <span class='flair mod-pop'>Forum master</span>
-- Santi Younger ([website](https://santiyounger.com/))<span class='flair mod-pop'>Forum master</span>
-- WhiteNoise<span class='flair mod-pop'>Think Tank</span> <span class='flair mod-pop'>Zotero master</span> <span class='flair mod-pop'>Bug report exterminator</span>
-- Carl the Turtle<span class='flair mod-pop'>Online 24/7</span> <span class='flair mod-pop'>Easily triggered</span> <span class='flair mod-pop'>Good and pure</span> <span class='flair mod-pop' style='background-color:#0a8c28'>Go green or go home</span>
+## Colaboradores
 
-### Traductores
+Desarrolladores a tiempo parcial que ayudan a construir Obsidian.
 
-- Andrea Brandi (Italian)
-- bongudth (Vietnamese)
-- canzi-teacher, 蚕子 (Simplified Chinese)
-- Daniel Mathiot (French)
-- Diego Tres (Brazilian Portuguese)
-- Haitham Mohamed (Arabic)
-- Henrik Falk (Danish)
-- Joffrey Schroeder (French) 
-- JxhnnyUt8h (Russian)
-- k-andzhanovskii, Константин Анджановский (Russian)
-- lisachev, Сергей Лисачев (Russian)
-- mafsi, Patrick Danilevici (Romanian)
-- Manuel Arias Almada (Spanish)
-- Muhammad Mauli Mubassari (Indonesian)
-- Olivier Anthonioz (French) 
-- Sakvipubp Suy (Khmer)
-- smilorent, Silviu Lorenț (Romanian)
-- Solyta Teng (Khmer)
-- taksas, 中山 拓海 (Japanese)
-- VKondakoff, Валерий Кондаков (Russian)
-- yo-goto, ぱだわん (Japanese)
-- Zachary Shirmohammadli (Persian) 
+- cmptr (Aaron Bell)
+- mgmeyers ([Matthew Meyers](https://matthewmeye.rs/))
 
-### Constructores
+## Revisión de la comunidad
 
-- jstone for maintaining our builds on flathub
-- adamgibbins and ran-dall for maintaining our builds on homebrew
+Colaboradores en el proceso y herramientas de revisión de complementos/temas de la [Comunidad](https://community.obsidian.md/).
 
-### Documentación
+- Fevol <span class='flair'>Plugin API Journeyman</span><span class='flair'>Canonically Commentated</span>
+- mnaoumov ([Michael Naumov](https://mnaoumov.dev/))
+- saberzero1 ([Emile Bangma](https://emilebangma.com)) <span class='flair'>Quartz Quartermaster</span> <span class='flair'>ESLint Legislator</span>
+- Zachatoo ([Zach Young](https://zachyoung.dev/)) <span class='flair'>Templater Templar</span><span class='flair'>Board Gamer</span>
 
-La primera versión de la bóveda de ayuda fue escrita por Silver. Posteriormente, parte de ella fue escrita por [@mediapathic](http://mediapathic.net), con una gran ayuda de Reggie. También obtuvimos correcciones de los muchos pares de ojos en la comunidad de Discord y foros.
+## Moderación
 
-Ahora aceptamos solicitudes de extracción a la bóveda de ayuda en [our docs repo](https://github.com/obsidianmd/obsidian-docs/).
+Los moderadores gestionan el Foro de Obsidian, Discord y Reddit.
 
-##### Agregue su nombre
+- argentum<span class='flair'>Team Little Silvers</span> <span class='flair'>Linux master</span> <span class='flair'>Zotero master</span> ^a4b3a2
+- CawlinTeffid ([Colin Tedford](https://colintedford.com/)) <span class='flair'>embedded-search ambassador</span>
+- cotemaxime ([Maxime Côté](https://www.maximecote.me/))<span class='flair'>Linux master</span>
+- koala<span class='flair'>Extreme Bug Finder</span>
+- Leah ([Leah Ferguson](http://leahferguson.com))<span class='flair'>Roll for initiative!</span> <span class='flair'>Non-techy Apple geek</span>
+- rigmarole ([Chris Lesage](http://rigmarolestudio.com))<span class='flair'>Forum master</span>
+- Roam ([Roman Soriano](https://leftovers.blog/)) <span class='flair'>Not <i>that</i> one</span>
+- Trainbuffer <span class='flair'> ferroequinologist</span> <span class='flair'>Travels by rail</span>
+- WhiteNoise<span class='flair'>Think Tank</span> <span class='flair'>Zotero master</span> <span class='flair'>Bug report exterminator</span>
+- Carl the Turtle<span class='flair'>Online 24/7</span> <span class='flair'>Easily triggered</span> <span class='flair'>Good and pure</span> 
 
-Si es traductor, realice una solicitud de extracción para agregar "Su nombre (idioma en el que se contribuyó)" a la sección anterior. Por favor mantenga la lista de nombres en orden alfabético, ¡gracias!
+## Alumni
 
-Si su nombre no está en inglés y no se puede enumerar alfabéticamente, use este formato: `your-github-username, [your name in your language] (Language name)`.
+Moderadores y miembros del equipo anteriores que se han embarcado en nuevas aventuras.
+
+- Eleanor ([Eleanor Konik](https://eleanorkonik.com))<span class='flair'>Halp Obsidian turned me into a dev</span>
+- joethei ([Johannes Theiner](https://joethei.xyz/)) <span class='flair'>Plugin API Master</span>
+- mediapathic ([Steen Comer](http://mediapathic.net/))<span class='flair'>Bad Cop</span>
+- ryanjamurphy ([Ryan](https://fulcra.design/) [J. A. Murphy](https://axle.design/))<span class='flair'>That funny guy</span> <span class='flair'>Apple Fanboy</span> <span class='flair'>Forum master</span>
+
+## Inspiraciones de complementos
+
+Créditos a estos desarrolladores de complementos por ser pioneros en funcionalidades que fueron adaptadas a Obsidian:
+
+- pjeby por el complemento Hotkey Helper
+- javalent por el complemento Admonition
+- javalent por el complemento Settings Search
+- NothingIsLost por las mejoras de CodeMirror 6
+- mgmeyers por el complemento Indentation Guides
+- blacksmithgu por Dataview
+
+## Compilaciones
+
+- jstone por mantener nuestras compilaciones en Flathub
+- adamgibbins y ran-dall por mantener nuestras compilaciones en homebrew
+
+## Traductores
+
+Consulte también la lista completa de [colaboradores de traducción](https://github.com/obsidianmd/obsidian-translations/graphs/contributors?from=7%2F31%2F2020).
+
+- Andrea Brandi (italiano)
+- Anne-Katrin aka Mephi (alemán)
+- bongudth (vietnamita)
+- canzi-teacher, 蚕子 (chino simplificado)
+- cor-bee, Ілля Пишняк (ucraniano)
+- cvyl, Mikka (neerlandés)
+- Daniel Mathiot (francés)
+- Diego Tres (portugués brasileño)
+- Haitham Mohamed (árabe)
+- Henrik Falk (danés)
+- Joffrey Schroeder (francés)
+- JxhnnyUt8h (ruso)
+- k-andzhanovskii, Константин Анджановский (ruso)
+- lisachev, Сергей Лисачев (ruso)
+- mafsi, Patrick Danilevici (rumano)
+- Manuel Arias Almada (español)
+- Moyf, 墨一 (chino simplificado)
+- Muhammad Mauli Mubassari (indonesio)
+- Olivier Anthonioz (francés)
+- Ryooo，睿悠ryooo (chino simplificado)
+- Sakvipubp Suy (jemer)
+- smilorent, Silviu Lorenț (rumano)
+- Solyta Teng (jemer)
+- taksas, 中山 拓海 (japonés)
+- VKondakoff, Валерий Кондаков (ruso)
+- yo-goto, ぱだわん (japonés)
+- Zachary Shirmohammadli (persa)
+
+## Organizaciones que apoyan
+
+Las organizaciones que apoyan a Obsidian con una [[Licencia comercial]] aparecen en nuestra página de [Enterprise](https://obsidian.md/enterprise/). 
+
+## Documentación
+
+La primera versión de la bóveda de ayuda fue escrita por Silver. Posteriormente, parte de ella fue escrita por [@mediapathic](http://mediapathic.net), con una gran ayuda de Reggie. También recibimos correcciones de los muchos ojos atentos en la comunidad de Discord y el foro.
+
+La documentación fue mantenida por [Marcus Olsson](https://marcus.se.net/) durante un tiempo. Actualmente es mantenida por el equipo de Obsidian.
+
+Ahora aceptamos pull requests a la bóveda de ayuda en [nuestro repositorio de documentación](https://github.com/obsidianmd/obsidian-docs/). Los issues son bienvenidos.
+
+### Añade tu nombre
+
+Si eres traductor, por favor haz un pull request para añadir "Tu Nombre (idioma contribuido)" a la sección anterior. Por favor mantén la lista de nombres en orden alfabético, ¡gracias!
+
+Si tu nombre no está en inglés y no puede ser listado alfabéticamente, usa este formato: `tu-nombre-de-usuario-en-github, [tu nombre en tu idioma] (Nombre del idioma)`.
+
+## Reconocimientos a terceros
+
+Obsidian utiliza las bibliotecas de código abierto que se indican a continuación (en orden alfabético):
+
+### Capacitor
+
+Versión `7.0.0`
+Licencia MIT
+Copyright (c) 2017-present Drifty Co.
+
+### CodeMirror
+
+Vim Versión `6.0.0`
+Licencia MIT
+Copyright (C) 2018 by Marijn Haverbeke <marijnh@gmail.com>, Adrian Heine <mail@adrianheine.de>, and others
+
+### DOMPurify
+
+Versión `3.4.17`
+https://github.com/cure53/DOMPurify
+Licenciado bajo la [Licencia Pública de Mozilla versión 2.0](http://mozilla.org/MPL/2.0/)
+
+### Electron
+
+Versión `44.9.3`
+Licencia MIT
+Copyright (c) Electron contributors
+Copyright (c) 2013-2020 GitHub Inc.
+
+### i18next
+
+Licencia MIT
+Copyright (c) 2022 i18next
+
+### Lezer
+
+Licencia MIT
+Copyright (C) 2018-2021 by Marijn Haverbeke <marijnh@gmail.com> and others
+
+### Lucide
+
+Versión `1.14.0`
+Licencia ISC
+Copyright (c) 2020, Lucide Contributors ^lucide
+
+### MathJax
+
+Versión `4.1.3`
+Licencia Apache 2.0
+
+### Moment.js
+
+Versión `2.31.0`
+Licencia MIT
+Copyright (c) JS Foundation and other contributors
+
+### pdf.js
+
+Licencia Apache 2.0
+
+### Pele
+
+Versión `1.12.0`
+Licencia MIT
+Copyright (c) 2026 kepano
+
+### PixiJS
+
+Versión `7.2.4`
+Licencia MIT
+Copyright (c) 2013-2017 Mathew Groves, Chad Engler
+
+### Prism
+
+Versión `1.30.0`
+Licencia MIT
+Copyright (c) 2012 Lea Verou
+
+### rbush
+
+Licencia MIT
+Copyright (c) 2016 Vladimir Agafonkin
+
+### remark
+
+Licencia MIT
+Copyright (c) 2014-2020 Titus Wormer <tituswormer@gmail.com>
+Copyright (c) 2011-2014, Christopher Jeffrey (https://github.com/chjj/)
+
+### reveal.js
+
+Versión `6.0.2`
+Licencia MIT
+Copyright (C) 2011-2026 Hakim El Hattab, http://hakim.se, and reveal.js contributors
+
+### scrypt
+
+Licencia Apache 2.0
+
+### Turndown
+
+Versión `7.2.0`
+Licencia MIT
+Copyright (c) 2017 Dom Christie
+
+### Webpack
+
+Licencia MIT
+Copyright JS Foundation and other contributors
+
+### YAML
+
+Versión `2.7.0`
+Licencia ISC
+Copyright Eemeli Aro <eemeli@gmail.com>
+
+## Logotipo anterior
+
+El logotipo de Obsidian utilizado antes de la v1.3.5 fue adaptado de:
+
+[Crystal shard icon](https://icon-icons.com/icon/Crystal-Shard/88819)
+Por [Chanut is Industries](https://icon-icons.com/users/W52nHhY3W1VlvwyJTwS4d/icon-sets/ "Designer")
+Licencia: Attribution 3.0 Unported (CC BY 3.0)

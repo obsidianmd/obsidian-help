@@ -1,3 +1,11 @@
-Conteggio parole è un semplice plugin che mostra il numero delle parole della nota corrente nella barra di stato in basso.
+---
+permalink: plugins/word-count
+description: Scopri di più sul plugin principale Conteggio parole.
+aliases:
+  - Word count
+---
+Conteggio parole è un [[Plugin principali|plugin principale]] che mostra il numero di parole e caratteri della nota attiva.
 
-Funziona anche con i caratteri CJK (cinese, giapponese e coreano), in cui le parole non sono separate da spazi ma piuttosto incollate insieme.
+Su desktop il conteggio parole appare nella [[Barra di stato|barra di stato]]. Su mobile, il conteggio parole appare nella parte superiore della barra laterale destra.
+
+Il conteggio parole supporta le lingue CJK (cinese, giapponese e coreano), che non utilizzano spazi per separare le parole.

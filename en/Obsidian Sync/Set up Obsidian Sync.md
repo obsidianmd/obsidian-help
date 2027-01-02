@@ -48,7 +48,7 @@ In this section, you'll create a new [[Local and remote vaults|remote vault]] an
 3. Next to **Remote vault**, select **Choose**.
 4. Select **Create new vault**.
 5. In **Vault name**, enter the name of the remote vault.
-6. In **Region**, choose your server [[#Regional sync servers|region]] for your remote vault. 
+6. In **Region**, choose your server [[Set up Obsidian Sync#Regional sync servers|region]] for your remote vault. 
 7. In **Encryption password**, choose a password for your vault. This creates an end-to-end encrypted vault. The vault password is separate from your Obsidian account and can be different for each of your vaults. For more information, refer to [[Security and privacy]].
 8. Select **Create**.
 
@@ -77,7 +77,7 @@ If you are beginning syncing after connecting to a remote vault, you will see a 
 If you are beginning syncing after adjusting Obsidian Sync's settings and restarting the application, you will see a **Resume** button within Sync's settings. Select this button to begin syncing.
 
 > [!done] Syncing status
-> When Obsidian Sync completes, a green circle with a checkmark ( ![[obsidian-icon-sync-synced.svg#icon]] ) appears in the bottom-right corner (desktop) or in the right sidebar (mobile). The Sync log will also display "Fully Synced" as one its most recent message.
+> When Obsidian Sync completes, a green circle with a checkmark ![[obsidian-icon-sync-synced.svg#icon]] appears in the bottom-right corner (desktop) or in the right sidebar (mobile). The Sync log will also display "Fully Synced" as one its most recent message.
 >
 > For more details on sync statuses, refer to [[Status icon and messages]].
 ^obsidian-sync-status
@@ -157,7 +157,7 @@ You are now disconnected from the remote vault and are no longer syncing on this
 1. Open **[[Settings]]**.
 2. In the sidebar, select **Sync**.
 3. Select **Manage** next to Remote vaults. A window will open with your list of remote vaults.
-4. Select the trash can icon ( ![[lucide-trash-2.svg#icon]] ) next to the remote vault you want to delete.
+4. Select the trash can icon ![[lucide-trash-2.svg#icon]] next to the remote vault you want to delete.
 5. Confirm the deletion by selecting the red **Delete** button.
 6. Your remote vault has been deleted.
 

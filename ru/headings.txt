@@ -1,0 +1,4431 @@
+[heading.bases/How to use bases]
+original=How to use bases
+translation=Как использовать базы данных
+
+[heading.bases/View types]
+original=View types
+translation=Типы представлений
+
+[heading.bases/Toolbar]
+original=Toolbar
+translation=Панель инструментов
+
+[heading.bases/Add and switch views]
+original=Add and switch views
+translation=Добавление и переключение представлений
+
+[heading.bases/View settings]
+original=View settings
+translation=Настройки представления
+
+[heading.bases/Layout]
+original=Layout
+translation=Расположение
+
+[heading.bases/Filters]
+original=Filters
+translation=Фильтры
+
+[heading.bases/Components of a filter]
+original=Components of a filter
+translation=Компоненты фильтра
+
+[heading.bases/Conjunctions]
+original=Conjunctions
+translation=Конъюнкции
+
+[heading.bases/Filter groups]
+original=Filter groups
+translation=Группы фильтров
+
+[heading.bases/Advanced filter editor]
+original=Advanced filter editor
+translation=Расширенный редактор фильтров
+
+[heading.bases/Sort and group results]
+original=Sort and group results
+translation=Сортировка и группировка результатов
+
+[heading.bases/Add a sort]
+original=Add a sort
+translation=Добавление сортировки
+
+[heading.bases/Remove a sort]
+original=Remove a sort
+translation=Удаление сортировки
+
+[heading.bases/Limit, copy, and export results]
+original=Limit, copy, and export results
+translation=Ограничение, копирование и экспорт результатов
+
+[heading.bases/Limit results]
+original=Limit results
+translation=Ограничение результатов
+
+[heading.bases/Copy to clipboard]
+original=Copy to clipboard
+translation=Копирование в буфер обмена
+
+[heading.bases/Export CSV]
+original=Export CSV
+translation=Экспорт в CSV
+
+[heading.bases/Embed a view]
+original=Embed a view
+translation=Встраивание представления
+
+[heading.bases/Install the Maps plugin]
+original=Install the Maps plugin
+translation=Установка плагина Maps
+
+[heading.bases/Example]
+original=Example
+translation=Пример
+
+[heading.bases/Settings]
+original=Settings
+translation=Настройки
+
+[heading.bases/Markers]
+original=Markers
+translation=Маркеры
+
+[heading.bases/Coordinates]
+original=Coordinates
+translation=Координаты
+
+[heading.bases/Icons]
+original=Icons
+translation=Значки
+
+[heading.bases/Use a formula to define icons]
+original=Use a formula to define icons
+translation=Использование формулы для определения значков
+
+[heading.bases/Colors]
+original=Colors
+translation=Цвета
+
+[heading.bases/Background]
+original=Background
+translation=Фон
+
+[heading.bases/Map tiles]
+original=Map tiles
+translation=Тайлы карты
+
+[heading.bases/Useful links]
+original=Useful links
+translation=Полезные ссылки
+
+[heading.bases/Tips]
+original=Tips
+translation=Советы
+
+[heading.bases/Troubleshooting]
+original=Troubleshooting
+translation=Устранение неполадок
+
+[heading.bases/Card size]
+original=Card size
+translation=Размер карты
+
+[heading.bases/Image property]
+original=Image property
+translation=Свойство изображения
+
+[heading.bases/Image fit]
+original=Image fit
+translation=Подгонка изображения
+
+[heading.bases/Image aspect ratio]
+original=Image aspect ratio
+translation=Соотношение сторон изображения
+
+[heading.bases/Indent properties]
+original=Indent properties
+translation=Отступ свойств
+
+[heading.bases/Separators]
+original=Separators
+translation=Разделители
+
+[heading.bases/Row height]
+original=Row height
+translation=Высота строки
+
+[heading.bases/Summaries]
+original=Summaries
+translation=Сводки
+
+[heading.bases/Add a summary]
+original=Add a summary
+translation=Добавление сводки
+
+[heading.bases/Built-in summaries]
+original=Built-in summaries
+translation=Встроенные сводки
+
+[heading.bases/All property types]
+original=All property types
+translation=Все типы свойств
+
+[heading.bases/Numbers]
+original=Numbers
+translation=Числа
+
+[heading.bases/Dates]
+original=Dates
+translation=Даты
+
+[heading.bases/Checkbox]
+original=Checkbox
+translation=Флажок
+
+[heading.bases/Custom summaries]
+original=Custom summaries
+translation=Пользовательские сводки
+
+[heading.bases/Shortcuts]
+original=Shortcuts
+translation=Сочетания клавиш
+
+[heading.bases/Formulas]
+original=Formulas
+translation=Формулы
+
+[heading.bases/Properties]
+original=Properties
+translation=Свойства
+
+[heading.bases/Default Summary Formulas]
+original=Default Summary Formulas
+translation=Формулы сводки по умолчанию
+
+[heading.bases/Views]
+original=Views
+translation=Виды
+
+[heading.bases/Note properties]
+original=Note properties
+translation=Свойства заметки
+
+[heading.bases/File properties]
+original=File properties
+translation=Свойства файла
+
+[heading.bases/Access properties with `this`]
+original=Access properties with `this`
+translation=Доступ к свойствам через `this`
+
+[heading.bases/Operators]
+original=Operators
+translation=Операторы
+
+[heading.bases/Arithmetic operators]
+original=Arithmetic operators
+translation=Арифметические операторы
+
+[heading.bases/Date arithmetic]
+original=Date arithmetic
+translation=Арифметика с датами
+
+[heading.bases/Comparison operators]
+original=Comparison operators
+translation=Операторы сравнения
+
+[heading.bases/Boolean operators]
+original=Boolean operators
+translation=Логические операторы
+
+[heading.bases/Functions]
+original=Functions
+translation=Функции
+
+[heading.bases/Types]
+original=Types
+translation=Типы
+
+[heading.bases/Strings, numbers, and booleans]
+original=Strings, numbers, and booleans
+translation=Строки, числа и логические значения
+
+[heading.bases/Dates and durations]
+original=Dates and durations
+translation=Даты и длительности
+
+[heading.bases/Objects and lists]
+original=Objects and lists
+translation=Объекты и списки
+
+[heading.bases/Files and links]
+original=Files and links
+translation=Файлы и ссылки
+
+[heading.bases/Create a new base]
+original=Create a new base
+translation=Создание новой базы
+
+[heading.bases/Embed a base]
+original=Embed a base
+translation=Встраивание базы
+
+[heading.bases/Embed a base file]
+original=Embed a base file
+translation=Встраивание файла базы
+
+[heading.bases/Embed a base as a code block]
+original=Embed a base as a code block
+translation=Встраивание базы как блока кода
+
+[heading.bases/Global]
+original=Global
+translation=Глобальные
+
+[heading.bases/Fields]
+original=Fields
+translation=Поля
+
+[heading.bases/Regular expression]
+original=Regular expression
+translation=Регулярные выражения
+
+[heading.bases/Group cards into columns]
+original=Group cards into columns
+translation=Группировка карточек по столбцам
+
+[heading.bases/Work with cards and columns]
+original=Work with cards and columns
+translation=Работа с карточками и столбцами
+
+[heading.bases/Hide empty columns]
+original=Hide empty columns
+translation=Скрывать пустые столбцы
+
+[heading.bases/Column width]
+original=Column width
+translation=Ширина столбца
+
+[heading.formulas/What formulas can do]
+original=What formulas can do
+translation=Возможности формул
+
+[heading.formulas/Create a formula property]
+original=Create a formula property
+translation=Создание свойства-формулы
+
+[heading.formulas/Write a formula]
+original=Write a formula
+translation=Написание формулы
+
+[heading.formulas/Reference properties]
+original=Reference properties
+translation=Ссылки на свойства
+
+[heading.formulas/Use operators]
+original=Use operators
+translation=Использование операторов
+
+[heading.formulas/Use functions]
+original=Use functions
+translation=Использование функций
+
+[heading.formulas/Formula examples]
+original=Formula examples
+translation=Примеры формул
+
+[heading.formulas/Calculate a deadline]
+original=Calculate a deadline
+translation=Расчёт срока
+
+[heading.formulas/Display overdue status]
+original=Display overdue status
+translation=Отображение статуса просрочки
+
+[heading.formulas/Format currency]
+original=Format currency
+translation=Форматирование валюты
+
+[heading.formulas/Count list items]
+original=Count list items
+translation=Подсчёт элементов списка
+
+[heading.formulas/Calculate priority score]
+original=Calculate priority score
+translation=Расчёт приоритета
+
+[heading.formulas/Combine text fields]
+original=Combine text fields
+translation=Объединение текстовых полей
+
+[heading.formulas/Calculate total cost]
+original=Calculate total cost
+translation=Расчёт общей стоимости
+
+[heading.formulas/Data types]
+original=Data types
+translation=Типы данных
+
+[heading.formulas/Reference other formulas]
+original=Reference other formulas
+translation=Ссылки на другие формулы
+
+[heading.android/Sync]
+original=Sync
+translation=Синхронизация
+
+[heading.android/Vault location]
+original=Vault location
+translation=Расположение хранилища
+
+[heading.android/Device storage]
+original=Device storage
+translation=Хранилище устройства
+
+[heading.android/App storage]
+original=App storage
+translation=Хранилище приложения
+
+[heading.android/Widgets]
+original=Widgets
+translation=Виджеты
+
+[heading.android/Quick Settings tiles]
+original=Quick Settings tiles
+translation=Плитки быстрых настроек
+
+[heading.android/Shortcuts]
+original=Shortcuts
+translation=Ярлыки
+
+[heading.ios/Sync]
+original=Sync
+translation=Синхронизация
+
+[heading.ios/Widgets]
+original=Widgets
+translation=Виджеты
+
+[heading.ios/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=Виджеты экрана блокировки и Пункта управления
+
+[heading.ios/Home Screen widgets]
+original=Home Screen widgets
+translation=Виджеты домашнего экрана
+
+[heading.ios/Customizing widgets]
+original=Customizing widgets
+translation=Настройка виджетов
+
+[heading.ios/Shortcuts]
+original=Shortcuts
+translation=Быстрые команды
+
+[heading.ios/Share Sheet Extension]
+original=Share Sheet Extension
+translation=Расширение «Поделиться»
+
+[heading.ios/Siri integration]
+original=Siri integration
+translation=Интеграция с Siri
+
+[heading.ios/Spotlight integration]
+original=Spotlight integration
+translation=Интеграция со Spotlight
+
+[heading.credits/Team]
+original=Team
+translation=Команда
+
+[heading.credits/Development]
+original=Development
+translation=Разработка
+
+[heading.credits/Product & Operations]
+original=Product & Operations
+translation=Продукт и операции
+
+[heading.credits/Moderators]
+original=Moderators
+translation=Модераторы
+
+[heading.credits/Retired]
+original=Retired
+translation=В отставке
+
+[heading.credits/Plugin inspirations]
+original=Plugin inspirations
+translation=Вдохновители плагинов
+
+[heading.credits/Builds]
+original=Builds
+translation=Сборки
+
+[heading.credits/Translators]
+original=Translators
+translation=Переводчики
+
+[heading.credits/Documentation]
+original=Documentation
+translation=Документация
+
+[heading.credits/Add your name]
+original=Add your name
+translation=Добавьте своё имя
+
+[heading.credits/Third party acknowledgements]
+original=Third party acknowledgements
+translation=Благодарности сторонним разработчикам
+
+[heading.credits/Previous logo]
+original=Previous logo
+translation=Прежний логотип
+
+[heading.2fa/Enable 2FA]
+original=Enable 2FA
+translation=Включение 2FA
+
+[heading.2fa/Generate recovery codes]
+original=Generate recovery codes
+translation=Генерация кодов восстановления
+
+[heading.2fa/Disable 2FA]
+original=Disable 2FA
+translation=Отключение 2FA
+
+[heading.2fa/FAQ]
+original=FAQ
+translation=Часто задаваемые вопросы
+
+[heading.community-code-of-conduct/The rules]
+original=The rules
+translation=Правила
+
+[heading.community-code-of-conduct/Serious offenses]
+original=Serious offenses
+translation=Серьёзные нарушения
+
+[heading.community-code-of-conduct/Harassment]
+original=Harassment
+translation=Домогательство
+
+[heading.community-code-of-conduct/Threats]
+original=Threats
+translation=Угрозы
+
+[heading.community-code-of-conduct/Blatant -isms]
+original=Blatant -isms
+translation=Явная дискриминация
+
+[heading.community-code-of-conduct/Other offenses]
+original=Other offenses
+translation=Прочие нарушения
+
+[heading.community-code-of-conduct/Belligerence]
+original=Belligerence
+translation=Агрессивность
+
+[heading.community-code-of-conduct/Being especially unpleasant]
+original=Being especially unpleasant
+translation=Особо неприятное поведение
+
+[heading.community-code-of-conduct/Unsolicited messages to community members]
+original=Unsolicited messages to community members
+translation=Нежелательные сообщения участникам сообщества
+
+[heading.community-code-of-conduct/Other behaviors]
+original=Other behaviors
+translation=Прочие виды поведения
+
+[heading.community-code-of-conduct/Sea-lioning]
+original=Sea-lioning
+translation=Си-лайонинг
+
+[heading.community-code-of-conduct/"Feed me"]
+original="Feed me"
+translation=«Накормите меня»
+
+[heading.community-code-of-conduct/Campaigning]
+original=Campaigning
+translation=Навязчивые просьбы
+
+[heading.community-code-of-conduct/Excessive self promotion]
+original=Excessive self promotion
+translation=Чрезмерное самопродвижение
+
+[heading.community-code-of-conduct/Spamming]
+original=Spamming
+translation=Спам
+
+[heading.community-code-of-conduct/Encouraged behaviors]
+original=Encouraged behaviors
+translation=Рекомендуемое поведение
+
+[heading.community-code-of-conduct/Motivation]
+original=Motivation
+translation=Мотивация
+
+[heading.community-code-of-conduct/Report violations]
+original=Report violations
+translation=Сообщить о нарушениях
+
+[heading.community-code-of-conduct/Report on Discord]
+original=Report on Discord
+translation=Сообщить в Discord
+
+[heading.community-code-of-conduct/Report on the forum]
+original=Report on the forum
+translation=Сообщить на форуме
+
+[heading.community-code-of-conduct/Enforcement]
+original=Enforcement
+translation=Применение правил
+
+[heading.community-code-of-conduct/Appealing a ban]
+original=Appealing a ban
+translation=Обжалование блокировки
+
+[heading.community-code-of-conduct/Credits]
+original=Credits
+translation=Благодарности
+
+[heading.obsidian/What is Obsidian]
+original=What is Obsidian
+translation=Что такое Obsidian
+
+[heading.obsidian/How we're different]
+original=How we're different
+translation=Чем мы отличаемся
+
+[heading.obsidian/You own and control your data]
+original=You own and control your data
+translation=Вы владеете своими данными и контролируете их
+
+[heading.obsidian/Links are first-class citizens]
+original=Links are first-class citizens
+translation=Ссылки — главный приоритет
+
+[heading.obsidian/Your own toolkit]
+original=Your own toolkit
+translation=Ваш собственный инструментарий
+
+[heading.obsidian/Follow our development]
+original=Follow our development
+translation=Следите за нашей разработкой
+
+[heading.early-access/Enable early access versions for desktop]
+original=Enable early access versions for desktop
+translation=Включение ранних версий на компьютере
+
+[heading.early-access/Install early access versions on mobile devices]
+original=Install early access versions on mobile devices
+translation=Установка ранних версий на мобильных устройствах
+
+[heading.early-access/Report issues and other feedback]
+original=Report issues and other feedback
+translation=Сообщения об ошибках и другая обратная связь
+
+[heading.early-access/Switch back to public versions on desktop]
+original=Switch back to public versions on desktop
+translation=Возврат к публичным версиям на компьютере
+
+[heading.early-access/Switch back to public versions on mobile]
+original=Switch back to public versions on mobile
+translation=Возврат к публичным версиям на мобильных устройствах
+
+[heading.publish/Sitemap]
+original=Sitemap
+translation=Карта сайта
+
+[heading.publish/Permalinks]
+original=Permalinks
+translation=Постоянные ссылки
+
+[heading.publish/Metadata]
+original=Metadata
+translation=Метаданные
+
+[heading.publish/Prerequisites]
+original=Prerequisites
+translation=Необходимые условия
+
+[heading.publish/Plausible, Fathom, and other analytics services]
+original=Plausible, Fathom, and other analytics services
+translation=Plausible, Fathom и другие сервисы аналитики
+
+[heading.publish/Troubleshooting]
+original=Troubleshooting
+translation=Устранение неполадок
+
+[heading.publish/Password protection]
+original=Password protection
+translation=Защита паролем
+
+[heading.publish/Add a site password]
+original=Add a site password
+translation=Добавление пароля сайта
+
+[heading.publish/Remove a site password]
+original=Remove a site password
+translation=Удаление пароля сайта
+
+[heading.publish/Data collection]
+original=Data collection
+translation=Сбор данных
+
+[heading.publish/Visitor data]
+original=Visitor data
+translation=Данные посетителей
+
+[heading.publish/Access]
+original=Access
+translation=Доступ
+
+[heading.publish/Managing access to Obsidian Publish on your network]
+original=Managing access to Obsidian Publish on your network
+translation=Управление доступом к Obsidian Publish в вашей сети
+
+[heading.publish/How to use Obsidian Publish]
+original=How to use Obsidian Publish
+translation=Как использовать Obsidian Publish
+
+[heading.publish/Images]
+original=Images
+translation=Изображения
+
+[heading.publish/PDFs]
+original=PDFs
+translation=PDF
+
+[heading.publish/Videos and audio]
+original=Videos and audio
+translation=Видео и аудио
+
+[heading.publish/Log in with your Obsidian account]
+original=Log in with your Obsidian account
+translation=Войдите с помощью аккаунта Obsidian
+
+[heading.publish/Enable Obsidian Publish]
+original=Enable Obsidian Publish
+translation=Включите Obsidian Publish
+
+[heading.publish/Open Publish]
+original=Open Publish
+translation=Откройте Publish
+
+[heading.publish/Open via Command palette]
+original=Open via Command palette
+translation=Открытие через палитру команд
+
+[heading.publish/Open via hotkey]
+original=Open via hotkey
+translation=Открытие через сочетание клавиш
+
+[heading.publish/Open via ribbon]
+original=Open via ribbon
+translation=Открытие через вертикальную панель
+
+[heading.publish/Create a new site]
+original=Create a new site
+translation=Создание нового сайта
+
+[heading.publish/Set a site name]
+original=Set a site name
+translation=Установка имени сайта
+
+[heading.publish/Select notes to publish]
+original=Select notes to publish
+translation=Выбор заметок для публикации
+
+[heading.publish/Next steps]
+original=Next steps
+translation=Следующие шаги
+
+[heading.publish/Static assets]
+original=Static assets
+translation=Статические ресурсы
+
+[heading.publish/Use a community theme]
+original=Use a community theme
+translation=Использование темы сообщества
+
+[heading.publish/Enable UI features]
+original=Enable UI features
+translation=Включение элементов интерфейса
+
+[heading.publish/Customize navigation]
+original=Customize navigation
+translation=Настройка навигации
+
+[heading.publish/Accessing Customize navigation options]
+original=Accessing Customize navigation options
+translation=Доступ к настройкам навигации
+
+[heading.publish/Adjust navigation items]
+original=Adjust navigation items
+translation=Изменение порядка элементов навигации
+
+[heading.publish/Hide and unhide navigation items]
+original=Hide and unhide navigation items
+translation=Скрытие и отображение элементов навигации
+
+[heading.publish/FAQ]
+original=FAQ
+translation=Часто задаваемые вопросы
+
+[heading.publish/Community plugins]
+original=Community plugins
+translation=Плагины сообщества
+
+[heading.publish/Graph]
+original=Graph
+translation=Граф
+
+[heading.publish/Media files]
+original=Media files
+translation=Медиафайлы
+
+[heading.publish/Search]
+original=Search
+translation=Поиск
+
+[heading.publish/Set up using CloudFlare]
+original=Set up using CloudFlare
+translation=Настройка с помощью CloudFlare
+
+[heading.publish/Set up using a proxy]
+original=Set up using a proxy
+translation=Настройка с помощью прокси
+
+[heading.publish/Supported HTTP X-Headers]
+original=Supported HTTP X-Headers
+translation=Поддерживаемые HTTP X-заголовки
+
+[heading.publish/Redirect old site to custom domain]
+original=Redirect old site to custom domain
+translation=Перенаправление старого сайта на пользовательский домен
+
+[heading.publish/Troubleshoot]
+original=Troubleshoot
+translation=Устранение неполадок
+
+[heading.publish/Redirect old notes]
+original=Redirect old notes
+translation=Перенаправление старых заметок
+
+[heading.publish/Description]
+original=Description
+translation=Описание
+
+[heading.publish/Image]
+original=Image
+translation=Изображение
+
+[heading.publish/Publish notes]
+original=Publish notes
+translation=Публикация заметок
+
+[heading.publish/Unpublish notes]
+original=Unpublish notes
+translation=Снятие заметок с публикации
+
+[heading.publish/Update a published note]
+original=Update a published note
+translation=Обновление опубликованной заметки
+
+[heading.publish/Publish linked data]
+original=Publish linked data
+translation=Публикация связанных данных
+
+[heading.publish/Automatically select data to publish]
+original=Automatically select data to publish
+translation=Автоматический выбор данных для публикации
+
+[heading.publish/Ignore data]
+original=Ignore data
+translation=Игнорирование данных
+
+[heading.publish/Add a collaborator to a site]
+original=Add a collaborator to a site
+translation=Добавление соавтора на сайт
+
+[heading.publish/Remove a collaborator from a site]
+original=Remove a collaborator from a site
+translation=Удаление соавтора с сайта
+
+[heading.publish/Sync changes between collaborators]
+original=Sync changes between collaborators
+translation=Синхронизация изменений между соавторами
+
+[heading.publish/Permissions]
+original=Permissions
+translation=Разрешения
+
+[heading.publish/Delete an existing site]
+original=Delete an existing site
+translation=Удаление существующего сайта
+
+[heading.publish/Switch between sites]
+original=Switch between sites
+translation=Переключение между сайтами
+
+[heading.publish/Change the site ID]
+original=Change the site ID
+translation=Изменение ID сайта
+
+[heading.publish/View site options]
+original=View site options
+translation=Просмотр настроек сайта
+
+[heading.publish/Site options]
+original=Site options
+translation=Настройки сайта
+
+[heading.publish/General]
+original=General
+translation=Общие
+
+[heading.publish/Appearance]
+original=Appearance
+translation=Внешний вид
+
+[heading.publish/Reading experience]
+original=Reading experience
+translation=Удобство чтения
+
+[heading.publish/Components]
+original=Components
+translation=Компоненты
+
+[heading.publish/Other site settings]
+original=Other site settings
+translation=Прочие настройки сайта
+
+[heading.publish/Publishing notes]
+original=Publishing notes
+translation=Публикация заметок
+
+[heading.publish/CSS and themes]
+original=CSS and themes
+translation=CSS и темы
+
+[heading.publish/Quick start]
+original=Quick start
+translation=Быстрый старт
+
+[heading.publish/Commands]
+original=Commands
+translation=Команды
+
+[heading.sync/Quick start]
+original=Quick start
+translation=Быстрый старт
+
+[heading.sync/Commands]
+original=Commands
+translation=Команды
+
+[heading.sync/Native modules]
+original=Native modules
+translation=Нативные модули
+
+[heading.sync/Encryption]
+original=Encryption
+translation=Шифрование
+
+[heading.sync/What does end-to-end encryption mean?]
+original=What does end-to-end encryption mean?
+translation=Что означает сквозное шифрование?
+
+[heading.sync/What are the risks of using standard encryption?]
+original=What are the risks of using standard encryption?
+translation=Каковы риски использования стандартного шифрования?
+
+[heading.sync/What encryption do you use?]
+original=What encryption do you use?
+translation=Какое шифрование вы используете?
+
+[heading.sync/Can I verify that my data is end-to-end encrypted?]
+original=Can I verify that my data is end-to-end encrypted?
+translation=Могу ли я проверить, что мои данные зашифрованы сквозным шифрованием?
+
+[heading.sync/Has Obsidian completed a third-party security audit?]
+original=Has Obsidian completed a third-party security audit?
+translation=Проходил ли Obsidian независимый аудит безопасности?
+
+[heading.sync/What happens if I forget my encryption password?]
+original=What happens if I forget my encryption password?
+translation=Что произойдёт, если я забуду пароль шифрования?
+
+[heading.sync/Hosting]
+original=Hosting
+translation=Хостинг
+
+[heading.sync/Where do you host the servers for Obsidian Sync?]
+original=Where do you host the servers for Obsidian Sync?
+translation=Где размещены серверы Obsidian Sync?
+
+[heading.sync/Where can I find my current Sync server and where is it hosted?]
+original=Where can I find my current Sync server and where is it hosted?
+translation=Где я могу узнать свой текущий сервер Sync и где он расположен?
+
+[heading.sync/Network and access]
+original=Network and access
+translation=Сеть и доступ
+
+[heading.sync/Managing access to Obsidian Sync on your network]
+original=Managing access to Obsidian Sync on your network
+translation=Управление доступом к Obsidian Sync в вашей сети
+
+[heading.sync/Limitations]
+original=Limitations
+translation=Ограничения
+
+[heading.sync/Deterministic file-hash encryption]
+original=Deterministic file-hash encryption
+translation=Детерминированное шифрование хэшей файлов
+
+[heading.sync/No cryptographic binding between path and content]
+original=No cryptographic binding between path and content
+translation=Отсутствие криптографической привязки между путём и содержимым
+
+[heading.sync/How to use Obsidian Sync]
+original=How to use Obsidian Sync
+translation=Как использовать Obsidian Sync
+
+[heading.sync/Important]
+original=Important
+translation=Важно
+
+[heading.sync/Sync status icon]
+original=Sync status icon
+translation=Значок состояния синхронизации
+
+[heading.sync/Sync activity log]
+original=Sync activity log
+translation=Журнал событий синхронизации
+
+[heading.sync/General messages]
+original=General messages
+translation=Общие сообщения
+
+[heading.sync/Error messages]
+original=Error messages
+translation=Сообщения об ошибках
+
+[heading.sync/Skipped messages]
+original=Skipped messages
+translation=Сообщения о пропущенных файлах
+
+[heading.sync/Account messages]
+original=Account messages
+translation=Сообщения об аккаунте
+
+[heading.sync/Network messages]
+original=Network messages
+translation=Сетевые сообщения
+
+[heading.sync/Sync history]
+original=Sync history
+translation=История синхронизации
+
+[heading.sync/Show Sync history]
+original=Show Sync history
+translation=Показать историю синхронизации
+
+[heading.sync/Enable via Command palette]
+original=Enable via Command palette
+translation=Включение через палитру команд
+
+[heading.sync/Enable via Hotkey]
+original=Enable via Hotkey
+translation=Включение через сочетание клавиш
+
+[heading.sync/Version history]
+original=Version history
+translation=История версий
+
+[heading.sync/Notes and attachments]
+original=Notes and attachments
+translation=Заметки и вложения
+
+[heading.sync/View version history of a file]
+original=View version history of a file
+translation=Просмотр истории версий файла
+
+[heading.sync/View version history of a deleted or renamed file]
+original=View version history of a deleted or renamed file
+translation=Просмотр истории версий удалённого или переименованного файла
+
+[heading.sync/Restore a previous version of a file]
+original=Restore a previous version of a file
+translation=Восстановление предыдущей версии файла
+
+[heading.sync/Restore a deleted file]
+original=Restore a deleted file
+translation=Восстановление удалённого файла
+
+[heading.sync/Settings history]
+original=Settings history
+translation=История настроек
+
+[heading.sync/View version history of a setting]
+original=View version history of a setting
+translation=Просмотр истории версий настройки
+
+[heading.sync/Restore a previous version of a setting]
+original=Restore a previous version of a setting
+translation=Восстановление предыдущей версии настройки
+
+[heading.sync/File-based sync services]
+original=File-based sync services
+translation=Файловые сервисы синхронизации
+
+[heading.sync/Sync behavior]
+original=Sync behavior
+translation=Поведение при синхронизации
+
+[heading.sync/Offline behavior]
+original=Offline behavior
+translation=Поведение в автономном режиме
+
+[heading.sync/Next steps]
+original=Next steps
+translation=Дальнейшие шаги
+
+[heading.sync/Set up Obsidian Sync for the first time]
+original=Set up Obsidian Sync for the first time
+translation=Первоначальная настройка Obsidian Sync
+
+[heading.sync/Log in with your Obsidian account]
+original=Log in with your Obsidian account
+translation=Вход в аккаунт Obsidian
+
+[heading.sync/Enable Obsidian Sync]
+original=Enable Obsidian Sync
+translation=Включение Obsidian Sync
+
+[heading.sync/Create a new remote vault]
+original=Create a new remote vault
+translation=Создание нового удалённого хранилища
+
+[heading.sync/Connect to a remote vault]
+original=Connect to a remote vault
+translation=Подключение к удалённому хранилищу
+
+[heading.sync/Adjust Obsidian Sync settings]
+original=Adjust Obsidian Sync settings
+translation=Настройка параметров Obsidian Sync
+
+[heading.sync/Begin syncing with Obsidian Sync]
+original=Begin syncing with Obsidian Sync
+translation=Начало синхронизации с Obsidian Sync
+
+[heading.sync/Sync a remote vault on another device]
+original=Sync a remote vault on another device
+translation=Синхронизация удалённого хранилища на другом устройстве
+
+[heading.sync/Sync your vault from the vault switcher]
+original=Sync your vault from the vault switcher
+translation=Синхронизация хранилища из переключателя хранилищ
+
+[heading.sync/Sync your vault from Obsidian Settings]
+original=Sync your vault from Obsidian Settings
+translation=Синхронизация хранилища через настройки Obsidian
+
+[heading.sync/Manage your remote vaults]
+original=Manage your remote vaults
+translation=Управление удалёнными хранилищами
+
+[heading.sync/Disconnect from a remote vault]
+original=Disconnect from a remote vault
+translation=Отключение от удалённого хранилища
+
+[heading.sync/Delete a remote vault]
+original=Delete a remote vault
+translation=Удаление удалённого хранилища
+
+[heading.sync/Regional sync servers]
+original=Regional sync servers
+translation=Региональные серверы синхронизации
+
+[heading.sync/Sync settings]
+original=Sync settings
+translation=Настройки синхронизации
+
+[heading.sync/Conflict resolution]
+original=Conflict resolution
+translation=Разрешение конфликтов
+
+[heading.sync/Selective syncing]
+original=Selective syncing
+translation=Выборочная синхронизация
+
+[heading.sync/Change the file types you want to sync]
+original=Change the file types you want to sync
+translation=Изменение типов файлов для синхронизации
+
+[heading.sync/Exclude a folder from syncing]
+original=Exclude a folder from syncing
+translation=Исключение папки из синхронизации
+
+[heading.sync/Always excluded from sync]
+original=Always excluded from sync
+translation=Всегда исключаются из синхронизации
+
+[heading.sync/File recovery snapshots]
+original=File recovery snapshots
+translation=Снимки восстановления файлов
+
+[heading.sync/Hidden files and folders]
+original=Hidden files and folders
+translation=Скрытые файлы и папки
+
+[heading.sync/Updating your synced vault settings]
+original=Updating your synced vault settings
+translation=Обновление настроек синхронизируемого хранилища
+
+[heading.sync/Primary device]
+original=Primary device
+translation=Основное устройство
+
+[heading.sync/Secondary device(s)]
+original=Secondary device(s)
+translation=Дополнительное устройство (устройства)
+
+[heading.sync/Reloading of settings]
+original=Reloading of settings
+translation=Перезагрузка настроек
+
+[heading.sync/Settings profiles]
+original=Settings profiles
+translation=Профили настроек
+
+[heading.sync/Create a settings profile]
+original=Create a settings profile
+translation=Создание профиля настроек
+
+[heading.sync/Encryption versions]
+original=Encryption versions
+translation=Версии шифрования
+
+[heading.sync/Upgrade encryption with the migration assistant]
+original=Upgrade encryption with the migration assistant
+translation=Обновление шифрования с помощью помощника миграции
+
+[heading.sync/Move your vault out of your third-party syncing service or cloud storage]
+original=Move your vault out of your third-party syncing service or cloud storage
+translation=Переместите хранилище из стороннего сервиса синхронизации или облачного хранилища
+
+[heading.sync/Move your vault using Obsidian on desktop]
+original=Move your vault using Obsidian on desktop
+translation=Перемещение хранилища с помощью Obsidian на компьютере
+
+[heading.sync/Move your vault on mobile]
+original=Move your vault on mobile
+translation=Перемещение хранилища на мобильном устройстве
+
+[heading.sync/iOS and iPadOS]
+original=iOS and iPadOS
+translation=iOS и iPadOS
+
+[heading.sync/Plans]
+original=Plans
+translation=Планы
+
+[heading.sync/Storage limits]
+original=Storage limits
+translation=Лимиты хранилища
+
+[heading.sync/Identify and delete large files]
+original=Identify and delete large files
+translation=Поиск и удаление больших файлов
+
+[heading.sync/Upgrade your plan]
+original=Upgrade your plan
+translation=Повышение плана
+
+[heading.sync/Downgrade your plan]
+original=Downgrade your plan
+translation=Понижение плана
+
+[heading.sync/Preserve version history]
+original=Preserve version history
+translation=Сохранение истории версий
+
+[heading.sync/Available regions]
+original=Available regions
+translation=Доступные регионы
+
+[heading.sync/Change Sync region]
+original=Change Sync region
+translation=Изменение региона Sync
+
+[heading.sync/Manage users]
+original=Manage users
+translation=Управление пользователями
+
+[heading.sync/Add users]
+original=Add users
+translation=Добавление пользователей
+
+[heading.sync/Remove users]
+original=Remove users
+translation=Удаление пользователей
+
+[heading.sync/Collaborate with your team]
+original=Collaborate with your team
+translation=Совместная работа с командой
+
+[heading.sync/Permissions]
+original=Permissions
+translation=Разрешения
+
+[heading.sync/Live editing]
+original=Live editing
+translation=Редактирование в реальном времени
+
+[heading.sync/General]
+original=General
+translation=Общие вопросы
+
+[heading.sync/How Obsidian Sync handles conflicts]
+original=How Obsidian Sync handles conflicts
+translation=Как Obsidian Sync обрабатывает конфликты
+
+[heading.sync/Conflict resolution options]
+original=Conflict resolution options
+translation=Варианты разрешения конфликтов
+
+[heading.sync/Sync deleted a note I just created on two devices]
+original=Sync deleted a note I just created on two devices
+translation=Синхронизация удалила заметку, которую я только что создал на двух устройствах
+
+[heading.sync/Sync will not sync my plugins and settings updates]
+original=Sync will not sync my plugins and settings updates
+translation=Синхронизация не обновляет мои плагины и настройки
+
+[heading.sync/My files keep disappearing from Sync as soon as I restore it]
+original=My files keep disappearing from Sync as soon as I restore it
+translation=Мои файлы постоянно исчезают из синхронизации сразу после восстановления
+
+[heading.sync/What operating systems does Obsidian Sync support?]
+original=What operating systems does Obsidian Sync support?
+translation=Какие операционные системы поддерживает Obsidian Sync?
+
+[heading.sync/Does Obsidian work with Apple's Lockdown Mode?]
+original=Does Obsidian work with Apple's Lockdown Mode?
+translation=Работает ли Obsidian с режимом блокировки Apple?
+
+[heading.sync/What type of data is synced?]
+original=What type of data is synced?
+translation=Какие типы данных синхронизируются?
+
+[heading.sync/How much storage do I have?]
+original=How much storage do I have?
+translation=Сколько у меня доступного хранилища?
+
+[heading.sync/How many remote vaults can I have?]
+original=How many remote vaults can I have?
+translation=Сколько удалённых хранилищ я могу иметь?
+
+[heading.sync/How large can each remote vault be?]
+original=How large can each remote vault be?
+translation=Каким может быть максимальный размер каждого удалённого хранилища?
+
+[heading.sync/How many people can I share a remote vault with?]
+original=How many people can I share a remote vault with?
+translation=Сколько людей могут иметь доступ к удалённому хранилищу?
+
+[heading.sync/How large can each file be?]
+original=How large can each file be?
+translation=Каков максимальный размер каждого файла?
+
+[heading.sync/Is my data being synced in the background?]
+original=Is my data being synced in the background?
+translation=Синхронизируются ли мои данные в фоновом режиме?
+
+[heading.sync/Does Obsidian Sync live-reload my settings?]
+original=Does Obsidian Sync live-reload my settings?
+translation=Перезагружает ли Obsidian Sync мои настройки в реальном времени?
+
+[heading.sync/Can I use a third-party sync with Obsidian Sync?]
+original=Can I use a third-party sync with Obsidian Sync?
+translation=Могу ли я использовать стороннюю синхронизацию вместе с Obsidian Sync?
+
+[heading.sync/Data retention]
+original=Data retention
+translation=Хранение данных
+
+[heading.sync/How long do you keep the version history?]
+original=How long do you keep the version history?
+translation=Как долго хранится история версий?
+
+[heading.sync/How long do you keep my data after my subscription expires?]
+original=How long do you keep my data after my subscription expires?
+translation=Как долго вы храните мои данные после истечения срока подписки?
+
+[heading.sync/Do you keep my data if I refund my subscription service?]
+original=Do you keep my data if I refund my subscription service?
+translation=Сохраняете ли вы мои данные, если я оформлю возврат средств за подписку?
+
+[heading.web-clipper/Install Web Clipper]
+original=Install Web Clipper
+translation=Установка Web Clipper
+
+[heading.web-clipper/How to use Web Clipper]
+original=How to use Web Clipper
+translation=Как использовать Web Clipper
+
+[heading.web-clipper/Privacy]
+original=Privacy
+translation=Конфиденциальность
+
+[heading.web-clipper/Turn on highlighter]
+original=Turn on highlighter
+translation=Включение маркера
+
+[heading.web-clipper/Highlighter settings]
+original=Highlighter settings
+translation=Настройки маркера
+
+[heading.web-clipper/Examples of prompts]
+original=Examples of prompts
+translation=Примеры промптов
+
+[heading.web-clipper/Get started]
+original=Get started
+translation=Начало работы
+
+[heading.web-clipper/How it works]
+original=How it works
+translation=Как это работает
+
+[heading.web-clipper/Context]
+original=Context
+translation=Контекст
+
+[heading.web-clipper/Models]
+original=Models
+translation=Модели
+
+[heading.web-clipper/Preset providers]
+original=Preset providers
+translation=Предустановленные провайдеры
+
+[heading.web-clipper/Choosing a model]
+original=Choosing a model
+translation=Выбор модели
+
+[heading.web-clipper/Custom providers and models]
+original=Custom providers and models
+translation=Пользовательские провайдеры и модели
+
+[heading.web-clipper/Local models]
+original=Local models
+translation=Локальные модели
+
+[heading.web-clipper/Conditionals]
+original=Conditionals
+translation=Условия
+
+[heading.web-clipper/Comparison operators]
+original=Comparison operators
+translation=Операторы сравнения
+
+[heading.web-clipper/Logical operators]
+original=Logical operators
+translation=Логические операторы
+
+[heading.web-clipper/Truthiness]
+original=Truthiness
+translation=Истинность
+
+[heading.web-clipper/Assign a variable]
+original=Assign a variable
+translation=Присвоение переменной
+
+[heading.web-clipper/Fallbacks]
+original=Fallbacks
+translation=Резервные значения
+
+[heading.web-clipper/Chaining fallbacks]
+original=Chaining fallbacks
+translation=Цепочка резервных значений
+
+[heading.web-clipper/With filters]
+original=With filters
+translation=С фильтрами
+
+[heading.web-clipper/Loops]
+original=Loops
+translation=Циклы
+
+[heading.web-clipper/Loop sources]
+original=Loop sources
+translation=Источники циклов
+
+[heading.web-clipper/Loop variables]
+original=Loop variables
+translation=Переменные цикла
+
+[heading.web-clipper/Accessing array items by index]
+original=Accessing array items by index
+translation=Доступ к элементам массива по индексу
+
+[heading.web-clipper/Nested loops]
+original=Nested loops
+translation=Вложенные циклы
+
+[heading.web-clipper/Combine logic]
+original=Combine logic
+translation=Комбинирование логики
+
+[heading.web-clipper/Evaluation order]
+original=Evaluation order
+translation=Порядок вычисления
+
+[heading.web-clipper/Preset variables]
+original=Preset variables
+translation=Предустановленные переменные
+
+[heading.web-clipper/Prompt variables]
+original=Prompt variables
+translation=Переменные запросов
+
+[heading.web-clipper/When to use prompt variables]
+original=When to use prompt variables
+translation=Когда использовать переменные запросов
+
+[heading.web-clipper/Examples]
+original=Examples
+translation=Примеры
+
+[heading.web-clipper/Meta variables]
+original=Meta variables
+translation=Мета-переменные
+
+[heading.web-clipper/Selector variables]
+original=Selector variables
+translation=Переменные селекторов
+
+[heading.web-clipper/Schema.org variables]
+original=Schema.org variables
+translation=Переменные Schema.org
+
+[heading.web-clipper/Activate reading mode]
+original=Activate reading mode
+translation=Активация режима чтения
+
+[heading.web-clipper/Customize the reading view]
+original=Customize the reading view
+translation=Настройка представления для чтения
+
+[heading.web-clipper/Capture a page]
+original=Capture a page
+translation=Сохранение страницы
+
+[heading.web-clipper/Download images]
+original=Download images
+translation=Загрузка изображений
+
+[heading.web-clipper/Hotkeys]
+original=Hotkeys
+translation=Сочетания клавиш
+
+[heading.web-clipper/Interface functionality]
+original=Interface functionality
+translation=Функции интерфейса
+
+[heading.web-clipper/General]
+original=General
+translation=Общее
+
+[heading.web-clipper/Some content is missing]
+original=Some content is missing
+translation=Часть содержимого отсутствует
+
+[heading.web-clipper/No content appears in Obsidian]
+original=No content appears in Obsidian
+translation=Содержимое не отображается в Obsidian
+
+[heading.web-clipper/Obsidian does not open]
+original=Obsidian does not open
+translation=Obsidian не открывается
+
+[heading.web-clipper/Obsidian opens but only the file name is saved]
+original=Obsidian opens but only the file name is saved
+translation=Obsidian открывается, но сохраняется только имя файла
+
+[heading.web-clipper/iOS and iPadOS]
+original=iOS and iPadOS
+translation=iOS и iPadOS
+
+[heading.web-clipper/Dates]
+original=Dates
+translation=Даты
+
+[heading.web-clipper/Text conversion and capitalization]
+original=Text conversion and capitalization
+translation=Преобразование и регистр текста
+
+[heading.web-clipper/Text formatting]
+original=Text formatting
+translation=Форматирование текста
+
+[heading.web-clipper/Numbers]
+original=Numbers
+translation=Числа
+
+[heading.web-clipper/HTML processing]
+original=HTML processing
+translation=Обработка HTML
+
+[heading.web-clipper/Arrays and objects]
+original=Arrays and objects
+translation=Массивы и объекты
+
+[heading.web-clipper/Create or edit a template]
+original=Create or edit a template
+translation=Создание или редактирование шаблона
+
+[heading.web-clipper/Import and export Web Clipper templates]
+original=Import and export Web Clipper templates
+translation=Импорт и экспорт шаблонов Web Clipper
+
+[heading.web-clipper/Template settings]
+original=Template settings
+translation=Настройки шаблона
+
+[heading.web-clipper/Behavior]
+original=Behavior
+translation=Режим работы
+
+[heading.web-clipper/Automatically trigger a template]
+original=Automatically trigger a template
+translation=Автоматическое срабатывание шаблона
+
+[heading.web-clipper/Simple URL matching]
+original=Simple URL matching
+translation=Простое сопоставление URL
+
+[heading.web-clipper/Regular expression matching]
+original=Regular expression matching
+translation=Сопоставление с регулярным выражением
+
+[heading.web-clipper/Schema.org matching]
+original=Schema.org matching
+translation=Сопоставление с schema.org
+
+[heading.web-clipper/Interpreter context]
+original=Interpreter context
+translation=Контекст интерпретатора
+
+[heading.import/Export your data from Apple Journal]
+original=Export your data from Apple Journal
+translation=Экспорт данных из Apple Journal
+
+[heading.import/On iPhone]
+original=On iPhone
+translation=На iPhone
+
+[heading.import/On Mac (Tahoe)]
+original=On Mac (Tahoe)
+translation=На Mac (Tahoe)
+
+[heading.import/Import Apple Journal data into Obsidian]
+original=Import Apple Journal data into Obsidian
+translation=Импорт данных Apple Journal в Obsidian
+
+[heading.import/Supported content]
+original=Supported content
+translation=Поддерживаемое содержимое
+
+[heading.import/Import Apple Notes data into Obsidian]
+original=Import Apple Notes data into Obsidian
+translation=Импорт данных Apple Notes в Obsidian
+
+[heading.import/Scans]
+original=Scans
+translation=Сканы
+
+[heading.import/Alternate export methods]
+original=Alternate export methods
+translation=Альтернативные способы экспорта
+
+[heading.import/Export your data from Bear]
+original=Export your data from Bear
+translation=Экспорт данных из Bear
+
+[heading.import/Import your Bear data into Obsidian]
+original=Import your Bear data into Obsidian
+translation=Импорт данных Bear в Obsidian
+
+[heading.import/Create notes from CSV data in Obsidian]
+original=Create notes from CSV data in Obsidian
+translation=Создание заметок из данных CSV в Obsidian
+
+[heading.import/Configure how CSV fields are imported]
+original=Configure how CSV fields are imported
+translation=Настройка импорта полей CSV
+
+[heading.import/Export your data from Craft]
+original=Export your data from Craft
+translation=Экспорт данных из Craft
+
+[heading.import/Import your Craft data into Obsidian]
+original=Import your Craft data into Obsidian
+translation=Импорт данных Craft в Obsidian
+
+[heading.import/Troubleshooting]
+original=Troubleshooting
+translation=Устранение неполадок
+
+[heading.import/Export your data from Evernote]
+original=Export your data from Evernote
+translation=Экспорт данных из Evernote
+
+[heading.import/Import your Evernote data into Obsidian]
+original=Import your Evernote data into Obsidian
+translation=Импорт данных Evernote в Obsidian
+
+[heading.import/Advanced import options]
+original=Advanced import options
+translation=Расширенные настройки импорта
+
+[heading.import/Maintain tag hierarchy]
+original=Maintain tag hierarchy
+translation=Сохранение иерархии тегов
+
+[heading.import/Handling notebook stacks]
+original=Handling notebook stacks
+translation=Обработка стопок блокнотов
+
+[heading.import/More options]
+original=More options
+translation=Дополнительные возможности
+
+[heading.import/Export your data from Google Keep]
+original=Export your data from Google Keep
+translation=Экспорт данных из Google Keep
+
+[heading.import/Import your Google Keep data into Obsidian]
+original=Import your Google Keep data into Obsidian
+translation=Импорт данных Google Keep в Obsidian
+
+[heading.import/Supported features]
+original=Supported features
+translation=Поддерживаемые функции
+
+[heading.import/Import HTML data into Obsidian]
+original=Import HTML data into Obsidian
+translation=Импорт данных HTML в Obsidian
+
+[heading.import/Import settings]
+original=Import settings
+translation=Настройки импорта
+
+[heading.import/Converting from other flavors of Markdown]
+original=Converting from other flavors of Markdown
+translation=Конвертация из других разновидностей Markdown
+
+[heading.import/API import]
+original=API import
+translation=Импорт через API
+
+[heading.import/Create a Notion API integration token]
+original=Create a Notion API integration token
+translation=Создание токена API-интеграции Notion
+
+[heading.import/Import your Notion data via API]
+original=Import your Notion data via API
+translation=Импорт данных Notion через API
+
+[heading.import/Limitations]
+original=Limitations
+translation=Ограничения
+
+[heading.import/File import]
+original=File import
+translation=Импорт из файла
+
+[heading.import/Export your data from Notion]
+original=Export your data from Notion
+translation=Экспорт данных из Notion
+
+[heading.import/Import your Notion .zip file]
+original=Import your Notion .zip file
+translation=Импорт .zip-файла из Notion
+
+[heading.import/Importing large workspaces]
+original=Importing large workspaces
+translation=Импорт больших рабочих пространств
+
+[heading.import/Import your OneNote data into Obsidian]
+original=Import your OneNote data into Obsidian
+translation=Импорт данных OneNote в Obsidian
+
+[heading.import/No sections or notebooks appear]
+original=No sections or notebooks appear
+translation=Разделы или записные книжки не отображаются
+
+[heading.import/Imported notes are empty or missing content]
+original=Imported notes are empty or missing content
+translation=Импортированные заметки пусты или в них отсутствует содержимое
+
+[heading.import/Privacy]
+original=Privacy
+translation=Конфиденциальность
+
+[heading.import/Export your data from Roam Research]
+original=Export your data from Roam Research
+translation=Экспорт данных из Roam Research
+
+[heading.import/Import your Roam Research data into Obsidian]
+original=Import your Roam Research data into Obsidian
+translation=Импорт данных Roam Research в Obsidian
+
+[heading.import/Import Textbundle files into Obsidian]
+original=Import Textbundle files into Obsidian
+translation=Импорт файлов Textbundle в Obsidian
+
+[heading.import/No files are selected for import]
+original=No files are selected for import
+translation=Файлы для импорта не выбраны
+
+[heading.import/Import from other apps and file formats]
+original=Import from other apps and file formats
+translation=Импорт из других приложений и форматов файлов
+
+[heading.import/More formats]
+original=More formats
+translation=Другие форматы
+
+[heading.import/Create an Airtable personal access token]
+original=Create an Airtable personal access token
+translation=Создание персонального токена доступа Airtable
+
+[heading.import/Import your Airtable data]
+original=Import your Airtable data
+translation=Импорт данных из Airtable
+
+[heading.import/Import options]
+original=Import options
+translation=Параметры импорта
+
+[heading.import/Configure how Airtable fields are imported]
+original=Configure how Airtable fields are imported
+translation=Настройка импорта полей Airtable
+
+[heading.import/What gets imported]
+original=What gets imported
+translation=Что импортируется
+
+[heading.import/Before you start]
+original=Before you start
+translation=Перед началом
+
+[heading.import/Import your Logseq graph]
+original=Import your Logseq graph
+translation=Импорт графа Logseq
+
+[heading.import/Settings]
+original=Settings
+translation=Настройки
+
+[heading.import/Journals]
+original=Journals
+translation=Журналы
+
+[heading.import/Flatten outlines]
+original=Flatten outlines
+translation=Сглаживание структуры
+
+[heading.import/Preserve incompatible data]
+original=Preserve incompatible data
+translation=Сохранение несовместимых данных
+
+[heading.import/Templates]
+original=Templates
+translation=Шаблоны
+
+[heading.import/Locate your note files]
+original=Locate your note files
+translation=Расположение файлов заметок
+
+[heading.import/Import your Tomboy or Gnote notes]
+original=Import your Tomboy or Gnote notes
+translation=Импорт заметок из Tomboy или Gnote
+
+[heading.import/Edit the import template]
+original=Edit the import template
+translation=Редактирование шаблона импорта
+
+[heading.import/Preview results]
+original=Preview results
+translation=Предварительный просмотр результатов
+
+[heading.import/Template syntax]
+original=Template syntax
+translation=Синтаксис шаблонов
+
+[heading.import/Variables]
+original=Variables
+translation=Переменные
+
+[heading.import/Source values for properties]
+original=Source values for properties
+translation=Исходные значения для свойств
+
+[heading.import/Example template]
+original=Example template
+translation=Пример шаблона
+
+[heading.import/Export your notes from Samsung Notes]
+original=Export your notes from Samsung Notes
+translation=Экспорт заметок из Samsung Notes
+
+[heading.import/Import your Samsung Notes data into Obsidian]
+original=Import your Samsung Notes data into Obsidian
+translation=Импорт данных Samsung Notes в Obsidian
+
+[heading.plugins/Install Importer]
+original=Install Importer
+translation=Установка Импортёра
+
+[heading.plugins/Create a new canvas]
+original=Create a new canvas
+translation=Создание нового холста
+
+[heading.plugins/Add cards]
+original=Add cards
+translation=Добавление карточек
+
+[heading.plugins/Add text cards]
+original=Add text cards
+translation=Добавление текстовых карточек
+
+[heading.plugins/Add cards from notes]
+original=Add cards from notes
+translation=Добавление карточек из заметок
+
+[heading.plugins/Add cards from media]
+original=Add cards from media
+translation=Добавление карточек из медиафайлов
+
+[heading.plugins/Add cards from web pages]
+original=Add cards from web pages
+translation=Добавление карточек из веб-страниц
+
+[heading.plugins/Add cards from folders]
+original=Add cards from folders
+translation=Добавление карточек из папок
+
+[heading.plugins/Edit a card]
+original=Edit a card
+translation=Редактирование карточки
+
+[heading.plugins/Delete a card]
+original=Delete a card
+translation=Удаление карточки
+
+[heading.plugins/Swap cards]
+original=Swap cards
+translation=Замена карточек
+
+[heading.plugins/Select cards]
+original=Select cards
+translation=Выделение карточек
+
+[heading.plugins/Arrange cards]
+original=Arrange cards
+translation=Распределение карточек
+
+[heading.plugins/Resize a card]
+original=Resize a card
+translation=Изменение размера карточки
+
+[heading.plugins/Connect cards]
+original=Connect cards
+translation=Соединение карточек
+
+[heading.plugins/Connect two cards]
+original=Connect two cards
+translation=Соединение двух карточек
+
+[heading.plugins/Disconnect two cards]
+original=Disconnect two cards
+translation=Разъединение двух карточек
+
+[heading.plugins/Connect a card to a different card]
+original=Connect a card to a different card
+translation=Подключение карточки к другой карточке
+
+[heading.plugins/Navigate a connection]
+original=Navigate a connection
+translation=Навигация по соединению
+
+[heading.plugins/Add a label to a connection]
+original=Add a label to a connection
+translation=Добавление подписи к соединению
+
+[heading.plugins/Change the color of a card or connection]
+original=Change the color of a card or connection
+translation=Изменение цвета карточки или соединения
+
+[heading.plugins/Group cards]
+original=Group cards
+translation=Группировка карточек
+
+[heading.plugins/Group selected cards]
+original=Group selected cards
+translation=Группировка выделенных карточек
+
+[heading.plugins/Navigate the canvas]
+original=Navigate the canvas
+translation=Навигация по холсту
+
+[heading.plugins/Pan the canvas]
+original=Pan the canvas
+translation=Позиционирование холста
+
+[heading.plugins/Zoom the canvas]
+original=Zoom the canvas
+translation=Масштабирование холста
+
+[heading.plugins/Zoom to fit]
+original=Zoom to fit
+translation=Вписать все объекты в экран
+
+[heading.plugins/Zoom to selection]
+original=Zoom to selection
+translation=Масштабировать выделенное
+
+[heading.plugins/Reset zoom]
+original=Reset zoom
+translation=Исходный размер
+
+[heading.plugins/Advanced tips]
+original=Advanced tips
+translation=Дополнительные советы
+
+[heading.plugins/Open Quick switcher]
+original=Open Quick switcher
+translation=Открытие быстрого перехода
+
+[heading.plugins/Open a note with Quick switcher]
+original=Open a note with Quick switcher
+translation=Открытие заметки через быстрый переход
+
+[heading.plugins/Reader view]
+original=Reader view
+translation=Режим чтения
+
+[heading.plugins/Save to vault]
+original=Save to vault
+translation=Сохранить в хранилище
+
+[heading.plugins/Ad blocking]
+original=Ad blocking
+translation=Блокировка рекламы
+
+[heading.plugins/Security]
+original=Security
+translation=Безопасность
+
+[heading.plugins/Recover a snapshot]
+original=Recover a snapshot
+translation=Восстановление снимка
+
+[heading.plugins/Clear snapshot history]
+original=Clear snapshot history
+translation=Очистка истории снимков
+
+[heading.plugins/Storage and performance]
+original=Storage and performance
+translation=Хранение и производительность
+
+[heading.plugins/Limitations]
+original=Limitations
+translation=Ограничения
+
+[heading.plugins/Settings]
+original=Settings
+translation=Настройки
+
+[heading.plugins/Filters]
+original=Filters
+translation=Фильтры
+
+[heading.plugins/Groups]
+original=Groups
+translation=Группировка
+
+[heading.plugins/Display]
+original=Display
+translation=Отображение
+
+[heading.plugins/Forces]
+original=Forces
+translation=Силы
+
+[heading.plugins/Start a time-lapse animation]
+original=Start a time-lapse animation
+translation=Запуск покадровой анимации
+
+[heading.plugins/Local Graph]
+original=Local Graph
+translation=Локальный граф
+
+[heading.plugins/Record audio in a note]
+original=Record audio in a note
+translation=Запись аудио в заметке
+
+[heading.plugins/Create a daily note from template]
+original=Create a daily note from template
+translation=Создание ежедневной заметки из шаблона
+
+[heading.plugins/Daily notes and properties]
+original=Daily notes and properties
+translation=Ежедневные заметки и свойства
+
+[heading.plugins/Add a bookmark]
+original=Add a bookmark
+translation=Добавить закладку
+
+[heading.plugins/Remove a bookmark]
+original=Remove a bookmark
+translation=Удалить закладку
+
+[heading.plugins/Add a bookmark group]
+original=Add a bookmark group
+translation=Добавить группу закладок
+
+[heading.plugins/Remove a bookmark group]
+original=Remove a bookmark group
+translation=Удалить группу закладок
+
+[heading.plugins/Bookmark multiple files]
+original=Bookmark multiple files
+translation=Добавить несколько файлов в закладки
+
+[heading.plugins/Merge notes]
+original=Merge notes
+translation=Объединение заметок
+
+[heading.plugins/Extract note]
+original=Extract note
+translation=Извлечение заметки
+
+[heading.plugins/Template file]
+original=Template file
+translation=Файл шаблона
+
+[heading.plugins/Supported formats]
+original=Supported formats
+translation=Поддерживаемые форматы
+
+[heading.plugins/Show backlinks]
+original=Show backlinks
+translation=Отображение обратных ссылок
+
+[heading.plugins/View backlinks for a note]
+original=View backlinks for a note
+translation=Просмотр обратных ссылок для заметки
+
+[heading.plugins/See backlinks of a specific note]
+original=See backlinks of a specific note
+translation=Просмотр обратных ссылок для конкретной заметки
+
+[heading.plugins/Show backlinks in a note]
+original=Show backlinks in a note
+translation=Отображение обратных ссылок в заметке
+
+[heading.plugins/All core plugins]
+original=All core plugins
+translation=Все основные плагины
+
+[heading.plugins/Other plugins]
+original=Other plugins
+translation=Другие плагины
+
+[heading.plugins/Pinned commands]
+original=Pinned commands
+translation=Закреплённые команды
+
+[heading.plugins/Pin a command]
+original=Pin a command
+translation=Закрепить команду
+
+[heading.plugins/Unpin a command]
+original=Unpin a command
+translation=Открепить команду
+
+[heading.plugins/Search terms]
+original=Search terms
+translation=Поисковые запросы
+
+[heading.plugins/Search operators]
+original=Search operators
+translation=Операторы поиска
+
+[heading.plugins/Search properties]
+original=Search properties
+translation=Поиск по свойствам
+
+[heading.plugins/Change case sensitivity]
+original=Change case sensitivity
+translation=Изменение учёта регистра
+
+[heading.plugins/Change result sort order]
+original=Change result sort order
+translation=Изменение порядка сортировки результатов
+
+[heading.plugins/Copy search results]
+original=Copy search results
+translation=Копирование результатов поиска
+
+[heading.plugins/Use regular expressions]
+original=Use regular expressions
+translation=Использование регулярных выражений
+
+[heading.plugins/Configure search settings]
+original=Configure search settings
+translation=Настройка параметров поиска
+
+[heading.plugins/Embed search results in a note]
+original=Embed search results in a note
+translation=Встраивание результатов поиска в заметку
+
+[heading.plugins/All properties view]
+original=All properties view
+translation=Представление «Все свойства»
+
+[heading.plugins/Save a workspace]
+original=Save a workspace
+translation=Сохранение рабочего пространства
+
+[heading.plugins/Load a workspace]
+original=Load a workspace
+translation=Загрузка рабочего пространства
+
+[heading.plugins/Delete a workspace]
+original=Delete a workspace
+translation=Удаление рабочего пространства
+
+[heading.plugins/Create a unique note]
+original=Create a unique note
+translation=Создание уникальной заметки
+
+[heading.plugins/Create unique notes from a template]
+original=Create unique notes from a template
+translation=Создание уникальных заметок из шаблона
+
+[heading.plugins/Create a new note]
+original=Create a new note
+translation=Создание новой заметки
+
+[heading.plugins/Create a new folder]
+original=Create a new folder
+translation=Создание новой папки
+
+[heading.plugins/Change sort order]
+original=Change sort order
+translation=Изменение порядка сортировки
+
+[heading.plugins/Auto-reveal active file]
+original=Auto-reveal active file
+translation=Автоматическое отображение активного файла
+
+[heading.plugins/Expand or collapse all folders]
+original=Expand or collapse all folders
+translation=Развернуть или свернуть все папки
+
+[heading.plugins/Delete a file or folder]
+original=Delete a file or folder
+translation=Удаление файла или папки
+
+[heading.plugins/Rename a file or folder]
+original=Rename a file or folder
+translation=Переименование файла или папки
+
+[heading.plugins/Move a file or folder]
+original=Move a file or folder
+translation=Перемещение файла или папки
+
+[heading.plugins/Set your template folder]
+original=Set your template folder
+translation=Установка папки шаблонов
+
+[heading.plugins/Template variables]
+original=Template variables
+translation=Переменные шаблонов
+
+[heading.plugins/Create a template]
+original=Create a template
+translation=Создание шаблона
+
+[heading.plugins/Insert a template into the active note]
+original=Insert a template into the active note
+translation=Вставка шаблона в текущую заметку
+
+[heading.plugins/Template properties]
+original=Template properties
+translation=Свойства шаблонов
+
+[heading.sidebar/Open hidden sidebars]
+original=Open hidden sidebars
+translation=Открытие скрытых боковых панелей
+
+[heading.sidebar/Desktop and larger tablets]
+original=Desktop and larger tablets
+translation=Десктоп и планшеты с большим экраном
+
+[heading.sidebar/Mobile and smaller tablets]
+original=Mobile and smaller tablets
+translation=Мобильные устройства и планшеты с маленьким экраном
+
+[heading.sidebar/Tabs]
+original=Tabs
+translation=Вкладки
+
+[heading.sidebar/Open or reopen tabs]
+original=Open or reopen tabs
+translation=Открытие или повторное открытие вкладок
+
+[heading.sidebar/Close tabs]
+original=Close tabs
+translation=Закрытие вкладок
+
+[heading.sidebar/Rearrange tabs]
+original=Rearrange tabs
+translation=Перестановка вкладок
+
+[heading.sidebar/Pin tabs]
+original=Pin tabs
+translation=Закрепление вкладок
+
+[heading.sidebar/Tab groups]
+original=Tab groups
+translation=Группы вкладок
+
+[heading.sidebar/Create tab groups]
+original=Create tab groups
+translation=Создание групп вкладок
+
+[heading.sidebar/Close tab groups]
+original=Close tab groups
+translation=Закрытие групп вкладок
+
+[heading.tabs/Open a new tab]
+original=Open a new tab
+translation=Открытие новой вкладки
+
+[heading.tabs/Open a link]
+original=Open a link
+translation=Открытие ссылки
+
+[heading.tabs/Organize your tabs and windows]
+original=Organize your tabs and windows
+translation=Организация вкладок и окон
+
+[heading.tabs/Arrange tabs]
+original=Arrange tabs
+translation=Расположение вкладок
+
+[heading.tabs/Split a tab group]
+original=Split a tab group
+translation=Разделение группы вкладок
+
+[heading.tabs/Resize a tab group]
+original=Resize a tab group
+translation=Изменение размера группы вкладок
+
+[heading.tabs/Move tab to a new window]
+original=Move tab to a new window
+translation=Перемещение вкладки в новое окно
+
+[heading.tabs/Move a tab to a different window]
+original=Move a tab to a different window
+translation=Перемещение вкладки в другое окно
+
+[heading.tabs/Pin a tab]
+original=Pin a tab
+translation=Закрепление вкладки
+
+[heading.tabs/Switch to a different tab]
+original=Switch to a different tab
+translation=Переключение между вкладками
+
+[heading.tabs/Stack tab groups]
+original=Stack tab groups
+translation=Сложение групп вкладок
+
+[heading.tabs/Linked views]
+original=Linked views
+translation=Связанные представления
+
+[heading.tabs/Save layouts]
+original=Save layouts
+translation=Сохранение макетов
+
+[heading.appearance/Color scheme]
+original=Color scheme
+translation=Цветовая схема
+
+[heading.appearance/Custom themes]
+original=Custom themes
+translation=Пользовательские темы
+
+[heading.appearance/Custom app icon]
+original=Custom app icon
+translation=Пользовательская иконка приложения
+
+[heading.appearance/Translucency]
+original=Translucency
+translation=Прозрачность
+
+[heading.pop-out-windows/Open a file in a new window]
+original=Open a file in a new window
+translation=Открытие файла в новом окне
+
+[heading.pop-out-windows/Move a file to a different window]
+original=Move a file to a different window
+translation=Перемещение файла в другое окно
+
+[heading.hotkeys/View hotkeys]
+original=View hotkeys
+translation=Просмотр горячих клавиш
+
+[heading.hotkeys/Set a hotkey]
+original=Set a hotkey
+translation=Назначение горячей клавиши
+
+[heading.hotkeys/Remove a hotkey]
+original=Remove a hotkey
+translation=Удаление горячей клавиши
+
+[heading.hotkeys/Filter hotkeys]
+original=Filter hotkeys
+translation=Фильтрация горячих клавиш
+
+[heading.hotkeys/Non-US keyboard layouts]
+original=Non-US keyboard layouts
+translation=Раскладки клавиатуры, отличные от US
+
+[heading.hotkeys/Default keyboard shortcuts]
+original=Default keyboard shortcuts
+translation=Сочетания клавиш по умолчанию
+
+[heading.ribbon/Actions]
+original=Actions
+translation=Действия
+
+[heading.ribbon/Customize the ribbon]
+original=Customize the ribbon
+translation=Настройка ленты
+
+[heading.ribbon/Desktop]
+original=Desktop
+translation=Компьютер
+
+[heading.ribbon/Hide the ribbon]
+original=Hide the ribbon
+translation=Скрытие ленты
+
+[heading.ribbon/Show the ribbon]
+original=Show the ribbon
+translation=Отображение ленты
+
+[heading.ribbon/Mobile]
+original=Mobile
+translation=Мобильное устройство
+
+[heading.ribbon/Quick access]
+original=Quick access
+translation=Быстрый доступ
+
+[heading.ribbon/Rearrange and visibility]
+original=Rearrange and visibility
+translation=Порядок и видимость
+
+[heading.settings/Open Settings]
+original=Open Settings
+translation=Открытие настроек
+
+[heading.settings/Desktop]
+original=Desktop
+translation=На компьютере
+
+[heading.settings/Mobile]
+original=Mobile
+translation=На мобильном устройстве
+
+[heading.settings/Settings organization]
+original=Settings organization
+translation=Организация настроек
+
+[heading.settings/General]
+original=General
+translation=Общие
+
+[heading.settings/Version and updates]
+original=Version and updates
+translation=Версия и обновления
+
+[heading.settings/Language]
+original=Language
+translation=Язык
+
+[heading.settings/Help]
+original=Help
+translation=Помощь
+
+[heading.settings/Account]
+original=Account
+translation=Аккаунт
+
+[heading.settings/Advanced]
+original=Advanced
+translation=Расширенные настройки
+
+[heading.settings/Notify if startup takes longer than expected]
+original=Notify if startup takes longer than expected
+translation=Уведомлять, если запуск займёт больше времени, чем ожидалось
+
+[heading.settings/Editor]
+original=Editor
+translation=Редактор
+
+[heading.settings/Always focus new tabs]
+original=Always focus new tabs
+translation=Фокусировать новые вкладки
+
+[heading.settings/Default view for new tabs]
+original=Default view for new tabs
+translation=Режим открытия новых вкладок
+
+[heading.settings/Default editing mode]
+original=Default editing mode
+translation=Режим редактора по умолчанию
+
+[heading.settings/Show editing mode in status bar]
+original=Show editing mode in status bar
+translation=Статус редактора
+
+[heading.settings/Display]
+original=Display
+translation=Отображение
+
+[heading.settings/Readable line length]
+original=Readable line length
+translation=Ограничить максимальную длину строки
+
+[heading.settings/Strict line breaks]
+original=Strict line breaks
+translation=Двойной разделитель строк
+
+[heading.settings/Properties in document]
+original=Properties in document
+translation=Свойства в документе
+
+[heading.settings/Fold heading]
+original=Fold heading
+translation=Сворачивать заголовки
+
+[heading.settings/Fold indent]
+original=Fold indent
+translation=Сворачивать отступы
+
+[heading.settings/Show line numbers]
+original=Show line numbers
+translation=Номера строк
+
+[heading.settings/Show indentation guides]
+original=Show indentation guides
+translation=Направляющие отступов
+
+[heading.settings/Right-to-left (RTL)]
+original=Right-to-left (RTL)
+translation=Направления письма (RTL)
+
+[heading.settings/Auto-pair brackets]
+original=Auto-pair brackets
+translation=Закрывать скобки
+
+[heading.settings/Auto-pair Markdown syntax]
+original=Auto-pair Markdown syntax
+translation=Закрывать теги Markdown
+
+[heading.settings/Smart lists]
+original=Smart lists
+translation=Отступ для списков
+
+[heading.settings/Indent using tabs]
+original=Indent using tabs
+translation=Использовать табуляцию
+
+[heading.settings/Convert pasted HTML to Markdown]
+original=Convert pasted HTML to Markdown
+translation=Конвертировать HTML
+
+[heading.settings/Behavior]
+original=Behavior
+translation=Режим работы
+
+[heading.settings/Spellcheck]
+original=Spellcheck
+translation=Проверять орфографию
+
+[heading.settings/Spellcheck languages]
+original=Spellcheck languages
+translation=Выбрать языки
+
+[heading.settings/Indent visual width]
+original=Indent visual width
+translation=Ширина табуляции
+
+[heading.settings/Vim key bindings]
+original=Vim key bindings
+translation=Использовать сочетания клавиш Vim
+
+[heading.settings/Files and links]
+original=Files and links
+translation=Файлы и ссылки
+
+[heading.settings/Default location for new notes]
+original=Default location for new notes
+translation=Место для новых заметок по умолчанию
+
+[heading.settings/Default location for new attachments]
+original=Default location for new attachments
+translation=Место для вложенных файлов по умолчанию
+
+[heading.settings/Links]
+original=Links
+translation=Ссылки
+
+[heading.settings/New link format]
+original=New link format
+translation=Формат новой ссылки
+
+[heading.settings/Automatically update internal links]
+original=Automatically update internal links
+translation=Всегда обновлять внутренние ссылки
+
+[heading.settings/Use Wikilinks]
+original=Use Wikilinks
+translation=Использовать wiki-ссылки
+
+[heading.settings/Show all file types]
+original=Show all file types
+translation=Отображать все типы файлов
+
+[heading.settings/Trash]
+original=Trash
+translation=Корзина
+
+[heading.settings/Confirm file deletion]
+original=Confirm file deletion
+translation=Подтверждение удаления файла
+
+[heading.settings/Deleted files]
+original=Deleted files
+translation=Удалённые файлы
+
+[heading.settings/Excluded files]
+original=Excluded files
+translation=Исключённые файлы и папки
+
+[heading.settings/Override config folder]
+original=Override config folder
+translation=Место хранения конфигурации хранилища
+
+[heading.settings/Allow URI callbacks]
+original=Allow URI callbacks
+translation=Разрешить обратные вызовы URI
+
+[heading.settings/Rebuild vault cache]
+original=Rebuild vault cache
+translation=Восстановить кэш хранилища
+
+[heading.settings/Appearance]
+original=Appearance
+translation=Внешний вид
+
+[heading.settings/Base color scheme]
+original=Base color scheme
+translation=Основная тема
+
+[heading.settings/Accent color]
+original=Accent color
+translation=Акцентный цвет
+
+[heading.settings/Themes]
+original=Themes
+translation=Темы
+
+[heading.settings/Current community themes]
+original=Current community themes
+translation=Текущие темы сообщества
+
+[heading.settings/Font]
+original=Font
+translation=Шрифт
+
+[heading.settings/Interface font]
+original=Interface font
+translation=Шрифт интерфейса
+
+[heading.settings/Text font]
+original=Text font
+translation=Шрифт текста
+
+[heading.settings/Monospace font]
+original=Monospace font
+translation=Моноширинный шрифт
+
+[heading.settings/Font size]
+original=Font size
+translation=Размер шрифта
+
+[heading.settings/Quick font size adjustment]
+original=Quick font size adjustment
+translation=Быстрое изменение размера шрифта
+
+[heading.settings/Interface]
+original=Interface
+translation=Интерфейс
+
+[heading.settings/Show inline title]
+original=Show inline title
+translation=Встроенный заголовок
+
+[heading.settings/Show tab title bar]
+original=Show tab title bar
+translation=Строка заголовка
+
+[heading.settings/Show ribbon]
+original=Show ribbon
+translation=Вертикальная панель
+
+[heading.settings/Ribbon menu configuration]
+original=Ribbon menu configuration
+translation=Настройки вертикальной панели
+
+[heading.settings/Zoom level]
+original=Zoom level
+translation=Уровень масштабирования
+
+[heading.settings/Native menus]
+original=Native menus
+translation=Системное контекстное меню
+
+[heading.settings/Window frame style]
+original=Window frame style
+translation=Заголовок окна
+
+[heading.settings/Custom app icon]
+original=Custom app icon
+translation=Пользовательская иконка приложения
+
+[heading.settings/Translucent window]
+original=Translucent window
+translation=Полупрозрачное окно
+
+[heading.settings/Hardware acceleration]
+original=Hardware acceleration
+translation=Аппаратное ускорение
+
+[heading.settings/CSS snippets]
+original=CSS snippets
+translation=CSS-сниппеты
+
+[heading.settings/Hotkeys]
+original=Hotkeys
+translation=Сочетания клавиш
+
+[heading.settings/Core plugins]
+original=Core plugins
+translation=Основные плагины
+
+[heading.settings/Community plugins]
+original=Community plugins
+translation=Сторонние плагины
+
+[heading.settings/Restricted mode]
+original=Restricted mode
+translation=Ограниченный режим
+
+[heading.settings/Current plugins]
+original=Current plugins
+translation=Установленные плагины
+
+[heading.settings/Installed plugins]
+original=Installed plugins
+translation=Управление плагинами
+
+[heading.teams/Considerations]
+original=Considerations
+translation=Рекомендации
+
+[heading.teams/Community plugins and themes]
+original=Community plugins and themes
+translation=Плагины сообщества и темы
+
+[heading.teams/Network and access]
+original=Network and access
+translation=Сеть и доступ
+
+[heading.teams/Obsidian-sourced connections]
+original=Obsidian-sourced connections
+translation=Подключения к серверам Obsidian
+
+[heading.teams/GitHub-sourced connections]
+original=GitHub-sourced connections
+translation=Подключения к GitHub
+
+[heading.teams/Other connections]
+original=Other connections
+translation=Другие подключения
+
+[heading.teams/Frequently asked questions]
+original=Frequently asked questions
+translation=Часто задаваемые вопросы
+
+[heading.teams/Account security]
+original=Account security
+translation=Безопасность аккаунта
+
+[heading.teams/Assessments and certifications]
+original=Assessments and certifications
+translation=Оценки и сертификации
+
+[heading.teams/Purchase a commercial license]
+original=Purchase a commercial license
+translation=Приобретение коммерческой лицензии
+
+[heading.teams/Apply a commercial license]
+original=Apply a commercial license
+translation=Применение коммерческой лицензии
+
+[heading.teams/Supporting organizations]
+original=Supporting organizations
+translation=Поддерживающие организации
+
+[heading.teams/Publishing tools and services]
+original=Publishing tools and services
+translation=Инструменты и сервисы публикации
+
+[heading.teams/Advanced collaboration for Obsidian Publish]
+original=Advanced collaboration for Obsidian Publish
+translation=Расширенная совместная работа в Obsidian Publish
+
+[heading.teams/Media]
+original=Media
+translation=Медиафайлы
+
+[heading.teams/Install and update Obsidian]
+original=Install and update Obsidian
+translation=Установка и обновление Obsidian
+
+[heading.teams/Customizing Obsidian]
+original=Customizing Obsidian
+translation=Настройка Obsidian
+
+[heading.teams/Configuration folders]
+original=Configuration folders
+translation=Папки конфигурации
+
+[heading.teams/Plugins]
+original=Plugins
+translation=Плагины
+
+[heading.teams/Themes and snippets]
+original=Themes and snippets
+translation=Темы и фрагменты
+
+[heading.teams/Deployment]
+original=Deployment
+translation=Развёртывание
+
+[heading.teams/Syncing tools and services]
+original=Syncing tools and services
+translation=Инструменты и сервисы синхронизации
+
+[heading.teams/Obsidian Sync for teams]
+original=Obsidian Sync for teams
+translation=Obsidian Sync для команд
+
+[heading.teams/Security]
+original=Security
+translation=Безопасность
+
+[heading.payment/Purchase a service or license]
+original=Purchase a service or license
+translation=Приобретение сервиса или лицензии
+
+[heading.payment/Generate an invoice]
+original=Generate an invoice
+translation=Создание счёта
+
+[heading.payment/Editing an invoice]
+original=Editing an invoice
+translation=Редактирование счёта
+
+[heading.credit/Add credit]
+original=Add credit
+translation=Добавление кредитов
+
+[heading.credit/Gifting]
+original=Gifting
+translation=Подарки
+
+[heading.credit/Give Obsidian Credit]
+original=Give Obsidian Credit
+translation=Отправка кредитов Obsidian
+
+[heading.credit/Receiving Obsidian Credit]
+original=Receiving Obsidian Credit
+translation=Получение кредитов Obsidian
+
+[heading.catalyst/Catalyst tiers]
+original=Catalyst tiers
+translation=Уровни Catalyst
+
+[heading.catalyst/Access Catalyst benefits]
+original=Access Catalyst benefits
+translation=Доступ к преимуществам Catalyst
+
+[heading.catalyst/Get your forum badge]
+original=Get your forum badge
+translation=Получение значка на форуме
+
+[heading.catalyst/Get your Discord badge]
+original=Get your Discord badge
+translation=Получение значка в Discord
+
+[heading.catalyst/Join our Insider channels]
+original=Join our Insider channels
+translation=Присоединяйтесь к каналам Insider
+
+[heading.catalyst/Enable early access versions]
+original=Enable early access versions
+translation=Включение ранних версий
+
+[heading.sales-tax/Tax exemption]
+original=Tax exemption
+translation=Освобождение от налогов
+
+[heading.sales-tax/Applying for an exemption]
+original=Applying for an exemption
+translation=Подача заявки на освобождение
+
+[heading.refunds/Request a refund]
+original=Request a refund
+translation=Запрос на возврат средств
+
+[heading.refunds/Frequently asked questions]
+original=Frequently asked questions
+translation=Часто задаваемые вопросы
+
+[heading.discounts/How to apply]
+original=How to apply
+translation=Как подать заявку
+
+[heading.discounts/How to renew]
+original=How to renew
+translation=Как продлить
+
+[heading.discounts/Frequently asked questions]
+original=Frequently asked questions
+translation=Часто задаваемые вопросы
+
+[heading.discounts/Refunds]
+original=Refunds
+translation=Возврат средств
+
+[heading.install/Install Obsidian on Windows]
+original=Install Obsidian on Windows
+translation=Установка Obsidian на Windows
+
+[heading.install/Install Obsidian on macOS]
+original=Install Obsidian on macOS
+translation=Установка Obsidian на macOS
+
+[heading.install/Install Obsidian on Linux]
+original=Install Obsidian on Linux
+translation=Установка Obsidian на Linux
+
+[heading.install/Install Obsidian using Snap]
+original=Install Obsidian using Snap
+translation=Установка Obsidian с помощью Snap
+
+[heading.install/Install Obsidian using AppImage]
+original=Install Obsidian using AppImage
+translation=Установка Obsidian с помощью AppImage
+
+[heading.install/Install Obsidian using Flatpak]
+original=Install Obsidian using Flatpak
+translation=Установка Obsidian с помощью Flatpak
+
+[heading.install/Install Obsidian on Android]
+original=Install Obsidian on Android
+translation=Установка Obsidian на Android
+
+[heading.install/Install Obsidian on iPhone and iPad]
+original=Install Obsidian on iPhone and iPad
+translation=Установка Obsidian на iPhone и iPad
+
+[heading.mobile/Widgets, shortcuts, and Siri]
+original=Widgets, shortcuts, and Siri
+translation=Виджеты, ярлыки и Siri
+
+[heading.mobile/Mobile toolbar]
+original=Mobile toolbar
+translation=Панель инструментов
+
+[heading.mobile/Customize mobile toolbar]
+original=Customize mobile toolbar
+translation=Настройка панели инструментов
+
+[heading.mobile/Add command to mobile toolbar]
+original=Add command to mobile toolbar
+translation=Добавление команды на панель инструментов
+
+[heading.mobile/Quick Action]
+original=Quick Action
+translation=Быстрое действие
+
+[heading.mobile/Customize Quick Action]
+original=Customize Quick Action
+translation=Настройка быстрого действия
+
+[heading.mobile/Navigation bar]
+original=Navigation bar
+translation=Панель навигации
+
+[heading.mobile/Go back or forward]
+original=Go back or forward
+translation=Назад или вперёд
+
+[heading.mobile/Create or find note]
+original=Create or find note
+translation=Создание или поиск заметки
+
+[heading.mobile/Tab management]
+original=Tab management
+translation=Управление вкладками
+
+[heading.mobile/Ribbon actions]
+original=Ribbon actions
+translation=Действия вертикальной панели
+
+[heading.mobile/Sidebars]
+original=Sidebars
+translation=Боковые панели
+
+[heading.updates/Check for updates and view version]
+original=Check for updates and view version
+translation=Проверка обновлений и просмотр версии
+
+[heading.updates/Disable automatic updates]
+original=Disable automatic updates
+translation=Отключение автоматических обновлений
+
+[heading.updates/Installer updates]
+original=Installer updates
+translation=Обновление установщика
+
+[heading.backup/Syncing is not a backup]
+original=Syncing is not a backup
+translation=Синхронизация — это не резервное копирование
+
+[heading.backup/Use community plugins]
+original=Use community plugins
+translation=Использование плагинов сообщества
+
+[heading.backup/Use cloud-based services]
+original=Use cloud-based services
+translation=Использование облачных сервисов
+
+[heading.backup/Use external drives]
+original=Use external drives
+translation=Использование внешних накопителей
+
+[heading.backup/Use computer backups]
+original=Use computer backups
+translation=Использование резервного копирования компьютера
+
+[heading.backup/Next steps]
+original=Next steps
+translation=Дальнейшие шаги
+
+[heading.link-notes/Create a link]
+original=Create a link
+translation=Создание ссылки
+
+[heading.link-notes/Create a link to a non-existing note]
+original=Create a link to a non-existing note
+translation=Создание ссылки на несуществующую заметку
+
+[heading.link-notes/Navigate between notes]
+original=Navigate between notes
+translation=Навигация между заметками
+
+[heading.link-notes/Learn more]
+original=Learn more
+translation=Подробнее
+
+[heading.sync-notes/Syncing methods]
+original=Syncing methods
+translation=Методы синхронизации
+
+[heading.sync-notes/iPhone and iPad syncing]
+original=iPhone and iPad syncing
+translation=Синхронизация iPhone и iPad
+
+[heading.sync-notes/Frequently asked questions]
+original=Frequently asked questions
+translation=Часто задаваемые вопросы
+
+[heading.glossary/Alias]
+original=Alias
+translation=Псевдоним
+
+[heading.glossary/Attachment]
+original=Attachment
+translation=Вложение
+
+[heading.glossary/Command]
+original=Command
+translation=Команда
+
+[heading.glossary/Embed]
+original=Embed
+translation=Встраивание
+
+[heading.glossary/Frontmatter]
+original=Frontmatter
+translation=Начальные метаданные
+
+[heading.glossary/Graph]
+original=Graph
+translation=Граф
+
+[heading.glossary/Hotkey]
+original=Hotkey
+translation=Сочетание клавиш
+
+[heading.glossary/Link]
+original=Link
+translation=Ссылка
+
+[heading.glossary/Main area]
+original=Main area
+translation=Основная область
+
+[heading.glossary/Note]
+original=Note
+translation=Заметка
+
+[heading.glossary/Plugin]
+original=Plugin
+translation=Плагин
+
+[heading.glossary/Pop-out window]
+original=Pop-out window
+translation=Всплывающее окно
+
+[heading.glossary/Property]
+original=Property
+translation=Свойство
+
+[heading.glossary/Ribbon]
+original=Ribbon
+translation=Вертикальная панель
+
+[heading.glossary/Sidebar]
+original=Sidebar
+translation=Боковая панель
+
+[heading.glossary/Snippet]
+original=Snippet
+translation=Фрагмент
+
+[heading.glossary/Status bar]
+original=Status bar
+translation=Строка состояния
+
+[heading.glossary/Tab]
+original=Tab
+translation=Вкладка
+
+[heading.glossary/Tab group]
+original=Tab group
+translation=Группа вкладок
+
+[heading.glossary/Tag]
+original=Tag
+translation=Тег
+
+[heading.glossary/Theme]
+original=Theme
+translation=Тема
+
+[heading.glossary/Vault]
+original=Vault
+translation=Хранилище
+
+[heading.glossary/Remote vault]
+original=Remote vault
+translation=Удалённое хранилище
+
+[heading.glossary/View]
+original=View
+translation=Представление
+
+[heading.create-note/Create a new note]
+original=Create a new note
+translation=Создание новой заметки
+
+[heading.create-note/Formatting text]
+original=Formatting text
+translation=Форматирование текста
+
+[heading.create-note/Learn more]
+original=Learn more
+translation=Подробнее
+
+[heading.vault/Create empty vault]
+original=Create empty vault
+translation=Создание пустого хранилища
+
+[heading.vault/Open existing folder]
+original=Open existing folder
+translation=Открытие существующей папки
+
+[heading.sandbox/Opening the sandbox vault]
+original=Opening the sandbox vault
+translation=Открытие хранилища-песочницы
+
+[heading.sandbox/Close the sandbox vault]
+original=Close the sandbox vault
+translation=Закрытие хранилища-песочницы
+
+[heading.resources/Questions and advice]
+original=Questions and advice
+translation=Вопросы и советы
+
+[heading.resources/Report bugs and request features]
+original=Report bugs and request features
+translation=Сообщения об ошибках и запросы функций
+
+[heading.resources/Collect debug information]
+original=Collect debug information
+translation=Сбор отладочной информации
+
+[heading.resources/Check startup time]
+original=Check startup time
+translation=Проверка времени запуска
+
+[heading.resources/Capture console logs]
+original=Capture console logs
+translation=Сбор логов консоли
+
+[heading.resources/Contact Obsidian support]
+original=Contact Obsidian support
+translation=Связаться с поддержкой Obsidian
+
+[heading.resources/Report a security issue]
+original=Report a security issue
+translation=Сообщить о проблеме безопасности
+
+[heading.resources/Report a Code of Conduct violation]
+original=Report a Code of Conduct violation
+translation=Сообщить о нарушении Кодекса поведения
+
+[heading.resources/Contributing to Obsidian]
+original=Contributing to Obsidian
+translation=Вклад в развитие Obsidian
+
+[heading.snippets/Adding a snippet]
+original=Adding a snippet
+translation=Добавление сниппета
+
+[heading.snippets/Writing CSS for Obsidian]
+original=Writing CSS for Obsidian
+translation=Написание CSS для Obsidian
+
+[heading.snippets/Learn more]
+original=Learn more
+translation=Подробнее
+
+[heading.cli/Install Obsidian CLI]
+original=Install Obsidian CLI
+translation=Установка Obsidian CLI
+
+[heading.cli/Get started]
+original=Get started
+translation=Начало работы
+
+[heading.cli/Run a command]
+original=Run a command
+translation=Выполнение команды
+
+[heading.cli/Use the terminal interface]
+original=Use the terminal interface
+translation=Использование терминального интерфейса
+
+[heading.cli/Examples]
+original=Examples
+translation=Примеры
+
+[heading.cli/Everyday use]
+original=Everyday use
+translation=Повседневное использование
+
+[heading.cli/For developers]
+original=For developers
+translation=Для разработчиков
+
+[heading.cli/How to]
+original=How to
+translation=Практические руководства
+
+[heading.cli/Use parameters and flags]
+original=Use parameters and flags
+translation=Использование параметров и флагов
+
+[heading.cli/Target a vault]
+original=Target a vault
+translation=Выбор хранилища
+
+[heading.cli/Target a file]
+original=Target a file
+translation=Выбор файла
+
+[heading.cli/Copy output]
+original=Copy output
+translation=Копирование вывода
+
+[heading.cli/General commands]
+original=General commands
+translation=Общие команды
+
+[heading.cli/Bases]
+original=Bases
+translation=Базы данных
+
+[heading.cli/Bookmarks]
+original=Bookmarks
+translation=Закладки
+
+[heading.cli/Command palette]
+original=Command palette
+translation=Палитра команд
+
+[heading.cli/Daily notes]
+original=Daily notes
+translation=Ежедневные заметки
+
+[heading.cli/File history]
+original=File history
+translation=История файлов
+
+[heading.cli/Files and folders]
+original=Files and folders
+translation=Файлы и папки
+
+[heading.cli/Links]
+original=Links
+translation=Ссылки
+
+[heading.cli/Outline]
+original=Outline
+translation=Структура
+
+[heading.cli/Plugins]
+original=Plugins
+translation=Плагины
+
+[heading.cli/Properties]
+original=Properties
+translation=Свойства
+
+[heading.cli/Random notes]
+original=Random notes
+translation=Случайные заметки
+
+[heading.cli/Search]
+original=Search
+translation=Поиск
+
+[heading.cli/Tags]
+original=Tags
+translation=Теги
+
+[heading.cli/Tasks]
+original=Tasks
+translation=Задачи
+
+[heading.cli/Templates]
+original=Templates
+translation=Шаблоны
+
+[heading.cli/Themes and snippets]
+original=Themes and snippets
+translation=Темы и фрагменты
+
+[heading.cli/Unique notes]
+original=Unique notes
+translation=Уникальные заметки
+
+[heading.cli/Vault]
+original=Vault
+translation=Хранилище
+
+[heading.cli/Web viewer]
+original=Web viewer
+translation=Веб-просмотр
+
+[heading.cli/Wordcount]
+original=Wordcount
+translation=Счётчик слов
+
+[heading.cli/Workspace]
+original=Workspace
+translation=Рабочее пространство
+
+[heading.cli/Developer commands]
+original=Developer commands
+translation=Команды для разработчиков
+
+[heading.cli/Keyboard shortcuts]
+original=Keyboard shortcuts
+translation=Сочетания клавиш
+
+[heading.cli/Navigation]
+original=Navigation
+translation=Навигация
+
+[heading.cli/Editing]
+original=Editing
+translation=Редактирование
+
+[heading.cli/Autocomplete]
+original=Autocomplete
+translation=Автодополнение
+
+[heading.cli/History]
+original=History
+translation=История
+
+[heading.cli/Other]
+original=Other
+translation=Прочее
+
+[heading.cli/Troubleshooting]
+original=Troubleshooting
+translation=Устранение неполадок
+
+[heading.cli/Alternate shells]
+original=Alternate shells
+translation=Альтернативные оболочки
+
+[heading.headless/Install]
+original=Install
+translation=Установка
+
+[heading.headless/Authentication]
+original=Authentication
+translation=Аутентификация
+
+[heading.headless/Log in]
+original=Log in
+translation=Вход
+
+[heading.headless/Services]
+original=Services
+translation=Сервисы
+
+[heading.uri/URI format]
+original=URI format
+translation=Формат URI
+
+[heading.uri/Open note]
+original=Open note
+translation=Открытие заметки
+
+[heading.uri/Examples]
+original=Examples
+translation=Примеры
+
+[heading.uri/Parameters]
+original=Parameters
+translation=Параметры
+
+[heading.uri/Create note]
+original=Create note
+translation=Создание заметки
+
+[heading.uri/Create or open daily note]
+original=Create or open daily note
+translation=Создание или открытие ежедневной заметки
+
+[heading.uri/Unique Note]
+original=Unique Note
+translation=Уникальная заметка
+
+[heading.uri/Open search]
+original=Open search
+translation=Открытие поиска
+
+[heading.uri/Open Vault Manager]
+original=Open Vault Manager
+translation=Открытие менеджера хранилищ
+
+[heading.uri/Integrate with Hook]
+original=Integrate with Hook
+translation=Интеграция с Hook
+
+[heading.uri/Example]
+original=Example
+translation=Пример
+
+[heading.uri/Use x-callback-url parameters]
+original=Use x-callback-url parameters
+translation=Использование параметров x-callback-url
+
+[heading.uri/Shorthand formats]
+original=Shorthand formats
+translation=Сокращённые форматы
+
+[heading.uri/Troubleshooting]
+original=Troubleshooting
+translation=Устранение неполадок
+
+[heading.uri/Register Obsidian URI]
+original=Register Obsidian URI
+translation=Регистрация Obsidian URI
+
+[heading.plugin-security/Restricted mode]
+original=Restricted mode
+translation=Ограниченный режим
+
+[heading.plugin-security/Plugin capabilities]
+original=Plugin capabilities
+translation=Возможности плагинов
+
+[heading.plugin-security/Plugin review process]
+original=Plugin review process
+translation=Процесс проверки плагинов
+
+[heading.community-plugins/Browse community plugins]
+original=Browse community plugins
+translation=Обзор плагинов сообщества
+
+[heading.community-plugins/Install a community plugin]
+original=Install a community plugin
+translation=Установка плагина сообщества
+
+[heading.community-plugins/Enable a community plugin]
+original=Enable a community plugin
+translation=Включение плагина сообщества
+
+[heading.community-plugins/Update plugins]
+original=Update plugins
+translation=Обновление плагинов
+
+[heading.community-plugins/Uninstall a community plugin]
+original=Uninstall a community plugin
+translation=Удаление плагина сообщества
+
+[heading.community-plugins/Manage installed plugins]
+original=Manage installed plugins
+translation=Управление установленными плагинами
+
+[heading.community-plugins/Learn more]
+original=Learn more
+translation=Подробнее
+
+[heading.themes/Browse themes]
+original=Browse themes
+translation=Просмотр тем
+
+[heading.themes/Install a new theme]
+original=Install a new theme
+translation=Установка новой темы
+
+[heading.themes/Update themes]
+original=Update themes
+translation=Обновление тем
+
+[heading.themes/Uninstall an existing theme]
+original=Uninstall an existing theme
+translation=Удаление установленной темы
+
+[heading.themes/Learn more]
+original=Learn more
+translation=Подробнее
+
+[heading.html/HTML limitations]
+original=HTML limitations
+translation=Ограничения HTML
+
+[heading.html/No Markdown inside HTML]
+original=No Markdown inside HTML
+translation=Markdown не работает внутри HTML
+
+[heading.html/HTML blocks must be self-contained]
+original=HTML blocks must be self-contained
+translation=HTML-блоки должны быть самодостаточными
+
+[heading.html/When Markdown appears to work in HTML]
+original=When Markdown appears to work in HTML
+translation=Когда Markdown кажется работающим внутри HTML
+
+[heading.html/Common HTML usage]
+original=Common HTML usage
+translation=Распространённые варианты использования HTML
+
+[heading.html/Comments]
+original=Comments
+translation=Комментарии
+
+[heading.html/Underline]
+original=Underline
+translation=Подчёркивание
+
+[heading.html/Strikethrough]
+original=Strikethrough
+translation=Зачёркивание
+
+[heading.obsidian-flavored-markdown/Supported Markdown extensions]
+original=Supported Markdown extensions
+translation=Поддерживаемые расширения Markdown
+
+[heading.attachments/Add an attachment]
+original=Add an attachment
+translation=Добавление вложения
+
+[heading.attachments/Change default attachment location]
+original=Change default attachment location
+translation=Изменение расположения вложений по умолчанию
+
+[heading.embed-web-pages/Embed a YouTube video]
+original=Embed a YouTube video
+translation=Встраивание видео с YouTube
+
+[heading.embed-web-pages/Embed a tweet]
+original=Embed a tweet
+translation=Встраивание твита
+
+[heading.callouts/Change the title]
+original=Change the title
+translation=Изменение заголовка
+
+[heading.callouts/Foldable callouts]
+original=Foldable callouts
+translation=Сворачиваемые выноски
+
+[heading.callouts/Nested callouts]
+original=Nested callouts
+translation=Вложенные выноски
+
+[heading.callouts/Customize callouts]
+original=Customize callouts
+translation=Настройка выносок
+
+[heading.callouts/Supported types]
+original=Supported types
+translation=Поддерживаемые типы
+
+[heading.multiple-cursors/Rectangular selection]
+original=Rectangular selection
+translation=Прямоугольное выделение
+
+[heading.syntax/Paragraphs]
+original=Paragraphs
+translation=Абзацы
+
+[heading.syntax/Line breaks]
+original=Line breaks
+translation=Переносы строк
+
+[heading.syntax/Headings]
+original=Headings
+translation=Заголовки
+
+[heading.syntax/Bold, italics, highlights]
+original=Bold, italics, highlights
+translation=Жирный, курсив, выделение
+
+[heading.syntax/Internal links]
+original=Internal links
+translation=Внутренние ссылки
+
+[heading.syntax/External links]
+original=External links
+translation=Внешние ссылки
+
+[heading.syntax/Escape blank spaces in links]
+original=Escape blank spaces in links
+translation=Экранирование пробелов в ссылках
+
+[heading.syntax/External images]
+original=External images
+translation=Внешние изображения
+
+[heading.syntax/Quotes]
+original=Quotes
+translation=Цитаты
+
+[heading.syntax/Lists]
+original=Lists
+translation=Списки
+
+[heading.syntax/Task lists]
+original=Task lists
+translation=Списки задач
+
+[heading.syntax/Nesting lists]
+original=Nesting lists
+translation=Вложенные списки
+
+[heading.syntax/Horizontal rule]
+original=Horizontal rule
+translation=Горизонтальная линия
+
+[heading.syntax/Code]
+original=Code
+translation=Код
+
+[heading.syntax/Inline code]
+original=Inline code
+translation=Встроенный код
+
+[heading.syntax/Code blocks]
+original=Code blocks
+translation=Блоки кода
+
+[heading.syntax/Nesting code blocks]
+original=Nesting code blocks
+translation=Вложенные блоки кода
+
+[heading.syntax/Footnotes]
+original=Footnotes
+translation=Сноски
+
+[heading.syntax/Comments]
+original=Comments
+translation=Комментарии
+
+[heading.syntax/Escaping Markdown Syntax]
+original=Escaping Markdown Syntax
+translation=Экранирование синтаксиса Markdown
+
+[heading.syntax/Learn more]
+original=Learn more
+translation=Подробнее
+
+[heading.advanced-syntax/Tables]
+original=Tables
+translation=Таблицы
+
+[heading.advanced-syntax/Format content within a table]
+original=Format content within a table
+translation=Форматирование содержимого внутри таблицы
+
+[heading.advanced-syntax/Diagram]
+original=Diagram
+translation=Диаграммы
+
+[heading.advanced-syntax/Linking files in a diagram]
+original=Linking files in a diagram
+translation=Ссылки на файлы в диаграммах
+
+[heading.advanced-syntax/Math]
+original=Math
+translation=Математические выражения
+
+[heading.edit-and-read/Reading view]
+original=Reading view
+translation=Режим чтения
+
+[heading.edit-and-read/Editing view]
+original=Editing view
+translation=Редактор
+
+[heading.edit-and-read/Live Preview]
+original=Live Preview
+translation=Динамический просмотр
+
+[heading.edit-and-read/Source mode]
+original=Source mode
+translation=Режим исходного кода
+
+[heading.properties/Add properties to a note]
+original=Add properties to a note
+translation=Добавление свойств к заметке
+
+[heading.properties/Property types]
+original=Property types
+translation=Типы свойств
+
+[heading.properties/Advanced uses]
+original=Advanced uses
+translation=Расширенное использование
+
+[heading.properties/Search properties]
+original=Search properties
+translation=Поиск по свойствам
+
+[heading.properties/Templates]
+original=Templates
+translation=Шаблоны
+
+[heading.properties/Rename properties]
+original=Rename properties
+translation=Переименование свойств
+
+[heading.properties/Display modes]
+original=Display modes
+translation=Режимы отображения
+
+[heading.properties/CSS snippets]
+original=CSS snippets
+translation=CSS-сниппеты
+
+[heading.properties/Not supported]
+original=Not supported
+translation=Неподдерживаемые возможности
+
+[heading.properties/Hotkeys]
+original=Hotkeys
+translation=Сочетания клавиш
+
+[heading.properties/Add a property]
+original=Add a property
+translation=Добавление свойства
+
+[heading.properties/Navigate between properties]
+original=Navigate between properties
+translation=Навигация между свойствами
+
+[heading.properties/Select properties]
+original=Select properties
+translation=Выделение свойств
+
+[heading.properties/Edit properties]
+original=Edit properties
+translation=Редактирование свойств
+
+[heading.properties/Vim (advanced)]
+original=Vim (advanced)
+translation=Vim (расширенные)
+
+[heading.properties/Property format]
+original=Property format
+translation=Формат свойств
+
+[heading.properties/Text]
+original=Text
+translation=Текст
+
+[heading.properties/List]
+original=List
+translation=Список
+
+[heading.properties/Number]
+original=Number
+translation=Число
+
+[heading.properties/Checkbox]
+original=Checkbox
+translation=Флажок
+
+[heading.properties/Date]
+original=Date
+translation=Дата
+
+[heading.properties/Date & time]
+original=Date & time
+translation=Дата и время
+
+[heading.properties/Tags]
+original=Tags
+translation=Теги
+
+[heading.properties/JSON properties]
+original=JSON properties
+translation=Свойства в формате JSON
+
+[heading.properties/Default properties]
+original=Default properties
+translation=Свойства по умолчанию
+
+[heading.properties/Properties for Obsidian Publish]
+original=Properties for Obsidian Publish
+translation=Свойства для Obsidian Publish
+
+[heading.properties/Deprecated properties]
+original=Deprecated properties
+translation=Устаревшие свойства
+
+[heading.editing-shortcuts/Windows and Linux shortcuts]
+original=Windows and Linux shortcuts
+translation=Сочетания клавиш для Windows и Linux
+
+[heading.editing-shortcuts/Common actions]
+original=Common actions
+translation=Общие действия
+
+[heading.editing-shortcuts/Text editing]
+original=Text editing
+translation=Редактирование текста
+
+[heading.editing-shortcuts/Text navigation]
+original=Text navigation
+translation=Навигация по тексту
+
+[heading.editing-shortcuts/Text selection]
+original=Text selection
+translation=Выделение текста
+
+[heading.editing-shortcuts/macOS shortcuts]
+original=macOS shortcuts
+translation=Сочетания клавиш для macOS
+
+[heading.editing-shortcuts/Text formatting]
+original=Text formatting
+translation=Форматирование текста
+
+[heading.tags/Add a tag to a note]
+original=Add a tag to a note
+translation=Добавление тега к заметке
+
+[heading.tags/Find notes using tags]
+original=Find notes using tags
+translation=Поиск заметок по тегам
+
+[heading.tags/Nested tags]
+original=Nested tags
+translation=Вложенные теги
+
+[heading.tags/Tag format]
+original=Tag format
+translation=Формат тегов
+
+[heading.links/Supported formats for internal links]
+original=Supported formats for internal links
+translation=Поддерживаемые форматы внутренних ссылок
+
+[heading.links/Link to a file]
+original=Link to a file
+translation=Ссылка на файл
+
+[heading.links/Link to a heading in a note]
+original=Link to a heading in a note
+translation=Ссылка на заголовок в заметке
+
+[heading.links/Link to a block in a note]
+original=Link to a block in a note
+translation=Ссылка на блок в заметке
+
+[heading.links/Change the link display text]
+original=Change the link display text
+translation=Изменение отображаемого текста ссылки
+
+[heading.links/Preview a linked file]
+original=Preview a linked file
+translation=Предпросмотр связанного файла
+
+[heading.embeds/Embed a note in another note]
+original=Embed a note in another note
+translation=Встраивание заметки в другую заметку
+
+[heading.embeds/Embed an image in a note]
+original=Embed an image in a note
+translation=Встраивание изображения в заметку
+
+[heading.embeds/Embed an audio file in a note]
+original=Embed an audio file in a note
+translation=Встраивание аудиофайла в заметку
+
+[heading.embeds/Embed a PDF in a note]
+original=Embed a PDF in a note
+translation=Встраивание PDF в заметку
+
+[heading.embeds/Embed a list in a note]
+original=Embed a list in a note
+translation=Встраивание списка в заметку
+
+[heading.embeds/Embed search results]
+original=Embed search results
+translation=Встраивание результатов поиска
+
+[heading.aliases/Add an alias to a note]
+original=Add an alias to a note
+translation=Добавление псевдонима к заметке
+
+[heading.aliases/Link to a note using an alias]
+original=Link to a note using an alias
+translation=Ссылка на заметку с помощью псевдонима
+
+[heading.aliases/Find unlinked mentions for an alias]
+original=Find unlinked mentions for an alias
+translation=Поиск упоминаний без ссылки для псевдонима
+
+[heading.developers/Plugins and themes]
+original=Plugins and themes
+translation=Плагины и темы
+
+[heading.developers/Open source projects]
+original=Open source projects
+translation=Проекты с открытым исходным кодом
+
+[heading.developers/Documentation]
+original=Documentation
+translation=Документация
+
+[heading.developers/Community]
+original=Community
+translation=Сообщество
+
+[heading.style-guide/Terminology and grammar]
+original=Terminology and grammar
+translation=Терминология и грамматика
+
+[heading.style-guide/Language style]
+original=Language style
+translation=Языковой стиль
+
+[heading.style-guide/Terms]
+original=Terms
+translation=Термины
+
+[heading.style-guide/Product names]
+original=Product names
+translation=Названия продуктов
+
+[heading.style-guide/UI and interactions]
+original=UI and interactions
+translation=Интерфейс и взаимодействие
+
+[heading.style-guide/Notes, files, and folders]
+original=Notes, files, and folders
+translation=Заметки, файлы и папки
+
+[heading.style-guide/Reference documentation for settings]
+original=Reference documentation for settings
+translation=Справочная документация для настроек
+
+[heading.style-guide/Directional terms]
+original=Directional terms
+translation=Указания направления
+
+[heading.style-guide/Instructions]
+original=Instructions
+translation=Инструкции
+
+[heading.style-guide/Sentence case]
+original=Sentence case
+translation=Регистр букв
+
+[heading.style-guide/Examples]
+original=Examples
+translation=Примеры
+
+[heading.style-guide/Key names and keyboard shortcuts]
+original=Key names and keyboard shortcuts
+translation=Названия клавиш и сочетания клавиш
+
+[heading.style-guide/Images]
+original=Images
+translation=Изображения
+
+[heading.style-guide/Information structure]
+original=Information structure
+translation=Структура информации
+
+[heading.style-guide/Callout types]
+original=Callout types
+translation=Типы выносных блоков
+
+[heading.style-guide/Lists vs. prose]
+original=Lists vs. prose
+translation=Списки и текст
+
+[heading.style-guide/Tables]
+original=Tables
+translation=Таблицы
+
+[heading.style-guide/Cross-references]
+original=Cross-references
+translation=Перекрёстные ссылки
+
+[heading.style-guide/Platform-specific content]
+original=Platform-specific content
+translation=Контент для разных платформ
+
+[heading.style-guide/Icons and images]
+original=Icons and images
+translation=Значки и изображения
+
+[heading.style-guide/Icons]
+original=Icons
+translation=Значки
+
+[heading.style-guide/Image anchor tags]
+original=Image anchor tags
+translation=Якорные теги изображений
+
+[heading.style-guide/Optimization]
+original=Optimization
+translation=Оптимизация
+
+[heading.style-guide/Layout]
+original=Layout
+translation=Компоновка
+
+[heading.style-guide/Broken links]
+original=Broken links
+translation=Битые ссылки
+
+[heading.style-guide/Descriptions]
+original=Descriptions
+translation=Описания
+
+[heading.style-guide/Directions]
+original=Directions
+translation=Направления
+
+[heading.style-guide/Translations]
+original=Translations
+translation=Переводы
+
+[heading.configuration-folder/Access your configuration folder]
+original=Access your configuration folder
+translation=Доступ к папке конфигурации
+
+[heading.configuration-folder/Desktop]
+original=Desktop
+translation=Настольная версия
+
+[heading.configuration-folder/Mobile]
+original=Mobile
+translation=Мобильная версия
+
+[heading.configuration-folder/Change your configuration folder]
+original=Change your configuration folder
+translation=Изменение папки конфигурации
+
+[heading.file-formats/Embed files]
+original=Embed files
+translation=Встраивание файлов
+
+[heading.manage-notes/Create a new note]
+original=Create a new note
+translation=Создание новой заметки
+
+[heading.manage-notes/Rename a note]
+original=Rename a note
+translation=Переименование заметки
+
+[heading.manage-notes/Delete a note]
+original=Delete a note
+translation=Удаление заметки
+
+[heading.manage-vaults/Create new vault]
+original=Create new vault
+translation=Создание нового хранилища
+
+[heading.manage-vaults/Create vault from an existing folder]
+original=Create vault from an existing folder
+translation=Создание хранилища из существующей папки
+
+[heading.manage-vaults/Rename vault]
+original=Rename vault
+translation=Переименование хранилища
+
+[heading.manage-vaults/Move vault to a different folder]
+original=Move vault to a different folder
+translation=Перемещение хранилища в другую папку
+
+[heading.manage-vaults/Remove vault]
+original=Remove vault
+translation=Удаление хранилища
+
+[heading.manage-vaults/Transfer settings to another vault]
+original=Transfer settings to another vault
+translation=Перенос настроек в другое хранилище
+
+[heading.data-storage/Vault settings]
+original=Vault settings
+translation=Настройки хранилища
+
+[heading.data-storage/Global settings]
+original=Global settings
+translation=Глобальные настройки
+
+[heading.data-storage/Metadata cache]
+original=Metadata cache
+translation=Кэш метаданных
+
+[heading.community-directory/Header]
+original=Header
+translation=Заголовок
+
+[heading.community-directory/Overview]
+original=Overview
+translation=Обзор
+
+[heading.community-directory/Scorecard]
+original=Scorecard
+translation=Оценочная карта
+
+[heading.community-directory/Updates]
+original=Updates
+translation=Обновления
+
+[heading.community-directory/Sidebar]
+original=Sidebar
+translation=Боковая панель
+
+[heading.community-directory/Frequently asked questions]
+original=Frequently asked questions
+translation=Часто задаваемые вопросы
+
+[heading.more-options-menu/Open the menu]
+original=Open the menu
+translation=Открытие меню
+
+[heading.more-options-menu/Desktop]
+original=Desktop
+translation=Компьютер
+
+[heading.more-options-menu/View and layout]
+original=View and layout
+translation=Представление и расположение
+
+[heading.more-options-menu/Manage the note]
+original=Manage the note
+translation=Управление заметкой
+
+[heading.more-options-menu/Find]
+original=Find
+translation=Поиск
+
+[heading.more-options-menu/Paths, history, and linked views]
+original=Paths, history, and linked views
+translation=Пути, история и связанные представления
+
+[heading.more-options-menu/Your computer]
+original=Your computer
+translation=Ваш компьютер
+
+[heading.more-options-menu/Tab menu]
+original=Tab menu
+translation=Меню вкладки
+
+[heading.more-options-menu/Mobile]
+original=Mobile
+translation=Мобильные устройства
+
+[heading.find-and-replace/Open find and replace]
+original=Open find and replace
+translation=Открытие функции поиска и замены
+
+[heading.find-and-replace/Find matches]
+original=Find matches
+translation=Поиск совпадений
+
+[heading.find-and-replace/Replace matches]
+original=Replace matches
+translation=Замена совпадений
+
+[heading.pdf/Open a PDF]
+original=Open a PDF
+translation=Открытие PDF
+
+[heading.pdf/Navigate a PDF]
+original=Navigate a PDF
+translation=Навигация по PDF
+
+[heading.pdf/Change how a PDF looks]
+original=Change how a PDF looks
+translation=Изменение внешнего вида PDF
+
+[heading.pdf/Search a PDF]
+original=Search a PDF
+translation=Поиск в PDF
+
+[heading.pdf/Copy text from a PDF]
+original=Copy text from a PDF
+translation=Копирование текста из PDF
+
+[heading.pdf/Embed a PDF]
+original=Embed a PDF
+translation=Встраивание PDF
+
+[heading.pdf/Export a note to PDF]
+original=Export a note to PDF
+translation=Экспорт заметки в PDF
+
+[heading.skills/Install]
+original=Install
+translation=Установка
+
+[heading.skills/ChatGPT and Codex]
+original=ChatGPT and Codex
+translation=ChatGPT и Codex
+
+[heading.skills/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode и другие агенты
+
+[heading.skills/Included skills]
+original=Included skills
+translation=Включённые навыки
+
+[heading.skills/Requirements]
+original=Requirements
+translation=Требования
+
+[heading.skills/Privacy]
+original=Privacy
+translation=Конфиденциальность
+
+[heading.connectors/Install]
+original=Install
+translation=Установка
+
+[heading.connectors/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode и другие агенты
+
+[heading.connectors/Included skills]
+original=Included skills
+translation=Включённые навыки
+
+[heading.connectors/Requirements]
+original=Requirements
+translation=Требования
+
+[heading.connectors/Privacy]
+original=Privacy
+translation=Конфиденциальность
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=Виджеты
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=Голосовой захват
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=Настройки голосового захвата
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=Поддерживаемые языки
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=Виджеты и плитки быстрых настроек
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=Расположения захвата
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=Шаблоны быстрого захвата
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=Виджеты экрана блокировки и Пункта управления
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=Виджеты главного экрана
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=Настройка виджетов
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=Добавление виджета
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=Расположения
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=Настройка расположений
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=Использование шаблона при отправке
+
+[heading.keyboard/Editor toolbar]
+original=Editor toolbar
+translation=Панель инструментов редактора
+
+[heading.keyboard/Contextual options]
+original=Contextual options
+translation=Контекстные параметры
+
+[heading.keyboard/Customize the editor toolbar]
+original=Customize the editor toolbar
+translation=Настройка панели инструментов редактора
+
+[heading.keyboard/Customize the command list]
+original=Customize the command list
+translation=Настройка списка команд
+
+[heading.keyboard/Switch keyboards]
+original=Switch keyboards
+translation=Переключение клавиатур
+
+[heading.keyboard/Formatting keyboard]
+original=Formatting keyboard
+translation=Клавиатура форматирования
+
+[heading.keyboard/Markdown Gamepad]
+original=Markdown Gamepad
+translation=Markdown-геймпад
+
+[heading.keyboard/Select text]
+original=Select text
+translation=Выделение текста
+
+[heading.keyboard/Edit tables]
+original=Edit tables
+translation=Редактирование таблиц
+
+[heading.navigation/Header]
+original=Header
+translation=Заголовок
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=Панель навигации
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=Боковые панели
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=Переключение вкладок
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=Переключатель вкладок

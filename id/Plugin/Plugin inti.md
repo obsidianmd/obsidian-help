@@ -1,33 +1,89 @@
-Salah satu aspek terkuat [[Obsidian]] adalah kemampuan untuk meningkatkan fungsionalitasnya melalui plugin. Telah terdapat beberapa plugin, dan masih banyak yang sedang dalam pengembangan. 
+---
+permalink: plugins
+cssclasses:
+  - list-cards
+  - list-cards-mobile-full
+publish: true
+mobile: true
+description: 'Halaman ini mencantumkan plugin inti yang sudah terpasang bersama Obsidian, serta plugin komunitas yang juga mereka kelola.'
+aliases:
+  - Plugin/Plugin inti
+---
+Halaman ini mencantumkan plugin inti yang sudah terpasang bersama Obsidian. Plugin inti dibangun dan didukung secara resmi oleh tim Obsidian, dan sudah termasuk di dalam aplikasi.
 
-Anda juga dapat membuat plugin Obsidian Anda sendiri. Lihat [[Plugin komunitas]].
+Beberapa plugin inti dinonaktifkan secara bawaan. Anda dapat mengaktifkannya melalui **[[Pengaturan]] → Plugin inti**.
 
-Plugin dapat dikelola melalui tombol "Pengaturan" di kiri bawah. Beberapa dari mereka memiliki pengaturan mereka sendiri yang dapat Anda atur dengan mengklik gerigi yang muncul di sebelah plugin setelah diaktifkan.
+Tim Obsidian juga memelihara pengembangan beberapa [[#Plugin lainnya|plugin komunitas sumber terbuka]] tertentu.
 
-### Daftar plugin resmi yang tersedia
+> [!tip] Plugin komunitas
+> Jika Anda tidak menemukan plugin yang dicari di sini, lihat beberapa [[Plugin komunitas|plugin yang dibangun oleh komunitas]]. Anda juga dapat [Membuat plugin](https://docs.obsidian.md/Plugins/Getting+started/Build+a+plugin) sendiri.
 
-1. [[Penjelajah berkas]]
-1. [[Penelusuran]]
-1. [[Peralih cepat]]
-1. [[Tampilan grafik]]
-1. [[Backlink]]
-1. [[Tautan keluar]]
-1. [[Panel tag]]
-1. [[Pratinjau halaman]]
-1. [[Catatan harian]]
-1. [[Template]]
-1. [[Penyusun catatan]]
-1. [[Palet perintah]]
-1. [[Catatan berbintang]]
-1. [[Pengonversi format Markdown]]
-1. [[Awalan Zettelkasten]]
-1. [[Catatan acak]]
-1. [[Kerangka]]
-1. [[Penghitung kata]]
-1. [[Slide]]
-1. [[Perekam suara]]
-1. [[Buka di aplikasi bawaan]]
-1. [[Ruang kerja]]
-1. [[Pemulih berkas]]
-1. [[Berkenalan dengan Obsidian Publish|Publish]]
-1. [[Berkenalan dengan Obsidian Sync|Sync]]
+### Semua plugin inti
+
+- [[Backlink]]
+	- Lihat semua tautan dan sebutan yang belum tertaut dari sebuah catatan.
+- [[Pengenalan Basis|Basis]]
+	- Buat tampilan kustom yang memungkinkan Anda mengubah, mengurutkan, dan memfilter file menggunakan propertinya.
+- [[Canvas]]
+	- Atur catatan secara visual dengan ruang tak terbatas untuk menata ide.
+- [[Cari]]
+	- Temukan file di brankas Anda.
+- [[Catatan acak]]
+	- Membuka catatan acak di brankas Anda.
+- [[Catatan harian]]
+	- Buat dan buka catatan berdasarkan tanggal saat ini.
+- [[Kerangka]]
+	- Tampilkan daftar isi untuk catatan yang aktif.
+- [[Komposer catatan]]
+	- Gabungkan dua catatan atau pisahkan satu menjadi dua.
+- [[Palet perintah]]
+	- Akses perintah dengan cepat dari keyboard Anda.
+- [[Panel tag|Panel tag]]
+	- Daftar semua tag di brankas Anda.
+- [[Pembuat catatan unik]]
+	- Buat catatan unik menggunakan judul berkode waktu.
+- [[Pemulih berkas]]
+	- Pulihkan pekerjaan Anda dari snapshot reguler.
+- [[Penampil web]]
+	- Buka tautan eksternal di Obsidian.
+- [[Penanda]]
+	- Simpan tautan ke catatan, judul, pencarian, dan lainnya.
+- [[Penghitung kata]]
+	- Tampilkan jumlah kata dan karakter.
+- [[Penjelajah berkas]]
+	- Telusuri file dan folder di dalam brankas Anda.
+- [[Peralih cepat]]
+	- Cari, buat, dan buka catatan dari keyboard Anda.
+- [[Perekam suara]]
+	- Rekam dan simpan rekaman audio langsung di dalam catatan.
+- [[Perintah garis miring]]
+	- Jalankan perintah di dalam editor menggunakan tombol `/`.
+- [[Pratinjau halaman]]
+	- Pratinjau isi catatan dengan mengarahkan kursor ke tautan.
+- [[Pengantar Obsidian Publish|Publish]]
+	- Host catatan Anda sebagai situs web, wiki, atau dokumentasi.
+- [[Ruang kerja]]
+	- Simpan tata letak dan beralih di antaranya.
+- [[Slide]]
+	- Buat presentasi dari catatan Anda.
+- [[Pengantar Obsidian Sync|Sync]]
+	- Sinkronisasi catatan Anda antar perangkat.
+- [[Tampilan catatan kaki]]
+	- Tampilkan daftar catatan kaki dari catatan saat ini.
+- [[Tampilan grafik]]
+	- Visualisasikan hubungan antar catatan di dalam brankas Anda.
+- [[Tampilan properti]]
+	- Daftar semua properti di brankas Anda, dan lihat properti untuk catatan yang aktif.
+- [[Tautan Keluar]]
+	- Tampilkan semua tautan untuk catatan yang aktif.
+- [[Plugin/Template|Template]]
+	- Sisipkan konten yang sudah ditentukan sebelumnya ke dalam catatan Anda.
+
+### Plugin lainnya
+
+Tim Obsidian juga memelihara plugin yang tersedia melalui toko Plugin komunitas:
+
+- [[Impor]]
+	- Konversi file dari berbagai aplikasi dan format ke Obsidian.
+- [[Tampilan peta|Maps]]
+	- Tambahkan tampilan peta ke Obsidian Basis.

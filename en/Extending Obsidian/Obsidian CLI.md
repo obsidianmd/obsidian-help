@@ -4,16 +4,16 @@ description: Anything you can do in Obsidian can be done from the command line.
 ---
 Obsidian CLI is a command line interface that lets you control Obsidian from your terminal for scripting, automation, and integration with external tools.
 
-Anything you can do in Obsidian can be done from the command line. Obsidian CLI even includes [[#Developer commands|developer commands]] to access developer tools, inspect elements, take screenshots, reload plugins, and more.
+Anything you can do in Obsidian you can do from the command line. Obsidian CLI even includes [[#Developer commands|developer commands]] to access developer tools, inspect elements, take screenshots, reload plugins, and more.
 
 ![[obsidian-cli.mp4#interface]]
 
-> [!warning] Early access feature
-> Obsidian CLI requires Obsidian 1.12 or above, which is currently an [[Early access versions|early access version]] and requires a [[Catalyst license]]. Commands and syntax are likely to change during the early access phase.
+> [!warning] Requires Obsidian 1.12 installer
+> Using the CLI requires the Obsidian 1.12 installer. See the [[Update Obsidian#Installer updates|installer version update guide]].
 
 ## Install Obsidian CLI
 
-Upgrade to the latest [[Update Obsidian|Obsidian installer version]] (1.11.7) and the latest [[Early access versions|early access version]] (1.12.x).
+Upgrade to the latest [[Update Obsidian|Obsidian installer version]] (1.12.7+).
 
 Enable Obsidian CLI in Obsidian:
 
@@ -21,7 +21,7 @@ Enable Obsidian CLI in Obsidian:
 2. Enable **Command line interface**.
 3. Follow the prompt to register Obsidian CLI.
 
-On Windows you will also need to run the `.com` file, available to [[Catalyst license|Catalyst]] members on Discord. See [[#Troubleshooting]] for help.
+If you run into issues installing Obsidian CLI see [[#Troubleshooting]].
 
 ## Get started
 
@@ -29,6 +29,8 @@ Obsidian CLI supports both single commands and a terminal user interface (TUI) w
 
 > [!info] Obsidian app must be running
 > Obsidian CLI requires the Obsidian app to be running. If Obsidian is not running, the first command you run launches Obsidian.
+>
+> Looking to sync without the desktop app? See [[Obsidian Headless|Obsidian Headless]].
 
 ### Run a command
 
@@ -322,6 +324,7 @@ Append content to daily note.
 
 ```bash
 content=<text>     # (required) content to append
+heading=<name>     # target heading section
 paneType=tab|split|window    # pane type to open in
 
 inline             # append without newline
@@ -334,6 +337,7 @@ Prepend content to daily note.
 
 ```bash
 content=<text>     # (required) content to prepend
+heading=<name>     # target heading section
 paneType=tab|split|window    # pane type to open in
 
 inline             # prepend without newline
@@ -510,6 +514,7 @@ Append content to a file (default: active file).
 file=<name>        # file name
 path=<path>        # file path
 content=<text>     # (required) content to append
+heading=<name>     # target heading section
 
 inline             # append without newline
 ```
@@ -522,6 +527,7 @@ Prepend content after frontmatter (default: active file).
 file=<name>        # file name
 path=<path>        # file path
 content=<text>     # (required) content to prepend
+heading=<name>     # target heading section
 
 inline             # prepend without newline
 ```
@@ -900,6 +906,9 @@ query=<text>       # initial search query
 ## Sync
 
 Commands for [[Introduction to Obsidian Sync|Obsidian Sync]].
+
+> [!tip] Sync without the desktop app
+> These commands control Sync within the running Obsidian app. To sync vaults from the command line without the desktop app, see [[Headless Sync]].
 
 ### `sync`
 
@@ -1472,46 +1481,20 @@ These shortcuts are available in the [[#Use the terminal interface|TUI]].
 
 If you are having trouble running Obsidian CLI:
 
-- Make sure you are using the latest [[Update Obsidian|Obsidian installer version]] (1.11.7) and the latest [[Early access versions|early access version]] (1.12).
+- Make sure you are using the latest [[Update Obsidian|Obsidian installer version]] (1.12.7 or above).
+- If you just updated Obsidian from an earlier version, turn off the CLI setting and turn it back on again, then allow Obsidian to perform the automatic PATH registration.
 - Restart your terminal after registering the CLI for the PATH changes to take effect.
-- Obsidian must be running. The CLI connects to the running Obsidian instance. If Obsidian is not running, the first CLI command should launch the app.
+- Obsidian must be running. The CLI connects to the running Obsidian instance.
 
 ### Windows
 
-Windows requires using a terminal redirector that connects to Obsidian to stdin/stdout properly. This is unfortunately necessary because Obsidian normally runs as a GUI app which is incompatible with terminal outputs.
+Windows uses a terminal redirector that connects Obsidian to stdin/stdout properly. This is necessary because Obsidian normally runs as a GUI app which is incompatible with terminal outputs on Windows. When you install Obsidian 1.12.7+ the `Obsidian.com` terminal redirector will be added in the folder where you installed the `Obsidian.exe` file.
 
-To get this file, go to the official Obsidian Discord in the `#insider-desktop-release` channel. Requires a [[Catalyst license]].
-
-- Download the `Obsidian.com` file [here](https://discord.com/channels/686053708261228577/716028884885307432/1470798383085261057).
-- Place the `Obsidian.com` file in the folder where you installed the `Obsidian.exe` file, which could be one of these paths:
-	- `C:\Users\<YourUsername>\AppData\Local\Programs\obsidian\`
-	- `C:\Users\<YourUsername>\AppData\Local\obsidian\`
+The CLI registration adds Obsidian into your user's PATH variable, which only takes effect after you re-start the terminal.
 
 ### macOS
 
-The CLI registration adds the Obsidian binary directory to your PATH via `~/.zprofile`. If you are having trouble, check the following:
-
-Your `~/.zprofile` file should contain the following line. If it's missing, you can add it manually:
-
-```
-export PATH="$PATH:/Applications/Obsidian.app/Contents/MacOS"
-```
-
-#### Alternate shells
-
-The CLI registration only modifies `~/.zprofile`, which is used by zsh (the default macOS shell). If you use a different shell, add the Obsidian binary directory to your shell's configuration file manually:
-
-- Bash: add `export PATH="$PATH:/Applications/Obsidian.app/Contents/MacOS"` to `~/.bash_profile`
-- Fish: run `fish_add_path /Applications/Obsidian.app/Contents/MacOS`
-
-
-### Linux
-
-The CLI registration creates a symlink at `/usr/local/bin/obsidian` pointing to the Obsidian binary (requires sudo). 
-
-#### AppImage
-
-For AppImage installs, the symlink points to the `.AppImage` file instead of the internal binary, since the mount path changes each launch. If sudo fails, the symlink is created at `~/.local/bin/obsidian` as a fallback. If you are having trouble, check the following.
+The CLI registration creates a symlink at `/usr/local/bin/obsidian` pointing to the CLI binary bundled inside the app. This requires administrator privileges — you will be prompted via a system dialog.
 
 Check that the symlink exists and points to the correct binary:
 
@@ -1522,38 +1505,32 @@ ls -l /usr/local/bin/obsidian
 If the symlink is missing, create it manually:
 
 ```
-sudo ln -s /path/to/obsidian /usr/local/bin/obsidian
+sudo ln -sf /Applications/Obsidian.app/Contents/MacOS/obsidian-cli /usr/local/bin/obsidian
 ```
 
-I the symlink was created in `~/.local/bin/` instead, make sure that directory is in your PATH. Add the following to your `~/.bashrc` or `~/.zshrc`:
+> [!note] If you previously registered the CLI with an older version of Obsidian, you may have a leftover PATH entry in `~/.zprofile`. The new registration process removes this automatically, but if it remains, you can safely delete the lines starting with `# Added by Obsidian` from `~/.zprofile`.
+
+### Linux
+
+The CLI registration copies the CLI binary to `~/.local/bin/obsidian`. This is done because some Linux installation methods run from temporary directories that cannot be symlinked persistently.
+
+Make sure `~/.local/bin` is in your PATH. Add the following to your `~/.bashrc` or `~/.zshrc` if it isn't:
 
 ```
 export PATH="$PATH:$HOME/.local/bin"
 ```
 
-If the symlink breaks after moving or renaming the `.AppImage` file, re-register the CLI or update the symlink manually.
-
-#### Snap
-
-The Snap package stores insider build data in its own user data directory. If the CLI doesn't detect the insider `.asar`, set `XDG_CONFIG_HOME` to point to the Snap config path:
+Check that the binary exists:
 
 ```
-export XDG_CONFIG_HOME="$HOME/snap/obsidian/current/.config"
+ls -l ~/.local/bin/obsidian
 ```
 
-Add this to your `~/.bashrc` or `~/.zshrc` to make it persistent.
-
-
-#### Flatpak
-
-Obsidian tries to do this automatically, but below are the manual instructions. If it is a system install:
+If the binary is missing, copy it manually from the Obsidian installation directory:
 
 ```
-ln -s /var/lib/flatpak/exports/bin/md.obsidian.Obsidian ~/.local/bin/obsidian
+cp /path/to/Obsidian/obsidian-cli ~/.local/bin/obsidian
+chmod 755 ~/.local/bin/obsidian
 ```
 
-If it is a user install:
 
-```
-ln -s ~/.local/share/flatpak/exports/bin/md.obsidian.Obsidian ~/.local/bin/obsidian
-```

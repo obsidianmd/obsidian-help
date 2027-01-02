@@ -7,15 +7,15 @@ permalink: publish/analytics
 
 To use analytics on your [[Introduction to Obsidian Publish|Obsidian Publish]] site, you need a [[Custom domains|custom domain]].
 
-> [!important]
+> [!important] Important
 > Before you enable analytics, make sure that your local laws and regulations allow you to track your visitors. Depending the tools you use, you may need to add a consent banner to your site.
 
 ## Google Analytics
 
 To enable Google Analytics for your Obsidian Publish site:
 
-1. In ribbon, to the left of the application window, click **Publish changes** ( ![[lucide-send.svg#icon]] ).
-2. In the **Publish changes** dialog, click **Change site options** ( ![[lucide-cog.svg#icon]] ).
+1. Open the [[Command palette]] and run **Publish: Publish changes...**.
+2. In the **Publish changes** dialog, click **Change site options** ![[lucide-cog.svg#icon]].
 3. In **Google Analytics tracking code**, enter your tracking code.
 
 To use Google Tag Manager instead of Google Analytics, use custom JavaScript to add your own scripts.

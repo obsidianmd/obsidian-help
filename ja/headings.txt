@@ -1,0 +1,4523 @@
+[heading.bases/How to use bases]
+original=How to use bases
+translation=ベースの使い方
+
+[heading.bases/View types]
+original=View types
+translation=ビューの種類
+
+[heading.bases/Example]
+original=Example
+translation=例
+
+[heading.bases/Filters]
+original=Filters
+translation=フィルター
+
+[heading.bases/Formulas]
+original=Formulas
+translation=数式
+
+[heading.bases/Properties]
+original=Properties
+translation=プロパティ
+
+[heading.bases/Summaries]
+original=Summaries
+translation=要約
+
+[heading.bases/Default Summary Formulas]
+original=Default Summary Formulas
+translation=デフォルトの要約数式
+
+[heading.bases/Views]
+original=Views
+translation=ビュー
+
+[heading.bases/Note properties]
+original=Note properties
+translation=ノートプロパティ
+
+[heading.bases/File properties]
+original=File properties
+translation=ファイルプロパティ
+
+[heading.bases/Access properties with `this`]
+original=Access properties with `this`
+translation=`this`でプロパティにアクセスする
+
+[heading.bases/Operators]
+original=Operators
+translation=演算子
+
+[heading.bases/Arithmetic operators]
+original=Arithmetic operators
+translation=算術演算子
+
+[heading.bases/Date arithmetic]
+original=Date arithmetic
+translation=日付の算術
+
+[heading.bases/Comparison operators]
+original=Comparison operators
+translation=比較演算子
+
+[heading.bases/Boolean operators]
+original=Boolean operators
+translation=ブール演算子
+
+[heading.bases/Functions]
+original=Functions
+translation=関数
+
+[heading.bases/Types]
+original=Types
+translation=型
+
+[heading.bases/Strings, numbers, and booleans]
+original=Strings, numbers, and booleans
+translation=文字列、数値、ブール値
+
+[heading.bases/Dates and durations]
+original=Dates and durations
+translation=日付と期間
+
+[heading.bases/Objects and lists]
+original=Objects and lists
+translation=オブジェクトとリスト
+
+[heading.bases/Files and links]
+original=Files and links
+translation=ファイルとリンク
+
+[heading.bases/Toolbar]
+original=Toolbar
+translation=ツールバー
+
+[heading.bases/Add and switch views]
+original=Add and switch views
+translation=ビューの追加と切り替え
+
+[heading.bases/View settings]
+original=View settings
+translation=ビュー設定
+
+[heading.bases/Layout]
+original=Layout
+translation=レイアウト
+
+[heading.bases/Components of a filter]
+original=Components of a filter
+translation=フィルターのコンポーネント
+
+[heading.bases/Conjunctions]
+original=Conjunctions
+translation=結合条件
+
+[heading.bases/Filter groups]
+original=Filter groups
+translation=フィルターグループ
+
+[heading.bases/Advanced filter editor]
+original=Advanced filter editor
+translation=詳細フィルターエディタ
+
+[heading.bases/Sort and group results]
+original=Sort and group results
+translation=結果の並べ替えとグループ化
+
+[heading.bases/Add a sort]
+original=Add a sort
+translation=並べ替えの追加
+
+[heading.bases/Remove a sort]
+original=Remove a sort
+translation=並べ替えの削除
+
+[heading.bases/Limit, copy, and export results]
+original=Limit, copy, and export results
+translation=結果の制限、コピー、エクスポート
+
+[heading.bases/Limit results]
+original=Limit results
+translation=結果の制限
+
+[heading.bases/Copy to clipboard]
+original=Copy to clipboard
+translation=クリップボードにコピー
+
+[heading.bases/Export CSV]
+original=Export CSV
+translation=CSVエクスポート
+
+[heading.bases/Embed a view]
+original=Embed a view
+translation=ビューの埋め込み
+
+[heading.bases/Create a new base]
+original=Create a new base
+translation=新規ベースを作成
+
+[heading.bases/Embed a base]
+original=Embed a base
+translation=ベースを埋め込む
+
+[heading.bases/Embed a base file]
+original=Embed a base file
+translation=ベースファイルを埋め込む
+
+[heading.bases/Embed a base as a code block]
+original=Embed a base as a code block
+translation=コードブロックとしてベースを埋め込む
+
+[heading.bases/Settings]
+original=Settings
+translation=設定
+
+[heading.bases/Card size]
+original=Card size
+translation=カードサイズ
+
+[heading.bases/Image property]
+original=Image property
+translation=画像プロパティ
+
+[heading.bases/Image fit]
+original=Image fit
+translation=画像のフィット
+
+[heading.bases/Image aspect ratio]
+original=Image aspect ratio
+translation=画像のアスペクト比
+
+[heading.bases/Row height]
+original=Row height
+translation=行の高さ
+
+[heading.bases/Add a summary]
+original=Add a summary
+translation=要約の追加
+
+[heading.bases/Built-in summaries]
+original=Built-in summaries
+translation=組み込みの要約
+
+[heading.bases/All property types]
+original=All property types
+translation=すべてのプロパティタイプ
+
+[heading.bases/Numbers]
+original=Numbers
+translation=数値
+
+[heading.bases/Dates]
+original=Dates
+translation=日付
+
+[heading.bases/Checkbox]
+original=Checkbox
+translation=チェックボックス
+
+[heading.bases/Custom summaries]
+original=Custom summaries
+translation=カスタム要約
+
+[heading.bases/Shortcuts]
+original=Shortcuts
+translation=ショートカット
+
+[heading.bases/Install the Maps plugin]
+original=Install the Maps plugin
+translation=Mapsプラグインのインストール
+
+[heading.bases/Markers]
+original=Markers
+translation=マーカー
+
+[heading.bases/Coordinates]
+original=Coordinates
+translation=座標
+
+[heading.bases/Icons]
+original=Icons
+translation=アイコン
+
+[heading.bases/Use a formula to define icons]
+original=Use a formula to define icons
+translation=数式を使ってアイコンを定義する
+
+[heading.bases/Colors]
+original=Colors
+translation=色
+
+[heading.bases/Background]
+original=Background
+translation=背景
+
+[heading.bases/Map tiles]
+original=Map tiles
+translation=マップタイル
+
+[heading.bases/Useful links]
+original=Useful links
+translation=便利なリンク
+
+[heading.bases/Tips]
+original=Tips
+translation=ヒント
+
+[heading.bases/Troubleshooting]
+original=Troubleshooting
+translation=トラブルシューティング
+
+[heading.bases/Indent properties]
+original=Indent properties
+translation=プロパティをインデント
+
+[heading.bases/Separators]
+original=Separators
+translation=区切り文字
+
+[heading.bases/Global]
+original=Global
+translation=グローバル
+
+[heading.bases/Date]
+original=Date
+translation=日付
+
+[heading.bases/Fields]
+original=Fields
+translation=フィールド
+
+[heading.bases/String]
+original=String
+translation=文字列
+
+[heading.bases/Number]
+original=Number
+translation=数値
+
+[heading.bases/List]
+original=List
+translation=リスト
+
+[heading.bases/Link]
+original=Link
+translation=リンク
+
+[heading.bases/File]
+original=File
+translation=ファイル
+
+[heading.bases/Object]
+original=Object
+translation=オブジェクト
+
+[heading.bases/Regular expression]
+original=Regular expression
+translation=正規表現
+
+[heading.bases/Group cards into columns]
+original=Group cards into columns
+translation=カードを列にグループ化する
+
+[heading.bases/Work with cards and columns]
+original=Work with cards and columns
+translation=カードと列の操作
+
+[heading.bases/Hide empty columns]
+original=Hide empty columns
+translation=空の列を非表示
+
+[heading.bases/Column width]
+original=Column width
+translation=列の幅
+
+[heading.formulas/What formulas can do]
+original=What formulas can do
+translation=数式でできること
+
+[heading.formulas/Create a formula property]
+original=Create a formula property
+translation=数式プロパティの作成
+
+[heading.formulas/Write a formula]
+original=Write a formula
+translation=数式を書く
+
+[heading.formulas/Reference properties]
+original=Reference properties
+translation=プロパティの参照
+
+[heading.formulas/Use operators]
+original=Use operators
+translation=演算子を使う
+
+[heading.formulas/Use functions]
+original=Use functions
+translation=関数を使う
+
+[heading.formulas/Formula examples]
+original=Formula examples
+translation=数式の例
+
+[heading.formulas/Calculate a deadline]
+original=Calculate a deadline
+translation=期限を計算する
+
+[heading.formulas/Display overdue status]
+original=Display overdue status
+translation=期限超過ステータスを表示する
+
+[heading.formulas/Format currency]
+original=Format currency
+translation=通貨をフォーマットする
+
+[heading.formulas/Count list items]
+original=Count list items
+translation=リスト項目を数える
+
+[heading.formulas/Calculate priority score]
+original=Calculate priority score
+translation=優先度スコアを計算する
+
+[heading.formulas/Combine text fields]
+original=Combine text fields
+translation=テキストフィールドを結合する
+
+[heading.formulas/Calculate total cost]
+original=Calculate total cost
+translation=総コストを計算する
+
+[heading.formulas/Data types]
+original=Data types
+translation=データ型
+
+[heading.formulas/Reference other formulas]
+original=Reference other formulas
+translation=他の数式を参照する
+
+[heading.2fa/Enable 2FA]
+original=Enable 2FA
+translation=2FAの有効化
+
+[heading.2fa/Generate recovery codes]
+original=Generate recovery codes
+translation=リカバリーコードの生成
+
+[heading.2fa/Disable 2FA]
+original=Disable 2FA
+translation=2FAの無効化
+
+[heading.2fa/FAQ]
+original=FAQ
+translation=よくある質問
+
+[heading.android/Sync]
+original=Sync
+translation=同期
+
+[heading.android/Vault location]
+original=Vault location
+translation=保管庫の場所
+
+[heading.android/Device storage]
+original=Device storage
+translation=デバイスストレージ
+
+[heading.android/App storage]
+original=App storage
+translation=アプリストレージ
+
+[heading.android/Widgets]
+original=Widgets
+translation=ウィジェット
+
+[heading.android/Quick Settings tiles]
+original=Quick Settings tiles
+translation=クイック設定タイル
+
+[heading.android/Shortcuts]
+original=Shortcuts
+translation=ショートカット
+
+[heading.ios/Sync]
+original=Sync
+translation=同期
+
+[heading.ios/Widgets]
+original=Widgets
+translation=ウィジェット
+
+[heading.ios/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=ロック画面およびコントロールセンターのウィジェット
+
+[heading.ios/Home Screen widgets]
+original=Home Screen widgets
+translation=ホーム画面のウィジェット
+
+[heading.ios/Customizing widgets]
+original=Customizing widgets
+translation=ウィジェットのカスタマイズ
+
+[heading.ios/Shortcuts]
+original=Shortcuts
+translation=ショートカット
+
+[heading.ios/Share Sheet Extension]
+original=Share Sheet Extension
+translation=共有シート拡張
+
+[heading.ios/Siri integration]
+original=Siri integration
+translation=Siri連携
+
+[heading.ios/Spotlight integration]
+original=Spotlight integration
+translation=Spotlight連携
+
+[heading.obsidian/What is Obsidian]
+original=What is Obsidian
+translation=Obsidianとは
+
+[heading.obsidian/How we're different]
+original=How we're different
+translation=Obsidianの特徴
+
+[heading.obsidian/You own and control your data]
+original=You own and control your data
+translation=データの所有と管理は自分自身で
+
+[heading.obsidian/Links are first-class citizens]
+original=Links are first-class citizens
+translation=リンクは第一級市民
+
+[heading.obsidian/Your own toolkit]
+original=Your own toolkit
+translation=自分だけのツールキット
+
+[heading.obsidian/Follow our development]
+original=Follow our development
+translation=開発をフォローする
+
+[heading.credits/Team]
+original=Team
+translation=チーム
+
+[heading.credits/Development]
+original=Development
+translation=開発
+
+[heading.credits/Product & Operations]
+original=Product & Operations
+translation=プロダクト＆オペレーション
+
+[heading.credits/Moderators]
+original=Moderators
+translation=モデレーター
+
+[heading.credits/Retired]
+original=Retired
+translation=退任
+
+[heading.credits/Plugin inspirations]
+original=Plugin inspirations
+translation=プラグインのインスピレーション
+
+[heading.credits/Builds]
+original=Builds
+translation=ビルド
+
+[heading.credits/Translators]
+original=Translators
+translation=翻訳者
+
+[heading.credits/Documentation]
+original=Documentation
+translation=ドキュメント
+
+[heading.credits/Add your name]
+original=Add your name
+translation=あなたの名前を追加する
+
+[heading.credits/Third party acknowledgements]
+original=Third party acknowledgements
+translation=サードパーティの謝辞
+
+[heading.credits/Previous logo]
+original=Previous logo
+translation=以前のロゴ
+
+[heading.community-code-of-conduct/The rules]
+original=The rules
+translation=ルール
+
+[heading.community-code-of-conduct/Serious offenses]
+original=Serious offenses
+translation=重大な違反
+
+[heading.community-code-of-conduct/Harassment]
+original=Harassment
+translation=ハラスメント
+
+[heading.community-code-of-conduct/Threats]
+original=Threats
+translation=脅迫
+
+[heading.community-code-of-conduct/Blatant -isms]
+original=Blatant -isms
+translation=明白な差別的発言
+
+[heading.community-code-of-conduct/Other offenses]
+original=Other offenses
+translation=その他の違反
+
+[heading.community-code-of-conduct/Belligerence]
+original=Belligerence
+translation=好戦的な態度
+
+[heading.community-code-of-conduct/Being especially unpleasant]
+original=Being especially unpleasant
+translation=特に不快な行為
+
+[heading.community-code-of-conduct/Unsolicited messages to community members]
+original=Unsolicited messages to community members
+translation=コミュニティメンバーへの無断メッセージ
+
+[heading.community-code-of-conduct/Other behaviors]
+original=Other behaviors
+translation=その他の行為
+
+[heading.community-code-of-conduct/Sea-lioning]
+original=Sea-lioning
+translation=シーライオニング
+
+[heading.community-code-of-conduct/"Feed me"]
+original="Feed me"
+translation=「教えてくん」
+
+[heading.community-code-of-conduct/Campaigning]
+original=Campaigning
+translation=しつこい要求
+
+[heading.community-code-of-conduct/Excessive self promotion]
+original=Excessive self promotion
+translation=過度な自己宣伝
+
+[heading.community-code-of-conduct/Spamming]
+original=Spamming
+translation=スパム行為
+
+[heading.community-code-of-conduct/Encouraged behaviors]
+original=Encouraged behaviors
+translation=推奨される行動
+
+[heading.community-code-of-conduct/Motivation]
+original=Motivation
+translation=動機
+
+[heading.community-code-of-conduct/Report violations]
+original=Report violations
+translation=違反の報告
+
+[heading.community-code-of-conduct/Report on Discord]
+original=Report on Discord
+translation=Discordでの報告
+
+[heading.community-code-of-conduct/Report on the forum]
+original=Report on the forum
+translation=フォーラムでの報告
+
+[heading.community-code-of-conduct/Enforcement]
+original=Enforcement
+translation=施行
+
+[heading.community-code-of-conduct/Appealing a ban]
+original=Appealing a ban
+translation=BANの異議申し立て
+
+[heading.community-code-of-conduct/Credits]
+original=Credits
+translation=クレジット
+
+[heading.early-access/Enable early access versions for desktop]
+original=Enable early access versions for desktop
+translation=デスクトップで早期アクセスバージョンを有効にする
+
+[heading.early-access/Install early access versions on mobile devices]
+original=Install early access versions on mobile devices
+translation=モバイルデバイスに早期アクセスバージョンをインストールする
+
+[heading.early-access/Report issues and other feedback]
+original=Report issues and other feedback
+translation=問題やその他のフィードバックを報告する
+
+[heading.early-access/Switch back to public versions on desktop]
+original=Switch back to public versions on desktop
+translation=デスクトップでパブリックバージョンに戻す
+
+[heading.early-access/Switch back to public versions on mobile]
+original=Switch back to public versions on mobile
+translation=モバイルでパブリックバージョンに戻す
+
+[heading.publish/Prerequisites]
+original=Prerequisites
+translation=前提条件
+
+[heading.publish/Log in with your Obsidian account]
+original=Log in with your Obsidian account
+translation=Obsidianアカウントでログインする
+
+[heading.publish/Enable Obsidian Publish]
+original=Enable Obsidian Publish
+translation=Obsidian Publishを有効にする
+
+[heading.publish/Open Publish]
+original=Open Publish
+translation=Publishを開く
+
+[heading.publish/Open via Command palette]
+original=Open via Command palette
+translation=コマンドパレットから開く
+
+[heading.publish/Open via hotkey]
+original=Open via hotkey
+translation=ショートカットキーから開く
+
+[heading.publish/Open via ribbon]
+original=Open via ribbon
+translation=リボンメニューから開く
+
+[heading.publish/Create a new site]
+original=Create a new site
+translation=新しいサイトの作成
+
+[heading.publish/Set a site name]
+original=Set a site name
+translation=サイト名を設定する
+
+[heading.publish/Select notes to publish]
+original=Select notes to publish
+translation=公開するノートを選択する
+
+[heading.publish/Next steps]
+original=Next steps
+translation=次のステップ
+
+[heading.publish/General]
+original=General
+translation=一般
+
+[heading.publish/Publishing notes]
+original=Publishing notes
+translation=ノートの公開
+
+[heading.publish/CSS and themes]
+original=CSS and themes
+translation=CSSとテーマ
+
+[heading.publish/How to use Obsidian Publish]
+original=How to use Obsidian Publish
+translation=Obsidian Publishの使い方
+
+[heading.publish/Community plugins]
+original=Community plugins
+translation=コミュニティプラグイン
+
+[heading.publish/Graph]
+original=Graph
+translation=グラフ
+
+[heading.publish/Media files]
+original=Media files
+translation=メディアファイル
+
+[heading.publish/PDFs]
+original=PDFs
+translation=PDF
+
+[heading.publish/Search]
+original=Search
+translation=検索
+
+[heading.publish/Add a collaborator to a site]
+original=Add a collaborator to a site
+translation=サイトにコラボレーターを追加する
+
+[heading.publish/Remove a collaborator from a site]
+original=Remove a collaborator from a site
+translation=サイトからコラボレーターを削除する
+
+[heading.publish/Sync changes between collaborators]
+original=Sync changes between collaborators
+translation=コラボレーター間で変更を同期する
+
+[heading.publish/Permissions]
+original=Permissions
+translation=権限
+
+[heading.publish/Sitemap]
+original=Sitemap
+translation=サイトマップ
+
+[heading.publish/Permalinks]
+original=Permalinks
+translation=パーマリンク
+
+[heading.publish/Metadata]
+original=Metadata
+translation=メタデータ
+
+[heading.publish/Google Analytics]
+original=Google Analytics
+translation=Googleアナリティクス
+
+[heading.publish/Plausible, Fathom, and other analytics services]
+original=Plausible, Fathom, and other analytics services
+translation=Plausible、Fathom、その他のアナリティクスサービス
+
+[heading.publish/Troubleshooting]
+original=Troubleshooting
+translation=トラブルシューティング
+
+[heading.publish/Set up using CloudFlare]
+original=Set up using CloudFlare
+translation=CloudFlareを使用した設定
+
+[heading.publish/Set up using a proxy]
+original=Set up using a proxy
+translation=プロキシを使用した設定
+
+[heading.publish/Supported HTTP X-Headers]
+original=Supported HTTP X-Headers
+translation=サポートされるHTTP X-Headers
+
+[heading.publish/Redirect old site to custom domain]
+original=Redirect old site to custom domain
+translation=旧サイトからカスタムドメインへのリダイレクト
+
+[heading.publish/Troubleshoot]
+original=Troubleshoot
+translation=トラブルシューティング
+
+[heading.publish/Publish notes]
+original=Publish notes
+translation=ノートを公開する
+
+[heading.publish/Unpublish notes]
+original=Unpublish notes
+translation=ノートの公開を取り消す
+
+[heading.publish/Update a published note]
+original=Update a published note
+translation=公開済みノートを更新する
+
+[heading.publish/Publish linked data]
+original=Publish linked data
+translation=リンクされたデータを公開する
+
+[heading.publish/Automatically select data to publish]
+original=Automatically select data to publish
+translation=公開するデータを自動的に選択する
+
+[heading.publish/Ignore data]
+original=Ignore data
+translation=データを無視する
+
+[heading.publish/Static assets]
+original=Static assets
+translation=静的アセット
+
+[heading.publish/Use a community theme]
+original=Use a community theme
+translation=コミュニティテーマを使用する
+
+[heading.publish/Enable UI features]
+original=Enable UI features
+translation=UI機能を有効にする
+
+[heading.publish/Customize navigation]
+original=Customize navigation
+translation=ナビゲーションをカスタマイズ
+
+[heading.publish/Accessing Customize navigation options]
+original=Accessing Customize navigation options
+translation=ナビゲーションのカスタマイズオプションにアクセスする
+
+[heading.publish/Adjust navigation items]
+original=Adjust navigation items
+translation=ナビゲーションアイテムを調整する
+
+[heading.publish/Hide and unhide navigation items]
+original=Hide and unhide navigation items
+translation=ナビゲーションアイテムの表示/非表示
+
+[heading.publish/Delete an existing site]
+original=Delete an existing site
+translation=既存のサイトの削除
+
+[heading.publish/Switch between sites]
+original=Switch between sites
+translation=サイト間の切り替え
+
+[heading.publish/Change the site ID]
+original=Change the site ID
+translation=サイトIDの変更
+
+[heading.publish/View site options]
+original=View site options
+translation=サイトオプションの表示
+
+[heading.publish/Site options]
+original=Site options
+translation=サイトオプション
+
+[heading.publish/Appearance]
+original=Appearance
+translation=外観
+
+[heading.publish/Reading experience]
+original=Reading experience
+translation=リーディングエクスペリエンス
+
+[heading.publish/Components]
+original=Components
+translation=コンポーネント
+
+[heading.publish/Other site settings]
+original=Other site settings
+translation=他のサイト設定
+
+[heading.publish/Password protection]
+original=Password protection
+translation=パスワード保護
+
+[heading.publish/Add a site password]
+original=Add a site password
+translation=サイトパスワードの追加
+
+[heading.publish/Remove a site password]
+original=Remove a site password
+translation=サイトパスワードの削除
+
+[heading.publish/Data collection]
+original=Data collection
+translation=データ収集
+
+[heading.publish/Visitor data]
+original=Visitor data
+translation=訪問者データ
+
+[heading.publish/Access]
+original=Access
+translation=アクセス
+
+[heading.publish/Managing access to Obsidian Publish on your network]
+original=Managing access to Obsidian Publish on your network
+translation=ネットワーク上でのObsidian Publishへのアクセス管理
+
+[heading.publish/Description]
+original=Description
+translation=説明
+
+[heading.publish/Image]
+original=Image
+translation=画像
+
+[heading.publish/Redirect old notes]
+original=Redirect old notes
+translation=古いノートのリダイレクト
+
+[heading.publish/Images]
+original=Images
+translation=画像
+
+[heading.publish/Videos and audio]
+original=Videos and audio
+translation=動画とオーディオ
+
+[heading.publish/Quick start]
+original=Quick start
+translation=クイックスタート
+
+[heading.publish/Commands]
+original=Commands
+translation=コマンド
+
+[heading.sync/General]
+original=General
+translation=一般
+
+[heading.sync/Conflict resolution]
+original=Conflict resolution
+translation=競合の解決
+
+[heading.sync/How Obsidian Sync handles conflicts]
+original=How Obsidian Sync handles conflicts
+translation=Obsidian Syncの競合の処理方法
+
+[heading.sync/Conflict resolution options]
+original=Conflict resolution options
+translation=競合の解決オプション
+
+[heading.sync/Sync deleted a note I just created on two devices]
+original=Sync deleted a note I just created on two devices
+translation=Syncが2台のデバイスで作成したノートを削除した
+
+[heading.sync/Sync will not sync my plugins and settings updates]
+original=Sync will not sync my plugins and settings updates
+translation=Syncがプラグインや設定のアップデートを同期しない
+
+[heading.sync/My files keep disappearing from Sync as soon as I restore it]
+original=My files keep disappearing from Sync as soon as I restore it
+translation=ファイルを復元してもSyncからすぐに消えてしまう
+
+[heading.sync/Sync status icon]
+original=Sync status icon
+translation=Syncステータスアイコン
+
+[heading.sync/Sync activity log]
+original=Sync activity log
+translation=同期アクティビティログ
+
+[heading.sync/General messages]
+original=General messages
+translation=一般メッセージ
+
+[heading.sync/Error messages]
+original=Error messages
+translation=エラーメッセージ
+
+[heading.sync/Skipped messages]
+original=Skipped messages
+translation=スキップメッセージ
+
+[heading.sync/Account messages]
+original=Account messages
+translation=アカウントメッセージ
+
+[heading.sync/Network messages]
+original=Network messages
+translation=ネットワークメッセージ
+
+[heading.sync/Set up Obsidian Sync for the first time]
+original=Set up Obsidian Sync for the first time
+translation=Obsidian Syncの初回セットアップ
+
+[heading.sync/Log in with your Obsidian account]
+original=Log in with your Obsidian account
+translation=Obsidianアカウントでログインする
+
+[heading.sync/Enable Obsidian Sync]
+original=Enable Obsidian Sync
+translation=Obsidian Syncを有効化する
+
+[heading.sync/Create a new remote vault]
+original=Create a new remote vault
+translation=新しいリモート保管庫の作成
+
+[heading.sync/Connect to a remote vault]
+original=Connect to a remote vault
+translation=リモート保管庫に接続する
+
+[heading.sync/Adjust Obsidian Sync settings]
+original=Adjust Obsidian Sync settings
+translation=Obsidian Syncの設定を調整する
+
+[heading.sync/Begin syncing with Obsidian Sync]
+original=Begin syncing with Obsidian Sync
+translation=Obsidian Syncで同期を開始する
+
+[heading.sync/Sync a remote vault on another device]
+original=Sync a remote vault on another device
+translation=別のデバイスでリモート保管庫を同期する
+
+[heading.sync/Sync your vault from the vault switcher]
+original=Sync your vault from the vault switcher
+translation=保管庫スイッチャーから保管庫を同期する
+
+[heading.sync/Sync your vault from Obsidian Settings]
+original=Sync your vault from Obsidian Settings
+translation=Obsidianの設定から保管庫を同期する
+
+[heading.sync/Manage your remote vaults]
+original=Manage your remote vaults
+translation=リモート保管庫の管理
+
+[heading.sync/Disconnect from a remote vault]
+original=Disconnect from a remote vault
+translation=リモート保管庫から切断する
+
+[heading.sync/Delete a remote vault]
+original=Delete a remote vault
+translation=リモート保管庫を削除する
+
+[heading.sync/Regional sync servers]
+original=Regional sync servers
+translation=リージョン別同期サーバー
+
+[heading.sync/Next steps]
+original=Next steps
+translation=次のステップ
+
+[heading.sync/How to use Obsidian Sync]
+original=How to use Obsidian Sync
+translation=Obsidian Syncの使い方
+
+[heading.sync/Important]
+original=Important
+translation=重要
+
+[heading.sync/Move your vault out of your third-party syncing service or cloud storage]
+original=Move your vault out of your third-party syncing service or cloud storage
+translation=サードパーティの同期サービスやクラウドストレージから保管庫を移動する
+
+[heading.sync/Move your vault using Obsidian on desktop]
+original=Move your vault using Obsidian on desktop
+translation=デスクトップ版Obsidianで保管庫を移動する
+
+[heading.sync/Move your vault on mobile]
+original=Move your vault on mobile
+translation=モバイルで保管庫を移動する
+
+[heading.sync/iOS and iPadOS]
+original=iOS and iPadOS
+translation=iOSおよびiPadOS
+
+[heading.sync/Available regions]
+original=Available regions
+translation=利用可能なリージョン
+
+[heading.sync/Change Sync region]
+original=Change Sync region
+translation=Sync リージョンの変更
+
+[heading.sync/Encryption versions]
+original=Encryption versions
+translation=暗号化バージョン
+
+[heading.sync/Upgrade encryption with the migration assistant]
+original=Upgrade encryption with the migration assistant
+translation=移行アシスタントで暗号化をアップグレードする
+
+[heading.sync/Sync settings]
+original=Sync settings
+translation=Sync設定
+
+[heading.sync/Selective syncing]
+original=Selective syncing
+translation=選択的同期
+
+[heading.sync/Change the file types you want to sync]
+original=Change the file types you want to sync
+translation=同期するファイルタイプを変更する
+
+[heading.sync/Exclude a folder from syncing]
+original=Exclude a folder from syncing
+translation=フォルダを同期から除外する
+
+[heading.sync/Always excluded from sync]
+original=Always excluded from sync
+translation=常に同期から除外されるもの
+
+[heading.sync/File recovery snapshots]
+original=File recovery snapshots
+translation=ファイルリカバリーのスナップショット
+
+[heading.sync/Hidden files and folders]
+original=Hidden files and folders
+translation=隠しファイルと隠しフォルダ
+
+[heading.sync/Updating your synced vault settings]
+original=Updating your synced vault settings
+translation=同期された保管庫の設定を更新する
+
+[heading.sync/Primary device]
+original=Primary device
+translation=プライマリデバイス
+
+[heading.sync/Secondary device(s)]
+original=Secondary device(s)
+translation=セカンダリデバイス
+
+[heading.sync/Reloading of settings]
+original=Reloading of settings
+translation=設定の再読み込み
+
+[heading.sync/Settings profiles]
+original=Settings profiles
+translation=設定プロファイル
+
+[heading.sync/Create a settings profile]
+original=Create a settings profile
+translation=設定プロファイルを作成する
+
+[heading.sync/What operating systems does Obsidian Sync support?]
+original=What operating systems does Obsidian Sync support?
+translation=Obsidian Syncはどのオペレーティングシステムに対応していますか？
+
+[heading.sync/Does Obsidian work with Apple's Lockdown Mode?]
+original=Does Obsidian work with Apple's Lockdown Mode?
+translation=ObsidianはAppleのロックダウンモードで動作しますか？
+
+[heading.sync/What type of data is synced?]
+original=What type of data is synced?
+translation=どのような種類のデータが同期されますか？
+
+[heading.sync/How much storage do I have?]
+original=How much storage do I have?
+translation=どのくらいのストレージがありますか？
+
+[heading.sync/How many remote vaults can I have?]
+original=How many remote vaults can I have?
+translation=リモート保管庫はいくつ持てますか？
+
+[heading.sync/How large can each remote vault be?]
+original=How large can each remote vault be?
+translation=各リモート保管庫の最大サイズはどのくらいですか？
+
+[heading.sync/How many people can I share a remote vault with?]
+original=How many people can I share a remote vault with?
+translation=リモート保管庫は何人まで共有できますか？
+
+[heading.sync/How large can each file be?]
+original=How large can each file be?
+translation=各ファイルの最大サイズはどのくらいですか？
+
+[heading.sync/Is my data being synced in the background?]
+original=Is my data being synced in the background?
+translation=データはバックグラウンドで同期されますか？
+
+[heading.sync/Does Obsidian Sync live-reload my settings?]
+original=Does Obsidian Sync live-reload my settings?
+translation=Obsidian Syncは設定をライブリロードしますか？
+
+[heading.sync/Can I use a third-party sync with Obsidian Sync?]
+original=Can I use a third-party sync with Obsidian Sync?
+translation=サードパーティの同期サービスとObsidian Syncを併用できますか？
+
+[heading.sync/Data retention]
+original=Data retention
+translation=データ保持
+
+[heading.sync/How long do you keep the version history?]
+original=How long do you keep the version history?
+translation=バージョン履歴はどのくらいの期間保持されますか？
+
+[heading.sync/How long do you keep my data after my subscription expires?]
+original=How long do you keep my data after my subscription expires?
+translation=サブスクリプションが期限切れになった後、データはどのくらいの期間保持されますか？
+
+[heading.sync/Do you keep my data if I refund my subscription service?]
+original=Do you keep my data if I refund my subscription service?
+translation=サブスクリプションサービスを返金した場合、データは保持されますか？
+
+[heading.sync/Encryption]
+original=Encryption
+translation=暗号化
+
+[heading.sync/What does end-to-end encryption mean?]
+original=What does end-to-end encryption mean?
+translation=エンドツーエンド暗号化とは何ですか？
+
+[heading.sync/What are the risks of using standard encryption?]
+original=What are the risks of using standard encryption?
+translation=標準の暗号化を使用するリスクは何ですか？
+
+[heading.sync/What encryption do you use?]
+original=What encryption do you use?
+translation=どのような暗号化を使用していますか？
+
+[heading.sync/Can I verify that my data is end-to-end encrypted?]
+original=Can I verify that my data is end-to-end encrypted?
+translation=データがエンドツーエンド暗号化されていることを確認できますか？
+
+[heading.sync/Has Obsidian completed a third-party security audit?]
+original=Has Obsidian completed a third-party security audit?
+translation=Obsidianは第三者によるセキュリティ監査を受けていますか？
+
+[heading.sync/What happens if I forget my encryption password?]
+original=What happens if I forget my encryption password?
+translation=暗号化パスワードを忘れた場合はどうなりますか？
+
+[heading.sync/Hosting]
+original=Hosting
+translation=ホスティング
+
+[heading.sync/Where do you host the servers for Obsidian Sync?]
+original=Where do you host the servers for Obsidian Sync?
+translation=Obsidian Syncのサーバーはどこにホスティングされていますか？
+
+[heading.sync/Where can I find my current Sync server and where is it hosted?]
+original=Where can I find my current Sync server and where is it hosted?
+translation=現在のSyncサーバーとそのホスティング場所はどこで確認できますか？
+
+[heading.sync/Network and access]
+original=Network and access
+translation=ネットワークとアクセス
+
+[heading.sync/Managing access to Obsidian Sync on your network]
+original=Managing access to Obsidian Sync on your network
+translation=ネットワーク上のObsidian Syncへのアクセス管理
+
+[heading.sync/Limitations]
+original=Limitations
+translation=制限事項
+
+[heading.sync/Deterministic file-hash encryption]
+original=Deterministic file-hash encryption
+translation=決定論的ファイルハッシュ暗号化
+
+[heading.sync/No cryptographic binding between path and content]
+original=No cryptographic binding between path and content
+translation=パスとコンテンツ間の暗号学的バインディングなし
+
+[heading.sync/Sync history]
+original=Sync history
+translation=Sync履歴
+
+[heading.sync/Show Sync history]
+original=Show Sync history
+translation=Sync履歴を表示する
+
+[heading.sync/Enable via Command palette]
+original=Enable via Command palette
+translation=コマンドパレットから有効化する
+
+[heading.sync/Enable via Hotkey]
+original=Enable via Hotkey
+translation=ショートカットキーから有効化する
+
+[heading.sync/Version history]
+original=Version history
+translation=バージョン履歴
+
+[heading.sync/Notes and attachments]
+original=Notes and attachments
+translation=ノートと添付ファイル
+
+[heading.sync/View version history of a file]
+original=View version history of a file
+translation=ファイルのバージョン履歴を表示する
+
+[heading.sync/View version history of a deleted or renamed file]
+original=View version history of a deleted or renamed file
+translation=削除またはリネームされたファイルのバージョン履歴を表示する
+
+[heading.sync/Restore a previous version of a file]
+original=Restore a previous version of a file
+translation=ファイルの以前のバージョンを復元する
+
+[heading.sync/Restore a deleted file]
+original=Restore a deleted file
+translation=削除されたファイルを復元する
+
+[heading.sync/Settings history]
+original=Settings history
+translation=設定履歴
+
+[heading.sync/View version history of a setting]
+original=View version history of a setting
+translation=設定のバージョン履歴を表示する
+
+[heading.sync/Restore a previous version of a setting]
+original=Restore a previous version of a setting
+translation=設定の以前のバージョンを復元する
+
+[heading.sync/Plans]
+original=Plans
+translation=プラン
+
+[heading.sync/Storage limits]
+original=Storage limits
+translation=ストレージ制限
+
+[heading.sync/Identify and delete large files]
+original=Identify and delete large files
+translation=大きなファイルの特定と削除
+
+[heading.sync/Upgrade your plan]
+original=Upgrade your plan
+translation=プランのアップグレード
+
+[heading.sync/Downgrade your plan]
+original=Downgrade your plan
+translation=プランのダウングレード
+
+[heading.sync/Preserve version history]
+original=Preserve version history
+translation=バージョン履歴の保持
+
+[heading.sync/Quick start]
+original=Quick start
+translation=クイックスタート
+
+[heading.sync/Commands]
+original=Commands
+translation=コマンド
+
+[heading.sync/Native modules]
+original=Native modules
+translation=ネイティブモジュール
+
+[heading.sync/File-based sync services]
+original=File-based sync services
+translation=ファイルベースの同期サービス
+
+[heading.sync/Sync behavior]
+original=Sync behavior
+translation=同期の挙動
+
+[heading.sync/Offline behavior]
+original=Offline behavior
+translation=オフライン時の挙動
+
+[heading.sync/Manage users]
+original=Manage users
+translation=ユーザーの管理
+
+[heading.sync/Add users]
+original=Add users
+translation=ユーザーの追加
+
+[heading.sync/Remove users]
+original=Remove users
+translation=ユーザーの削除
+
+[heading.sync/Collaborate with your team]
+original=Collaborate with your team
+translation=チームでの共同作業
+
+[heading.sync/Permissions]
+original=Permissions
+translation=権限
+
+[heading.sync/Live editing]
+original=Live editing
+translation=ライブ編集
+
+[heading.web-clipper/Preset variables]
+original=Preset variables
+translation=プリセット変数
+
+[heading.web-clipper/Prompt variables]
+original=Prompt variables
+translation=プロンプト変数
+
+[heading.web-clipper/When to use prompt variables]
+original=When to use prompt variables
+translation=プロンプト変数を使用する場面
+
+[heading.web-clipper/Examples]
+original=Examples
+translation=例
+
+[heading.web-clipper/Meta variables]
+original=Meta variables
+translation=メタ変数
+
+[heading.web-clipper/Selector variables]
+original=Selector variables
+translation=セレクタ変数
+
+[heading.web-clipper/Schema.org variables]
+original=Schema.org variables
+translation=Schema.org変数
+
+[heading.web-clipper/Install Web Clipper]
+original=Install Web Clipper
+translation=Web Clipperのインストール
+
+[heading.web-clipper/How to use Web Clipper]
+original=How to use Web Clipper
+translation=Web Clipperの使い方
+
+[heading.web-clipper/Privacy]
+original=Privacy
+translation=プライバシー
+
+[heading.web-clipper/General]
+original=General
+translation=一般
+
+[heading.web-clipper/Some content is missing]
+original=Some content is missing
+translation=一部のコンテンツが欠落する
+
+[heading.web-clipper/No content appears in Obsidian]
+original=No content appears in Obsidian
+translation=Obsidianにコンテンツが表示されない
+
+[heading.web-clipper/Obsidian does not open]
+original=Obsidian does not open
+translation=Obsidianが開かない
+
+[heading.web-clipper/Obsidian opens but only the file name is saved]
+original=Obsidian opens but only the file name is saved
+translation=Obsidianは開くがファイル名のみが保存される
+
+[heading.web-clipper/iOS and iPadOS]
+original=iOS and iPadOS
+translation=iOSおよびiPadOS
+
+[heading.web-clipper/Capture a page]
+original=Capture a page
+translation=ページのキャプチャ
+
+[heading.web-clipper/Download images]
+original=Download images
+translation=画像のダウンロード
+
+[heading.web-clipper/Hotkeys]
+original=Hotkeys
+translation=ショートカットキー
+
+[heading.web-clipper/Interface functionality]
+original=Interface functionality
+translation=インターフェースの機能
+
+[heading.web-clipper/Turn on highlighter]
+original=Turn on highlighter
+translation=ハイライターをオンにする
+
+[heading.web-clipper/Highlighter settings]
+original=Highlighter settings
+translation=ハイライターの設定
+
+[heading.web-clipper/Examples of prompts]
+original=Examples of prompts
+translation=プロンプトの例
+
+[heading.web-clipper/Get started]
+original=Get started
+translation=はじめに
+
+[heading.web-clipper/How it works]
+original=How it works
+translation=仕組み
+
+[heading.web-clipper/Context]
+original=Context
+translation=コンテキスト
+
+[heading.web-clipper/Models]
+original=Models
+translation=モデル
+
+[heading.web-clipper/Preset providers]
+original=Preset providers
+translation=プリセットプロバイダー
+
+[heading.web-clipper/Choosing a model]
+original=Choosing a model
+translation=モデルの選択
+
+[heading.web-clipper/Custom providers and models]
+original=Custom providers and models
+translation=カスタムプロバイダーとモデル
+
+[heading.web-clipper/Local models]
+original=Local models
+translation=ローカルモデル
+
+[heading.web-clipper/Create or edit a template]
+original=Create or edit a template
+translation=テンプレートの作成と編集
+
+[heading.web-clipper/Import and export Web Clipper templates]
+original=Import and export Web Clipper templates
+translation=Web Clipperテンプレートのインポートとエクスポート
+
+[heading.web-clipper/Template settings]
+original=Template settings
+translation=テンプレート設定
+
+[heading.web-clipper/Behavior]
+original=Behavior
+translation=挙動
+
+[heading.web-clipper/Automatically trigger a template]
+original=Automatically trigger a template
+translation=テンプレートの自動トリガー
+
+[heading.web-clipper/Simple URL matching]
+original=Simple URL matching
+translation=シンプルURLマッチング
+
+[heading.web-clipper/Regular expression matching]
+original=Regular expression matching
+translation=正規表現マッチング
+
+[heading.web-clipper/Schema.org matching]
+original=Schema.org matching
+translation=Schema.orgマッチング
+
+[heading.web-clipper/Interpreter context]
+original=Interpreter context
+translation=インタープリターコンテキスト
+
+[heading.web-clipper/Dates]
+original=Dates
+translation=日付
+
+[heading.web-clipper/Text conversion and capitalization]
+original=Text conversion and capitalization
+translation=テキストの変換と大文字化
+
+[heading.web-clipper/Text formatting]
+original=Text formatting
+translation=テキストの書式設定
+
+[heading.web-clipper/Numbers]
+original=Numbers
+translation=数値
+
+[heading.web-clipper/HTML processing]
+original=HTML processing
+translation=HTML処理
+
+[heading.web-clipper/Arrays and objects]
+original=Arrays and objects
+translation=配列とオブジェクト
+
+[heading.web-clipper/Activate reading mode]
+original=Activate reading mode
+translation=リーディングモードを有効にする
+
+[heading.web-clipper/Customize the reading view]
+original=Customize the reading view
+translation=リーディングビューをカスタマイズする
+
+[heading.web-clipper/Conditionals]
+original=Conditionals
+translation=条件分岐
+
+[heading.web-clipper/Comparison operators]
+original=Comparison operators
+translation=比較演算子
+
+[heading.web-clipper/Logical operators]
+original=Logical operators
+translation=論理演算子
+
+[heading.web-clipper/Truthiness]
+original=Truthiness
+translation=真偽性
+
+[heading.web-clipper/Assign a variable]
+original=Assign a variable
+translation=変数の代入
+
+[heading.web-clipper/Fallbacks]
+original=Fallbacks
+translation=フォールバック
+
+[heading.web-clipper/Chaining fallbacks]
+original=Chaining fallbacks
+translation=フォールバックの連結
+
+[heading.web-clipper/With filters]
+original=With filters
+translation=フィルターとの組み合わせ
+
+[heading.web-clipper/Loops]
+original=Loops
+translation=ループ
+
+[heading.web-clipper/Loop sources]
+original=Loop sources
+translation=ループのソース
+
+[heading.web-clipper/Loop variables]
+original=Loop variables
+translation=ループ変数
+
+[heading.web-clipper/Accessing array items by index]
+original=Accessing array items by index
+translation=インデックスによる配列アイテムへのアクセス
+
+[heading.web-clipper/Nested loops]
+original=Nested loops
+translation=ネストされたループ
+
+[heading.web-clipper/Combine logic]
+original=Combine logic
+translation=ロジックの組み合わせ
+
+[heading.web-clipper/Evaluation order]
+original=Evaluation order
+translation=評価順序
+
+[heading.snippets/Adding a snippet]
+original=Adding a snippet
+translation=スニペットの追加
+
+[heading.snippets/Writing CSS for Obsidian]
+original=Writing CSS for Obsidian
+translation=Obsidian向けCSSの記述
+
+[heading.snippets/Learn more]
+original=Learn more
+translation=詳細を確認
+
+[heading.cli/Install Obsidian CLI]
+original=Install Obsidian CLI
+translation=Obsidian CLIのインストール
+
+[heading.cli/Get started]
+original=Get started
+translation=はじめに
+
+[heading.cli/Run a command]
+original=Run a command
+translation=コマンドの実行
+
+[heading.cli/Use the terminal interface]
+original=Use the terminal interface
+translation=ターミナルインターフェースの使用
+
+[heading.cli/Examples]
+original=Examples
+translation=使用例
+
+[heading.cli/Everyday use]
+original=Everyday use
+translation=日常的な使用
+
+[heading.cli/For developers]
+original=For developers
+translation=開発者向け
+
+[heading.cli/How to]
+original=How to
+translation=使い方
+
+[heading.cli/Use parameters and flags]
+original=Use parameters and flags
+translation=パラメータとフラグの使用
+
+[heading.cli/Target a vault]
+original=Target a vault
+translation=保管庫の指定
+
+[heading.cli/Target a file]
+original=Target a file
+translation=ファイルの指定
+
+[heading.cli/Copy output]
+original=Copy output
+translation=出力のコピー
+
+[heading.cli/General commands]
+original=General commands
+translation=一般コマンド
+
+[heading.cli/Bases]
+original=Bases
+translation=ベース
+
+[heading.cli/Bookmarks]
+original=Bookmarks
+translation=ブックマーク
+
+[heading.cli/Command palette]
+original=Command palette
+translation=コマンドパレット
+
+[heading.cli/Daily notes]
+original=Daily notes
+translation=デイリーノート
+
+[heading.cli/File history]
+original=File history
+translation=ファイル履歴
+
+[heading.cli/Files and folders]
+original=Files and folders
+translation=ファイルとフォルダ
+
+[heading.cli/Links]
+original=Links
+translation=リンク
+
+[heading.cli/Outline]
+original=Outline
+translation=アウトライン
+
+[heading.cli/Plugins]
+original=Plugins
+translation=プラグイン
+
+[heading.cli/Properties]
+original=Properties
+translation=プロパティ
+
+[heading.cli/Random notes]
+original=Random notes
+translation=ランダムノート
+
+[heading.cli/Search]
+original=Search
+translation=検索
+
+[heading.cli/Tags]
+original=Tags
+translation=タグ
+
+[heading.cli/Tasks]
+original=Tasks
+translation=タスク
+
+[heading.cli/Templates]
+original=Templates
+translation=テンプレート
+
+[heading.cli/Themes and snippets]
+original=Themes and snippets
+translation=テーマとスニペット
+
+[heading.cli/Unique notes]
+original=Unique notes
+translation=ユニークノート
+
+[heading.cli/Vault]
+original=Vault
+translation=保管庫
+
+[heading.cli/Web viewer]
+original=Web viewer
+translation=Webビューア
+
+[heading.cli/Wordcount]
+original=Wordcount
+translation=ワードカウント
+
+[heading.cli/Workspace]
+original=Workspace
+translation=ワークスペース
+
+[heading.cli/Developer commands]
+original=Developer commands
+translation=開発者コマンド
+
+[heading.cli/Keyboard shortcuts]
+original=Keyboard shortcuts
+translation=キーボードショートカット
+
+[heading.cli/Navigation]
+original=Navigation
+translation=ナビゲーション
+
+[heading.cli/Editing]
+original=Editing
+translation=編集
+
+[heading.cli/Autocomplete]
+original=Autocomplete
+translation=自動補完
+
+[heading.cli/History]
+original=History
+translation=履歴
+
+[heading.cli/Other]
+original=Other
+translation=その他
+
+[heading.cli/Troubleshooting]
+original=Troubleshooting
+translation=トラブルシューティング
+
+[heading.cli/Alternate shells]
+original=Alternate shells
+translation=代替シェル
+
+[heading.headless/Install]
+original=Install
+translation=インストール
+
+[heading.headless/Authentication]
+original=Authentication
+translation=認証
+
+[heading.headless/Log in]
+original=Log in
+translation=ログイン
+
+[heading.headless/Services]
+original=Services
+translation=サービス
+
+[heading.uri/URI format]
+original=URI format
+translation=URIフォーマット
+
+[heading.uri/Open note]
+original=Open note
+translation=ノートを開く
+
+[heading.uri/Examples]
+original=Examples
+translation=例
+
+[heading.uri/Parameters]
+original=Parameters
+translation=パラメータ
+
+[heading.uri/Create note]
+original=Create note
+translation=ノートを作成する
+
+[heading.uri/Create or open daily note]
+original=Create or open daily note
+translation=デイリーノートを作成または開く
+
+[heading.uri/Unique Note]
+original=Unique Note
+translation=ユニークノート
+
+[heading.uri/Open search]
+original=Open search
+translation=検索を開く
+
+[heading.uri/Open Vault Manager]
+original=Open Vault Manager
+translation=保管庫マネージャーを開く
+
+[heading.uri/Integrate with Hook]
+original=Integrate with Hook
+translation=Hookとの連携
+
+[heading.uri/Example]
+original=Example
+translation=例
+
+[heading.uri/Use x-callback-url parameters]
+original=Use x-callback-url parameters
+translation=x-callback-urlパラメータを使用する
+
+[heading.uri/Shorthand formats]
+original=Shorthand formats
+translation=短縮フォーマット
+
+[heading.uri/Troubleshooting]
+original=Troubleshooting
+translation=トラブルシューティング
+
+[heading.uri/Register Obsidian URI]
+original=Register Obsidian URI
+translation=Obsidian URIを登録する
+
+[heading.community-plugins/Browse community plugins]
+original=Browse community plugins
+translation=コミュニティプラグインを閲覧する
+
+[heading.community-plugins/Install a community plugin]
+original=Install a community plugin
+translation=コミュニティプラグインをインストールする
+
+[heading.community-plugins/Enable a community plugin]
+original=Enable a community plugin
+translation=コミュニティプラグインを有効化する
+
+[heading.community-plugins/Update plugins]
+original=Update plugins
+translation=プラグインをアップデートする
+
+[heading.community-plugins/Uninstall a community plugin]
+original=Uninstall a community plugin
+translation=コミュニティプラグインをアンインストールする
+
+[heading.community-plugins/Manage installed plugins]
+original=Manage installed plugins
+translation=インストール済みプラグインを管理する
+
+[heading.community-plugins/Learn more]
+original=Learn more
+translation=さらに詳しく
+
+[heading.themes/Browse themes]
+original=Browse themes
+translation=テーマを閲覧する
+
+[heading.themes/Install a new theme]
+original=Install a new theme
+translation=新しいテーマをインストールする
+
+[heading.themes/Update themes]
+original=Update themes
+translation=テーマをアップデートする
+
+[heading.themes/Uninstall an existing theme]
+original=Uninstall an existing theme
+translation=既存のテーマをアンインストールする
+
+[heading.themes/Learn more]
+original=Learn more
+translation=さらに詳しく
+
+[heading.plugin-security/Restricted mode]
+original=Restricted mode
+translation=制限モード
+
+[heading.plugin-security/Plugin capabilities]
+original=Plugin capabilities
+translation=プラグインの機能
+
+[heading.plugin-security/Plugin review process]
+original=Plugin review process
+translation=プラグインのレビュープロセス
+
+[heading.style-guide/Terminology and grammar]
+original=Terminology and grammar
+translation=用語と文法
+
+[heading.style-guide/Language style]
+original=Language style
+translation=言語スタイル
+
+[heading.style-guide/Terms]
+original=Terms
+translation=用語
+
+[heading.style-guide/Product names]
+original=Product names
+translation=プロダクト名
+
+[heading.style-guide/UI and interactions]
+original=UI and interactions
+translation=UIとインタラクション
+
+[heading.style-guide/Notes, files, and folders]
+original=Notes, files, and folders
+translation=ノート、ファイル、フォルダ
+
+[heading.style-guide/Reference documentation for settings]
+original=Reference documentation for settings
+translation=設定のリファレンスドキュメント
+
+[heading.style-guide/Directional terms]
+original=Directional terms
+translation=方向を示す用語
+
+[heading.style-guide/Instructions]
+original=Instructions
+translation=操作説明
+
+[heading.style-guide/Sentence case]
+original=Sentence case
+translation=センテンスケース
+
+[heading.style-guide/Examples]
+original=Examples
+translation=例
+
+[heading.style-guide/Key names and keyboard shortcuts]
+original=Key names and keyboard shortcuts
+translation=キー名とキーボードショートカット
+
+[heading.style-guide/Images]
+original=Images
+translation=画像
+
+[heading.style-guide/Information structure]
+original=Information structure
+translation=情報構造
+
+[heading.style-guide/Callout types]
+original=Callout types
+translation=コールアウトの種類
+
+[heading.style-guide/Lists vs. prose]
+original=Lists vs. prose
+translation=リストと文章
+
+[heading.style-guide/Tables]
+original=Tables
+translation=テーブル
+
+[heading.style-guide/Cross-references]
+original=Cross-references
+translation=相互参照
+
+[heading.style-guide/Platform-specific content]
+original=Platform-specific content
+translation=プラットフォーム固有のコンテンツ
+
+[heading.style-guide/Icons and images]
+original=Icons and images
+translation=アイコンと画像
+
+[heading.style-guide/Icons]
+original=Icons
+translation=アイコン
+
+[heading.style-guide/Image anchor tags]
+original=Image anchor tags
+translation=画像アンカータグ
+
+[heading.style-guide/Optimization]
+original=Optimization
+translation=最適化
+
+[heading.style-guide/Layout]
+original=Layout
+translation=レイアウト
+
+[heading.style-guide/Broken links]
+original=Broken links
+translation=リンク切れ
+
+[heading.style-guide/Descriptions]
+original=Descriptions
+translation=説明
+
+[heading.style-guide/Directions]
+original=Directions
+translation=方向
+
+[heading.style-guide/Translations]
+original=Translations
+translation=翻訳
+
+[heading.developers/Plugins and themes]
+original=Plugins and themes
+translation=プラグインとテーマ
+
+[heading.developers/Open source projects]
+original=Open source projects
+translation=オープンソースプロジェクト
+
+[heading.developers/Documentation]
+original=Documentation
+translation=ドキュメント
+
+[heading.developers/Community]
+original=Community
+translation=コミュニティ
+
+[heading.plugins/Create a new canvas]
+original=Create a new canvas
+translation=新しいキャンバスの作成
+
+[heading.plugins/Add cards]
+original=Add cards
+translation=カードの追加
+
+[heading.plugins/Add text cards]
+original=Add text cards
+translation=テキストカードの追加
+
+[heading.plugins/Add cards from notes]
+original=Add cards from notes
+translation=ノートからカードを追加
+
+[heading.plugins/Add cards from media]
+original=Add cards from media
+translation=メディアからカードを追加
+
+[heading.plugins/Add cards from web pages]
+original=Add cards from web pages
+translation=ウェブページからカードを追加
+
+[heading.plugins/Add cards from folders]
+original=Add cards from folders
+translation=フォルダからカードを追加
+
+[heading.plugins/Edit a card]
+original=Edit a card
+translation=カードの編集
+
+[heading.plugins/Delete a card]
+original=Delete a card
+translation=カードの削除
+
+[heading.plugins/Swap cards]
+original=Swap cards
+translation=カードの入れ替え
+
+[heading.plugins/Select cards]
+original=Select cards
+translation=カードの選択
+
+[heading.plugins/Arrange cards]
+original=Arrange cards
+translation=カードの配置
+
+[heading.plugins/Resize a card]
+original=Resize a card
+translation=カードのリサイズ
+
+[heading.plugins/Connect cards]
+original=Connect cards
+translation=カードの接続
+
+[heading.plugins/Connect two cards]
+original=Connect two cards
+translation=2つのカードを接続する
+
+[heading.plugins/Disconnect two cards]
+original=Disconnect two cards
+translation=2つのカードの接続を解除する
+
+[heading.plugins/Connect a card to a different card]
+original=Connect a card to a different card
+translation=カードを別のカードに接続し直す
+
+[heading.plugins/Navigate a connection]
+original=Navigate a connection
+translation=接続先への移動
+
+[heading.plugins/Add a label to a connection]
+original=Add a label to a connection
+translation=接続にラベルを追加する
+
+[heading.plugins/Change the color of a card or connection]
+original=Change the color of a card or connection
+translation=カードまたは接続の色を変更する
+
+[heading.plugins/Group cards]
+original=Group cards
+translation=カードのグループ化
+
+[heading.plugins/Group selected cards]
+original=Group selected cards
+translation=選択したカードのグループ化
+
+[heading.plugins/Navigate the canvas]
+original=Navigate the canvas
+translation=キャンバスの操作
+
+[heading.plugins/Pan the canvas]
+original=Pan the canvas
+translation=キャンバスのパン
+
+[heading.plugins/Zoom the canvas]
+original=Zoom the canvas
+translation=キャンバスの拡大
+
+[heading.plugins/Zoom to fit]
+original=Zoom to fit
+translation=フィットするようにズーム
+
+[heading.plugins/Zoom to selection]
+original=Zoom to selection
+translation=選択対象にズーム
+
+[heading.plugins/Reset zoom]
+original=Reset zoom
+translation=ズームをリセット
+
+[heading.plugins/Advanced tips]
+original=Advanced tips
+translation=高度なヒント
+
+[heading.plugins/Reader view]
+original=Reader view
+translation=リーダービュー
+
+[heading.plugins/Save to vault]
+original=Save to vault
+translation=保管庫に保存
+
+[heading.plugins/Ad blocking]
+original=Ad blocking
+translation=広告ブロック
+
+[heading.plugins/Security]
+original=Security
+translation=セキュリティ
+
+[heading.plugins/Record audio in a note]
+original=Record audio in a note
+translation=ノートに音声を録音する
+
+[heading.plugins/Open Quick switcher]
+original=Open Quick switcher
+translation=クイックスイッチャーを開く
+
+[heading.plugins/Open a note with Quick switcher]
+original=Open a note with Quick switcher
+translation=クイックスイッチャーでノートを開く
+
+[heading.plugins/Settings]
+original=Settings
+translation=設定
+
+[heading.plugins/Filters]
+original=Filters
+translation=フィルタ
+
+[heading.plugins/Groups]
+original=Groups
+translation=グループ
+
+[heading.plugins/Display]
+original=Display
+translation=表示
+
+[heading.plugins/Forces]
+original=Forces
+translation=力の強さ
+
+[heading.plugins/Start a time-lapse animation]
+original=Start a time-lapse animation
+translation=タイムラプスアニメーションの開始
+
+[heading.plugins/Local Graph]
+original=Local Graph
+translation=ローカルグラフ
+
+[heading.plugins/All core plugins]
+original=All core plugins
+translation=すべてのコアプラグイン
+
+[heading.plugins/Other plugins]
+original=Other plugins
+translation=その他のプラグイン
+
+[heading.plugins/Pinned commands]
+original=Pinned commands
+translation=ピン留めされたコマンド
+
+[heading.plugins/Pin a command]
+original=Pin a command
+translation=コマンドをピン留めする
+
+[heading.plugins/Unpin a command]
+original=Unpin a command
+translation=コマンドのピン留めを解除する
+
+[heading.plugins/Set your template folder]
+original=Set your template folder
+translation=テンプレートフォルダの設定
+
+[heading.plugins/Template variables]
+original=Template variables
+translation=テンプレート変数
+
+[heading.plugins/Create a template]
+original=Create a template
+translation=テンプレートの作成
+
+[heading.plugins/Insert a template into the active note]
+original=Insert a template into the active note
+translation=アクティブなノートにテンプレートを挿入する
+
+[heading.plugins/Template properties]
+original=Template properties
+translation=テンプレートのプロパティ
+
+[heading.plugins/Create a daily note from template]
+original=Create a daily note from template
+translation=テンプレートからデイリーノートを作成する
+
+[heading.plugins/Daily notes and properties]
+original=Daily notes and properties
+translation=デイリーノートとプロパティ
+
+[heading.plugins/Merge notes]
+original=Merge notes
+translation=ノートの統合
+
+[heading.plugins/Extract note]
+original=Extract note
+translation=ノートの抽出
+
+[heading.plugins/Template file]
+original=Template file
+translation=テンプレートファイル
+
+[heading.plugins/Show backlinks]
+original=Show backlinks
+translation=バックリンクを表示
+
+[heading.plugins/View backlinks for a note]
+original=View backlinks for a note
+translation=ノートのバックリンクを表示する
+
+[heading.plugins/See backlinks of a specific note]
+original=See backlinks of a specific note
+translation=特定のノートのバックリンクを確認する
+
+[heading.plugins/Show backlinks in a note]
+original=Show backlinks in a note
+translation=ノート内にバックリンクを表示する
+
+[heading.plugins/Create a new note]
+original=Create a new note
+translation=新しいノートの作成
+
+[heading.plugins/Create a new folder]
+original=Create a new folder
+translation=新しいフォルダの作成
+
+[heading.plugins/Change sort order]
+original=Change sort order
+translation=並べ替え順の変更
+
+[heading.plugins/Auto-reveal active file]
+original=Auto-reveal active file
+translation=アクティブファイルの自動表示
+
+[heading.plugins/Expand or collapse all folders]
+original=Expand or collapse all folders
+translation=すべてのフォルダを展開または折りたたむ
+
+[heading.plugins/Delete a file or folder]
+original=Delete a file or folder
+translation=ファイルまたはフォルダの削除
+
+[heading.plugins/Rename a file or folder]
+original=Rename a file or folder
+translation=ファイルまたはフォルダのリネーム
+
+[heading.plugins/Move a file or folder]
+original=Move a file or folder
+translation=ファイルまたはフォルダの移動
+
+[heading.plugins/Recover a snapshot]
+original=Recover a snapshot
+translation=スナップショットを復元する
+
+[heading.plugins/Clear snapshot history]
+original=Clear snapshot history
+translation=スナップショット履歴をクリアする
+
+[heading.plugins/Storage and performance]
+original=Storage and performance
+translation=ストレージとパフォーマンス
+
+[heading.plugins/Limitations]
+original=Limitations
+translation=制限事項
+
+[heading.plugins/Supported formats]
+original=Supported formats
+translation=対応フォーマット
+
+[heading.plugins/Add a bookmark]
+original=Add a bookmark
+translation=ブックマークを追加
+
+[heading.plugins/Remove a bookmark]
+original=Remove a bookmark
+translation=ブックマークを削除
+
+[heading.plugins/Add a bookmark group]
+original=Add a bookmark group
+translation=ブックマークグループを追加
+
+[heading.plugins/Remove a bookmark group]
+original=Remove a bookmark group
+translation=ブックマークグループを削除
+
+[heading.plugins/Bookmark multiple files]
+original=Bookmark multiple files
+translation=複数のファイルをブックマーク
+
+[heading.plugins/All properties view]
+original=All properties view
+translation=すべてのプロパティビュー
+
+[heading.plugins/Create a unique note]
+original=Create a unique note
+translation=ユニークノートの作成
+
+[heading.plugins/Create unique notes from a template]
+original=Create unique notes from a template
+translation=テンプレートからユニークノートを作成する
+
+[heading.plugins/Save a workspace]
+original=Save a workspace
+translation=ワークスペースを保存する
+
+[heading.plugins/Load a workspace]
+original=Load a workspace
+translation=ワークスペースをロードする
+
+[heading.plugins/Delete a workspace]
+original=Delete a workspace
+translation=ワークスペースを削除する
+
+[heading.plugins/Search terms]
+original=Search terms
+translation=検索語
+
+[heading.plugins/Search operators]
+original=Search operators
+translation=検索演算子
+
+[heading.plugins/Search properties]
+original=Search properties
+translation=プロパティの検索
+
+[heading.plugins/Change case sensitivity]
+original=Change case sensitivity
+translation=大文字/小文字の区別を変更する
+
+[heading.plugins/Change result sort order]
+original=Change result sort order
+translation=結果の並べ替え順を変更する
+
+[heading.plugins/Copy search results]
+original=Copy search results
+translation=検索結果をコピーする
+
+[heading.plugins/Use regular expressions]
+original=Use regular expressions
+translation=正規表現を使用する
+
+[heading.plugins/Configure search settings]
+original=Configure search settings
+translation=検索設定を設定する
+
+[heading.plugins/Embed search results in a note]
+original=Embed search results in a note
+translation=ノートに検索結果を埋め込む
+
+[heading.plugins/Install Importer]
+original=Install Importer
+translation=インポーターのインストール
+
+[heading.plugins/Presentations using Slides]
+original=Presentations using Slides
+translation=スライドを使ったプレゼンテーション
+
+[heading.plugins/Formatting]
+original=Formatting
+translation=書式設定
+
+[heading.plugins/Slides]
+original=Slides
+translation=スライド
+
+[heading.teams/Considerations]
+original=Considerations
+translation=考慮事項
+
+[heading.teams/Community plugins and themes]
+original=Community plugins and themes
+translation=コミュニティプラグインとテーマ
+
+[heading.teams/Network and access]
+original=Network and access
+translation=ネットワークとアクセス
+
+[heading.teams/Obsidian-sourced connections]
+original=Obsidian-sourced connections
+translation=Obsidianからの接続
+
+[heading.teams/GitHub-sourced connections]
+original=GitHub-sourced connections
+translation=GitHubからの接続
+
+[heading.teams/Other connections]
+original=Other connections
+translation=その他の接続
+
+[heading.teams/Frequently asked questions]
+original=Frequently asked questions
+translation=よくある質問
+
+[heading.teams/Account security]
+original=Account security
+translation=アカウントセキュリティ
+
+[heading.teams/Assessments and certifications]
+original=Assessments and certifications
+translation=評価と認証
+
+[heading.teams/Install and update Obsidian]
+original=Install and update Obsidian
+translation=Obsidianのインストールとアップデート
+
+[heading.teams/Customizing Obsidian]
+original=Customizing Obsidian
+translation=Obsidianのカスタマイズ
+
+[heading.teams/Configuration folders]
+original=Configuration folders
+translation=設定フォルダ
+
+[heading.teams/Plugins]
+original=Plugins
+translation=プラグイン
+
+[heading.teams/Themes and snippets]
+original=Themes and snippets
+translation=テーマとスニペット
+
+[heading.teams/Deployment]
+original=Deployment
+translation=展開
+
+[heading.teams/Use Obsidian with your team]
+original=Use Obsidian with your team
+translation=チームでObsidianを使用する
+
+[heading.teams/Important resources]
+original=Important resources
+translation=重要なリソース
+
+[heading.teams/Publishing tools and services]
+original=Publishing tools and services
+translation=パブリッシュツールとサービス
+
+[heading.teams/Advanced collaboration for Obsidian Publish]
+original=Advanced collaboration for Obsidian Publish
+translation=Obsidian Publishの高度なコラボレーション
+
+[heading.teams/Media]
+original=Media
+translation=メディア
+
+[heading.teams/Syncing tools and services]
+original=Syncing tools and services
+translation=同期ツールとサービス
+
+[heading.teams/Obsidian Sync for teams]
+original=Obsidian Sync for teams
+translation=チーム向けObsidian Sync
+
+[heading.teams/Security]
+original=Security
+translation=セキュリティ
+
+[heading.teams/Purchase a commercial license]
+original=Purchase a commercial license
+translation=商用ライセンスの購入
+
+[heading.teams/Apply a commercial license]
+original=Apply a commercial license
+translation=商用ライセンスの適用
+
+[heading.teams/Supporting organizations]
+original=Supporting organizations
+translation=サポート組織
+
+[heading.updates/Check for updates and view version]
+original=Check for updates and view version
+translation=アップデートの確認とバージョンの表示
+
+[heading.updates/Disable automatic updates]
+original=Disable automatic updates
+translation=自動更新を無効にする
+
+[heading.updates/Installer updates]
+original=Installer updates
+translation=インストーラーのアップデート
+
+[heading.install/Install Obsidian on Windows]
+original=Install Obsidian on Windows
+translation=WindowsへのObsidianのインストール
+
+[heading.install/Install Obsidian on macOS]
+original=Install Obsidian on macOS
+translation=macOSへのObsidianのインストール
+
+[heading.install/Install Obsidian on Linux]
+original=Install Obsidian on Linux
+translation=LinuxへのObsidianのインストール
+
+[heading.install/Install Obsidian using Snap]
+original=Install Obsidian using Snap
+translation=Snapを使用したObsidianのインストール
+
+[heading.install/Install Obsidian using AppImage]
+original=Install Obsidian using AppImage
+translation=AppImageを使用したObsidianのインストール
+
+[heading.install/Install Obsidian using Flatpak]
+original=Install Obsidian using Flatpak
+translation=Flatpakを使用したObsidianのインストール
+
+[heading.install/Install Obsidian on Android]
+original=Install Obsidian on Android
+translation=AndroidへのObsidianのインストール
+
+[heading.install/Install Obsidian on iPhone and iPad]
+original=Install Obsidian on iPhone and iPad
+translation=iPhoneおよびiPadへのObsidianのインストール
+
+[heading.backup/Syncing is not a backup]
+original=Syncing is not a backup
+translation=同期はバックアップではない
+
+[heading.backup/Use community plugins]
+original=Use community plugins
+translation=コミュニティプラグインを使用する
+
+[heading.backup/Use cloud-based services]
+original=Use cloud-based services
+translation=クラウドベースのサービスを使用する
+
+[heading.backup/Use external drives]
+original=Use external drives
+translation=外付けドライブを使用する
+
+[heading.backup/Use computer backups]
+original=Use computer backups
+translation=コンピュータのバックアップを使用する
+
+[heading.backup/Next steps]
+original=Next steps
+translation=次のステップ
+
+[heading.sandbox/Opening the sandbox vault]
+original=Opening the sandbox vault
+translation=サンドボックス保管庫を開く
+
+[heading.sandbox/Close the sandbox vault]
+original=Close the sandbox vault
+translation=サンドボックス保管庫を閉じる
+
+[heading.sync-notes/Syncing methods]
+original=Syncing methods
+translation=同期方法
+
+[heading.sync-notes/iPhone and iPad syncing]
+original=iPhone and iPad syncing
+translation=iPhoneとiPadの同期
+
+[heading.sync-notes/Frequently asked questions]
+original=Frequently asked questions
+translation=よくある質問
+
+[heading.import/Import from other apps and file formats]
+original=Import from other apps and file formats
+translation=他のアプリやファイル形式からのインポート
+
+[heading.import/More formats]
+original=More formats
+translation=その他の形式
+
+[heading.import/Export your data from Apple Journal]
+original=Export your data from Apple Journal
+translation=Apple Journalからデータをエクスポートする
+
+[heading.import/On iPhone]
+original=On iPhone
+translation=iPhoneの場合
+
+[heading.import/On Mac (Tahoe)]
+original=On Mac (Tahoe)
+translation=Mac（Tahoe）の場合
+
+[heading.import/Import Apple Journal data into Obsidian]
+original=Import Apple Journal data into Obsidian
+translation=Apple JournalのデータをObsidianにインポートする
+
+[heading.import/Supported content]
+original=Supported content
+translation=サポートされるコンテンツ
+
+[heading.import/Import Apple Notes data into Obsidian]
+original=Import Apple Notes data into Obsidian
+translation=Apple NotesのデータをObsidianにインポートする
+
+[heading.import/Scans]
+original=Scans
+translation=スキャン
+
+[heading.import/Alternate export methods]
+original=Alternate export methods
+translation=代替エクスポート方法
+
+[heading.import/Export your data from Bear]
+original=Export your data from Bear
+translation=Bearからデータをエクスポートする
+
+[heading.import/Import your Bear data into Obsidian]
+original=Import your Bear data into Obsidian
+translation=BearのデータをObsidianにインポートする
+
+[heading.import/Create notes from CSV data in Obsidian]
+original=Create notes from CSV data in Obsidian
+translation=ObsidianでCSVデータからノートを作成する
+
+[heading.import/Configure how CSV fields are imported]
+original=Configure how CSV fields are imported
+translation=CSVフィールドのインポート方法を設定する
+
+[heading.import/Export your data from Craft]
+original=Export your data from Craft
+translation=Craftからデータをエクスポートする
+
+[heading.import/Import your Craft data into Obsidian]
+original=Import your Craft data into Obsidian
+translation=CraftのデータをObsidianにインポートする
+
+[heading.import/Troubleshooting]
+original=Troubleshooting
+translation=トラブルシューティング
+
+[heading.import/Export your data from Evernote]
+original=Export your data from Evernote
+translation=Evernoteからデータをエクスポートする
+
+[heading.import/Import your Evernote data into Obsidian]
+original=Import your Evernote data into Obsidian
+translation=EvernoteのデータをObsidianにインポートする
+
+[heading.import/Advanced import options]
+original=Advanced import options
+translation=高度なインポートオプション
+
+[heading.import/Maintain tag hierarchy]
+original=Maintain tag hierarchy
+translation=タグ階層の維持
+
+[heading.import/Handling notebook stacks]
+original=Handling notebook stacks
+translation=ノートブックスタックの処理
+
+[heading.import/Export your data from Google Keep]
+original=Export your data from Google Keep
+translation=Google Keepからデータをエクスポートする
+
+[heading.import/Import your Google Keep data into Obsidian]
+original=Import your Google Keep data into Obsidian
+translation=Google KeepのデータをObsidianにインポートする
+
+[heading.import/Supported features]
+original=Supported features
+translation=サポートされている機能
+
+[heading.import/Import HTML data into Obsidian]
+original=Import HTML data into Obsidian
+translation=HTMLデータをObsidianにインポートする
+
+[heading.import/Import settings]
+original=Import settings
+translation=インポート設定
+
+[heading.import/Converting from other flavors of Markdown]
+original=Converting from other flavors of Markdown
+translation=他のMarkdownフレーバーからの変換
+
+[heading.import/Import your OneNote data into Obsidian]
+original=Import your OneNote data into Obsidian
+translation=OneNoteのデータをObsidianにインポートする
+
+[heading.import/No sections or notebooks appear]
+original=No sections or notebooks appear
+translation=セクションやノートブックが表示されない
+
+[heading.import/Imported notes are empty or missing content]
+original=Imported notes are empty or missing content
+translation=インポートしたノートが空またはコンテンツが欠落している
+
+[heading.import/Privacy]
+original=Privacy
+translation=プライバシー
+
+[heading.import/API import]
+original=API import
+translation=APIインポート
+
+[heading.import/Create a Notion API integration token]
+original=Create a Notion API integration token
+translation=Notion APIインテグレーショントークンの作成
+
+[heading.import/Import your Notion data via API]
+original=Import your Notion data via API
+translation=API経由でNotionデータをインポートする
+
+[heading.import/Limitations]
+original=Limitations
+translation=制限事項
+
+[heading.import/File import]
+original=File import
+translation=ファイルインポート
+
+[heading.import/Export your data from Notion]
+original=Export your data from Notion
+translation=Notionからデータをエクスポートする
+
+[heading.import/Import your Notion .zip file]
+original=Import your Notion .zip file
+translation=Notionの.zipファイルをインポートする
+
+[heading.import/Importing large workspaces]
+original=Importing large workspaces
+translation=大規模なワークスペースのインポート
+
+[heading.import/Export your data from Roam Research]
+original=Export your data from Roam Research
+translation=Roam Researchからデータをエクスポートする
+
+[heading.import/Import your Roam Research data into Obsidian]
+original=Import your Roam Research data into Obsidian
+translation=Roam ResearchのデータをObsidianにインポートする
+
+[heading.import/Import Textbundle files into Obsidian]
+original=Import Textbundle files into Obsidian
+translation=TextbundleファイルをObsidianにインポートする
+
+[heading.import/No files are selected for import]
+original=No files are selected for import
+translation=インポート対象のファイルが選択されない
+
+[heading.import/Create an Airtable personal access token]
+original=Create an Airtable personal access token
+translation=Airtableパーソナルアクセストークンの作成
+
+[heading.import/Import your Airtable data]
+original=Import your Airtable data
+translation=Airtableデータのインポート
+
+[heading.import/Import options]
+original=Import options
+translation=インポートオプション
+
+[heading.import/Configure how Airtable fields are imported]
+original=Configure how Airtable fields are imported
+translation=Airtableフィールドのインポート方法の設定
+
+[heading.import/What gets imported]
+original=What gets imported
+translation=インポートされるもの
+
+[heading.import/Before you start]
+original=Before you start
+translation=始める前に
+
+[heading.import/Import your Logseq graph]
+original=Import your Logseq graph
+translation=Logseqグラフのインポート
+
+[heading.import/Settings]
+original=Settings
+translation=設定
+
+[heading.import/Journals]
+original=Journals
+translation=ジャーナル
+
+[heading.import/Flatten outlines]
+original=Flatten outlines
+translation=アウトラインのフラット化
+
+[heading.import/Preserve incompatible data]
+original=Preserve incompatible data
+translation=互換性のないデータの保持
+
+[heading.import/Templates]
+original=Templates
+translation=テンプレート
+
+[heading.import/Locate your note files]
+original=Locate your note files
+translation=ノートファイルの場所を確認する
+
+[heading.import/Import your Tomboy or Gnote notes]
+original=Import your Tomboy or Gnote notes
+translation=TomboyまたはGnoteのノートをインポートする
+
+[heading.import/Edit the import template]
+original=Edit the import template
+translation=インポートテンプレートの編集
+
+[heading.import/Preview results]
+original=Preview results
+translation=結果のプレビュー
+
+[heading.import/Template syntax]
+original=Template syntax
+translation=テンプレート構文
+
+[heading.import/Variables]
+original=Variables
+translation=変数
+
+[heading.import/Source values for properties]
+original=Source values for properties
+translation=プロパティのソース値
+
+[heading.import/Example template]
+original=Example template
+translation=テンプレートの例
+
+[heading.import/Export your notes from Samsung Notes]
+original=Export your notes from Samsung Notes
+translation=Samsung Notesからノートをエクスポートする
+
+[heading.import/Import your Samsung Notes data into Obsidian]
+original=Import your Samsung Notes data into Obsidian
+translation=Samsung NotesのデータをObsidianにインポートする
+
+[heading.link-notes/Create a link]
+original=Create a link
+translation=リンクを作成する
+
+[heading.link-notes/Create a link to a non-existing note]
+original=Create a link to a non-existing note
+translation=存在しないノートへのリンクを作成する
+
+[heading.link-notes/Navigate between notes]
+original=Navigate between notes
+translation=ノート間を移動する
+
+[heading.link-notes/Learn more]
+original=Learn more
+translation=さらに詳しく
+
+[heading.mobile/Widgets, shortcuts, and Siri]
+original=Widgets, shortcuts, and Siri
+translation=ウィジェット、ショートカット、Siri
+
+[heading.mobile/Mobile toolbar]
+original=Mobile toolbar
+translation=モバイルツールバー
+
+[heading.mobile/Customize mobile toolbar]
+original=Customize mobile toolbar
+translation=モバイルツールバーのカスタマイズ
+
+[heading.mobile/Add command to mobile toolbar]
+original=Add command to mobile toolbar
+translation=モバイルツールバーにコマンドを追加する
+
+[heading.mobile/Quick Action]
+original=Quick Action
+translation=クイックアクション
+
+[heading.mobile/Customize Quick Action]
+original=Customize Quick Action
+translation=クイックアクションのカスタマイズ
+
+[heading.mobile/Navigation bar]
+original=Navigation bar
+translation=ナビゲーションバー
+
+[heading.mobile/Go back or forward]
+original=Go back or forward
+translation=戻るまたは進む
+
+[heading.mobile/Create or find note]
+original=Create or find note
+translation=ノートの作成または検索
+
+[heading.mobile/Tab management]
+original=Tab management
+translation=タブの管理
+
+[heading.mobile/Ribbon actions]
+original=Ribbon actions
+translation=リボンメニューのアクション
+
+[heading.mobile/Sidebars]
+original=Sidebars
+translation=サイドバー
+
+[heading.vault/Create empty vault]
+original=Create empty vault
+translation=空の保管庫を作成する
+
+[heading.vault/Open existing folder]
+original=Open existing folder
+translation=既存のフォルダを開く
+
+[heading.create-note/Create a new note]
+original=Create a new note
+translation=新しいノートを作成する
+
+[heading.create-note/Formatting text]
+original=Formatting text
+translation=テキストのフォーマット
+
+[heading.create-note/Learn more]
+original=Learn more
+translation=詳細を確認
+
+[heading.glossary/Alias]
+original=Alias
+translation=エイリアス
+
+[heading.glossary/Attachment]
+original=Attachment
+translation=添付ファイル
+
+[heading.glossary/Command]
+original=Command
+translation=コマンド
+
+[heading.glossary/Embed]
+original=Embed
+translation=埋め込み
+
+[heading.glossary/Frontmatter]
+original=Frontmatter
+translation=フロントマター
+
+[heading.glossary/Graph]
+original=Graph
+translation=グラフ
+
+[heading.glossary/Hotkey]
+original=Hotkey
+translation=ショートカットキー
+
+[heading.glossary/Link]
+original=Link
+translation=リンク
+
+[heading.glossary/Main area]
+original=Main area
+translation=メインエリア
+
+[heading.glossary/Note]
+original=Note
+translation=ノート
+
+[heading.glossary/Plugin]
+original=Plugin
+translation=プラグイン
+
+[heading.glossary/Pop-out window]
+original=Pop-out window
+translation=ポップアウトウィンドウ
+
+[heading.glossary/Property]
+original=Property
+translation=プロパティ
+
+[heading.glossary/Ribbon]
+original=Ribbon
+translation=リボンメニュー
+
+[heading.glossary/Sidebar]
+original=Sidebar
+translation=サイドバー
+
+[heading.glossary/Snippet]
+original=Snippet
+translation=スニペット
+
+[heading.glossary/Status bar]
+original=Status bar
+translation=ステータスバー
+
+[heading.glossary/Tab]
+original=Tab
+translation=タブ
+
+[heading.glossary/Tab group]
+original=Tab group
+translation=タブグループ
+
+[heading.glossary/Tag]
+original=Tag
+translation=タグ
+
+[heading.glossary/Theme]
+original=Theme
+translation=テーマ
+
+[heading.glossary/Vault]
+original=Vault
+translation=保管庫
+
+[heading.glossary/Remote vault]
+original=Remote vault
+translation=リモート保管庫
+
+[heading.glossary/View]
+original=View
+translation=ビュー
+
+[heading.aliases/Add an alias to a note]
+original=Add an alias to a note
+translation=ノートにエイリアスを追加する
+
+[heading.aliases/Link to a note using an alias]
+original=Link to a note using an alias
+translation=エイリアスを使ってノートにリンクする
+
+[heading.aliases/Find unlinked mentions for an alias]
+original=Find unlinked mentions for an alias
+translation=エイリアスのリンクされていないメンションを見つける
+
+[heading.embeds/Embed a note in another note]
+original=Embed a note in another note
+translation=別のノートにノートを埋め込む
+
+[heading.embeds/Embed an image in a note]
+original=Embed an image in a note
+translation=ノートに画像を埋め込む
+
+[heading.embeds/Embed an audio file in a note]
+original=Embed an audio file in a note
+translation=ノートに音声ファイルを埋め込む
+
+[heading.embeds/Embed a PDF in a note]
+original=Embed a PDF in a note
+translation=ノートにPDFを埋め込む
+
+[heading.embeds/Embed a list in a note]
+original=Embed a list in a note
+translation=ノートにリストを埋め込む
+
+[heading.embeds/Embed search results]
+original=Embed search results
+translation=検索結果を埋め込む
+
+[heading.links/Supported formats for internal links]
+original=Supported formats for internal links
+translation=内部リンクの対応フォーマット
+
+[heading.links/Link to a file]
+original=Link to a file
+translation=ファイルへのリンク
+
+[heading.links/Link to a heading in a note]
+original=Link to a heading in a note
+translation=ノート内の見出しへのリンク
+
+[heading.links/Link to a block in a note]
+original=Link to a block in a note
+translation=ノート内のブロックへのリンク
+
+[heading.links/Change the link display text]
+original=Change the link display text
+translation=リンクの表示テキストを変更する
+
+[heading.links/Preview a linked file]
+original=Preview a linked file
+translation=リンクされたファイルをプレビューする
+
+[heading.data-storage/Vault settings]
+original=Vault settings
+translation=保管庫の設定
+
+[heading.data-storage/Global settings]
+original=Global settings
+translation=グローバル設定
+
+[heading.data-storage/Metadata cache]
+original=Metadata cache
+translation=メタデータキャッシュ
+
+[heading.manage-notes/Create a new note]
+original=Create a new note
+translation=新規ノートの作成
+
+[heading.manage-notes/Rename a note]
+original=Rename a note
+translation=ノートのリネーム
+
+[heading.manage-notes/Delete a note]
+original=Delete a note
+translation=ノートの削除
+
+[heading.manage-vaults/Create new vault]
+original=Create new vault
+translation=新規保管庫の作成
+
+[heading.manage-vaults/Create vault from an existing folder]
+original=Create vault from an existing folder
+translation=既存のフォルダから保管庫を作成
+
+[heading.manage-vaults/Rename vault]
+original=Rename vault
+translation=保管庫のリネーム
+
+[heading.manage-vaults/Move vault to a different folder]
+original=Move vault to a different folder
+translation=保管庫を別のフォルダに移動
+
+[heading.manage-vaults/Remove vault]
+original=Remove vault
+translation=保管庫の削除
+
+[heading.manage-vaults/Transfer settings to another vault]
+original=Transfer settings to another vault
+translation=設定を別の保管庫に転送
+
+[heading.file-formats/Embed files]
+original=Embed files
+translation=ファイルの埋め込み
+
+[heading.configuration-folder/Access your configuration folder]
+original=Access your configuration folder
+translation=設定フォルダへのアクセス
+
+[heading.configuration-folder/Desktop]
+original=Desktop
+translation=デスクトップ
+
+[heading.configuration-folder/Mobile]
+original=Mobile
+translation=モバイル
+
+[heading.configuration-folder/Change your configuration folder]
+original=Change your configuration folder
+translation=設定フォルダの変更
+
+[heading.resources/Questions and advice]
+original=Questions and advice
+translation=質問とアドバイス
+
+[heading.resources/Report bugs and request features]
+original=Report bugs and request features
+translation=バグ報告と機能リクエスト
+
+[heading.resources/Collect debug information]
+original=Collect debug information
+translation=デバッグ情報の収集
+
+[heading.resources/Check startup time]
+original=Check startup time
+translation=起動時間の確認
+
+[heading.resources/Capture console logs]
+original=Capture console logs
+translation=コンソールログの取得
+
+[heading.resources/Contact Obsidian support]
+original=Contact Obsidian support
+translation=Obsidianサポートへの連絡
+
+[heading.resources/Report a security issue]
+original=Report a security issue
+translation=セキュリティの問題を報告する
+
+[heading.resources/Report a Code of Conduct violation]
+original=Report a Code of Conduct violation
+translation=行動規範違反の報告
+
+[heading.resources/Contributing to Obsidian]
+original=Contributing to Obsidian
+translation=Obsidianへの貢献
+
+[heading.sidebar/Open hidden sidebars]
+original=Open hidden sidebars
+translation=非表示のサイドバーを開く
+
+[heading.sidebar/Desktop and larger tablets]
+original=Desktop and larger tablets
+translation=デスクトップおよび大きなタブレット
+
+[heading.sidebar/Mobile and smaller tablets]
+original=Mobile and smaller tablets
+translation=モバイルおよび小さなタブレット
+
+[heading.sidebar/Tabs]
+original=Tabs
+translation=タブ
+
+[heading.sidebar/Open or reopen tabs]
+original=Open or reopen tabs
+translation=タブを開くまたは再度開く
+
+[heading.sidebar/Close tabs]
+original=Close tabs
+translation=タブを閉じる
+
+[heading.sidebar/Rearrange tabs]
+original=Rearrange tabs
+translation=タブを並べ替える
+
+[heading.sidebar/Pin tabs]
+original=Pin tabs
+translation=タブをピンする
+
+[heading.sidebar/Tab groups]
+original=Tab groups
+translation=タブグループ
+
+[heading.sidebar/Create tab groups]
+original=Create tab groups
+translation=タブグループを作成する
+
+[heading.sidebar/Close tab groups]
+original=Close tab groups
+translation=タブグループを閉じる
+
+[heading.tabs/Open a new tab]
+original=Open a new tab
+translation=新規タブを開く
+
+[heading.tabs/Open a link]
+original=Open a link
+translation=リンクを開く
+
+[heading.tabs/Organize your tabs and windows]
+original=Organize your tabs and windows
+translation=タブとウィンドウの整理
+
+[heading.tabs/Arrange tabs]
+original=Arrange tabs
+translation=タブの配置
+
+[heading.tabs/Split a tab group]
+original=Split a tab group
+translation=タブグループの分割
+
+[heading.tabs/Resize a tab group]
+original=Resize a tab group
+translation=タブグループのサイズ変更
+
+[heading.tabs/Move tab to a new window]
+original=Move tab to a new window
+translation=タブを新規ウィンドウに移動
+
+[heading.tabs/Move a tab to a different window]
+original=Move a tab to a different window
+translation=タブを別のウィンドウに移動
+
+[heading.tabs/Pin a tab]
+original=Pin a tab
+translation=タブをピンする
+
+[heading.tabs/Switch to a different tab]
+original=Switch to a different tab
+translation=別のタブに切り替える
+
+[heading.tabs/Stack tab groups]
+original=Stack tab groups
+translation=タブグループのスタック
+
+[heading.tabs/Linked views]
+original=Linked views
+translation=リンクされたビュー
+
+[heading.tabs/Save layouts]
+original=Save layouts
+translation=レイアウトの保存
+
+[heading.drag-and-drop/Drag tabs]
+original=Drag tabs
+translation=タブのドラッグ
+
+[heading.drag-and-drop/Drag sources]
+original=Drag sources
+translation=ドラッグのソース
+
+[heading.drag-and-drop/Drop destinations]
+original=Drop destinations
+translation=ドロップ先
+
+[heading.drag-and-drop/Dragging from outside Obsidian]
+original=Dragging from outside Obsidian
+translation=Obsidianの外部からのドラッグ
+
+[heading.drag-and-drop/Dropping files outside Obsidian]
+original=Dropping files outside Obsidian
+translation=Obsidianの外部へのファイルのドロップ
+
+[heading.hotkeys/View hotkeys]
+original=View hotkeys
+translation=ホットキーの表示
+
+[heading.hotkeys/Set a hotkey]
+original=Set a hotkey
+translation=ホットキーの設定
+
+[heading.hotkeys/Remove a hotkey]
+original=Remove a hotkey
+translation=ホットキーの削除
+
+[heading.hotkeys/Filter hotkeys]
+original=Filter hotkeys
+translation=ホットキーのフィルタリング
+
+[heading.hotkeys/Non-US keyboard layouts]
+original=Non-US keyboard layouts
+translation=US以外のキーボードレイアウト
+
+[heading.hotkeys/Default keyboard shortcuts]
+original=Default keyboard shortcuts
+translation=デフォルトのキーボードショートカット
+
+[heading.pop-out-windows/Open a file in a new window]
+original=Open a file in a new window
+translation=新しいウィンドウでファイルを開く
+
+[heading.pop-out-windows/Move a file to a different window]
+original=Move a file to a different window
+translation=ファイルを別のウィンドウに移動する
+
+[heading.ribbon/Actions]
+original=Actions
+translation=アクション
+
+[heading.ribbon/Customize the ribbon]
+original=Customize the ribbon
+translation=リボンのカスタマイズ
+
+[heading.ribbon/Desktop]
+original=Desktop
+translation=デスクトップ
+
+[heading.ribbon/Hide the ribbon]
+original=Hide the ribbon
+translation=リボンを非表示にする
+
+[heading.ribbon/Show the ribbon]
+original=Show the ribbon
+translation=リボンを表示する
+
+[heading.ribbon/Mobile]
+original=Mobile
+translation=モバイル
+
+[heading.ribbon/Quick access]
+original=Quick access
+translation=クイックアクセス
+
+[heading.ribbon/Rearrange and visibility]
+original=Rearrange and visibility
+translation=並べ替えと表示
+
+[heading.workspace/Desktop]
+original=Desktop
+translation=デスクトップ
+
+[heading.workspace/Mobile]
+original=Mobile
+translation=モバイル
+
+[heading.appearance/Color scheme]
+original=Color scheme
+translation=カラースキーム
+
+[heading.appearance/Custom themes]
+original=Custom themes
+translation=カスタムテーマ
+
+[heading.appearance/Custom app icon]
+original=Custom app icon
+translation=カスタムアプリアイコン
+
+[heading.appearance/Translucency]
+original=Translucency
+translation=半透明効果
+
+[heading.settings/Open Settings]
+original=Open Settings
+translation=設定を開く
+
+[heading.settings/Desktop]
+original=Desktop
+translation=デスクトップ
+
+[heading.settings/Mobile]
+original=Mobile
+translation=モバイル
+
+[heading.settings/Settings organization]
+original=Settings organization
+translation=設定の構成
+
+[heading.settings/General]
+original=General
+translation=一般
+
+[heading.settings/Version and updates]
+original=Version and updates
+translation=バージョンとアップデート
+
+[heading.settings/Language]
+original=Language
+translation=言語
+
+[heading.settings/Help]
+original=Help
+translation=ヘルプ
+
+[heading.settings/Account]
+original=Account
+translation=アカウント
+
+[heading.settings/Advanced]
+original=Advanced
+translation=高度な設定
+
+[heading.settings/Notify if startup takes longer than expected]
+original=Notify if startup takes longer than expected
+translation=起動に時間がかかった場合に通知
+
+[heading.settings/Editor]
+original=Editor
+translation=エディタ
+
+[heading.settings/Always focus new tabs]
+original=Always focus new tabs
+translation=常に新しいタブにフォーカス
+
+[heading.settings/Default view for new tabs]
+original=Default view for new tabs
+translation=新規タブのデフォルトビュー
+
+[heading.settings/Default editing mode]
+original=Default editing mode
+translation=デフォルト編集モード
+
+[heading.settings/Show editing mode in status bar]
+original=Show editing mode in status bar
+translation=エディタステータス
+
+[heading.settings/Display]
+original=Display
+translation=表示
+
+[heading.settings/Readable line length]
+original=Readable line length
+translation=読みやすい行の長さ
+
+[heading.settings/Strict line breaks]
+original=Strict line breaks
+translation=厳密な改行
+
+[heading.settings/Properties in document]
+original=Properties in document
+translation=ドキュメント内プロパティ
+
+[heading.settings/Fold heading]
+original=Fold heading
+translation=見出しのフォールド
+
+[heading.settings/Fold indent]
+original=Fold indent
+translation=インデントのフォールド
+
+[heading.settings/Show line numbers]
+original=Show line numbers
+translation=行番号
+
+[heading.settings/Show indentation guides]
+original=Show indentation guides
+translation=インデントガイド
+
+[heading.settings/Right-to-left (RTL)]
+original=Right-to-left (RTL)
+translation=右横書き表示 (RTL)
+
+[heading.settings/Auto-pair brackets]
+original=Auto-pair brackets
+translation=括弧を自動的にペアリング
+
+[heading.settings/Auto-pair Markdown syntax]
+original=Auto-pair Markdown syntax
+translation=マークダウン記法を自動的にペアリング
+
+[heading.settings/Smart lists]
+original=Smart lists
+translation=スマートインデント
+
+[heading.settings/Indent using tabs]
+original=Indent using tabs
+translation=タブの使用
+
+[heading.settings/Convert pasted HTML to Markdown]
+original=Convert pasted HTML to Markdown
+translation=HTMLの自動変換
+
+[heading.settings/Behavior]
+original=Behavior
+translation=挙動
+
+[heading.settings/Spellcheck]
+original=Spellcheck
+translation=スペルチェック
+
+[heading.settings/Spellcheck languages]
+original=Spellcheck languages
+translation=スペルチェックの言語
+
+[heading.settings/Indent visual width]
+original=Indent visual width
+translation=タブの間隔
+
+[heading.settings/Vim key bindings]
+original=Vim key bindings
+translation=Vimのキー設定
+
+[heading.settings/Files and links]
+original=Files and links
+translation=ファイルとリンク
+
+[heading.settings/Default location for new notes]
+original=Default location for new notes
+translation=新規ノートの作成場所
+
+[heading.settings/Default location for new attachments]
+original=Default location for new attachments
+translation=新規添付ファイルの作成場所
+
+[heading.settings/Links]
+original=Links
+translation=リンク
+
+[heading.settings/New link format]
+original=New link format
+translation=新規作成するリンクの形式
+
+[heading.settings/Automatically update internal links]
+original=Automatically update internal links
+translation=内部リンクを毎回更新する
+
+[heading.settings/Use Wikilinks]
+original=Use Wikilinks
+translation=ウィキリンクの使用
+
+[heading.settings/Show all file types]
+original=Show all file types
+translation=すべての種類のファイルを表示
+
+[heading.settings/Trash]
+original=Trash
+translation=ゴミ箱
+
+[heading.settings/Confirm file deletion]
+original=Confirm file deletion
+translation=ファイル削除の確認
+
+[heading.settings/Deleted files]
+original=Deleted files
+translation=削除されたファイル
+
+[heading.settings/Excluded files]
+original=Excluded files
+translation=除外ファイル
+
+[heading.settings/Override config folder]
+original=Override config folder
+translation=設定フォルダの優先を切り替える
+
+[heading.settings/Allow URI callbacks]
+original=Allow URI callbacks
+translation=URIコールバックを許可
+
+[heading.settings/Rebuild vault cache]
+original=Rebuild vault cache
+translation=保管庫のキャッシュを再ビルドする
+
+[heading.settings/Appearance]
+original=Appearance
+translation=外観
+
+[heading.settings/Base color scheme]
+original=Base color scheme
+translation=ベーステーマ
+
+[heading.settings/Accent color]
+original=Accent color
+translation=アクセントカラー
+
+[heading.settings/Themes]
+original=Themes
+translation=テーマ
+
+[heading.settings/Current community themes]
+original=Current community themes
+translation=現在のコミュニティテーマ
+
+[heading.settings/Font]
+original=Font
+translation=フォント
+
+[heading.settings/Interface font]
+original=Interface font
+translation=インターフェースフォント
+
+[heading.settings/Text font]
+original=Text font
+translation=テキストフォント
+
+[heading.settings/Monospace font]
+original=Monospace font
+translation=モノスペースフォント
+
+[heading.settings/Font size]
+original=Font size
+translation=フォントサイズ
+
+[heading.settings/Quick font size adjustment]
+original=Quick font size adjustment
+translation=フォントサイズのクイック調整
+
+[heading.settings/Interface]
+original=Interface
+translation=インターフェース
+
+[heading.settings/Show inline title]
+original=Show inline title
+translation=インラインタイトルの表示
+
+[heading.settings/Show tab title bar]
+original=Show tab title bar
+translation=タブタイトルバーの表示
+
+[heading.settings/Show ribbon]
+original=Show ribbon
+translation=リボンの表示
+
+[heading.settings/Ribbon menu configuration]
+original=Ribbon menu configuration
+translation=リボンメニュー
+
+[heading.settings/Zoom level]
+original=Zoom level
+translation=ズームレベル
+
+[heading.settings/Native menus]
+original=Native menus
+translation=ネイティブメニュー
+
+[heading.settings/Window frame style]
+original=Window frame style
+translation=ウィンドウフレームのスタイル
+
+[heading.settings/Custom app icon]
+original=Custom app icon
+translation=カスタムアプリアイコン
+
+[heading.settings/Translucent window]
+original=Translucent window
+translation=半透明ウィンドウ
+
+[heading.settings/Hardware acceleration]
+original=Hardware acceleration
+translation=ハードウェアアクセラレーション
+
+[heading.settings/CSS snippets]
+original=CSS snippets
+translation=CSSスニペット
+
+[heading.settings/Hotkeys]
+original=Hotkeys
+translation=ホットキー
+
+[heading.settings/Core plugins]
+original=Core plugins
+translation=コアプラグイン
+
+[heading.settings/Community plugins]
+original=Community plugins
+translation=コミュニティプラグイン
+
+[heading.settings/Restricted mode]
+original=Restricted mode
+translation=制限モード
+
+[heading.settings/Current plugins]
+original=Current plugins
+translation=現在インストールされているプラグイン
+
+[heading.settings/Installed plugins]
+original=Installed plugins
+translation=インストールされたプラグイン
+
+[heading.catalyst/Catalyst tiers]
+original=Catalyst tiers
+translation=Catalystティア
+
+[heading.catalyst/Access Catalyst benefits]
+original=Access Catalyst benefits
+translation=Catalystの特典へのアクセス
+
+[heading.catalyst/Get your forum badge]
+original=Get your forum badge
+translation=フォーラムバッジの取得
+
+[heading.catalyst/Get your Discord badge]
+original=Get your Discord badge
+translation=Discordバッジの取得
+
+[heading.catalyst/Join our Insider channels]
+original=Join our Insider channels
+translation=インサイダーチャンネルへの参加
+
+[heading.catalyst/Enable early access versions]
+original=Enable early access versions
+translation=早期アクセスバージョンを有効化する
+
+[heading.credit/Add credit]
+original=Add credit
+translation=クレジットの追加
+
+[heading.credit/Gifting]
+original=Gifting
+translation=ギフト
+
+[heading.credit/Give Obsidian Credit]
+original=Give Obsidian Credit
+translation=Obsidianクレジットを贈る
+
+[heading.credit/Receiving Obsidian Credit]
+original=Receiving Obsidian Credit
+translation=Obsidianクレジットの受け取り
+
+[heading.payment/Purchase a service or license]
+original=Purchase a service or license
+translation=サービスやライセンスの購入
+
+[heading.payment/Generate an invoice]
+original=Generate an invoice
+translation=請求書の生成
+
+[heading.payment/Editing an invoice]
+original=Editing an invoice
+translation=請求書の編集
+
+[heading.discounts/How to apply]
+original=How to apply
+translation=申請方法
+
+[heading.discounts/How to renew]
+original=How to renew
+translation=更新方法
+
+[heading.discounts/Frequently asked questions]
+original=Frequently asked questions
+translation=よくある質問
+
+[heading.discounts/Refunds]
+original=Refunds
+translation=返金
+
+[heading.sales-tax/Tax exemption]
+original=Tax exemption
+translation=免税
+
+[heading.sales-tax/Applying for an exemption]
+original=Applying for an exemption
+translation=免税の申請
+
+[heading.refunds/Request a refund]
+original=Request a refund
+translation=返金のリクエスト
+
+[heading.refunds/Frequently asked questions]
+original=Frequently asked questions
+translation=よくある質問
+
+[heading.obsidian-flavored-markdown/Supported Markdown extensions]
+original=Supported Markdown extensions
+translation=サポートされているMarkdown拡張機能
+
+[heading.embed-web-pages/Embed a YouTube video]
+original=Embed a YouTube video
+translation=YouTube動画を埋め込む
+
+[heading.embed-web-pages/Embed a tweet]
+original=Embed a tweet
+translation=ツイートを埋め込む
+
+[heading.callouts/Change the title]
+original=Change the title
+translation=タイトルを変更する
+
+[heading.callouts/Foldable callouts]
+original=Foldable callouts
+translation=折りたたみ可能なコールアウト
+
+[heading.callouts/Nested callouts]
+original=Nested callouts
+translation=ネストされたコールアウト
+
+[heading.callouts/Customize callouts]
+original=Customize callouts
+translation=コールアウトのカスタマイズ
+
+[heading.callouts/Supported types]
+original=Supported types
+translation=サポートされるタイプ
+
+[heading.tags/Add a tag to a note]
+original=Add a tag to a note
+translation=ノートにタグを追加する
+
+[heading.tags/Find notes using tags]
+original=Find notes using tags
+translation=タグを使ってノートを検索する
+
+[heading.tags/Nested tags]
+original=Nested tags
+translation=ネストされたタグ
+
+[heading.tags/Tag format]
+original=Tag format
+translation=タグの形式
+
+[heading.edit-and-read/Reading view]
+original=Reading view
+translation=リーディングビュー
+
+[heading.edit-and-read/Editing view]
+original=Editing view
+translation=編集ビュー
+
+[heading.edit-and-read/Live Preview]
+original=Live Preview
+translation=ライブプレビュー
+
+[heading.edit-and-read/Source mode]
+original=Source mode
+translation=ソースモード
+
+[heading.properties/Add properties to a note]
+original=Add properties to a note
+translation=ノートにプロパティを追加する
+
+[heading.properties/Property types]
+original=Property types
+translation=プロパティタイプ
+
+[heading.properties/Advanced uses]
+original=Advanced uses
+translation=高度な使い方
+
+[heading.properties/Search properties]
+original=Search properties
+translation=プロパティを検索する
+
+[heading.properties/Templates]
+original=Templates
+translation=テンプレート
+
+[heading.properties/Rename properties]
+original=Rename properties
+translation=プロパティのリネーム
+
+[heading.properties/Display modes]
+original=Display modes
+translation=表示モード
+
+[heading.properties/CSS snippets]
+original=CSS snippets
+translation=CSSスニペット
+
+[heading.properties/Not supported]
+original=Not supported
+translation=未サポート
+
+[heading.properties/Hotkeys]
+original=Hotkeys
+translation=ショートカットキー
+
+[heading.properties/Add a property]
+original=Add a property
+translation=プロパティを追加する
+
+[heading.properties/Navigate between properties]
+original=Navigate between properties
+translation=プロパティ間を移動する
+
+[heading.properties/Select properties]
+original=Select properties
+translation=プロパティを選択する
+
+[heading.properties/Edit properties]
+original=Edit properties
+translation=プロパティを編集する
+
+[heading.properties/Vim (advanced)]
+original=Vim (advanced)
+translation=Vim（上級者向け）
+
+[heading.properties/Property format]
+original=Property format
+translation=プロパティの形式
+
+[heading.properties/Text]
+original=Text
+translation=テキスト
+
+[heading.properties/List]
+original=List
+translation=リスト
+
+[heading.properties/Number]
+original=Number
+translation=数値
+
+[heading.properties/Checkbox]
+original=Checkbox
+translation=チェックボックス
+
+[heading.properties/Date]
+original=Date
+translation=日付
+
+[heading.properties/Date & time]
+original=Date & time
+translation=日付と時刻
+
+[heading.properties/Tags]
+original=Tags
+translation=タグ
+
+[heading.properties/JSON properties]
+original=JSON properties
+translation=JSONプロパティ
+
+[heading.properties/Default properties]
+original=Default properties
+translation=デフォルトプロパティ
+
+[heading.properties/Properties for Obsidian Publish]
+original=Properties for Obsidian Publish
+translation=Obsidian Publish用のプロパティ
+
+[heading.properties/Deprecated properties]
+original=Deprecated properties
+translation=非推奨プロパティ
+
+[heading.multiple-cursors/Rectangular selection]
+original=Rectangular selection
+translation=矩形選択
+
+[heading.syntax/Paragraphs]
+original=Paragraphs
+translation=段落
+
+[heading.syntax/Line breaks]
+original=Line breaks
+translation=改行
+
+[heading.syntax/Headings]
+original=Headings
+translation=見出し
+
+[heading.syntax/This is a heading 1]
+original=This is a heading 1
+translation=これは見出し1です
+
+[heading.syntax/This is a heading 2]
+original=This is a heading 2
+translation=これは見出し2です
+
+[heading.syntax/This is a heading 3]
+original=This is a heading 3
+translation=これは見出し3です
+
+[heading.syntax/This is a heading 4]
+original=This is a heading 4
+translation=これは見出し4です
+
+[heading.syntax/This is a heading 5]
+original=This is a heading 5
+translation=これは見出し5です
+
+[heading.syntax/This is a heading 6]
+original=This is a heading 6
+translation=これは見出し6です
+
+[heading.syntax/Bold, italics, highlights]
+original=Bold, italics, highlights
+translation=ボールド、イタリック、ハイライト
+
+[heading.syntax/Internal links]
+original=Internal links
+translation=内部リンク
+
+[heading.syntax/External links]
+original=External links
+translation=外部リンク
+
+[heading.syntax/Escape blank spaces in links]
+original=Escape blank spaces in links
+translation=リンク内の空白スペースのエスケープ
+
+[heading.syntax/External images]
+original=External images
+translation=外部画像
+
+[heading.syntax/Quotes]
+original=Quotes
+translation=引用
+
+[heading.syntax/Lists]
+original=Lists
+translation=リスト
+
+[heading.syntax/Task lists]
+original=Task lists
+translation=タスクリスト
+
+[heading.syntax/Nesting lists]
+original=Nesting lists
+translation=ネストされたリスト
+
+[heading.syntax/Horizontal rule]
+original=Horizontal rule
+translation=水平線
+
+[heading.syntax/Code]
+original=Code
+translation=コード
+
+[heading.syntax/Inline code]
+original=Inline code
+translation=インラインコード
+
+[heading.syntax/Code blocks]
+original=Code blocks
+translation=コードブロック
+
+[heading.syntax/Nesting code blocks]
+original=Nesting code blocks
+translation=ネストされたコードブロック
+
+[heading.syntax/Footnotes]
+original=Footnotes
+translation=脚注
+
+[heading.syntax/Comments]
+original=Comments
+translation=コメント
+
+[heading.syntax/Escaping Markdown Syntax]
+original=Escaping Markdown Syntax
+translation=Markdown構文のエスケープ
+
+[heading.syntax/Learn more]
+original=Learn more
+translation=さらに詳しく
+
+[heading.attachments/Add an attachment]
+original=Add an attachment
+translation=添付ファイルを追加する
+
+[heading.attachments/Change default attachment location]
+original=Change default attachment location
+translation=デフォルトの添付ファイル保存場所を変更する
+
+[heading.editing-shortcuts/Windows and Linux shortcuts]
+original=Windows and Linux shortcuts
+translation=WindowsおよびLinuxのショートカット
+
+[heading.editing-shortcuts/Common actions]
+original=Common actions
+translation=一般的な操作
+
+[heading.editing-shortcuts/Text editing]
+original=Text editing
+translation=テキスト編集
+
+[heading.editing-shortcuts/Text navigation]
+original=Text navigation
+translation=テキストナビゲーション
+
+[heading.editing-shortcuts/Text selection]
+original=Text selection
+translation=テキスト選択
+
+[heading.editing-shortcuts/macOS shortcuts]
+original=macOS shortcuts
+translation=macOSのショートカット
+
+[heading.editing-shortcuts/Text formatting]
+original=Text formatting
+translation=テキスト書式設定
+
+[heading.advanced-syntax/Tables]
+original=Tables
+translation=表
+
+[heading.advanced-syntax/Format content within a table]
+original=Format content within a table
+translation=表内のコンテンツの書式設定
+
+[heading.advanced-syntax/Diagram]
+original=Diagram
+translation=ダイアグラム
+
+[heading.advanced-syntax/Linking files in a diagram]
+original=Linking files in a diagram
+translation=ダイアグラム内でファイルをリンクする
+
+[heading.advanced-syntax/Math]
+original=Math
+translation=数学
+
+[heading.html/HTML limitations]
+original=HTML limitations
+translation=HTMLの制限事項
+
+[heading.html/No Markdown inside HTML]
+original=No Markdown inside HTML
+translation=HTML内でMarkdownは使えない
+
+[heading.html/HTML blocks must be self-contained]
+original=HTML blocks must be self-contained
+translation=HTMLブロックは自己完結している必要がある
+
+[heading.html/When Markdown appears to work in HTML]
+original=When Markdown appears to work in HTML
+translation=HTML内でMarkdownが動作しているように見える場合
+
+[heading.html/Common HTML usage]
+original=Common HTML usage
+translation=HTMLの一般的な使用方法
+
+[heading.html/Comments]
+original=Comments
+translation=コメント
+
+[heading.html/Underline]
+original=Underline
+translation=下線
+
+[heading.html/Strikethrough]
+original=Strikethrough
+translation=取り消し線
+
+[heading.community-directory/Header]
+original=Header
+translation=ヘッダー
+
+[heading.community-directory/Overview]
+original=Overview
+translation=概要
+
+[heading.community-directory/Scorecard]
+original=Scorecard
+translation=スコアカード
+
+[heading.community-directory/Updates]
+original=Updates
+translation=アップデート
+
+[heading.community-directory/Sidebar]
+original=Sidebar
+translation=サイドバー
+
+[heading.community-directory/Frequently asked questions]
+original=Frequently asked questions
+translation=よくある質問
+
+[heading.more-options-menu/Open the menu]
+original=Open the menu
+translation=メニューを開く
+
+[heading.more-options-menu/Desktop]
+original=Desktop
+translation=デスクトップ
+
+[heading.more-options-menu/View and layout]
+original=View and layout
+translation=ビューとレイアウト
+
+[heading.more-options-menu/Manage the note]
+original=Manage the note
+translation=ノートの管理
+
+[heading.more-options-menu/Find]
+original=Find
+translation=検索
+
+[heading.more-options-menu/Paths, history, and linked views]
+original=Paths, history, and linked views
+translation=パス、履歴、リンクされたビュー
+
+[heading.more-options-menu/Your computer]
+original=Your computer
+translation=コンピューター
+
+[heading.more-options-menu/Tab menu]
+original=Tab menu
+translation=タブメニュー
+
+[heading.more-options-menu/Mobile]
+original=Mobile
+translation=モバイル
+
+[heading.find-and-replace/Open find and replace]
+original=Open find and replace
+translation=検索かつ置換を開く
+
+[heading.find-and-replace/Find matches]
+original=Find matches
+translation=一致するものを検索する
+
+[heading.find-and-replace/Replace matches]
+original=Replace matches
+translation=一致するものを置換する
+
+[heading.pdf/Open a PDF]
+original=Open a PDF
+translation=PDFを開く
+
+[heading.pdf/Navigate a PDF]
+original=Navigate a PDF
+translation=PDFをナビゲートする
+
+[heading.pdf/Change how a PDF looks]
+original=Change how a PDF looks
+translation=PDFの表示を変更する
+
+[heading.pdf/Search a PDF]
+original=Search a PDF
+translation=PDFを検索する
+
+[heading.pdf/Copy text from a PDF]
+original=Copy text from a PDF
+translation=PDFからテキストをコピーする
+
+[heading.pdf/Embed a PDF]
+original=Embed a PDF
+translation=PDFを埋め込む
+
+[heading.pdf/Export a note to PDF]
+original=Export a note to PDF
+translation=ノートをPDFにエクスポートする
+
+[heading.skills/Install]
+original=Install
+translation=インストール
+
+[heading.skills/ChatGPT and Codex]
+original=ChatGPT and Codex
+translation=ChatGPT と Codex
+
+[heading.skills/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot、OpenCode、その他のエージェント
+
+[heading.skills/Included skills]
+original=Included skills
+translation=含まれるスキル
+
+[heading.skills/Requirements]
+original=Requirements
+translation=要件
+
+[heading.skills/Privacy]
+original=Privacy
+translation=プライバシー
+
+[heading.connectors/Install]
+original=Install
+translation=インストール
+
+[heading.connectors/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot、OpenCode、その他のエージェント
+
+[heading.connectors/Included skills]
+original=Included skills
+translation=含まれるスキル
+
+[heading.connectors/Requirements]
+original=Requirements
+translation=要件
+
+[heading.connectors/Privacy]
+original=Privacy
+translation=プライバシー
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=ロック画面とコントロールセンターのウィジェット
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=ホーム画面のウィジェット
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=ウィジェットのカスタマイズ
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=ウィジェットの追加
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=ウィジェット
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=音声キャプチャ
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=音声キャプチャの設定
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=対応言語
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=ウィジェットとクイック設定タイル
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=キャプチャロケーション
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=クイックキャプチャテンプレート
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=ロケーション
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=ロケーションのカスタマイズ
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=共有時にテンプレートを使用する
+
+[heading.keyboard/Editor toolbar]
+original=Editor toolbar
+translation=エディタのツールバー
+
+[heading.keyboard/Contextual options]
+original=Contextual options
+translation=コンテキストに応じたオプション
+
+[heading.keyboard/Customize the editor toolbar]
+original=Customize the editor toolbar
+translation=エディタのツールバーをカスタマイズする
+
+[heading.keyboard/Customize the command list]
+original=Customize the command list
+translation=コマンドリストをカスタマイズする
+
+[heading.keyboard/Switch keyboards]
+original=Switch keyboards
+translation=キーボードを切り替える
+
+[heading.keyboard/Formatting keyboard]
+original=Formatting keyboard
+translation=書式設定キーボード
+
+[heading.keyboard/Select text]
+original=Select text
+translation=テキストを選択する
+
+[heading.keyboard/Edit tables]
+original=Edit tables
+translation=表を編集する
+
+[heading.navigation/Header]
+original=Header
+translation=ヘッダー
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=ナビゲーションバー
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=サイドバー
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=タブの切り替え
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=タブスイッチャー

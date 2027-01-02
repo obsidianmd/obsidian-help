@@ -1,3 +1,8 @@
-Catatan acak melakukan hal tersebut, yaitu membuka catatan secara acak dari Vault Anda. Banyak orang yang menemukan bahwa hal ini berguna untuk memunculkan ide yang mereka tidak sadari sejak lama, atau memeriksa hal-hal yang mungkin mereka lupa untuk menautkannya.
+---
+permalink: plugins/random-note
+aliases:
+  - Plugin/Catatan acak
+---
+Catatan acak adalah [[Plugin inti|plugin inti]] yang membuka catatan acak di dalam vault Anda. Temukan kembali catatan untuk menambahkan wawasan baru, atau tautkan ke catatan yang baru ditambahkan.
 
-Setelah mengaktifkan plugin Catatan Acak, Anda dapat membuat [[Pintasan kustom|pintasan kustom]] untuk membuka catatan secara acak.
+Untuk membuka catatan acak, buka [[Palet perintah]] dan jalankan **Catatan acak: Buka catatan secara acak**.

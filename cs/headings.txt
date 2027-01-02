@@ -1,0 +1,1011 @@
+[heading.links/Supported formats for internal links]
+original=Supported formats for internal links
+translation=Podporované formáty interních odkazů
+
+[heading.links/Link to a file]
+original=Link to a file
+translation=Odkaz na soubor
+
+[heading.links/Link to a heading in a note]
+original=Link to a heading in a note
+translation=Odkaz na nadpis v poznámce
+
+[heading.links/Link to a block in a note]
+original=Link to a block in a note
+translation=Odkaz na blok v poznámce
+
+[heading.links/Change the link display text]
+original=Change the link display text
+translation=Změna zobrazovaného textu odkazu
+
+[heading.links/Preview a linked file]
+original=Preview a linked file
+translation=Náhled odkazovaného souboru
+
+[heading.embeds/Embed a note in another note]
+original=Embed a note in another note
+translation=Vložení poznámky do jiné poznámky
+
+[heading.embeds/Embed an image in a note]
+original=Embed an image in a note
+translation=Vložení obrázku do poznámky
+
+[heading.embeds/Embed an audio file in a note]
+original=Embed an audio file in a note
+translation=Vložení zvukového souboru do poznámky
+
+[heading.embeds/Embed a PDF in a note]
+original=Embed a PDF in a note
+translation=Vložení PDF do poznámky
+
+[heading.embeds/Embed a list in a note]
+original=Embed a list in a note
+translation=Vložení seznamu do poznámky
+
+[heading.embeds/Embed search results]
+original=Embed search results
+translation=Vložení výsledků vyhledávání
+
+[heading.style-guide/Terminology and grammar]
+original=Terminology and grammar
+translation=Terminologie a gramatika
+
+[heading.style-guide/Language style]
+original=Language style
+translation=Jazykový styl
+
+[heading.style-guide/Terms]
+original=Terms
+translation=Termíny
+
+[heading.style-guide/Product names]
+original=Product names
+translation=Názvy produktů
+
+[heading.style-guide/UI and interactions]
+original=UI and interactions
+translation=Uživatelské rozhraní a interakce
+
+[heading.style-guide/Notes, files, and folders]
+original=Notes, files, and folders
+translation=Poznámky, soubory a složky
+
+[heading.style-guide/Reference documentation for settings]
+original=Reference documentation for settings
+translation=Referenční dokumentace pro nastavení
+
+[heading.style-guide/Directional terms]
+original=Directional terms
+translation=Směrové termíny
+
+[heading.style-guide/Instructions]
+original=Instructions
+translation=Instrukce
+
+[heading.style-guide/Sentence case]
+original=Sentence case
+translation=Velká a malá písmena ve větách
+
+[heading.style-guide/Examples]
+original=Examples
+translation=Příklady
+
+[heading.style-guide/Key names and keyboard shortcuts]
+original=Key names and keyboard shortcuts
+translation=Názvy kláves a klávesové zkratky
+
+[heading.style-guide/Images]
+original=Images
+translation=Obrázky
+
+[heading.style-guide/Information structure]
+original=Information structure
+translation=Struktura informací
+
+[heading.style-guide/Callout types]
+original=Callout types
+translation=Typy zvýrazněných bloků
+
+[heading.style-guide/Lists vs. prose]
+original=Lists vs. prose
+translation=Seznamy vs. souvislý text
+
+[heading.style-guide/Tables]
+original=Tables
+translation=Tabulky
+
+[heading.style-guide/Cross-references]
+original=Cross-references
+translation=Křížové odkazy
+
+[heading.style-guide/Platform-specific content]
+original=Platform-specific content
+translation=Obsah specifický pro platformu
+
+[heading.style-guide/Icons and images]
+original=Icons and images
+translation=Ikony a obrázky
+
+[heading.style-guide/Icons]
+original=Icons
+translation=Ikony
+
+[heading.style-guide/Image anchor tags]
+original=Image anchor tags
+translation=Kotvící značky obrázků
+
+[heading.style-guide/Optimization]
+original=Optimization
+translation=Optimalizace
+
+[heading.style-guide/Layout]
+original=Layout
+translation=Rozvržení
+
+[heading.style-guide/Broken links]
+original=Broken links
+translation=Nefunkční odkazy
+
+[heading.style-guide/Descriptions]
+original=Descriptions
+translation=Popisy
+
+[heading.style-guide/Directions]
+original=Directions
+translation=Směry
+
+[heading.style-guide/Translations]
+original=Translations
+translation=Překlady
+
+[heading.developers/Plugins and themes]
+original=Plugins and themes
+translation=Pluginy a motivy
+
+[heading.developers/Open source projects]
+original=Open source projects
+translation=Open source projekty
+
+[heading.developers/Documentation]
+original=Documentation
+translation=Dokumentace
+
+[heading.developers/Community]
+original=Community
+translation=Komunita
+
+[heading.plugin-security/Restricted mode]
+original=Restricted mode
+translation=Omezený režim
+
+[heading.plugin-security/Plugin capabilities]
+original=Plugin capabilities
+translation=Schopnosti pluginů
+
+[heading.plugin-security/Plugin review process]
+original=Plugin review process
+translation=Proces kontroly pluginů
+
+[heading.snippets/Adding a snippet]
+original=Adding a snippet
+translation=Přidání úryvku
+
+[heading.snippets/Writing CSS for Obsidian]
+original=Writing CSS for Obsidian
+translation=Psaní CSS pro Obsidian
+
+[heading.snippets/Learn more]
+original=Learn more
+translation=Zjistit více
+
+[heading.community-plugins/Browse community plugins]
+original=Browse community plugins
+translation=Procházení komunitních pluginů
+
+[heading.community-plugins/Install a community plugin]
+original=Install a community plugin
+translation=Instalace komunitního pluginu
+
+[heading.community-plugins/Enable a community plugin]
+original=Enable a community plugin
+translation=Zapnutí komunitního pluginu
+
+[heading.community-plugins/Update plugins]
+original=Update plugins
+translation=Aktualizace pluginů
+
+[heading.community-plugins/Uninstall a community plugin]
+original=Uninstall a community plugin
+translation=Odinstalace komunitního pluginu
+
+[heading.community-plugins/Manage installed plugins]
+original=Manage installed plugins
+translation=Správa nainstalovaných pluginů
+
+[heading.community-plugins/Learn more]
+original=Learn more
+translation=Zjistit více
+
+[heading.themes/Browse themes]
+original=Browse themes
+translation=Procházení motivů
+
+[heading.themes/Install a new theme]
+original=Install a new theme
+translation=Instalace nového motivu
+
+[heading.themes/Update themes]
+original=Update themes
+translation=Aktualizace motivů
+
+[heading.themes/Uninstall an existing theme]
+original=Uninstall an existing theme
+translation=Odinstalace existujícího motivu
+
+[heading.themes/Learn more]
+original=Learn more
+translation=Zjistit více
+
+[heading.cli/Install Obsidian CLI]
+original=Install Obsidian CLI
+translation=Instalace Obsidian CLI
+
+[heading.cli/Get started]
+original=Get started
+translation=Začínáme
+
+[heading.cli/Run a command]
+original=Run a command
+translation=Spuštění příkazu
+
+[heading.cli/Use the terminal interface]
+original=Use the terminal interface
+translation=Použití terminálového rozhraní
+
+[heading.cli/Examples]
+original=Examples
+translation=Příklady
+
+[heading.cli/Everyday use]
+original=Everyday use
+translation=Každodenní použití
+
+[heading.cli/For developers]
+original=For developers
+translation=Pro vývojáře
+
+[heading.cli/How to]
+original=How to
+translation=Jak na to
+
+[heading.cli/Use parameters and flags]
+original=Use parameters and flags
+translation=Použití parametrů a příznaků
+
+[heading.cli/Target a vault]
+original=Target a vault
+translation=Zacílení na trezor
+
+[heading.cli/Target a file]
+original=Target a file
+translation=Zacílení na soubor
+
+[heading.cli/Copy output]
+original=Copy output
+translation=Kopírování výstupu
+
+[heading.cli/General commands]
+original=General commands
+translation=Obecné příkazy
+
+[heading.cli/Bases]
+original=Bases
+translation=Základny
+
+[heading.cli/Bookmarks]
+original=Bookmarks
+translation=Záložky
+
+[heading.cli/Command palette]
+original=Command palette
+translation=Paleta příkazů
+
+[heading.cli/Daily notes]
+original=Daily notes
+translation=Každodenní poznámky
+
+[heading.cli/File history]
+original=File history
+translation=Historie souborů
+
+[heading.cli/Files and folders]
+original=Files and folders
+translation=Soubory a složky
+
+[heading.cli/Links]
+original=Links
+translation=Odkazy
+
+[heading.cli/Outline]
+original=Outline
+translation=Osnova
+
+[heading.cli/Plugins]
+original=Plugins
+translation=Pluginy
+
+[heading.cli/Properties]
+original=Properties
+translation=Vlastnosti
+
+[heading.cli/Random notes]
+original=Random notes
+translation=Náhodné poznámky
+
+[heading.cli/Search]
+original=Search
+translation=Hledání
+
+[heading.cli/Tags]
+original=Tags
+translation=Štítky
+
+[heading.cli/Tasks]
+original=Tasks
+translation=Úkoly
+
+[heading.cli/Templates]
+original=Templates
+translation=Šablony
+
+[heading.cli/Themes and snippets]
+original=Themes and snippets
+translation=Motivy a úryvky
+
+[heading.cli/Unique notes]
+original=Unique notes
+translation=Jedinečné poznámky
+
+[heading.cli/Vault]
+original=Vault
+translation=Trezor
+
+[heading.cli/Web viewer]
+original=Web viewer
+translation=Webový prohlížeč
+
+[heading.cli/Wordcount]
+original=Wordcount
+translation=Počet slov
+
+[heading.cli/Workspace]
+original=Workspace
+translation=Pracovní prostor
+
+[heading.cli/Developer commands]
+original=Developer commands
+translation=Příkazy pro vývojáře
+
+[heading.cli/Keyboard shortcuts]
+original=Keyboard shortcuts
+translation=Klávesové zkratky
+
+[heading.cli/Navigation]
+original=Navigation
+translation=Navigace
+
+[heading.cli/Editing]
+original=Editing
+translation=Úpravy
+
+[heading.cli/Autocomplete]
+original=Autocomplete
+translation=Automatické doplňování
+
+[heading.cli/History]
+original=History
+translation=Historie
+
+[heading.cli/Other]
+original=Other
+translation=Ostatní
+
+[heading.cli/Troubleshooting]
+original=Troubleshooting
+translation=Řešení problémů
+
+[heading.cli/Alternate shells]
+original=Alternate shells
+translation=Alternativní shelly
+
+[heading.headless/Install]
+original=Install
+translation=Instalace
+
+[heading.headless/Authentication]
+original=Authentication
+translation=Ověření
+
+[heading.headless/Log in]
+original=Log in
+translation=Přihlášení
+
+[heading.headless/Services]
+original=Services
+translation=Služby
+
+[heading.uri/URI format]
+original=URI format
+translation=Formát URI
+
+[heading.uri/Open note]
+original=Open note
+translation=Otevření poznámky
+
+[heading.uri/Examples]
+original=Examples
+translation=Příklady
+
+[heading.uri/Parameters]
+original=Parameters
+translation=Parametry
+
+[heading.uri/Create note]
+original=Create note
+translation=Vytvoření poznámky
+
+[heading.uri/Create or open daily note]
+original=Create or open daily note
+translation=Vytvoření nebo otevření denní poznámky
+
+[heading.uri/Unique Note]
+original=Unique Note
+translation=Jedinečná poznámka
+
+[heading.uri/Open search]
+original=Open search
+translation=Otevření vyhledávání
+
+[heading.uri/Open Vault Manager]
+original=Open Vault Manager
+translation=Otevření správce trezorů
+
+[heading.uri/Integrate with Hook]
+original=Integrate with Hook
+translation=Integrace s Hook
+
+[heading.uri/Example]
+original=Example
+translation=Příklad
+
+[heading.uri/Use x-callback-url parameters]
+original=Use x-callback-url parameters
+translation=Použití parametrů x-callback-url
+
+[heading.uri/Shorthand formats]
+original=Shorthand formats
+translation=Zkrácené formáty
+
+[heading.uri/Troubleshooting]
+original=Troubleshooting
+translation=Řešení problémů
+
+[heading.uri/Register Obsidian URI]
+original=Register Obsidian URI
+translation=Registrace Obsidian URI
+
+[heading.data-storage/Vault settings]
+original=Vault settings
+translation=Nastavení trezoru
+
+[heading.data-storage/Global settings]
+original=Global settings
+translation=Globální nastavení
+
+[heading.data-storage/Metadata cache]
+original=Metadata cache
+translation=Mezipaměť metadat
+
+[heading.configuration-folder/Access your configuration folder]
+original=Access your configuration folder
+translation=Přístup ke konfigurační složce
+
+[heading.configuration-folder/Desktop]
+original=Desktop
+translation=Počítač
+
+[heading.configuration-folder/Mobile]
+original=Mobile
+translation=Mobilní zařízení
+
+[heading.configuration-folder/Change your configuration folder]
+original=Change your configuration folder
+translation=Změna konfigurační složky
+
+[heading.file-formats/Embed files]
+original=Embed files
+translation=Vkládání souborů
+
+[heading.manage-vaults/Create new vault]
+original=Create new vault
+translation=Vytvoření nového trezoru
+
+[heading.manage-vaults/Create vault from an existing folder]
+original=Create vault from an existing folder
+translation=Vytvoření trezoru z existující složky
+
+[heading.manage-vaults/Rename vault]
+original=Rename vault
+translation=Přejmenování trezoru
+
+[heading.manage-vaults/Move vault to a different folder]
+original=Move vault to a different folder
+translation=Přesunutí trezoru do jiné složky
+
+[heading.manage-vaults/Remove vault]
+original=Remove vault
+translation=Odstranění trezoru
+
+[heading.manage-vaults/Transfer settings to another vault]
+original=Transfer settings to another vault
+translation=Přenesení nastavení do jiného trezoru
+
+[heading.manage-notes/Create a new note]
+original=Create a new note
+translation=Vytvoření nové poznámky
+
+[heading.manage-notes/Rename a note]
+original=Rename a note
+translation=Přejmenování poznámky
+
+[heading.manage-notes/Delete a note]
+original=Delete a note
+translation=Smazání poznámky
+
+[heading.teams/Considerations]
+original=Considerations
+translation=Aspekty k zvážení
+
+[heading.teams/Community plugins and themes]
+original=Community plugins and themes
+translation=Komunitní pluginy a motivy
+
+[heading.teams/Network and access]
+original=Network and access
+translation=Síť a přístup
+
+[heading.teams/Obsidian-sourced connections]
+original=Obsidian-sourced connections
+translation=Připojení ze zdrojů Obsidian
+
+[heading.teams/GitHub-sourced connections]
+original=GitHub-sourced connections
+translation=Připojení ze zdrojů GitHub
+
+[heading.teams/Other connections]
+original=Other connections
+translation=Další připojení
+
+[heading.teams/Frequently asked questions]
+original=Frequently asked questions
+translation=Často kladené otázky
+
+[heading.teams/Account security]
+original=Account security
+translation=Zabezpečení účtu
+
+[heading.teams/Assessments and certifications]
+original=Assessments and certifications
+translation=Posouzení a certifikace
+
+[heading.teams/Purchase a commercial license]
+original=Purchase a commercial license
+translation=Zakoupení komerční licence
+
+[heading.teams/Apply a commercial license]
+original=Apply a commercial license
+translation=Aplikování komerční licence
+
+[heading.teams/Supporting organizations]
+original=Supporting organizations
+translation=Podporující organizace
+
+[heading.teams/Install and update Obsidian]
+original=Install and update Obsidian
+translation=Instalace a aktualizace Obsidian
+
+[heading.teams/Customizing Obsidian]
+original=Customizing Obsidian
+translation=Přizpůsobení Obsidian
+
+[heading.teams/Configuration folders]
+original=Configuration folders
+translation=Konfigurační složky
+
+[heading.teams/Plugins]
+original=Plugins
+translation=Pluginy
+
+[heading.teams/Themes and snippets]
+original=Themes and snippets
+translation=Motivy a úryvky
+
+[heading.teams/Deployment]
+original=Deployment
+translation=Nasazení
+
+[heading.import/Create an Airtable personal access token]
+original=Create an Airtable personal access token
+translation=Vytvoření osobního přístupového tokenu Airtable
+
+[heading.import/Import your Airtable data]
+original=Import your Airtable data
+translation=Import dat z Airtable
+
+[heading.import/Import options]
+original=Import options
+translation=Možnosti importu
+
+[heading.import/Configure how Airtable fields are imported]
+original=Configure how Airtable fields are imported
+translation=Nastavení způsobu importu polí Airtable
+
+[heading.import/What gets imported]
+original=What gets imported
+translation=Co se importuje
+
+[heading.import/Limitations]
+original=Limitations
+translation=Omezení
+
+[heading.import/Before you start]
+original=Before you start
+translation=Než začnete
+
+[heading.import/Import your Logseq graph]
+original=Import your Logseq graph
+translation=Import Logseq grafu
+
+[heading.import/Settings]
+original=Settings
+translation=Nastavení
+
+[heading.import/Journals]
+original=Journals
+translation=Deníky
+
+[heading.import/Flatten outlines]
+original=Flatten outlines
+translation=Zploštění osnov
+
+[heading.import/Preserve incompatible data]
+original=Preserve incompatible data
+translation=Zachování nekompatibilních dat
+
+[heading.import/Templates]
+original=Templates
+translation=Šablony
+
+[heading.import/Troubleshooting]
+original=Troubleshooting
+translation=Řešení problémů
+
+[heading.import/Locate your note files]
+original=Locate your note files
+translation=Vyhledání souborů s poznámkami
+
+[heading.import/Import your Tomboy or Gnote notes]
+original=Import your Tomboy or Gnote notes
+translation=Import poznámek z Tomboy nebo Gnote
+
+[heading.import/Edit the import template]
+original=Edit the import template
+translation=Úprava šablony importu
+
+[heading.import/Preview results]
+original=Preview results
+translation=Náhled výsledků
+
+[heading.import/Template syntax]
+original=Template syntax
+translation=Syntaxe šablon
+
+[heading.import/Variables]
+original=Variables
+translation=Proměnné
+
+[heading.import/Source values for properties]
+original=Source values for properties
+translation=Zdrojové hodnoty pro vlastnosti
+
+[heading.import/Example template]
+original=Example template
+translation=Příklad šablony
+
+[heading.import/Export your notes from Samsung Notes]
+original=Export your notes from Samsung Notes
+translation=Export poznámek ze Samsung Notes
+
+[heading.import/Import your Samsung Notes data into Obsidian]
+original=Import your Samsung Notes data into Obsidian
+translation=Import dat Samsung Notes do Obsidian
+
+[heading.community-directory/Header]
+original=Header
+translation=Záhlaví
+
+[heading.community-directory/Overview]
+original=Overview
+translation=Přehled
+
+[heading.community-directory/Scorecard]
+original=Scorecard
+translation=Hodnocení
+
+[heading.community-directory/Updates]
+original=Updates
+translation=Aktualizace
+
+[heading.community-directory/Sidebar]
+original=Sidebar
+translation=Postranní panel
+
+[heading.community-directory/Frequently asked questions]
+original=Frequently asked questions
+translation=Často kladené otázky
+
+[heading.bases/Group cards into columns]
+original=Group cards into columns
+translation=Seskupení karet do sloupců
+
+[heading.bases/Work with cards and columns]
+original=Work with cards and columns
+translation=Práce s kartami a sloupci
+
+[heading.bases/Settings]
+original=Settings
+translation=Nastavení
+
+[heading.bases/Hide empty columns]
+original=Hide empty columns
+translation=Skrýt prázdné sloupce
+
+[heading.bases/Column width]
+original=Column width
+translation=Šířka sloupce
+
+[heading.bases/Image property]
+original=Image property
+translation=Vlastnost obrázku
+
+[heading.bases/Image fit]
+original=Image fit
+translation=Přizpůsobení obrázku
+
+[heading.bases/Image aspect ratio]
+original=Image aspect ratio
+translation=Poměr stran obrázku
+
+[heading.more-options-menu/Open the menu]
+original=Open the menu
+translation=Otevření menu
+
+[heading.more-options-menu/View and layout]
+original=View and layout
+translation=Zobrazení a rozvržení
+
+[heading.more-options-menu/Manage the note]
+original=Manage the note
+translation=Správa poznámky
+
+[heading.more-options-menu/Find]
+original=Find
+translation=Hledání
+
+[heading.more-options-menu/Paths, history, and linked views]
+original=Paths, history, and linked views
+translation=Cesty, historie a propojená zobrazení
+
+[heading.more-options-menu/Your computer]
+original=Your computer
+translation=Váš počítač
+
+[heading.more-options-menu/Tab menu]
+original=Tab menu
+translation=Menu karty
+
+[heading.more-options-menu/Mobile]
+original=Mobile
+translation=Mobilní zařízení
+
+[heading.find-and-replace/Open find and replace]
+original=Open find and replace
+translation=Otevření funkce Najít a nahradit
+
+[heading.find-and-replace/Find matches]
+original=Find matches
+translation=Nalezení shod
+
+[heading.find-and-replace/Replace matches]
+original=Replace matches
+translation=Nahrazení shod
+
+[heading.pdf/Open a PDF]
+original=Open a PDF
+translation=Otevření PDF
+
+[heading.pdf/Navigate a PDF]
+original=Navigate a PDF
+translation=Navigace v PDF
+
+[heading.pdf/Change how a PDF looks]
+original=Change how a PDF looks
+translation=Změna vzhledu PDF
+
+[heading.pdf/Search a PDF]
+original=Search a PDF
+translation=Vyhledávání v PDF
+
+[heading.pdf/Copy text from a PDF]
+original=Copy text from a PDF
+translation=Kopírování textu z PDF
+
+[heading.pdf/Embed a PDF]
+original=Embed a PDF
+translation=Vložení PDF
+
+[heading.pdf/Export a note to PDF]
+original=Export a note to PDF
+translation=Export poznámky do PDF
+
+[heading.skills/Install]
+original=Install
+translation=Instalace
+
+[heading.skills/ChatGPT and Codex]
+original=ChatGPT and Codex
+translation=ChatGPT a Codex
+
+[heading.skills/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode a další agenti
+
+[heading.skills/Included skills]
+original=Included skills
+translation=Zahrnuté dovednosti
+
+[heading.skills/Requirements]
+original=Requirements
+translation=Požadavky
+
+[heading.skills/Privacy]
+original=Privacy
+translation=Soukromí
+
+[heading.connectors/Install]
+original=Install
+translation=Instalace
+
+[heading.connectors/GitHub Copilot, OpenCode, and other agents]
+original=GitHub Copilot, OpenCode, and other agents
+translation=GitHub Copilot, OpenCode a další agenti
+
+[heading.connectors/Included skills]
+original=Included skills
+translation=Zahrnuté dovednosti
+
+[heading.connectors/Requirements]
+original=Requirements
+translation=Požadavky
+
+[heading.connectors/Privacy]
+original=Privacy
+translation=Soukromí
+
+[heading.share-sheet/Locations]
+original=Locations
+translation=Umístění
+
+[heading.share-sheet/Customizing locations]
+original=Customizing locations
+translation=Přizpůsobení umístění
+
+[heading.share-sheet/Using a template when sharing]
+original=Using a template when sharing
+translation=Použití šablony při sdílení
+
+[heading.quick-capture/Widgets]
+original=Widgets
+translation=Widgety
+
+[heading.quick-capture/Voice Capture]
+original=Voice Capture
+translation=Hlasové zachycení
+
+[heading.quick-capture/Voice Capture settings]
+original=Voice Capture settings
+translation=Nastavení hlasového zachycení
+
+[heading.quick-capture/Supported languages]
+original=Supported languages
+translation=Podporované jazyky
+
+[heading.quick-capture/Widgets and Quick Settings tiles]
+original=Widgets and Quick Settings tiles
+translation=Widgety a dlaždice Rychlého nastavení
+
+[heading.quick-capture/Capture locations]
+original=Capture locations
+translation=Umístění zachycení
+
+[heading.quick-capture/Quick capture templates]
+original=Quick capture templates
+translation=Šablony rychlého zachycení
+
+[heading.widgets/Lock Screen and Control Center widgets]
+original=Lock Screen and Control Center widgets
+translation=Widgety pro zamykací obrazovku a Ovládací centrum
+
+[heading.widgets/Home Screen widgets]
+original=Home Screen widgets
+translation=Widgety na domovské obrazovce
+
+[heading.widgets/Customizing widgets]
+original=Customizing widgets
+translation=Přizpůsobení widgetů
+
+[heading.widgets/Add a widget]
+original=Add a widget
+translation=Přidání widgetu
+
+[heading.keyboard/Editor toolbar]
+original=Editor toolbar
+translation=Panel nástrojů editoru
+
+[heading.keyboard/Contextual options]
+original=Contextual options
+translation=Kontextové možnosti
+
+[heading.keyboard/Customize the editor toolbar]
+original=Customize the editor toolbar
+translation=Přizpůsobení panelu nástrojů editoru
+
+[heading.keyboard/Customize the command list]
+original=Customize the command list
+translation=Přizpůsobení seznamu příkazů
+
+[heading.keyboard/Switch keyboards]
+original=Switch keyboards
+translation=Přepínání klávesnic
+
+[heading.keyboard/Formatting keyboard]
+original=Formatting keyboard
+translation=Klávesnice pro formátování
+
+[heading.keyboard/Select text]
+original=Select text
+translation=Výběr textu
+
+[heading.keyboard/Edit tables]
+original=Edit tables
+translation=Úprava tabulek
+
+[heading.navigation/Header]
+original=Header
+translation=Záhlaví
+
+[heading.navigation/Navigation bar]
+original=Navigation bar
+translation=Navigační lišta
+
+[heading.navigation/Sidebars]
+original=Sidebars
+translation=Postranní panely
+
+[heading.navigation/Switch tabs]
+original=Switch tabs
+translation=Přepínání karet
+
+[heading.navigation/Tab switcher]
+original=Tab switcher
+translation=Přepínač karet

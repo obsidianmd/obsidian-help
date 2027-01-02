@@ -27,7 +27,7 @@ In this guide, you'll enable [[Introduction to Obsidian Publish|Obsidian Publish
 
 ### Open Publish
 
-You can access Publish through the following options: the command palette, a hotkey, or the ribbon.
+You can open Publish from the command palette or with a hotkey.
 
 #### Open via Command palette
 
@@ -35,7 +35,7 @@ You can access Publish through the following options: the command palette, a hot
 
 **Desktop/Tablet** ![[lucide-monitor-check.svg#icon]]
 
-1. Open the **Command palette** ( ![[lucide-terminal.svg#icon]] ).
+1. Open the **Command palette** ![[lucide-terminal.svg#icon]].
 2. Type "Publish".
 3. Select the **Publish: Publish changes...** option.
 
@@ -43,10 +43,9 @@ The **Publish changes** window will appear in a new pop-up.
 
 **Mobile** ![[obsidian-icon-smartphone.svg#icon]]
 
-1. Open the [[Ribbon]] ( ![[lucide-menu.svg#icon]] ).
-2. Open the **Command palette** ( ![[lucide-terminal.svg#icon]] ).
-3. Type "Publish".
-4. Select the **Publish: Publish changes...** option.
+1. Pull down from the top of a note to open the **Command palette**.
+2. Type "Publish".
+3. Select the **Publish: Publish changes...** option.
 
 The **Publish changes** menu will appear as a slide-up.
 
@@ -59,24 +58,6 @@ The **Publish changes** menu will appear as a slide-up.
 5. Close **[[Settings]]**.
 6. Use your hotkey to open **Publish changes**.
 
-#### Open via ribbon
-
-You can also access Obsidian Publish via the [[ribbon]].
-
-**Desktop/Tablet** ![[lucide-monitor-check.svg#icon]]
-
-1. Open the left [[Sidebar]] ( ![[obsidian-icon-side-bar-left.svg#icon]] ).
-2. Select the **Publish changes** ( ![[lucide-send.svg#icon]] ) icon.
-
-The **Publish changes** window will appear in a new pop-up.
-
-**Mobile** ![[obsidian-icon-smartphone.svg#icon]]
-
-1. Open the [[Ribbon]] ( ![[lucide-menu.svg#icon]] ).
-2. Select the **Publish changes** ( ![[lucide-send.svg#icon]] ) icon.
-
-The **Publish changes** menu will appear as a slide-up.
-
 ## Create a new site
 
 1. [[#Open Publish]]
@@ -85,7 +66,7 @@ The **Publish changes** menu will appear as a slide-up.
 ### Set a site name
 
 1. [[#Open Publish]]
-2. Select **Change site options** ( ![[lucide-cog.svg#icon]] ).
+2. Select **Change site options** ![[lucide-cog.svg#icon]].
 3. In **Site name**, under **General**, enter the name of your site.
 4. Select **Save site settings**.
 

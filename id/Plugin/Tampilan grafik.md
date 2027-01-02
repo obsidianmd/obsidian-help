@@ -1,74 +1,91 @@
-Tampilan grafik memberikan kepada Anda visualisasi hubungan antara catatan pada vault Anda.
+---
+permalink: plugins/graph
+publish: true
+mobile: true
+description: Graph view adalah plugin inti yang memungkinkan Anda memvisualisasikan hubungan antara catatan-catatan di dalam vault Anda.
+aliases:
+  - Plugin/Tampilan grafik
+---
+Tampilan grafik adalah [[Plugin inti|plugin inti]] yang memungkinkan Anda memvisualisasikan hubungan antar catatan di vault Anda.
 
-Untuk membuka Tampilan Grafik, klik **Buka tampilan grafik** di [[ribbon]].
+Untuk membuka Tampilan grafik, buka [[Palet perintah]] dan jalankan **Tampilan grafik: Buka tampilan grafik**.
 
-- Lingkaran merepresentasikan catatan, atau _titik_.
-- Garis merepresentasikan [[tautan internal]] antara dua titik.
+- Lingkaran mewakili catatan, atau _titik_.
+- Garis mewakili [[Tautan internal]] antara dua titik.
 
-Semakin banyak titik yang mereferensikan titik tersebut, maka hasilnya akan lebih besar.
+Semakin banyak titik yang merujuk ke suatu titik tertentu, semakin besar ukurannya.
 
 Untuk berinteraksi dengan catatan di grafik:
 
-- Arahkan kurser ke setiap lingkaran untuk menyorot koneksi dari catatan tersebut.
-- Klik pada catatan di grafik untuk membuka catatan tersebut.
-- Klik-kanan pada catatan untuk membuka menu konteks dengan aksi yang tersedia pada catatan tersebut.
+- Arahkan kursor ke setiap lingkaran untuk menyorot koneksi catatan tersebut.
+- Klik catatan di grafik untuk membuka catatan tersebut.
+- Klik kanan catatan untuk membuka menu konteks dengan tindakan yang tersedia untuk catatan tersebut.
 
-Untuk bernavigasi di sekitar grafik:
+Untuk menavigasi grafik:
 
-- Memperbesar dan memperkecil menggunakan roda gulir pada tetikus Anda, atau menggunakan tombol `+` dan `-`.
-- Geser grafik dengan menyeretnya dengan kursor tetikus Anda, atau menggunakan tombol panah.
+- Perbesar dan perkecil menggunakan roda gulir pada mouse Anda, atau menggunakan tombol `+` dan `-`.
+- Geser grafik dengan menyeretnya menggunakan kursor mouse, atau menggunakan tombol panah.
 
-Anda dapat menahan `Shift` ketika menggunakan papan ketik untuk mempercepat pergerakan.
+Anda dapat menahan Shift saat menggunakan keyboard untuk mempercepat pergerakan.
 
 ## Pengaturan
 
-Untuk membuka pengaturan grafik, klik ikon gerigi pada sudut atas kiri dari tampilan grafik.
+Untuk membuka pengaturan grafik, klik ikon roda gigi di sudut kanan atas tampilan grafik.
 
-Klik **Pulihkan pengaturan bawaan** pada sudut kanan atas dari kotak pengaturan untuk mengatur ulang semua perubahan yang Anda buat.
+Klik **Pulihkan pengaturan bawaan** di sudut kanan atas kotak pengaturan untuk mengatur ulang perubahan yang Anda buat.
 
 ### Saring
 
-Bagian ini mengendalikan titik mana yang akan ditampilkan pada grafik.
+Bagian ini mengontrol titik mana yang ditampilkan di grafik.
 
-- **Cari berkas** membuat Anda menyaring catatan berdasarkan kueri penelusuran. Untuk mempelajari lebih lanjut mengenai bagaimana Anda dapat menuliskan kueri penelusuran lanjutan, lihat [[Penelusuran]].
-- Peralih **Tag** untuk menampilkan tag pada grafik atau tidak.
-- Peralih **Lampiran** untuk menampilkan lampiran pada grafik atau tidak.
-- Peralih **Hanya berkas yang ada** untuk menampilkan catatan yang tersedia pada vault Anda atau tidak. Dikarenakan catatan tidak perlu ada untuk ditautkan, ini dapat membantu membatasi grafik ke catatan yang Anda miliki di vault Anda.
-- Peralih **Tanpa induk** untuk menampilkan catatan tanpa penautan atau tidak.
+- **Cari file** memungkinkan Anda memfilter catatan berdasarkan istilah pencarian. Untuk mempelajari cara menulis istilah pencarian yang lebih lanjut, lihat [[Cari]].
+- **Tag** mengaktifkan/menonaktifkan apakah tag ditampilkan di grafik.
+- **Lampiran** mengaktifkan/menonaktifkan apakah lampiran ditampilkan di grafik.
+- **Hanya file yang ada** mengaktifkan/menonaktifkan apakah hanya catatan yang ada di vault Anda yang ditampilkan. Karena sebuah catatan tidak harus ada untuk ditautkan, ini dapat membantu membatasi grafik Anda hanya pada catatan yang benar-benar ada di vault Anda.
+- **Tanpa induk** mengaktifkan/menonaktifkan apakah catatan tanpa tautan ditampilkan.
+
+> [!info] File yang dikecualikan
+> File yang cocok dengan pola [[Pengaturan#File yang dikecualikan|File yang dikecualikan]] Anda tidak akan muncul di Tampilan grafik.
 
 ### Grup
 
-Buat grup dari catatan untuk dibedakan satu sama lain menggunakan warna.
+Buat grup catatan untuk membedakannya satu sama lain menggunakan warna.
 
 Untuk membuat grup baru:
 
 1. Klik **Grup baru**.
-2. Pada bokat penelusuran, ketikkan kueri penelusuran untuk catatan yang ingin Anda masukkan ke dalam grup
-3. Klik lingkaran berwarna untuk mewarnai grup.
+2. Di kotak pencarian, ketik istilah pencarian untuk catatan yang ingin Anda tambahkan ke grup.
+3. Klik lingkaran berwarna untuk memberikan warna pada grup.
 
-Untuk mempelajari lebih lanjut mengenai bagaimana Anda dapat menuliskan kueri penelusuran lanjutan, lihat [[Penelusuran]].
+Untuk mempelajari cara menulis istilah pencarian yang lebih lanjut, lihat [[Cari]].
 
 ### Tampilan
 
-Bagian ini mengendalikan bagaimana memvisualisasi node dan tautan pada grafik.
+Bagian ini mengontrol cara memvisualisasikan titik dan tautan di grafik.
 
-- Peralih **Panah** untuk menampilkan arah dari setiap tautan atau tidak.
-- **Ambang pudar teks** mengendalikan transparansi teks untuk nama dari setiap catatan.
-- **Ukuran titik** mengendalikan ukuran dari lingkaran yang merepresentasikan  setiap catatan
-- **Ketebalan tautan** mengendalikan lebar garis untuk setiap tautan.
-- **Animasikan** [[#memulai animasi selang waktu]].
+- **Panah** mengaktifkan/menonaktifkan apakah arah setiap tautan ditampilkan.
+- **Ambang pudar teks** mengontrol transparansi teks untuk nama setiap catatan.
+- **Ukuran titik** mengontrol ukuran lingkaran yang mewakili setiap catatan.
+- **Ketebalan tautan** mengontrol lebar garis untuk setiap tautan.
+- **Animasikan** memulai [[#Memulai animasi selang waktu|animasi selang waktu]].
 
 ### Gaya
 
-Bagian ini mengendalikan gaya yang bekerja pada setiap titik di grafik.
+Bagian ini mengontrol gaya yang bekerja pada setiap titik di grafik.
 
-- **Gaya pusat** mengendalikan seberapa padat grafik tersebut. Semakin tinggi nilai membuat grafik lebih membulat.
-- **Gaya tolak** mengendalikan seberapa banyak titik mendorong titik lain menjauhinya.
-- **Gaya tautan** mengendalikan tarikan dari setiap tautan. Jika tautan merupakan karet gelang, tautan mengendalikan seberapa kencang atau longgar dari karet gelang tersebut.
-- **Jarak tautan** mengendalikan panjang garis antara setiap catatan.
+- **Gaya pusat** mengontrol seberapa kompak grafik tersebut. Nilai yang lebih tinggi menghasilkan grafik yang lebih melingkar.
+- **Gaya tolak** mengontrol seberapa besar suatu titik mendorong titik lain menjauh darinya.
+- **Gaya tautan** mengontrol tarikan pada setiap tautan. Jika tautan adalah karet gelang, gaya tautan mengontrol seberapa ketat atau longgar karet tersebut.
+- **Jarak tautan** mengontrol panjang garis antara setiap catatan.
 
 ## Memulai animasi selang waktu
 
-Catatan dan lampiran tampil secara berurutan berdasarkan waktu mereka dibuat.
+Catatan dan lampiran muncul dalam urutan kronologis berdasarkan waktu pembuatannya.
 
-![[Pasted image 10.png]]
+![[obsidian-graph-view.png#interface]]
+
+## Grafik lokal
+
+Untuk membuka tampilan Grafik lokal, gunakan perintah **Buka grafik lokal**. Sementara Tampilan grafik menampilkan semua catatan di vault Anda, tampilan Grafik lokal menampilkan catatan yang terhubung ke catatan yang aktif.
+
+Tampilan Grafik lokal dapat menggunakan semua [[#Pengaturan]] yang tersedia untuk Tampilan grafik global. Selain itu, Anda dapat mengubah kedalaman grafik lokal. Setiap tingkat kedalaman akan menampilkan catatan yang terhubung ke catatan yang terungkap pada kedalaman sebelumnya. Untuk mengontrol kedalaman Grafik lokal, gunakan penggeser di bagian atas panel Pengaturan Filter Grafik lokal.

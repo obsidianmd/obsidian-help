@@ -11,20 +11,20 @@ publish: true
 
 Obsidian has two sidebars: a left sidebar and a right sidebar. Sidebars hold tabs created by plugins, such as [[Backlinks]], [[Outgoing links]], and the [[File explorer]]. On desktop, you can also drag notes into the sidebar to keep them visible alongside your main editor. 
 
-On desktop and larger tablets, the left sidebar includes the [[Ribbon]]. On mobile and smaller tablets, the sidebars are [[#Open hidden sidebars|collapsed by default]]. 
+On desktop and larger tablets, the left sidebar can also show the [[Ribbon]]. On mobile and smaller tablets, the sidebars are [[#Open hidden sidebars|collapsed by default]].
 
 ## Open hidden sidebars
 
 ### Desktop and larger tablets
 
-On desktop and larger tablets, open a collapsed sidebar by selecting the left expand ( ![[obsidian-icon-side-bar-left.svg#icon]] ) or right expand ( ![[obsidian-icon-side-bar-right.svg#icon]] ) icon.
+On desktop and larger tablets, open a collapsed sidebar by selecting the left expand ![[obsidian-icon-side-bar-left.svg#icon]] or right expand ![[obsidian-icon-side-bar-right.svg#icon]] icon.
 
 ### Mobile and smaller tablets
 
 On mobile and smaller tablets, you can open hidden sidebars in the following ways:
 
-- Swipe left or right
-- Select the left expand ( ![[obsidian-icon-side-bar-left.svg#icon]] ) icon (left sidebar only)
+- Swipe right for the left sidebar, or left for the right sidebar
+- Select the left expand ![[obsidian-icon-side-bar-left.svg#icon]] or right expand ![[obsidian-icon-side-bar-right.svg#icon]] icon at the top of the screen
 - Use the *Toggle left* or *Toggle right* [[Command palette]] options. 
 
 ## Tabs

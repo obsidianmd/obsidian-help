@@ -322,8 +322,8 @@ On the desktop version, you can customize the ribbon as follows:
 In the mobile version, you can customize the ribbon through settings:
 
 1. Open **[[Settings]]**.
-2. Navigate to **Appearance**.
-3. Click **Manage** under **Ribbon menu**.
+2. Navigate to **Interface**.
+3. Click **Ribbon menu configuration**.
 ```
 
 > [!info]+ When to create sections?
@@ -349,7 +349,7 @@ Include icons and images when they make it easier to explain things that are har
 
 [Lucide](https://lucide.dev/icons/) and custom Obsidian icons can be used alongside detailed elements to provide a visual representation of a feature.
 
-**Example:** In the ribbon on the left, select **Create new canvas** ( ![[lucide-layout-dashboard.svg#icon]] ) to create a canvas in the same folder as the active file.
+**Example:** In the [[File explorer]], select **New folder** ![[lucide-folder-plus.svg#icon]] to create a folder.
 
 **Guidelines for icons**
 
@@ -357,7 +357,7 @@ Include icons and images when they make it easier to explain things that are har
 - Add the prefix `lucide-` before the Lucide icon name.
 - Add the prefix `obsidian-icon-` before the Obsidian icon name.
 
-**Example:** The icon for creating a new canvas should be named `lucide-layout-dashboard`.
+**Example:** The icon for creating a new folder should be named `lucide-folder-plus`.
 
 - Use the SVG version of the icons available.
 - Icons should be `18` pixels in width, `18` pixels in height, and have a stroke width of `1.5`. You can adjust these settings in the SVG data.
@@ -368,9 +368,9 @@ Include icons and images when they make it easier to explain things that are har
 >```
 
 - Utilize the `icon` anchor in embedded images, to tweak the spacing around the icon so that it aligns neatly with the text in the vicinity.
-- Icons should be surrounded by parenthesis. ( ![[lucide-cog.svg#icon]] )
+- Icons should be surrounded by parenthesis. ![[lucide-cog.svg#icon]]
 
-**Example**: `( ![[lucide-cog.svg#icon]] )`
+**Example**: `![[lucide-cog.svg#icon]]`
 
 ### Image anchor tags
 
@@ -385,7 +385,7 @@ Image anchors tags are available to add decorative changes to the embedded image
 
 The icon anchor tag ensures correct vertical alignment for icons used to indicate interface elements.
 
-The first menu icon uses the anchor tag ( ![[lucide-menu.svg#icon]] ), while the second menu icon ( ![[lucide-menu.svg]] ) does not.
+The first menu icon uses the anchor tag ![[lucide-menu.svg#icon]], while the second menu icon ( ![[lucide-menu.svg]] ) does not.
 
 **Interface**
 

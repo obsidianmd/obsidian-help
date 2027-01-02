@@ -3,41 +3,58 @@ permalink: credits
 ---
 Names aren't listed by amount of contribution, but alphabetically (or at least we try!).
 
-## Team
+## Core team
 
-### Development
+The core team that builds and maintains Obsidian.
 
-- Licat (Shida Li)<span class='flair mod-pop'>Obsidian office cat</span>
-- liam ([Liam Cain](https://liamca.in/)) <span class='flair mod-pop'>Maker of Calendar</span> <span class='flair mod-pop'>Plugin API Master</span> <span class='flair mod-pop'>Volcano Veteran</span>
-- joethei ([Johannes Theiner](https://joethei.xyz/)) <span class='flair mod-pop'>Plugin API Master</span>
+- codedmart (Brandon Martin)
+- dharam (Dharam Kapila)
+- kepano ([Steph Ango](https://stephanango.com/))
+- Licat (Shida Li)
+- liam ([Liam Cain](https://liamca.in/)) <span class='flair'>Maker of Calendar</span> <span class='flair'>Plugin API Master</span> <span class='flair'>Volcano Veteran</span>
+- Silver ([Erica Xu](https://ericaxu.com))<span class='flair'>Team Little Silvers</span>
+- Sigrunixia ([Rebbecca Bishop](https://tenebrousdragon.com/home))<span class='flair'>Sorcerous Support Dragon</span> <span class='flair'>TTRPG Enthusiast</span>
 - tgrosinger ([Tony Grosinger](https://grosinger.net))
+
+## Contributors
+
+Part-time developers that help build Obsidian.
+
+- cmptr (Aaron Bell)
 - mgmeyers ([Matthew Meyers](https://matthewmeye.rs/))
 
-### Product & Operations
+## Community review
 
-- Silver ([Erica Xu](https://ericaxu.com))<span class='flair mod-pop'>Team Little Silvers</span>
-- kepano ([Steph Ango](https://stephanango.com/))
-- Sigrunixia ([Rebbecca Bishop](https://tenebrousdragon.com/home))<span class='flair mod-pop'>Sorcerous Support Dragon</span> <span class='flair mod-pop'>TTRPG Enthusiast</span>
+Contributors to the [Community](https://community.obsidian.md/) plugin/theme review process and tools.
 
-## Moderators
+- Fevol <span class='flair'>Plugin API Journeyman</span><span class='flair'>Canonically Commentated</span>
+- mnaoumov ([Michael Naumov](https://mnaoumov.dev/))
+- saberzero1 ([Emile Bangma](https://emilebangma.com)) <span class='flair'>Quartz Quartermaster</span> <span class='flair'>ESLint Legislator</span>
+- Zachatoo ([Zach Young](https://zachyoung.dev/)) <span class='flair'>Templater Templar</span><span class='flair'>Board Gamer</span>
 
-- argentum<span class='flair mod-pop'>Team Little Silvers</span> <span class='flair mod-pop'>Linux master</span> <span class='flair mod-pop'>Zotero master</span> ^a4b3a2
-- cotemaxime ([Maxime Côté](https://www.maximecote.me/))<span class='flair mod-pop'>Linux master</span>
-- koala<span class='flair mod-pop'>Extreme Bug Finder</span>
-- Leah ([Leah Ferguson](http://leahferguson.com))<span class='flair mod-pop'>Roll for initiative!</span> <span class='flair mod-pop'>Non-techy Apple geek</span>
-- rigmarole ([Chris Lesage](http://rigmarolestudio.com))<span class='flair mod-pop'>Forum master</span>
-- ryanjamurphy ([Ryan](https://fulcra.design/) [J. A. Murphy](https://axle.design/))<span class='flair mod-pop'>That funny guy</span> <span class='flair mod-pop'>Apple Fanboy</span> <span class='flair mod-pop'>Forum master</span>
-- WhiteNoise<span class='flair mod-pop'>Think Tank</span> <span class='flair mod-pop'>Zotero master</span> <span class='flair mod-pop'>Bug report exterminator</span>
-- CawlinTeffid ([Colin Tedford](https://colintedford.com/)) <span class='flair mod-pop'>embedded-search ambassador</span>
-- Trainbuffer <span class='flair mod-pop'> ferroequinologist</span> <span class='flair mod-pop'>Travels by rail</span>
-- Roam ([Roman Soriano](https://leftovers.blog/)) <span class='flair mod-pop'>Not <i>that</i> one</span>
-- Zachatoo ([Zach Young](https://zachyoung.dev/)) <span class='flair mod-pop'>Templater Templar</span><span class='flair mod-pop'>Board Gamer</span>
-- Carl the Turtle<span class='flair mod-pop'>Online 24/7</span> <span class='flair mod-pop'>Easily triggered</span> <span class='flair mod-pop'>Good and pure</span> <span class='flair mod-pop' style='background-color:#0a8c28'>Go green or go home</span>
+## Moderation
 
-### Retired
+Moderators manage the Obsidian Forum, Discord, and Reddit.
 
-- Eleanor ([Eleanor Konik](https://eleanorkonik.com))<span class='flair mod-pop'>Halp Obsidian turned me into a dev</span>
-- mediapathic ([Steen Comer](http://mediapathic.net/))<span class='flair mod-pop'>Bad Cop</span>
+- argentum<span class='flair'>Team Little Silvers</span> <span class='flair'>Linux master</span> <span class='flair'>Zotero master</span> ^a4b3a2
+- CawlinTeffid ([Colin Tedford](https://colintedford.com/)) <span class='flair'>embedded-search ambassador</span>
+- cotemaxime ([Maxime Côté](https://www.maximecote.me/))<span class='flair'>Linux master</span>
+- koala<span class='flair'>Extreme Bug Finder</span>
+- Leah ([Leah Ferguson](http://leahferguson.com))<span class='flair'>Roll for initiative!</span> <span class='flair'>Non-techy Apple geek</span>
+- rigmarole ([Chris Lesage](http://rigmarolestudio.com))<span class='flair'>Forum master</span>
+- Roam ([Roman Soriano](https://leftovers.blog/)) <span class='flair'>Not <i>that</i> one</span>
+- Trainbuffer <span class='flair'> ferroequinologist</span> <span class='flair'>Travels by rail</span>
+- WhiteNoise<span class='flair'>Think Tank</span> <span class='flair'>Zotero master</span> <span class='flair'>Bug report exterminator</span>
+- Carl the Turtle<span class='flair'>Online 24/7</span> <span class='flair'>Easily triggered</span> <span class='flair'>Good and pure</span> 
+
+## Alumni
+
+Past moderators and team members who have moved on to new adventures!
+
+- Eleanor ([Eleanor Konik](https://eleanorkonik.com))<span class='flair'>Halp Obsidian turned me into a dev</span>
+- joethei ([Johannes Theiner](https://joethei.xyz/)) <span class='flair'>Plugin API Master</span>
+- mediapathic ([Steen Comer](http://mediapathic.net/))<span class='flair'>Bad Cop</span>
+- ryanjamurphy ([Ryan](https://fulcra.design/) [J. A. Murphy](https://axle.design/))<span class='flair'>That funny guy</span> <span class='flair'>Apple Fanboy</span> <span class='flair'>Forum master</span>
 
 ## Plugin inspirations
 
@@ -45,16 +62,19 @@ Credits to these plugin developers for pioneering functionality that were adapte
 
 - pjeby for the Hotkey Helper plugin
 - javalent for the Admonition plugin
+- javalent for the Settings Search plugin
 - NothingIsLost for CodeMirror 6 improvements
 - mgmeyers for the Indentation Guides plugin
 - blacksmithgu for Dataview
 
 ## Builds
 
-- jstone for maintaining our builds on flathub
+- jstone for maintaining our builds on Flathub
 - adamgibbins and ran-dall for maintaining our builds on homebrew
 
 ## Translators
+
+See also the full list of [translation contributors](https://github.com/obsidianmd/obsidian-translations/graphs/contributors?from=7%2F31%2F2020).
 
 - Andrea Brandi (Italian)
 - Anne-Katrin aka Mephi (German)
@@ -72,6 +92,7 @@ Credits to these plugin developers for pioneering functionality that were adapte
 - lisachev, Сергей Лисачев (Russian)
 - mafsi, Patrick Danilevici (Romanian)
 - Manuel Arias Almada (Spanish)
+- Moyf, 墨一 (Chinese Simplified)
 - Muhammad Mauli Mubassari (Indonesian)
 - Olivier Anthonioz (French) 
 - Ryooo，睿悠ryooo (Chinese Simplified)
@@ -82,6 +103,10 @@ Credits to these plugin developers for pioneering functionality that were adapte
 - VKondakoff, Валерий Кондаков (Russian)
 - yo-goto, ぱだわん (Japanese)
 - Zachary Shirmohammadli (Persian) 
+
+## Supporting organizations
+
+Organizations that support Obsidian with a [[Commercial license]] are featured on our [Enterprise](https://obsidian.md/enterprise/) page. 
 
 ## Documentation
 
@@ -103,7 +128,7 @@ Obsidian uses the open source libraries below (in alphabetical order):
 
 ### Capacitor
 
-Version `5.x`
+Version `7.0.0`
 MIT License
 Copyright (c) 2017-present Drifty Co.
 
@@ -115,12 +140,13 @@ Copyright (C) 2018 by Marijn Haverbeke <marijnh@gmail.com>, Adrian Heine <mail@a
 
 ### DOMPurify
 
+Version `3.4.17`
 https://github.com/cure53/DOMPurify
 Licensed under the [Mozilla Public License version 2.0](http://mozilla.org/MPL/2.0/)
 
 ### Electron
 
-Version `37.3.0`
+Version `44.9.3`
 MIT License
 Copyright (c) Electron contributors
 Copyright (c) 2013-2020 GitHub Inc.
@@ -137,23 +163,18 @@ Copyright (C) 2018-2021 by Marijn Haverbeke <marijnh@gmail.com> and others
 
 ### Lucide
 
-Version `0.446.0`
+Version `1.14.0`
 ISC License
 Copyright (c) 2020, Lucide Contributors ^lucide
 
 ### MathJax
 
+Version `4.1.3`
 Apache License 2.0
-
-### Mermaid
-
-Version `11.4.1`
-MIT License
-Copyright (c) 2014 - 2022 Knut Sveidqvist
 
 ### Moment.js
 
-Version `2.29.4`
+Version `2.31.0`
 MIT License
 Copyright (c) JS Foundation and other contributors
 
@@ -161,14 +182,21 @@ Copyright (c) JS Foundation and other contributors
 
 Apache License 2.0
 
+### Pele
+
+Version `1.12.0`
+MIT License
+Copyright (c) 2026 kepano
+
 ### PixiJS
 
+Version `7.2.4`
 MIT License
 Copyright (c) 2013-2017 Mathew Groves, Chad Engler
 
 ### Prism
 
-Version `1.29.0`
+Version `1.30.0`
 MIT License
 Copyright (c) 2012 Lea Verou
 
@@ -185,9 +213,9 @@ Copyright (c) 2011-2014, Christopher Jeffrey (https://github.com/chjj/)
 
 ### reveal.js
 
-Version `4.3.1`
+Version `6.0.2`
 The MIT License
-Copyright (C) 2011-2022 Hakim El Hattab, http://hakim.se, and reveal.js contributors
+Copyright (C) 2011-2026 Hakim El Hattab, http://hakim.se, and reveal.js contributors
 
 ### scrypt
 
@@ -195,6 +223,7 @@ Apache License 2.0
 
 ### Turndown
 
+Version `7.2.0`
 MIT License
 Copyright (c) 2017 Dom Christie
 

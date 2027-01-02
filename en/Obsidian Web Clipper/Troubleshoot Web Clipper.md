@@ -14,7 +14,7 @@ Web Clipper uses [Defuddle](https://github.com/kepano/defuddle) to capture only 
 To bypass Defuddle in Web Clipper use the following methods:
 
 - Select text, or use `Cmd/Ctrl+A` to select all text.
-- [[Highlight web pages|Highlight content]] to choose exactly what you want to capture.
+- [[Highlighter|Highlight content]] to choose exactly what you want to capture.
 - Use a [[Obsidian Web Clipper/Templates|custom template]] for the site.
 
 ### No content appears in Obsidian
@@ -31,6 +31,7 @@ If you don't see any content in Obsidian when you click **Add to Obsidian**:
 
 - Make sure the [[Obsidian URI]] protocol [[Obsidian URI#Register Obsidian URI|is registered]].
 - If you are using Firefox you may need to [register it the browser settings](https://kb.mozillazine.org/Register_protocol).
+- If you are using the Flatpak, you may need to update the `x-scheme-handler/obsidian` value found in your `.config/mimeapps.list` from `obsidian.desktop` to `md.obsidian.Obsidian.desktop`.
 
 #### Obsidian opens but only the file name is saved
 
@@ -54,8 +55,22 @@ If you use Sway:
 for_window [class="obsidian"] focus_on_window_activation focus
 ```
 
+If focus rules don't help, try running Obsidian under XWayland instead of native Wayland, then fully restart Obsidian.
+
+If you use Flatpak:
+
+```shell
+flatpak override --user --nosocket=wayland --socket=x11 md.obsidian.Obsidian
+```
+
+To undo this, run `flatpak override --user --reset md.obsidian.Obsidian`. Note that this resets all overrides you have set for Obsidian.
+
+For other installation methods, launch Obsidian with the `--ozone-platform=x11` flag.
+
+Other things to try:
+
 - If you use Flatpak consider trying an [officially supported Obsidian version](https://obsidian.md/download).
-- If you use KDE go to to **System Settings** → **Window Management** → **Window Rules** and allow Obsidian to take focus, [[web-clipper-kde.png|see screenshot]].
+- If you use KDE go to **System Settings** → **Window Management** → **Window Rules** and allow Obsidian to take focus, [[web-clipper-kde.png|see screenshot]].
 - As a fallback, try switching to **Legacy mode** in **Web Clipper Settings** → **General**. This will bypass the clipboard and save content directly via URI. Note that this will limit the number of characters that can be clipped depending on your browser and Linux distribution.
 
 ## iOS and iPadOS

@@ -9,9 +9,6 @@ permalink: web-clipper
 ---
 Obsidian Web Clipper is a free browser extension that lets you highlight pages and save web content to your vault.
 
-> [!warning]- Requires Obsidian 1.7.2 or above
-> Web Clipper relies on features added to [[Obsidian URI]] in Obsidian 1.7.2. Please make sure you're using Obsidian 1.7.2 or above.
-
 ## Install Web Clipper
 
 Get the Obsidian Web Clipper extension from the official directory for your browser:
@@ -29,9 +26,11 @@ Get the Obsidian Web Clipper extension from the official directory for your brow
 
 - [[Clip web pages]]
 	- Get started and learn how to save content from pages.
-- [[Highlight web pages|Highlighter]]
+- [[Highlighter|Highlighter]]
 	- Highlight important passages and select elements you want to save.
-- [[Interpret web pages|Interpreter]]
+- [[Reader|Reader]]
+	- Read web pages in a clean, distraction-free view.
+- [[Interpreter|Interpreter]]
 	- Use natural language prompts to capture and modify data on a page.
 - [[Troubleshoot Web Clipper|Troubleshooting]]
 	- Resolve common issues with Web Clipper.

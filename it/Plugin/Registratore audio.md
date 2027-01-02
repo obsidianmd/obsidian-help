@@ -1,9 +1,20 @@
-Registratore audio è un plugin che permette di effettuare registrazioni sonore senza uscire da Obsidian. Utile per registrare corsi, lezioni o riunioni quando non è possibile seguirle per qualche motivo, o per registare discussioni importanti senza perdere alcun dettaglio.
+---
+permalink: plugins/audio-recorder
+aliases:
+  - Audio recorder
+---
+Il Registratore audio è un [[Plugin principali|plugin principale]] che ti permette di registrare e salvare audio in una nota di Obsidian. Con il plugin Registratore audio, puoi registrare dettagli da una lezione, una riunione o altre situazioni importanti in cui non riesci a digitare abbastanza velocemente.
 
-Per usarlo, cliccare l'icona del microfono sulla barra degli strumenti a sinistra:
+> [!note] Nota
+> Prima di iniziare, assicurati che il tuo computer abbia un microfono configurato e pronto all'uso.
 
-![[Pasted image 8.png]]
+## Registrare audio in una nota
 
-Quando la registrazione è attiva, l'icona del microfono appare colorata.
+1. Crea una nuova nota o apri una nota esistente.
+2. Apri il [[Riquadro comandi]] ed esegui **Registratore audio: Avvia registrazione audio**.
+3. Per interrompere la registrazione e aggiungerla alla nota, esegui **Registratore audio: Ferma registrazione audio**.
 
-Cliccare nuovamente l'icona per terminare la registrazione. Il file audio verrà salvato nel vault e la registrazione incorporata all'interno della nota corrente.
+Obsidian salva il file audio registrato nel tuo vault e lo [[Incorporare file|incorpora]] alla fine della nota attiva.
+
+> [!note] Nota
+> Le registrazioni audio rimangono nel tuo vault anche dopo averle rimosse dalla nota. Se desideri rimuovere la registrazione dal tuo computer, puoi utilizzare l'[[Esplora file]] per eliminare il file.

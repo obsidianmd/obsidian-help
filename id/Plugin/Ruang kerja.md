@@ -1,18 +1,32 @@
-Plugin Ruang kerja mempersilakan Anda untuk menyimpan dan memuat "ruang kerja". Setiap Ruang kerja termasuk tata letak panel, kondisi bilah sisi (terbuka atau tertutup), serta kondisi berkas terbuka.
+---
+permalink: plugins/workspaces
+aliases:
+  - Plugin/Ruang kerja
+---
+Ruang kerja adalah [[Plugin inti|plugin inti]] yang memungkinkan Anda mengelola dan beralih antara tata letak aplikasi yang berbeda tergantung pada tugas Anda, misalnya membuat jurnal, membaca, atau menulis.
 
-![[Pasted image 19.png]]
+Sebuah ruang kerja berisi informasi tentang file dan tab yang terbuka, serta lebar dan visibilitas setiap bilah sisi.
 
-### Menyimpan ruang kerja
+## Menyimpan ruang kerja
 
-Klik pada ikon ruang kerja pada ribbon untuk membuka "Kelola ruang kerja."
+1. Tekan `Ctrl+P` (atau `Cmd+P` di macOS) untuk membuka [[Palet perintah]].
+2. Cari perintah **Kelola tata letak ruang kerja**.
+3. Tekan `Enter` dengan perintah yang dipilih.
+4. Masukkan nama untuk ruang kerja.
+5. Pilih **Simpan**.
 
-Berikan nama untuk tata letak terkini, klik "Simpan", dan akan muncul pada daftar di bawah.
+Untuk memperbarui ruang kerja yang sudah ada, simpan ruang kerja dengan nama yang sama dengan ruang kerja yang ingin Anda perbarui.
 
-### Memuat ruang kerja
+## Memuat ruang kerja
 
-Untuk memuat atau memulihkan ruang kerja, buka "Kelola ruang kerja" dan klik pada tombol "Muat" di sebelah ruang kerja yang Anda ingin muat, atau gunakan perintah "Muat ruang kerja" untuk menampilkan tampilan seperti palet perintah untuk mencari dan memilih ruang kerja.
+1. Tekan `Ctrl+P` (atau `Cmd+P` di macOS) untuk membuka [[Palet perintah]].
+2. Cari perintah **Kelola tata letak ruang kerja**.
+3. Tekan `Enter` dengan perintah yang dipilih.
+4. Pilih ruang kerja yang akan dimuat.
 
+## Menghapus ruang kerja
 
-### Perintah
-
-Plugin ini memiliki dua perintah yang dapat Anda akses melalui [[Palet perintah]]: kelola ruang kerja dan muat ruang kerja. Anda dapat memberikan pintasan untuk keduanya.
+1. Tekan `Ctrl+P` (atau `Cmd+P` di macOS) untuk membuka [[Palet perintah]].
+2. Cari perintah **Kelola tata letak ruang kerja**.
+3. Tekan `Enter` dengan perintah yang dipilih.
+4. Di samping ruang kerja yang ingin Anda hapus, pilih **Hapus tata letak** ![[lucide-x.svg#icon]].

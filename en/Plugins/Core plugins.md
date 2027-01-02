@@ -39,8 +39,8 @@ The Obsidian team also maintains the development of certain [[#Other plugins|ope
 	- Browse files and folders inside your vault.
 - [[File recovery]]
 	-  Recover your work from regular snapshots.
-- [[Format converter]]
-	- Convert Markdown from other apps to Obsidian format.
+- [[Footnotes view]]
+	- Show a list of footnotes from the current note.
 - [[Graph view]]
 	- Visualize relationships between notes in your vault.
 - [[Note composer]]

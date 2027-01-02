@@ -21,7 +21,7 @@ There are several ways to add a property to a note:
 
 - Use the **Add file property** [[Command palette|command]].
 - Use the **`Cmd/Ctrl+;`** [[Hotkeys|hotkey]].
-- Choose **Add file property** from the **More actions** menu (brought up by the three dots icon or by right-clicking the tab).
+- Choose **Add file property** from the [[More options menu]] (brought up by the three dots icon or by right-clicking the tab).
 - Type `---` at the very beginning of a file.
 
 Once you add a property, a row will appear at the top of the file with two inputs: the property _name_ and the property _value_.
@@ -198,7 +198,7 @@ Checkbox properties are either `true` or `false`. In Live Preview, this displays
 ---
 favorite: true
 reply: false
-last: # Inderminate value; often treated as false
+last: # Indeterminate value; often treated as false
 ```
 
 ### Date
@@ -211,17 +211,9 @@ date: 2020-08-21
 ---
 ```
 
-The date picker follows your operating system's default date and time format. You can change it in your system preferences: 
+On desktop, type a date or choose one from the calendar. On mobile, Obsidian opens your device's date picker.
 
-> [!info]- Windows
-> **[[Settings]] → Time & Language → Language & Region → Regional Format → Change Formats**
-> 
-> ![[Windows-OS-DateTime.png#interface]]
-
-> [!info]- Mac OS
-> **System Preferences → Language and Region → Date format**
-> 
-> ![[Mac-OS-DateTime.png|450]]
+Dates are displayed in your system's format by default. To change it, open **[[Settings]] → General** and choose a **Date format**. This only changes how dates look, not how they're stored. See [[Settings#Formats]].
 
 With the [[Daily notes]] plugin enabled, the date property will additionally function as an internal link to the corresponding daily note for that date.
 
@@ -237,7 +229,7 @@ time: 2020-08-21T10:30:00
 ---
 ```
 
-Like [[#Date|date properties]], the date and time picker follows your operating system's default format. You can change it in your system preferences.
+Like [[#Date|date properties]], dates and times follow your system's format by default. Change it with **Date format** and **24-hour time** under **[[Settings]] → General**.
 
 ### Tags
 
@@ -287,7 +279,7 @@ The following default properties can be used with [[Introduction to Obsidian Pub
 
 | Property      | Description                                                                                                |
 | ------------- | ---------------------------------------------------------------------------------------------------------- |
-| `publish`     | See [[Publish your content#Automatically select notes to publish\|Automatically select notes to publish]]. |
+| `publish`     | See [[Publish your content#Automatically select data to publish\|Automatically select data to publish]]. |
 | `permalink`   | See [[Permalinks\|Permalinks]].                                                                            |
 | `description` | See [[Social media link previews#Description\|Description]].                                               |
 | `image`       | See [[Social media link previews#Image\|Image]].                                                           |

@@ -9,7 +9,6 @@ mobile: true
 permalink: sync-notes
 publish: true
 ---
-
 Obsidian stores notes locally on your device so you always have access to them, even offline. To access your notes on multiple devices you need to set up a sync method.
 
 This guide covers common sync methods, including tips to avoid data loss and ensure a smooth experience.
@@ -20,12 +19,14 @@ We also recommend reading our [[Back up your Obsidian files|backup guide]] to pr
 
 With Obsidian your data is simply stored as files in a folder called a [[Local and remote vaults|vault]]. This means there are many ways to sync your data.
 
-These are a few commonly used sync methods reported by members of the [Obsidian Community](https://obsidian.md/community):
+These are a few commonly used sync methods reported by members of the Obsidian community:
 
 1. **First-party sync**: [[#Obsidian Sync]]
 2. **Third-party cloud sync**: [[#iCloud]], [[#OneDrive]], and [[#Google Drive]]
 3. **Local sync**: [[#Syncthing]]
 4. **Version control**: [[#Git]] and [[#Working Copy]]
+
+Dozens of alternative syncing options can be found in the [Community plugins directory](https://community.obsidian.md/search?type=plugin&categories=syncing).
 
 ## Obsidian Sync
 
@@ -46,7 +47,7 @@ iCloud can be used to sync vaults between iOS and macOS. However, **iCloud Drive
 **How to create and store your vault in iCloud Drive**:
 
 - **Enable iCloud Drive**:
-    - On macOS: Go to **System Preferences → Apple ID → iCloud → iCloud Drive**.
+    - On macOS: Go to **System Settings → Apple ID → iCloud → iCloud Drive**.
     - On iOS: Go to **Settings → [Your Name] → iCloud → iCloud Drive**.
 - **Create a new vault in iCloud**:
     - On macOS:
@@ -59,6 +60,9 @@ iCloud can be used to sync vaults between iOS and macOS. However, **iCloud Drive
         2. Enter a name for your vault.
         3. Toggle on **Store in iCloud**.
         4. Tap **Create**.
+- **Keep the vault folder downloaded** (optional, but strongly recommended to keep load times fast):
+    - On macOS 15 (Sequoia) and later: Right-click the **Obsidian** folder in iCloud Drive and select **Keep Downloaded**.
+    - On macOS 14 (Sonoma) and earlier: Disable **Optimize Mac Storage** in iCloud settings. This setting affects all iCloud storage on the device, not just Obsidian.
 - **Open the vault on another Apple device**: 
     - On another macOS or iOS device, open **Obsidian**, go to the [[Manage vaults|Vault switcher]], and select **Open folder as vault**. Navigate to **iCloud Drive → Obsidian**.
 
@@ -70,10 +74,6 @@ iCloud can be used to sync vaults between iOS and macOS. However, **iCloud Drive
 > ![[iCloud-folder-location.png#interface]]
 > 
 > To verify your vault location, open the **Files** app, tap **Browse**, select **iCloud Drive** under **Locations**, and confirm your vault is inside the **Obsidian** folder. If your vault is in a different location, you may experience syncing issues.
-
-> [!tip] Best practices
-> - For **macOS 14 (Sonoma) and earlier**: Disable **Optimize Mac Storage** in iCloud settings to prevent files from being offloaded. This setting affects all iCloud storage on the device, not just Obsidian.
-> - For **macOS 15 (Sequoia)**: Right-click the **Obsidian** folder in iCloud Drive and select **Keep Downloaded**.
 
 ## OneDrive
 

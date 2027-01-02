@@ -1,17 +1,32 @@
-Il plugin Aree di lavoro consente di salvare e caricare "Aree di lavoro". In ogni area di lavoro contiene la disposizione dei pannelli, lo stato attuale della barra laterale (espansa o compressa) e i file aperti.
+---
+permalink: plugins/workspaces
+aliases:
+  - Workspaces
+---
+Aree di lavoro è un [[Plugin principali|plugin principale]] che permette di gestire e passare tra diversi layout dell'applicazione a seconda dell'attività, ad esempio scrivere un diario, leggere o scrivere.
 
-![[Pasted image 19.png]]
+Un'area di lavoro contiene informazioni sui file e le schede aperti, nonché sulla larghezza e la visibilità di ciascuna barra laterale.
 
-### Salvare un'area di lavoro
+## Salvare un'area di lavoro
 
-Fare clic sull'apposita icona nella barra degli strumenti per aprire "Gestione aree di lavoro".
+1. Premere `Ctrl+P` (o `Cmd+P` su macOS) per aprire il [[Riquadro comandi]].
+2. Cercare il comando **Gestisci layout delle aree di lavoro**.
+3. Premere `Invio` con il comando selezionato.
+4. Inserire un nome per l'area di lavoro.
+5. Selezionare **Salva**.
 
-Assegnare un nome all'area corrente e fare clic su "Salva" per farla apparire nella lista.
+Per aggiornare un'area di lavoro esistente, salvare l'area di lavoro con lo stesso nome di quella che si desidera aggiornare.
 
-### Caricare un'area di lavoro
+## Caricare un'area di lavoro
 
-Per caricare o ripristinare un'area di lavoro, aprire "Gestione aree di lavoro" e fare clic sul pulsante "Carica" accanto all'area di lavoro che si desidera caricare, oppure utilizzare il comando "Carica area di lavoro" per visualizzare la stessa funzione all'interno del Riquadro comandi per cercare e selezionare uno spazio di lavoro.
+1. Premere `Ctrl+P` (o `Cmd+P` su macOS) per aprire il [[Riquadro comandi]].
+2. Cercare il comando **Gestisci layout delle aree di lavoro**.
+3. Premere `Invio` con il comando selezionato.
+4. Selezionare l'area di lavoro da caricare.
 
-### Comandi disponibili
+## Eliminare un'area di lavoro
 
-Questo plugin ha due comandi eseguibili dal [[Riquadro comandi]]: Gestione aree di lavoro e Carica area di lavoro. Ai comandi possono essere assegnati tasti di scelta rapida.
+1. Premere `Ctrl+P` (o `Cmd+P` su macOS) per aprire il [[Riquadro comandi]].
+2. Cercare il comando **Gestisci layout delle aree di lavoro**.
+3. Premere `Invio` con il comando selezionato.
+4. Accanto all'area di lavoro che si desidera eliminare, selezionare **Cancella layout** ![[lucide-x.svg#icon]].
