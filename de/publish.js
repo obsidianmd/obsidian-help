@@ -8,6 +8,7 @@
     { code: 'cs',    label: 'Čeština',            english: 'Czech',                       base: 'https://obsidian.md/cs/help' },
     { code: 'da',    label: 'Dansk',              english: 'Danish',                      base: 'https://obsidian.md/da/help' },
     { code: 'de',    label: 'Deutsch',            english: 'German',                      base: 'https://obsidian.md/de/help' },
+    { code: 'de-CH', label: 'Deutsch (Schweiz)',  english: 'Swiss German Switzerland',    base: 'https://obsidian.md/de-CH/help' },
     { code: 'el',    label: 'Ελληνικά',           english: 'Greek',                       base: 'https://obsidian.md/el/help' },
     { code: 'es',    label: 'Español',            english: 'Spanish Castilian',           base: 'https://obsidian.md/es/help' },
     { code: 'fa',    label: 'فارسی',              english: 'Persian Farsi',               base: 'https://obsidian.md/fa/help' },
